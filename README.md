@@ -78,7 +78,7 @@ Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用
 
 ## 设计史文献
 
-来源目录登记 16 份 MinerU Markdown。第一步整理了四套并列的类型与字段规则，知识元抽取和生效基线选择尚待进行。查看[适配报告](04-processing/reports/design-history-16/step-1-type-adaptation/README.md)、[来源清单](02-sources/design-history-16/source-manifest.json)或[类型字段总表](01-rules/design-history-16/registry/TYPE-FIELD-TABLE.md)。
+来源目录登记 16 份 MinerU Markdown。第二步整理了 83 个跨体系候选与 18 组边界案例，正式卡为 0，生效基线仍未选定。另有 1,743 条高召回字面提及供复查。查看[第二步报告](04-processing/reports/design-history-16/step-2-discovery/README.md)、[候选与边界审查](03-knowledge/candidates/design-history-16/boundary-review.md)或[来源清单](02-sources/design-history-16/source-manifest.json)。
 
 ## 复核
 

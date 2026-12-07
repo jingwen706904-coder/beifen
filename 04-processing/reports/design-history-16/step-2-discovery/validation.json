@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_files": 16,
+  "rule_source_files": 23,
+  "verified_source_refs": 3103,
+  "surface_mentions": 1743,
+  "reviewed_candidates": 83,
+  "relation_lines": 335,
+  "figure_observations": 40,
+  "boundary_cases": 18,
+  "formal_cards": 0,
+  "errors": []
+}

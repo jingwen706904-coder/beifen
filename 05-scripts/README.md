@@ -1,0 +1,9 @@
+# 核对脚本
+
+- [全仓库核对](verify_repository.py)检查 Art Deco 批次的卡片、证据、图像和站内链接。
+- [设计史第一步核对](verify_design_history_types.py)复核四套类型注册表及 16 份来源文件。
+- [设计史第二步核对](validate_design_history_candidates.py)复核候选、关系线索、图片观测、边界记录和规则来源。
+- [候选发现](discover_design_history_candidates.py)重新扫描设计史 Markdown 中的字面候选、关系线索和图片引用。
+- [跨体系候选整理](review_design_history_candidates.py)生成筛选候选与边界审查表。
+
+在仓库根目录运行脚本。来源文件需放在本机桌面的“设计史论文献”目录，规则来源需保留在本机“知识库”目录。
