@@ -1,0 +1,99 @@
+{
+ "status": "PASS",
+ "sections": [
+  {
+   "file": "sec1.json",
+   "section": "一、东方元素",
+   "range": "ADB04:20-61",
+   "units": 10,
+   "relations": 6,
+   "figures": 3,
+   "cases": 5
+  },
+  {
+   "file": "sec2.json",
+   "section": "二、古埃及的灵光",
+   "range": "ADB04:62-154",
+   "units": 14,
+   "relations": 8,
+   "figures": 4,
+   "cases": 6
+  },
+  {
+   "file": "sec3.json",
+   "section": "三、阿兹特克与欧洲复古",
+   "range": "ADB04:155-224",
+   "units": 10,
+   "relations": 6,
+   "figures": 4,
+   "cases": 9
+  },
+  {
+   "file": "sec4.json",
+   "section": "四、“未来”情结",
+   "range": "ADB04:225-302",
+   "units": 10,
+   "relations": 6,
+   "figures": 3,
+   "cases": 7
+  },
+  {
+   "file": "sec5.json",
+   "section": "五、“立体”的思维",
+   "range": "ADB04:303-399",
+   "units": 12,
+   "relations": 8,
+   "figures": 3,
+   "cases": 11
+  },
+  {
+   "file": "sec6.json",
+   "section": "六、“抽象”的点、线、面",
+   "range": "ADB04:400-454",
+   "units": 9,
+   "relations": 6,
+   "figures": 2,
+   "cases": 6
+  },
+  {
+   "file": "sec7.json",
+   "section": "七、材料的表象与真实",
+   "range": "ADB04:455-633",
+   "units": 14,
+   "relations": 8,
+   "figures": 12,
+   "cases": 8
+  }
+ ],
+ "units": 79,
+ "new_cards": 76,
+ "merged": [
+  {
+   "chapter_slug": "false-space-and-anti-space",
+   "merged_into": "false-space",
+   "statements": 4
+  },
+  {
+   "chapter_slug": "oxyacetylene-electroplating",
+   "merged_into": "oxyacetylene-plating",
+   "statements": 3
+  },
+  {
+   "chapter_slug": "brandt-five-panel-screen",
+   "merged_into": "brandt-screen",
+   "statements": 4
+  }
+ ],
+ "relations": 48,
+ "figures": 31,
+ "boundary_cases": 52,
+ "errors": [],
+ "warnings": [
+  "figure L269: no heading within 4 lines, kept as caption text",
+  "figure L288: no heading within 4 lines, kept as caption text",
+  "figure L440: no heading within 4 lines, kept as caption text",
+  "figure L429: no heading within 4 lines, kept as caption text",
+  "figure L524: no heading within 4 lines, kept as caption text",
+  "figure L532: no heading within 4 lines, kept as caption text"
+ ]
+}

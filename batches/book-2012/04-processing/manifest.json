@@ -1,0 +1,3869 @@
+{
+ "batch": "book-2012",
+ "files": 771,
+ "bytes": 92943324,
+ "by_ext": {
+  ".jpg": 505,
+  ".md": 241,
+  ".json": 22,
+  ".pdf": 2,
+  ".py": 1
+ },
+ "entries": [
+  {
+   "path": "batches/book-2012/01-rules/TYPE-ADAPTATION.md",
+   "bytes": 37879,
+   "sha256": "b9c4fb551a2d8dc355dab4d55644dbcf32ee183f9bd77e4ac6766056a3224a5b"
+  },
+  {
+   "path": "batches/book-2012/01-rules/batch.json",
+   "bytes": 2737,
+   "sha256": "ef716956bdd027a38e1520d66e5139ec2471946316e76a0704ac0e0b6e2b4498"
+  },
+  {
+   "path": "batches/book-2012/01-rules/kds-15.json",
+   "bytes": 30154,
+   "sha256": "9c336c744e4e95f5b8cba757261532bd85c9b4ac95ad13cd10fca492870b5d7a"
+  },
+  {
+   "path": "batches/book-2012/01-rules/type-adaptation.json",
+   "bytes": 74364,
+   "sha256": "3db85a07402167a0064462dabc7dfdfd5431fcd8acc0a7ec9c2253d1bb27b982"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB01.md",
+   "bytes": 6354,
+   "sha256": "a7a831615b944978db59792988cc33c3beeca0ae51dc9484bb32ca0261a9a681"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB02.md",
+   "bytes": 14219,
+   "sha256": "3a6769f77dac7c0247c566f7a967dad8b54e8729d5a673b855249d14a12483e5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB03.md",
+   "bytes": 3386,
+   "sha256": "87971c9d50f3ef3705c96455b5f442e5559e35ffb91f3b39acfd2e37d570eb9c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB04.md",
+   "bytes": 77331,
+   "sha256": "96c62e7e5b3883583198ee93b2dd5e93044ea3afe0af84362ccc5df636cbb415"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB05.md",
+   "bytes": 50721,
+   "sha256": "80b7298ed1b40c0f9dbd18fc16b767e94a798d99d935fc44be61794d99eb9ce2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB06.md",
+   "bytes": 156900,
+   "sha256": "ac4c289598521c50692758ed2723760c1158035e683df02bf59eb7299fd56fb0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB07.md",
+   "bytes": 81937,
+   "sha256": "678757df40eb3008290530eb5f95c29a68d263667f8647428538e042df47d5b4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB08.md",
+   "bytes": 120813,
+   "sha256": "75d9ab01a0b221ef320bec874a669de5099a4d9e971f4ff23fccfa98a8ac51b2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB09.md",
+   "bytes": 11025,
+   "sha256": "86710b1e1b5a33c081d0e6c1aaec45604acd692b51ce61e5726aad2809b39d4b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/ADB10.md",
+   "bytes": 36281,
+   "sha256": "fd01191a5c824d81dcbc5531402678ea57a9eae2fe03cc1497fd66b32bb2ea3f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/README.md",
+   "bytes": 2248,
+   "sha256": "d00f60868fb28218059529d0d8ca786048451870712f80a2014a80fa7beab5d3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/facsimile/README.md",
+   "bytes": 1228,
+   "sha256": "db14dc7437375d6c9e6d3ab14aa195edaa64f725815df07eef3b9c340f1a0caa"
+  },
+  {
+   "path": "batches/book-2012/02-sources/facsimile/全书重排_349页.pdf",
+   "bytes": 22958505,
+   "sha256": "63c4e41654bf3f709cfc630653e2609c5399c75abc284d06fb5cfc7b86577e52"
+  },
+  {
+   "path": "batches/book-2012/02-sources/facsimile/原书扫描_第1部分_200页.pdf",
+   "bytes": 49951621,
+   "sha256": "37f3b37b33ae29997cc357d0d5b1e01aad8e312fb615a2ab05b5f1d81b5d847d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0003472b9dfea129568a11199641a4c4137dfe67c5034f4a750a7613cc329c2e.jpg",
+   "bytes": 124935,
+   "sha256": "d841c4d62b0f1b8af10f9c4a8b74b13a20d5b7c7c1510003a1c2a0a989ad2dd9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/005f75c6c3e450bff54622419e6e96616e85b4484fa5601528a277b91a368338.jpg",
+   "bytes": 55591,
+   "sha256": "f2ad78ace17ec3363c288fb087174b01d6a0f2d8f3ec2beb6fd1bdfe775f0c21"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/00648ef5d67386d855cd3d987e3e487526e8fd378cb06f8a20eabd46277d446a.jpg",
+   "bytes": 2257,
+   "sha256": "c086e3e14afca8461aa94fdc83efe288de866dbdad992ab0bd84d795f7347a1f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/013bfb8945b498d3afef52c70da6458c36b17e074e331446db05f1841bd920ed.jpg",
+   "bytes": 2500,
+   "sha256": "95f15c642cec02e12e2ffb9206b287a2e95f829ad3bb8ec5f25a787219dbac60"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/01dd48f682bd1192fb4690b465951b9a8cb8ac30a6e1b90c6aba2dd657b62dc3.jpg",
+   "bytes": 34371,
+   "sha256": "073b2c9b162671d368d45ef1bbc7d887c60172938804249567dc398f859983f2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0314cf7d3c2c2129d1f264b2d71d003fd08338383ce211d7d40bc38e6501c8c8.jpg",
+   "bytes": 3062,
+   "sha256": "12f21cc7aeb27c39de4d40827777009c2aba174077148c988093b7591ccb96bc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/039426a2a83137b16239cdb860e988cde390bd8b4fad90b91c83ab89806bee2a.jpg",
+   "bytes": 109213,
+   "sha256": "00a57d39272763f8d56ba9a50948004449e8abe27c40786a1948d06d020741d9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/040f98661c87c5db6cf6507fb5d64fdddeff2af676969297de207d0d9f9d91e5.jpg",
+   "bytes": 188344,
+   "sha256": "7b629d5ca7f90a82e9ab24beb7661a8d949299db3a7dea86eac07641ce5ea641"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/041c727d3260bb537e8125d381389590ac8f41b191116c1a09a03a4a7067cf3b.jpg",
+   "bytes": 8060,
+   "sha256": "76be3dc1cb2f7655257cc9145d59b2abfb9054e9fe2dd05e63b89ce6642777f7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/04673cf858735ef6b54c882bb308133b7ee68afb82a229ed4d9946cd0b84a33e.jpg",
+   "bytes": 2778,
+   "sha256": "2f98b5a8949b8c2329e75218f0fd67a891b094df4e1b649ec4f09ad0515982d6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/05817bd61059fc1a85b75e302c5cc1bf28f78560e7cf88b56ceb590675379b25.jpg",
+   "bytes": 2822,
+   "sha256": "5708230b2777a6ac6f4630f6906e6f8e079cc920e4ae6ea90c7b88a6e8aa80f9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/05903c26667462d18b21d408d333c4e5aa097af6b1bdac56710c6d8c94367981.jpg",
+   "bytes": 2206,
+   "sha256": "096f8b354f3ce8f60a89eee46b58d22f4beddda193d924d8070f431a69d29ece"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0607bb1b885997f8e0db9bfaeea01e29241a035aa203418eb47d536e44847e59.jpg",
+   "bytes": 2960,
+   "sha256": "d732129d300bfadaf0c67f14b1b6f26c573159f6092d0cf119fe5710a0924a2f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/06f1363d617d29d5e2c102b51d22a5501b96a951f78953143e1087d378d427cd.jpg",
+   "bytes": 2576,
+   "sha256": "ec54a72d67b290f7e0132326c0a018fdda1cb353baed4639b7d2ccae1317b3d9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0748f46a3ef0e55566e69b62bae58fc5ad0276affeb382872470af1d431c7f7b.jpg",
+   "bytes": 4740,
+   "sha256": "a8ec6ad15746bb9abd15aa283e312141ed75dfae29564d62832cc318483a84da"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0777bb09e086c8177329fdb7922c564059bbf87b6c060f2bc8784e578369b392.jpg",
+   "bytes": 2560,
+   "sha256": "1ee5509a98102179b3b061c4f8b44fe2d41351575364740eb4a14c8d3f5019b8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/07ec00997ed87adbca101170bdb14b5102c47f7ebfcf3bb90354bec3528cf6ab.jpg",
+   "bytes": 1438,
+   "sha256": "24f57480965e65848afa14959dd0298ed5faa5e2023a0f47c6d645d30c2b0dfd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/087dcebfd710c81e890fdd17232ad924d82a29bdf7451a3a56053dff31a0b02b.jpg",
+   "bytes": 38227,
+   "sha256": "4fd1b80bac6d2a444968acb1731d1e82b3a4d7ef6c3cb15ae66d254b13bf5535"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0998cca98bad1e54bb709ee8ad654e5e8b1abd284530a487b9af2881afac95da.jpg",
+   "bytes": 81106,
+   "sha256": "7c1da1455cc47a74376bb03320212b4a323be68c62af9ff26a43f29e40921295"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/09c664fc0d39523d1e220129998915db5fdc2affad979f82fb8feb502e6ecf08.jpg",
+   "bytes": 1877,
+   "sha256": "9dbfa0a4976197674e6bad7a1161a3340db2a656a97b4fbf895c126582470496"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0a92c6ab071d5507756174496d2d0d6319a4b21e2add654140bfce0bd20b3afa.jpg",
+   "bytes": 5510,
+   "sha256": "b4fae5a1386d156a2f517d131aae0f27f89bca53b7aaaa0d04238fe845b4e7d8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0ad37826306a769a4fc25a2c4170a6e2258696b6b5905c6f797dca104a6c3ae1.jpg",
+   "bytes": 24888,
+   "sha256": "0a6c53b0456b5b3b91e23676845aba8308a2b3ab460c7bd0c8e633fee71a2369"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0af5126d08a08cdf03b0a64b30a0377e9b33099e663724255a40ebc0ad77de76.jpg",
+   "bytes": 70121,
+   "sha256": "4d4f0f99e37c35489806c48183dcc23cd54f19304e96f91e422d7ec2fb84525f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0bafaf03e48245d5079469b9c6b4422c940985162863808c2f752564da0fccbe.jpg",
+   "bytes": 2759,
+   "sha256": "152e350f2f73a025ca7f93e1b98d96a64a8538994fcc0e2390c34a0b9b0a6c24"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0bf6707887fe40e831b4c61a170129cd00f134b97d827254698b50f92f329c3c.jpg",
+   "bytes": 1890,
+   "sha256": "fe44324b7889caf861e4480b30af4d063c159b6390beda52f208eb04faf845d8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0c1d1732470ac767bf8d092327b6fbb2effebc003ff500c36272ecbff50c6fbd.jpg",
+   "bytes": 126324,
+   "sha256": "9691d43a81591aecea13bebb853ec714d2047a540ad0644c67cf0a2b3c97beb6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0cfbd46364b8c3d6e5c74e65368496015adb52766a295ae4fe9747f323dfb156.jpg",
+   "bytes": 2563,
+   "sha256": "4dcaf1093e5ebeed43cc6dc51e8edd3974d9695d3b494a1b6af99f0011a0aef8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0cfcc726ccfe3faba7480e3718ba21edc7eec185f763de7c1e7b9654468dc4f9.jpg",
+   "bytes": 44424,
+   "sha256": "b2f442cb58a1bd083162e4661268b5fd628e13c0f6390967c1a65215bbd0dbea"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0d150f66d3c3640b3dc6a84dc25e9b80bd9ee84c32b2d03f985de3db53217230.jpg",
+   "bytes": 2227,
+   "sha256": "7a6d281d27add0d00be4888e98e4859ace92770750a18af5e1c14de91b431b17"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0deb2c6fe2a19f2564e54f591dba7749fc75aa6f52e7dea8a8f03ca9cc455a08.jpg",
+   "bytes": 13040,
+   "sha256": "b8a5ac3191b62b60b89f712e57e880ee9ba04062ac0ebdd5ae4ceaeaec7fddaf"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0ef3a5b9a3f2a53834a3cd433bab92f1ecd32445ace8df8c75ce4472e1d3164b.jpg",
+   "bytes": 21331,
+   "sha256": "f841febb976ad899e937209730b626d08a0c64b949adffcefbc87a817966bdb9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/0f5c433013ef5d1ccaf564f8269995d77bdefa0f2578bcbc8335e579dcf1513f.jpg",
+   "bytes": 2697,
+   "sha256": "8a626732c5988f3d8fcbf014811c6d60e2088a85ac3380d84c84600be81ea6b0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/115b9aac5c7e86eb654ed9041db7cd55f54ef767d208f9b02e8f79a14dbc7290.jpg",
+   "bytes": 7337,
+   "sha256": "9bae3f7a71ba0103307f4e4d532de30f4e9568fcec9aa85b2c948ef9c68dcd96"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/11f3fcaeda0dd25655bcc7b53e3e6b5afafd6ff82dfa22d392f19067aa776c4e.jpg",
+   "bytes": 2288,
+   "sha256": "d121e9a6c04c80f46da7cae4f3ed96e30f9a4ac320d430a4f3df98256e0807ab"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/120c2a896a6dd133c1309c4560363af9ee63f8e81094b45d028eaae38bd15de2.jpg",
+   "bytes": 107953,
+   "sha256": "fd55b40a5fd411c4b841f327be539367c6e08045afc9b27a7fae5b392d5bba20"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1287bb3a386049f03ab1f1149296c81cf257eca56b514d283fcd25811d43dddc.jpg",
+   "bytes": 126628,
+   "sha256": "563f3530a399f5770e4811e8255bf0c3770bffad240edb9f6326a074b89a151a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/12d4bbbff2201e5b54f80136f45c08d12d664893db1875190d35bebda0ecc54c.jpg",
+   "bytes": 76652,
+   "sha256": "d47bc0db3f4f2b02f42a67ce9af01965a54dde600425cb3303868ab841bec476"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/12f74f337009d7897105f032ab4961150d1f2087c9ab0d579bfef39d3ddb4a36.jpg",
+   "bytes": 26432,
+   "sha256": "46162714806b68158ed290d41cdfe83f98d0d3c4b13954f00bd3d0f4cd4b481d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/142d0a78e96abcb30fa1cb8ab641555dc25258268d3b90e81b80af53561b8e7f.jpg",
+   "bytes": 8425,
+   "sha256": "ec64152329c444410ab8cc66e6e4ce5aa636e00e3b31cdd5a4b89dff2f5a8684"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/14dbea4ee8834177b830239ebfe5054079a804223d307e31d6c673c90c13ac05.jpg",
+   "bytes": 44101,
+   "sha256": "2d77463605d55f8c292bfb905d1ef32ba567e2769e44eac94e6a71266839e19d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1557e5ba5151b9ea901fd474b2bbf1f3d237bc99933a63bc9c8b52f6c14086ad.jpg",
+   "bytes": 6108,
+   "sha256": "aacf22d66527b7117d15128e69c4a247a6d4824f63082c33687ccfb0d0c777bc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1582064950c291789288549c0cf57cf159568c65946b847624eabd1699fb6890.jpg",
+   "bytes": 1896,
+   "sha256": "c668730dd84b4ff0de410a6f32c2ef2e7c845e47e1f753ccc7d80af327cbb0de"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1719e7ef63dbdcfcfd3443da2b4d12ecd68435aa8aaf89a049bc8d200eac5595.jpg",
+   "bytes": 2704,
+   "sha256": "0125f33c4d22af3630637aa89ce4e3ddfb4bf2070dc8cc5bbc13b1da1aab55c2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/17c0876ca4c1e0af38b0d21e73f162ae672774f882ce678dc81d70bf2a0801a6.jpg",
+   "bytes": 13497,
+   "sha256": "db8a994c2f20b8514aa12eeaa4298bdde1fd02e80e87637826d982fc08b807f1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/18248ac5217a9d565ad2a34775d8b2f9ea5db6a54cbdc099de285fc448e59a99.jpg",
+   "bytes": 5682,
+   "sha256": "3f94ba61f19cef6ba350065a624def0b9ec232d1e20c0523439e5bb98dd445dc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/182d9a001c29e715456650951cba55b94df249605550032bbf7c713d0687b1e9.jpg",
+   "bytes": 8357,
+   "sha256": "41ac7f8bc2fe9122de35ab64da882932d341b1ec5773c5c1e557e1c83ed815c3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1855a9f9472c085af159a220896b22c9087150e32bd31c6d41ee032d953054ab.jpg",
+   "bytes": 72232,
+   "sha256": "04fa692f47efc60e6f2e8dbeea4a50e39c0b8845cf773f256f4853bcb3b8b45c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1890c732095a4cb08a32b5322801a4f10c2015370ec5838225df1f6b32f275ed.jpg",
+   "bytes": 1767,
+   "sha256": "3e1d9e70000ce18f4af9a9f6a076a949299a0011a65d164456286b04a6c26584"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/18cadbae3b7757acb9de874cdaeca82ec0a2cce3c143358e401ce014ed01b74a.jpg",
+   "bytes": 2373,
+   "sha256": "9d5a7188810aa54c1042c5830d0907b6cdcd7d88cac66dccb014840d03dd5bb9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/192345cfad182abd2f0f2a75c33c7c49b768d3901fd3af72bdd32df81fb8746c.jpg",
+   "bytes": 72339,
+   "sha256": "fd662a0644ca6ebe06815f14a9d8126408d2f398491ad93c3bd6b4ab545a2710"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/195d0fb53abf9c0fe4abd00fa48aec8cfdce7554c3b2971dd836a16eceb6f82d.jpg",
+   "bytes": 179549,
+   "sha256": "c51f4f90e0d47873ed508b228ccc849316bd5293c25785c30ab0afb7fcbf1004"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1a275928c94ccb295138250610eca5f308c9a80f78de33ee7525d5feaf402bdf.jpg",
+   "bytes": 45673,
+   "sha256": "107e6b7cfb23e264b0718dc08e17394bdaaa668b84d5fa0000b3c63d12222809"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1b481b324d15c207cadc66930acea12777fedffc483d7b9a4ffe8e91bf60e224.jpg",
+   "bytes": 5726,
+   "sha256": "1b555e60144b7670413a7f266806c9cad937c96bb8f277ea473d527413724b6f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1b57137f653ff3072836a9d52c717e3f4d2a91f2177eca2d2c0439709d041503.jpg",
+   "bytes": 71698,
+   "sha256": "46fd13b69411501ed48b497b9359ff2ca09a95154b1891ca6e2a194b652d5dda"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1b5f9bdaa83aef57299b8d834a77533c8494d1082dc1cd84d0f2e1d742b1e595.jpg",
+   "bytes": 2382,
+   "sha256": "661c1040b815d667d62d88d30054dd1b39d887cb4ee95ed6bcc5604721578adc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1c51a60e9803bbae7e0ab87151413c519574df3de6b91a09b9ac5aa132f93678.jpg",
+   "bytes": 88097,
+   "sha256": "9318bf99e5ff2b6c8f811bbcc4d2d90682662020d6de6c2302f47377e0856289"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1d15335b56b5634aff49daa73d0ba8c7281512df4c4c57d45ee970f6c420a8fc.jpg",
+   "bytes": 2983,
+   "sha256": "b15018698a4cd390c72f8d668c084323d137b18ab84b6ef4906c025f6d1f664b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1d35690ae8ab1775894fc9b54b7350eab396b45b3a2efaa6da44b909b5fd7261.jpg",
+   "bytes": 134883,
+   "sha256": "a229ece1775d54d22865beec71887915230ef50404ada8c335a81deabcf7dfae"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1d7742bf49916f26f24afbc9973a9b0d5c244f6ab3f6a51cd9abca403cb660b8.jpg",
+   "bytes": 85553,
+   "sha256": "0746d4caa4f8e278b451cfb16b39dd362e71fa8db54e364f766612a7019eb41c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1db346e6d135dda263ccb105daef8e0c1de575da4f1861a4b8883c0bcff27ce2.jpg",
+   "bytes": 95518,
+   "sha256": "9ab4eeaadbd4aba773c86438867e79195e6a3d8106a24c082dd10f9ae713a372"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1e38313f36ca82bf67a6ca63fb3ac11d5b22da6bb455753894a079588cf916a0.jpg",
+   "bytes": 2642,
+   "sha256": "9b73f63c69abc40d181cafa7d13ec07a90bf38006299c1d1c844336fb313254f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1f11cf169fc6de61d3c88e0a3212c40bf7d084d6d16ec785dd74264f86630615.jpg",
+   "bytes": 2244,
+   "sha256": "5e40a8506da2c658ab9ffced8351616702d90017c84a2777fd79a9649a9360b3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1f22fa18983964ee079f795196e3c0feeff43029e57296f778ea76b9d8217d30.jpg",
+   "bytes": 83987,
+   "sha256": "6ecaf84d38a947fdf050eb51b324e75b186234013b62a15e53eaf1987f70444b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1f6d2d29e7971c2d8bb8a8e1ae9d8305375253384a0612b1a30559611da01ba8.jpg",
+   "bytes": 33612,
+   "sha256": "e689eb3395fd0941598b67e04bf4bd490433ea347f8f1da28e91836f91651cd9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/1fdc379e62d910400056f47ed5e6822faa9c56b3e136bad7a4b979b472e4d2c9.jpg",
+   "bytes": 2753,
+   "sha256": "21ac1fc7025fcc54b86d41b3a92b63bb744931070f97c6e604c9edc43e6a08d1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2003748046145d14f4e20a61a223c35209937312e95c12c4630a044c13524ccd.jpg",
+   "bytes": 82205,
+   "sha256": "d9361060b502a38e997a6a8e6441b1b78f40c0fcd97ec20d2edc899bead751ff"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/20927cca50f5f87784747c944e73efaf254d2833a796b2f5c80d767a0c176033.jpg",
+   "bytes": 41983,
+   "sha256": "517c06038ecef8d1df68ee29ff155ebc6e2ab3091a4cdf65cb1861867e7a087a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/20f78070de62f7a2b045552cf160d46d7bae1b1a1309190781cb613127596257.jpg",
+   "bytes": 116671,
+   "sha256": "234306140fd2cf4fb26302cdcdbd131410b7a7f9f331d2ad3d30404ed3749e02"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/20fc37e48f5f94139ef91ae26f008e06d10ff6912fe82e49716f4bd9542b827e.jpg",
+   "bytes": 4391,
+   "sha256": "75ccd614386d8ccbba56075a2d465e198d97345ca64c6be562a3bf7d80e66660"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/213e3bf83744a6f791bb346f46739974d8a5d065fe5ef7560c596b7d96df3500.jpg",
+   "bytes": 2517,
+   "sha256": "d0a5fa3f17baf56e36fbe0a8a038c7347b4f40c2a859059eac351b7a2e606efe"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/21787fe425c424ccac1d7599ccb7b01717e747afcc4bcafd4f2421f1c1c53f0e.jpg",
+   "bytes": 6526,
+   "sha256": "ece05f91d9d1a918bc9c343f50ebd89405965cc969cfce96348936a2c621e38d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/21c775b1dacd8d6bcdd23362c8b199bd8c480cb8b16dc9b5c601b16a2d077f78.jpg",
+   "bytes": 2594,
+   "sha256": "79c5da39fd566b5182979e05b564ccb52cbc211f1c2e0d92646a7c33af97b023"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/223bc6f53f9cda7fcaaa8517357e8efb81c2719529508fea985acffcffa645ce.jpg",
+   "bytes": 3035,
+   "sha256": "e3e99bb114d435782aabce9353f83b3e711697e77e891cc3537c29f262b66b1f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2264cc80771a651172f720cfe587e1f4ded68c5a0171b3d00c2477f9d7c98594.jpg",
+   "bytes": 2078,
+   "sha256": "0a725eba6eb7f7259a2ad7f68203097e69b96629decc07a5886d198d67677689"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/25672f83f75a00eada090ff24155f8003e5b094177e583d467a0af18f82be22a.jpg",
+   "bytes": 117134,
+   "sha256": "b50a8f4ff4fc1ab0548fd3cb2c5426af6885a203c21a18c34a83214ff3f16136"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/258565d4a1860c0268ba906a799a13292a7a5bfeed9a24fc27cb818b0ed090ce.jpg",
+   "bytes": 1954,
+   "sha256": "8b8a29dd6746f6ee76f5bcd7deccd122b4c55008a60d3c2a44f15eee4d877464"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/25dd62c505514b074d0dca2eff8b4b17ba20d4134dfb2e48176aed29e36ecdd0.jpg",
+   "bytes": 2448,
+   "sha256": "88e54bf7ef8b403d3ea0c8c17aa10e313bd52234199b0a58332847732ec9feb9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/26352040e42ef002b924bd9a063dcfb8f717c84319708e6cc0cfeb7380b08fe6.jpg",
+   "bytes": 5880,
+   "sha256": "6bc2ef7254140c03ee131d428b0cb06b7a8a24e59d7b57af17e7a4fed17e3bb1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2717f014fadbdd7428fa404b11f4db30ba21726a4a97dbcc694d8f8e1b463ba9.jpg",
+   "bytes": 2909,
+   "sha256": "4605b86c0717cdd902e0c59c687b4e4d23dd4ea7ade6b6ea8572246804ab0279"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/277b5801faaa24707ae8690b6b7cea01b6fe18c73404cfb96bf07b0023157997.jpg",
+   "bytes": 99290,
+   "sha256": "d03bfe9bb9a1cac2ae12d6c50fdd6026c1eaee5f4ceb249f51797b5bd6d013cc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2789e3481c1b7b4631791ce0f21120560e16c38edff4b90652e233d69c021e4d.jpg",
+   "bytes": 2351,
+   "sha256": "4265cbb0813de805b244baff81877ef018046aa285506e849785b54c11c1a3a1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/281eec624a835f0ce57f505f80550802b8f53d2a4c57cd7cc9d9cd8a1bddcf8c.jpg",
+   "bytes": 2679,
+   "sha256": "1a205c679f5e4d84b3698f7e676bdb03db350f0ae6cfc9a5f04100cec619ed6b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/285f30cbda6e9b3e41e1114d31a38bff6f248468e36fac23702c94273b354ebe.jpg",
+   "bytes": 12650,
+   "sha256": "b319fe806c5be7b494b04276c079c7341854c90b6d355162b4bff8380ad4ca8c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/28c0ab8e7b090bc7dc6a6ea0f83aa0e4efab508e5f1630bd22c24947a09bccd4.jpg",
+   "bytes": 2257,
+   "sha256": "0b01f9a000f7eb9ae66919eae7d7a18cab8374da9920330838f195db4ea8c430"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/292cf39776a426ed6a7c8f66bae93d5d2157fd8eb906b28e9b7aa2f393f143d5.jpg",
+   "bytes": 102558,
+   "sha256": "0188ede9820e42d68f44fe361cc92a63a1bf035dd8a68689855dc0a75d911213"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/29822f2543317c8f3354e2cfc639dc3289c5ef11fae5f8abf78e6b35455fc1e6.jpg",
+   "bytes": 21854,
+   "sha256": "ed726b0f2e4935da12ec8b6912ba7bc3691256346328d9aa3f6304da1446ae44"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2b667ca807a501329674ac448fb576aadb2efbf0f01dbeac6fc994a193f687d2.jpg",
+   "bytes": 4986,
+   "sha256": "67fc777f9a8677fc1d54818cca8a862f0d46d66e5a769c7904348a9050a53864"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2bb2640be105ddd873a4f65ed76710e7f552af4646b58819add3350159db940d.jpg",
+   "bytes": 2403,
+   "sha256": "4f0f9c0f8c5cfee97b47e88f54ab49fc7580f8252209c7d3d0f179ad2b9f37c1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2bf22ffa7540de3ab8330dc99d63fc7270668478dfd3aadb093df95fbdefaef8.jpg",
+   "bytes": 20879,
+   "sha256": "7ba1b5ad52ef37051ded2d3cd6930889ff2ad3aa0baac200c1c64d0602925d3a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2c09cdbbcb8d2ec07047e047f34a5bb5dddcf7b5b89201efedcf0de97363f5b0.jpg",
+   "bytes": 3175,
+   "sha256": "2521eb34a788aa65a3291a3d02955a29bd6a98d47790b0527cd912d4725db3e3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2c0a0cb893777c8f553365c2854d8a773d99bfab75423a07d0c4ecea50af6ca1.jpg",
+   "bytes": 25322,
+   "sha256": "757cba9ecf93a2c25c09664657ffafacf10ef6c1a5a4cbe824d98e3ea7527074"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2c1f39880b02920ebc5a7c1beaf81ab55986fc6dcb51dde3b499690962f91639.jpg",
+   "bytes": 22807,
+   "sha256": "d45e1fe73f6bd91bff534a2ec4f2097f83e93d1156896913c6bd55b4522aad49"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2d8830d3df7ae3edc7525517d7ccaaba429d9336b0f0be43b3943fdd876d47ae.jpg",
+   "bytes": 67680,
+   "sha256": "2b73dd156e7e6aa85953422c4915b1bae7a714da59e2e217feb122520371e22f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2e22948bc6a918489038d9b8017f1cbc68c0fc8603816e2df89a58e0a0926024.jpg",
+   "bytes": 159477,
+   "sha256": "43143b9713e9bc5c5888b377b889fdab169756d48cfa60bd3de671e1c08d29db"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2ee915f1ce5907f2c85218f295371e7542801b9245e4c9bf1df7dcd906ace7f7.jpg",
+   "bytes": 2525,
+   "sha256": "fd374f200866b94067b12adf5eef0e1ae3f8990bb51a97562dd15cbc017b67f7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2efce012ff2c9b7a89e98745ca13b1c14ff5afd63d37f3f9d4e4f256eff2d52f.jpg",
+   "bytes": 5431,
+   "sha256": "044be0daff9d43326d9ef002e2b87d21126de45ac3e3e11108ff0f6cabbb216e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2f5ae523dea6aed12809f094e0f86cbc10552359b8a0d32066d3e3920aaed084.jpg",
+   "bytes": 22024,
+   "sha256": "fcb6a664b70790b596abd40a20ce15c13b5c8612f7b33680ba8d157592280497"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/2f6d3d13dbf077df6d6d676d7776c0b4ec3d7f5ff9e2270adb304d9c82cb9bd4.jpg",
+   "bytes": 20272,
+   "sha256": "5d9a6f28cbe2514628cc7b5bc430474fb5573e8cbe98d565e9f2e831c7e0efa7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/300e75d37ad512b922b31b293d551aab21b8481d4cf385265f1880b9c82e9b37.jpg",
+   "bytes": 26604,
+   "sha256": "e3fd52e73c972577ce81c9bf45f29910f3d178cbc6e3ba05f2b5ab99847d430a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/30646c867d15e18e5d64e113db13f53d700b0aacd558648172bee3d84380a44c.jpg",
+   "bytes": 2390,
+   "sha256": "61233752ccbf0758b138d4666ff2c2a0be0f3258920cd5aa2c48277dd1afea10"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3109c97f15bc563fff48dca78193c69d33dac9501a0d764452a8a6170734efe2.jpg",
+   "bytes": 91581,
+   "sha256": "898da43289024f6bb483095b144f73f7c08d3fd84c4293a1a9eae11fd45eb227"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/314c2e4d1c162186214d74c61c489984f2a4619abf662eb78b93627522774f4f.jpg",
+   "bytes": 2548,
+   "sha256": "f5f7099fd27b792ffb4957d43a4e23baeedd6597ad41bf4999b2b82fff218ee7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3188344787d812335e6d3b0e073ab1d128ad2c18610c04e1286102248d5c1c47.jpg",
+   "bytes": 7172,
+   "sha256": "759fa1a577b3e981a64ff8dd44f02b754f3f26ff4d50b2da9352e198a366f921"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/319a0192e8ad47142e4970b63f56dd86c2f22eb59200232800880ed32f1b7b1c.jpg",
+   "bytes": 3263,
+   "sha256": "8bf84d32e4c27c4e8d02dec8bfd565ff88eb687480a8a072357cdb4e63a92487"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/31e41a6ddeef15cb447623dc23354564d29370cfdc5f9e4496dfbe0bed1e7060.jpg",
+   "bytes": 3487,
+   "sha256": "fce8ca17641c704644f546a685fc203c91f6bc205161c8aa8744ecff6c166ccd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/31eec9fb6f4ddb098880f200b66da41806c0ed2e3d8213aa28672b565901e7f2.jpg",
+   "bytes": 23685,
+   "sha256": "513612bb02546b96289582971a3f57b4f82a0ac99cbb4a8c4f95706f30310867"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/32ea31bad4e5f35816eeeecfdf82a3940968371b2bf8739c766dcfca8321f395.jpg",
+   "bytes": 7482,
+   "sha256": "19baa9a8171fb18adf1ffa70e1f71ce308b02b897ff6ba5c2bb7cb42499dffea"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/33359aecc68a707d8f890966ab270fee572f8093c23928f6dfe3fc5825100000.jpg",
+   "bytes": 6139,
+   "sha256": "c675090b87a0b44ac825254cad91cf5df5c3b26359a361471ee7c2211309c51e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3337c22ba05067e45b5e0f387fb5785c5cca9f5a42b3fd5c5895bddaab6f07ba.jpg",
+   "bytes": 3054,
+   "sha256": "e0345bdb0d354878d9ced62aeea78c0f4664e5548ca7d14015011ee13e16a1fe"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/340d8caf8445f3a0de8a10b582e8657088c421799853376c6c529e42c278c4b2.jpg",
+   "bytes": 106882,
+   "sha256": "b487cef7679009693183406f0e90ad07057aada33a74d141f77c497b7fc17bb9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/347b36af04dd2362d02536c2ce990cf53c1f05b24002e1f76ef8fb9b27dfedfb.jpg",
+   "bytes": 54792,
+   "sha256": "b74e9adcb09eca00a41eb7f9ba86ccabca460a18929155fbe36c782247ad7ab2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/34d709651e57109c7d0be5388cb0dcd85016b48756d0a08d6c02c2a53d9fc7b6.jpg",
+   "bytes": 88483,
+   "sha256": "b15465bf4072456950f852abfef2466e7bffbb58fe9454b36f37b4fcdd1b1bf6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/359e84f317cb66d5c72fe2ae7d8f6762a7964cca573ed83ee39699248ce680ce.jpg",
+   "bytes": 38437,
+   "sha256": "a020de14de4df026cef6166898b9da5d425f0f74dca7043bc7b95e57e896105b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/36a05499fa5e0139423e2417cd8844a95da9be5f9926320226328f6e7c49a9be.jpg",
+   "bytes": 2296,
+   "sha256": "c0eb8449079642ec0db318cf212acbae1fb8457947899617c5bf994c43587979"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/37ceed9f37b2f13ec1d37db08eeda1940507454cb4bda7edcb006df427114283.jpg",
+   "bytes": 39703,
+   "sha256": "f7dff72ee75b51acbaacca50885ee942483f03d82b2ae7e87c408944d7c9ca2e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/37e2ebd29cc257b7a42dc2a95ee765027995a37ac7c4f12a3cdd237bb0dfc3b0.jpg",
+   "bytes": 121168,
+   "sha256": "98d82b91fa328448d381a5048566cfb22e3600ba63ee2a3b7e67f974ca10b20a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/38e74864774f7931f624eb01653f74c8a7436f50ae7a2d404072a371ba372edd.jpg",
+   "bytes": 88224,
+   "sha256": "df3232f4490b37951dccce9a73f80e887756cc58975273e7e8ede4966f902d6a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/38feacbefbd2b8a090801ef6c5ad93d86932f65ed69ce281b0fb8eb2942d5c23.jpg",
+   "bytes": 105608,
+   "sha256": "267402fe194440a7997b8daa822f3657657b016b2b616321f2968d2994a26b8b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3925d2b7f45599ba94699817b6c24a654f4bd218d1a2cce84401b35ddeb97ab5.jpg",
+   "bytes": 2426,
+   "sha256": "c8113d87c21fe9dc617b11b3afe44136c904e912f8b485d3df9d0e90668b9e3c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/392a9114c10ca51c6c78082fe3aeb123ffecf89839272fc8f1fe88b02d40623a.jpg",
+   "bytes": 39189,
+   "sha256": "ff64b747bb231154f55c650013c8decfe1579da92a456e692bd21eb7f58b7dd6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/395a8cb6c27be5b18e4da3f98c1041408f54d4d489e110ce165665633db8fd80.jpg",
+   "bytes": 2007,
+   "sha256": "b44a95e8a0f8a4fd134912754ca0d0c74f667c6161a40f66aa419df6888ce65c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/39f4035ba210e21bac7beca2106657dc90a1780c7bd7cf84f356b32b2e1eec43.jpg",
+   "bytes": 1943,
+   "sha256": "97eba726311b6ac70faca4f6792abdfb78216a121203a099253a85087294b53f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3a66fc08fb7587ae3bacaafe570ecebf2ca291d0bdb44873a9fb3c577003ab60.jpg",
+   "bytes": 41673,
+   "sha256": "4d118e52f317b62052b2fa90767b81fda9e2b2f9e474fbe0e2a43454f858fe30"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3ad270bb33e21cc847be89c618b9f0aa6b6465978c3be130103aa8e1685a3b16.jpg",
+   "bytes": 44355,
+   "sha256": "f442859f46d6aa80101a04e3d186aa3a155c09a1585f0e2bbc844e29b83cc972"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3bbd2c56fcf3a5caecf0e3fd045f0f3f2cdc998b7dbec5a732d59c2702da39bc.jpg",
+   "bytes": 5098,
+   "sha256": "78779ddc1cec382addc5c4f47775c730c4fe35727ade9614588e6d0657318e01"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3bc8c35c23ed074b572fa569736093c70d025b322d231f0de41d9031fe18a175.jpg",
+   "bytes": 3598,
+   "sha256": "f98b19800b877a754109cffa7d666c9cdaa928870b64b1987066048e3eafe5ab"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3c0f30959d8e9d33c39542a604aac5d354238590ad9b3306440d76cdb2325b28.jpg",
+   "bytes": 69512,
+   "sha256": "7b5fe7ac958cf2fe43ea45e0393de9ff495b70788e8534ad8afb8f49909568bd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3c1d0263a233f1f86bf5baca5da981f07cd6fda9a25820b12935660724617563.jpg",
+   "bytes": 34945,
+   "sha256": "6bb9e5015ced170798b66d4671c7936dd5e730a072125c7b67ff122b1f91e0a9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3c2a9a7f4420b33e12213eab0c1ea8f03084aa45b0229780f418b93a603549f2.jpg",
+   "bytes": 78143,
+   "sha256": "7070a2b1e5b3449f19d032aea756bbb7e9efcb26d373ebb6349e42910df9964c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3d0d00af2e94471981e5c6c4339c654ad16cad186b0be25be40c5230b79ae292.jpg",
+   "bytes": 2530,
+   "sha256": "70db69dc9accc12dd0abe917d3eba2aa2e7dc59adc2c2f022f736ce2ea33f6df"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3d772e96f6a69023a5825fb467e37a30d14d099fe9067f6eece74e2f793744b2.jpg",
+   "bytes": 2406,
+   "sha256": "c1a8d201a3829b7d01f88a143e6c6a55dfd52834db1120c3cfc2f72a057043fa"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3e61521ef891bf76aa54073fc5aa94f616d5e90847352fea2c15d4dab35f19c4.jpg",
+   "bytes": 66609,
+   "sha256": "bcffdaaa0fad0ef411400d2a95e030fa437a8ceca78624a7e18733a2a0d9c367"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/3fb550f12fe7793dc6afd0f92c9fd488fd972ee927415c06b94ceba87d810062.jpg",
+   "bytes": 2284,
+   "sha256": "c5b00bc6b22db867bfecbab1d4e4f88f40436c7a379d0a954d19dd107d5d5755"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/404cfe487fa68ff1314851a720d9fa4eec9d0a5b9ff585b41e7f99a7cb4eac2c.jpg",
+   "bytes": 6038,
+   "sha256": "f53f38670b703f0758c004dbe4cd4e226d76dd48eef3d99de3d726f2e8c7e80f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/40d627d1cc7c6a6ddb2bf7599ef137d2a62dc0b2699a69877bdb9089ef955f08.jpg",
+   "bytes": 97677,
+   "sha256": "1ccaccffc77546b9871b04df16303ed63716b9de5789011e06f9b887bc730dbb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/418894947e401a11f86d177f264145f56a96c5e3d45873313431faddf1f67232.jpg",
+   "bytes": 65815,
+   "sha256": "df32d26193ce28c63d38067deb349f329795872c73a0d13d81828394bb4da317"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/41a2354126f12e40bb2a235c8eb1dbfe32760a6e7bcb1cc9c953c898711eaad6.jpg",
+   "bytes": 186616,
+   "sha256": "704c82661e8440a2dff782672e8688173308ce8db89eac33682b723b423104a0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/41a43862091567b9d2e575f8a2201bbb69e36678e6137d6b3df25231de0449b7.jpg",
+   "bytes": 60880,
+   "sha256": "641a8a2fc563f6b421716a0d2443ad6e3899489a2a32cc6da2d2a35ee7e9365f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/425777cf0cac6ad6f83d69b0f77f6448e3af8b636a36242040ae9f87155ab8b2.jpg",
+   "bytes": 2747,
+   "sha256": "9ed5fd009a85984c14925fde584c35634a472508a780939ebf0aeaa2688258fc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/42962c6152c0b8f6a2494f3daffde35bba246d0a0072e37187c7917d1390ecf1.jpg",
+   "bytes": 24099,
+   "sha256": "cb4734a722809f31f1f327654c33d590807121527142d442cf799b7d74113a15"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/42beb2ba30b9db91bbab0153473433fb37ef70aaa136aa3e5102a0c30ebd571e.jpg",
+   "bytes": 32664,
+   "sha256": "f5e4d1976d78a3dac569ffeb82be9e2bff55e43f6369faff9f33c588ae17945a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/441174f6543a310f630390939320131f8a3dd307e9b1637e81de214c401db171.jpg",
+   "bytes": 47801,
+   "sha256": "3677d4b0ef9abfa937f429c9e0a7b5a1e244b6bf5cbe3c44e3172a04a3b052a1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/452d204f7880ef306f7bb88058411bb55779e3860c2d73831c50f0defb45bd6a.jpg",
+   "bytes": 21203,
+   "sha256": "a4b861301d79ddf09c312aa5abf384a38bdb3227ee1e4ec5553f9fc930ea3e85"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/45688fedcef8d1302606df280d8e54da4effd91a4f617957181b3f4a2dd16199.jpg",
+   "bytes": 2512,
+   "sha256": "0bce083ce716927ee8cd749a1fcb08c0793e3091d91e932daa585667abfd2558"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/45973aa7052e552d7a0bf39c6f16f405088e2bfb02c5ed20e5974abf0656eaa1.jpg",
+   "bytes": 22431,
+   "sha256": "c1001f7cc479ed2257eba10359912b9148bdf0faa8c276470067bc8a8166f4e8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/45cc14a2841d5b27ce1a5e4cdd838d29fd82185660a2611c4c160fd0bfe473b1.jpg",
+   "bytes": 2613,
+   "sha256": "397b4c003fa27540e1a75515389561a60c0b5fc64abf299945a534e285121015"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/46cf12d48e80f46462ad6e427a00924070f98b8d9c43ecd1e63839cee23178b0.jpg",
+   "bytes": 42355,
+   "sha256": "d49e174a05db20cc00f5230104249c900a07685074b8d77bf5e74c6831094596"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/46d167b5c2f910523f12a0aed8463fd423494ff34ff426efc77c3b1a013a9a6d.jpg",
+   "bytes": 49925,
+   "sha256": "45cd38e358d206c352200d58baec845576cd3fe7e205874958be6d7450e5d1cc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/48b7999bbba00a0e81512cc36c152de59e8625ea35378ff919f4180db78f1742.jpg",
+   "bytes": 63466,
+   "sha256": "0439677bb08e213b34ebd4c0177159a029847b30c7f536b8441e2e512666fafc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/492c4b9f689572b4c95d919de3395a4d1796a6396366336bafea4487e76a19f7.jpg",
+   "bytes": 5359,
+   "sha256": "3d07243cf033ca642e799cfd4802bcf9c8fc96a918f2e11bbc842b079f9ec210"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4a126d04695fb9387797bfabed333665845d2c78b076b01c500716977d0c265e.jpg",
+   "bytes": 69519,
+   "sha256": "86238aa199e4b3dfc2dc708c2570e5fdfa52bbc8a0482d5c1c3b4e14ef1934af"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4a711ecf051f6316d5c45c9e029152ae2d5cc742ebb5aed62f3220900504e9ac.jpg",
+   "bytes": 42545,
+   "sha256": "a1790e2220611bb1bf12c7b2b41526df63d61df105d169e353fe262686f87cd2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4a7cca0e9c8f96970f15cc8d07fb032e400ca5736bed25cc16c3b29b82f5f407.jpg",
+   "bytes": 5357,
+   "sha256": "5964ab1e916052128db9e6b1bd43b7e4f5bdb402d7797e15c541a37eb9ea0ef5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4b0aac001d2aae44f38947fea9a168f76e9c130901a0016a239e08b2e9354bf6.jpg",
+   "bytes": 2184,
+   "sha256": "17e71328e4efe6ff6b68d167637459f3a4292c6fdf449d3330a460a181461550"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4b8e06131ccd8adab7e44386ea2b6a85c257aa33aa0d66a9fa6c27206c58881d.jpg",
+   "bytes": 2572,
+   "sha256": "c6a511183203c3ca83b107a148cbd233e054b81b3ddfb948b43bea4ffee9cb02"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4c188a810e992429b16ad61884f97b6ebe31efe7e97b8eeb32e7690942b2570a.jpg",
+   "bytes": 6928,
+   "sha256": "e91e2beb751429f97fae9b67fccceb1f03116bf82bf8d0026110263d77f8d753"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4c4812a1a7734a76c8d9c08ef68b653d34fb019e08898d0381fe0293282c21d8.jpg",
+   "bytes": 2375,
+   "sha256": "d01cd934e62b83b09e4be4fc61309e2389e756b416a4c8a7d774296de1e61e7a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4cc9d9526be271714dfaa397df9d8adcd7f3bda97d8f2d4bb8af7689331fbcfd.jpg",
+   "bytes": 53151,
+   "sha256": "ada7a449521986115bec91685a0b5e95a0e3fccfde60a778b90bb3095e446570"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4ddcb01f520ba6c608b2dc69e9159a7fa9b8a448a73ca940a03b7d63641f99c1.jpg",
+   "bytes": 3205,
+   "sha256": "d2468a2e336f870518af7d42084e7a9a7c5e60bcf0524dab3468351be1c6bfa3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4f8cc58cc40bdf42a80984e5d2c434ae091b4eab475128ce962228838f130e4b.jpg",
+   "bytes": 1978,
+   "sha256": "b86c66c8504438646bac85538cfe1fdfcf1d5aa3bf61da1de594aa0292056041"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/4fdbcc574b39060623481ea7acf0fa64c36fcc3ba3ebe0cfaba490a6b2457561.jpg",
+   "bytes": 68056,
+   "sha256": "50d40a902bd3e47650f6fee4df1426d0d0bcd35d5a977e589ff28cbc80ca0e68"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/50ae733e6e37aa9dedb977703b65ae597bba06bb294a22ab721b63a5ca6533e0.jpg",
+   "bytes": 2931,
+   "sha256": "0b67304e0e8fed1c0c8bd66346c6c6c3244f2b757427c39d9de36440056d07e6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/50b1ab8a65a6a20c5afcb3439a6f5f185abee5208d9ff1148e4cc76fb76dab93.jpg",
+   "bytes": 27480,
+   "sha256": "512d6de95dd9036f65f6dfa2cfcd148877fbee87c14c2487c9c2fb6d825b6628"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/50b8b196539b22e8ad91267ec9bf56cef8f730e7d6fbe7694da44623633f7287.jpg",
+   "bytes": 97548,
+   "sha256": "0601e3971f92ff7637450b5b5310f29b6ddaea3b52d8c1aec8362f8ac9bf2cdd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/51386e0c9e0492b3151a9b625b91e1d2600033f0f45602a75e9502c33293b4a7.jpg",
+   "bytes": 5593,
+   "sha256": "23a4865b3599eefc481415d1e6b46909c765fcd3ca9b2947f10757be069e2839"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/514446a8982a05878f5a5f8d8856c7e42ae3ff0f0aaf268ca5dab6eba5a5b1ed.jpg",
+   "bytes": 33301,
+   "sha256": "6b3265dd083d40e21ee6cda3bb5ec06ab969b11372be21cc8bb2693681c354bd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/515e4639a1c4eebbb21b032c0aea28bb44099b0ded32f6062693760837a10a92.jpg",
+   "bytes": 26950,
+   "sha256": "3453926b46f6c721df14b5d35827c6307f7ed4e1073b974d2d164ce0276048e6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5429fca0ea66a3c5d22c3f83272f6e7153a0947a69fb1d8aa6704396181b3c23.jpg",
+   "bytes": 60329,
+   "sha256": "052815ee9eb5c5e5df523126a6d97811dcfa3f7b867edd84e24800f5ddd2c934"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/54363e725f672edfe80185dd3f01e3b33f56c5d0a423332e1ac5c1a7122b7ba2.jpg",
+   "bytes": 9417,
+   "sha256": "3eca919143ad04ca113697be063518d06b4c8e880d00ef32c2f8f617f3c45c9d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/544cc7a653cf0ab4e9b8c71950c96925beb7b70acfe46bd65903eec70ae5025d.jpg",
+   "bytes": 3446,
+   "sha256": "8f4ba9f13a7d6368768a43d9fd2fb6ba1b7a58afce6d62562bc8868587562b44"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5501a55e30a485a6db98169a8de265f26ad86b611925fbc5f3943d87a6dd121e.jpg",
+   "bytes": 2037,
+   "sha256": "c945893d0d6a02f97bcc7310fb4fa27a7fa2b78ff40894efc5a0e28178c334c7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/558da8900c0299d6b48dbcdf3482b9c3d062edc0a80568f49090996e8170a91d.jpg",
+   "bytes": 7588,
+   "sha256": "5cf94a1399eb311f3450eed2db0a3e58662e1c741e3aad50ce749a39abd35a1c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/559c43db886d441806f564de9039be49d0bc98437970b070190ada98a243f4a1.jpg",
+   "bytes": 2377,
+   "sha256": "d0a6b484b15e50919147bd8d2ad2e1d83424f04d5cbd2c4cba95a28c3d942b47"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/57244cdc468433f1cfce271c259510583b2feb2d2f069c7e3a84d7629e21090f.jpg",
+   "bytes": 1872,
+   "sha256": "6d13bc08ae201240bcfff1fa474e6be1b82d54e92bac7d2f196879048a99a0f3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/585a6830e2e9144366093437c8be8bfe5bf58c8e4d477bec9deb5aea8e923b31.jpg",
+   "bytes": 2470,
+   "sha256": "2b0b3ed8e14eec891c147a4f79d55b971d1f1779a457b3f88c388858db62f7a7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/589302d5cc0b6f7ff34930b2dc374302c8104bc3c1acc3fc08d50c83ce9411bb.jpg",
+   "bytes": 38605,
+   "sha256": "2b233a52fbfa066ff1668f59630898a8547f09e9c0dd80f82cb23ee18d1b13bb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/58d6a8b3f2e6f11579c9c96bdf5085e022c61733adb7dff389c1900e418b82b6.jpg",
+   "bytes": 1552,
+   "sha256": "93ac93c383ac4e869515e9d401d14693227cdc0d9b47346015d0df14e118574d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/58d790130c3aff1ff6effb0ff4160b316f13361bc4885d7e07dccd0448475d4c.jpg",
+   "bytes": 2507,
+   "sha256": "54e63ddf1011dac206da925b399e056985f5a3ded643caf6e1acf3ddfa7d550d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/58dec294ca1e7669ef9411539e50741e653f26323cb3764784855eec87ba8241.jpg",
+   "bytes": 1741,
+   "sha256": "0d20924846a40d722c0ebc9117d53ef6926b7a75748ffd101545489e89045010"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/59c7c0627b904b9a212718690f37a6316750b0f65f4008b232d84ae76e33c656.jpg",
+   "bytes": 2614,
+   "sha256": "a49b994a937e9a608082b6ff5c5eacb966df80263281bb2e267df2799cb5bc8f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5a0630b8db98b73707035670ce7b53137b9644f6253004686cc4f5329cae4f78.jpg",
+   "bytes": 45916,
+   "sha256": "5f4181c6172f1640051be798a6bfca9ff5b311bb01c8b98db6880d2d12dd1014"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5c1b46d75d5a3742f4052aff6296a3037aa58203171b83901357ba79c2dbff78.jpg",
+   "bytes": 3099,
+   "sha256": "5cccdb40f03c406ec677eaab61ee1a1491dbacb6024b6a5ef52f74dd88f327cf"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5c321d85d6471cb093dee31c81058bf86502b1e05711bd1ba03a7cd8c6e3f118.jpg",
+   "bytes": 2559,
+   "sha256": "aff7a4c1d056dd2584063600323f3b2ae70584ee00443d2d703cd0a1a4c0c2d9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5c3bd7bfd1afb64ca8e76bc7d01c8f74202b649556a3242e81566b273997a868.jpg",
+   "bytes": 2249,
+   "sha256": "a56ebafeb05fc92934e16c936481fbd528b88238cc584aba14963c6b5df831db"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5ea482ab70d6d960e35ffba5fa14dfe47c824deb73d5a9c11e6193f449f357d1.jpg",
+   "bytes": 17417,
+   "sha256": "1e239b68809bda9701cff48107c0f0cf313f028fd94443d56d9c622432dab715"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5ee9065aba2a4854e91f50cf08e7e130ecc74a4ec235dfa05441a7cfd8b227db.jpg",
+   "bytes": 24562,
+   "sha256": "b982564809783bed95e314a4a4d7434f03b29b6123f5d92f1c58b5b741e6e0bb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5f45bb8da80ab509955efa7130cc084f0a8b9d332e1ef40ff3fcb9370c12a5f3.jpg",
+   "bytes": 72340,
+   "sha256": "58225aaddfd3693f654ea751d11bc1a729d8c5ae5a633900b4ba07a8bf727790"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5f7230bd8509c06eae169c55c5aa2bf5371f459afeaddbbfb2e7c866aa9210b4.jpg",
+   "bytes": 98029,
+   "sha256": "3362a7dbfd851c8b6ad480a10c44e9a415743389798ffcc59d01e6135a9bff27"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/5fcdc4ac59570d49c30b27873a30567dc23fcb6ec3cb3ccbb400aa6299d34fec.jpg",
+   "bytes": 68019,
+   "sha256": "6ff66620f8ab954e2b159b3bfa929f245eb43663d8bb89db8613dbf9a7bb8ea5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/60511caa43d430724c80b7eec0dff93646104c6add31de62fcfd3faf6ad3ab25.jpg",
+   "bytes": 64271,
+   "sha256": "1c8975854f6d479a29b98a0849835d729e4ac871703c554b7a1c8fa211f4444e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/607807eb230548980f42a43b24d6c7dbc5c8cc5d60bfc574b859fd55cbc50afa.jpg",
+   "bytes": 1907,
+   "sha256": "e4de4fff037f43442d1164953118fe70bb2afc35b1b2d08db4b331ca3aa9a8a5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/60c1542f1c76967a9c44b3ad76f905983bbb74b667323ee5a15b7112fef38eca.jpg",
+   "bytes": 6289,
+   "sha256": "964dfdabcb8593a4334c9247e9b2df9517f7ef693284db72595c94a341ecd19b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/60e517b7b898760bfedbca33267ee19cda72ee72bb31aab39d4222a0f18ec74a.jpg",
+   "bytes": 2612,
+   "sha256": "0f11e52aa7ca204c4a1cdda6fcdf910abbe336b81bf40fcf0c51c27c1d140a01"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/617ffdbb4db33fad2b1695da2ad2188d6e8d5eefab8db2c6f93e4296e1afb7f2.jpg",
+   "bytes": 101528,
+   "sha256": "919c8d15e9594f2d97e7d41a536ee5a055beba26e01a48741ab17150a4e50436"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/622aa763b5d0d291894745b72faafb81d3b4b0b263bb87ad23fd2609c3ba5558.jpg",
+   "bytes": 96753,
+   "sha256": "3feaa48412e053a3dfcf5fb9a820f79043ec4ad12bcbf69e1aa2dec439ba1d9e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/62741de19e21ec548ce3056de26c9a43eef46ef703ac82f303d6c25895a68935.jpg",
+   "bytes": 23844,
+   "sha256": "e91fdd4b297b1a89e095a7490bd9af852cc520d0241689b23598cd0157223b52"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/638dc39acb46803581a8fa515724666b961f3bb7ea24dc4e65b5cd6188b6e991.jpg",
+   "bytes": 30073,
+   "sha256": "441f70ba88ab20fea7cfc32040ca5393fd0806cae63c49a986f8d413b788ac8f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/63c2cd749fecb58d8e3d991c199e75b78700ff1fa45a6665f9544ee3419d9f19.jpg",
+   "bytes": 45375,
+   "sha256": "767a66b75b045d28dea0e9c7d8f9b942cad3ca3ab6165f11d426e35f9bc723c6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/63f7a7c3b4b84253c06155b992f2ec097990db793ed4c9d778d69b7135ead9b2.jpg",
+   "bytes": 33301,
+   "sha256": "ebf2b80fa6900187d93c2b62c90ae04f4ac8b8076df807e64c0470f75e020e49"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/646cb552838ab09467bf8a01f02ed1b89ea91785f9d1604fcac7c920cb6d467f.jpg",
+   "bytes": 27415,
+   "sha256": "cec1aace5c62fc1d65431749f7b75a0ccdf2251386d69a7599e79b925f19f9f0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/647e51efc71af4f743de1d33099fd823a7b9c8f8c387b9bd3de7b1afa729fd56.jpg",
+   "bytes": 127710,
+   "sha256": "1442f8eb4dcc9ffa63ac17fd199d148d9c6c583a032091a1f98f95578bc9f2a9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/64b740755f2f3f4b04bbf74fd22089ca2165e84c6ead676f5cfe6fbbed8ffe51.jpg",
+   "bytes": 21554,
+   "sha256": "ff58d1efca2f820db0f88cc25b5027973afbdc51b7e1a7da3c202f3977fdd454"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6552897bb8ec6e4e7cf5c8acad5754af5f61fe5853817c2b70e9ae3076a8c33c.jpg",
+   "bytes": 187849,
+   "sha256": "be83c1924867a506d913349873cd1ec9d9370d3a5178ee32f0474cd5bcfe2a02"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/65e3eb2087edad9413b340327c653db21f497a9060b0ec2ccfe5736ad5d810b8.jpg",
+   "bytes": 2685,
+   "sha256": "2adf19ddb7325881197b22875da1666b4bc8d331768777253f46cbb55cf3972c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/65f035487c2a7568fa1c8b686d719a035da99f52b2bba1318e44b58c6c5b711a.jpg",
+   "bytes": 2161,
+   "sha256": "f23f94d16335f68552b11f3ecdbfe1d0fa97674c35214ff71921c6f960a26210"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/669c5f66b18d58298e8d5786eaa2b9b67ba9b084569994cf74004c77f027ce28.jpg",
+   "bytes": 61758,
+   "sha256": "a1f12fb383ad97f0e2dfa039d129c13c4562448f1ac3cf9a8cd01dfd426bb3f7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/671b549d8542f2a22c7660477cb47f91f97378169cf685593cce37d7bcc5186e.jpg",
+   "bytes": 6214,
+   "sha256": "bd166fa9ef14e57d1309c0b1af38cd8d844def9ce25002a83e7a2b3079ce6573"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/68059a7e4cfde45a523c5ccd7fd162ca7ea79254805da1638a2060ce63991d62.jpg",
+   "bytes": 2008,
+   "sha256": "42b2c70b78a1a9dc63fc4ee398e5109ae9a3e38783d4389661e2d0e4e6ae7d53"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/680b50b462946eb0e1d8ed76f62565657c693226d72da1690d795ed199afba6b.jpg",
+   "bytes": 129001,
+   "sha256": "9426ce08de7f65edddac7d734e90b92ac287fed3eab8317c649845f4c54bc9dd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/684896142e7c60dcb49e7df56b497fd6c28cd9e917d1d0629817c04ad65b5afa.jpg",
+   "bytes": 18735,
+   "sha256": "98ea445dac9eea9d9fa061cb303a49db2b3be36064dfc86ed56f1dc3f090636f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/68b82b172aad5505d35fb39a2c8e40cac9456f660ccd8972e2a99335103bad1c.jpg",
+   "bytes": 31116,
+   "sha256": "3f072a3b55729123ce417137b008f293db6bf86e7f2cb72dacf8351b38798787"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6906173df161abda0e14271b132010bfb9abfaf4b8fe038b31a6a8d94ea00e4a.jpg",
+   "bytes": 8397,
+   "sha256": "dbc5eb2ec341db595b6955fa73d58abdc78ca4c0e7cd314773eb176e92c3a608"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/692b7be31560a137f33f0d1ea6cf061321e283789ba39d664dd53acd281c6d95.jpg",
+   "bytes": 1894,
+   "sha256": "44d1fe5266d1b42837aeed8bea253ef0a11967b10d396f26ce532c6835345420"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/694a630831fae579355bd9007d4a99e1c1a39cef03de23868df76a5e39be3408.jpg",
+   "bytes": 2405,
+   "sha256": "40a329692e47b711b281710a94518a002a65357685a8d6e90392ce98fb8bc8b0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/69bba972bfa7ab2535ab909eea0d75977570eb5ab06dca5fcc9b9f72a0fddb6d.jpg",
+   "bytes": 97036,
+   "sha256": "a26b0fae20527a138733faa4055bda148f51c30fa777f948292f5d677fed3fce"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/69c77b0a68eb157b48746920cb34bb30afd6ccdd556858a4480f5bf2fc53dddb.jpg",
+   "bytes": 2932,
+   "sha256": "8e8078f545a6c428f443f783338653f1abf11f777fb3f82467c38655ed0e6169"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6a07994ee924db7f9c8d59816c20255d1dec723f3230c9532f1f5edaec8e3e86.jpg",
+   "bytes": 2285,
+   "sha256": "3530129eebbf4201df2e7435b24d5face028cd302b1275a50fb292e581836917"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6aa82d6704298517d91c3e1ecf8aaaee80e7e92af0c5249c0e4f58a3eb4c2436.jpg",
+   "bytes": 39256,
+   "sha256": "93ea906927c06a635c28e54fe90fb5b4a214715c155953981b2cd0d1ee7bf8db"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6adc80f2313faa642faf9bd65d36431ff97e8bd4de746833c8d9522bc6a5cde6.jpg",
+   "bytes": 71785,
+   "sha256": "eedf9150e4eb72c78abddfe86db97212bc8bd5d029f35141be9ebe5435028ab3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6c41a1e27cac16c392e48b8441663f44b80f6b453f1c6782e2bda4f18e256b10.jpg",
+   "bytes": 118806,
+   "sha256": "cf51d869481f0e3f30c6e64ddd9622d32ab6976d6a4dc51cb45664f3e1981556"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6cbe9785d6bd7d6ea2584930b39bd98ad26931bc3ceebc3c9076c19bc5c8a227.jpg",
+   "bytes": 68736,
+   "sha256": "0a9691271efe3bde374d676f93cbb0ac1a2c6fc3b6dc14b9aabde94be5e6188c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6d82c90754f29a374e5df55f374b0b4a37f1855f23548418da1898bc4452137d.jpg",
+   "bytes": 64288,
+   "sha256": "5ebf9b3806502ba2efdc0e279b422c91d54683382aa5f5f255cb9f72d3e6f128"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6dc2506697b769b0dc13c6b23117dbfc0f1e492ce2c9cbda9958ac7b7a78e0e1.jpg",
+   "bytes": 44157,
+   "sha256": "3ac0d7f92242050c9620724ef9b7f54dd00c77e43ddadbfe093ab7dfe66e9d44"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6fdd84914ae10fc6d8abf23b06b508e7fe908ab9e7b993d70a239ee372b0cf4f.jpg",
+   "bytes": 2015,
+   "sha256": "184516e5b288bd2552355a18adb3481a726a42c35665d36cb289790cc30eb5af"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/6fe64d70b8e86a90c54eb3fc67156d75280cf3f8f4e06915ecb7fd550b306d8e.jpg",
+   "bytes": 5477,
+   "sha256": "6fa1e41474e82d30a891cd239452a1dc26cad05286e8b4c5e201a486298722b6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7019c39d72d7951c51935170de622112c34acd590b6cf22cfee5562cae5427da.jpg",
+   "bytes": 55233,
+   "sha256": "d79f37d22adb786a9acc4e306800ce043eaf70dc1673a30882e72413abf9e619"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/70303bef2f65e73a2f36c21285dea357e5fcb1ae5e438c402d4da4e84b6066a8.jpg",
+   "bytes": 1909,
+   "sha256": "715593cbcc3ceffb1aadc6371aedce81018eff9df42220456fbebc43251db2e3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/705bac1589465e0934e7fa554d24b708c6a6a82ed7b66458ad7c79ec461b8c97.jpg",
+   "bytes": 2315,
+   "sha256": "2c6eda6dddc58b862fd693d6ab4f256d7e575f050aee31af6bf2e8969236387c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7099ce287abf877acc00661e543edb9648bcbc2b5f45a684f68a8aac96f3f8a2.jpg",
+   "bytes": 27559,
+   "sha256": "57a5b87fdce7dbe8f21e27b105adb7cc46f903a59c9c7f1b715d9c3ad3851c56"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/719a27cab62ff58fcc25687fe4189352a27b9eda593477a0d660ae768d384fa4.jpg",
+   "bytes": 59408,
+   "sha256": "7adfe15d0c9645080c9a5c6523d397e2d5d4f53418437ca71ba0ad9a2f76beb2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/71a322e9edaa66ecc89e513563c10490c4a49506db5d4d7412df4b488f80cb7f.jpg",
+   "bytes": 2203,
+   "sha256": "a052cb0337384c72fa56597be0ecabc9b6cf1ae2ec624ffd3a10881e14c73d17"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/733596fcf84f63821c6a7a7ec68b989753f418a04a1b962f5b0b99e4d7bbf540.jpg",
+   "bytes": 2306,
+   "sha256": "3b2487b553324a7ee65653ae07a0683ce047bf07e1348d4d6f8dbaeb130078e8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7382065e4097940f7460836896a8dfd3bb0c109c54e2b45d4977bf6cc82c1681.jpg",
+   "bytes": 1774,
+   "sha256": "8982a0b29c02402e412220ea4a0463d5869dd2e9987cd2d33ec3b54b0366f897"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/74291d49c566c6561219d071e741a3a31ed6f649ecc98de40291778400b28ed3.jpg",
+   "bytes": 18983,
+   "sha256": "4111cba5b9bbe7a2e9478f8c0b0e82a7dcc22c7726206061f7d837e11e899509"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/743985cf93b6480521157defe0467f6d3781f78806f3bf61b2e8d22f6d9e19a3.jpg",
+   "bytes": 44746,
+   "sha256": "30e31cea91277c9f373643e45b3d860ce172de6100ab54bbd1ba4e937b0899a7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/749623f83f20f0f8bb2b8d5dec7e1e431ffcc1cf7441c86226ef96477e724075.jpg",
+   "bytes": 6281,
+   "sha256": "e99bf65cd09bd07b8d0492031a357051bb5d24724dd6496df561b886136f30ba"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/759254b49652e16a40414eebd6c1dd792ebab004a355b5ba44aed45739b1e820.jpg",
+   "bytes": 75964,
+   "sha256": "d6396d3a2c3089bcf24433dc09b31b579df984b900c1aebd4b159daf4a97abc2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/75cbc07940b93d3e77189e75a5ebd0e44a46a36374843a148f2e227a93d81b6b.jpg",
+   "bytes": 40070,
+   "sha256": "bd67f5763133f029716ffb5ed84eadc355e3ef0b43c1e16ae5c2963130c4c6c1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/75f564fe1582a3d1b12ee88fe354d473700dd948c7938aa80d81add7b89dcb74.jpg",
+   "bytes": 35537,
+   "sha256": "6744a1a66a03b256598c5b8bc8a6913267a911d02e5457f84782a408d4667547"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/76120cf066b4157d44335f780b1c537dd312790815e98caadc421e4f8b408a49.jpg",
+   "bytes": 2050,
+   "sha256": "4e9c99738843a37a1d203f3f3ed66ffaf512b8256e1cd2a3da0048be5f2725c0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/765dd1cdd66975ee8f962eb8662138a89f8268d33b6fadfd7256f42a010875f3.jpg",
+   "bytes": 154664,
+   "sha256": "ef2e9e6a4eb3bf62bf47adedd4860a907f59f62ce790241856f6cb9c234830d4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/76a5f0109f1ed0cab59e61599e0b05eae0bd7342a8b9d647ef89e370fc288ace.jpg",
+   "bytes": 6502,
+   "sha256": "1ff4a40afff6c3a050a1fc426476da2d1e7e93ab121d069ff507e96a904bb443"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/77851a711e1625418c53c6b640dcfc29d81b093b62c29eabc12581c38850f934.jpg",
+   "bytes": 53608,
+   "sha256": "92a67b9bb7c5b82382308e34f00f75b980a58887613f55a4109643735ddde279"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/778baba00141123fd3dc65360448d7449414a595eb409b3ee87d01f505ec39fd.jpg",
+   "bytes": 2416,
+   "sha256": "b9dac52fa73cc6e5542d31db3393583b3d30ffe10cd83ec74a9178493283aef8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/77ad4dfc585d643e8024e14a418a376bc26ec7f51a20fac1331c36f66308a393.jpg",
+   "bytes": 2676,
+   "sha256": "6444cd044e5642935dbd1955dd36d528fa783a56b218baf98e5baeaa46df7fd3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/77e09f131d3780a1cf6dc4b11192f4747777beb899138afc6df9a16d8c8a1a4e.jpg",
+   "bytes": 52476,
+   "sha256": "22639b48a3d36660505c202e617f4f71415ca74ca35b63c3434009f8b66c8ed2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/79531797773eee2ce2ff31696e83dbb545ac53de3dbbfedf053275799df5a8c4.jpg",
+   "bytes": 42885,
+   "sha256": "51287f96fdb9d5764bcb8e445f741dadc415a85a71c2181dfdc726c6ce1dd8fe"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7a59be82beeaff2799d9e40d80d56111c4be58f66f075ae82083000418f825ea.jpg",
+   "bytes": 5210,
+   "sha256": "c79167045c34ed10d5b3c93e56edf9bd57ff9102531c40d2b0d835d615de7d13"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7a6a06d07654053bdf32da49921ea210e992f2ea5e75dc7be92b757f0b7dfd4b.jpg",
+   "bytes": 28690,
+   "sha256": "6c342cd29cd79b72355878c459f3944d182ffb0cabe0e611b4d1e083671bd1b2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7b3c230d61c02ba1a88a3ed450a5a9e6d3d130e3c683b6d133c480a38d1f151b.jpg",
+   "bytes": 54812,
+   "sha256": "c905721bf019c38924213f5715837fd245c73403cb788f0e4ea121866ce2ff0b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7b43dcf8d414b3a5ff56160ca661c92797b4bbd5679bddb9df170184f5efeaba.jpg",
+   "bytes": 41474,
+   "sha256": "64704b91f5f255c20bfa820851fe6e5f0cdd4c54429bab9296fe269f6fc564f1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7b9b1d37d78a82ce034306ce3184b0efb29cd578f7a88daf83f0bdd1901a10cb.jpg",
+   "bytes": 90478,
+   "sha256": "2da67db5476992897c2bb6c7c11ed00c60baeb961ae76f52ef60dd8c0c14a695"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7c88a0c357f9f4a00d6520268c68b0672a0ad1e35fecf391d8a5cc5b16dc2b08.jpg",
+   "bytes": 38692,
+   "sha256": "7b234cf68a6c4d5200e1aa506a3b706ad8fa5d0b2b6fdd0a0662a419e048d4c0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7e160113c8d5c78eba005accde371794e299e90af3367ff2562a8a0ee5a212de.jpg",
+   "bytes": 71876,
+   "sha256": "b56f5b0b2e761f8bccab93aed10d128c5ba5bdf36302a6ffc35420854db3a1c1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/7eecb1fa589d748b6ccfcbb2502988a2fd8b5cac2d47b923cb21a92abf90f0d2.jpg",
+   "bytes": 6040,
+   "sha256": "f16236e96376cd92d1b18e6a12b0ddaf40aed4aa2eefc1258f2c4a1d6f10e40a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/810c6a22f602b9b9f40ffa7201d60f269ab92a01819baab143f7f4c188e8ea39.jpg",
+   "bytes": 2827,
+   "sha256": "343dfeffb245852be83d4f6e82a7c09789712ad4245ffb44396096e3c54a6720"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/810c78ff9312dfed6a39e78e65316b50090e747bf3c6f798a9f243e9b5678930.jpg",
+   "bytes": 7420,
+   "sha256": "1291e03c0d308d163af3d5d08034312462cb43eeebfa0a9976729ef64ba84b74"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/812fc43a68f63d185917a905b37bbd3ed17f91f288367f3c7b136617d8d9046e.jpg",
+   "bytes": 2213,
+   "sha256": "7103606f1a868843e32b50cc1c236fd001f0776452281e33e73ce60d01a82a7d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8224b5c00cd47c9bc74da62c8106b6cc9a96eca13d0b139688cae4d675c342f4.jpg",
+   "bytes": 2177,
+   "sha256": "4a4500e39e489d29e0f6c808d446dc8eea7279da3dfd0ee7d8026b2355fc497c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/824de0d517b2a3261f1f476dbb993f056d128f584f824ee4df4ea404f325e47d.jpg",
+   "bytes": 2580,
+   "sha256": "a7beb8d1a5ca414c954a97c95eb8b1a44abae3d97e70bed42c0f9df1e12de6e7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/82884670409d39f10e705bd2dd67cacd73485f8d2524491d69a8bc35609b2810.jpg",
+   "bytes": 6885,
+   "sha256": "ec038b70883ad5867c113b19c394a71f3c9635fb528b083c54dfd05afc29abc5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/838d041485e0a80d10ce141cd5b4926653c17ec0bc4158c9f35884d0aab10cea.jpg",
+   "bytes": 170520,
+   "sha256": "67040d2962e23ec4739b83d7a05874732334566b4a6fc7b84b43c022a0526ccc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/83bab65955b55e7237b472d8e33d6210254f8603f85ab41dc8e22622ce3fe181.jpg",
+   "bytes": 1726,
+   "sha256": "4af023c387cdb4de4a1f3a411b2f90e19abff6bf7d47fd8b7c038e7bddcf5acf"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8485be24d10632361291e244b35b2e43bed2f06d96987a52a6971f9f01965532.jpg",
+   "bytes": 43901,
+   "sha256": "61bde37201ffdd75513231fcc65732824218621f163420664e12e56c531395a8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/84e60ce0b8238934fc37fc9669dd4f36dbdc1a5ecd7e631b7b263ebfa54ebf58.jpg",
+   "bytes": 36258,
+   "sha256": "ecb60ff1cb0a93d94a93dfc69c3769699ce01a86bb4e71957530614d2b2b8c6a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/85d1c0a9ffdc2fe1fc8e8b03f787d88072d838023570a98cb7e2cf1342978df0.jpg",
+   "bytes": 23929,
+   "sha256": "5680215f1f2454164e0d86ccbf56286bdb07677adfd1ecb5b3faba51d3d0f26f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/86599b84ceeed83b452d879b284544a0a278427e58abaa9c5bc66c96de055af4.jpg",
+   "bytes": 6611,
+   "sha256": "4d343e07c26310efc2fc4844e1a9e31560698bef5acbf0452ed03cbe8cef572b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/86979184bc4e7cf10d3202170aca5867eea32c76e1339889d7bf5d202d6227c3.jpg",
+   "bytes": 2439,
+   "sha256": "aaaad2953dafbe99355ea0dffe42ec29be8a5b44538905ce4dcd1ba24ac7780f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/86b9d0ca39312d64441b0668b24cbf7bf2401c46c272d3baf82a3bd6939e31ff.jpg",
+   "bytes": 63817,
+   "sha256": "cf11e43704a764cf033b48a57f33f416574a93205c468ec248c374cccff86a18"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/87bc9252b7748778de804f5b50795b0210896f6241f60d448c296905cb1c3f2e.jpg",
+   "bytes": 52430,
+   "sha256": "7503d6c796c74210998cde08ab6c89805673dad2a17cfa237b29ab4591fdab8f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8873bd2b41f5bc003a59e8c77906f22fd8fbf54f3e084940549838e311242989.jpg",
+   "bytes": 52652,
+   "sha256": "1c7d06a6792c8cd61e0239ef7c65dc9f5fef14e9f2209c841751f150a7a13160"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/88b4d28bb8043f8a97ae83688ac4767a527d704cb91fd94965d30730603fd7fc.jpg",
+   "bytes": 80133,
+   "sha256": "c49a8478aa5880898d3693afc448e17f2562df2b5b5a2f13bc472f4be7f8e96d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/89576807c83e4da61ff801c7a878b28c96a6f8d2d058faf75ee8f6b20b8fe926.jpg",
+   "bytes": 2764,
+   "sha256": "81d9ab2da352c452d38e9272d247947bd65b2d7b620cd604281a90d885fc3f80"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/896f2dde5a949d8a295197d4917ae40505d999822b45dd7b524bdfdf5a9bebaf.jpg",
+   "bytes": 37051,
+   "sha256": "d2973400325ca1c3c360084cb4c444c780a53fc9988191ce59ab7e92c8e81bc4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/89a9a0cf89a92b269a269d6788a764f20bd09867d96b75b3aaa73f1922a41a86.jpg",
+   "bytes": 92742,
+   "sha256": "bd0dc5f3e740a5eea76068eba9ac259594a1c0cb206df348da8439dd848304e8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8bc6da9674cd92edff2f1e91aff3e68c532d69fe5dd42037064ee9bdecdc6cea.jpg",
+   "bytes": 50985,
+   "sha256": "6c3a58f5ea08d2a2800a3ff7a4de180f97d1ad20923173f025c00a7efd290faf"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8bdbaebf9cc9476ffbb1806f0af2cf8f26d8c7f18c23468378624e96a21a5d38.jpg",
+   "bytes": 2492,
+   "sha256": "58e3ae3c311d7c7ea3b547a20653ca242fd537d1aa43a373317ed2ae0abbb111"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8bf89171dbe6c6c749b800f4eb9fc68cb23b5dae3b2703191f4bb849cbb0e685.jpg",
+   "bytes": 2104,
+   "sha256": "67eaef31f8b2c8d8e079c2f903663f1345f106c3314229fe6903225235bf2021"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8ca9838cc42dc3b67f25c30d8b0fb4c61f38a4e9b4ecdafad14438e9ba6e0059.jpg",
+   "bytes": 1494,
+   "sha256": "9e1cc7003972f37a1900c3eeed735ef9784413682e8e59ca1df25f7cc4b62a2a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8cb7e07de98c6869a94ae985d9d913b1aa79279e6ffb42ad30c0fdb02178f631.jpg",
+   "bytes": 140014,
+   "sha256": "0fcee05cc9b9d66d3fb51e5d4b451c8102fded49bfd4cace77e0cba693b5b4d2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8d97b5a15af6052b234b809d12fd70f245acc8f82a669dcb6cc5b5c102731346.jpg",
+   "bytes": 132298,
+   "sha256": "1518badac5a6d95602414348ad659142c3fb5a13092036624704d75df12631db"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/8ed67c04afaa4c3caee26a3c439f21d07072a3e40ee64848d9c8b62a3f4af8a9.jpg",
+   "bytes": 2355,
+   "sha256": "1895d416c37234655ad6ebf6b174f435b50a866b7db29a08531702db0abf829b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/90252b9f86e04c9bbba4f9c3c8c92b13084036ab71737fc115190ae3731946ac.jpg",
+   "bytes": 2199,
+   "sha256": "90ab30e7e97a8dd3d9c516bc276a5ecc99f3f63c97dfbf11d8038616be5c9736"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/90bff53e9b2d9fade1a83e695926469f39b0a9bea4496a23dd0e56c1e9dafee3.jpg",
+   "bytes": 7464,
+   "sha256": "51fe3306261a4c3c80ce09860fdecacc5052b80071a4abc47400a23082dcb96c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/914b0f4b1bb3097a13666fc507a0ac291d14259004ac612dc2c61e5fa1053c67.jpg",
+   "bytes": 37233,
+   "sha256": "d74a6f35a4fc2b06e249ea30d4a1b3e13da34e89eb723b474f3bce40c932b676"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/91a08981efa17e1c0739c379a243e899dac628fd85dda7ea840b5be80117d00f.jpg",
+   "bytes": 2949,
+   "sha256": "c7cacfff50c2c2a968fcc63debfc16cfdb7659646923764d56738511edf8db52"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/92c0a88e0630616e2ccc275710fbbe66358d0ef8583b025222e547252a7d1615.jpg",
+   "bytes": 19602,
+   "sha256": "9dd85b92fda42c5e4f0a3c0c6e49c02ca4c20d967e790451753ab65533c4b414"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/92cc56bd1b20cf268a11402e6f591e830240ed0091e399376bf592620c92e17e.jpg",
+   "bytes": 115390,
+   "sha256": "c39ccdf2a9ec2c989bc0106bb8840091d4ef38f095bf02391257f4a5ffe77fbf"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/933b96c8888a687dd919b6a1440864348b7bb3269733041aaa7b2727ba74a439.jpg",
+   "bytes": 2375,
+   "sha256": "b8e52213921daed84508ad2b740337c9ce557b402e1e59100caac86dbdb7943d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/938861b89bccc56b6a91c70eb8612f0904dceecb9c0043cf5a567b17eb8e7aad.jpg",
+   "bytes": 95029,
+   "sha256": "e2270f82f6d7697ff59c3a1aa85bedbb7bf5c295829c6eda2afba0316b51bdd8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/93d2d50e6706c4196db8e7658162a42616c9ff54055d6e26a0bdb43ce5b2d87f.jpg",
+   "bytes": 5258,
+   "sha256": "dc26aaf1ebf0f025fa5bd57ac19490a2adb376ede3d0d8e6611bb184e85f5b8e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9475b44375665bddfc2aee1cb018cc9485e42722047c7ac6f41489b4f7c0cf1c.jpg",
+   "bytes": 135963,
+   "sha256": "0fb7cde5d56bf91ff4f6f4e4e139bb200b875c17d34fb06d1f57c6812487b16b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/949c6f9952d45b6a654b13f55fa1c9bc3a28247384f642b2cc3d9950871d6ea8.jpg",
+   "bytes": 1841,
+   "sha256": "a8a79de7bfbbf57aab06d34eb5020ce07309e6bfb04b538cf0f31e8d03c611e0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/949fe1a2b6e2b17dea68c98269a23044351c762b4bd3f69aba886c4138406e21.jpg",
+   "bytes": 2204,
+   "sha256": "aa0a30acbb4866fe7e7343ebfe60994a0f49f5b2aa5c34f0039d3e13fe3c02a8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/951fc35c2d63b84bd49ef0ad3b8f1af56c72e33992d0750bb0f7375fbb543be1.jpg",
+   "bytes": 11074,
+   "sha256": "f4b4eeed649803004d63c18ee2959c4daff406c8d992a51d9d4f94f5c5a0898c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/963d2cd8da68b6a48a4dad39a4c1b020aaac7f136b7d9f1140424db798dbb347.jpg",
+   "bytes": 2500,
+   "sha256": "00e96d253d9f98169d32dbc1acf431ea416b6fb41d4381d1c3b02225b904d517"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/966175546607e743d32557bfb341ebaf6fa9f13afe08cc09ad6f6e96702da81d.jpg",
+   "bytes": 2526,
+   "sha256": "d335be26079707c59def739aac960e14795081ad9f9c1fbc1470fa969c22b24f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/96aecc7cdfe8bf71dd07fae6eba474f680ff9a29cf234314dfb1d43fac211d54.jpg",
+   "bytes": 2053,
+   "sha256": "a4f72089c26a04d9c8b6d611502b114f1ffa31ca059e6d92e44aa3588a18f2fd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/970b74384a69daa7e98696a2505347fe8e3bb05c0a64bcff228ceb1e75a12db2.jpg",
+   "bytes": 2260,
+   "sha256": "6b4bc12b12f866a7a57a398b3fb89d9defa71ae97ceeb97d0c9bd3e58f375f0a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/970f0f4384c6835af9467e07a25426b2a7d3d21970654dd23b30231291b1e574.jpg",
+   "bytes": 2642,
+   "sha256": "ad2ec858cb691bc15b837718c20bbaf9c34a6917de4e0ba9b0d885b2fb944b06"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9710b58ab968b9f3a257a7804e3655a426749779d95a45d3002a509895d1240b.jpg",
+   "bytes": 323845,
+   "sha256": "4419255941533ab22b693d5f9775b154e0ad6e6c4dfaeacefe4cbe04a5613b4e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/97e8af02062f64b256b7dc5811a7d47a4072086d6d05735ed955a1d5c6d69b4e.jpg",
+   "bytes": 7136,
+   "sha256": "bcb25a9a55808ea163c40d7c2a787326ea1e35244c6e7a4ec0aa88cd53c4b0e3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/98f0ca9ce923143f742f204a4b1ff898eb3b504a271271c5da885bdcbeabfbf3.jpg",
+   "bytes": 214761,
+   "sha256": "9326e2965a6f83b22045efb6b364e2291a0901beea31ad5a31b2a76cc1c20461"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/98f249317c094af18af239aeddde9059fe15d01791f9794c915fcff985d1615e.jpg",
+   "bytes": 118724,
+   "sha256": "5c006b93264be0afa23d522698a5f6363c0f4602283c30f940988d4d3157adf1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9a521d23c415bb57cfa4de2b8a0303c985971df7c575130e1387aa642e9c9ec5.jpg",
+   "bytes": 2357,
+   "sha256": "fbbeba3e479ce82b0353587233092b6d03a1365396f2da7a7e1ed87754988d06"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9a8c3f4bf022837826121be857b7fc0fb01cebb6d5f1f04721efb790db442263.jpg",
+   "bytes": 2366,
+   "sha256": "dca6c081c1c31ba02775d3590dfed1b632a919adaa6ba716244c3ddc9bf802bb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9b30d79dfd6a7c937f845262ac944b0d0735fde4a17b9f0eb7d8f0b35da8f8ee.jpg",
+   "bytes": 90853,
+   "sha256": "13dbab64b45055911a90ccda1bc4c057a819af6b536318c2495095f0ddbfb683"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9b4add2701823fa2f97064ee81d2ecedd8450b73b63b7474480de80987a58fe6.jpg",
+   "bytes": 2506,
+   "sha256": "e634dd11b1b175473722522bf5522b33fb2f5de9029cdb2ae79aa0aa41051326"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9bb652fcf4f347d24caca5051d158fab5b359087a9cd24f356f3a6b904f53287.jpg",
+   "bytes": 2106,
+   "sha256": "26a079d2bab7cd3e60540a94ff44eba24f150f0229c35ba7ace6e9a18fd1d19f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9bd2532da4fbee2c60c3c28c62f5587258a83a4726faf96a5573b4678a4473d4.jpg",
+   "bytes": 1869,
+   "sha256": "1c053c7990ccc7f540009cbb524279a43f3153fb18d1046ebce092eb2e8b9b97"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9cb629d92ae02b0e9d71e534448efc477a8ea13d3f6d516637de12b6cf81dc95.jpg",
+   "bytes": 2475,
+   "sha256": "7c6b39f49b43e74064de4bd49bd0f5a8238d343c501e1d8247f3c6d4d40b1b8c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9d869c7316e68430eae39533c1b0a4ed32c0b95a100f661c23c220ac50fc994a.jpg",
+   "bytes": 2190,
+   "sha256": "31026ae26bdd8cab3a288f7cbd6ead018a16fed63d12f062bf3b6b525c6b2b30"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9ec52075524a0e25e2c96ba75daee0b50f2f647c6aa60f23afbcc552ee6e04f4.jpg",
+   "bytes": 82248,
+   "sha256": "3c57267f3022587de9a6005424df3b4bb488b3be417fa81de95007381e7b6def"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/9f3aba9c92fd0a40c9141fd460b958895470e2d20aa0c92a52ad7106250297c9.jpg",
+   "bytes": 68878,
+   "sha256": "9a82e61eb4d4ed600d2d1eba2e9e2f1e739f8e5a1702b349148c7d7451419bad"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a21ff69ef9f1c889937e19f78a0bafa4c814374951565ee58d34ffd7c9f4dcd0.jpg",
+   "bytes": 2266,
+   "sha256": "e2f9c3d9f3e492ef339762ffc0c7781a4a868fcc20fae1b492f644868bd93b07"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a2255bd2fc5ea54e48ceb9d0f3f156ea0b8e8b00d4cefe84b30daa6a6c93c290.jpg",
+   "bytes": 2089,
+   "sha256": "dd08dde7c3c25d5a7367567d07bfcbcae6e7111d76eb18b4a95d1f5763938e7b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a2531332c921b6a5c8e737590b8c780cbe934c9dba1ebfe78c00c5997379332f.jpg",
+   "bytes": 2772,
+   "sha256": "746af1cc1f29fc0c27496ac3d5527a3c533c4caf0f5e73fc6c66e5a9f6d2c502"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a25f936063d510684a52b2908bd42a3429773f6321391319ee318ec6b5942904.jpg",
+   "bytes": 72961,
+   "sha256": "ccd2f1ada69fd66e8bcba8f5617ab7821864d913d1912d698f8987429dcdda76"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a263019b648602a3a15f888c9fdc5d3067a28aaea4b0087b4360a1bff0e7230c.jpg",
+   "bytes": 2290,
+   "sha256": "4fcea5ff88f6f0d255ee075a9f64602aeb279fe8dbfe9ab5026ad7380aa14620"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a3170eb453e562f96d0947011c6916ce30702dc9161a0077169c8f6d62a22ee4.jpg",
+   "bytes": 122123,
+   "sha256": "a9a840af46a78a209360e6ecdaa54f7b6d719b053e2ccaec3c9d6ef996c12112"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a35e7a2bb76d1a85eca398b97b09ccd5bc1d2b4a7cbda1e66ca05e133364b776.jpg",
+   "bytes": 38614,
+   "sha256": "7a1a31cd3d32010abeffd9a7e8e842cbab21547257926832c6859d49d265a080"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a36c7ec9839ec1980ffd32cf950b2e52532daa485527a279c55dae4ed20e22b3.jpg",
+   "bytes": 32442,
+   "sha256": "ba58e9019beddeb8f3af9bc1b8ba30c9753950bff546da6b159eb71dcc48cef8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a3949e2d58b324179d5b369581b4946b0a07bc7e8b5d8eb97e4bc0cc55db23fa.jpg",
+   "bytes": 26425,
+   "sha256": "e66a2bbcb87943ba912dc8be190474e80737c95a738777bc95132be8d24f815e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a4557c98f8b96c0b4e3731525a6051cd1f4e5a8203314a3c821b532ffc0b64d0.jpg",
+   "bytes": 37383,
+   "sha256": "1b2e8f50b6c5d1e2819f38c415c602072b710c56baea40db630abb1ab681a69d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a467c3ef17518bf6a88f3c2b3fc26a2d771fe4d38754ceebbc599884ab85822e.jpg",
+   "bytes": 63244,
+   "sha256": "b8e057dccd5a740ddc06b1593423e89f8dc5b2330d4ed070a309501e9f858aa3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a47a050ae9b770165a16e43aa568d81fd72bd9cdfb25793bfa11275fdc514f5b.jpg",
+   "bytes": 35827,
+   "sha256": "a11c6b1759f622c4fac6c3d345ad80967768da0cf00e776a5cdde6e167b74274"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a49f92fee2215a9ef0f9433fd7bb1c2e00270ef8794b7c06498c874b8d0be140.jpg",
+   "bytes": 36918,
+   "sha256": "d4b30212d7df1b5381225459ee72f160ef9bb55da8adada95a99745f5175a71b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a4e122bb4ab661cd8d86e797c4a9c11bfbf11929fe6cea50e07d02469d910503.jpg",
+   "bytes": 7371,
+   "sha256": "6ffee66f34a2eb81662dbed5bcac1efc528049203cbabffae73e674be7a2a94b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a51fef18895ca3eef6e503d8a3cfbeb2490bd910763392d7603acfc1b7e90ea9.jpg",
+   "bytes": 95052,
+   "sha256": "1bff07d9ebee0663fd232452e5f2ee417b4279399a936fbe2a84beb0c21ecaac"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a649a327dfc30222a61bd0ecaf0047ec8b95bc0bf2fba5679a3187d6521a4b96.jpg",
+   "bytes": 2817,
+   "sha256": "fb747206bbf4af68e0caee7c467ad660f622651669951e2018ed57fab2760de0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a65e602ef8c015bf8f7995fd68ba18d16ddb1270e60224b8cc89abecd3467cd2.jpg",
+   "bytes": 23430,
+   "sha256": "80a5bfe5e6570b3ec6bf66f7c03615847d87ab41733b94f75dc3f4be0b4a1168"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a667bc7d8af23ef94f42ddc4dd1f5b82757d432eb0c943bea852358b4b53bd48.jpg",
+   "bytes": 73366,
+   "sha256": "c5fb8db48b5731210da923548c80abe83511253d370ee6794623172d5c915f6f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a6f425ac5afdfe60cd0442fad399887660399cddbf7c83109407f41a3a418d6f.jpg",
+   "bytes": 6307,
+   "sha256": "1979feb01cb6cbf57c1ae9790dcae2f3d59cbe4e60e4008f51d9751d31a6d106"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a7502491663b4da27c6e900529b36c427223403c52c5b91efc380c7688a9e176.jpg",
+   "bytes": 2692,
+   "sha256": "e7163b1db7a930746c203438e392a474d03bc456cf426bedd81179ecdb365303"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a7581985d1e65d9561053c2cd3616f7dd26cbcf8319f4b9977c35a178d5dd87d.jpg",
+   "bytes": 84126,
+   "sha256": "2638bfd860cf68344b874845006bbebd1fb2ce4c0487f105a934e0acf11cad7c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a79c0e18c9f1d835e8fd8e5dd2c9bf7105aa788becfee43ea7e1848931557b9b.jpg",
+   "bytes": 67148,
+   "sha256": "dd04b56145e3173f6da9a1d5781b9b079ea21307dbb0583aa53d4de6062059e1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a8d1a7ad3c4a63f880d7b72e5148ae8fc6b5014668fd72e2e60240f7337d0613.jpg",
+   "bytes": 2267,
+   "sha256": "1d2a6035bb9dad5759113ffe113e6c8a17022d21f7d5cdbe128db1e1f08032bd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a97ec9d6930dcb2e78af32e967e3aeaee1ec072d0740e9773e97bf2203d56056.jpg",
+   "bytes": 19146,
+   "sha256": "9dfd0cc18ee2a897b48abff209af9b542ec8d9bb9316f0ddf5f5429b2d931b38"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a98ed717980d68a4f2490952cfe60f8bdb7bde489f84218335f32877c33ca04a.jpg",
+   "bytes": 47389,
+   "sha256": "c31a513e28d58761969c5b2e097c10c2f916ced0913dfa1dd06005243dc00260"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a9cde50d10bc5ac4546af00e69b40969512aad7b9099a97785a1928fd0057283.jpg",
+   "bytes": 2442,
+   "sha256": "9af6ceef5b5c94ae944b4a658ef26fd01032235898ed276f6fa4255a5e7eaa52"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/a9f6a00bc16cff6aa1cad0e24ec44c7ad2d35b95270ad3c20c8e2f1656debbda.jpg",
+   "bytes": 13552,
+   "sha256": "feb93481caa908f3d11505fdfe9f1e70789a647dfd49e0b1f8a42f0d387503a5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/aaea0ed5b9fc977f6d354c839f84d9c0225f6e0f99470421fccc33fb3e4355e4.jpg",
+   "bytes": 2340,
+   "sha256": "0817d4bfd869f39bffa6348de96b8466edd750e8fd144ed8a3efb8bcf09782a4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ab8e580e3f2e23b6aee3bffa31a9a4173a6bb5b5d42f5ca2ff27405642ad470a.jpg",
+   "bytes": 50841,
+   "sha256": "2075976ad07a5a417162325c1bfd372e0d14eeabfb39496f71af19263e111947"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/abd8daa31ca6d5e74fb4e8d4b52a5b097ea00fec57d6ee2d06ef65d73403c4f7.jpg",
+   "bytes": 54213,
+   "sha256": "8985675f202c516aa4fd30b1e2b5eae04a19f3b930ea44c73efe3f514eb15118"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/acecf0182594c01cb14854eb54d214fb1a7dc3e9f4319481103c24b5196d2084.jpg",
+   "bytes": 5825,
+   "sha256": "b1a07821b2e2693e14b6e905849c6f02a6bc6a082ae5ed879cfbad3fb56a0d87"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ad0407e10a7dca97b0f5351c1b6694dad296fcdd4a485689c00a33c0ea76b8ed.jpg",
+   "bytes": 2147,
+   "sha256": "01c10bd6389e42cf3f03c46a53ce4625e3a3517c709c5295d7bb9381f73eee7a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/afc2968c73b9d86ce56c27bfddad7289653a25c6008bb1517ce04524f2b3bbd6.jpg",
+   "bytes": 4537,
+   "sha256": "d036373d35bd53c3207c0db87bb97fab0981a10e3145e2d9a15ef605b8780e65"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b0853c0d7c463978946109f4145d9ecca59767f862d51f5e15cfad0047b0e010.jpg",
+   "bytes": 6421,
+   "sha256": "4302ad647489a97addcab307242b4d905319bd1bc9fece360c77a31b67c11563"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b0fea972cd0c8398dcc976885d6d671a9150743446a39b16dcf25c78bb99aced.jpg",
+   "bytes": 61504,
+   "sha256": "08f288c6f00ba9df044dcaff103e2d350947ae9c4a9b3be48ed7759e670473d2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b16d5eba42ecc9f949eec9f61c3db0a973db439bb8367a699f3348e8eecd52ca.jpg",
+   "bytes": 76214,
+   "sha256": "5b4850a8a97111f9018b002041bf4276b8f6dfe8827e373a81ce9c6f72211e5c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b327dcd1eba30097233dd6c4382461653d558b88040f8408a60b87336b4458b7.jpg",
+   "bytes": 2030,
+   "sha256": "6d914034d08929a4f58d3138fdbf3837dfbd059e88f65b5b316e088639fcfc5e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b3913f2011e18a24699f2aca9034c08bce5f2d03da7dbef2fa2504fafd5a5d4a.jpg",
+   "bytes": 1897,
+   "sha256": "be2f7fb3b2d1818cd1ef40cdb395af33ea1b9470a73a9ee9e6feef30df7e4cb8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b416212bf6dc6bc15eaa7c5491972bb0cb106ca349d3a1f16c62903efabe6093.jpg",
+   "bytes": 32006,
+   "sha256": "0829b2dffbe640e5b762d35fb8eac587c696c56a4ec83a862d0c6131e309ecdb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b440edbc7b49f01cbabc4c8c96053b7b7155c1eda2bbefd6e0ebf9a8a23ed69d.jpg",
+   "bytes": 2334,
+   "sha256": "84feedda0d37541a016285f83dd3fa41ee17d2a5076b74b06392dfae0450df1f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b444bda7b0d22442fbc9b9162f72f8d2536ce2264007480565cb47ff65c20e91.jpg",
+   "bytes": 7333,
+   "sha256": "f097522dad160c10bdcea2cf9bbffc1f28be6037c59fa1a4083360aecd74a167"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b497ff5fd80ef3a1adfb1729aebdef867edef56750b07b9784bf8bca240a5bff.jpg",
+   "bytes": 79506,
+   "sha256": "61a514684064dd88561ff2b4b7069e211982221c8e7be20f4d0c041198503ecc"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b4b2240b4df492f1fcdfcf310dd440792fcab41470d1fa2a5548cde6d7748873.jpg",
+   "bytes": 2107,
+   "sha256": "8462fa1f6a7cb39b7cad13ee35ff983294c4e3a7f6bc6d8049dab7d543e576f7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b5b96c3e819b40fb4bda8a094f10a74eb7a264622e6b1d594e3dc2c0674f2906.jpg",
+   "bytes": 2223,
+   "sha256": "2be207baff30d22f97d4e4e325145677bb808d7680bbbb4968b90454a7f38b84"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b617ac90c52b9666296d3d6a3d43491c314c4d5441a00baaed745c1ec383685f.jpg",
+   "bytes": 2462,
+   "sha256": "44c1efda92e075bcec23942966155ca2b1f7592d31377db13c9af3f77ce9c382"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b6617dd860f4b3ace874e6a9e0b5a67a839afd1a2d63477fc4adee037c7eb36c.jpg",
+   "bytes": 45828,
+   "sha256": "62dfb652169b30b9dadcf539b8e398afaa92016cba53a8918113da17938a8f6b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b68b04629d19e0d66b121b41b442dc043b5e221c36fbf84056672b5d4aed65b7.jpg",
+   "bytes": 1862,
+   "sha256": "dc6040fc31a921b74d9e98708b4c77752fd4b5d4748a53ebc317a0db53f9ea56"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b7be1248256c039807883e2757c94a91d02c2690cf9904fe97549e3ab9e485a5.jpg",
+   "bytes": 78410,
+   "sha256": "e0f8329d2260b3bcd9dd80869c17361228455041a14683b1e88496351c296445"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b864dc5bc77b3bf01054b829b64cf86f270f05858441698eed5e1a059eb845cb.jpg",
+   "bytes": 2081,
+   "sha256": "1302dcad6c8a1edc2d8157bfa9ebd27e75446574fcd58a743220561ebc7ac8a4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b87131527fae7841c82822ad4ab8d3de3b43a46bf6e94339bf6e6ef70f57d7cc.jpg",
+   "bytes": 23615,
+   "sha256": "fa1d0c245640d646041078585608795b7d3c142db06e9b51604facb40c2fc9d2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b87b98a9ed44313a1300770548a5419182ff439784e60b93aab6a0935e05b55a.jpg",
+   "bytes": 107493,
+   "sha256": "9cac6b762e60793104dcba1f8446cb436bf71352d45ef25c0340101df858a589"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b8a5a629445b161c8368ad8e93d730f9389b0372de02bbda312c67199acae556.jpg",
+   "bytes": 75882,
+   "sha256": "eb4a44effe71be8df59b2657ea7e29b33774819aa94836c2c4f99ed41623771a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b95a74b358e58fa7c1736911722a410e3875cb327827207401603b4db0c5a79c.jpg",
+   "bytes": 3333,
+   "sha256": "0ab8f6b7b7e13c73c3ce486e10c0ec3307fc5ed86d7b6fb1104fcc8ef203114b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/b9d2d33cae15839aad4dcb2d7f2b29b6645c0e514e96237d103024e613190b78.jpg",
+   "bytes": 2936,
+   "sha256": "3ca41fb35c7a240d220b4b36c705b7334ab396dad7b9e400fa0114aa89f09869"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ba130d344c16e7dc5538dd479953c44f0359a99c2cb3c5b59e5ad37c3194508c.jpg",
+   "bytes": 88038,
+   "sha256": "2a43b1bc94cf4114bf33633fe56bb878572f1a97c1ee6477ed028c0134653809"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ba88d73246dbc7c5e16a9e860dc4832088b4e2d75ef8f42e910f7fe0d5fc2f02.jpg",
+   "bytes": 3252,
+   "sha256": "1031dcda184f68684e5911ec4fd62e26d0ad892204c9f75a1d36ab32b5d54371"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ba8c34508ec94cb1d140adce2dff4608a24f175554a41647de6099449483eee2.jpg",
+   "bytes": 2377,
+   "sha256": "8fa5fc761b38c15888b0b7dd566ed3bcc37820549e27c3594ca2cb931e0f11d8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ba9a61a07663642bf2c397b1fe0b3457e0124fdde9b8a015e2db308b5d20022b.jpg",
+   "bytes": 101059,
+   "sha256": "134a73fbcefd6d3fedb6f10cb6537b288cb069a6e11cb1fd4432a3cb7a86e15e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/baadb04458e1fe2e095aa2fec77640a4a27aefed4c2da1af1b3e6c39c3148147.jpg",
+   "bytes": 73705,
+   "sha256": "c4cce145a22e4baea29a7c872869ddbc6265acba660b747a5ddaf81e08d31c3d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bb0b6ce14af7de7b994b9e0f7eef2c9d0b44c9c6d60143c18f69ca730e6df289.jpg",
+   "bytes": 61875,
+   "sha256": "b5a1903540cc7ae9c012b6bb65fa7e2eedab86936cec07a84189d3da7e01aeb4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bb3ba288f0bc5f210d209e52186fcb6c4eab35982c75c91d30c3823c7405636f.jpg",
+   "bytes": 2305,
+   "sha256": "19761c84089ff547e7af57b3114dbfa00bbbba709bad57aa178ff6c2a48fbe60"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bb67cb67723aa6eb7174a22c928cbcf9ceac5fd35a167c6c6e80e6be5bd4e045.jpg",
+   "bytes": 115199,
+   "sha256": "b8fcabfeceffda4368fe0b3cf88605299a22aa7723e2ea5a4bedba1782a1c6b7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bbd90f318e90d0744b964bdbe180784995def698ffaab5e2d7486914f7ef2b9b.jpg",
+   "bytes": 91208,
+   "sha256": "50be1053577e631762a07f68fcdaf517a4bcc58921ff934a8477e2e1e59c45b7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bd51ad9fef9ebd1ed3205b0b63f2c4185cf7626470f9a68846b5f71f562a0c26.jpg",
+   "bytes": 33062,
+   "sha256": "91806c8c1e8b5def93e87879640c0944bb59c8bf26a6f0f617355f75895152ab"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bdcb69ae5053be8986f10d13c7329e025c192ea62660608e3fb099f0d792a313.jpg",
+   "bytes": 1990,
+   "sha256": "ef9bf802b6ccb506e470d39a4d4ef2c48dd0e3000cc5e45e61da16afea7495f4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/be230d2b20968be46267b5838bbfaae9f9a81f814f0168d866a13b20f475692a.jpg",
+   "bytes": 2651,
+   "sha256": "c988481c7f67645018803b2286494c28fceeddab8b92d70547593c9db30e20a6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bf3218ec5815ed05619061e730384c74975d14af1e928d2dd623ba7f47970a51.jpg",
+   "bytes": 1890,
+   "sha256": "59a1c5c2efc02b38b1fcbeaee52d1d21cc04495d0f1ccc703df614a37457fe0b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bf3704bb6740fabba427392d48956d2993c929032bc6b6e6cb304f49f36110a7.jpg",
+   "bytes": 89434,
+   "sha256": "faaad077a23b873dad7eaff93d4a5b1bbcf08410f7ecbea7dcba8ae46b9bbde8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bf40be6b3946e53c12f517303d4304f047a425ad6674472d0eee7eae82db14f1.jpg",
+   "bytes": 6668,
+   "sha256": "50447a73acd2cebf03f40add33fa4470260c876106704a034bd5a8cc91b553db"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bf5a420a6ddbc9276d4cab0707f1af755e60949be8936cf32cb38fa9bdfa6d65.jpg",
+   "bytes": 63027,
+   "sha256": "50afd39e7619692ce65682d93e894a06f9485a9595c2768fe0ddc7c6f7e46a13"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/bf94bb3e3723155cdefae4dd3588663f15c9df0341eea61d173f7249665c0b03.jpg",
+   "bytes": 5832,
+   "sha256": "7cf0bffc94be4d3ee624cd1be3b2625e033908f1201e555c6fe57cec59722eec"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c02e8aef4e2763a92b624566041b3414e3a8a707fb852a06ae4fd97cb426347e.jpg",
+   "bytes": 2425,
+   "sha256": "8182ac1cdade1437c6341046c5a50d5e47a3aec669418b51c95c5f3768522618"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c152d9c31ddb35f8d93a1b2c509bc8454162d1ace173b0cd9accce48f49badf2.jpg",
+   "bytes": 2054,
+   "sha256": "a6b8a5b58987f302025c0e99a11b7645b0d494cd4cf8ce1488473c7e42a3a581"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c20db91a2daf544d67a1bb866e36d287793d069bd3a15f0191a9b077ac219a13.jpg",
+   "bytes": 7566,
+   "sha256": "d1437d50f1fd2e1ecfd4993402af74d010841113d1f9b52cf218d2aafaeaed8b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c21664761c3485f006c6735ea859327aa6e2edde365f58f8695370b72f14532f.jpg",
+   "bytes": 2244,
+   "sha256": "39d77920c44ad729b4654a30bdabbdea6676a45d6ba6d41b054b6792509c47fa"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c2eb5d4728c4be93cdd1c3ea5878be3a2a3ab924da70d2985b597e72974a9e88.jpg",
+   "bytes": 5248,
+   "sha256": "d286c4d1af2043a412a94c559aba97642b3311dd192bd666bd1c763774c9e4b1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c4ae2672d69ee4150be4c34a646b3bb36f1c0f65a7a86690266cb179d0d46b4a.jpg",
+   "bytes": 112765,
+   "sha256": "2e474efe8e7625239e00e427a9bb72c632631ddf407d57fb4e5e0286b20239d7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c4b33e3114d39203ee69930119ddbb79555335140abf3a4f8d2c6c343e6a5f19.jpg",
+   "bytes": 2261,
+   "sha256": "c9700f64709b8684da02bee95211f332ae65e9289d70c5ab350b4c6f805f7251"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c4fd29d3f09e954f0ee656124df690e0a0eb4195f8ef4a1cb5de31a0cf22951c.jpg",
+   "bytes": 2516,
+   "sha256": "28dbf27395646a5700cb6c99cf58525d45ec9ccb9bb834091fcbe60fa73ddb95"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c56609a7edebe3c7614e1f3b4d1dd9b3cef42cf1eb17306883acc578e4c4751f.jpg",
+   "bytes": 5798,
+   "sha256": "a95c24f514dc0a8c7c4fdc77637da1fda8bf3f2251ecb25c7313d4282f6da102"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c5cda2a4981c88ffc6e570138cfa75cc58bf5af9609e069199c2f86c96f7016c.jpg",
+   "bytes": 2464,
+   "sha256": "fecc2e9c8302ad868dbe55a57c01953ad5799ddc25aff4f9c4fd6537da89903f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c5ebd48723ab4a528c805c5bf5799bfd33a55a8e08349cd6a04f19ea5608655e.jpg",
+   "bytes": 67528,
+   "sha256": "9eb23c41050c5a6c7f5d473d3b9e5db4f183c88434b5054df527b0293b3f0918"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c621aa198af89da60b6ea69f7ab964cecee794bdc481d77c6c609e53d4c6c3b4.jpg",
+   "bytes": 3389,
+   "sha256": "70d54428498b3686f021e123cb3b281f52dada816f513f8af2d90e8afa0447e5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c71bff9ffa7c88d96db8a5c27a464ae4c04d55b560ded68d7bc7e57c871c16ed.jpg",
+   "bytes": 60262,
+   "sha256": "e5246bce3dafcfcc092a48797b7037268d58a8dd869617e1358e18034dfdd48b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c83e239edd9ab243769276d535c50f61f3a70334ba88ed8f3c6e35edadda9572.jpg",
+   "bytes": 19487,
+   "sha256": "0c0036f150c91efd5251a4c22cd0ee79fe8e0efa985cd124ef88750ed42694e0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c86596c45b60c0f0943c60a61beeca75b8a80aca2d323052575ebcd2305d579b.jpg",
+   "bytes": 62423,
+   "sha256": "0e974be0e07bad773df654f913c0003a5d265e41e895aebb0fe10230b282e750"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c924b50a89e1b8bd52e806a332b5912b99077f1b5fb48e782ed8cec7646bd1f6.jpg",
+   "bytes": 67385,
+   "sha256": "8a06c9203abc23f447e4fa7d3a87f6cdc12931e96a9ede6e52d416e7d25c5fac"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/c9fb93dcf5b4d3f423021fd88d7a5aa972ed947a35eec7e0cbd878316a955c86.jpg",
+   "bytes": 115403,
+   "sha256": "0012d892d2b3f5b34b2af7cb03f64e810c92071e46fd92377e8d022557b1c7a7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/cbe29ca1dbd3e0b145d2afed4c6d53d26bded0f7923484019f94d33ef522ff9d.jpg",
+   "bytes": 2137,
+   "sha256": "7b5fd8f3cc3640279f380c852d2262aebb6e6e0d08ac8b385bf97d34c6dc397a"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ccae09e1fecf50829185baac99342eedd0a41cd47672be50110e19d52f14a3c4.jpg",
+   "bytes": 4873,
+   "sha256": "41a67a26041bbfc6f904716c549380ae33f73e5b25142b7647a2943b1c7459de"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ccb601aca16f4ba0c3d69875a51c2ea120423cfa448576b7a23612b016b8e85c.jpg",
+   "bytes": 2717,
+   "sha256": "75902bba75533cf880115c34bfdd2b817a8964ed3d7376096385367ff5aa58ff"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/cd5a82ac9c147d513e788061c27ebd048ea7963f6ccf6c5a0f21bb926998caf8.jpg",
+   "bytes": 2778,
+   "sha256": "5085a4ccc308b19df55696707b21da6113bb99ef78b21612f878eee90e6afec7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ce4a0b31243a43f7575d70e2c27270f719f82d088bfa740baaa09c8f1ab4526c.jpg",
+   "bytes": 24759,
+   "sha256": "be76b0bdbed9c0df6f9410a0085cbdb9c970cb58df2038b25c5b6667a6e36d5f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ce507c17f330548c33eeaa40ef56026940bee7ccd5c0d814bf09216fd43eea92.jpg",
+   "bytes": 3033,
+   "sha256": "c3dba5024ea99a51b060fe1cfc676320598ab95bbd65c1e39eac5b19f1e34539"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ce71e50171dc70a9b5eda89d53d016a2f90959e20b9669d6fa37fcb89e8b8166.jpg",
+   "bytes": 56487,
+   "sha256": "0a739bd8c0d83684fa936ca764eb3e669bec5d3a18b99a6276b83a61aabfd927"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ce73a963c528e2249d0a0c40d991965d6ae7b6812eed3ac048b267dc2942ad39.jpg",
+   "bytes": 5553,
+   "sha256": "decb99bf9018aa67ef1e6b3c2a459107127ec834402898a0552479fc3c1edb9c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ced3747f8d82b1b5c39cd1d619a367f3b4306b5abc3a24ae362e27c012ac436b.jpg",
+   "bytes": 31161,
+   "sha256": "6347fa933667271142fcafecd048ebfa4a00caa2069cb4e2cc708bb4c1ea285b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/cfaa3106ff098b448aed52cf468a1e5fb86474bec20a6a9066c8cd3a16b48735.jpg",
+   "bytes": 6283,
+   "sha256": "9e44321ffa0cd7ee888b88b2f9c19f88cac4bc88c65d85e3ad71664e0a559697"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/cfbf6b0fac2d8da8b97924d8b434535edad3491899fd2c043446214a69d74bb6.jpg",
+   "bytes": 1951,
+   "sha256": "0ca4223c595e9f0ccddfad3ce5066f103297d16d372cdd50c2deb875542c212d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/cfc7c09395b7a7680c04f4384f3df7507f099599f7090d427fb78939d5921eaf.jpg",
+   "bytes": 6744,
+   "sha256": "c8e33f34cde4d3efc58f34b8a450db5aff5fa645cf4a3eeb6c9e30c22b77c17d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d0113d5323f905b8e3f65bdc8b5c81ffc77bfb40815ee0d48cb8d90e458b2fb8.jpg",
+   "bytes": 2258,
+   "sha256": "b2852ad6e66db2a6dbbb7a290a52d7dad256367bb7108a210de76fc54e435c01"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d0403bf8e2f5596b4d02e8a0a8c39ff67b66ff552e4d8f08a3e5f83031b1400c.jpg",
+   "bytes": 113348,
+   "sha256": "52aa3d82b3a7472d76b803801b3c4a870e2e75d7fe548ba258309a8349bba8d4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d119e1c840213801c40c5bbbc4f1ca3b8dc8f2e28a7c8aa996be9cf4242d0932.jpg",
+   "bytes": 1837,
+   "sha256": "f868502b95980aba73b682ea9b55bf248daa307b2c2bcc0eb513423ea7226411"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d1a340caea5af0888f84bbaa59aaf74a671c36993a6e66d669a587176204f4dd.jpg",
+   "bytes": 7185,
+   "sha256": "e5e4a40abc5c81768fc30aa4816982ef7cb87bf86f44b105f4211492ef9cdec5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d270965803906ffc528eea91b0473ab801c82322b94f88b29a5ac3a2247ce514.jpg",
+   "bytes": 20136,
+   "sha256": "a43bd51e73098ff7f97d5c1f57014482d030203d2b2fee1c9d3572478c36c54e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d4279207be9ef88bcfb9fcd2261fa1eb49b19bad98952bdbad1d85111ab8c2e8.jpg",
+   "bytes": 88239,
+   "sha256": "1c1f19e460dcab5b8c2018d8cf8a06a27c89d44eb16cc8d8347cd69595999274"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d44a5bc1e678ee003c4b9b63b9d9868c6bb6d5f2c9365ab9687bc32d4c088044.jpg",
+   "bytes": 2032,
+   "sha256": "02003bb3ef86ee1d85b118d865f4e63bd16722cc8673048abc41ce0396d518f7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d45ef5d6adec019ec5b7fcc8da110601cff770ec1ebfc1389148a79c08233430.jpg",
+   "bytes": 6144,
+   "sha256": "f978007258303ccab534dae4905da199a2e3427061d9aaa5a7871705ae750886"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d70635a340de704b54c61158a5b8bcfea953e8a2334a54741d105f4b7b284f8b.jpg",
+   "bytes": 17965,
+   "sha256": "b90937ca96f59d0a605c0774fc31dd11e77e5f1d109b896e6b2a097d94ea04b8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d75d89c0b5627674232de9f289d28580ac4855c3eb5edd2c897f70546c81f4e3.jpg",
+   "bytes": 2226,
+   "sha256": "d7b655922de807e278de8942ba3a3a405ed452162ce9d97740e778e48c558bc0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d7ded5bcc744290b185f2d804bd172b331e19a2f8bafae841bdafc981011687c.jpg",
+   "bytes": 12975,
+   "sha256": "a8a552a6e089ea82a1b3b3ab5d2e75aacc942360aae21ac37ed60b081efc9d2f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d942ca972b01ac39853091c7e285a1fed2d7fa945ce949a55ba8c04eaf809c67.jpg",
+   "bytes": 102588,
+   "sha256": "d5811630572f580078cfae31639a6eb603ca0e55d52ed8b8664361ae32e9fb48"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/d97c3ef70c0359807763938c9963fbfa6eb716b266f95216f19511710e5a1ef3.jpg",
+   "bytes": 91204,
+   "sha256": "1bbedfca647daa6994cd42644887d3e5df833a3a868b689fae14167f3a572e59"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/da1693847cd4407a39a25a27d31a60fbfd0944697b7f18945339cb93c5a89d85.jpg",
+   "bytes": 2829,
+   "sha256": "e87dececc370fdd138609a19fccb76ae4a3bf6aaed58fcf759bb503ecea170a4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/dbaa57106c6e3d0bacf4bf009d7e728a7efd88911cea762722bb86b0653aa005.jpg",
+   "bytes": 2792,
+   "sha256": "275a6f5af0bce5fd5a3990be3f28ed8b6002397e02a81ac86fea03009dedc902"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/dbae25f56e88c6d65251742a2c4915f89c049890da2e839fb604f8db86b6ae08.jpg",
+   "bytes": 2351,
+   "sha256": "88c41111c9a899ba5ade212c6a6b05d64fa267e62d0ed1895fd57e5384f9f9ff"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/dbbc2fcdec423869335b4dac6ff58e4347095daa3e6bd4a3e1b991b89a4ca8d3.jpg",
+   "bytes": 2841,
+   "sha256": "50bc514193d8aa3590c406724c8f2d09f92c320a49750661139911755c5093c7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/dc116a476a93d4596aa57fd505e67c56b42c28a96e1fcff05a55ed1517e652ce.jpg",
+   "bytes": 2324,
+   "sha256": "f4daf82195e5864e0a1050b099b53aa7b63f12d9c8b16bbdd3effb34d9f2876e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/de276399efdbd0bb89c929b7482af5eb83b1c0145b77a95f0fda943c4504c5c0.jpg",
+   "bytes": 47901,
+   "sha256": "d2ad2881bf74c689bf8acd4097baa45aaab0204cc756a0ba2cab13ea140456aa"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/de6292c53bc9442180c57a1dc55461fd51a36297495668c1fe0505dac9ce01d1.jpg",
+   "bytes": 241951,
+   "sha256": "11c79683a05bb9ebd0987b366eff15032ed416e3879a62d9dd69cb3fbccc02dd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/dea9d898b61f5b4e8985b688b4e095a30773080ebbf8c3a5e5820295194899e9.jpg",
+   "bytes": 46146,
+   "sha256": "ebe3bb4951940bce93764c8178ddbb83acef191d3e31f0f1c4ab2b87860e3dcb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/df2413bf786a9e1d60b69ea7431cb3e15363db9d335460fb49eab0e5dc730c4b.jpg",
+   "bytes": 7249,
+   "sha256": "901cea0790c22612ff7f8ac65780033c4703bb0d77d2f3bc1947abe926f6b896"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/df3ba57590eac43c5140d22db9ce6b788e3a3586e260a01c4d2351eb544c0ff2.jpg",
+   "bytes": 2480,
+   "sha256": "7bb9339f8a71281b1f341ab81d36443c6fc2bfa70cc8af80d7c8e5d2612c5865"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/df46ab6d96b70d3a9cd5c3994a89b648b491c4ebbf862911edca7121fa71588d.jpg",
+   "bytes": 6848,
+   "sha256": "5bf000ec56d0b87bf422e1e72c0db689062f7a611698697198053328c7b6fbfb"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/df8d60ea01bbec5c67f3de9504a68613f60118ebe85980e93c18f0252d79182f.jpg",
+   "bytes": 60197,
+   "sha256": "3d1a098bea0ec53fceb594ca29b7f70a262e1eb1efc6d4b85e52c2800c9212f2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/dfb3c4becefbdc784c89b519d66e2cf32747012029e27e771336e7015c2eacc4.jpg",
+   "bytes": 2567,
+   "sha256": "eeaa77947567f495670cce419cc45a4a2482fd1c0a262bb5dd60f53a3e707d3e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e09d73b0513ff806a1ad1a61b5084c3a162b4349225b79de0d9e4291143dd6ae.jpg",
+   "bytes": 47476,
+   "sha256": "769cd5081b4018689164322502150ff84393bc486e45a08c22a2bb516f411c49"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e1b9ce4f110ba26a250d82aa9366ef55b4efb8943779aa835c72e33149f40fa9.jpg",
+   "bytes": 2613,
+   "sha256": "72ddbd1ef0f2fd48879b92475437a429a464f5117eccaf338dade9f7094a11aa"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e266ad7da186da3e4a409bbde4a0e3305a021ec264941b108b9e694f4352ce95.jpg",
+   "bytes": 5318,
+   "sha256": "abc2c730470fdf218f40c58e003cf536a6a2c62ad7edb9793af9710e0e2ad9c3"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e33417c9c99c208c3395f7e2c5e51a52beeca282d84121c38cd7ad6e190d5867.jpg",
+   "bytes": 87571,
+   "sha256": "f10ea7132c1e676501f1bec1e89ffdd014d004651774404766c0c9df2209bc40"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e3e632041a74039f7add11dc1e39dd6cbc948b23656f11a4086effc4f29d58e1.jpg",
+   "bytes": 108353,
+   "sha256": "7edda4526f0e7b3b105d66fc8b5479a00b649054c1e1470f50e4acfcac77a816"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e3f0c619b740727a2ba33c24a3239327581a2f3950accb82fcecd2144b349d35.jpg",
+   "bytes": 2700,
+   "sha256": "16666a2f5f2f7decf0e5df68cf09763cee68779e4cca360608a62e598b5c047b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e47f9d079f193dba4aee1e60c262cabfc276bd7a8d084ebb0bd6e411b4559d99.jpg",
+   "bytes": 112683,
+   "sha256": "094972ae51b4f7137c6c44e72478659d8d1758d77bb3e04e3063416474b72ea0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e49b3582f2f36aff01147e6a751930ffaaeb33a5c5af31e235719c888b2e7865.jpg",
+   "bytes": 2512,
+   "sha256": "0da145b7023784c3fd2122184e1aad29d94433ec94018fe8056e68c1afa68ebd"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e5129c58c37280e0f9b1296b35477228d5bffbdd73c6e98b8f2f7694b7b735c2.jpg",
+   "bytes": 2522,
+   "sha256": "95d6758b9720fa12aedf02028fa9543d25eb28f90f228b52b5984ad5a213e9b5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e5a6967344a0bab154ab7d7d30051b9f76d35a3564f2cca21305490079491e1c.jpg",
+   "bytes": 46175,
+   "sha256": "751a4f6671b85c28f8448b0c4e6b517c44233651d024672c972e7493f22073a0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e5acebacc28b892a5f09c8f2abed52ff75f411d5d113798c83e0b7edfb449e83.jpg",
+   "bytes": 6874,
+   "sha256": "f2858d28d91b49a1c30094fedd474d725e4c32f044b3d66fede335472df380a7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e6a86dc1f028d5cc93b2b0e690691be4e0546207ad4092ed2864cea80d0edb47.jpg",
+   "bytes": 1815,
+   "sha256": "cf7aee4df3411dd0b10ffc3d7a226b19795fd54a499da98019cd8a982ea6501c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e75906fe335fa578231bd4cdc2304f8b4e7700bb72334c5a5549cea944186ac6.jpg",
+   "bytes": 68853,
+   "sha256": "26a6670cf2144f3c2b4b68af69913945159b0052f76461b5c520686472c49941"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e86e21d1b1dfc7691b37bc08e134addeeb7a24c8ced23ca0533b33a5e74ecd78.jpg",
+   "bytes": 7329,
+   "sha256": "5ff78a691f0b82ab93171fcd91f2221ac3c8688c38f0d3e35f78a4b7556070c0"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e8d2259e6bf8d784bcda5c7fb7b630717944bcf75160bd229299cd51d1c03456.jpg",
+   "bytes": 3096,
+   "sha256": "013ba481455c4602f5118d419eaaa14dc2cd3acbdec7c6aa203517f7260bc66b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e92220f21c45010627b7dc7745f82e3145cdf2f7e568f85062af61286cf4ac6a.jpg",
+   "bytes": 6156,
+   "sha256": "437ae3c971b984bdcaec9d12a831a20e862a9721dfc2182d4f9b8fc30a1395fa"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e95dbf9975de88ddb5e7c99ecd66aec1589f2b478c5b5b8887ec19246f50bb93.jpg",
+   "bytes": 37599,
+   "sha256": "2f1924e1655eab2892b7b63a46257ee17c4b0bc1929374de41559104c480e956"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e98ac7bad052aaa76c9c92a3d89081be9999f0639751067d28c2898b9cdc4838.jpg",
+   "bytes": 1810,
+   "sha256": "0a640b1d93835442ae580cd33753504f31adaac4a86fd9b53c3ee5f60dde5cef"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e99bad4657e865c183a41a1aa3b6910919a3e1fe4aee4691783a2b131d7d684e.jpg",
+   "bytes": 81229,
+   "sha256": "59341586a373c5dfd0bd2689cc3ff752f5e74da0daca3673f33ee75f1e9f4d8d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/e9f6a042981ad29d997251b727132ff6111e45bfd038e20a7c810f9af6b60264.jpg",
+   "bytes": 4539,
+   "sha256": "5f27c70a88fa9de026f005e84e81406667aa839cb0366db3e3009ce7471202cf"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ea715c665f5e7f7b18de2f225a8361086831e4414e563d8b57769675053484ed.jpg",
+   "bytes": 213097,
+   "sha256": "d60d66311224579f8ad91656ac6e6195dba9c738ce1c5a501d7793c736eae091"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/eb309504a2b52d44e560b77b7771e45497ccd1b921b900cf0ad80fff03ade65a.jpg",
+   "bytes": 2821,
+   "sha256": "0728aae2b79c5e2c6eaa2c1da7c55355dd5fd0058be72c0ceed815f6640888d9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/eb4a6ce665e6e4546cd452548a4aa447ff44e14ac585f64a99d39fa4cbcbe9c2.jpg",
+   "bytes": 2958,
+   "sha256": "9d07c37373605cfd9f37e0d9477f4e32cd6ee45159481fba980cf2d743814cac"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/eb6b2890889206fc8c03541f0e208019662e924df21d02b107dfedf6ff7276ee.jpg",
+   "bytes": 2577,
+   "sha256": "9303c85c1a26c07c65bd2b0423a025dcd93f8705fe7da646a7095963cd043f95"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ebd2629b37e7398b5b391554788cd23eea6d177dcb7049131f0bb669b2aaa4ec.jpg",
+   "bytes": 44092,
+   "sha256": "96e3032749ab22bed90736b87c61335b4a50647ae8f811474d9b56100689920c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ebdc5e8d955963a234a8868aba61f039da514f22ffd8d66ea093ff09e3d34d37.jpg",
+   "bytes": 26744,
+   "sha256": "ed9cc2ea056224f1fc255e2007eaa901a35d56d6b6ed6a8c3d01f113deb35526"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ebec766d9e3a817d8397db22aaf839d7f89b6c69489df122b92d4680f9654f00.jpg",
+   "bytes": 23982,
+   "sha256": "9fad2b475719a144c5e67ca00084e6187be75b5d0b090aacf81567936824261b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ec4a49ed4a2ea99fbc437ad348d7b378a17e02069a443b5abde42899bdf70a96.jpg",
+   "bytes": 71766,
+   "sha256": "112f5323a8cbefb6cc6ce086e09ff65202867f2170138a7a2ef3e5c88816251e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ecc69f3ab770678466012c6f23cf8f04127ebb57f8543b8acadc5bc27b5ebc7f.jpg",
+   "bytes": 52455,
+   "sha256": "6bf514d4a8a4ef774659fb8e6c59e75cd7e05c4aa9e331cc1c07446cbbdd8928"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ecd4393bae48da79b362322121c05c0155ccdbf5392a879278c1afdb8a9e7a2c.jpg",
+   "bytes": 5337,
+   "sha256": "055baf61f1e5458c4577ba804ab359d6dff7744d8ac7e88efdb22ad3368da921"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ed8440c413067291ec16c518667f515df5a43b5cdabab6d8cb65021b06759b5f.jpg",
+   "bytes": 30974,
+   "sha256": "db8ee08e2be688c7cebb4172f3b97e61eeaba469e9348fb99af6364d10431b3c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ed9edc4eae5512049ac3de31d2b12208a961a6c300a5ca3bff84ed3a1f4754a8.jpg",
+   "bytes": 139672,
+   "sha256": "d958efe0bfd7dbe70c696623b8757d55faa0245eb417ec10a85c89c6039e2145"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/edd5c797bf849c1d86f93c3114bf24ad942e2a4002dacba4a005b27e6d701517.jpg",
+   "bytes": 80988,
+   "sha256": "0f64491028d1c16c061460d7bc57b72eae9c2feec07ac1f942ff6084f30dca4b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ef04952776167d0c091db50b442c171fc98ed4ca4abeaefe3b2ce56156198e45.jpg",
+   "bytes": 2232,
+   "sha256": "9467b303fbaa2550ebbda166b58d93c4072f8a4d69066a6c49c225815b5b1634"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/ef5ef4e0daa7baaaaa80535edd5f954abdb1441e099265c73f50a237b2105d1f.jpg",
+   "bytes": 113631,
+   "sha256": "de8969692780ec749f77b071914d9117081f7183afd02159ef67dd3659d99159"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f13f67ba7c4f3e0149af8396412ddf2f9335062b4fde45759cf87cd5285ef20a.jpg",
+   "bytes": 47603,
+   "sha256": "824574850dc17edafdc609a2ba118865131248d962826355bf897c3ba9295064"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f14c1b2a97ed27f490233b4c6e4d3b666de78a384fdb34c019d94baf02264a12.jpg",
+   "bytes": 120405,
+   "sha256": "2a61c77ffce499edec2929633e4dcae9318a9642eefb5ff77302f01d5f284566"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f1a5075a24bd280dcbb47383a2973bd6764abfcddd46726a94f724c74d17d882.jpg",
+   "bytes": 25320,
+   "sha256": "8c2d751e5274589d6856a1bc3c1af3a7c0453031a2838ebb2842d60c5e1757d6"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f1b07038dca59b853bb7980834c5522dd26190a203cf8a5765e7dc977d420a76.jpg",
+   "bytes": 76177,
+   "sha256": "90e7ba4257dbaf4888f50ae09389bfceffbf9497ecec02dbd4a2d5043bfb422e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f2db6e18170677be6c7c3cd2d5064bb2705034d2fd6e7f2b1120507fe26e238f.jpg",
+   "bytes": 29492,
+   "sha256": "ec5252684f11efa8ba60984c7d768e5d023c02b1aeccad58890cfd522fe92dca"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f301be86ddf2e1558ddd012e62b1965000a3bcd2927651a6527f8373b908373f.jpg",
+   "bytes": 31879,
+   "sha256": "e40bf963fd8708b8480bbf320a981cdc305576d2d4fa9a5602ee30d713871126"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f3104d680bb350550e3f45adf11bea0ac6a9fe329ec2e0dc06544cad770773ec.jpg",
+   "bytes": 98133,
+   "sha256": "d26d6614439fee34664ee909dbbd5dd937ff850e658d97e51e9790c8710a2290"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f43311629e8d4d5bf277d9323c0a93018504b485543dbc5669698c03a197e0ac.jpg",
+   "bytes": 2044,
+   "sha256": "f61a4175917db14de46d31828875d970dde937f7e9edadd92fdcf6e55f19c67d"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f4398f2a759539264daa9983cd24a9a1bb6bf0daa924ce1d41cf2162c4490e93.jpg",
+   "bytes": 9048,
+   "sha256": "43cdb882b1c32ae010d3e3a965678c59ec86a0bdd00dd8f0414d4e80de4d2a8f"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f45769091f27041aa1336bc7694c7a20fd0aee85f23d8729a93bddcdb7681a8a.jpg",
+   "bytes": 32038,
+   "sha256": "fbaf31f0063fe320a1622d641ebed46261061e26fefd63e82a76a9651532327b"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f49931fd8e1282917e1117b68ccced42ddb2b11da87d400113b282661dd4ffa7.jpg",
+   "bytes": 2081,
+   "sha256": "9d787d3a9774e9e47eb5ec489c2925dda05d06ad35fdf6cf85f22885966232ce"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f5932fb0d1047b9dc1cedcd8b604490d5eb51c48b7bbf4f9aeb9a44ae941c8f3.jpg",
+   "bytes": 17279,
+   "sha256": "12687f8cb86d4c6cc7b6baf04bc056e036ec4462dd82af8fc438e623505fc159"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f6c2ac57725e9075864eb8a5cb06b3668d85f0bb35977df5eaaf460ab478195a.jpg",
+   "bytes": 3454,
+   "sha256": "5a2a016aaa6ae159b7d3ba81912593cc17f93f6c7d25f127f7e039d3828af8b2"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f6ed3ea51494b1c0df46afc0f0b2819b70e2a53137f970e9de30a61ee0f47c42.jpg",
+   "bytes": 8400,
+   "sha256": "6e5fe255de883ec77cc275c2dc9a68224711d615cdd65f4705c6f7ec300e9572"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f71787b972890cd4371c6ee130365e20a9ec98fbaa71b0af85f6cb15d981e1c6.jpg",
+   "bytes": 2039,
+   "sha256": "5168e7b53bc9130512fc7c7e46bff0d5ca358a0dbf5491a4d27c87d4a3cbc318"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f796915c0d10a99cc442d70e44f1de136104d0d9f445be85b43ee4b0513100ea.jpg",
+   "bytes": 65468,
+   "sha256": "95aeedcbaaad8c79066d220d151b43661e44f67461248fb0965be6dd01be5ce1"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f9365fa3e3ddc0296e67e8c1965ce4e8ea30346a6b13d948c229fe6f68071bc3.jpg",
+   "bytes": 58917,
+   "sha256": "5fde11081f44e4c87f2006a3287e60e6d1454fae1f1fee2dfaeabff967d25da9"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f94afbaa595fd29f554d209ac29a11420e844909fba8e7812de5b7ffec22d6d8.jpg",
+   "bytes": 50777,
+   "sha256": "14d52d85e698a9e601566dd301dfc3b6893a883da85d1e8d75d0c151a036fbf4"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f982c27e4bc4b923fa9fb8017ccbf13b5e8d507c4a1e694c7396b3730d01bd9a.jpg",
+   "bytes": 5912,
+   "sha256": "e1b667c8550d11bccaac019cfe4306c61de8ecb6a20c9dd5d6fb50ba47fb0de5"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/f9efdfb2e88cda671690aa438af016925c840a75834b36f4d7475aaa9dd7ab40.jpg",
+   "bytes": 6425,
+   "sha256": "871c7de0b79a3761f7f24dad0ae768c526d64fa6c57b4f60dab00f33279a1a59"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fa5233136c785dff50b2b422e14e9234faaa59f4e8e1c9d564bfe550997d7555.jpg",
+   "bytes": 6105,
+   "sha256": "475e26d45de3f70309c477d670e0d857ca510c037cad57e19fe04f81766d6c15"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fab2f3d1dfb1fac79300d6057a3efb7e2c1a716be73de476573d6b0063bf1008.jpg",
+   "bytes": 14630,
+   "sha256": "cb8ca5386e373e64c8910256a4e7e72947bdf58c26ac73861b245c051b13f1e7"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/faf9995c8f176c2894cc06914f2fcbfcc28e2a229ee5bcd6934f41b54b8b8961.jpg",
+   "bytes": 143301,
+   "sha256": "39a5b2946615d410c3bac78743d8d45bd1c6bc6c9b4efa6269967c995ce63ef8"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fb1ea40ab3ffc4192f8ffacd23fc1fa31db27c38bba2b3a2fabb6092beca932a.jpg",
+   "bytes": 2869,
+   "sha256": "398d037d8adb8f64fc3c3b5bf37cea1ba32601d1d68324dc773e791c26290808"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fbfdc69246031dec76c5bfadf07a86e7e45092276b87521824a996129336a71c.jpg",
+   "bytes": 17609,
+   "sha256": "8350ed2d4625d195f8d96cb7148bad201eefc2fc0bd4cd03082a48528bb6331c"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fc3225c2223bcf6fcd879464b10a66fa3341517ef270ffdd3e84c715dd071e33.jpg",
+   "bytes": 64642,
+   "sha256": "0d7e6f9f959d034756d551c3d5b813b17aa54902fa5c3b80c7f99666997c0e08"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fd26f1a959a881622216cac9047eed7e9005e27669f356703ec1b332dc4a6dd3.jpg",
+   "bytes": 2417,
+   "sha256": "fc9e0fdc538db4ccadb3c7ab49e2a7a2e6cf3460308a8ab96f5f5070d8c64395"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fd9bfb214c006e0a8bbe94f48fc8cfc7a81a69a57984e6a98911084210c21055.jpg",
+   "bytes": 2347,
+   "sha256": "9c70870c51c4a5a65e21c323930a0626a0ce305208576ea7df7c5ef6188dacff"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fdbdda51db59e26b2301e3d23548decef67822a9009ce0b8979c8d38faa8a1db.jpg",
+   "bytes": 98321,
+   "sha256": "64373dc4ce43b75a5e850e40c6d600a2c263ff1ccfbcab4b8069c785457b6b2e"
+  },
+  {
+   "path": "batches/book-2012/02-sources/images/fdc447c50d6c364d6dd0f0385c25af747aea70eaca0f52abb4e3b239c59fdf9e.jpg",
+   "bytes": 30751,
+   "sha256": "fa9f950e77552c03e94e7edf077ed7773bd67d7b0a9d3c61af2929db164d9aeb"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/UNIT-INDEX.md",
+   "bytes": 10318,
+   "sha256": "00405bd0151b360d6545f97a3591b7dbdcc128f057629841fa8a3effa1f45d25"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/aztec-palace.md",
+   "bytes": 1849,
+   "sha256": "709aa32048e206838733afbcbda293a4cf6e56999f1065db19e3db18dc98296e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/carlton-cinema.md",
+   "bytes": 3584,
+   "sha256": "cadfd80caa2562306ce618e8f947564fdf71afbb67d0fee39e181e53e98bcd4b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/cathay-hotel.md",
+   "bytes": 3106,
+   "sha256": "126ad32542c1b042fd08dc0ad8fbb6f46e0a24e209475e681b205622e29c09b7"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/chichen-itza-temple-ruins.md",
+   "bytes": 3345,
+   "sha256": "35b28332786127a0a1cd45590e03a51b4a2a6cbf8f071defec664802bf3b5664"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/chrysler-building.md",
+   "bytes": 3021,
+   "sha256": "ca6188ff2e6f290757fd8678fdcd0590f9fe8f8a26ce10566240fb0ab05aba74"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/egyptian-pyramid.md",
+   "bytes": 4563,
+   "sha256": "4bf7e16ab511cca27e2b9a50073d29aebe94bce7ef357928adf7a58f1246f1db"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/egyptian-temple.md",
+   "bytes": 5599,
+   "sha256": "a614a50afc89f37914e7eb823744c4cd2653529b67600f2da1ad5816bbad8251"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/maya-temple-replica.md",
+   "bytes": 2742,
+   "sha256": "bfbe166afc7ad3a4118734681f1f7ffbcfa62af29739eb1863707a5e7cd88479"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/maya-theater.md",
+   "bytes": 3984,
+   "sha256": "e263b38af37f76be48320df6577128627f4501e7319956af96abbb7d9c9cf5c6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/rockefeller-center.md",
+   "bytes": 2865,
+   "sha256": "65df40ce8069a655294ae21705215788fd9223b02c884e92f9e34054011e2cb9"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/tutankhamun-tomb.md",
+   "bytes": 16497,
+   "sha256": "a13e78a7e1ecc7688834ad155a674b432f5ab8369f36eb7783fdba892bc23ff6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/buildings/villa-savoye.md",
+   "bytes": 789,
+   "sha256": "270766a97d64552f3ebdd26050493fae9fc1c323588b0d356d09bfe5fa00e191"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/art-technology-unity.md",
+   "bytes": 1760,
+   "sha256": "a5602c66fef949937d096a4cc749e8078a1afd04502585ac17178b7a8d8c7e68"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/egypt-architecture-three-periods.md",
+   "bytes": 9012,
+   "sha256": "2750e4cd010f3551b716b8eee4ba78655691ccae1cb61623d14ca874c8a69379"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/egyptian-light-cult.md",
+   "bytes": 19897,
+   "sha256": "c5a91825866d4fabaa247da77c2f2639e100601fe43a7a2fce9928834f9a1357"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/inner-necessity.md",
+   "bytes": 13478,
+   "sha256": "0ba80e9b66008204bebcdb603ab52c4a186dabb50c1e08b3019ec564787531ab"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/mechanical-aesthetics.md",
+   "bytes": 3911,
+   "sha256": "6e442587d5a8f2296bf3c507cdfc5520582123f9cff33a994c32a7ed5cd7cfe4"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/new-materials-vocabulary.md",
+   "bytes": 5392,
+   "sha256": "66ae0ba9185ffad1efbf5f5a5eb434721d00b6ac889137d4b6e1a0a90d99b67d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/plastic-authenticity-debate.md",
+   "bytes": 8560,
+   "sha256": "1f97efcd93d890094f693435d75b04a809b8783518ffadfafcf8a69d910d657d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/revivalism.md",
+   "bytes": 8580,
+   "sha256": "6979379947c3d794ceee2f2ebb19d9b587c51955441015ec1881f47916fd546b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/concepts/speed-beauty.md",
+   "bytes": 21674,
+   "sha256": "4bfcc762e202b0c68f903737e03bb739b41a2a90fb1b19fdef5394e7c1ea280a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/cultures/abstractionism.md",
+   "bytes": 3110,
+   "sha256": "dc7a7372a7b886e906d80dce3987e61d37027abc5043f115ad5e99c3a267e7ee"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/cultures/art-deco-movement.md",
+   "bytes": 4496,
+   "sha256": "2270a6f6e60a67994bd48d3fc680f305821bc5565b1df85fdc014b3f3edbc565"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/cultures/asian-art-influence-europe.md",
+   "bytes": 7876,
+   "sha256": "68e81b51180366fb4fbff8d5a2992c3aabb60095e60d984870fff7905c386437"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/cultures/cubism.md",
+   "bytes": 10095,
+   "sha256": "cd257b9dc58d72dddc8f580ed2441d4c62d4513c6609e7e5479501d5544ceb51"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/cultures/egyptian-revival-1920s.md",
+   "bytes": 4169,
+   "sha256": "00c8c979ce51a9a1c879c91e74e9a7f27836dd116f17f4950fcabc59c4dc666a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/cultures/harlem-renaissance.md",
+   "bytes": 2645,
+   "sha256": "01bb9ba6c0cb5101c0b34fa1b88e5c416fcd4be4eb989bb0ce5b5a11536ef671"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/events/colonial-art-exhibition-1920s.md",
+   "bytes": 6048,
+   "sha256": "cee0d26ae8fe43399d7b48509a1969e5fe0a480fd0402c4b0c4ff5f60420e275"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/events/international-colonial-exposition-1930s.md",
+   "bytes": 4190,
+   "sha256": "814f10dc92d50274b13e1232c658afdcceb70aeabd3ff07aee510467e47f2483"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/events/london-chinese-art-exhibition-1935.md",
+   "bytes": 7885,
+   "sha256": "e84706ec71d4cee229dd8d850f016857025839ee07441b223be94941a34b3a50"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/events/paris-1925.md",
+   "bytes": 3736,
+   "sha256": "e6b529a37e225d4ac9f57bc079fa4549aa6139320cdddcb781d96478b1923cf2"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/events/south-africa-empire-exhibition.md",
+   "bytes": 3038,
+   "sha256": "29f3dfb82b68c77014fd93f57088f9fb01516d6c93c2d8ccead129b9b4f211f2"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/events/studio-upside-down-painting-1908.md",
+   "bytes": 6135,
+   "sha256": "4992bb1834cba45d1d222d49d77d467d1deab771aa26d0771448d223d457f7ff"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/institutions/a-e-gray-co.md",
+   "bytes": 1067,
+   "sha256": "48e19b21cc453d3390bebdea92dc934a831a5940da519cc46ec437cf6d4450cf"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/institutions/bauhaus-school.md",
+   "bytes": 3606,
+   "sha256": "a8776ed967e76dcdfd6d7fbfa249b002ecffd42e2a80b218425bf967010a8eac"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/institutions/deutscher-werkbund.md",
+   "bytes": 2013,
+   "sha256": "acd64503a66006b131a54ed21bd3fa51e8e8c8ef4cf2ea0e3c90d31e0a382bf3"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/institutions/ferrobrandt.md",
+   "bytes": 4896,
+   "sha256": "87276e13ce4d64b29348fc9d0c388ca39b14270cab0993b4f434a35bbb790973"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/institutions/wiener-werkstaette.md",
+   "bytes": 2645,
+   "sha256": "b6f7d311c981318bf2787825f3064e33cf853b4d0cfba842c7023295d1686a54"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/alexander-lacovleff.md",
+   "bytes": 4938,
+   "sha256": "f09bf2a37b3d11a9dd66ea2df885e8409fa77a09a3213c750b297ce352c728da"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/balla.md",
+   "bytes": 6787,
+   "sha256": "7380517958895b8339a4b8f286d6b4a27d2dbaf74b823c00b9893d1879eb9912"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/bevis-hillier.md",
+   "bytes": 1334,
+   "sha256": "4c3e1bdd92b11c08983200c34561aef74e9c4484d2db397d27aaaf47369fc0d6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/boccioni.md",
+   "bytes": 8507,
+   "sha256": "d87661416663a02d51a19adf067c8f125e2d8cc77ed5712edaebbd9989b95195"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/edgar-brandt.md",
+   "bytes": 4983,
+   "sha256": "7069ce03015c95df1a83b78e228230674c9f551b943a8e84c43c2caa5538dd2d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/gio-ponti.md",
+   "bytes": 2671,
+   "sha256": "41f31cee30e8a0c8d8b20891d52384399cd7cb4dea3f5f35400d42059edd64a8"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/gropius.md",
+   "bytes": 1678,
+   "sha256": "8585b49381972c5e32a7e3148aeef3ed74166525698a0523119568a36d0c7eeb"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/henry-moore.md",
+   "bytes": 14512,
+   "sha256": "a83c58351fc6a4a6b4ea4f1f6956e7d0e6c01eb1354565adc2cf83c8d5712335"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/howard-carter.md",
+   "bytes": 5056,
+   "sha256": "c1b9f4d7d676d6e7a1c45e9f8e322fc90df99533b531f6b270d557eff01dfa15"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/jean-dunand.md",
+   "bytes": 6878,
+   "sha256": "7d84aaf408ede3613963d2960bf4b908008d9a0b2ef4a6c2cd9aca5cbce5ecb5"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/k-braque.md",
+   "bytes": 8892,
+   "sha256": "997d996c42c19f0418685d276d92fa8adca8740fe58603feb020324d33a96a61"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/k-cezanne.md",
+   "bytes": 5287,
+   "sha256": "b5a567ccc56353feeb48a0f5afc23bd05393906a1eb453638ae14075b2dffec7"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/k-delaunay.md",
+   "bytes": 7062,
+   "sha256": "ca4f94863b398f404612919a35aed49e321bcd99860b104e56703ccef23502a5"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/k-kandinsky.md",
+   "bytes": 5873,
+   "sha256": "426723dfbfd2dab093ebf1520f54c28f62c2671fa1e33aa8028ae857d4ea64de"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/k-leger.md",
+   "bytes": 5223,
+   "sha256": "e671fae5c649b09144fd2903502802a7c324dd5571ca1c27e19119cfe54ba096"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/k-picasso.md",
+   "bytes": 4930,
+   "sha256": "3a029e2b437999f891d690c43f6c2fe64d7d9d039ddd1fc6c163950ec97880b6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/le-corbusier.md",
+   "bytes": 6915,
+   "sha256": "c2525c6ccab92ceba21745b3573d5dc186990412da76d31cada45069f948c9f1"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/ludwig-kasper.md",
+   "bytes": 6208,
+   "sha256": "de86fd8e16038c010484fea23d0804e016575f978943b548113225186264d022"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/lydia-bush-brown.md",
+   "bytes": 2460,
+   "sha256": "b4163a5962526b9e32e929d757ac35649cb2d216473d7c71f5fb6fcf55057dab"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/marinetti.md",
+   "bytes": 7878,
+   "sha256": "6135f13474a46f88e2ab632c2e103b0801bb73eb26875a06fabbf612e8385b3f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/paul-frankl.md",
+   "bytes": 6157,
+   "sha256": "c670fa13e297a7cac83662a9e844bfa2a8e33a1532e5d738b2ad0f4f427da1cb"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/persons/rene-paul-chambellan.md",
+   "bytes": 3119,
+   "sha256": "815e6a9eb78b4748d2ca938f71b0359e37c4d5fdacbf26e3505aad33461e98e3"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/places/baghdad.md",
+   "bytes": 3116,
+   "sha256": "8cc4a1f62c6d9326665d82de6f95b767af786bcfddd1dd646b04d7e3eae544f5"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/places/shanghai.md",
+   "bytes": 3884,
+   "sha256": "c586aff45c3ce520fd2e0475ca2b05058ac074b60be5e02d3d57913bdb000f99"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/procedures/leather-embossing.md",
+   "bytes": 1079,
+   "sha256": "98634e5cdd90d1427e4fad4fdd1352a0591152f2b5a2c36d44b3631e12ffdd36"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/procedures/oxyacetylene-plating.md",
+   "bytes": 7169,
+   "sha256": "36b36ca7d40ac3277844300cd01a6824efdca8c686e7e85b01cf78bdc8a0cf12"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/procedures/verre-eglomise.md",
+   "bytes": 20628,
+   "sha256": "47183de2687ffb260fa581e81ad32e16dcba30495e06895ec7102933cebdc780"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/concerning-the-spiritual-in-art.md",
+   "bytes": 6965,
+   "sha256": "0a0bd337ceab290df822ff2bb44674d6c6a167e8ca8167426dd7ee85d717f44e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/domus.md",
+   "bytes": 3311,
+   "sha256": "dafa8ae4b81331b24a6b353fcf574998abb116f56a796075090d700be37d0c1f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/esprit-nouveau.md",
+   "bytes": 4586,
+   "sha256": "8e1ea2a68df3961f220d4c603c7d6989444a83cfb35312144a1b06228c45465a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/fortune-magazine.md",
+   "bytes": 5120,
+   "sha256": "79f6a2a7267b858c2da8de2b20e7eb00d787c080c8042afb5cb768c2735f0d5a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/futurist-manifesto.md",
+   "bytes": 5226,
+   "sha256": "00e4fe399e8302c250ae72549506f04c37d8338b988bc9f061f61da061032deb"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/futurist-painting-manifesto.md",
+   "bytes": 4714,
+   "sha256": "e795c247863d7df9775fc57b247b7dd78b33d63cd22cd7965fab643353ac048f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/publications/point-line-to-plane-1926.md",
+   "bytes": 4280,
+   "sha256": "8b44fc51f237203af0ee43b2caf03742db166bf09b6a20b989592f1c0e57f588"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/analytic-synthetic.md",
+   "bytes": 5154,
+   "sha256": "8272ce9c0c431422166ddeae6ef7c828ed3f53dc353041e0b86dfbd66f2377fc"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/child-of-the-depression.md",
+   "bytes": 8453,
+   "sha256": "84288a262f4309d57e02ccb5c1fe1135ed8f4f58cb67dc18a07267641886e5dc"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/dragon-totem.md",
+   "bytes": 10313,
+   "sha256": "b6ec7dc6fdb9824b41b05e2a1101b0ed85e7e5e5d96b2f984d70741439106d8c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/egyptian-canon-rules.md",
+   "bytes": 15503,
+   "sha256": "9cb361d7ac31df1a1cbdf47d061005c2705e50058ebe9a1a44dddf4fe5e45fcc"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/false-space.md",
+   "bytes": 7439,
+   "sha256": "ab337818819b4f78c7f0484f430a86871cad24de4b12e821d37f1a82878d12f2"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/jade-green-term.md",
+   "bytes": 12031,
+   "sha256": "c06a12f8f8b3f9718b1540159359f8658a95284fddaed773021563b6a85f5882"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/point-line-plane-elements.md",
+   "bytes": 5299,
+   "sha256": "56389f8d314194d67e5aa216a1f063ce1ad65df3e308407749d62be64f017cd2"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/skyscraper-furniture.md",
+   "bytes": 4949,
+   "sha256": "71b83146ba18fff156d88e00645025b487ed2a7453850bd605e27468bc6ff119"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/streamline.md",
+   "bytes": 1811,
+   "sha256": "2ccb26d21501a36914b8d0f75401c7f9588b204b5d33e8c748ff6f1745edb7a2"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/terms/synesthesia-music-painting.md",
+   "bytes": 11387,
+   "sha256": "4e237c1787b617a3af15403b69958494d9ece007aa44f383aa0d5a225662e70a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/african-mask.md",
+   "bytes": 3286,
+   "sha256": "fe05d9ffa90609b2792bd4973918de5329e568a66805090638243039f836ca38"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/arens-slicer.md",
+   "bytes": 1712,
+   "sha256": "9a5226a81e665d6949b278068b553f86de3f32ee0c17a54863223858dd9ae72f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/book-binding-balthasar.md",
+   "bytes": 2312,
+   "sha256": "6ecf10ef4120a5403b61c4bce63d6ef3eecd4b76c8b06bc138e026d9143cd96b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/brandt-screen.md",
+   "bytes": 8858,
+   "sha256": "b7761c274d454e14ea2540b0b37010f41119998b5f93f67e6494b8e988c6cb90"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/bronze-vessel-western-zhou.md",
+   "bytes": 3234,
+   "sha256": "a3e828c6849f5ef6b21bb6d481154f739c45599562a3dfa70db1d20ef05e8ecf"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/cartier-egyptian-clock-1927.md",
+   "bytes": 3198,
+   "sha256": "c6a886bd1e0f1e49041b4f1786a1312456485951cbd8ceb29337e3a4b3942f18"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/chanin-building-doors.md",
+   "bytes": 3741,
+   "sha256": "f7395eb55214228bd8986139709cf4769042458e9b9e80c01d56c300d9706dbe"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/citta-che-sale.md",
+   "bytes": 12423,
+   "sha256": "a187b32fd7a17c057687bbbd84698099816710362d3dbd5fc0f1ae9e13b151df"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/congo-textile.md",
+   "bytes": 2363,
+   "sha256": "89375db93e0534e12b6b6208fab2cd788ccf6d222a62163f81d449c6759ca22e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/dunand-normandie-panel.md",
+   "bytes": 3242,
+   "sha256": "83ad6256848653e44b15dedcefb91d85f0d5a233a08801d4ed22e244c3edde9f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/dynamism-of-a-dog.md",
+   "bytes": 3073,
+   "sha256": "68248bb12d3072f4785044f6010ef1325f729e355d864353512fd159f2acb2a4"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/first-abstract-watercolor-1910.md",
+   "bytes": 5892,
+   "sha256": "74ad0aaebdf19a4c471102b47c6e5c1e5d2dbadfd609ae586358ff0d2beea028"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/house-at-lestague.md",
+   "bytes": 13753,
+   "sha256": "67f0e4f15c19478f35952101f7727e433a31d5dd990df3e9fd44c921b89bb70e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/keck-crystal-house.md",
+   "bytes": 5089,
+   "sha256": "6a098e889fb3b93abefc3bcde2e774a9d1124a68b44bb82c0ee73f92f8abad85"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/les-demoiselles-d-avignon.md",
+   "bytes": 11439,
+   "sha256": "63e6d7adc5303b69d6b07fd0713ca5e26472272bc82c4e86507a6c92eae61905"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/rissa-in-galleria.md",
+   "bytes": 5906,
+   "sha256": "318c6027548c16a90b1a2262e72010adeba21e56bf1ba0ae9f444feb17ce0b9a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/short-tunic-egyptian-embroidery.md",
+   "bytes": 3206,
+   "sha256": "6c4c9dd00c2848fa3aed753cdec7aefe8f2457972e7c8f431cedd61a77286ca0"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/shrine-panel-japan.md",
+   "bytes": 2185,
+   "sha256": "f4dab60aa72fd1dd6f7c2cacc32b2d9262fc62baf14d249d08bd2f398750567a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/stati-d-animo.md",
+   "bytes": 7826,
+   "sha256": "c097c997844c4758d862864655309cfee99dd9e75deb199970ee8962c6951f5d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/suzuki-cabinet.md",
+   "bytes": 2147,
+   "sha256": "4d3516ae9122917216b74f78e4efb6afa05ca4a13ccba45eb9900d1cf16b67be"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/tea-set-gray.md",
+   "bytes": 2209,
+   "sha256": "5d59f8d210657d5601d3334bea60db0be86d30f728c3350ee66b28c937988617"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/tutankhamun-gold-mask.md",
+   "bytes": 5925,
+   "sha256": "d7471808df4e3e800180a3615d63af18f2f007daae525a05224dffbff956e881"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/evidence/works/walter-teague-concept-house.md",
+   "bytes": 5155,
+   "sha256": "a79ea38af5b0923e1320481f2575543d89d86dbe4a54e1cfb5a4fd460e33b978"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/figures/ch1.md",
+   "bytes": 2661,
+   "sha256": "cdbb3abc2928d7bf792814f98c7a77cbb076345567aed7c1c7d47efdd15101c8"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/index-stats.json",
+   "bytes": 221,
+   "sha256": "b9901fd71c4fda3743d316d52a390e2d9778ba5f710fddb27ff35a550c22f541"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/aztec-palace.md",
+   "bytes": 1722,
+   "sha256": "9b08b0548528ca656bb65695c6247302fafbd7d58f4a67770a09eb3a8621282e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/carlton-cinema.md",
+   "bytes": 1692,
+   "sha256": "9055adf3904d270ba8319753b2f69ccdb01e763d9f5570bb24450f62ee3064d7"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/cathay-hotel.md",
+   "bytes": 1268,
+   "sha256": "4fb1b6d3187fe40798a75dcddbc074da60721d2097e67d2484d2918c8e5e9d03"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/chichen-itza-temple-ruins.md",
+   "bytes": 1712,
+   "sha256": "13b29f88a85dd1c4de26a145fb9bc31b38aaea6249cedd65c4b2e56f968d5cc7"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/chrysler-building.md",
+   "bytes": 1273,
+   "sha256": "2705929242d1fb84ebc3b23f38528328d56162fabd8da12088515f0554cd2b1d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/egyptian-pyramid.md",
+   "bytes": 1940,
+   "sha256": "c44e0d4c5a38f747d05c828524537ad34e04ad240bd1ad6d4227f24adb106fba"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/egyptian-temple.md",
+   "bytes": 1775,
+   "sha256": "3de17e502ac488f2552f01276a523148ef55f94ee73f19137b2c3797a4470227"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/maya-temple-replica.md",
+   "bytes": 1704,
+   "sha256": "e3b521757ae44f3e8112f5cd31ef0ce693ebbb0712e25a6bbaf1e68db60dc5a2"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/maya-theater.md",
+   "bytes": 1664,
+   "sha256": "ce2882db9ef024b9ab75fb9f4a1eb5cdd8d01a676b6af3c19f3dfceb5610e143"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/rockefeller-center.md",
+   "bytes": 1307,
+   "sha256": "5ae8763fea157c8f9b2bf94dab029d627cff274913557f43144bbacd43bdc797"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/tutankhamun-tomb.md",
+   "bytes": 3139,
+   "sha256": "a7cefc17f5f95f4e0f0f2c4efe87206c8344373eeb8427fa9228f6172a0ce520"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/buildings/villa-savoye.md",
+   "bytes": 1042,
+   "sha256": "d7c50b56893445567aed4826d15b93a5b4cf2ba9fb9336e3918bc68ec955fd3c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/art-technology-unity.md",
+   "bytes": 1187,
+   "sha256": "186eb4a8db839f1d8bffc8da48b8650243674b5383fb9c0f86b2f03d97b1fdc6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/egypt-architecture-three-periods.md",
+   "bytes": 2730,
+   "sha256": "d73cd92c3a860bab56574b4e7206901d90f2cf47dc6cfaf9c59c225012f279a7"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/egyptian-light-cult.md",
+   "bytes": 2659,
+   "sha256": "d1f989087c06158ef1dc51ac5d7d77a1f1d165991067b4db3dfcdf16dd49eb03"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/inner-necessity.md",
+   "bytes": 1803,
+   "sha256": "da3070b128f3873c7a9fabd804576d7049aadb716a5cdf15f86edb31488a48d3"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/mechanical-aesthetics.md",
+   "bytes": 1241,
+   "sha256": "245ae1eb1eeefa70bae97d341e1c5903b52a63d884ab91f5e3ee2dcdcb67034b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/new-materials-vocabulary.md",
+   "bytes": 2199,
+   "sha256": "801a57d878fe1863ee8df05b220789a9c9111d4d067a6e1959b5c94e76db57c8"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/plastic-authenticity-debate.md",
+   "bytes": 2694,
+   "sha256": "bc1f1ca682724a4f0793ea244553a849b46ba44eb8e5d7a10077de09a31ab89f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/revivalism.md",
+   "bytes": 2532,
+   "sha256": "4bd3f66581ba652991490eb40739872ae77f947ac2cb3ace1b4c2e88bfc8a65e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/concepts/speed-beauty.md",
+   "bytes": 2113,
+   "sha256": "e0242310aa7e21eb6b309b8af849afb7fb44b1c027020e66758c8d7205b4c963"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/cultures/abstractionism.md",
+   "bytes": 1779,
+   "sha256": "9b43ff53e9554c1c61f35eede37a00c2f96734001b75670bf66f9273973d5b9c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/cultures/art-deco-movement.md",
+   "bytes": 1317,
+   "sha256": "f33a5c9de5b359d29c588268c457b4e970874197b084a2c18f5a625d81c0cbca"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/cultures/asian-art-influence-europe.md",
+   "bytes": 2597,
+   "sha256": "7634cb226b01463c71f15890ea3452db4c328658bb9f63f363bbc5180194345a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/cultures/cubism.md",
+   "bytes": 2750,
+   "sha256": "2ea4890baa7607968539261b1395d54d2698e7cc7526cadd4da8d204233e13ff"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/cultures/egyptian-revival-1920s.md",
+   "bytes": 2050,
+   "sha256": "f64afa82fdcd82d6b9c721bbe5ec0d4243e92b4edbf2a5e162da8dcc22de4c75"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/cultures/harlem-renaissance.md",
+   "bytes": 1083,
+   "sha256": "bf2b6455fec788690f2068b569f380dab8ad789cd5606e5ff662a68c0d39e50b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/events/colonial-art-exhibition-1920s.md",
+   "bytes": 1822,
+   "sha256": "602b69ee6f4fb9bbd1ff3bbd05d178b484674b86602a746f2bc9be409f2cf93a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/events/international-colonial-exposition-1930s.md",
+   "bytes": 1381,
+   "sha256": "5837d0503848bba231944bb143e90e74e30369eab07c2d5f2962f50d6783830c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/events/london-chinese-art-exhibition-1935.md",
+   "bytes": 1787,
+   "sha256": "88dc042e41b68079a6b4596e4efae4af7a4eb0f3199742e5bd5538b6325909f5"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/events/paris-1925.md",
+   "bytes": 1273,
+   "sha256": "e11f4783d8d43978831a53298a870193bd9196266450a3d2578d042e7050616a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/events/south-africa-empire-exhibition.md",
+   "bytes": 1165,
+   "sha256": "50544fadb25d407c7e9b8a22b78903f8a943e6e65df4727df6e3f0cc21639933"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/events/studio-upside-down-painting-1908.md",
+   "bytes": 1793,
+   "sha256": "5a7e23c73d83e319c37812006904671da2697292a2f839bdc221d9626f958bdf"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/institutions/a-e-gray-co.md",
+   "bytes": 1145,
+   "sha256": "ccf645097da46b5e05c1b92650fd16f5a4bbb8393fa9445c4cbbbd8c6bb39b06"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/institutions/bauhaus-school.md",
+   "bytes": 1261,
+   "sha256": "dbf0403518102c64dc3434c1ae8e84ab32e9267184f3da6a5d8f22d933850338"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/institutions/deutscher-werkbund.md",
+   "bytes": 1067,
+   "sha256": "bb00a1f0ca35678de31e5ee44835b238e580868fbc4d8be83fd666df2a6ec0fc"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/institutions/ferrobrandt.md",
+   "bytes": 1657,
+   "sha256": "00620f6d458abe0d4761514a74eafa40adfa6bf6822748564a9b4a2dd59f827b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/institutions/wiener-werkstaette.md",
+   "bytes": 1092,
+   "sha256": "2d723d3e230b589cea84823bb1b510e4de6f4857af6d8cc2db0ecf724170e407"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/alexander-lacovleff.md",
+   "bytes": 1429,
+   "sha256": "30b0f73b5ac6a6e381bc2b6cef632593ba6a02b546ba26fa58c12859caf04914"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/balla.md",
+   "bytes": 2233,
+   "sha256": "763eb269d2fe13451f69cfd6e587ddedd4b1a6bdc2066d8237d23610006c8412"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/bevis-hillier.md",
+   "bytes": 1020,
+   "sha256": "3c27a4dfc6e4878b33ac5ce85fd8a1f9a56c0e5175b1f7b29626f4def27d51a4"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/boccioni.md",
+   "bytes": 2808,
+   "sha256": "161c091ee1446bee6b527f393cc8e7b03834e9d4131c2aaf52f74a5e3eee491e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/edgar-brandt.md",
+   "bytes": 2194,
+   "sha256": "ab6b7debf03ec08a5496ef00b5a818f7eabdc9c3f769cfbb37b7ea5e7b4b85f4"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/gio-ponti.md",
+   "bytes": 1035,
+   "sha256": "2901db281240879eaaffe5aab5acda30b557c54e5ae9e37e7d99798942593787"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/gropius.md",
+   "bytes": 1375,
+   "sha256": "f21dd10c3c79dacafb737d7535319ad7cca8eedadc9856506eadf2727a357c63"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/henry-moore.md",
+   "bytes": 3680,
+   "sha256": "3f581e21184fc24ca0f52d761454dc0d014c17b0ad21878f42de909197abf6bc"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/howard-carter.md",
+   "bytes": 1159,
+   "sha256": "d2d89d7ed02481b8a36c724479cd15c45413395baf792cc2e79cac4bf6160ea7"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/jean-dunand.md",
+   "bytes": 2333,
+   "sha256": "0cf078f3dc07d6a7a830af31961964207c3aa52319533722743e5df30bfac789"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/k-braque.md",
+   "bytes": 2069,
+   "sha256": "541c0ad9bd962face223489ac1abcf30a69c4b7351b9478fb0248f08e0f3eb10"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/k-cezanne.md",
+   "bytes": 1964,
+   "sha256": "e8844266001fb6ee02dddf9953e76fac0fa37884262f5553bfc1a5ed30f2258e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/k-delaunay.md",
+   "bytes": 2115,
+   "sha256": "4fddfed938a9927c91f20ab02b074de19f3128a29eb73532c4062b3859a7144c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/k-kandinsky.md",
+   "bytes": 1914,
+   "sha256": "e8eead552162727863220033c42dec54e1a1f50ffe5b8ff3b54c1d94e31d6ffe"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/k-leger.md",
+   "bytes": 2171,
+   "sha256": "47b7ed17f78c000608b1883f4915861566e48b71fcc3cd7696c89be61e14abda"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/k-picasso.md",
+   "bytes": 2239,
+   "sha256": "e1920aafc3de334ca47107c7d9489f69313a3c78989cfa0ca6b4d7703524c5ff"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/le-corbusier.md",
+   "bytes": 1233,
+   "sha256": "3cb92231631cc73cbb37348d9fe99862e5bcdb3fea94428bdad3b7304fc6e29d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/ludwig-kasper.md",
+   "bytes": 2713,
+   "sha256": "1f9bb28ed6a32b903dbf34746529afde8bef2f480f98756c6fecfabd2e14f6fb"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/lydia-bush-brown.md",
+   "bytes": 1551,
+   "sha256": "946fe720db908edd23177b3a41343cfdb2627ecb7748971b6414b3f1ce4dca98"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/marinetti.md",
+   "bytes": 2398,
+   "sha256": "49c7c151288b654cfc55a440a054a1033c5d1489891561e943dc20ccbf5701e1"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/paul-frankl.md",
+   "bytes": 2426,
+   "sha256": "6f3f4595ebe3b4b4143851e1b848b72f2249571eb3612b0a7b434fdb6b0dd81e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/persons/rene-paul-chambellan.md",
+   "bytes": 1407,
+   "sha256": "9361915e79ded30e91b1699ff1cc08c57d3c309f36ecd85df8bf3cd0ad7b303f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/places/baghdad.md",
+   "bytes": 1133,
+   "sha256": "e4f5323a930ddebd8d93215ccdb7f40dc0212e463024486a2ced2f28125ffd24"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/places/shanghai.md",
+   "bytes": 1111,
+   "sha256": "522bd58e3e07943552afeb59d122f10a5a518e36ddba4641d0c92406be4f5a53"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/procedures/leather-embossing.md",
+   "bytes": 1035,
+   "sha256": "ecaa2d2f922434ac4f11c677fb2098221815ee73b63e35a335776ea1027bb589"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/procedures/oxyacetylene-plating.md",
+   "bytes": 1570,
+   "sha256": "e1b672f5ac6b6c1ef3c891e9651bdc3719ad22b52d69b97d62acbc5fc0ffceb1"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/procedures/verre-eglomise.md",
+   "bytes": 2862,
+   "sha256": "afcf74c3980dc834192e4d4344cadf737e2f219c098e3e354c067942ecb25892"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/concerning-the-spiritual-in-art.md",
+   "bytes": 1722,
+   "sha256": "a219b63dd22ab6e23d4468ff8b4135da687f88bce26dc939cd1d86950f113de5"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/domus.md",
+   "bytes": 1109,
+   "sha256": "7327ad67f13ac6bbe8e46f22d4abfba710deb5422e43d6bfd11194f607bb4008"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/esprit-nouveau.md",
+   "bytes": 1138,
+   "sha256": "6b1b16c5642c8e25f4747a466a70ac80e61a43419a71bf84085dc257ddb67b6a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/fortune-magazine.md",
+   "bytes": 1242,
+   "sha256": "84c5cae02ca0e99ebbc9aa250ff129eb9fbf827d4b2326f7fa8188bbdef7e361"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/futurist-manifesto.md",
+   "bytes": 1837,
+   "sha256": "bc29dd8b5dfeb0458d54926025b8699a59e4ddb5ac881905ec11de2393db741e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/futurist-painting-manifesto.md",
+   "bytes": 1738,
+   "sha256": "b32f8755f75d79ba52831179fd2fe5293e92e051c5b896598b06e7c94e1a3dfc"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/publications/point-line-to-plane-1926.md",
+   "bytes": 1669,
+   "sha256": "b56759329bbf76a3039a58ab24aef110a018610f565ccd85c2dabdeaa5f24df6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/analytic-synthetic.md",
+   "bytes": 1959,
+   "sha256": "9ec73c7680ffa8e00b43e04c14e6f4f744815260ba306a78166a25325e061e2c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/child-of-the-depression.md",
+   "bytes": 1670,
+   "sha256": "a6cfd793cf1e70b84349431c0c1bdf45ce3b20fe0c32560906e3978f3f1ea097"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/dragon-totem.md",
+   "bytes": 1346,
+   "sha256": "60de3c0e87cddf1d4714ac710702c53ecde5a38bb965178c6f4e3a851a59e449"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/egyptian-canon-rules.md",
+   "bytes": 2942,
+   "sha256": "80d41d2e35c8a9b4afe51f631f707b34a3c24e9928d1bf2470be96429c04b48d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/false-space.md",
+   "bytes": 1815,
+   "sha256": "620891040f02509e401f01e247f2d6f6565a19ff26cead29686e859ef963a707"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/jade-green-term.md",
+   "bytes": 1421,
+   "sha256": "6451cb9b4322dadcebf6893e6d4d84d80700abc495622bef89fd28dd08bf2b61"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/point-line-plane-elements.md",
+   "bytes": 2315,
+   "sha256": "f8573eed0c1da13c2f71b64aa467382ac49dbce222ff2ab031a932aca560e685"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/skyscraper-furniture.md",
+   "bytes": 1131,
+   "sha256": "2e5fb6d722947daf50c95801ceab436f24adc9527a3b76675dbf8aba31500df4"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/streamline.md",
+   "bytes": 1019,
+   "sha256": "7f299ba808a299fb26d9379572ce213d1e2c8f9ad78a11e607f43c89e6ca408f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/terms/synesthesia-music-painting.md",
+   "bytes": 1693,
+   "sha256": "098b8cd533467ebd78405d31d0840c05e6be8fa8958a91d1c7458732fb793415"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/african-mask.md",
+   "bytes": 1839,
+   "sha256": "81acab8492ebe486df9c7e17801b7d40b1026ce78469b201afbc2cfc468063d9"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/arens-slicer.md",
+   "bytes": 1029,
+   "sha256": "2895a2e0e13ad317901a6183952ab3cd029c7488fac6eef38ee15ae20629a14c"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/book-binding-balthasar.md",
+   "bytes": 1338,
+   "sha256": "09f483345ec750c18671d698a4e324009d836550837fe79006f26602c8bb7a8e"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/brandt-screen.md",
+   "bytes": 1718,
+   "sha256": "a3b1689d468fac7726b1691d99e653e56ec9d5e00444e17cc9abd4666d85190d"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/bronze-vessel-western-zhou.md",
+   "bytes": 1614,
+   "sha256": "2e77ec8a18a457c2e503ec170ddb63b544b9a0eb0dbe52a4d0f9f7e4c283ebae"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/cartier-egyptian-clock-1927.md",
+   "bytes": 1698,
+   "sha256": "98b06bc64560ef071228a30e2a8e8707e8e26f2f262de3ad92966f7ed20139fd"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/chanin-building-doors.md",
+   "bytes": 1915,
+   "sha256": "4e35817e5fb96b5d594ee13047072a0a3c19b7fe336795d0b65b867b4c9c3aac"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/citta-che-sale.md",
+   "bytes": 1882,
+   "sha256": "5ee86e5771fbcc1001ec48b811f8980890c9cf4b37d6176a560d9b097f82f197"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/congo-textile.md",
+   "bytes": 1504,
+   "sha256": "024c34a7a5fd4b1be9f3b6e86d4b19e381287a62acc339321174990e92dc4ac9"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/dunand-normandie-panel.md",
+   "bytes": 1677,
+   "sha256": "ff8d718f9df67f5437cc560f5e8ed3d9a4f8fb5992b8c2cb96404e413634717b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/dynamism-of-a-dog.md",
+   "bytes": 1692,
+   "sha256": "50943187a4af3b187888cd1d201a2b0a7bc3b10cf907f48e158adc775a1fd83b"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/first-abstract-watercolor-1910.md",
+   "bytes": 1846,
+   "sha256": "80a3665d6a7a5cd77c47a36005efee1f1de5f968beead2a73f72c0c9971cca21"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/house-at-lestague.md",
+   "bytes": 1739,
+   "sha256": "005806eef9b829a4458b57646664a228d862e787f02a029c7a936ad0a03b2e6a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/keck-crystal-house.md",
+   "bytes": 1643,
+   "sha256": "1038b1da2757e0a9933845117dff4d396654806895d599a064953874c9f0d46f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/les-demoiselles-d-avignon.md",
+   "bytes": 2116,
+   "sha256": "d9b4b4790e678d8d65401b15772711e513610f3437ea33dcb1c1f321a659b420"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/rissa-in-galleria.md",
+   "bytes": 1699,
+   "sha256": "3184711965acf0416e02d72eb7a7a309566044ea62060146f912e5101043247a"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/short-tunic-egyptian-embroidery.md",
+   "bytes": 1554,
+   "sha256": "715402a539548264fb21b5c3c39d2d3726a29a7130a226a6d7e55e8646d9c939"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/shrine-panel-japan.md",
+   "bytes": 1315,
+   "sha256": "93d7cf5c46d99d82570bb00f23239b044e486acf9341af9374dd6f45d59de349"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/stati-d-animo.md",
+   "bytes": 1520,
+   "sha256": "851fdf7a6d4a1ba894b82cfcd8eb4dcc4cb46e136fb85ec2cf5b8d9447f9ce19"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/suzuki-cabinet.md",
+   "bytes": 1098,
+   "sha256": "616eae2b534839aab3a09fb5c041828fdde27962cee0a577f3241c132c7320b6"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/tea-set-gray.md",
+   "bytes": 1322,
+   "sha256": "a1bdc13276b5f3b6bd3ba0a6fb480c3b5914e9d0ab2d8f3bb45907ec747ce2c9"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/tutankhamun-gold-mask.md",
+   "bytes": 1674,
+   "sha256": "4d4d421a1f4fd6664f6413950e5ef64e8ebf2eb0c5a1c503a578259a8999560f"
+  },
+  {
+   "path": "batches/book-2012/03-knowledge/units/works/walter-teague-concept-house.md",
+   "bytes": 1429,
+   "sha256": "0e488d97af4c4d85c803f8f023b38a3fc42d110add312d1c2256a090960a8582"
+  },
+  {
+   "path": "batches/book-2012/04-processing/adaptation-stats.json",
+   "bytes": 286,
+   "sha256": "8ecdc4c3c19089db3d667f1e1b91b025e6b384c7fde33c66b5bd230df52c3ec8"
+  },
+  {
+   "path": "batches/book-2012/04-processing/book-index.json",
+   "bytes": 32434,
+   "sha256": "01afc67a72585da879098dd0edf1fc2291ac6668cfdcc049435847e9dd014834"
+  },
+  {
+   "path": "batches/book-2012/04-processing/by-source.md",
+   "bytes": 2926,
+   "sha256": "386958651935f171e8dda5be711f55da7c0b01f73b470fbd9c81d17c8c4aa209"
+  },
+  {
+   "path": "batches/book-2012/04-processing/decisions.json",
+   "bytes": 22930,
+   "sha256": "d743dd2342e78766a8be4c1f2764b3eb823c896e781a424cc05327ed3e270aa6"
+  },
+  {
+   "path": "batches/book-2012/04-processing/gaps.md",
+   "bytes": 1220,
+   "sha256": "94ade597e93d1b9cd39313e5ebcb598ec46abebe0f16f599e4fa6be4e806988b"
+  },
+  {
+   "path": "batches/book-2012/04-processing/relations-ch1.json",
+   "bytes": 15183,
+   "sha256": "fa593194d2e1eba3a5951b500fa4648138a782c5002fe8f867afa05a75eb0581"
+  },
+  {
+   "path": "batches/book-2012/04-processing/relations-ch1.md",
+   "bytes": 3923,
+   "sha256": "972bf444193afe8440a7f9d8f5265a1ed9ce1668546db334de59a23b0050823a"
+  },
+  {
+   "path": "batches/book-2012/04-processing/type-anchors.json",
+   "bytes": 498797,
+   "sha256": "ce77984d17f44418e8567bbcb6741faae861b3b6f103ba8150e91186facd7e1d"
+  },
+  {
+   "path": "batches/book-2012/04-processing/validation-ch1.json",
+   "bytes": 2223,
+   "sha256": "d9e03e9826ebe444d7108ba62566b1414c20db8d4349d6379d6bfbb0170396b6"
+  },
+  {
+   "path": "batches/book-2012/04-processing/validation-ch1.md",
+   "bytes": 719,
+   "sha256": "a4fbb16b297d9aacc1606e9f5fe1fab4dc14d30931d650c1037467fdd9e28745"
+  },
+  {
+   "path": "batches/book-2012/04-processing/validation-types.json",
+   "bytes": 385,
+   "sha256": "e57fdbb9d361e70b9998079904b58ba2a4259bbf54aedab714918626007842f8"
+  },
+  {
+   "path": "batches/book-2012/04-processing/validation-types.md",
+   "bytes": 187,
+   "sha256": "d4a8a9a7452176a486a9f93eb0955f27ccc55b8860b738a5e88e4fd98ff0cf95"
+  },
+  {
+   "path": "batches/book-2012/04-processing/validation-units.json",
+   "bytes": 470,
+   "sha256": "fe1639481b72695b62112903a7825f5c8ed63de69d9c8c94f8b187707fcdb57b"
+  },
+  {
+   "path": "batches/book-2012/04-processing/validation-units.md",
+   "bytes": 109,
+   "sha256": "160f0445ca7fd835c935fae52c32436acff37da0be642b103199275c97a7f327"
+  },
+  {
+   "path": "batches/book-2012/05-scripts/README.md",
+   "bytes": 1595,
+   "sha256": "e498d0e5645f2cb0c30643b12690c68b7ad97bf57127b02a94be8552c1c8e8cc"
+  },
+  {
+   "path": "batches/book-2012/05-scripts/verify_counts.py",
+   "bytes": 2682,
+   "sha256": "4bba791352f2a38e399462146729cf4887db6d78cbbb78e0759ce4e717ab5812"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/CHANGE-PROPOSALS.md",
+   "bytes": 5555,
+   "sha256": "a131fa158803a3e99d3b26134357959961b556cb658ba2aa2f81b2a2dec16f8e"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/COVERAGE-LEDGER.md",
+   "bytes": 975,
+   "sha256": "17d8aac761f7e1dca78fd540427390963abae90a4da209f10fb1ffab3615b5ab"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/SIGNALS.md",
+   "bytes": 8705,
+   "sha256": "31ad6815878f5453c7301a2b2db3f2a8258e96b44161c7db6197ac28ebbdaa90"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/TASK-QUEUE.md",
+   "bytes": 1058,
+   "sha256": "d5d88cc928bafff7c9d6bf3de1e021369a7d654f186ca233066878aa2c5dec99"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/adaptation-log.md",
+   "bytes": 2285,
+   "sha256": "dd3d10fc8932381007f207da5b4192fbd854dd9542f7d893649064d8ba27b94c"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/authorization-log.md",
+   "bytes": 88,
+   "sha256": "9e1e049b07bd1d28140d851eed564ed6e71c66c47d95c4af1ea546e0597f9825"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/ledger.json",
+   "bytes": 1696,
+   "sha256": "46a1b3ceaf790a1b292812ee6427681b40b9f3ced557c88fa6cfdff3ded97807"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/mechanical-adaptations.json",
+   "bytes": 2658,
+   "sha256": "97091954d01303e995182c9348148d1058d2ec5fa19406618786539631dee2e8"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/proposals.json",
+   "bytes": 4395,
+   "sha256": "80e3eb8a2a6c0186a3e0cd393597d80a17cf03f1925c3f1504244a4a58d73950"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/run-status.json",
+   "bytes": 171,
+   "sha256": "df603f319de060147dc7e76b9437f3db0489b66b400371f9b756da43fc723e36"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/signals.json",
+   "bytes": 8575,
+   "sha256": "860f2141d0a5fd4d2ef0022911b8c2c2a80b8c7c677a139f13952ed0b2e4a368"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/validation.json",
+   "bytes": 306,
+   "sha256": "d7179a82ae601d8a8087dcd10e72d29a90badb64164a38fdb456c1de6495f5a6"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/validation.md",
+   "bytes": 194,
+   "sha256": "0305f312a1e59ea6b1cf1cff006035f9607c58fa2f85eb7259913d31040ad821"
+  },
+  {
+   "path": "batches/book-2012/06-workflow/workflow-baseline.json",
+   "bytes": 3372,
+   "sha256": "92ad07488cef38ca7623ca8ed59bc088b51d3972c1abab3e32758e18e5c3ce0c"
+  },
+  {
+   "path": "batches/book-2012/07-boundary/BOUNDARY-REVIEW.md",
+   "bytes": 20961,
+   "sha256": "15f4bffd1e2a0f517c74886d5f81713d4e138fca0399831608c93b3ff517f2cd"
+  },
+  {
+   "path": "batches/book-2012/07-boundary/boundary-review.json",
+   "bytes": 38922,
+   "sha256": "b7417bce6eaa94553762997122006901578b65a9c840489509742bad5194cb29"
+  },
+  {
+   "path": "batches/book-2012/07-boundary/ch1-cases.json",
+   "bytes": 25855,
+   "sha256": "861e98cf1e4dd1908d2d539e246344883f54964f7bdbcbf05e7d61dbb1f2730f"
+  },
+  {
+   "path": "batches/book-2012/07-boundary/pools.json",
+   "bytes": 17586,
+   "sha256": "e7e0a96d669d1fe53e8281951612dde23645c281915f82378d55d2669d394e8f"
+  },
+  {
+   "path": "batches/book-2012/README.md",
+   "bytes": 3923,
+   "sha256": "28d975f52cb9973ca333566d0ab3144b0c331937c0418dc963ea9ebc6b793a1c"
+  }
+ ]
+}

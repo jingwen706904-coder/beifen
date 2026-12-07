@@ -1,0 +1,7 @@
+# 南非帝国展览会 · 证据
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-south-africa-empire-exhibition-001 | units/events/south-africa-empire-exhibition | 描述 | ADB06 | L1066 | 西欧和北美地区的装饰艺术运动成势于20世纪20年代，在南非地区则稍晚，至30年代中期方蔚然成型，其标志性事件之一是“南非帝国展览会”（South Africa Empire Exhibition）。该展览于1936年9月至1937年1月在约翰内斯堡的“帝国都市区”（Empire Town）举行，但“帝国”的涵义实际上却远远超过了这一范围，而指涉透过英联邦所能通达的更为广阔的国际空间。由此不难想见，该展览之举办并不是出于对欧洲或北美地区艺术设计情势的简单反应，也不是职业艺术设计师们的“专业”行为，而是某种意义上的“社会”行为或“市民”行为：举办此次展览之初衷是为了纪念约翰内斯堡建市50周年（从1886年开始 | basic_fact | book_ADB06 | — |
+| evd-south-africa-empire-exhibition-002 | units/events/south-africa-empire-exhibition | 时间与地点 | ADB06 | L1066 | 西欧和北美地区的装饰艺术运动成势于20世纪20年代，在南非地区则稍晚，至30年代中期方蔚然成型，其标志性事件之一是“南非帝国展览会”（South Africa Empire Exhibition）。该展览于1936年9月至1937年1月在约翰内斯堡的“帝国都市区”（Empire Town）举行，但“帝国”的涵义实际上却远远超过了这一范围，而指涉透过英联邦所能通达的更为广阔的国际空间。由此不难想见，该展览之举办并不是出于对欧洲或北美地区艺术设计情势的简单反应，也不是职业艺术设计师们的“专业”行为，而是某种意义上的“社会”行为或“市民”行为：举办此次展览之初衷是为了纪念约翰内斯堡建市50周年（从1886年开始 | basic_fact | book_ADB06 | — |
+| evd-south-africa-empire-exhibition-003 | units/events/south-africa-empire-exhibition | 意义 | ADB06 | L1066 | 西欧和北美地区的装饰艺术运动成势于20世纪20年代，在南非地区则稍晚，至30年代中期方蔚然成型，其标志性事件之一是“南非帝国展览会”（South Africa Empire Exhibition）。该展览于1936年9月至1937年1月在约翰内斯堡的“帝国都市区”（Empire Town）举行，但“帝国”的涵义实际上却远远超过了这一范围，而指涉透过英联邦所能通达的更为广阔的国际空间。由此不难想见，该展览之举办并不是出于对欧洲或北美地区艺术设计情势的简单反应，也不是职业艺术设计师们的“专业”行为，而是某种意义上的“社会”行为或“市民”行为：举办此次展览之初衷是为了纪念约翰内斯堡建市50周年（从1886年开始 | basic_fact | book_ADB06 | — |

@@ -1,0 +1,311 @@
+{
+ "batch_id": "ADBook-KU",
+ "system_id": "kds-15",
+ "note": "本文件是第二步的判读输入：每条陈述都指向 02-sources 的真实行，由 build_units.py 取整行原文作为证据。脚本不判类型、不判准入；本文件的类型与判断由 Agent 依据 type-adaptation.json 作出。",
+ "sources": {
+  "ADB01": "《装饰艺术运动》前置页（书名页、版权页、英文目录、阅读说明）",
+  "ADB02": "《装饰艺术运动》序《趣味与时间》",
+  "ADB03": "《装饰艺术运动》中文目录",
+  "ADB04": "《装饰艺术运动》第1章 装饰艺术运动的前缘要素",
+  "ADB05": "《装饰艺术运动》第2章 开端：巴黎国际博览会·1925",
+  "ADB06": "《装饰艺术运动》第3章 装饰艺术运动的地域展开（上）",
+  "ADB07": "《装饰艺术运动》第4章 地域展开（下）——美国：装饰艺术的高峰",
+  "ADB08": "《装饰艺术运动》第5章 名人与名作：装饰艺术运动的几许经典",
+  "ADB09": "《装饰艺术运动》结语 装饰的现代之维",
+  "ADB10": "《装饰艺术运动》后记、参考文献、人名索引、插图索引"
+ },
+ "units": [
+  {
+   "slug": "art-deco-movement", "dir": "cultures", "type": "文化",
+   "title": "装饰艺术运动", "name_en": "Art Deco",
+   "desc": {"zh": "20 世纪两次世界大战之间盛行于欧美的装饰艺术风潮；其名称迟至 1960 年代才被用来指称它。", "en": "A decorative current in Europe and America between the two world wars, named only in the 1960s.", "cite": ["ADB02:7"]},
+   "body": [
+    {"field": "流行时段", "text": "作者把运动最流行的时代定在 1910 年至 1939 年之间。", "cite": ["ADB02:69"]},
+    {"field": "名称", "text": "1966 年巴黎的一次展览首次以“装饰艺术”指称该风潮，1968 年希勒的专著为其作了理论界定。", "cite": ["ADB02:22"]},
+    {"field": "性质", "text": "作者称其为“多面体式的具有复合特征的艺术现象”，拒绝被简化为某一种风格。", "cite": ["ADB02:24"]}
+   ],
+   "context": "序《趣味与时间》：名称的晚出、时段与“复数”性质，是全书对这场运动的基本界定。"
+  },
+  {
+   "slug": "harlem-renaissance", "dir": "cultures", "type": "文化",
+   "title": "哈勒姆文艺复兴", "name_en": "Harlem Renaissance",
+   "desc": {"zh": "1920—30 年代美国以“新黑人运动”起步的黑人文化寻根潮流。", "en": "A black cultural movement in the United States, first called the New Negro Movement.", "cite": ["ADB07:341"]},
+   "body": [
+    {"field": "性质", "text": "美国黑人对非洲原典文化的寻根，把非洲与拉美原典艺术引入美洲大陆。", "cite": ["ADB07:343"]}
+   ],
+   "context": "第4章第 6 节：作为美国装饰艺术吸收非洲与拉美资源的文化通道。"
+  },
+  {
+   "slug": "mechanical-aesthetics", "dir": "concepts", "type": "观念",
+   "title": "机械美学观", "name_en": "Machine Aesthetics",
+   "desc": {"zh": "作者判定装饰艺术风格“在本质上是一种‘机械美学观’”。", "en": "The author holds that Art Deco is in essence a machine aesthetics.", "cite": ["ADB07:317"]},
+   "body": [
+    {"field": "根基", "text": "虽借鉴立体主义、表现主义、未来主义与构成主义，其根基仍深扎于“机械时代”这一文明形态。", "cite": ["ADB07:317"]},
+    {"field": "表现", "text": "现实化既见于新型建筑技术与材料，也见于把汽车、飞船、飞机、收音机处理为建筑的装饰母题。", "cite": ["ADB07:317"]}
+   ],
+   "context": "第4章第 5 节：解释美国装饰艺术建筑的形式来源。"
+  },
+  {
+   "slug": "art-technology-unity", "dir": "concepts", "type": "观念",
+   "title": "艺术与技术的新统一", "name_en": "New Unity of Art and Technology",
+   "desc": {"zh": "格罗皮乌斯在包豪斯魏玛时期提出的核心教育理念。", "en": "Gropius's core educational idea in the Weimar years of the Bauhaus.", "cite": ["ADB08:46"]},
+   "body": [
+    {"field": "提出者与时期", "text": "1919—1925 年魏玛时期，校长格罗皮乌斯提出该理念。", "cite": ["ADB08:46"]},
+    {"field": "制度", "text": "延请艺术家、设计师与手工匠授课，形成“艺术教育与手工实践相结合”的教学制度。", "cite": ["ADB08:46"]}
+   ],
+   "context": "第5章第一节：包豪斯三阶段之首。"
+  },
+  {
+   "slug": "chrysler-building", "dir": "buildings", "type": "建筑",
+   "title": "克莱斯勒大楼", "name_en": "Chrysler Building",
+   "desc": {"zh": "纽约摩天楼，比帝国大厦早一年完工，以不锈钢尖塔著称。", "en": "A New York skyscraper famed for its stainless-steel spire.", "cite": ["ADB07:337"]},
+   "body": [
+    {"field": "尖塔形制", "text": "尖塔由数度重迭的圆弧拱型结构组成，上以镍铬钢材为框架构筑连续三角窗，形如锯齿。", "cite": ["ADB07:337"]},
+    {"field": "用材与高度", "text": "整座金属尖塔用 27 吨不锈钢，楼高 1046 英尺。", "cite": ["ADB07:337"]},
+    {"field": "同类比较", "text": "文中以其与帝国大厦对举：后者尖顶主要以铝材铸造。", "cite": ["ADB07:337"]}
+   ],
+   "context": "第4章第 5 节：金属成为建筑表皮的例证。"
+  },
+  {
+   "slug": "rockefeller-center", "dir": "buildings", "type": "建筑",
+   "title": "洛克菲勒中心", "name_en": "Rockefeller Center",
+   "desc": {"zh": "纽约装饰艺术建筑群，被作者视为国际装饰主义终结与现代主义开端的转折点。", "en": "A New York Art Deco complex treated as the turning point from decorative to modern architecture.", "cite": ["ADB07:490"]},
+   "body": [
+    {"field": "命名", "text": "项目改为纯商业开发后直接命名为“洛克菲勒中心”，因当时风险几乎全由洛克菲勒一家承担。", "cite": ["ADB07:467"]},
+    {"field": "建筑史定位", "text": "既是国际装饰主义风格的终结性标志，也是以摒弃多余装饰为己任的现代主义风格的开始。", "cite": ["ADB07:490"]}
+   ],
+   "context": "第4章第 7 节：从歌剧院计划到商业建筑群的转折。"
+  },
+  {
+   "slug": "villa-savoye", "dir": "buildings", "type": "建筑",
+   "title": "萨伏伊别墅", "name_en": "Villa Savoye",
+   "desc": {"zh": "柯布西耶用以解决“纯粹私人生活空间”问题的别墅。", "en": "Le Corbusier's villa addressing the problem of purely private living space.", "cite": ["ADB08:320"]},
+   "body": [
+    {"field": "设计意图", "text": "与马赛公寓处理“私密与公共空间整合”相对，萨伏伊别墅处理的是纯粹私人生活空间。", "cite": ["ADB08:320"]}
+   ],
+   "context": "第5章第二节：柯布西耶作品序列中的住宅一翼。"
+  },
+  {
+   "slug": "cathay-hotel", "dir": "buildings", "type": "建筑",
+   "title": "华懋饭店（沙逊大厦）", "name_en": "Cathay Hotel (Sassoon House)",
+   "desc": {"zh": "上海南京东路原华懋饭店，即沙逊大厦、今和平饭店。", "en": "The former Cathay Hotel on Nanjing Road, Shanghai, now the Peace Hotel.", "cite": ["ADB06:798"]},
+   "body": [
+    {"field": "名称与地址", "text": "原名“华懋饭店”，位于上海南京东路 20 号。", "cite": ["ADB06:798"]},
+    {"field": "年代记载冲突", "text": "图注记“1929 年建成”，正文另记“这幢建成于 1932 年的建筑”，两处不一致，待核。", "cite": ["ADB06:828"]},
+    {"field": "设计与业主", "text": "由公和洋行设计，业主为沙逊。", "cite": ["ADB06:828"]}
+   ],
+   "context": "第3章第八节：上海作为“远东巴黎”的代表建筑。"
+  },
+  {
+   "slug": "brandt-screen", "dir": "works", "type": "作品",
+   "title": "五块金属面板装饰屏", "name_en": "Five-panel Metal Screen",
+   "desc": {"zh": "勃兰特在巴黎博览会提交的、由五块金属面板组合而成的装饰屏。", "en": "Edgar Brandt's five-panel metal screen shown at the Paris exposition.", "cite": ["ADB04:481"]},
+   "body": [
+    {"field": "形制", "text": "由五块金属面板组合而成，大部分区域被塑造为花叶形状。", "cite": ["ADB04:481"]},
+    {"field": "风格构成", "text": "融合工艺美术（手工炼制）、新艺术（花叶造型）与装饰艺术（现代金属材质）三种元素。", "cite": ["ADB04:481"]}
+   ],
+   "context": "第1章第七节：材料与工艺的表象问题。"
+  },
+  {
+   "slug": "arens-slicer", "dir": "works", "type": "作品",
+   "title": "削肉器", "name_en": "Carving Slicer",
+   "desc": {"zh": "阿伦斯与布洛克哈特 1940 年设计、霍巴特公司 1944 年起量产的削肉器。", "en": "A carving slicer designed in 1940 and mass-produced from 1944.", "cite": ["ADB07:44"]},
+   "body": [
+    {"field": "材质", "text": "铝、不锈钢和橡胶。", "cite": ["ADB07:44"]},
+    {"field": "收藏", "text": "现藏于纽约大都会艺术博物馆。", "cite": ["ADB07:44"]}
+   ],
+   "context": "第4章第三节：美国装饰艺术进入工业产品的例证。"
+  },
+  {
+   "slug": "suzuki-cabinet", "dir": "works", "type": "作品",
+   "title": "铃木涂漆橱柜", "name_en": "Lacquered Cabinet (1937)",
+   "desc": {"zh": "日本设计师铃木 1937 年的木质涂漆橱柜，以烟云雕刻与连续弯曲木材构架著称。", "en": "A 1937 lacquered wooden cabinet with cloud carving and curved frame.", "cite": ["ADB06:857"]},
+   "body": [
+    {"field": "装饰", "text": "拖尾式烟云雕刻，涂红色、橘黄与金色，与家具曲线相呼应。", "cite": ["ADB06:857"]},
+    {"field": "收藏", "text": "现藏于京都市政博物馆。", "cite": ["ADB06:857"]}
+   ],
+   "context": "第3章第八节：日本接受装饰艺术流线造型的例证。"
+  },
+  {
+   "slug": "bevis-hillier", "dir": "persons", "type": "人物",
+   "title": "希勒", "name_en": "Bevis Hillier",
+   "desc": {"zh": "英国艺术史家，1968 年著《二三十年代的装饰艺术》，第一次提出“装饰艺术”概念。", "en": "British art historian who first framed the concept of Art Deco in 1968.", "cite": ["ADB02:38"]},
+   "body": [
+    {"field": "生卒", "text": "1940 年生。", "cite": ["ADB02:34"]},
+    {"field": "学历与任职", "text": "毕业于牛津大学马格达伦学院，1963 年入《泰晤士报》工作。", "cite": ["ADB02:38"]}
+   ],
+   "context": "序：概念史的关键人物。"
+  },
+  {
+   "slug": "le-corbusier", "dir": "persons", "type": "人物",
+   "title": "勒·柯布西耶", "name_en": "Le Corbusier",
+   "desc": {"zh": "现代建筑运动主将，提出“住房是居住的机器”与 1926 年“建筑五原则”。", "en": "A leading figure of modern architecture, author of the Five Points of 1926.", "cite": ["ADB08:203"]},
+   "body": [
+    {"field": "经历", "text": "1910—1911 年在柏林随贝伦斯工作，1917 年定居巴黎。", "cite": ["ADB08:203"]},
+    {"field": "理论", "text": "强调功能至上与数学、几何计算，1926 年提出新的“建筑五原则”。", "cite": ["ADB08:203"]},
+    {"field": "著作", "text": "现代主义思想集中反映在论文集《走向新建筑》。", "cite": ["ADB08:203"]}
+   ],
+   "context": "第5章第二节：以“机器”到“神秘”的两期划分。"
+  },
+  {
+   "slug": "gropius", "dir": "persons", "type": "人物",
+   "title": "瓦尔特·格罗皮乌斯", "name_en": "Walter Gropius",
+   "desc": {"zh": "德国建筑师、建筑教育家，包豪斯首任校长。", "en": "German architect and educator, first director of the Bauhaus.", "cite": ["ADB06:108"]},
+   "body": [
+    {"field": "师承与开业", "text": "1907 年入贝伦斯事务所，1910 年创办自己的事务所，次年受托设计法古斯工厂。", "cite": ["ADB06:108"]},
+    {"field": "包豪斯主张", "text": "魏玛时期提出“艺术与技术的新统一”。", "cite": ["ADB08:46"]}
+   ],
+   "context": "第3章第一节与第5章第一节。"
+  },
+  {
+   "slug": "gio-ponti", "dir": "persons", "type": "人物",
+   "title": "吉奥·庞蒂", "name_en": "Gio Ponti",
+   "desc": {"zh": "意大利设计师，1928 年创办《多穆斯》，倡导“实用加美观”。", "en": "Italian designer, founder of Domus in 1928.", "cite": ["ADB06:390"]},
+   "body": [
+    {"field": "杂志", "text": "1928、1941 年先后创办《多穆斯》与《风格》。", "cite": ["ADB06:390"]},
+    {"field": "主张", "text": "“实用加美观”的观念成为意大利现代设计的主导原则。", "cite": ["ADB06:390"]}
+   ],
+   "context": "第3章第四节与第5章第三节。"
+  },
+  {
+   "slug": "deutscher-werkbund", "dir": "institutions", "type": "机构",
+   "title": "德意志制造联盟", "name_en": "Deutscher Werkbund",
+   "desc": {"zh": "德国的艺术与工业组织，其建立与凡·德·维尔德、贝伦斯等人的实践造就了艺术与生产技术的结合。", "en": "The German association linking art and industry.", "cite": ["ADB05:140"]},
+   "body": [
+    {"field": "作用", "text": "使德国艺术设计与生产技术获得一定程度的有效结合，本质上是在艺术与商业之间折中。", "cite": ["ADB05:140"]}
+   ],
+   "context": "第2章第四节：法国把德国视为最强对手。"
+  },
+  {
+   "slug": "wiener-werkstaette", "dir": "institutions", "type": "机构",
+   "title": "维也纳生产同盟", "name_en": "Wiener Werkstätte",
+   "desc": {"zh": "1903 年由霍夫曼等人倡导建立的维也纳生产同盟。", "en": "The Vienna Workshops founded in 1903.", "cite": ["ADB06:174"]},
+   "body": [
+    {"field": "职能", "text": "不仅设计和生产家具、金属制品及装饰品，还出版杂志，从理论上宣传分离派理念。", "cite": ["ADB06:174"]},
+    {"field": "性质", "text": "近似莫里斯所创办的手工艺生产工场那样的机构。", "cite": ["ADB06:174"]}
+   ],
+   "context": "第3章第二节：奥地利“同盟艺术”。"
+  },
+  {
+   "slug": "bauhaus-school", "dir": "institutions", "type": "机构",
+   "title": "包豪斯设计学院", "name_en": "Bauhaus",
+   "desc": {"zh": "1919 年创办的德国设计学校，1925 年迁德绍并启用“包豪斯设计学院”名称。", "en": "The German design school founded in 1919, renamed at Dessau in 1925.", "cite": ["ADB08:48"]},
+   "body": [
+    {"field": "阶段", "text": "第一阶段 1919—1925 年称魏玛时期；第二阶段 1925—1932 年因校址在德绍而称德绍时期。", "cite": ["ADB08:48"]},
+    {"field": "建筑系", "text": "1927 年建筑系成立，由瑞士建筑师梅耶任主任。", "cite": ["ADB08:48"]},
+    {"field": "理念", "text": "魏玛时期以“艺术与技术的新统一”为核心教育理念。", "cite": ["ADB08:46"]}
+   ],
+   "context": "第5章第一节：三个阶段与三任校长。"
+  },
+  {
+   "slug": "esprit-nouveau", "dir": "publications", "type": "出版物",
+   "title": "《新精神》", "name_en": "L'Esprit Nouveau",
+   "desc": {"zh": "柯布西耶定居巴黎后与立体主义画家、诗人合办的杂志。", "en": "The journal co-founded by Le Corbusier after settling in Paris.", "cite": ["ADB08:242"]},
+   "body": [
+    {"field": "宗旨", "text": "创刊号上柯布西耶撰文：“一个新的时代开始了，它植根于一种新的精神……”", "cite": ["ADB08:242"]},
+    {"field": "派生", "text": "其陆续发表的建筑论文后来汇编为《走向新建筑》一书。", "cite": ["ADB08:242"]}
+   ],
+   "context": "第5章第二节：柯布西耶的理论阵地。"
+  },
+  {
+   "slug": "domus", "dir": "publications", "type": "出版物",
+   "title": "《多穆斯》", "name_en": "Domus",
+   "desc": {"zh": "庞蒂 1928 年创办的意大利设计杂志，涵盖建筑、设计、艺术三大领域。", "en": "The Italian design magazine founded by Gio Ponti in 1928.", "cite": ["ADB08:452"]},
+   "body": [
+    {"field": "主持", "text": "1941 年庞蒂一度离开并创办《风格》，七年后回归，直至 1979 年去世。", "cite": ["ADB08:452"]},
+    {"field": "影响", "text": "被誉为不折不扣的“意大利设计史”，不局限于建筑题材。", "cite": ["ADB08:452"]}
+   ],
+   "context": "第5章第三节：庞蒂的“舵手”角色。"
+  },
+  {
+   "slug": "paris-1925", "dir": "events", "type": "事件",
+   "title": "1925 年巴黎国际博览会", "name_en": "Exposition Internationale des Arts Décoratifs et Industriels Modernes",
+   "desc": {"zh": "1925 年在巴黎举办的“装饰艺术和现代工业国际博览会”，被视为运动开端的标志性活动。", "en": "The 1925 Paris exposition that gave the movement its name.", "cite": ["ADB05:13"]},
+   "body": [
+    {"field": "全称", "text": "Exposition Internationale des Arts Décoratifs et Industriels Modernes。", "cite": ["ADB05:13"]},
+    {"field": "性质", "text": "并非纯粹的艺术活动，而是由法国政府号召发起、包涵艺术、政治与经济的综合性活动。", "cite": ["ADB05:69"]}
+   ],
+   "context": "第2章：法国以博览会立标，德国缺席。"
+  },
+  {
+   "slug": "south-africa-empire-exhibition", "dir": "events", "type": "事件",
+   "title": "南非帝国展览会", "name_en": "South Africa Empire Exhibition",
+   "desc": {"zh": "1936 年 9 月至 1937 年 1 月在约翰内斯堡举行的南非帝国展览会。", "en": "The empire exhibition held in Johannesburg, 1936-1937.", "cite": ["ADB06:1066"]},
+   "body": [
+    {"field": "时间与地点", "text": "1936 年 9 月至 1937 年 1 月，在约翰内斯堡的“帝国都市区”举行。", "cite": ["ADB06:1066"]},
+    {"field": "意义", "text": "被视为南非装饰艺术至 30 年代中期蔚然成型的标志性事件之一。", "cite": ["ADB06:1066"]}
+   ],
+   "context": "第3章第十一节：南非从“边缘”走向“中心”。"
+  },
+  {
+   "slug": "streamline", "dir": "terms", "type": "术语",
+   "title": "流线型", "name_en": "Streamline",
+   "desc": {"zh": "装饰艺术的核心特征之一：以流线型线条与造型表达对“速度感”的趋附。", "en": "The streamlined line as a core feature of Art Deco.", "cite": ["ADB09:9"]},
+   "body": [
+    {"field": "含义", "text": "流线造型最基本含义是对速度感的趋附和认可。", "cite": ["ADB09:9"]},
+    {"field": "背景", "text": "速度背后是科学技术与工程进步，以及出行方式与交通工具的改良。", "cite": ["ADB09:9"]}
+   ],
+   "context": "结语第一节：流线与速度。"
+  },
+  {
+   "slug": "skyscraper-furniture", "dir": "terms", "type": "术语",
+   "title": "摩天家具", "name_en": "Skyscraper Furniture",
+   "desc": {"zh": "弗兰克提出的家具理念：立体感、纵向耸立感、纯粹线条感与多功能分区。", "en": "Paul Frankl's skyscraper furniture concept.", "cite": ["ADB08:545"]},
+   "body": [
+    {"field": "提出者", "text": "由移居纽约的弗兰克独创。", "cite": ["ADB08:545"]},
+    {"field": "内容", "text": "强调家具成品的立体感、纵向耸立感和纯粹线条感，并布置尺寸不一的抽屉、储存柜等功能区域。", "cite": ["ADB08:545"]}
+   ],
+   "context": "第5章第四节：装饰艺术风格的家具与设计师。"
+  },
+  {
+   "slug": "false-space", "dir": "terms", "type": "术语",
+   "title": "假空间／反空间", "name_en": "False Space / Reverse Space",
+   "desc": {"zh": "立体主义雕塑的“假空间”与“反空间”技法，本质是“以虚为实”。", "en": "Cubist sculptural techniques of false and reverse space.", "cite": ["ADB04:396"]},
+   "body": [
+    {"field": "方法", "text": "在正反关系、明暗关系等高度对比的问题上采用逆向思维。", "cite": ["ADB04:396"]},
+    {"field": "比较", "text": "作者认为这一技法与英国雕塑家摩尔的路数异曲同工。", "cite": ["ADB04:396"]}
+   ],
+   "context": "第1章第六节：“立体”的思维。"
+  },
+  {
+   "slug": "oxyacetylene-plating", "dir": "procedures", "type": "工序",
+   "title": "氧乙炔熔接与电镀", "name_en": "Oxyacetylene Welding and Electroplating",
+   "desc": {"zh": "勃兰特工坊的金属加工流程：氧乙炔高温熔接部件，再以电镀赋色。", "en": "Brandt's workshop method: oxyacetylene welding followed by electroplating.", "cite": ["ADB04:481"]},
+   "body": [
+    {"field": "步骤", "text": "先以氧乙炔高温熔接把复杂元素或部件融为一体，再以电镀法（铜、锌、镍等）赋予金属器件多种颜色。", "cite": ["ADB04:481"]},
+    {"field": "产出", "text": "栅栏窗、照明器械、楼宇金属饰件，以及五块面板组成的装饰屏。", "cite": ["ADB04:481"]}
+   ],
+   "context": "第1章第七节：金属工艺与材料表皮的例证。"
+  },
+  {
+   "slug": "leather-embossing", "dir": "procedures", "type": "工序",
+   "title": "皮革轧凹与烫金", "name_en": "Leather Embossing and Gilding",
+   "desc": {"zh": "《巴瑟萨》书籍装帧所用的深红牛皮轧凹工艺，局部烫金。", "en": "The embossed and partly gilded red leather binding of Balthasar.", "cite": ["ADB04:28"]},
+   "body": [
+    {"field": "材料", "text": "深红色牛皮。", "cite": ["ADB04:28"]},
+    {"field": "工序", "text": "轧凹工艺，并配尼日尔传统风格色调，局部烫金。", "cite": ["ADB04:28"]}
+   ],
+   "context": "第1章第二节：东方元素中的书籍装帧。"
+  },
+  {
+   "slug": "shanghai", "dir": "places", "type": "地点",
+   "title": "上海", "name_en": "Shanghai",
+   "desc": {"zh": "上海因租界商业与成批装饰艺术建筑而有“远东巴黎”之称。", "en": "Shanghai, called the Paris of the Far East for its Art Deco buildings.", "cite": ["ADB06:828"]},
+   "body": [
+    {"field": "称号由来", "text": "“远东巴黎”的称谓与一批装饰艺术建筑及其所蕴涵的生活方式分不开。", "cite": ["ADB06:828"]},
+    {"field": "遗存", "text": "老城区仍有多处装饰艺术风格建筑，是上海有别于远东其他都市的地标。", "cite": ["ADB06:828"]}
+   ],
+   "context": "第3章第八节：东亚的调适与吸收。"
+  },
+  {
+   "slug": "baghdad", "dir": "places", "type": "地点",
+   "title": "巴格达", "name_en": "Baghdad",
+   "desc": {"zh": "巴格达在 1917 年英国托管后进入另一条现代化路径，建筑与装饰风格趋于多样。", "en": "Baghdad after the British mandate of 1917.", "cite": ["ADB06:926"]},
+   "body": [
+    {"field": "背景", "text": "1917 年英国开始对伊拉克的托管，开启了巴格达城市图景的另一种现代化进程。", "cite": ["ADB06:926"]},
+    {"field": "变化", "text": "新建筑区域开发、商业性操作推广、西欧前卫装饰图样与新型材料进入，风格开始多样化。", "cite": ["ADB06:926"]}
+   ],
+   "context": "第3章第九节：窗外的天空——伊拉克。"
+  }
+ ]
+}

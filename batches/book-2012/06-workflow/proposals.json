@@ -1,0 +1,169 @@
+{
+ "batch_id": "ADBook-KU",
+ "generated_at": "2026-12-07",
+ "proposals": [
+  {
+   "id": "P-01",
+   "title": "字段层跨体系映射：kds-15 分类 + info-ku-8 字段",
+   "status": "blocked",
+   "risk": "L2",
+   "threshold_met": false,
+   "observed": "6 类无字段；4 类有 info-ku-8 候选字段",
+   "blockers": [
+    "需用户显式授权跨体系映射",
+    "建筑/文化/观念 3 类仍无字段规范",
+    "不得合并注册表"
+   ],
+   "scope": [
+    "01-rules/type-adaptation.json#field_layer",
+    "02-units/unit-card.schema.json"
+   ],
+   "rules": [
+    "L534",
+    "L536"
+   ],
+   "route": "用户裁定 / 第四步"
+  },
+  {
+   "id": "P-02",
+   "title": "建筑/文化/观念 三类字段补缺（进字段候选池）",
+   "status": "candidate",
+   "risk": "L3",
+   "threshold_met": false,
+   "observed": "建筑 4 卡、文化 2 卡、观念 2 卡，单类均未达 ≥5",
+   "blockers": [
+    "L536 门槛未达（≥5 个对象）",
+    "补字段属类型/字段结构变化（L87 不自动 apply）"
+   ],
+   "scope": [
+    "01-types/registry/(只读)",
+    "04-boundary/"
+   ],
+   "rules": [
+    "L536",
+    "L87"
+   ],
+   "route": "第四步缺口审查"
+  },
+  {
+   "id": "P-03",
+   "title": "证据引文粒度：整行引用改为“截句 + 行号”",
+   "status": "candidate",
+   "risk": "L1",
+   "threshold_met": true,
+   "observed": "338/733 条证据行超过 200 字，最长 793 字",
+   "blockers": [
+    "属证据规则变化（L534 须同步文档与规则）",
+    "需确认截句仍可逐字复现"
+   ],
+   "scope": [
+    "05-scripts/build_units.py",
+    "04-processing/decisions.json"
+   ],
+   "rules": [
+    "L534"
+   ],
+   "route": "用户授权"
+  },
+  {
+   "id": "P-04",
+   "title": "逐章推进：每章先出候选清单，再批量建卡",
+   "status": "candidate",
+   "risk": "L2",
+   "threshold_met": true,
+   "observed": "首批 29 卡覆盖 7 个单元，覆盖率 21.1%",
+   "blockers": [
+    "流程变更需用户确认",
+    "候选清单的入选标准仍属语义判断"
+   ],
+   "scope": [
+    "06-workflow/workflow-baseline.json#nodes",
+    "06-workflow/TASK-QUEUE.md"
+   ],
+   "rules": [
+    "L507"
+   ],
+   "route": "用户授权"
+  },
+  {
+   "id": "P-05",
+   "title": "关系层启动门槛（建议：单章卡 ≥20 或全批 ≥50 后统一登记）",
+   "status": "blocked",
+   "risk": "L2",
+   "threshold_met": false,
+   "observed": "卡 105 张、关系 48 条",
+   "blockers": [
+    "L537 要求 ≥5 条或跨 3 来源再评估，当前 0 条",
+    "为避免为连边而造卡，须先攒卡"
+   ],
+   "scope": [
+    "04-processing/relations.md"
+   ],
+   "rules": [
+    "L537"
+   ],
+   "route": "待卡量达标"
+  },
+  {
+   "id": "P-06",
+   "title": "冲突登记规则：卡内 conflicts 与“待核”标记的固定写法",
+   "status": "candidate",
+   "risk": "L3",
+   "threshold_met": true,
+   "observed": "1 处冲突（华懋 1929/1932）",
+   "blockers": [
+    "冲突属建模问题（L87），需专项审查后固化写法",
+    "不得由脚本裁定哪个年代正确"
+   ],
+   "scope": [
+    "04-processing/decisions.json",
+    "02-units/unit-card.schema.json"
+   ],
+   "rules": [
+    "L87"
+   ],
+   "route": "第四步"
+  },
+  {
+   "id": "P-07",
+   "title": "家族 / 政治主体 是否建 context 级卡",
+   "status": "blocked",
+   "risk": "L2",
+   "threshold_met": false,
+   "observed": "家族 1 个可用对象（洛克菲勒家族）；政治主体 3 个（法/德/纳粹政府）",
+   "blockers": [
+    "需用户裁决",
+    "L535 不得为单个案例新增类型"
+   ],
+   "scope": [
+    "01-rules/type-adaptation.json#coverage"
+   ],
+   "rules": [
+    "L535"
+   ],
+   "route": "用户裁定"
+  },
+  {
+   "id": "P-08",
+   "title": "图注是否作为“示例图资产”登记（不新增类型）",
+   "status": "deferred",
+   "risk": "L3",
+   "threshold_met": false,
+   "observed": "图注 497 条，插图索引仅 115 行",
+   "blockers": [
+    "四套体系均无“示例图”类型",
+    "索引不完整，无法批量定位图号"
+   ],
+   "scope": [
+    "02-units/unit-card.schema.json"
+   ],
+   "rules": [
+    "L535",
+    "L87"
+   ],
+   "route": "第四步"
+  }
+ ],
+ "applied": 0,
+ "authorizable": 0
+}

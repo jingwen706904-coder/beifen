@@ -1,0 +1,2206 @@
+{
+ "name_index": [
+  {
+   "name": "Art Deco",
+   "given": "Victor Arwas, Abradale Press, 1992 & 2000",
+   "line": 29
+  },
+  {
+   "name": "Art Deco",
+   "given": "1903-1940, Jean-Paul Bouillon, Editions d'art Albert Skira, 1989",
+   "line": 33
+  },
+  {
+   "name": "American Art Deco",
+   "given": "Alastair Duncan, Thames & Hudson, 1986",
+   "line": 43
+  },
+  {
+   "name": "Aalto",
+   "given": "Alvar",
+   "line": 53
+  },
+  {
+   "name": "Adler",
+   "given": "Dankmar",
+   "line": 55
+  },
+  {
+   "name": "Albers",
+   "given": "Josef",
+   "line": 57
+  },
+  {
+   "name": "Andreotti",
+   "given": "Libero",
+   "line": 59
+  },
+  {
+   "name": "Apollinaire",
+   "given": "Guillaume",
+   "line": 61
+  },
+  {
+   "name": "Arens",
+   "given": "Egmont",
+   "line": 63
+  },
+  {
+   "name": "Baker",
+   "given": "Herbert",
+   "line": 68
+  },
+  {
+   "name": "Baldessari",
+   "given": "Luciano",
+   "line": 70
+  },
+  {
+   "name": "Balla",
+   "given": "Giacomo",
+   "line": 72
+  },
+  {
+   "name": "Balzac",
+   "given": "Honoré de",
+   "line": 74
+  },
+  {
+   "name": "Behrens",
+   "given": "Peter",
+   "line": 76
+  },
+  {
+   "name": "Bergson",
+   "given": "Henri",
+   "line": 78
+  },
+  {
+   "name": "Bernard",
+   "given": "Oliver",
+   "line": 80
+  },
+  {
+   "name": "Bernhard",
+   "given": "Lucian",
+   "line": 85
+  },
+  {
+   "name": "Betjerman",
+   "given": "Sir John",
+   "line": 87
+  },
+  {
+   "name": "Bing",
+   "given": "Samuel",
+   "line": 89
+  },
+  {
+   "name": "Blanqui",
+   "given": "Jean Dominique",
+   "line": 91
+  },
+  {
+   "name": "Boccioni",
+   "given": "Umberto",
+   "line": 93
+  },
+  {
+   "name": "Boileau",
+   "given": "Louis Hippolyte",
+   "line": 95
+  },
+  {
+   "name": "Bonaz",
+   "given": "Auguste",
+   "line": 97
+  },
+  {
+   "name": "Bonet",
+   "given": "Paul",
+   "line": 99
+  },
+  {
+   "name": "Bonfils",
+   "given": "Robert",
+   "line": 101
+  },
+  {
+   "name": "Bonnard",
+   "given": "Pierre",
+   "line": 103
+  },
+  {
+   "name": "Boulton",
+   "given": "Enoch",
+   "line": 105
+  },
+  {
+   "name": "Brandt",
+   "given": "Edgar",
+   "line": 107
+  },
+  {
+   "name": "Brandt",
+   "given": "Marianne",
+   "line": 109
+  },
+  {
+   "name": "Braque",
+   "given": "Georges",
+   "line": 111
+  },
+  {
+   "name": "Brasini",
+   "given": "Armando",
+   "line": 113
+  },
+  {
+   "name": "Breuer",
+   "given": "Marcel",
+   "line": 116
+  },
+  {
+   "name": "Brookhart",
+   "given": "Theodore C.",
+   "line": 118
+  },
+  {
+   "name": "Bruhns",
+   "given": "Ivan da Silva",
+   "line": 120
+  },
+  {
+   "name": "Buehrig",
+   "given": "Gordon Miller",
+   "line": 122
+  },
+  {
+   "name": "Bush-Brown Head",
+   "given": "Lydia",
+   "line": 124
+  },
+  {
+   "name": "Cachet",
+   "given": "Lion",
+   "line": 129
+  },
+  {
+   "name": "Carrier-Belleuse",
+   "given": "Albert-Ernest",
+   "line": 133
+  },
+  {
+   "name": "Carter",
+   "given": "Howard",
+   "line": 135
+  },
+  {
+   "name": "Cennini",
+   "given": "Cennino",
+   "line": 137
+  },
+  {
+   "name": "Cézanne",
+   "given": "Paul",
+   "line": 139
+  },
+  {
+   "name": "Chambellan",
+   "given": "Rene Paul",
+   "line": 141
+  },
+  {
+   "name": "Chapallaz",
+   "given": "René",
+   "line": 143
+  },
+  {
+   "name": "Chenal",
+   "given": "Marthe",
+   "line": 145
+  },
+  {
+   "name": "Chermayeff",
+   "given": "Serge",
+   "line": 147
+  },
+  {
+   "name": "Cheruit",
+   "given": "Madeleine",
+   "line": 149
+  },
+  {
+   "name": "Cliff",
+   "given": "Clarice",
+   "line": 151
+  },
+  {
+   "name": "Cole",
+   "given": "George",
+   "line": 153
+  },
+  {
+   "name": "Cooke",
+   "given": "Percy Rogers",
+   "line": 155
+  },
+  {
+   "name": "Coolidge",
+   "given": "John Calvin",
+   "line": 157
+  },
+  {
+   "name": "Corbusier",
+   "given": "Le",
+   "line": 159
+  },
+  {
+   "name": "Cret",
+   "given": "Paul Philippe",
+   "line": 162
+  },
+  {
+   "name": "Czajkowski",
+   "given": "Józef",
+   "line": 164
+  },
+  {
+   "name": "Delaunay",
+   "given": "Robert",
+   "line": 171
+  },
+  {
+   "name": "Dellit",
+   "given": "Charles Bruce",
+   "line": 173
+  },
+  {
+   "name": "Depero",
+   "given": "Fortunato",
+   "line": 175
+  },
+  {
+   "name": "Deskey",
+   "given": "Donald",
+   "line": 177
+  },
+  {
+   "name": "Diederich",
+   "given": "Hunt",
+   "line": 179
+  },
+  {
+   "name": "Doesburg",
+   "given": "Theo van",
+   "line": 181
+  },
+  {
+   "name": "Domin",
+   "given": "Andre",
+   "line": 183
+  },
+  {
+   "name": "Dorn",
+   "given": "Marion",
+   "line": 185
+  },
+  {
+   "name": "Doucet",
+   "given": "Jacques",
+   "line": 187
+  },
+  {
+   "name": "Drtikol",
+   "given": "František",
+   "line": 189
+  },
+  {
+   "name": "Dudovich",
+   "given": "Marcello",
+   "line": 191
+  },
+  {
+   "name": "Dunand",
+   "given": "Jean",
+   "line": 193
+  },
+  {
+   "name": "Ehrlich",
+   "given": "Christa",
+   "line": 198
+  },
+  {
+   "name": "Eisenloeffel",
+   "given": "Jan",
+   "line": 200
+  },
+  {
+   "name": "Faidy",
+   "given": "Abel",
+   "line": 205
+  },
+  {
+   "name": "Fischer",
+   "given": "Theodor",
+   "line": 207
+  },
+  {
+   "name": "Fjerdingstad",
+   "given": "Christian",
+   "line": 209
+  },
+  {
+   "name": "Follot",
+   "given": "Paul",
+   "line": 212
+  },
+  {
+   "name": "Foucault",
+   "given": "Michel",
+   "line": 214
+  },
+  {
+   "name": "Fouquet",
+   "given": "Georges",
+   "line": 216
+  },
+  {
+   "name": "Frankl",
+   "given": "Paul",
+   "line": 218
+  },
+  {
+   "name": "Gaudi",
+   "given": "Antoni",
+   "line": 223
+  },
+  {
+   "name": "Gauguin",
+   "given": "Paul",
+   "line": 225
+  },
+  {
+   "name": "Genevriere",
+   "given": "Marcel",
+   "line": 227
+  },
+  {
+   "name": "Gidding",
+   "given": "Jaap",
+   "line": 229
+  },
+  {
+   "name": "Gilbert",
+   "given": "Walter",
+   "line": 231
+  },
+  {
+   "name": "Gladosch",
+   "given": "Arnoldo",
+   "line": 233
+  },
+  {
+   "name": "Glomy",
+   "given": "Jean-Baptise",
+   "line": 235
+  },
+  {
+   "name": "Grasset",
+   "given": "Eugène-Samuel",
+   "line": 239
+  },
+  {
+   "name": "Gray",
+   "given": "Eileen",
+   "line": 241
+  },
+  {
+   "name": "Graz",
+   "given": "John",
+   "line": 243
+  },
+  {
+   "name": "Graz",
+   "given": "Regina Gomide",
+   "line": 245
+  },
+  {
+   "name": "Greif",
+   "given": "Martin",
+   "line": 247
+  },
+  {
+   "name": "Gropius",
+   "given": "Walter",
+   "line": 249
+  },
+  {
+   "name": "Groult",
+   "given": "Andre",
+   "line": 251
+  },
+  {
+   "name": "Guillere",
+   "given": "René",
+   "line": 253
+  },
+  {
+   "name": "Gulbrandsen",
+   "given": "Nora",
+   "line": 255
+  },
+  {
+   "name": "Hahn",
+   "given": "Hermann",
+   "line": 259
+  },
+  {
+   "name": "Henning",
+   "given": "Gerhard",
+   "line": 261
+  },
+  {
+   "name": "Henningsen",
+   "given": "Poul",
+   "line": 263
+  },
+  {
+   "name": "Hessen",
+   "given": "Ernst Ludwig von",
+   "line": 265
+  },
+  {
+   "name": "Hillier",
+   "given": "Bevis",
+   "line": 267
+  },
+  {
+   "name": "Hoff",
+   "given": "Rayner",
+   "line": 269
+  },
+  {
+   "name": "Hoffmann",
+   "given": "Josef",
+   "line": 271
+  },
+  {
+   "name": "Hofman",
+   "given": "Vlastislav",
+   "line": 273
+  },
+  {
+   "name": "Hood",
+   "given": "Raymond",
+   "line": 275
+  },
+  {
+   "name": "Howells",
+   "given": "John Mead",
+   "line": 277
+  },
+  {
+   "name": "Hunt",
+   "given": "William Holman",
+   "line": 281
+  },
+  {
+   "name": "Jackson",
+   "given": "May Howard",
+   "line": 286
+  },
+  {
+   "name": "Jallot",
+   "given": "Léon",
+   "line": 288
+  },
+  {
+   "name": "Janniot",
+   "given": "Alfred",
+   "line": 290
+  },
+  {
+   "name": "Jeanneret",
+   "given": "Charles-Édouard",
+   "line": 292
+  },
+  {
+   "name": "Joachim",
+   "given": "Christian",
+   "line": 294
+  },
+  {
+   "name": "Johnson",
+   "given": "J. F.",
+   "line": 296
+  },
+  {
+   "name": "Johnson",
+   "given": "Sargent",
+   "line": 298
+  },
+  {
+   "name": "Jongert",
+   "given": "Jac",
+   "line": 300
+  },
+  {
+   "name": "Kandinsky",
+   "given": "Wassily",
+   "line": 305
+  },
+  {
+   "name": "Kant",
+   "given": "Imannuel",
+   "line": 307
+  },
+  {
+   "name": "Kapp",
+   "given": "Wolfgang",
+   "line": 309
+  },
+  {
+   "name": "Kasper",
+   "given": "Ludwig",
+   "line": 311
+  },
+  {
+   "name": "Keck",
+   "given": "George",
+   "line": 313
+  },
+  {
+   "name": "Key",
+   "given": "Ellen",
+   "line": 315
+  },
+  {
+   "name": "Klerk",
+   "given": "Michel de",
+   "line": 317
+  },
+  {
+   "name": "Koch-Otte",
+   "given": "Benita",
+   "line": 319
+  },
+  {
+   "name": "Kramer",
+   "given": "Piet",
+   "line": 321
+  },
+  {
+   "name": "Kysela",
+   "given": "František",
+   "line": 323
+  },
+  {
+   "name": "La Mettrie",
+   "given": "Julien Offroy De",
+   "line": 328
+  },
+  {
+   "name": "Lacovleff",
+   "given": "Alexander",
+   "line": 330
+  },
+  {
+   "name": "Lalique",
+   "given": "René",
+   "line": 333
+  },
+  {
+   "name": "Lampl",
+   "given": "Fritz",
+   "line": 335
+  },
+  {
+   "name": "Laprade",
+   "given": "Albert",
+   "line": 337
+  },
+  {
+   "name": "Laurencin",
+   "given": "Marie",
+   "line": 340
+  },
+  {
+   "name": "Laurent",
+   "given": "Pierre",
+   "line": 342
+  },
+  {
+   "name": "Lawrie",
+   "given": "Lee",
+   "line": 345
+  },
+  {
+   "name": "Lazo",
+   "given": "Auguste",
+   "line": 347
+  },
+  {
+   "name": "Leck",
+   "given": "Bart van der",
+   "line": 349
+  },
+  {
+   "name": "Leger",
+   "given": "Fernand",
+   "line": 351
+  },
+  {
+   "name": "Lepape",
+   "given": "Georges",
+   "line": 354
+  },
+  {
+   "name": "Loewy",
+   "given": "Raymond",
+   "line": 356
+  },
+  {
+   "name": "Lüttwitz",
+   "given": "Walther von",
+   "line": 358
+  },
+  {
+   "name": "Lutyens",
+   "given": "Edwin",
+   "line": 360
+  },
+  {
+   "name": "Mackintosh",
+   "given": "Charles Rennie",
+   "line": 364
+  },
+  {
+   "name": "Magnussen",
+   "given": "Erik",
+   "line": 366
+  },
+  {
+   "name": "Maillol",
+   "given": "Aristide",
+   "line": 368
+  },
+  {
+   "name": "Malinowski",
+   "given": "Arne",
+   "line": 370
+  },
+  {
+   "name": "Manship",
+   "given": "Paul",
+   "line": 372
+  },
+  {
+   "name": "Marinetti",
+   "given": "Filippo Tommaso",
+   "line": 374
+  },
+  {
+   "name": "Márquez",
+   "given": "Gabriel García",
+   "line": 378
+  },
+  {
+   "name": "Marsio",
+   "given": "Aino",
+   "line": 380
+  },
+  {
+   "name": "Marty",
+   "given": "André",
+   "line": 382
+  },
+  {
+   "name": "Matulka",
+   "given": "Jan",
+   "line": 384
+  },
+  {
+   "name": "Maugham",
+   "given": "Syrie",
+   "line": 386
+  },
+  {
+   "name": "Mendelsohn",
+   "given": "Erich",
+   "line": 388
+  },
+  {
+   "name": "Meyer",
+   "given": "Hannes",
+   "line": 390
+  },
+  {
+   "name": "Millais",
+   "given": "John Everett",
+   "line": 398
+  },
+  {
+   "name": "Milles",
+   "given": "Carl",
+   "line": 400
+  },
+  {
+   "name": "Mondrian",
+   "given": "Piet",
+   "line": 402
+  },
+  {
+   "name": "Moore",
+   "given": "Henry",
+   "line": 404
+  },
+  {
+   "name": "Morris",
+   "given": "William",
+   "line": 406
+  },
+  {
+   "name": "Mozart",
+   "given": "Wolfgang Amadeus",
+   "line": 408
+  },
+  {
+   "name": "Muller-Hummel",
+   "given": "Theobald Emil",
+   "line": 410
+  },
+  {
+   "name": "Müller-Munk",
+   "given": "Peter",
+   "line": 412
+  },
+  {
+   "name": "Mussolini",
+   "given": "Benito",
+   "line": 414
+  },
+  {
+   "name": "Muthesius",
+   "given": "Eckart",
+   "line": 416
+  },
+  {
+   "name": "Muthesius",
+   "given": "Hermann",
+   "line": 418
+  },
+  {
+   "name": "Muzio",
+   "given": "Giovanni",
+   "line": 420
+  },
+  {
+   "name": "Naumannn",
+   "given": "Friederich",
+   "line": 426
+  },
+  {
+   "name": "Nietzsche",
+   "given": "Friedrich Wilhelm",
+   "line": 428
+  },
+  {
+   "name": "Nizzoli",
+   "given": "Marcello",
+   "line": 430
+  },
+  {
+   "name": "Ostberg",
+   "given": "Ragnar",
+   "line": 435
+  },
+  {
+   "name": "Pap",
+   "given": "Gyula",
+   "line": 440
+  },
+  {
+   "name": "Papini",
+   "given": "Roberto",
+   "line": 442
+  },
+  {
+   "name": "Park",
+   "given": "Richard Henry",
+   "line": 444
+  },
+  {
+   "name": "Paul",
+   "given": "Bruno",
+   "line": 447
+  },
+  {
+   "name": "Pearse",
+   "given": "Geoffrey Eastco",
+   "line": 449
+  },
+  {
+   "name": "Peche",
+   "given": "Dagobert",
+   "line": 451
+  },
+  {
+   "name": "Percy",
+   "given": "Arthur Carlsson",
+   "line": 453
+  },
+  {
+   "name": "Perret",
+   "given": "Auguste",
+   "line": 455
+  },
+  {
+   "name": "Pevsner",
+   "given": "Nikolaus",
+   "line": 457
+  },
+  {
+   "name": "Picasso",
+   "given": "Pablo",
+   "line": 459
+  },
+  {
+   "name": "Pierneef",
+   "given": "Hendrick",
+   "line": 461
+  },
+  {
+   "name": "Pissarro",
+   "given": "Camille",
+   "line": 463
+  },
+  {
+   "name": "Poiret",
+   "given": "Paul",
+   "line": 465
+  },
+  {
+   "name": "Ponti",
+   "given": "Gio",
+   "line": 467
+  },
+  {
+   "name": "Preston",
+   "given": "Margaret",
+   "line": 469
+  },
+  {
+   "name": "Puiforcat",
+   "given": "Jean",
+   "line": 471
+  },
+  {
+   "name": "Purvis",
+   "given": "Tom",
+   "line": 473
+  },
+  {
+   "name": "Pye",
+   "given": "Sybil",
+   "line": 475
+  },
+  {
+   "name": "Ranson",
+   "given": "Paul",
+   "line": 484
+  },
+  {
+   "name": "Rapin",
+   "given": "Henri",
+   "line": 486
+  },
+  {
+   "name": "Read",
+   "given": "Helen",
+   "line": 488
+  },
+  {
+   "name": "Reiss",
+   "given": "Winold",
+   "line": 490
+  },
+  {
+   "name": "Renoir",
+   "given": "Pierre-Auguste",
+   "line": 492
+  },
+  {
+   "name": "Rhodes",
+   "given": "Cecil",
+   "line": 495
+  },
+  {
+   "name": "Richards",
+   "given": "Charles",
+   "line": 497
+  },
+  {
+   "name": "Riemerschmid",
+   "given": "Richard",
+   "line": 500
+  },
+  {
+   "name": "Rietveld",
+   "given": "Gerrit Thomas",
+   "line": 503
+  },
+  {
+   "name": "Rilke",
+   "given": "Rainer Maria",
+   "line": 505
+  },
+  {
+   "name": "Roberts",
+   "given": "Hera",
+   "line": 507
+  },
+  {
+   "name": "Rockefeller",
+   "given": "John Davison",
+   "line": 510
+  },
+  {
+   "name": "Rockefeller",
+   "given": "Jr., John Davison",
+   "line": 512
+  },
+  {
+   "name": "Rodin",
+   "given": "Auguste",
+   "line": 515
+  },
+  {
+   "name": "Rosenthal",
+   "given": "Eric",
+   "line": 517
+  },
+  {
+   "name": "Rosenthal",
+   "given": "Rena",
+   "line": 519
+  },
+  {
+   "name": "Rossetti",
+   "given": "Dante Gabriel",
+   "line": 521
+  },
+  {
+   "name": "Ruhlmann",
+   "given": "Jacques-Émile",
+   "line": 524
+  },
+  {
+   "name": "Ruskin",
+   "given": "John",
+   "line": 526
+  },
+  {
+   "name": "Russell",
+   "given": "Gordon",
+   "line": 528
+  },
+  {
+   "name": "Saarinen",
+   "given": "Eliel",
+   "line": 533
+  },
+  {
+   "name": "Sanford",
+   "given": "Nellie",
+   "line": 535
+  },
+  {
+   "name": "Sarfatti",
+   "given": "Margherita",
+   "line": 537
+  },
+  {
+   "name": "Sassoon",
+   "given": "Victor",
+   "line": 539
+  },
+  {
+   "name": "Saude",
+   "given": "Jean",
+   "line": 541
+  },
+  {
+   "name": "Sauvage",
+   "given": "Frédéric-Henri",
+   "line": 543
+  },
+  {
+   "name": "Schlemmer",
+   "given": "Oskar",
+   "line": 546
+  },
+  {
+   "name": "Schoen",
+   "given": "Eugene",
+   "line": 548
+  },
+  {
+   "name": "Schreyer",
+   "given": "Lothar",
+   "line": 550
+  },
+  {
+   "name": "Slater",
+   "given": "Eric",
+   "line": 552
+  },
+  {
+   "name": "Slutzky",
+   "given": "Naum",
+   "line": 554
+  },
+  {
+   "name": "Staal",
+   "given": "Jan Frederik",
+   "line": 556
+  },
+  {
+   "name": "Stella",
+   "given": "Joseph",
+   "line": 558
+  },
+  {
+   "name": "Stolzl",
+   "given": "Gunta",
+   "line": 560
+  },
+  {
+   "name": "Sullivan",
+   "given": "Louis",
+   "line": 564
+  },
+  {
+   "name": "Teague",
+   "given": "Walter",
+   "line": 571
+  },
+  {
+   "name": "Thompson",
+   "given": "Edward Herbert",
+   "line": 573
+  },
+  {
+   "name": "Urban",
+   "given": "Joseph",
+   "line": 580
+  },
+  {
+   "name": "Van De Velde",
+   "given": "Henry",
+   "line": 585
+  },
+  {
+   "name": "Van Dongen",
+   "given": "Kees",
+   "line": 587
+  },
+  {
+   "name": "Veyssreyre",
+   "given": "Paul",
+   "line": 591
+  },
+  {
+   "name": "Wagenfeld",
+   "given": "Wilhelm",
+   "line": 595
+  },
+  {
+   "name": "Wagner",
+   "given": "Otto",
+   "line": 597
+  },
+  {
+   "name": "Waller",
+   "given": "Christian",
+   "line": 599
+  },
+  {
+   "name": "Waller",
+   "given": "Napier",
+   "line": 601
+  },
+  {
+   "name": "Wank",
+   "given": "Roland Anthony",
+   "line": 603
+  },
+  {
+   "name": "Weber",
+   "given": "Kem",
+   "line": 605
+  },
+  {
+   "name": "Wright",
+   "given": "Frank Lloyd",
+   "line": 611
+  },
+  {
+   "name": "Wunderlich",
+   "given": "Ernest Julius",
+   "line": 613
+  },
+  {
+   "name": "Zeisel",
+   "given": "Eva Stricker",
+   "line": 617
+  },
+  {
+   "name": "Zola",
+   "given": "Émile",
+   "line": 619
+  }
+ ],
+ "illustration_rows": [
+  {
+   "cells": [
+    "II",
+    "建筑外观",
+    "埃及神庙门钟",
+    "6"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "IV",
+    "Salon de l'Afrique“非洲沙龙”",
+    "镶板(局部)",
+    "7"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "V",
+    "Harro-gate: The British Spa《哈罗门:英国氧吧》",
+    "建筑外观",
+    "8"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "VI",
+    "饰板",
+    "短襟上衣",
+    "9"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "VIII",
+    "玻璃柜",
+    "墓室",
+    "11"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "2",
+    "服饰图样",
+    "石棺型盒子",
+    "12"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "3",
+    "书籍装帧",
+    "Temple of the Mayan Indians《玛雅印第安人的神庙》",
+    "13"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "4",
+    "酉",
+    "金字塔",
+    "13"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "5",
+    "壁板(局部)",
+    "阿兹特克宫",
+    "14"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "5",
+    "茶具",
+    "玛雅神庙(复制品)",
+    "14"
+   ],
+   "line": 654
+  },
+  {
+   "cells": [
+    "15",
+    "壁饰(局部)",
+    "Skyscraper chair《摩天楼椅》",
+    "40"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "19",
+    "Pottery《陶器工场》",
+    "几何纹样",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "21",
+    "Dynamism of a Dog on a Leash《皮带拴狗的动态》",
+    "象牙镶嵌",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "22",
+    "Forme uniche della continuità nello spazio《空间中连续不断的独特形态》",
+    "植物纹样镶嵌细工",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "25",
+    "Les Demoiselles d'Avignon《亚威农的少女》",
+    "鸟眼枫木",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "27",
+    "织毯",
+    "浅浮雕",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "28",
+    "面具",
+    "檀木镶嵌",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "29",
+    "招贴画",
+    "胡桃木欧式床头(局部)",
+    "42"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "32",
+    "Sunray《阳光》",
+    "装饰玻璃",
+    "43"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "33",
+    "Composition 1925《结构1925》",
+    "玻璃画",
+    "43"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "34",
+    "Schwarze Form《施瓦兹形式》",
+    "胶合板",
+    "43"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "36",
+    "门饰",
+    "漆器",
+    "43"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "37",
+    "收音机",
+    "几何形状",
+    "43"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "38",
+    "梳妆台",
+    "装饰性椅背",
+    "43"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "39",
+    "Normandie《诺曼底》",
+    "海报",
+    "46"
+   ],
+   "line": 734
+  },
+  {
+   "cells": [
+    "46",
+    "鸟瞰图",
+    "书籍装帧",
+    "63"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "47",
+    "钟",
+    "梳妆台及椅子",
+    "65"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "48",
+    "室内场景",
+    "Portrait of a Woman《一个女人的肖像》",
+    "66"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "48",
+    "Grand Salon《大客厅》",
+    "挂毯",
+    "67"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "49",
+    "项链",
+    "柜子",
+    "67"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "50",
+    "Les peuples d'Afrique《非洲人》Les peoples d'Asie《亚洲人》",
+    "nécessaire Marthe Chenal《马特·切纳尔之必备》",
+    "68"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "51",
+    "带盖的盒子",
+    "建筑外观",
+    "69"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "52",
+    "胸针",
+    "建筑外观",
+    "69"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "53",
+    "面具胸针",
+    "壁灯、台灯",
+    "70"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "54",
+    "铁艺门",
+    "antelope《羚羊》",
+    "71"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "58",
+    "角柜",
+    "边桌",
+    "74"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "59",
+    "立式衣橱",
+    "African《非洲》",
+    "75"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "60",
+    "时装画",
+    "椅子",
+    "77"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "61",
+    "咖啡具",
+    "Marzgefallenen-Denkmal《三月之死纪念碑》(模型)",
+    "78"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "62",
+    "书籍装帧",
+    "建筑外观",
+    "79"
+   ],
+   "line": 775
+  },
+  {
+   "cells": [
+    "80",
+    "包豪斯设计学院校舍",
+    "Serrada《瑟拉达》",
+    "97"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "81",
+    "茶壶",
+    "海报",
+    "99"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "83",
+    "1925年巴黎国际博览会奥地利展馆(内景)",
+    "建筑外观",
+    "101"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "83",
+    "1925年巴黎国际博览会奥地利展馆(霍夫曼设计)",
+    "Lettera 22《信22》",
+    "102"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "84",
+    "碗",
+    "Luminator《发光体》",
+    "103"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "85",
+    "椅子",
+    "意大利餐橱",
+    "104"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "85",
+    "套桌",
+    "Les arcades des Champs Elysées-Jardin des élégantes《香榭丽舍大街的拱门——优雅的花园》",
+    "106"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "86",
+    "橱柜",
+    "1925年巴黎国际博览会荷兰展馆",
+    "107"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "87",
+    "维也纳生产同盟的LOGO",
+    "钟",
+    "108"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "89",
+    "Cloud Suite《云朵组合》",
+    "室内场景",
+    "109"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "90",
+    "瓷器",
+    "空间平面图",
+    "110"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "91",
+    "Les cigognes d'Alsace《阿尔萨斯的鹳》",
+    "红蓝椅",
+    "112"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "93",
+    "室内场景",
+    "斯德哥尔摩市政厅",
+    "113"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "95",
+    "室内场景",
+    "Dancing Maenad《舞动的女祭司》",
+    "114"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "96",
+    "1925年巴黎国际博览会意大利展馆",
+    "室内场景",
+    "115"
+   ],
+   "line": 858
+  },
+  {
+   "cells": [
+    "116",
+    "汤盆",
+    "和平饭店",
+    "130"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "117",
+    "Gigogne《吉戈涅》",
+    "光陆大楼",
+    "131"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "118",
+    "沙司汤盆和盘子",
+    "上海大厦",
+    "131"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "119",
+    "咖啡具",
+    "挂钟",
+    "132"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "119",
+    "青年时期的阿尔瓦·阿尔托",
+    "隔断",
+    "133"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "120",
+    "Villa Mairea梅莉亚别墅",
+    "日式橱柜",
+    "134"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "121",
+    "Savoy《萨福伊》",
+    "《东洋唯一地铁》",
+    "135"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "121",
+    "Paimio Chair《帕米奥椅》",
+    "室内场景",
+    "136"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "122",
+    "The Chinese Bride《中国新娘》",
+    "Dijla Gallery迪基拉艺术画廊(阳台)",
+    "138"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "123",
+    "建筑外观(局部)",
+    "建筑外景",
+    "139"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "124",
+    "室内场景",
+    "建筑外景",
+    "141"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "125",
+    "瓷砖",
+    "Tahiti《塔希提》",
+    "143"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "127",
+    "椅子",
+    "收音机",
+    "144"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "129",
+    "《狂舞》",
+    "Sacrifice《牺牲》",
+    "146"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "129",
+    "招贴画",
+    "建筑外观",
+    "147"
+   ],
+   "line": 938
+  },
+  {
+   "cells": [
+    "148",
+    "Ceres《塞热斯》",
+    "梳妆台、凳",
+    "169"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "149",
+    "The Spirit of Light《光的精神》",
+    "茶和咖啡套具",
+    "170"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "151",
+    "服饰",
+    "Musical Instruments《乐器》",
+    "171"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "152",
+    "La Croisiere noire au Louvre《卢浮宫非洲巡展》",
+    "扶手椅",
+    "173"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "154",
+    "海报",
+    "组合家具",
+    "174"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "158",
+    "室内场景",
+    "建筑装饰",
+    "175"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "159",
+    "American Radiator Building美国广播中心大厦",
+    "建筑装饰",
+    "176"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "160",
+    "Stream-liner《流线型火车》",
+    "Jazz《爵士》",
+    "178"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "161",
+    "橱柜",
+    "台灯",
+    "179"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "162",
+    "Cubic《立方体》",
+    "Pirogue《独木舟》",
+    "180"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "164",
+    "建筑外观",
+    "面具",
+    "182"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "165",
+    "Europa and the Bull《欧罗巴与公牛》",
+    "洛克菲勒中心",
+    "184"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "166",
+    "建筑外观(局部)",
+    "门",
+    "185"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "167",
+    "装帧设计",
+    "赖特1939年在威斯康辛州",
+    "189"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "168",
+    "屏风",
+    "室内场景",
+    "190"
+   ],
+   "line": 1018
+  },
+  {
+   "cells": [
+    "191",
+    "建筑外观",
+    "Grotesk I《怪诞1号》",
+    "210"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "192",
+    "Fallingwater落水山庄",
+    "壁毯",
+    "211"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "197",
+    "卷笔刀",
+    "包豪斯设计学院校舍(德绍,东北向)",
+    "212"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "201",
+    "室内空间",
+    "24岁时的柯布西耶(约1911年)",
+    "214"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "201",
+    "住宅",
+    "躺椅",
+    "215"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "202",
+    "扶手椅",
+    "双人沙发",
+    "216"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "203",
+    "Die Wohnung unserer Zeit《我们时代的居所》",
+    "雅奥尔大厦",
+    "217"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "204",
+    "Untitled, Pillar with cosmic visions《无题(支柱与宇宙愿景)》",
+    "法院",
+    "218"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "205",
+    "Totenhaus der Frau《女用棺材》",
+    "马赛公寓(外观)",
+    "221"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "206",
+    "装置",
+    "“街道”",
+    "221"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "207",
+    "Gitterbild《光栅装置》",
+    "柯布西耶与萨伏伊别墅的模型",
+    "223"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "208",
+    "地毯",
+    "萨伏伊别墅内的厨房",
+    "223"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "209",
+    "烟灰缸",
+    "浴室",
+    "224"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "209",
+    "台灯",
+    "萨伏伊别墅内景",
+    "224"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "209",
+    "烛台",
+    "朗香教堂(外景,东南向的视角效果)",
+    "226"
+   ],
+   "line": 1098
+  },
+  {
+   "cells": [
+    "227",
+    "朗香教堂(外景,北面)",
+    "绘画",
+    "246"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "228",
+    "朗香教堂(内景,南墙的内里效果)",
+    "礼服",
+    "247"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "229",
+    "73岁时的柯布西耶(约1960年)",
+    "长裙",
+    "248"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "232",
+    "La conver-sazione classica《经典的对话》",
+    "The Gates of Hell《地狱之门》",
+    "250"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "232",
+    "花瓶",
+    "La Danse, Isadora Duncan et Nijinsky《舞蹈,伊莎多拉·邓肯和尼金斯基》",
+    "251"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "233",
+    "Domus《多穆斯》",
+    "《河》The River《夜》The Night",
+    "254"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "234",
+    "落地灯",
+    "Reclining Figure摩尔与他的雕塑《斜倚图》,摄于1930年",
+    "256"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "235",
+    "办公柜",
+    "Mother and Child《母与子》",
+    "259"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "236",
+    "服务台",
+    "Carving《雕刻》",
+    "260"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "238",
+    "橱柜",
+    "Reclining Figure: Festival《斜倚图:节日》",
+    "261"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "239",
+    "室内场景",
+    "Goslar Warrior《戈斯拉尔战士》",
+    "263"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "240",
+    "Skyscraper《摩天楼》",
+    "Three Standing Figures《三个站立者》",
+    "265"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "242",
+    "女子形象、礼服",
+    "杂志封面",
+    "267"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "244",
+    "面料",
+    "Auburn 851 ‘Boat Tail’ Speedster奥本851 “船尾”跑车",
+    "269"
+   ],
+   "line": 1166
+  },
+  {
+   "cells": [
+    "245",
+    "杂志页面",
+    "The Flight of Europa《欧洲骑士》",
+    "270"
+   ],
+   "line": 1166
+  }
+ ],
+ "counts": {
+  "names": 232,
+  "unique_latin_names": 224,
+  "illustration_rows": 115
+ }
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "subject": "alexander-lacovleff",
+  "predicate": "推动传播",
+  "object": "asian-art-influence-europe",
+  "evidence": {
+   "line": 37,
+   "contains": "对中国艺术在欧美的传播起到推动作用"
+  },
+  "note": "原文直述其对传播的推动作用"
+ },
+ {
+  "subject": "london-chinese-art-exhibition-1935",
+  "predicate": "展出",
+  "object": "三千多件中国艺术品（新石器时代至18世纪）",
+  "evidence": {
+   "line": 35,
+   "contains": "展出了三千多件展品"
+  },
+  "note": "对象为展品集合，未单独立卡"
+ },
+ {
+  "subject": "a-e-gray-co",
+  "predicate": "出品",
+  "object": "tea-set-gray",
+  "evidence": {
+   "line": 57,
+   "contains": "由格雷公司（A. E. Gray & Co. Ltd.）"
+  },
+  "note": "约 1931—1935 年间出品"
+ },
+ {
+  "subject": "tea-set-gray",
+  "predicate": "收藏于",
+  "object": "英国维多利亚和阿尔伯特博物馆（V&A）",
+  "evidence": {
+   "line": 57,
+   "contains": "现藏于维多利亚和阿尔伯特博物馆"
+  },
+  "note": "原文直述收藏地"
+ },
+ {
+  "subject": "shrine-panel-japan",
+  "predicate": "收藏于",
+  "object": "英国维多利亚和阿尔伯特博物馆（V&A）",
+  "evidence": {
+   "line": 50,
+   "contains": "现藏于英国维多利亚和阿尔伯特博物馆"
+  },
+  "note": "原文直述收藏地"
+ },
+ {
+  "subject": "dragon-totem",
+  "predicate": "出现于",
+  "object": "欧洲服饰设计",
+  "evidence": {
+   "line": 39,
+   "contains": "也出现在欧洲的服饰设计中"
+  },
+  "note": "东、西结合式服饰随之流行"
+ },
+ {
+  "subject": "egypt-architecture-three-periods",
+  "predicate": "分期对应",
+  "object": "金字塔、石窟陵墓、神庙",
+  "evidence": {
+   "line": 68,
+   "contains": "建筑成果主要是后来举世闻名的金字塔"
+  },
+  "note": "上古王国—金字塔，中古王国—石窟陵墓，近古王国—神庙；后两者见第 88 行"
+ },
+ {
+  "subject": "egyptian-canon-rules",
+  "predicate": "归纳自",
+  "object": "古埃及建筑装饰的共同特征",
+  "evidence": {
+   "line": 105,
+   "contains": "有论者将这些共同特征归结为某些“程式法则”"
+  },
+  "note": "原文以转述语气提出，故按术语处理并注明“有论者”"
+ },
+ {
+  "subject": "howard-carter",
+  "predicate": "发现",
+  "object": "tutankhamun-tomb",
+  "evidence": {
+   "line": 129,
+   "contains": "发现了一个三千多年前的埃及古代帝王墓图坦卡蒙"
+  },
+  "note": "1922 年发现"
+ },
+ {
+  "subject": "tutankhamun-tomb",
+  "predicate": "促成",
+  "object": "egyptian-revival-1920s",
+  "evidence": {
+   "line": 144,
+   "contains": "图坦卡蒙墓发掘以后，20世纪20年代的很多建筑风格都吸收了埃及古典建筑的设计特征"
+  },
+  "note": "发掘后埃及母题在欧美装饰设计中流行"
+ },
+ {
+  "subject": "carlton-cinema",
+  "predicate": "取用纹样与柱式于",
+  "object": "egyptian-temple",
+  "evidence": {
+   "line": 109,
+   "contains": "建筑外观的装饰有埃及神庙中的纹样"
+  },
+  "note": "柱体亦模仿神庙高大支柱"
+ },
+ {
+  "subject": "cartier-egyptian-clock-1927",
+  "predicate": "外观模仿",
+  "object": "埃及古典神庙",
+  "evidence": {
+   "line": 78,
+   "contains": "外观模仿了埃及古典神庙的样式"
+  },
+  "note": "对象为建筑类型，不另立单卡"
+ },
+ {
+  "subject": "dunand-normandie-panel",
+  "predicate": "作者为",
+  "object": "jean-dunand",
+  "evidence": {
+   "line": 83,
+   "contains": "瑞士艺术家、设计师杜南1935年"
+  },
+  "note": "为“诺曼底”号吸烟室所作"
+ },
+ {
+  "subject": "egyptian-light-cult",
+  "predicate": "体现于",
+  "object": "20 世纪 20 年代美国装饰风格的新建筑",
+  "evidence": {
+   "line": 123,
+   "contains": "在20世纪20年代美国的很多装饰风格的新建筑中都有所体现"
+  },
+  "note": "对象为建筑集合，未单独立卡"
+ },
+ {
+  "subject": "ludwig-kasper",
+  "predicate": "代表人物（表现具体形态的思路）",
+  "object": "revivalism",
+  "evidence": {
+   "line": 201,
+   "contains": "路德维希·卡斯珀等人为代表"
+  },
+  "note": "原文将复古雕塑实践分为两种思路，此为其一"
+ },
+ {
+  "subject": "henry-moore",
+  "predicate": "代表人物（抽象构造的思路）",
+  "object": "revivalism",
+  "evidence": {
+   "line": 201,
+   "contains": "英国雕塑家亨利·摩尔为代表"
+  },
+  "note": "另一种思路：以抽象线条或构造表达可从不同角度解读的作品"
+ },
+ {
+  "subject": "colonial-art-exhibition-1920s",
+  "predicate": "为…的先例",
+  "object": "international-colonial-exposition-1930s",
+  "evidence": {
+   "line": 190,
+   "contains": "至30年代，巴黎再次举办了国际殖民地艺术品博览会"
+  },
+  "note": "原文以「再次举办」连接两场活动，并称后者规模更大、参观者约三百万人次"
+ },
+ {
+  "subject": "chichen-itza-temple-ruins",
+  "predicate": "影响",
+  "object": "20 世纪初期的装饰艺术风潮",
+  "evidence": {
+   "line": 166,
+   "contains": "装饰艺术风潮也有很大影响"
+  },
+  "note": "对象为该风潮整体，未单独立卡；同处并称其为该风潮的重要构成部分之一"
+ },
+ {
+  "subject": "maya-theater",
+  "predicate": "体现",
+  "object": "revivalism",
+  "evidence": {
+   "line": 196,
+   "contains": "墙面的粗糙感令人联想到古罗马时代的建筑趣味"
+  },
+  "note": "玛雅头像装饰与古罗马式粗糙质感并置，属复古趣味的建筑表现"
+ },
+ {
+  "subject": "lydia-bush-brown",
+  "predicate": "创作",
+  "object": "1926 年丝质壁饰",
+  "evidence": {
+   "line": 159,
+   "contains": "创作的壁饰，丝质"
+  },
+  "note": "作品现藏于史密森学院民族设计博物馆；作品未单独立卡"
+ },
+ {
+  "subject": "marinetti",
+  "predicate": "撰写并发表",
+  "object": "futurist-manifesto",
+  "evidence": {
+   "line": 238,
+   "contains": "1908年撰写《未来主义宣言》（Futurist Manifesto）"
+  },
+  "note": "1908年撰写、翌年2月20日刊于法国《费加罗报》；该宣言被视为未来主义的起点。"
+ },
+ {
+  "subject": "boccioni",
+  "predicate": "发表",
+  "object": "futurist-painting-manifesto",
+  "evidence": {
+   "line": 244,
+   "contains": "著名画家波丘尼发表了《未来主义绘画宣言》"
+  },
+  "note": "1910年2月发表，首次把未来主义理念引入美术领域，主张描绘运动感。"
+ },
+ {
+  "subject": "boccioni",
+  "predicate": "创作",
+  "object": "rissa-in-galleria",
+  "evidence": {
+   "line": 274,
+   "contains": "波丘尼的未来主义绘画处女作是著名的《美术馆里的骚动》"
+  },
+  "note": "其未来主义绘画处女作，与巴拉的《皮带拴狗的动态》并被视作经典。"
+ },
+ {
+  "subject": "boccioni",
+  "predicate": "创作",
+  "object": "citta-che-sale",
+  "evidence": {
+   "line": 299,
+   "contains": "创作于1910年的画作《城市的兴起》（La città che sale）"
+  },
+  "note": "1910年作品，被明确表述为波丘尼理论观念在绘画上的反映。"
+ },
+ {
+  "subject": "balla",
+  "predicate": "创作",
+  "object": "dynamism-of-a-dog",
+  "evidence": {
+   "line": 270,
+   "contains": "意大利画家巴拉 1912 年的未来主义作品"
+  },
+  "note": "1912年布面油画，藏于纽约奥尔布赖特－诺克斯艺术画廊。"
+ },
+ {
+  "subject": "boccioni",
+  "predicate": "师从",
+  "object": "balla",
+  "evidence": {
+   "line": 295,
+   "contains": "在贝勒艺术学院师从巴拉"
+  },
+  "note": "1901年波丘尼赴罗马求学，在贝勒艺术学院受业于巴拉，二人同为未来主义代表。"
+ },
+ {
+  "subject": "cubism",
+  "predicate": "发轫于",
+  "object": "les-demoiselles-d-avignon",
+  "evidence": {
+   "line": 313,
+   "contains": "立体主义的发轫之作"
+  },
+  "note": "原文以《亚威农的少女》（毕加索，1907）为立体主义的发轫之作。"
+ },
+ {
+  "subject": "house-at-lestague",
+  "predicate": "催生名称",
+  "object": "cubism",
+  "evidence": {
+   "line": 313,
+   "contains": "“立体主义”一名由此而来"
+  },
+  "note": "批评家称布拉克此画由“小立方体组成”，“立体主义”之名由此而来；而名称的出现首先由布拉克引发（311行）。"
+ },
+ {
+  "subject": "k-cezanne",
+  "predicate": "启发",
+  "object": "k-picasso",
+  "evidence": {
+   "line": 315,
+   "contains": "使毕加索大受启发"
+  },
+  "note": "1906年塞尚大规模个人回顾展展出“几何化”静物、风景和浴女作品，是促动毕加索立体主义观念的第一个因素。"
+ },
+ {
+  "subject": "african-mask",
+  "predicate": "提供形式养料",
+  "object": "k-picasso",
+  "evidence": {
+   "line": 332,
+   "contains": "这也为毕加索提供了丰富的养料"
+  },
+  "note": "非洲土著部落木雕面具以近乎抽象的方法处理形态、以几何式分割处理人体。"
+ },
+ {
+  "subject": "k-leger",
+  "predicate": "被称",
+  "object": "cubism",
+  "evidence": {
+   "line": 372,
+   "contains": "直接将他的风格称为“机械立体主义”"
+  },
+  "note": "因以机械化题材与圆管形态入画，其风格被视为立体主义的一个变体称谓。"
+ },
+ {
+  "subject": "k-delaunay",
+  "predicate": "突破",
+  "object": "cubism",
+  "evidence": {
+   "line": 374,
+   "contains": "突破了在毕加索和布拉克那里所常见的对于单调色彩的固守"
+  },
+  "note": "以光为色彩与能量之源解析光的构成，打破毕加索、布拉克对单调色彩的固守。"
+ },
+ {
+  "subject": "false-space-and-anti-space",
+  "predicate": "用于",
+  "object": "cubism",
+  "evidence": {
+   "line": 396,
+   "contains": "立体主义雕塑家发明了“假空间”与“反空间”等新型造型技术"
+  },
+  "note": "1909年毕加索的妇女头像雕塑开启立体主义雕塑时代（378行），此类技术即为回应雕塑领域特殊问题而发明。"
+ },
+ {
+  "subject": "k-picasso",
+  "predicate": "反对理论总结（“严禁与驾驶员闲谈”）",
+  "object": "cubism",
+  "evidence": {
+   "line": 398,
+   "contains": "严禁与驾驶员闲谈"
+  },
+  "note": "毕加索与布拉克不构造理论也不许他人代庖，认为理论总结会给开放性的立体主义戴上框框。"
+ },
+ {
+  "subject": "abstractionism",
+  "predicate": "创始于",
+  "object": "k-kandinsky",
+  "evidence": {
+   "line": 402,
+   "contains": "这一派理念的创始人是康定斯基"
+  },
+  "note": "原文表述为“这一派理念的创始人是康定斯基”。"
+ },
+ {
+  "subject": "k-kandinsky",
+  "predicate": "创作",
+  "object": "first-abstract-watercolor-1910",
+  "evidence": {
+   "line": 406,
+   "contains": "康定斯基创作了一幅抽象水彩画"
+  },
+  "note": "1910年，既是其平生第一幅抽象水彩，也是现代绘画史上第一幅抽象绘画。"
+ },
+ {
+  "subject": "k-kandinsky",
+  "predicate": "著有",
+  "object": "concerning-the-spiritual-in-art",
+  "evidence": {
+   "line": 406,
+   "contains": "《论艺术中的精神》（Concerning the Spiritual in Art）"
+  },
+  "note": "1910年完成，与同年抽象水彩共同开启实践与理论两个层面。"
+ },
+ {
+  "subject": "k-kandinsky",
+  "predicate": "提出",
+  "object": "inner-necessity",
+  "evidence": {
+   "line": 410,
+   "contains": "“内在需要”原则"
+  },
+  "note": "原文称“康定斯基所持的基本观点是所谓的‘内在需要’原则”。"
+ },
+ {
+  "subject": "inner-necessity",
+  "predicate": "以……为依据",
+  "object": "synesthesia-music-painting",
+  "evidence": {
+   "line": 410,
+   "contains": "存在着这种“音乐-绘画”的对应联觉效用"
+  },
+  "note": "原文以心理科学实验结果支撑联觉，再以联觉支撑内在需要原则。"
+ },
+ {
+  "subject": "studio-upside-down-painting-1908",
+  "predicate": "促成",
+  "object": "abstractionism",
+  "evidence": {
+   "line": 408,
+   "contains": "并最终导致抽象绘画的出现"
+  },
+  "note": "原文对象表述为“抽象绘画”，此处以其上位对象抽象派指代。"
+ },
+ {
+  "subject": "edgar-brandt",
+  "predicate": "创办",
+  "object": "ferrobrandt",
+  "evidence": {
+   "line": 481,
+   "contains": "20年代在纽约开办了自己的设计工作室“铁勃兰特”（Ferrobrandt）"
+  },
+  "note": "工作室是勃兰特把手工炼制与机器年代装饰表达嫁接起来的实体载体。"
+ },
+ {
+  "subject": "ferrobrandt",
+  "predicate": "采用",
+  "object": "oxyacetylene-electroplating",
+  "evidence": {
+   "line": 481,
+   "contains": "其基本业务是采用氧乙炔高温熔接技术"
+  },
+  "note": "熔接与电镀是工坊的两项基本业务手段，构成其批量生产金属饰件的技术前提。"
+ },
+ {
+  "subject": "edgar-brandt",
+  "predicate": "创作",
+  "object": "brandt-five-panel-screen",
+  "evidence": {
+   "line": 481,
+   "contains": "在巴黎博览会上，勃兰特提交了一个令人印象深刻的作品"
+  },
+  "note": "该屏被视为其融合“工艺美术”“新艺术”“装饰艺术”三种风格元素的代表。"
+ },
+ {
+  "subject": "rene-paul-chambellan",
+  "predicate": "设计",
+  "object": "chanin-building-doors",
+  "evidence": {
+   "line": 483,
+   "contains": "此大厦楼上部分空间的金属门也出自钱氏之手"
+  },
+  "note": "大厦大厅金属饰件与楼上金属门属同一项目，分述于477、483两行。"
+ },
+ {
+  "subject": "fortune-magazine",
+  "predicate": "戏称",
+  "object": "child-of-the-depression",
+  "evidence": {
+   "line": 516,
+   "contains": "将当时的塑料业戏称为“萧条之子”（child of the depression）"
+  },
+  "note": "术语“萧条之子”由此进入装饰艺术材料论述。"
+ },
+ {
+  "subject": "child-of-the-depression",
+  "predicate": "构成背景",
+  "object": "plastic-authenticity-debate",
+  "evidence": {
+   "line": 516,
+   "contains": "塑料是比木材和金属更为廉价的材料"
+  },
+  "note": "经济动因（廉价替代）是“美的真实性”之争中为塑料辩护一方的现实依据。"
+ },
+ {
+  "subject": "paul-frankl",
+  "predicate": "提出",
+  "object": "new-materials-vocabulary",
+  "evidence": {
+   "line": 485,
+   "contains": "他认为这些新材料才是“20世纪的艺术语词”"
+  },
+  "note": "该主张把材料选择提升为形式与“语法”创造的问题。"
+ },
+ {
+  "subject": "keck-crystal-house",
+  "predicate": "部分实现",
+  "object": "walter-teague-concept-house",
+  "evidence": {
+   "line": 536,
+   "contains": "这个作品实现了迪亚格所设想的“概念”的一半"
+  },
+  "note": "水晶房以钢框架、混凝土板与玻璃墙替代了迪亚格“全玻璃”的极端构想。"
+ }
+]

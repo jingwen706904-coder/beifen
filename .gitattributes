@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.jpg binary
+# Keep the source-package bytes used by the batch's SHA-256 manifest.
+batches/** -text whitespace=cr-at-eol

@@ -1,4 +1,10 @@
-# Art Deco 文献来源
+# 来源总目录
+
+- [《装饰艺术运动》（2012）来源登记](../batches/book-2012/02-sources/README.md) · [书影与图版](../batches/book-2012/02-sources/facsimile/README.md)
+- [20 篇 Art Deco 研究文献的结构化登记](registry.yml)
+- [16 份设计史文献的来源清单](design-history-16/source-manifest.json)
+
+## Art Deco 研究文献
 
 | 编号 | 文献 |
 |---|---|
@@ -22,7 +28,3 @@
 | AD18 | [The Participation of Russian Architects and Sculptors in Making the Art Deco Architecture in Serbia.](art-deco/AD18/README.md) |
 | AD19 | [Art Deco: The Period, the Jewelry](art-deco/AD19/README.md) |
 | AD20 | [Masterpieces of Jeweller's Art in the Egyptian Style Made by Cartier in the Period of Art Deco](art-deco/AD20/README.md) |
-
-[结构化来源登记](registry.yml)
-
-设计史文献批次登记了 16 份 MinerU Markdown，见 [来源清单](design-history-16/source-manifest.json)。

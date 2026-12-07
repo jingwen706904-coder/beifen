@@ -1,6 +1,18 @@
 # 知识蒸馏仓库
 
-首批收录 **20 篇 Art Deco 文献**的知识卡、逐节精读、证据与类型边界审查。
+本库收录 **20 篇 Art Deco 研究文献**与 **《装饰艺术运动》（高兵强等，2012）** 的蒸馏成果，合计 **161 张知识卡、161 份证据表**。
+
+[两批知识卡的分类入口](03-knowledge/README.md) · [来源总目录](02-sources/README.md) · [批次与同一对象对照](batches/README.md)
+
+| 批次 | 规模 | 入口 |
+|---|---|---|
+| 20 篇 Art Deco 研究文献 | 56 张卡 / 56 份证据表 / 111 条陈述 / 19 张示例图 | [逐篇精读](04-processing/reports/art-deco/README.md) |
+| 《装饰艺术运动》（2012） | 105 张卡 / 105 份证据表 / 48 条关系 / 31 条图注 / 52 条边界案例 | [批次目录](batches/book-2012/README.md) |
+| 设计史文献 | 16 份来源已登记，类型基线待选 | [第一步适配报告](04-processing/reports/design-history-16/step-1-type-adaptation/README.md) |
+
+Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用行号和核对记录。
+
+## 20 篇 Art Deco 研究文献
 
 [逐篇精读总目录](04-processing/reports/art-deco/README.md) · [按文献找知识卡](04-processing/reports/art-deco/cards-by-source.md) · [示例图](03-knowledge/evidence/figures/README.md) · [类型边界](04-processing/pools/type-boundary.md) · [研究主题](03-knowledge/structure/topics/README.md)
 
@@ -14,9 +26,7 @@
 
 逐篇精读覆盖 311 个阅读区段、318 条对象陈述及 79 条关系读法。296 条图注均保留原 PDF 页码，19 张示例图可直接浏览。对象陈述按阅读记录计数；56 张卡与 11 条既有候选关系沿用第二步编目。关系复核与研究主题保留候选状态。
 
-新增设计史文献批次，来源目录登记 16 份 MinerU Markdown。第一步只整理四套并列的类型与字段规则，尚未抽取具体知识元，生效基线仍未选定。查看[适配报告](04-processing/reports/design-history-16/step-1-type-adaptation/README.md)、[来源清单](02-sources/design-history-16/source-manifest.json)或[类型字段总表](01-rules/design-history-16/registry/TYPE-FIELD-TABLE.md)。
-
-公开仓库保存蒸馏成果、引用摘录、选用示例图与出版方入口。完整论文、转写与整页图证使用本地材料及出版方入口。行号对应来源登记表里的转写版本。
+首批论文归档保存蒸馏成果、引用摘录、选用示例图与出版方入口。完整论文、转写与整页图证使用本地材料及出版方入口。行号对应来源登记表里的转写版本。
 
 [核对报告](04-processing/reports/art-deco/verification.md)
 
@@ -66,6 +76,12 @@
 
 [遗产调查的现场初筛](03-knowledge/units/procedures/heritage-field-screening.md)
 
+## 设计史文献
+
+来源目录登记 16 份 MinerU Markdown。第一步整理了四套并列的类型与字段规则，知识元抽取和生效基线选择尚待进行。查看[适配报告](04-processing/reports/design-history-16/step-1-type-adaptation/README.md)、[来源清单](02-sources/design-history-16/source-manifest.json)或[类型字段总表](01-rules/design-history-16/registry/TYPE-FIELD-TABLE.md)。
+
 ## 复核
 
 [来源登记](02-sources/registry.yml)保存文献入口和文本指纹。[判读记录](04-processing/catalog/decisions.json)保存知识卡陈述与引文位置。在仓库根目录运行 `python 05-scripts/verify_repository.py` 可检查数量、证据关联、示例图和站内链接。
+
+在仓库根目录运行 `python batches/book-2012/05-scripts/verify_counts.py` 可核对书批次的卡片、证据表、索引和相对链接。

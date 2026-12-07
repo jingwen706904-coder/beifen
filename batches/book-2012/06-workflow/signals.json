@@ -1,0 +1,283 @@
+{
+ "batch_id": "ADBook-KU",
+ "generated_at": "2026-12-07",
+ "signals": [
+  {
+   "id": "SIG-01",
+   "kind": "type_coverage_gap",
+   "summary": "15 类中 11 类适用、2 类边缘、2 类不适用；边缘与不适用类未启用",
+   "observed": [
+    {
+     "name": "active_types",
+     "value": 11,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/01-rules/type-adaptation.json",
+      "line": 1029,
+      "quote": "\"适用\": 11,"
+     }
+    },
+    {
+     "name": "marginal",
+     "value": [
+      "家族",
+      "政治主体"
+     ],
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/01-rules/type-adaptation.json",
+      "line": 1045,
+      "quote": "\"marginal_labels\": ["
+     }
+    }
+   ],
+   "adjust_class": "B",
+   "risk": "L2",
+   "rule": "L535",
+   "note": "边缘类是否建 context 卡是用户裁决项，脚本不得代选（L535 不得为单个案例新增）。"
+  },
+  {
+   "id": "SIG-02",
+   "kind": "field_gap",
+   "summary": "适用类中 6 类无字段规范；其中 4 类在 info-ku-8 有可参照字段",
+   "observed": [
+    {
+     "name": "no_field_spec",
+     "value": [
+      "文化",
+      "地点",
+      "建筑",
+      "出版物",
+      "事件",
+      "工序"
+     ],
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/01-rules/type-adaptation.json",
+      "line": 211,
+      "quote": "\"status\": \"not_stated_in_source\","
+     }
+    },
+    {
+     "name": "cross_system_available",
+     "value": [
+      "地点",
+      "出版物",
+      "事件",
+      "工序"
+     ],
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/01-rules/type-adaptation.json",
+      "line": 93,
+      "quote": "\"field_layer\": {"
+     }
+    }
+   ],
+   "adjust_class": "B",
+   "risk": "L2",
+   "rule": "L536",
+   "note": "字段缺口按 L536 进候选池；跨体系借用需用户授权，不合并注册表。"
+  },
+  {
+   "id": "SIG-03",
+   "kind": "card_coverage",
+   "summary": "首批 105 张卡 vs 全书 497 条图注，按图注口径覆盖率 21.1%",
+   "observed": [
+    {
+     "name": "units",
+     "value": 105,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/adaptation-stats.json",
+      "line": 2,
+      "quote": "\"units\": 29,"
+     }
+    },
+    {
+     "name": "figures",
+     "value": 497,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/README.md",
+      "line": 4,
+      "quote": "> 文本：两份 MinerU 解析稿合并后按原书体例切分为 `02-sources/ADB01–ADB10.md`（497 条图注，全书 PDF 349 页）。"
+     }
+    }
+   ],
+   "adjust_class": "B",
+   "risk": "L2",
+   "rule": "L507",
+   "note": "覆盖节奏是流程参数，不是知识结论；是否逐章穷尽由用户定。"
+  },
+  {
+   "id": "SIG-04",
+   "kind": "relation_records",
+   "summary": "105 张卡登记原文关系 48 条（第1章关系表）",
+   "observed": [
+    {
+     "name": "relations",
+     "value": 48,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/relations-ch1.json",
+      "line": 4,
+      "quote": "\"predicate\": \"推动传播\","
+     }
+    }
+   ],
+   "adjust_class": "C",
+   "risk": "L1",
+   "rule": "L537",
+   "note": "关系已按原文登记但未做受控谓词映射；受控化与反向投影仍待授权（P-05）。"
+  },
+  {
+   "id": "SIG-05",
+   "kind": "evidence_granularity",
+   "summary": "证据行 733 条，最长 793 字，超过 200 字的 338 条（整行引用）",
+   "observed": [
+    {
+     "name": "max_quote_len",
+     "value": 793,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/03-knowledge/evidence/buildings/cathay-hotel.md",
+      "line": 7,
+      "quote": "| evd-cathay-hotel-003 | units/buildings/cathay-hotel | 年代记载冲突 | ADB06 | L828 | 艺术包容度，而迅速成为沪上建筑和相关装饰的时尚潮流。上海之所以素有“远东巴黎”的称谓，是同这样一批建筑及所蕴涵的相关生活方式分不开的。今天仍有诸多珍贵的装饰艺术风格建筑装点着上海老城区，是上海有别于远东其他都市最重要的地标性存在。坐落在黄浦江畔外滩的华懋饭店（亦称沙逊大厦，即今和平饭店）可说是这些建筑中的代表，它是当时上海最富有的商人沙逊（Victor Sassoon，1881—1961）的产业，这幢建成于1932年的建筑，由公和洋行设"
+     }
+    },
+    {
+     "name": "long_rows",
+     "value": 338,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/validation-units.json",
+      "line": 7,
+      "quote": "\"evidence_rows\": 104"
+     }
+    }
+   ],
+   "adjust_class": "B",
+   "risk": "L1",
+   "rule": "L534",
+   "note": "引文粒度影响证据规则；改动属规则变化，须先提案。"
+  },
+  {
+   "id": "SIG-06",
+   "kind": "internal_conflict",
+   "summary": "卡内登记“待核”事实 1 处（华懋饭店建成年代 1929/1932）",
+   "observed": [
+    {
+     "name": "conflicts",
+     "value": 1,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/03-knowledge/units/buildings/cathay-hotel.md",
+      "line": 25,
+      "quote": "**年代记载冲突**　图注记“1929 年建成”，正文另记“这幢建成于 1932 年的建筑”，两处不一致，待核。 [ADB06，L828]"
+     }
+    }
+   ],
+   "adjust_class": "C",
+   "risk": "L3",
+   "rule": "L87",
+   "note": "冲突属建模问题（L3），只报告并保留，不自动裁定。"
+  },
+  {
+   "id": "SIG-07",
+   "kind": "same_surname_collision",
+   "summary": "人名索引 232 条中同姓多条 7 组：Brandt, Graz, Johnson, Muthesius, Rockefeller, Rosenthal, Waller",
+   "observed": [
+    {
+     "name": "name_entries",
+     "value": 232,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/book-index.json",
+      "line": 2202,
+      "quote": "\"names\": 232,"
+     }
+    },
+    {
+     "name": "duplicate_surnames",
+     "value": [
+      "Brandt",
+      "Graz",
+      "Johnson",
+      "Muthesius",
+      "Rockefeller",
+      "Rosenthal",
+      "Waller"
+     ],
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/book-index.json",
+      "line": 139,
+      "quote": "\"name\": \"Brandt\","
+     }
+    }
+   ],
+   "adjust_class": "A",
+   "risk": "L1",
+   "rule": "L84",
+   "note": "仅命名与索引层面的机械规则（slug 加生卒/机构后缀），不涉语义。"
+  },
+  {
+   "id": "SIG-08",
+   "kind": "index_incomplete",
+   "summary": "插图索引仅解析出 115 行，远少于 497 条图注（OCR 表结构不完整）",
+   "observed": [
+    {
+     "name": "illustration_rows",
+     "value": 115,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/book-index.json",
+      "line": 1164,
+      "quote": "\"illustration_rows\": ["
+     }
+    }
+   ],
+   "adjust_class": "C",
+   "risk": "L0",
+   "rule": "L84",
+   "note": "来源质量问题，只记录；不据此补造索引行。"
+  },
+  {
+   "id": "SIG-09",
+   "kind": "mechanical_validation_pass",
+   "summary": "第一步 PASS、第二步 PASS",
+   "observed": [
+    {
+     "name": "step1",
+     "value": "PASS",
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/validation-types.json",
+      "line": 2,
+      "quote": "\"status\": \"PASS\","
+     }
+    },
+    {
+     "name": "step2",
+     "value": "PASS",
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/04-processing/validation-units.json",
+      "line": 2,
+      "quote": "\"status\": \"PASS\","
+     }
+    }
+   ],
+   "adjust_class": "C",
+   "risk": "L0",
+   "rule": "L84",
+   "note": "机械通过不等于语义正确（手册 L677）。"
+  },
+  {
+   "id": "SIG-10",
+   "kind": "chapter_coverage",
+   "summary": "10 个文本单元中 7 个已有卡，3 个为非正文单元",
+   "observed": [
+    {
+     "name": "chapters_with_cards",
+     "value": 7,
+     "ref": {
+      "path": "my-agent/02-units/batches/ADBook-KU/03-knowledge/UNIT-INDEX.md",
+      "line": 3,
+      "quote": "共 105 张卡，覆盖 11 类。索引由 `05-scripts/rebuild_index.py` 扫描磁盘生成，不手写。"
+     }
+    }
+   ],
+   "adjust_class": "C",
+   "risk": "L0",
+   "rule": "L619",
+   "note": "覆盖台账按真实文件行生成，不补造章节。"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "status": "PASS",
+ "checked": {
+  "types": 15,
+  "admission_refs": 15,
+  "field_refs": 5,
+  "anchors": 55,
+  "coverage": 1
+ },
+ "errors": [],
+ "warnings": [],
+ "coverage": {
+  "适用": 11,
+  "边缘": 2,
+  "不适用": 2
+ },
+ "note": "机械校验：只复现行号与原文，不判断某对象是否真的属于某类，也不判断边界规则是否合理。"
+}

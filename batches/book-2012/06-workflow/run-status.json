@@ -1,0 +1,10 @@
+{
+ "status": "OBSERVED",
+ "signals": 10,
+ "proposals": 8,
+ "applied": 0,
+ "mechanical_applied": 4,
+ "ledger_rows": 10,
+ "todo": 6,
+ "generated_at": "2026-12-07"
+}
