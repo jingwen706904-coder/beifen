@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "baseline": "v0.1",
+  "rule_refs": {
+    "A05": {
+      "line": 507,
+      "quote": "1. 登记来源        02-sources/registry.yml",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "document": "知识蒸馏系统搭建手册(1).md"
+    },
+    "A11": {
+      "line": 537,
+      "quote": "| 谓词缺口 | 进候选关系池，攒够 ≥5 条或跨 3 来源再评估 |",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "document": "知识蒸馏系统搭建手册(1).md"
+    },
+    "A14": {
+      "line": 614,
+      "quote": "1. 按章节切分 `full.md`，以行号为定位单位；",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "document": "知识蒸馏系统搭建手册(1).md"
+    },
+    "A20": {
+      "line": 439,
+      "quote": "**规则**：审阅完成 ≠ 支持成立。partial / unsupported / unverifiable 仍须修订或补证。",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "document": "知识蒸馏系统搭建手册(1).md"
+    },
+    "B03": {
+      "line": 76,
+      "quote": "不得建立自动决定语义的通用 writer。高频机械写回可以使用 map-driven 执行器，但决策必须先完成。",
+      "sha256": "d9825985fe21380c23bbb765e70f44d55bc82ee642a00de6261f68375fd1e556",
+      "document": "pipeline.md"
+    },
+    "B10": {
+      "line": 14,
+      "quote": "6. Agent 已完成语义阅读与类型裁决；机械覆盖检查不能替代该判断。",
+      "sha256": "aec4b7d1a8f53be0ed4509cfe527a962a218638561aa5e34b7219d571e6cb152",
+      "document": "apply-gates.md"
+    }
+  },
+  "applied": [
+    {
+      "change": "来源登记",
+      "before": "旧来源清单与自测语料",
+      "after": "读取第二步已登记文献，核对文本和原 PDF 指纹",
+      "basis": [
+        "A05"
+      ]
+    },
+    {
+      "change": "定位和切分",
+      "before": "只为 Markdown 标题生成任务",
+      "after": "篇首纳入，按标题或物理页切分",
+      "witness": [
+        {
+          "doc": "AD17",
+          "start": 1,
+          "end": 12,
+          "heading": [
+            "Mobilya tarihine genel bakış ve art deco",
+            "PDF 物理页 1"
+          ]
+        }
+      ],
+      "basis": [
+        "A14"
+      ]
+    },
+    {
+      "change": "关系复核",
+      "before": "各篇记录分散",
+      "after": "按关系表述和独立来源统计到线项目",
+      "basis": [
+        "A11"
+      ]
+    },
+    {
+      "change": "图文核对",
+      "before": "图像与说明缺少独立的可用性记录",
+      "after": "分列图注、实际文件与路径缺口，模型描述排除在证据清单之外",
+      "basis": [
+        "B10"
+      ]
+    },
+    {
+      "change": "语义覆盖",
+      "before": "只有未开始标记或篇级产物数",
+      "after": "逐条回挂已有陈述、候选和待核；另记各段三项复读；输入改变后旧记录重新排队",
+      "basis": [
+        "A20",
+        "B03"
+      ]
+    }
+  ],
+  "rollback": "各次结果保存在 runs/<指纹>。打开相应旧快照可复查当时状态；基线配置保留在 config/workflow-baseline.json。"
+}

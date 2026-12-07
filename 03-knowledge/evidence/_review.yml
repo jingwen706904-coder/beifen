@@ -1,0 +1,1112 @@
+{
+  "evd-liu-jipiao-001": {
+    "claim_ids": [
+      "claim-fc07a99aac719552"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载，刘既漂于1918至1927年间在法国求学。」。"
+  },
+  "evd-liu-jipiao-002": {
+    "claim_ids": [
+      "claim-4e2ce895af609757"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文称刘既漂兼具艺术家与建筑师身份。」。"
+  },
+  "evd-liu-jipiao-003": {
+    "claim_ids": [
+      "claim-afca61b9993c6c06"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载他于1926年获得巴黎美术学院文凭。」。"
+  },
+  "evd-west-lake-1929-001": {
+    "claim_ids": [
+      "claim-78a1033f0dc9c905"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「1929年西湖博览会在杭州举行。」。"
+  },
+  "evd-west-lake-1929-002": {
+    "claim_ids": [
+      "claim-d7f116c63e917b5b"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「6月6日开幕。」。"
+  },
+  "evd-west-lake-1929-003": {
+    "claim_ids": [
+      "claim-bd6021bbef32ea77"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「会期为137天。」。"
+  },
+  "evd-west-lake-1929-004": {
+    "claim_ids": [
+      "claim-a97db0a165de1153"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「论文以流线形体和带抽象中式装饰的浮雕或退台处理描述展览建筑。」。"
+  },
+  "evd-china-pavilion-1925-001": {
+    "claim_ids": [
+      "claim-1f06a42350274672"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者将中国馆描述为西式建筑结构配以中式装饰。」。"
+  },
+  "evd-china-pavilion-1925-002": {
+    "claim_ids": [
+      "claim-e06727dc1b0c51a8"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「馆门使用龙凤纹样，门框有镂空纹饰。」。"
+  },
+  "evd-china-pavilion-1925-003": {
+    "claim_ids": [
+      "claim-aa45aea715c84eaf"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「另一研究也指出馆内采用了中国传统装饰元素。」。"
+  },
+  "evd-art-deco-term-001": {
+    "claim_ids": [
+      "claim-a6e57cb4361e7a51"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「该文将 Art Déco 解释为法语 Arts Décoratifs 的缩略语。」。保留作者对词源或风格命名的具体叙述，不推断全世界首次使用时间。"
+  },
+  "evd-art-deco-term-002": {
+    "claim_ids": [
+      "claim-1cd4223c8ff40489"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Prosen 将1966年巴黎展览列为该词作为风格名称出现的节点。」。保留作者对词源或风格命名的具体叙述，不推断全世界首次使用时间。"
+  },
+  "evd-art-deco-term-003": {
+    "claim_ids": [
+      "claim-8241ca2bf5b4e4bd"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "保留原作者或转引者的陈述范围。"
+  },
+  "evd-art-deco-term-004": {
+    "claim_ids": [
+      "claim-f01a5faa34d3895e"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "保留原作者或转引者的陈述范围。"
+  },
+  "evd-prosthetic-nostalgia-001": {
+    "claim_ids": [
+      "claim-c41ac00ac24f73e5"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Moon 用这个词指人对自己未曾参与、也没有直接联系的年代或地方产生的怀旧。」。"
+  },
+  "evd-prosthetic-nostalgia-002": {
+    "claim_ids": [
+      "claim-1355ecea112656ba"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「他以纳皮尔装饰艺术周末的参加者为例。」。"
+  },
+  "evd-napier-earthquake-001": {
+    "claim_ids": [
+      "claim-994341bcbf564694"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「该文记载地震发生于1931年2月3日。」。"
+  },
+  "evd-napier-earthquake-002": {
+    "claim_ids": [
+      "claim-c1b8d47f93659edd"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「影响波及霍克斯湾地区。」。"
+  },
+  "evd-napier-earthquake-003": {
+    "claim_ids": [
+      "claim-5ab820e736bb1e08"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "保留原作者或转引者的陈述范围。"
+  },
+  "evd-napier-001": {
+    "claim_ids": [
+      "claim-b863b5845ae2e084"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「纳皮尔位于新西兰北岛东海岸。」。"
+  },
+  "evd-napier-002": {
+    "claim_ids": [
+      "claim-b3b90ae575eb4b4d"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「论文将纳皮尔描述为吸引装饰艺术建筑与1930年代文化爱好者的国际目的地。」。"
+  },
+  "evd-state-theatre-napier-001": {
+    "claim_ids": [
+      "claim-1928eee837b7fc67"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图6将该剧院的建造年份记为1933年。」。"
+  },
+  "evd-state-theatre-napier-002": {
+    "claim_ids": [
+      "claim-b88871c7ace50e83"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图注所载地址为纳皮尔迪肯斯街110号。」。"
+  },
+  "evd-sehen-001": {
+    "claim_ids": [
+      "claim-f6aee5e35f85d770"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「在作者回忆的住宅中，sehen 连接庭院和卧室，兼作公共与私密空间之间的过渡。」。"
+  },
+  "evd-sehen-002": {
+    "claim_ids": [
+      "claim-d9be56d0bd6ca01c"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者回忆，夏天冲洗地面时，水可经连续的混凝土地面流向 sehen 的排水口。」。"
+  },
+  "evd-karachi-001": {
+    "claim_ids": [
+      "claim-d370ab3dbc96a099"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者在讨论20世纪五六十年代的地方住宅时，以 North Nazimabad、P.E.C.H.S. 和 Bahadurabad 为例。」。"
+  },
+  "evd-karachi-002": {
+    "claim_ids": [
+      "claim-a07ee289e952f566"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「该研究通过口述史和现场调查观察当地装饰艺术住宅。」。"
+  },
+  "evd-dong-dayou-001": {
+    "claim_ids": [
+      "claim-6a9701fbb8e345a3"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文所载生卒年为1899至1973年。」。"
+  },
+  "evd-dong-dayou-002": {
+    "claim_ids": [
+      "claim-f8b9694da34fb25e"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「他先在明尼苏达大学接受建筑训练，后赴哥伦比亚大学深造。」。"
+  },
+  "evd-lin-fengmian-001": {
+    "claim_ids": [
+      "claim-9a5280a739a62563"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文称林风眠为中国现代画家和教育家。」。"
+  },
+  "evd-lin-fengmian-002": {
+    "claim_ids": [
+      "claim-75b03c10b6e50004"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文所载生卒年为1900至1991年。」。"
+  },
+  "evd-hangzhou-academy-001": {
+    "claim_ids": [
+      "claim-bef093a6952cc864"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「该文将其创立时间记为1928年。」。"
+  },
+  "evd-hangzhou-academy-002": {
+    "claim_ids": [
+      "claim-7a88ccb624430ddd"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「论文引述其宗旨，包括引进西洋艺术、整理中国艺术与融合中西艺术。」。"
+  },
+  "evd-schoemaker-001": {
+    "claim_ids": [
+      "claim-2e315e9578f2f464"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文所载生卒年为1882至1949年。」。仅采纳原文相符的履历，未采纳出生地点措辞中的矛盾。"
+  },
+  "evd-schoemaker-002": {
+    "claim_ids": [
+      "claim-392531c12e2e9709"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「1918至1940年间在万隆从事建筑设计。」。仅采纳原文相符的履历，未采纳出生地点措辞中的矛盾。"
+  },
+  "evd-aalbers-001": {
+    "claim_ids": [
+      "claim-54c02e71dbd8ab05"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文所载生卒年为1897至1961年。」。"
+  },
+  "evd-aalbers-002": {
+    "claim_ids": [
+      "claim-b6c54cd9e1852641"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「他在鹿特丹视觉艺术与技术学院完成建筑教育。」。"
+  },
+  "evd-de-majestic-001": {
+    "claim_ids": [
+      "claim-b29d999eb6e58585"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文描述其平面基本呈方形、左右对称，正面带有曲线。」。几何特征取自平面分析，未据此判断热工性能。"
+  },
+  "evd-de-majestic-002": {
+    "claim_ids": [
+      "claim-dbc0c851371ab649"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「另一文描述其立面饰有 Batara Kala 面部形象。」。几何特征取自平面分析，未据此判断热工性能。"
+  },
+  "evd-denis-001": {
+    "claim_ids": [
+      "claim-17c64a4afb0ad4be"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载该楼于1936年竣工。」。"
+  },
+  "evd-denis-002": {
+    "claim_ids": [
+      "claim-5c6a60486a1b632c"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「体块以矩形为主，转角采用曲面。」。"
+  },
+  "evd-bulacan-capitol-001": {
+    "claim_ids": [
+      "claim-8ada16b315b5ef4b"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载大厦于1930年建于马洛洛斯。」。"
+  },
+  "evd-bulacan-capitol-002": {
+    "claim_ids": [
+      "claim-aabf65b67094fff5"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「入口门廊采用八角混凝土柱，并饰有混凝土火炬。」。"
+  },
+  "evd-bulacan-capitol-003": {
+    "claim_ids": [
+      "claim-8202f5a0850bb5ee"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记录宽80米、长108米。」。"
+  },
+  "evd-arellano-001": {
+    "claim_ids": [
+      "claim-0aab21fdb597c537"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载其生于1888年4月25日，卒于1960年12月5日。」。"
+  },
+  "evd-arellano-002": {
+    "claim_ids": [
+      "claim-2bb4e7b72d1c51cf"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「出生地为马尼拉通多。」。"
+  },
+  "evd-reconnaissance-survey-001": {
+    "claim_ids": [
+      "claim-821ddbcf715460ff"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者用踏勘调查初筛整片区域，排除不可行对象并识别值得进一步研究的建筑或场地要素。」。"
+  },
+  "evd-zhang-guangyu-001": {
+    "claim_ids": [
+      "claim-3591fa23f923d175"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载张光宇长期从事讽刺漫画创作。」。"
+  },
+  "evd-zhang-guangyu-002": {
+    "claim_ids": [
+      "claim-e53ec8be86d0fec4"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者认为张光宇融合多种风格技法，以加强画面的装饰效果。」。"
+  },
+  "evd-ideology-1932-001": {
+    "claim_ids": [
+      "claim-2994371f1ad6ddc0"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「该漫画于1932年发表。」。"
+  },
+  "evd-ideology-1932-002": {
+    "claim_ids": [
+      "claim-c97a96c008be6b77"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者指出阶梯式金字塔构图形成强烈的视觉节奏。」。"
+  },
+  "evd-maison-teraskita-001": {
+    "claim_ids": [
+      "claim-25d3838b12b0a870"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文描述酒店由新旧两部分建筑组合而成。」。"
+  },
+  "evd-maison-teraskita-002": {
+    "claim_ids": [
+      "claim-f2b902ab415a136f"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「地址为万隆 Asia Afrika 街55号。」。"
+  },
+  "evd-maison-teraskita-003": {
+    "claim_ids": [
+      "claim-7703b3ad220f0f25"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「大堂采用旧木家具与编藤家具。」。"
+  },
+  "evd-adaptive-reuse-001": {
+    "claim_ids": [
+      "claim-ec79642c7023e9d3"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「该文用此词指为遗产建筑引入适应当代及未来需求的新用途。」。只陈述作者在该酒店案例中使用的概念。"
+  },
+  "evd-gni-001": {
+    "claim_ids": [
+      "claim-10bdef6c1f288e27"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「据该文，大楼起初用于演出，后来用于会议、毕业送别和婚宴等活动。」。改造设施是论文列出的方案内容。"
+  },
+  "evd-gni-002": {
+    "claim_ids": [
+      "claim-34511095705d05f1"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「论文提出增设或改善后台更衣、舞台等演出设施。」。改造设施是论文列出的方案内容。"
+  },
+  "evd-cycling-001": {
+    "claim_ids": [
+      "claim-58fb8d4901f57090"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「论文描述此画把叙事场景分成三个部分，其中一组为女性骑车。」。"
+  },
+  "evd-damar-kurung-001": {
+    "claim_ids": [
+      "claim-536c4465bd07bacf"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「论文追踪这一传统从多面绘图的灯笼演变为分区的平面绘画。」。"
+  },
+  "evd-villa-isola-001": {
+    "claim_ids": [
+      "claim-7009abda957cfa2e"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「文献将其描述为位于山丘上的船形住宅。」。"
+  },
+  "evd-nova-khata-001": {
+    "claim_ids": [
+      "claim-d57fab603d1cb0a3"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者指出，该刊封面几乎都有人物形象，其中女性最常见。」。"
+  },
+  "evd-nova-khata-002": {
+    "claim_ids": [
+      "claim-9806bc05002f2fae"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「1929年第1期封面出现鸟形纹样与植物纹样。」。"
+  },
+  "evd-nova-khata-1929-001": {
+    "claim_ids": [
+      "claim-23361ace18801f23"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者辨认出这期封面以线与点构成鸟形，并配以植物纹样。」。"
+  },
+  "evd-anthropomorphism-001": {
+    "claim_ids": [
+      "claim-804a1fc44183de60"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「在论文分析的期刊广告中，拟人化包括让动物呈现人的表情、衣着或习惯。」。"
+  },
+  "evd-poiret-001": {
+    "claim_ids": [
+      "claim-1936fe3e3cd25b33"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「该文将1915至1925年列为波烈在时装发展中发挥重要作用的时期。」。"
+  },
+  "evd-poiret-002": {
+    "claim_ids": [
+      "claim-4f3641f1f03e0f98"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Goto 将20世纪初法国和服式外套的早期制作归于波烈。」。"
+  },
+  "evd-trotteur-001": {
+    "claim_ids": [
+      "claim-5e70040089b8737b"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「该文在服装特征清单中用此词标注露出脚踝的裙装。」。"
+  },
+  "evd-near-opera-001": {
+    "claim_ids": [
+      "claim-98cfa6538e1c0e39"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文将此画记为水彩画。」。"
+  },
+  "evd-near-opera-002": {
+    "claim_ids": [
+      "claim-f9fe3972bb383ebf"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「画中女子牵狗走在歌剧院前的秋日公园里。」。"
+  },
+  "evd-apsitis-001": {
+    "claim_ids": [
+      "claim-ae36a7abf21ced87"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文所载生卒年为1880至1942年。」。"
+  },
+  "evd-apsitis-002": {
+    "claim_ids": [
+      "claim-7ae36882c9d5a26a"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者记述他定期在多种期刊发表绘画。」。"
+  },
+  "evd-proto-totalitarianism-001": {
+    "claim_ids": [
+      "claim-73e4448cd138eba5"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Talvik 用这个词解释1930年代后半期部分平面设计期刊作品中的政治倾向。」。限定在作者讨论的部分期刊作品。"
+  },
+  "evd-japan-british-1910-001": {
+    "claim_ids": [
+      "claim-ec94b755fa64ce3b"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记载展览于1910年在伦敦白城举行。」。"
+  },
+  "evd-japan-british-1910-002": {
+    "claim_ids": [
+      "claim-77d0d40861e2c941"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「展品包括使用日本丝绸制作的和服和伞。」。"
+  },
+  "evd-smkn-15-001": {
+    "claim_ids": [
+      "claim-6b419bb871ff6906"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原句说学校使用荷兰时期的建筑，未由校址推定学校当时的隶属关系。"
+  },
+  "evd-smkn-15-002": {
+    "claim_ids": [
+      "claim-3f4c0c030acad20c"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「作者在校内多个地点记录了标识与寻路设施。」。"
+  },
+  "evd-ruhlmann-cabinet-001": {
+    "claim_ids": [
+      "claim-01ee841ac4725eb2"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "以 PDF 物理第89页（印刷页78）图5.1.1逐字核对了作品年份、材质与尺寸。"
+  },
+  "evd-ruhlmann-cabinet-002": {
+    "claim_ids": [
+      "claim-fa5e9f29b37ce3aa"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "以 PDF 物理第89页（印刷页78）图5.1.1逐字核对了作品年份、材质与尺寸。"
+  },
+  "evd-frank-chair-001": {
+    "claim_ids": [
+      "claim-05090af29a35cc07"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图注将这件座椅标为1935年。」。"
+  },
+  "evd-frank-chair-002": {
+    "claim_ids": [
+      "claim-7fd1acffa3bbce0c"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图注所载尺寸为83 × 90 × 80厘米。」。"
+  },
+  "evd-lukacelovic-001": {
+    "claim_ids": [
+      "claim-a8e8baeb5240abed"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「文献将这座贝尔格莱德建筑的建造时间记为1938至1939年。」。"
+  },
+  "evd-lukacelovic-002": {
+    "claim_ids": [
+      "claim-33cfcca6852a46af"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「外墙以浅色石材贴面，四层高度有水平雕刻饰带。」。"
+  },
+  "evd-cinema-belgrade-001": {
+    "claim_ids": [
+      "claim-55f71815ede8f0d7"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「文献记载其于1940年10月24日正式开放。」。"
+  },
+  "evd-sautoir-001": {
+    "claim_ids": [
+      "claim-470dfa837e371b0f"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「该文所述 sautoir 是由多股珍珠或彩珠组成、末端饰一至两个流苏的长项链。」。"
+  },
+  "evd-jabot-cartier-001": {
+    "claim_ids": [
+      "claim-f99a8c6524429bde"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图注明确将年代标为约1920年。」。"
+  },
+  "evd-jabot-cartier-002": {
+    "claim_ids": [
+      "claim-648d5aa83209cb46"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图注所载尺寸为10.2 × 2.3厘米。」。"
+  },
+  "evd-jabot-cartier-003": {
+    "claim_ids": [
+      "claim-f9be20de0fa76f9d"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "引文中的具体表述支持此项。"
+  },
+  "evd-scarab-1924-001": {
+    "claim_ids": [
+      "claim-b0a912f98ede448b"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者将这件1924年胸针的造型与古埃及心形圣甲虫护符联系起来。」。与同页1925年另款按藏品号分别记录。"
+  },
+  "evd-scarab-1924-002": {
+    "claim_ids": [
+      "claim-7104045194e77b05"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「藏品条目记载尺寸为13 × 5 × 2厘米。」。与同页1925年另款按藏品号分别记录。"
+  },
+  "evd-scarab-1924-003": {
+    "claim_ids": [
+      "claim-bf2a4ad466bb970f"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "引文中的具体表述支持此项。"
+  },
+  "evd-scarab-1925-001": {
+    "claim_ids": [
+      "claim-4e3b83b09b54aa46"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「资料另列一件1925年伦敦款，编号 CL264A25。」。与同页1924年另款按藏品号分别记录。"
+  },
+  "evd-scarab-1925-002": {
+    "claim_ids": [
+      "claim-93d8ac48306ace72"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「条目所载尺寸为12.4 × 5.5 × 1.9厘米。」。与同页1924年另款按藏品号分别记录。"
+  },
+  "evd-pylon-001": {
+    "claim_ids": [
+      "claim-f37ca0a4a40be151"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者将此件描述为一座两旁有方尖碑和棕榈树的埃及式神庙。」。"
+  },
+  "evd-pylon-002": {
+    "claim_ids": [
+      "claim-9aa7c3dbf07b9699"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「条目所列材料为铂金与钻石。」。"
+  },
+  "evd-art-deco-movement-001": {
+    "claim_ids": [
+      "claim-61c5b6283f1eb333"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Ebert 将装饰艺术描述为在1920至1930年代盛行于欧洲和美国的设计运动。」。"
+  },
+  "evd-art-deco-movement-002": {
+    "claim_ids": [
+      "claim-f89774aa5c2c0712"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「He 认为，装饰艺术在中国的传播伴随对本土文化特征的强调。」。"
+  },
+  "evd-art-deco-movement-003": {
+    "claim_ids": [
+      "claim-06b0af08972e1c34"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「这篇综述把装饰艺术放在两次世界大战之间讨论。」。"
+  },
+  "evd-paris-1925-001": {
+    "claim_ids": [
+      "claim-5995a4e8555fe368"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文记述这次巴黎展览在原订1915年的基础上因一战推迟十年。」。"
+  },
+  "evd-paris-1925-002": {
+    "claim_ids": [
+      "claim-7efb39c1ecd6cd84"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Goto 记载日本展品包括友禅和服与日本伞。」。"
+  },
+  "evd-ruhlmann-001": {
+    "claim_ids": [
+      "claim-63c64394219d18dd"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Erdem 将鲁尔曼国际声誉的形成与1925年国际博览会相联系。」。"
+  },
+  "evd-kimono-sleeve-001": {
+    "claim_ids": [
+      "claim-0dc9d65eed606b1f"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「Goto 在1920年代初的英国女性杂志中辨认出对和服袖及和服肩线的借用。」。"
+  },
+  "evd-double-clip-001": {
+    "claim_ids": [
+      "claim-ddb76fe737eab8bd"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「文中所述双夹式胸针由两个相同的夹件构成，可组合佩戴，也可分开使用。」。"
+  },
+  "evd-smkn-15-signage-001": {
+    "claim_ids": [
+      "claim-f1d713d75f186565"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「论文图2收录了该校标识的数字设计稿。」。"
+  },
+  "evd-novakhata-1934-001": {
+    "claim_ids": [
+      "claim-97407d45ec565e39"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "原文直接陈述「图注明确将这幅利沃夫期刊封面标为1934年。」。"
+  },
+  "evd-novakhata-1934-002": {
+    "claim_ids": [
+      "claim-75f522fbd933e58d"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「作者把张开的眼睛、舞蹈姿态和节庆服饰作为分析这幅封面的线索。」。"
+  },
+  "evd-architecture-as-fine-art-001": {
+    "claim_ids": [
+      "claim-f21492cab665f1f4"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "保留原作者或转引者的陈述范围。"
+  },
+  "evd-architecture-as-fine-art-002": {
+    "claim_ids": [
+      "claim-80c9f1922108aa57"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「两位作者以刘既漂的西湖博览会设计说明他将建筑视为美术的追求。」。此处记录两位作者对设计意图的解释。"
+  },
+  "evd-architecture-as-fine-art-003": {
+    "claim_ids": [
+      "claim-50bff76f071e32d0"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「在该案例中，作者特别指出流线形体与经过抽象处理的中式装饰。」。此处记录两位作者对设计意图的解释。"
+  },
+  "evd-heritage-field-screening-001": {
+    "claim_ids": [
+      "claim-70a3dc4be6959104"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「初筛向评估团队提供安排后续现场采集所需的信息。」。"
+  },
+  "evd-heritage-field-screening-002": {
+    "claim_ids": [
+      "claim-2a23184b1412811d"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「观察并记录自然条件、社会经济特征、威胁与机会，以及文献或访谈遗漏的问题。」。"
+  },
+  "evd-heritage-field-screening-003": {
+    "claim_ids": [
+      "claim-d169b38543d3a919"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "按作者表述的范围转述「据此排除不可行的建筑或场地要素，识别值得继续评估的对象。」。"
+  }
+}
