@@ -1,0 +1,4496 @@
+{
+  "system_id": "info-ku-8",
+  "label": "INFO-KU · 8 类完整写作示范",
+  "origin": "《知识元内容与字段详细说明.md》",
+  "documents": [
+    {
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "role": "rule",
+      "note": "第 4 节公共必需/条件字段、第 5 节嵌套字段、第 6 节八类核心内容字段逐项说明。",
+      "bytes": 42420,
+      "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+      "line_count": 516
+    }
+  ],
+  "types": [
+    {
+      "id": "person",
+      "id_status": "stated_in_source",
+      "label_zh": "人物",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 215,
+          "quote": "### 6.1 人物（person）"
+        }
+      ]
+    },
+    {
+      "id": "institution",
+      "id_status": "stated_in_source",
+      "label_zh": "机构",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 245,
+          "quote": "### 6.2 机构（institution）"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "id_status": "stated_in_source",
+      "label_zh": "地点",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 273,
+          "quote": "### 6.3 地点（place）"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "id_status": "stated_in_source",
+      "label_zh": "作品",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 298,
+          "quote": "### 6.4 作品（work）"
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "id_status": "stated_in_source",
+      "label_zh": "出版物",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 329,
+          "quote": "### 6.5 出版物（publication）"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "id_status": "stated_in_source",
+      "label_zh": "术语",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 364,
+          "quote": "### 6.6 术语（term）"
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "id_status": "stated_in_source",
+      "label_zh": "规程",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 394,
+          "quote": "### 6.7 规程（procedure）"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "id_status": "stated_in_source",
+      "label_zh": "事件",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 422,
+          "quote": "### 6.8 事件（event）"
+        }
+      ]
+    }
+  ],
+  "structure_nodes": [],
+  "deprecated_types": [],
+  "common_fields": [
+    {
+      "name": "title",
+      "name_status": "stated_in_source",
+      "raw_label": "`title`",
+      "definition": "中文主标题及必要原文；有同名对象时保留消歧信息。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 77,
+          "quote": "| `title` | 中文主标题及必要原文；有同名对象时保留消歧信息。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_en",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_en`",
+      "definition": "有依据的英文名；描述性翻译应注明，不从文件名猜。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 78,
+          "quote": "| `name_en` | 有依据的英文名；描述性翻译应注明，不从文件名猜。 |"
+        }
+      ]
+    },
+    {
+      "name": "type",
+      "name_status": "stated_in_source",
+      "raw_label": "`type`",
+      "definition": "`person / institution / place / work / publication / term / procedure / event` 之一。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 79,
+          "quote": "| `type` | `person / institution / place / work / publication / term / procedure / event` 之一。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources`",
+      "definition": "本条实际绑定的来源列表；每条有可引用的身份和定位。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 80,
+          "quote": "| `sources` | 本条实际绑定的来源列表；每条有可引用的身份和定位。 |"
+        }
+      ]
+    },
+    {
+      "name": "created",
+      "name_status": "stated_in_source",
+      "raw_label": "`created`",
+      "definition": "该记录创建日期；修订生产文件时不得重置原日期。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 81,
+          "quote": "| `created` | 该记录创建日期；修订生产文件时不得重置原日期。 |"
+        }
+      ]
+    },
+    {
+      "name": "updated",
+      "name_status": "stated_in_source",
+      "raw_label": "`updated`",
+      "definition": "此记录最近实质修订日期。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 82,
+          "quote": "| `updated` | 此记录最近实质修订日期。 |"
+        }
+      ]
+    },
+    {
+      "name": "confidence",
+      "name_status": "stated_in_source",
+      "raw_label": "`confidence`",
+      "definition": "当前判断把握：`low / medium / high`；不能由长度或来源数量自动生成。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 83,
+          "quote": "| `confidence` | 当前判断把握：`low / medium / high`；不能由长度或来源数量自动生成。 |"
+        }
+      ]
+    },
+    {
+      "name": "consensus",
+      "name_status": "stated_in_source",
+      "raw_label": "`consensus`",
+      "definition": "当前接收状态：`tentative / confirmed / disputed`；不能把模型写完当作人工确认。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 84,
+          "quote": "| `consensus` | 当前接收状态：`tentative / confirmed / disputed`；不能把模型写完当作人工确认。 |"
+        }
+      ]
+    },
+    {
+      "name": "source_count",
+      "name_status": "stated_in_source",
+      "raw_label": "`source_count`",
+      "definition": "去重后来源绑定记录数，须与 `sources` 一致；不是独立证据来源数量。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 85,
+          "quote": "| `source_count` | 去重后来源绑定记录数，须与 `sources` 一致；不是独立证据来源数量。 |"
+        }
+      ]
+    },
+    {
+      "name": "last_verified",
+      "name_status": "stated_in_source",
+      "raw_label": "`last_verified`",
+      "definition": "最近一次实际核对日期；正文必须说明该次核对的范围。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 86,
+          "quote": "| `last_verified` | 最近一次实际核对日期；正文必须说明该次核对的范围。 |"
+        }
+      ]
+    },
+    {
+      "name": "review_due",
+      "name_status": "stated_in_source",
+      "raw_label": "`review_due`",
+      "definition": "计划复核日期，不表示到期前一切内容都正确。示范暂以一年为间隔，不制定全库统一周期。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 87,
+          "quote": "| `review_due` | 计划复核日期，不表示到期前一切内容都正确。示范暂以一年为间隔，不制定全库统一周期。 |"
+        }
+      ]
+    },
+    {
+      "name": "version",
+      "name_status": "stated_in_source",
+      "raw_label": "`version`",
+      "definition": "记录版本；本包是独立示范稿，故从 1 起，不改变底本版本。",
+      "requirement": "required",
+      "requirement_basis": "小节标题「全部八类都必需」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 88,
+          "quote": "| `version` | 记录版本；本包是独立示范稿，故从 1 起，不改变底本版本。 |"
+        }
+      ]
+    }
+  ],
+  "conditional_fields": [
+    {
+      "name": "sub_type",
+      "name_status": "stated_in_source",
+      "raw_label": "`sub_type`",
+      "definition": "类型内部细分；必须符合对象本身，如数学家归 scholar、图书馆归 library。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 94,
+          "quote": "| `sub_type` | 类型内部细分；必须符合对象本身，如数学家归 scholar、图书馆归 library。 |"
+        }
+      ]
+    },
+    {
+      "name": "tags",
+      "name_status": "stated_in_source",
+      "raw_label": "`tags`",
+      "definition": "主题、时期等检索标签；标签共现不是正式关系。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 95,
+          "quote": "| `tags` | 主题、时期等检索标签；标签共现不是正式关系。 |"
+        }
+      ]
+    },
+    {
+      "name": "disambiguation",
+      "name_status": "stated_in_source",
+      "raw_label": "`disambiguation`",
+      "definition": "同名、同题或不同版本间的身份区别。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 96,
+          "quote": "| `disambiguation` | 同名、同题或不同版本间的身份区别。 |"
+        }
+      ]
+    },
+    {
+      "name": "doc_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`doc_id`",
+      "definition": "历史来源入口标识；多来源对象以 `sources` 逐项绑定为准，不能误挂别的书。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 97,
+          "quote": "| `doc_id` | 历史来源入口标识；多来源对象以 `sources` 逐项绑定为准，不能误挂别的书。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_original",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_original`",
+      "definition": "原语言名称；与英文转写、中文名区分。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 98,
+          "quote": "| `name_original` | 原语言名称；与英文转写、中文名区分。 |"
+        }
+      ]
+    },
+    {
+      "name": "language_original",
+      "name_status": "stated_in_source",
+      "raw_label": "`language_original`",
+      "definition": "原名语言，通常用语言代码。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 99,
+          "quote": "| `language_original` | 原名语言，通常用语言代码。 |"
+        }
+      ]
+    },
+    {
+      "name": "script_original",
+      "name_status": "stated_in_source",
+      "raw_label": "`script_original`",
+      "definition": "原文书写系统，如 Cyrl；有必要时使用。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 100,
+          "quote": "| `script_original` | 原文书写系统，如 Cyrl；有必要时使用。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_latinized",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_latinized`",
+      "definition": "拉丁字母转写，注明采用的拼写。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 101,
+          "quote": "| `name_latinized` | 拉丁字母转写，注明采用的拼写。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_ascii",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_ascii`",
+      "definition": "确有检索／系统需要时的 ASCII 变体。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 102,
+          "quote": "| `name_ascii` | 确有检索／系统需要时的 ASCII 变体。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_zh",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_zh`",
+      "definition": "中文规范名；历史上已确认的译名状态不能随意降级。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 103,
+          "quote": "| `name_zh` | 中文规范名；历史上已确认的译名状态不能随意降级。 |"
+        }
+      ]
+    },
+    {
+      "name": "aliases",
+      "name_status": "stated_in_source",
+      "raw_label": "`aliases`",
+      "definition": "可用于检索的真实异名／译名；相邻概念和范围不同的名称不能无条件合并。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 104,
+          "quote": "| `aliases` | 可用于检索的真实异名／译名；相邻概念和范围不同的名称不能无条件合并。 |"
+        }
+      ]
+    },
+    {
+      "name": "authority_sources",
+      "name_status": "stated_in_source",
+      "raw_label": "`authority_sources`",
+      "definition": "姓名或身份规范控制来源；提供来源和标识，不只写“权威”。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 105,
+          "quote": "| `authority_sources` | 姓名或身份规范控制来源；提供来源和标识，不只写“权威”。 |"
+        }
+      ]
+    },
+    {
+      "name": "translation_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`translation_status`",
+      "definition": "译名状态；如 confirmed、provisional、disputed、machine_suggested。确认须有可追溯依据。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 106,
+          "quote": "| `translation_status` | 译名状态；如 confirmed、provisional、disputed、machine_suggested。确认须有可追溯依据。 |"
+        }
+      ]
+    },
+    {
+      "name": "translation_note",
+      "name_status": "stated_in_source",
+      "raw_label": "`translation_note`",
+      "definition": "转写、译名选择或异名处理的具体依据。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 107,
+          "quote": "| `translation_note` | 转写、译名选择或异名处理的具体依据。 |"
+        }
+      ]
+    },
+    {
+      "name": "evidence_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`evidence_status`",
+      "definition": "`unverified / source_backed / partially_verified / externally_verified / model_supported`。针对证据状况，不等于出版许可。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 108,
+          "quote": "| `evidence_status` | `unverified / source_backed / partially_verified / externally_verified / model_supported`。针对证据状况，不等于出版许可。 |"
+        }
+      ]
+    },
+    {
+      "name": "verification_level",
+      "name_status": "stated_in_source",
+      "raw_label": "`verification_level`",
+      "definition": "L1–L7 的验证入口标签。`consensus != tentative` 时必有；它不是事实正确率评分。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 109,
+          "quote": "| `verification_level` | L1–L7 的验证入口标签。`consensus != tentative` 时必有；它不是事实正确率评分。 |"
+        }
+      ]
+    },
+    {
+      "name": "verification_methods",
+      "name_status": "stated_in_source",
+      "raw_label": "`verification_methods`",
+      "definition": "实际用过的方法，及其范围；网页阅读、书中核对、馆藏核对不能混写成同一种工作。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 110,
+          "quote": "| `verification_methods` | 实际用过的方法，及其范围；网页阅读、书中核对、馆藏核对不能混写成同一种工作。 |"
+        }
+      ]
+    },
+    {
+      "name": "primary_domain",
+      "name_status": "stated_in_source",
+      "raw_label": "`primary_domain`",
+      "definition": "主要研究领域。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 111,
+          "quote": "| `primary_domain` | 主要研究领域。 |"
+        }
+      ]
+    },
+    {
+      "name": "secondary_domains",
+      "name_status": "stated_in_source",
+      "raw_label": "`secondary_domains`",
+      "definition": "其他有实质关联的研究领域。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 112,
+          "quote": "| `secondary_domains` | 其他有实质关联的研究领域。 |"
+        }
+      ]
+    },
+    {
+      "name": "primary_dimension",
+      "name_status": "stated_in_source",
+      "raw_label": "`primary_dimension`",
+      "definition": "主分析维度。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 113,
+          "quote": "| `primary_dimension` | 主分析维度。 |"
+        }
+      ]
+    },
+    {
+      "name": "secondary_dimensions",
+      "name_status": "stated_in_source",
+      "raw_label": "`secondary_dimensions`",
+      "definition": "其他分析维度。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 114,
+          "quote": "| `secondary_dimensions` | 其他分析维度。 |"
+        }
+      ]
+    },
+    {
+      "name": "primary_theme",
+      "name_status": "stated_in_source",
+      "raw_label": "`primary_theme`",
+      "definition": "稳定主题代码，如 B.2；与 Topic 研究问题区分。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 115,
+          "quote": "| `primary_theme` | 稳定主题代码，如 B.2；与 Topic 研究问题区分。 |"
+        }
+      ]
+    },
+    {
+      "name": "secondary_themes",
+      "name_status": "stated_in_source",
+      "raw_label": "`secondary_themes`",
+      "definition": "其他稳定主题。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 116,
+          "quote": "| `secondary_themes` | 其他稳定主题。 |"
+        }
+      ]
+    },
+    {
+      "name": "role_in_theme",
+      "name_status": "stated_in_source",
+      "raw_label": "`role_in_theme`",
+      "definition": "在主题中承担的材料角色。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 117,
+          "quote": "| `role_in_theme` | 在主题中承担的材料角色。 |"
+        }
+      ]
+    },
+    {
+      "name": "topic_memberships",
+      "name_status": "stated_in_source",
+      "raw_label": "`topic_memberships`",
+      "definition": "多对多研究议题归属，每项说明为什么属于该问题。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 118,
+          "quote": "| `topic_memberships` | 多对多研究议题归属，每项说明为什么属于该问题。 |"
+        }
+      ]
+    },
+    {
+      "name": "hierarchy_scope_note",
+      "name_status": "stated_in_source",
+      "raw_label": "`hierarchy_scope_note`",
+      "definition": "对象如何支撑层级研究问题；填写研究内容，不写批次操作流水账。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 119,
+          "quote": "| `hierarchy_scope_note` | 对象如何支撑层级研究问题；填写研究内容，不写批次操作流水账。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations`",
+      "definition": "已逐项判断类型、方向、端点和证据的关系断言。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 120,
+          "quote": "| `relations` | 已逐项判断类型、方向、端点和证据的关系断言。 |"
+        }
+      ]
+    },
+    {
+      "name": "weak_associations",
+      "name_status": "stated_in_source",
+      "raw_label": "`weak_associations`",
+      "definition": "仍有研究价值、尚未达到正式关系要求的联系。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 121,
+          "quote": "| `weak_associations` | 仍有研究价值、尚未达到正式关系要求的联系。 |"
+        }
+      ]
+    },
+    {
+      "name": "related",
+      "name_status": "stated_in_source",
+      "raw_label": "`related`",
+      "definition": "历史导航兼容字段，不可当成正式关系事实源。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 122,
+          "quote": "| `related` | 历史导航兼容字段，不可当成正式关系事实源。 |"
+        }
+      ]
+    },
+    {
+      "name": "conflicts",
+      "name_status": "stated_in_source",
+      "raw_label": "`conflicts`",
+      "definition": "历史兼容字段；现行争议详记工作包，并保留可追溯入口。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「公共条件字段与推荐字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 123,
+          "quote": "| `conflicts` | 历史兼容字段；现行争议详记工作包，并保留可追溯入口。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_original_language",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_original_language`",
+      "definition": "与 `language_original` 对照，迁移后保持语言值。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 131,
+          "quote": "| `name_original_language` | 与 `language_original` 对照，迁移后保持语言值。 |"
+        }
+      ]
+    },
+    {
+      "name": "name_confidence",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_confidence`、`name_review_note`",
+      "definition": "名称判断把握及原确认依据；与整条内容置信度不同。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 132,
+          "quote": "| `name_confidence`、`name_review_note` | 名称判断把握及原确认依据；与整条内容置信度不同。 |"
+        }
+      ]
+    },
+    {
+      "name": "title_translation_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`title_translation_status`、`title_translation_confidence`、`title_translation_note`",
+      "definition": "作品／出版物题名的译名状态、把握和依据，和人名确认分别保留。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 133,
+          "quote": "| `title_translation_status`、`title_translation_confidence`、`title_translation_note` | 作品／出版物题名的译名状态、把握和依据，和人名确认分别保留。 |"
+        }
+      ]
+    },
+    {
+      "name": "term_original",
+      "name_status": "stated_in_source",
+      "raw_label": "`term_original`、`term_original_language`",
+      "definition": "术语原文和语言；可留作术语专有内容，与公共名称保持一致。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 134,
+          "quote": "| `term_original`、`term_original_language` | 术语原文和语言；可留作术语专有内容，与公共名称保持一致。 |"
+        }
+      ]
+    },
+    {
+      "name": "term_zh",
+      "name_status": "stated_in_source",
+      "raw_label": "`term_zh`、`term_zh_variants`",
+      "definition": "首选译名及有依据的变体。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 135,
+          "quote": "| `term_zh`、`term_zh_variants` | 首选译名及有依据的变体。 |"
+        }
+      ]
+    },
+    {
+      "name": "academic_translation_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`academic_translation_status`",
+      "definition": "学术译名状态，不能用新名称字段覆盖掉原确认信息。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 136,
+          "quote": "| `academic_translation_status` | 学术译名状态，不能用新名称字段覆盖掉原确认信息。 |"
+        }
+      ]
+    },
+    {
+      "name": "avoid_translations",
+      "name_status": "stated_in_source",
+      "raw_label": "`avoid_translations`、`preferred_translation_note`",
+      "definition": "应避免的误译及选择理由；对概念消歧有实质作用。",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「名称相关的旧字段也不能丢失」；原文要求更名必须保留字段值和证据，不可把「没有列入新模板」当成删除理由",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 137,
+          "quote": "| `avoid_translations`、`preferred_translation_note` | 应避免的误译及选择理由；对概念消歧有实质作用。 |"
+        }
+      ]
+    }
+  ],
+  "type_fields": {
+    "person": [
+      {
+        "name": "name_original",
+        "name_status": "stated_in_source",
+        "raw_label": "`name_original`",
+        "definition": "原文全名及对应语言变体；公共元数据与正文不得互相矛盾。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 221,
+            "quote": "| `name_original` | 原文全名及对应语言变体；公共元数据与正文不得互相矛盾。 |"
+          }
+        ]
+      },
+      {
+        "name": "aliases",
+        "name_status": "stated_in_source",
+        "raw_label": "`aliases`",
+        "definition": "已有依据的同一对象异名，不把不同对象混成别名。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 222,
+            "quote": "| `aliases` | 已有依据的同一对象异名，不把不同对象混成别名。 |"
+          }
+        ]
+      },
+      {
+        "name": "birth_death",
+        "name_status": "stated_in_source",
+        "raw_label": "`birth_death`",
+        "definition": "生卒日期及历法／精度，缺一端时保留已知部分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 223,
+            "quote": "| `birth_death` | 生卒日期及历法／精度，缺一端时保留已知部分。 |"
+          }
+        ]
+      },
+      {
+        "name": "birthplace",
+        "name_status": "stated_in_source",
+        "raw_label": "`birthplace`",
+        "definition": "出生地，分开历史行政归属与今地名。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 224,
+            "quote": "| `birthplace` | 出生地，分开历史行政归属与今地名。 |"
+          }
+        ]
+      },
+      {
+        "name": "deathplace",
+        "name_status": "stated_in_source",
+        "raw_label": "`deathplace`",
+        "definition": "去世地点及历史／现代定位。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 225,
+            "quote": "| `deathplace` | 去世地点及历史／现代定位。 |"
+          }
+        ]
+      },
+      {
+        "name": "nationality",
+        "name_status": "stated_in_source",
+        "raw_label": "`nationality`",
+        "definition": "国籍、政治归属、文化背景分别说明，避免用现代国家直接替换历史身份。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 226,
+            "quote": "| `nationality` | 国籍、政治归属、文化背景分别说明，避免用现代国家直接替换历史身份。 |"
+          }
+        ]
+      },
+      {
+        "name": "occupation",
+        "name_status": "stated_in_source",
+        "raw_label": "`occupation`",
+        "definition": "有依据的职业、职务与研究身份。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 227,
+            "quote": "| `occupation` | 有依据的职业、职务与研究身份。 |"
+          }
+        ]
+      },
+      {
+        "name": "period",
+        "name_status": "stated_in_source",
+        "raw_label": "`period`",
+        "definition": "所处历史时期；不能替代精确生卒或任职年表。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 228,
+            "quote": "| `period` | 所处历史时期；不能替代精确生卒或任职年表。 |"
+          }
+        ]
+      },
+      {
+        "name": "domain",
+        "name_status": "stated_in_source",
+        "raw_label": "`domain`",
+        "definition": "专业或应用领域；与库的层级 domain 编码区分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 229,
+            "quote": "| `domain` | 专业或应用领域；与库的层级 domain 编码区分。 |"
+          }
+        ]
+      },
+      {
+        "name": "education",
+        "name_status": "stated_in_source",
+        "raw_label": "`education`",
+        "definition": "求学、毕业、学位及对应年代，不把硕士与博士混写。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 230,
+            "quote": "| `education` | 求学、毕业、学位及对应年代，不把硕士与博士混写。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_institutions",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_institutions`",
+        "definition": "就学、任职等关联机构，说明具体关系。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 231,
+            "quote": "| `associated_institutions` | 就学、任职等关联机构，说明具体关系。 |"
+          }
+        ]
+      },
+      {
+        "name": "contribution_scope",
+        "name_status": "stated_in_source",
+        "raw_label": "`contribution_scope`",
+        "definition": "本人的贡献范围及与后世应用的区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 232,
+            "quote": "| `contribution_scope` | 本人的贡献范围及与后世应用的区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "major_contributions",
+        "name_status": "stated_in_source",
+        "raw_label": "`major_contributions`",
+        "definition": "分项写研究、创作或实践贡献，并绑定来源。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 233,
+            "quote": "| `major_contributions` | 分项写研究、创作或实践贡献，并绑定来源。 |"
+          }
+        ]
+      },
+      {
+        "name": "representative_works",
+        "name_status": "stated_in_source",
+        "raw_label": "`representative_works`",
+        "definition": "代表性作品／研究成果及其身份；有条目时提供链接。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 234,
+            "quote": "| `representative_works` | 代表性作品／研究成果及其身份；有条目时提供链接。 |"
+          }
+        ]
+      },
+      {
+        "name": "key_publications",
+        "name_status": "stated_in_source",
+        "raw_label": "`key_publications`",
+        "definition": "著作和论文的书目、年份、标识；书目核对不等于全文核读。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 235,
+            "quote": "| `key_publications` | 著作和论文的书目、年份、标识；书目核对不等于全文核读。 |"
+          }
+        ]
+      },
+      {
+        "name": "education_and_associations",
+        "name_status": "stated_in_source",
+        "raw_label": "`education_and_associations`",
+        "definition": "师承、受教、合作与学术影响；不能默认都是正式博士指导。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 236,
+            "quote": "| `education_and_associations` | 师承、受教、合作与学术影响；不能默认都是正式博士指导。 |"
+          }
+        ]
+      },
+      {
+        "name": "awards",
+        "name_status": "stated_in_source",
+        "raw_label": "`awards`",
+        "definition": "奖项、授予对象、授予机构与年份；不明确的项目不补造。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 237,
+            "quote": "| `awards` | 奖项、授予对象、授予机构与年份；不明确的项目不补造。 |"
+          }
+        ]
+      },
+      {
+        "name": "influenced_by",
+        "name_status": "stated_in_source",
+        "raw_label": "`influenced_by`",
+        "definition": "受到的影响、研究背景及来源归属；关系强度与证据相称。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 238,
+            "quote": "| `influenced_by` | 受到的影响、研究背景及来源归属；关系强度与证据相称。 |"
+          }
+        ]
+      },
+      {
+        "name": "influences",
+        "name_status": "stated_in_source",
+        "raw_label": "`influences`",
+        "definition": "后续影响与接收史，区分直接影响、相似性和后人评价。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 239,
+            "quote": "| `influences` | 后续影响与接收史，区分直接影响、相似性和后人评价。 |"
+          }
+        ]
+      },
+      {
+        "name": "family",
+        "name_status": "stated_in_source",
+        "raw_label": "`family`",
+        "definition": "与生平有关的家庭信息，保持人物之间的贡献归属。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 240,
+            "quote": "| `family` | 与生平有关的家庭信息，保持人物之间的贡献归属。 |"
+          }
+        ]
+      },
+      {
+        "name": "research_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`research_boundary`",
+        "definition": "实质性对象边界，例如数学基础与后世可视化作品的区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 241,
+            "quote": "| `research_boundary` | 实质性对象边界，例如数学基础与后世可视化作品的区别。 |"
+          }
+        ]
+      }
+    ],
+    "institution": [
+      {
+        "name": "official_name",
+        "name_status": "stated_in_source",
+        "raw_label": "`official_name`",
+        "definition": "机构正式名称及其语言，不凭中文简称创造新机构。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 251,
+            "quote": "| `official_name` | 机构正式名称及其语言，不凭中文简称创造新机构。 |"
+          }
+        ]
+      },
+      {
+        "name": "name_zh",
+        "name_status": "stated_in_source",
+        "raw_label": "`name_zh`",
+        "definition": "中文名及真实译名变体，与名称确认记录相对应。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 252,
+            "quote": "| `name_zh` | 中文名及真实译名变体，与名称确认记录相对应。 |"
+          }
+        ]
+      },
+      {
+        "name": "institution_type",
+        "name_status": "stated_in_source",
+        "raw_label": "`institution_type`",
+        "definition": "实际组织性质，如大学图书馆；不是根据馆藏对象推断类别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 253,
+            "quote": "| `institution_type` | 实际组织性质，如大学图书馆；不是根据馆藏对象推断类别。 |"
+          }
+        ]
+      },
+      {
+        "name": "parent_institution",
+        "name_status": "stated_in_source",
+        "raw_label": "`parent_institution`",
+        "definition": "上级／隶属机构，有来源时记录组织关系。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 254,
+            "quote": "| `parent_institution` | 上级／隶属机构，有来源时记录组织关系。 |"
+          }
+        ]
+      },
+      {
+        "name": "location",
+        "name_status": "stated_in_source",
+        "raw_label": "`location`",
+        "definition": "对象所在或事件发生地点；分清机构、地址、建筑及历史地名。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 255,
+            "quote": "| `location` | 对象所在或事件发生地点；分清机构、地址、建筑及历史地名。 |"
+          }
+        ]
+      },
+      {
+        "name": "active_period",
+        "name_status": "stated_in_source",
+        "raw_label": "`active_period`",
+        "definition": "机构存续、开放或活动时期，说明日期的具体含义。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 256,
+            "quote": "| `active_period` | 机构存续、开放或活动时期，说明日期的具体含义。 |"
+          }
+        ]
+      },
+      {
+        "name": "founding_year",
+        "name_status": "stated_in_source",
+        "raw_label": "`founding_year`",
+        "definition": "成立年或已知开放年，不能在两者之间无说明替换。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 257,
+            "quote": "| `founding_year` | 成立年或已知开放年，不能在两者之间无说明替换。 |"
+          }
+        ]
+      },
+      {
+        "name": "functions",
+        "name_status": "stated_in_source",
+        "raw_label": "`functions`",
+        "definition": "实际职责和服务，不只列“重要机构”。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 258,
+            "quote": "| `functions` | 实际职责和服务，不只列“重要机构”。 |"
+          }
+        ]
+      },
+      {
+        "name": "collections",
+        "name_status": "stated_in_source",
+        "raw_label": "`collections`",
+        "definition": "馆藏或收藏领域；全藏与个例分开。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 259,
+            "quote": "| `collections` | 馆藏或收藏领域；全藏与个例分开。 |"
+          }
+        ]
+      },
+      {
+        "name": "representative_holdings",
+        "name_status": "stated_in_source",
+        "raw_label": "`representative_holdings`",
+        "definition": "具体馆藏对象及版本、年代、馆藏号。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 260,
+            "quote": "| `representative_holdings` | 具体馆藏对象及版本、年代、馆藏号。 |"
+          }
+        ]
+      },
+      {
+        "name": "catalogue_identifiers",
+        "name_status": "stated_in_source",
+        "raw_label": "`catalogue_identifiers`",
+        "definition": "可定位具体实物或记录的馆藏号。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 261,
+            "quote": "| `catalogue_identifiers` | 可定位具体实物或记录的馆藏号。 |"
+          }
+        ]
+      },
+      {
+        "name": "publishing_roles",
+        "name_status": "stated_in_source",
+        "raw_label": "`publishing_roles`",
+        "definition": "机构出版的刊物或出版职责，与所藏出版物不同。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 262,
+            "quote": "| `publishing_roles` | 机构出版的刊物或出版职责，与所藏出版物不同。 |"
+          }
+        ]
+      },
+      {
+        "name": "access_conditions",
+        "name_status": "stated_in_source",
+        "raw_label": "`access_conditions`",
+        "definition": "阅读、预约、申请等访问条件，标注核对日期。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 263,
+            "quote": "| `access_conditions` | 阅读、预约、申请等访问条件，标注核对日期。 |"
+          }
+        ]
+      },
+      {
+        "name": "digital_access",
+        "name_status": "stated_in_source",
+        "raw_label": "`digital_access`",
+        "definition": "数字资源与访问方式，不以局部数字化推断全部可用。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 264,
+            "quote": "| `digital_access` | 数字资源与访问方式，不以局部数字化推断全部可用。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_persons",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_persons`",
+        "definition": "相关人物及关系理由；馆藏作者不自动成为机构成员。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 265,
+            "quote": "| `associated_persons` | 相关人物及关系理由；馆藏作者不自动成为机构成员。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_works",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_works`",
+        "definition": "有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 266,
+            "quote": "| `associated_works` | 有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。 |"
+          }
+        ]
+      },
+      {
+        "name": "preservation_role",
+        "name_status": "stated_in_source",
+        "raw_label": "`preservation_role`",
+        "definition": "保存、编目、修复、传播等具体作用。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 267,
+            "quote": "| `preservation_role` | 保存、编目、修复、传播等具体作用。 |"
+          }
+        ]
+      },
+      {
+        "name": "geographic_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`geographic_boundary`",
+        "definition": "机构身份与空间地址的区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 268,
+            "quote": "| `geographic_boundary` | 机构身份与空间地址的区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "academic_significance",
+        "name_status": "stated_in_source",
+        "raw_label": "`academic_significance`",
+        "definition": "对具体研究问题的价值，写出原因和证据归属。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 269,
+            "quote": "| `academic_significance` | 对具体研究问题的价值，写出原因和证据归属。 |"
+          }
+        ]
+      }
+    ],
+    "place": [
+      {
+        "name": "modern_name",
+        "name_status": "stated_in_source",
+        "raw_label": "`modern_name`",
+        "definition": "现用地名及范围，不覆盖历史名称。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 279,
+            "quote": "| `modern_name` | 现用地名及范围，不覆盖历史名称。 |"
+          }
+        ]
+      },
+      {
+        "name": "historical_names",
+        "name_status": "stated_in_source",
+        "raw_label": "`historical_names`",
+        "definition": "历史称谓及各自年代／范围；不同区域不能当成完全同义词。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 280,
+            "quote": "| `historical_names` | 历史称谓及各自年代／范围；不同区域不能当成完全同义词。 |"
+          }
+        ]
+      },
+      {
+        "name": "place_type",
+        "name_status": "stated_in_source",
+        "raw_label": "`place_type`",
+        "definition": "城市、区域、遗址等地理对象性质。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 281,
+            "quote": "| `place_type` | 城市、区域、遗址等地理对象性质。 |"
+          }
+        ]
+      },
+      {
+        "name": "country",
+        "name_status": "stated_in_source",
+        "raw_label": "`country`",
+        "definition": "适用年代的国家归属；跨国或历史变更应说明。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 282,
+            "quote": "| `country` | 适用年代的国家归属；跨国或历史变更应说明。 |"
+          }
+        ]
+      },
+      {
+        "name": "coordinates",
+        "name_status": "stated_in_source",
+        "raw_label": "`coordinates`",
+        "definition": "坐标或空间数据定位；区域与线路不强行变成单点。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 283,
+            "quote": "| `coordinates` | 坐标或空间数据定位；区域与线路不强行变成单点。 |"
+          }
+        ]
+      },
+      {
+        "name": "spatial_scope",
+        "name_status": "stated_in_source",
+        "raw_label": "`spatial_scope`",
+        "definition": "该条采用的地理范围与定义来源。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 284,
+            "quote": "| `spatial_scope` | 该条采用的地理范围与定义来源。 |"
+          }
+        ]
+      },
+      {
+        "name": "administrative_context",
+        "name_status": "stated_in_source",
+        "raw_label": "`administrative_context`",
+        "definition": "行政或统计分类体系及其时期。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 285,
+            "quote": "| `administrative_context` | 行政或统计分类体系及其时期。 |"
+          }
+        ]
+      },
+      {
+        "name": "subregions",
+        "name_status": "stated_in_source",
+        "raw_label": "`subregions`",
+        "definition": "子区域及划分依据，不将不同体系的分区拼接。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 286,
+            "quote": "| `subregions` | 子区域及划分依据，不将不同体系的分区拼接。 |"
+          }
+        ]
+      },
+      {
+        "name": "historical_context",
+        "name_status": "stated_in_source",
+        "raw_label": "`historical_context`",
+        "definition": "与对象有关的历史环境和使用情境；来源概括与研究分析分清。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 287,
+            "quote": "| `historical_context` | 与对象有关的历史环境和使用情境；来源概括与研究分析分清。 |"
+          }
+        ]
+      },
+      {
+        "name": "period_active",
+        "name_status": "stated_in_source",
+        "raw_label": "`period_active`",
+        "definition": "旧字段：机构可表示存续期；地域应说明它是否仅指研究重点时期。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 288,
+            "quote": "| `period_active` | 旧字段：机构可表示存续期；地域应说明它是否仅指研究重点时期。 |"
+          }
+        ]
+      },
+      {
+        "name": "related_events",
+        "name_status": "stated_in_source",
+        "raw_label": "`related_events`",
+        "definition": "具体相关事件与联系理由，不因同地发生就自动建立强关系。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 289,
+            "quote": "| `related_events` | 具体相关事件与联系理由，不因同地发生就自动建立强关系。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_persons",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_persons`",
+        "definition": "相关人物及关系理由；馆藏作者不自动成为机构成员。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 290,
+            "quote": "| `associated_persons` | 相关人物及关系理由；馆藏作者不自动成为机构成员。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_works",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_works`",
+        "definition": "有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 291,
+            "quote": "| `associated_works` | 有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。 |"
+          }
+        ]
+      },
+      {
+        "name": "data_context",
+        "name_status": "stated_in_source",
+        "raw_label": "`data_context`",
+        "definition": "地理对象在具体数据、普查或图形中的统计口径。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 292,
+            "quote": "| `data_context` | 地理对象在具体数据、普查或图形中的统计口径。 |"
+          }
+        ]
+      },
+      {
+        "name": "map_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`map_boundary`",
+        "definition": "历史图示覆盖范围与其他区域定义的差别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 293,
+            "quote": "| `map_boundary` | 历史图示覆盖范围与其他区域定义的差别。 |"
+          }
+        ]
+      },
+      {
+        "name": "academic_significance",
+        "name_status": "stated_in_source",
+        "raw_label": "`academic_significance`",
+        "definition": "对具体研究问题的价值，写出原因和证据归属。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 294,
+            "quote": "| `academic_significance` | 对具体研究问题的价值，写出原因和证据归属。 |"
+          }
+        ]
+      }
+    ],
+    "work": [
+      {
+        "name": "title_original",
+        "name_status": "stated_in_source",
+        "raw_label": "`title_original`",
+        "definition": "作品／出版物原题名及已知题名变体。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 304,
+            "quote": "| `title_original` | 作品／出版物原题名及已知题名变体。 |"
+          }
+        ]
+      },
+      {
+        "name": "aliases",
+        "name_status": "stated_in_source",
+        "raw_label": "`aliases`",
+        "definition": "已有依据的同一对象异名，不把不同对象混成别名。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 305,
+            "quote": "| `aliases` | 已有依据的同一对象异名，不把不同对象混成别名。 |"
+          }
+        ]
+      },
+      {
+        "name": "creator",
+        "name_status": "stated_in_source",
+        "raw_label": "`creator`",
+        "definition": "创作人、设计者、绘制者等按职责分列。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 306,
+            "quote": "| `creator` | 创作人、设计者、绘制者等按职责分列。 |"
+          }
+        ]
+      },
+      {
+        "name": "commissioner",
+        "name_status": "stated_in_source",
+        "raw_label": "`commissioner`",
+        "definition": "委托、批准、资助等职责，避免与创作者混淆。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 307,
+            "quote": "| `commissioner` | 委托、批准、资助等职责，避免与创作者混淆。 |"
+          }
+        ]
+      },
+      {
+        "name": "date",
+        "name_status": "stated_in_source",
+        "raw_label": "`date`",
+        "definition": "日期及事件性质，如创作、完成、发射、发表；多实例分别记录。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 308,
+            "quote": "| `date` | 日期及事件性质，如创作、完成、发射、发表；多实例分别记录。 |"
+          }
+        ]
+      },
+      {
+        "name": "year",
+        "name_status": "stated_in_source",
+        "raw_label": "`year`",
+        "definition": "年份概要；与 date、publication_year 的具体含义保持一致。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 309,
+            "quote": "| `year` | 年份概要；与 date、publication_year 的具体含义保持一致。 |"
+          }
+        ]
+      },
+      {
+        "name": "material_medium",
+        "name_status": "stated_in_source",
+        "raw_label": "`material_medium`",
+        "definition": "材料与媒介，注明适用实例；对应新版 medium。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 310,
+            "quote": "| `material_medium` | 材料与媒介，注明适用实例；对应新版 medium。 |"
+          }
+        ]
+      },
+      {
+        "name": "dimensions",
+        "name_status": "stated_in_source",
+        "raw_label": "`dimensions`",
+        "definition": "尺寸、单位及次序，不把局部尺寸推广到整个系列。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 311,
+            "quote": "| `dimensions` | 尺寸、单位及次序，不把局部尺寸推广到整个系列。 |"
+          }
+        ]
+      },
+      {
+        "name": "mass",
+        "name_status": "stated_in_source",
+        "raw_label": "`mass`",
+        "definition": "物质量及单位，适用于可核对的实体。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 312,
+            "quote": "| `mass` | 物质量及单位，适用于可核对的实体。 |"
+          }
+        ]
+      },
+      {
+        "name": "format",
+        "name_status": "stated_in_source",
+        "raw_label": "`format`",
+        "definition": "形制、版式或载体组织方式。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 313,
+            "quote": "| `format` | 形制、版式或载体组织方式。 |"
+          }
+        ]
+      },
+      {
+        "name": "collection",
+        "name_status": "stated_in_source",
+        "raw_label": "`collection`",
+        "definition": "收藏／保存身份；原件、版本、复制品分开。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 314,
+            "quote": "| `collection` | 收藏／保存身份；原件、版本、复制品分开。 |"
+          }
+        ]
+      },
+      {
+        "name": "current_location",
+        "name_status": "stated_in_source",
+        "raw_label": "`current_location`",
+        "definition": "当前所在或已知保存状态，不能冒充实时追踪数据。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 315,
+            "quote": "| `current_location` | 当前所在或已知保存状态，不能冒充实时追踪数据。 |"
+          }
+        ]
+      },
+      {
+        "name": "image_assets",
+        "name_status": "stated_in_source",
+        "raw_label": "`image_assets`",
+        "definition": "真实图像文件／可引用图像链接及版本；没有本地资产时不造路径。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 316,
+            "quote": "| `image_assets` | 真实图像文件／可引用图像链接及版本；没有本地资产时不造路径。 |"
+          }
+        ]
+      },
+      {
+        "name": "visual_features",
+        "name_status": "stated_in_source",
+        "raw_label": "`visual_features`",
+        "definition": "画面构成、图例、符号与布局等可观察特征。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 317,
+            "quote": "| `visual_features` | 画面构成、图例、符号与布局等可观察特征。 |"
+          }
+        ]
+      },
+      {
+        "name": "encoding",
+        "name_status": "stated_in_source",
+        "raw_label": "`encoding`",
+        "definition": "数据或信息如何映射为位置、大小、颜色、形状等。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 318,
+            "quote": "| `encoding` | 数据或信息如何映射为位置、大小、颜色、形状等。 |"
+          }
+        ]
+      },
+      {
+        "name": "depicted_subject",
+        "name_status": "stated_in_source",
+        "raw_label": "`depicted_subject`",
+        "definition": "图形直接表现的内容，与用途和倡导目标区分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 319,
+            "quote": "| `depicted_subject` | 图形直接表现的内容，与用途和倡导目标区分。 |"
+          }
+        ]
+      },
+      {
+        "name": "intended_audience",
+        "name_status": "stated_in_source",
+        "raw_label": "`intended_audience`",
+        "definition": "预期读者及来源；预期理解与实测理解不同。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 320,
+            "quote": "| `intended_audience` | 预期读者及来源；预期理解与实测理解不同。 |"
+          }
+        ]
+      },
+      {
+        "name": "cultural_context",
+        "name_status": "stated_in_source",
+        "raw_label": "`cultural_context`",
+        "definition": "创作、传播和理解所处的文化条件。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 321,
+            "quote": "| `cultural_context` | 创作、传播和理解所处的文化条件。 |"
+          }
+        ]
+      },
+      {
+        "name": "design_analysis",
+        "name_status": "stated_in_source",
+        "raw_label": "`design_analysis`",
+        "definition": "对构图、编码和阅读机制的分析，写明分析归属。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 322,
+            "quote": "| `design_analysis` | 对构图、编码和阅读机制的分析，写明分析归属。 |"
+          }
+        ]
+      },
+      {
+        "name": "academic_significance",
+        "name_status": "stated_in_source",
+        "raw_label": "`academic_significance`",
+        "definition": "对具体研究问题的价值，写出原因和证据归属。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 323,
+            "quote": "| `academic_significance` | 对具体研究问题的价值，写出原因和证据归属。 |"
+          }
+        ]
+      },
+      {
+        "name": "critiques",
+        "name_status": "stated_in_source",
+        "raw_label": "`critiques`",
+        "definition": "具名批评或明确标为分析的问题，不把所有批评写成定论。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 324,
+            "quote": "| `critiques` | 具名批评或明确标为分析的问题，不把所有批评写成定论。 |"
+          }
+        ]
+      },
+      {
+        "name": "instance_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`instance_boundary`",
+        "definition": "单件、系列、版本、复制品之间的边界。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 325,
+            "quote": "| `instance_boundary` | 单件、系列、版本、复制品之间的边界。 |"
+          }
+        ]
+      }
+    ],
+    "publication": [
+      {
+        "name": "publication_type",
+        "name_status": "stated_in_source",
+        "raw_label": "`publication_type`",
+        "definition": "单书、系列、论文、报告等出版身份。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 335,
+            "quote": "| `publication_type` | 单书、系列、论文、报告等出版身份。 |"
+          }
+        ]
+      },
+      {
+        "name": "title_original",
+        "name_status": "stated_in_source",
+        "raw_label": "`title_original`",
+        "definition": "作品／出版物原题名及已知题名变体。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 336,
+            "quote": "| `title_original` | 作品／出版物原题名及已知题名变体。 |"
+          }
+        ]
+      },
+      {
+        "name": "author",
+        "name_status": "stated_in_source",
+        "raw_label": "`author`",
+        "definition": "作者或机构责任者，不把主持者一律写成唯一作者。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 337,
+            "quote": "| `author` | 作者或机构责任者，不把主持者一律写成唯一作者。 |"
+          }
+        ]
+      },
+      {
+        "name": "editor",
+        "name_status": "stated_in_source",
+        "raw_label": "`editor`",
+        "definition": "编者／主持者的具体职责及证据措辞。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 338,
+            "quote": "| `editor` | 编者／主持者的具体职责及证据措辞。 |"
+          }
+        ]
+      },
+      {
+        "name": "publisher",
+        "name_status": "stated_in_source",
+        "raw_label": "`publisher`",
+        "definition": "出版机构；与编制机关、印刷者分别判断。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 339,
+            "quote": "| `publisher` | 出版机构；与编制机关、印刷者分别判断。 |"
+          }
+        ]
+      },
+      {
+        "name": "publication_place",
+        "name_status": "stated_in_source",
+        "raw_label": "`publication_place`",
+        "definition": "出版地，绑定具体版本。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 340,
+            "quote": "| `publication_place` | 出版地，绑定具体版本。 |"
+          }
+        ]
+      },
+      {
+        "name": "publication_year",
+        "name_status": "stated_in_source",
+        "raw_label": "`publication_year`",
+        "definition": "作品出版年份、系列时段及版次差异。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 341,
+            "quote": "| `publication_year` | 作品出版年份、系列时段及版次差异。 |"
+          }
+        ]
+      },
+      {
+        "name": "edition",
+        "name_status": "stated_in_source",
+        "raw_label": "`edition`",
+        "definition": "版次、系列层与单卷层的身份区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 342,
+            "quote": "| `edition` | 版次、系列层与单卷层的身份区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "language",
+        "name_status": "stated_in_source",
+        "raw_label": "`language`",
+        "definition": "出版物语言，不等于知识元撰写语言。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 343,
+            "quote": "| `language` | 出版物语言，不等于知识元撰写语言。 |"
+          }
+        ]
+      },
+      {
+        "name": "volume_issue",
+        "name_status": "stated_in_source",
+        "raw_label": "`volume_issue`",
+        "definition": "卷、期、年度等著录信息。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 344,
+            "quote": "| `volume_issue` | 卷、期、年度等著录信息。 |"
+          }
+        ]
+      },
+      {
+        "name": "pages",
+        "name_status": "stated_in_source",
+        "raw_label": "`pages`",
+        "definition": "页码／图版数及其单位；系列不强行给单一页数。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 345,
+            "quote": "| `pages` | 页码／图版数及其单位；系列不强行给单一页数。 |"
+          }
+        ]
+      },
+      {
+        "name": "doi",
+        "name_status": "stated_in_source",
+        "raw_label": "`doi`",
+        "definition": "已确认的数字对象标识，区分原版与后来的数字出版版本。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 346,
+            "quote": "| `doi` | 已确认的数字对象标识，区分原版与后来的数字出版版本。 |"
+          }
+        ]
+      },
+      {
+        "name": "isbn",
+        "name_status": "stated_in_source",
+        "raw_label": "`isbn`",
+        "definition": "对应书籍版本的 ISBN；历史原版与现代重印分开。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 347,
+            "quote": "| `isbn` | 对应书籍版本的 ISBN；历史原版与现代重印分开。 |"
+          }
+        ]
+      },
+      {
+        "name": "worldcat",
+        "name_status": "stated_in_source",
+        "raw_label": "`worldcat`",
+        "definition": "对应 OCLC／WorldCat 书目记录，未查到不生成号码。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 348,
+            "quote": "| `worldcat` | 对应 OCLC／WorldCat 书目记录，未查到不生成号码。 |"
+          }
+        ]
+      },
+      {
+        "name": "archive_url",
+        "name_status": "stated_in_source",
+        "raw_label": "`archive_url`",
+        "definition": "具体馆藏／数字档案链接；另说明当前访问与历史著录状态。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 349,
+            "quote": "| `archive_url` | 具体馆藏／数字档案链接；另说明当前访问与历史著录状态。 |"
+          }
+        ]
+      },
+      {
+        "name": "contents",
+        "name_status": "stated_in_source",
+        "raw_label": "`contents`",
+        "definition": "内容结构、章节或所含图版，有实质介绍。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 350,
+            "quote": "| `contents` | 内容结构、章节或所含图版，有实质介绍。 |"
+          }
+        ]
+      },
+      {
+        "name": "core_arguments",
+        "name_status": "stated_in_source",
+        "raw_label": "`core_arguments`",
+        "definition": "作者明确提出的论点；图集不必强行虚构一个总论点。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 351,
+            "quote": "| `core_arguments` | 作者明确提出的论点；图集不必强行虚构一个总论点。 |"
+          }
+        ]
+      },
+      {
+        "name": "methodology",
+        "name_status": "stated_in_source",
+        "raw_label": "`methodology`",
+        "definition": "研究、编制或图形表达方法；说明是作者自述还是读者分析。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 352,
+            "quote": "| `methodology` | 研究、编制或图形表达方法；说明是作者自述还是读者分析。 |"
+          }
+        ]
+      },
+      {
+        "name": "key_concepts_introduced",
+        "name_status": "stated_in_source",
+        "raw_label": "`key_concepts_introduced`",
+        "definition": "来源可证明的概念贡献；相关术语不等于首次提出。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 353,
+            "quote": "| `key_concepts_introduced` | 来源可证明的概念贡献；相关术语不等于首次提出。 |"
+          }
+        ]
+      },
+      {
+        "name": "impact",
+        "name_status": "stated_in_source",
+        "raw_label": "`impact`",
+        "definition": "接收、传播与研究影响，保留具名证言及时间。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 354,
+            "quote": "| `impact` | 接收、传播与研究影响，保留具名证言及时间。 |"
+          }
+        ]
+      },
+      {
+        "name": "citation_count",
+        "name_status": "stated_in_source",
+        "raw_label": "`citation_count`",
+        "definition": "指定平台、日期和查询口径下的引用数；可选，不能替代学术判断。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 355,
+            "quote": "| `citation_count` | 指定平台、日期和查询口径下的引用数；可选，不能替代学术判断。 |"
+          }
+        ]
+      },
+      {
+        "name": "related_ku",
+        "name_status": "stated_in_source",
+        "raw_label": "`related_ku`",
+        "definition": "出版物涉及的知识元及关系理由，保留可追踪链接。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 356,
+            "quote": "| `related_ku` | 出版物涉及的知识元及关系理由，保留可追踪链接。 |"
+          }
+        ]
+      },
+      {
+        "name": "chicago_citation",
+        "name_status": "stated_in_source",
+        "raw_label": "`chicago_citation`",
+        "definition": "Chicago 引用串；以实际核对到的出版项为限。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 357,
+            "quote": "| `chicago_citation` | Chicago 引用串；以实际核对到的出版项为限。 |"
+          }
+        ]
+      },
+      {
+        "name": "apa_citation",
+        "name_status": "stated_in_source",
+        "raw_label": "`apa_citation`",
+        "definition": "APA 引用串；不凭格式补造缺少的作者或出版机构。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 358,
+            "quote": "| `apa_citation` | APA 引用串；不凭格式补造缺少的作者或出版机构。 |"
+          }
+        ]
+      },
+      {
+        "name": "bibliographic_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`bibliographic_boundary`",
+        "definition": "系列、卷册、统计年、版年、馆藏覆盖期的区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 359,
+            "quote": "| `bibliographic_boundary` | 系列、卷册、统计年、版年、馆藏覆盖期的区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "chapter_contributor",
+        "name_status": "stated_in_source",
+        "raw_label": "`chapter_contributor`",
+        "definition": "二级文献中具体章节作者的贡献，不充当被研究出版物的作者。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 360,
+            "quote": "| `chapter_contributor` | 二级文献中具体章节作者的贡献，不充当被研究出版物的作者。 |"
+          }
+        ]
+      }
+    ],
+    "term": [
+      {
+        "name": "term_original",
+        "name_status": "stated_in_source",
+        "raw_label": "`term_original`",
+        "definition": "原文术语，不以文件名替代原文考证。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 370,
+            "quote": "| `term_original` | 原文术语，不以文件名替代原文考证。 |"
+          }
+        ]
+      },
+      {
+        "name": "term_original_language",
+        "name_status": "stated_in_source",
+        "raw_label": "`term_original_language`",
+        "definition": "原文术语语言。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 371,
+            "quote": "| `term_original_language` | 原文术语语言。 |"
+          }
+        ]
+      },
+      {
+        "name": "term_zh",
+        "name_status": "stated_in_source",
+        "raw_label": "`term_zh`",
+        "definition": "中文术语及其适用范围，避免过宽译名抹去技术区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 372,
+            "quote": "| `term_zh` | 中文术语及其适用范围，避免过宽译名抹去技术区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "academic_translation_status",
+        "name_status": "stated_in_source",
+        "raw_label": "`academic_translation_status`",
+        "definition": "学术译名的现有状态；与定义的证据状态分开。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 373,
+            "quote": "| `academic_translation_status` | 学术译名的现有状态；与定义的证据状态分开。 |"
+          }
+        ]
+      },
+      {
+        "name": "definition",
+        "name_status": "stated_in_source",
+        "raw_label": "`definition`",
+        "definition": "定义和必要特征，不能只用单件例子代替概念。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 374,
+            "quote": "| `definition` | 定义和必要特征，不能只用单件例子代替概念。 |"
+          }
+        ]
+      },
+      {
+        "name": "scope_note",
+        "name_status": "stated_in_source",
+        "raw_label": "`scope_note`",
+        "definition": "适用范围、排除项和边界情况。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 375,
+            "quote": "| `scope_note` | 适用范围、排除项和边界情况。 |"
+          }
+        ]
+      },
+      {
+        "name": "domain",
+        "name_status": "stated_in_source",
+        "raw_label": "`domain`",
+        "definition": "专业或应用领域；与库的层级 domain 编码区分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 376,
+            "quote": "| `domain` | 专业或应用领域；与库的层级 domain 编码区分。 |"
+          }
+        ]
+      },
+      {
+        "name": "characteristics",
+        "name_status": "stated_in_source",
+        "raw_label": "`characteristics`",
+        "definition": "常见特征；与定义所必需的条件区分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 377,
+            "quote": "| `characteristics` | 常见特征；与定义所必需的条件区分。 |"
+          }
+        ]
+      },
+      {
+        "name": "proposed_by",
+        "name_status": "stated_in_source",
+        "raw_label": "`proposed_by`",
+        "definition": "有证据的提出者；未确定不等于不存在。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 378,
+            "quote": "| `proposed_by` | 有证据的提出者；未确定不等于不存在。 |"
+          }
+        ]
+      },
+      {
+        "name": "proposed_period",
+        "name_status": "stated_in_source",
+        "raw_label": "`proposed_period`",
+        "definition": "术语形成或使用时期，不能把最早已见例子当成确定发明年。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 379,
+            "quote": "| `proposed_period` | 术语形成或使用时期，不能把最早已见例子当成确定发明年。 |"
+          }
+        ]
+      },
+      {
+        "name": "broader_terms",
+        "name_status": "stated_in_source",
+        "raw_label": "`broader_terms`",
+        "definition": "上位概念及分类依据。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 380,
+            "quote": "| `broader_terms` | 上位概念及分类依据。 |"
+          }
+        ]
+      },
+      {
+        "name": "narrower_terms",
+        "name_status": "stated_in_source",
+        "raw_label": "`narrower_terms`",
+        "definition": "下位概念；分析性细分与正式建档术语区分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 381,
+            "quote": "| `narrower_terms` | 下位概念；分析性细分与正式建档术语区分。 |"
+          }
+        ]
+      },
+      {
+        "name": "related_terms",
+        "name_status": "stated_in_source",
+        "raw_label": "`related_terms`",
+        "definition": "邻近概念与关联性质。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 382,
+            "quote": "| `related_terms` | 邻近概念与关联性质。 |"
+          }
+        ]
+      },
+      {
+        "name": "distinctions",
+        "name_status": "stated_in_source",
+        "raw_label": "`distinctions`",
+        "definition": "与容易混淆的概念／对象有何区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 383,
+            "quote": "| `distinctions` | 与容易混淆的概念／对象有何区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "examples",
+        "name_status": "stated_in_source",
+        "raw_label": "`examples`",
+        "definition": "有来源的实例；实例特征不全部提升为通用定义。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 384,
+            "quote": "| `examples` | 有来源的实例；实例特征不全部提升为通用定义。 |"
+          }
+        ]
+      },
+      {
+        "name": "applications",
+        "name_status": "stated_in_source",
+        "raw_label": "`applications`",
+        "definition": "使用场景与用途，分清历史使用和可能应用。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 385,
+            "quote": "| `applications` | 使用场景与用途，分清历史使用和可能应用。 |"
+          }
+        ]
+      },
+      {
+        "name": "theoretical_lineage",
+        "name_status": "stated_in_source",
+        "raw_label": "`theoretical_lineage`",
+        "definition": "概念历史联系与待证谱系，避免无证据线性继承链。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 386,
+            "quote": "| `theoretical_lineage` | 概念历史联系与待证谱系，避免无证据线性继承链。 |"
+          }
+        ]
+      },
+      {
+        "name": "critiques",
+        "name_status": "stated_in_source",
+        "raw_label": "`critiques`",
+        "definition": "具名批评或明确标为分析的问题，不把所有批评写成定论。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 387,
+            "quote": "| `critiques` | 具名批评或明确标为分析的问题，不把所有批评写成定论。 |"
+          }
+        ]
+      },
+      {
+        "name": "historical_context",
+        "name_status": "stated_in_source",
+        "raw_label": "`historical_context`",
+        "definition": "与对象有关的历史环境和使用情境；来源概括与研究分析分清。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 388,
+            "quote": "| `historical_context` | 与对象有关的历史环境和使用情境；来源概括与研究分析分清。 |"
+          }
+        ]
+      },
+      {
+        "name": "reading_method",
+        "name_status": "stated_in_source",
+        "raw_label": "`reading_method`",
+        "definition": "实质阅读提示，如先辨单位、边界和图例。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 389,
+            "quote": "| `reading_method` | 实质阅读提示，如先辨单位、边界和图例。 |"
+          }
+        ]
+      },
+      {
+        "name": "source_interpretation",
+        "name_status": "stated_in_source",
+        "raw_label": "`source_interpretation`",
+        "definition": "来源作者的具体解释及其归属，保留有价值的学术视角。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 390,
+            "quote": "| `source_interpretation` | 来源作者的具体解释及其归属，保留有价值的学术视角。 |"
+          }
+        ]
+      }
+    ],
+    "procedure": [
+      {
+        "name": "action_name",
+        "name_status": "stated_in_source",
+        "raw_label": "`action_name`",
+        "definition": "方法的动作对象及目标，回答要做什么。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 400,
+            "quote": "| `action_name` | 方法的动作对象及目标，回答要做什么。 |"
+          }
+        ]
+      },
+      {
+        "name": "name_en",
+        "name_status": "stated_in_source",
+        "raw_label": "`name_en`",
+        "definition": "方法的英文名称，与公共元数据一致。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 401,
+            "quote": "| `name_en` | 方法的英文名称，与公共元数据一致。 |"
+          }
+        ]
+      },
+      {
+        "name": "term_zh",
+        "name_status": "stated_in_source",
+        "raw_label": "`term_zh`",
+        "definition": "中文术语及其适用范围，避免过宽译名抹去技术区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 402,
+            "quote": "| `term_zh` | 中文术语及其适用范围，避免过宽译名抹去技术区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "period_developed",
+        "name_status": "stated_in_source",
+        "raw_label": "`period_developed`",
+        "definition": "发展、成熟、流行的时期，分别判断。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 403,
+            "quote": "| `period_developed` | 发展、成熟、流行的时期，分别判断。 |"
+          }
+        ]
+      },
+      {
+        "name": "developed_by",
+        "name_status": "stated_in_source",
+        "raw_label": "`developed_by`",
+        "definition": "实践者、提出者或发展者，只有证据充分才认定唯一发明者。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 404,
+            "quote": "| `developed_by` | 实践者、提出者或发展者，只有证据充分才认定唯一发明者。 |"
+          }
+        ]
+      },
+      {
+        "name": "inputs",
+        "name_status": "stated_in_source",
+        "raw_label": "`inputs`",
+        "definition": "执行方法所需材料、信息或前提。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 405,
+            "quote": "| `inputs` | 执行方法所需材料、信息或前提。 |"
+          }
+        ]
+      },
+      {
+        "name": "materials_used",
+        "name_status": "stated_in_source",
+        "raw_label": "`materials_used`",
+        "definition": "材料和工具及其适用年代／实例。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 406,
+            "quote": "| `materials_used` | 材料和工具及其适用年代／实例。 |"
+          }
+        ]
+      },
+      {
+        "name": "process_steps",
+        "name_status": "stated_in_source",
+        "raw_label": "`process_steps`",
+        "definition": "有序步骤，写出动作及结果；不将单件图注直接伪造成通用工艺。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 407,
+            "quote": "| `process_steps` | 有序步骤，写出动作及结果；不将单件图注直接伪造成通用工艺。 |"
+          }
+        ]
+      },
+      {
+        "name": "step_attribution",
+        "name_status": "stated_in_source",
+        "raw_label": "`step_attribution`",
+        "definition": "区分历史作者规定的程序与基于来源整理的方法分解。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 408,
+            "quote": "| `step_attribution` | 区分历史作者规定的程序与基于来源整理的方法分解。 |"
+          }
+        ]
+      },
+      {
+        "name": "outputs",
+        "name_status": "stated_in_source",
+        "raw_label": "`outputs`",
+        "definition": "方法产出的实体、数据、图形或其他结果。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 409,
+            "quote": "| `outputs` | 方法产出的实体、数据、图形或其他结果。 |"
+          }
+        ]
+      },
+      {
+        "name": "operating_mechanism",
+        "name_status": "stated_in_source",
+        "raw_label": "`operating_mechanism`",
+        "definition": "输入经操作如何产生结果；这是 procedure 的核心知识。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 410,
+            "quote": "| `operating_mechanism` | 输入经操作如何产生结果；这是 procedure 的核心知识。 |"
+          }
+        ]
+      },
+      {
+        "name": "constraints",
+        "name_status": "stated_in_source",
+        "raw_label": "`constraints`",
+        "definition": "使用条件、局限与参数范围，不编造统一数值。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 411,
+            "quote": "| `constraints` | 使用条件、局限与参数范围，不编造统一数值。 |"
+          }
+        ]
+      },
+      {
+        "name": "quality_checks",
+        "name_status": "stated_in_source",
+        "raw_label": "`quality_checks`",
+        "definition": "与方法本身相关的检查，如试印效果；不是知识库门禁操作。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 412,
+            "quote": "| `quality_checks` | 与方法本身相关的检查，如试印效果；不是知识库门禁操作。 |"
+          }
+        ]
+      },
+      {
+        "name": "roles",
+        "name_status": "stated_in_source",
+        "raw_label": "`roles`",
+        "definition": "设计、制作、出版等参与角色及分工。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 413,
+            "quote": "| `roles` | 设计、制作、出版等参与角色及分工。 |"
+          }
+        ]
+      },
+      {
+        "name": "example_works",
+        "name_status": "stated_in_source",
+        "raw_label": "`example_works`",
+        "definition": "方法应用的实例作品；作品与方法相区分。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 414,
+            "quote": "| `example_works` | 方法应用的实例作品；作品与方法相区分。 |"
+          }
+        ]
+      },
+      {
+        "name": "predecessor_procedures",
+        "name_status": "stated_in_source",
+        "raw_label": "`predecessor_procedures`",
+        "definition": "有证据的前身工艺；只有比较依据时明确为邻近方法比较。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 415,
+            "quote": "| `predecessor_procedures` | 有证据的前身工艺；只有比较依据时明确为邻近方法比较。 |"
+          }
+        ]
+      },
+      {
+        "name": "successor_procedures",
+        "name_status": "stated_in_source",
+        "raw_label": "`successor_procedures`",
+        "definition": "有证据的后续／替代工艺，保留地区、时期和用途限定。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 416,
+            "quote": "| `successor_procedures` | 有证据的后续／替代工艺，保留地区、时期和用途限定。 |"
+          }
+        ]
+      },
+      {
+        "name": "historical_context",
+        "name_status": "stated_in_source",
+        "raw_label": "`historical_context`",
+        "definition": "与对象有关的历史环境和使用情境；来源概括与研究分析分清。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 417,
+            "quote": "| `historical_context` | 与对象有关的历史环境和使用情境；来源概括与研究分析分清。 |"
+          }
+        ]
+      },
+      {
+        "name": "significance",
+        "name_status": "stated_in_source",
+        "raw_label": "`significance`",
+        "definition": "方法带来的具体能力及历史作用。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 418,
+            "quote": "| `significance` | 方法带来的具体能力及历史作用。 |"
+          }
+        ]
+      }
+    ],
+    "event": [
+      {
+        "name": "event_original",
+        "name_status": "stated_in_source",
+        "raw_label": "`event_original`",
+        "definition": "原事件名称或明确注明的描述性命名。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 428,
+            "quote": "| `event_original` | 原事件名称或明确注明的描述性命名。 |"
+          }
+        ]
+      },
+      {
+        "name": "date_range",
+        "name_status": "stated_in_source",
+        "raw_label": "`date_range`",
+        "definition": "事件起止、重要阶段及日期精度，不能随意扩展终点。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 429,
+            "quote": "| `date_range` | 事件起止、重要阶段及日期精度，不能随意扩展终点。 |"
+          }
+        ]
+      },
+      {
+        "name": "location",
+        "name_status": "stated_in_source",
+        "raw_label": "`location`",
+        "definition": "对象所在或事件发生地点；分清机构、地址、建筑及历史地名。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 430,
+            "quote": "| `location` | 对象所在或事件发生地点；分清机构、地址、建筑及历史地名。 |"
+          }
+        ]
+      },
+      {
+        "name": "participants",
+        "name_status": "stated_in_source",
+        "raw_label": "`participants`",
+        "definition": "参与人、组织、团队与其角色。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 431,
+            "quote": "| `participants` | 参与人、组织、团队与其角色。 |"
+          }
+        ]
+      },
+      {
+        "name": "participant_roles",
+        "name_status": "stated_in_source",
+        "raw_label": "`participant_roles`",
+        "definition": "各方做了什么，避免将所有结果归给单一人物。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 432,
+            "quote": "| `participant_roles` | 各方做了什么，避免将所有结果归给单一人物。 |"
+          }
+        ]
+      },
+      {
+        "name": "cause",
+        "name_status": "stated_in_source",
+        "raw_label": "`cause`",
+        "definition": "来源支持的起因与背景；解释不自动等于因果识别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 433,
+            "quote": "| `cause` | 来源支持的起因与背景；解释不自动等于因果识别。 |"
+          }
+        ]
+      },
+      {
+        "name": "process",
+        "name_status": "stated_in_source",
+        "raw_label": "`process`",
+        "definition": "按时间或阶段展开实际发生的过程。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 434,
+            "quote": "| `process` | 按时间或阶段展开实际发生的过程。 |"
+          }
+        ]
+      },
+      {
+        "name": "key_dates",
+        "name_status": "stated_in_source",
+        "raw_label": "`key_dates`",
+        "definition": "关键节点及对应发生项。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 435,
+            "quote": "| `key_dates` | 关键节点及对应发生项。 |"
+          }
+        ]
+      },
+      {
+        "name": "inputs",
+        "name_status": "stated_in_source",
+        "raw_label": "`inputs`",
+        "definition": "执行方法所需材料、信息或前提。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 436,
+            "quote": "| `inputs` | 执行方法所需材料、信息或前提。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_works",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_works`",
+        "definition": "有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 437,
+            "quote": "| `associated_works` | 有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。 |"
+          }
+        ]
+      },
+      {
+        "name": "associated_publications",
+        "name_status": "stated_in_source",
+        "raw_label": "`associated_publications`",
+        "definition": "与事件相关的报告、图书或文献及其角色。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 438,
+            "quote": "| `associated_publications` | 与事件相关的报告、图书或文献及其角色。 |"
+          }
+        ]
+      },
+      {
+        "name": "outputs",
+        "name_status": "stated_in_source",
+        "raw_label": "`outputs`",
+        "definition": "方法产出的实体、数据、图形或其他结果。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 439,
+            "quote": "| `outputs` | 方法产出的实体、数据、图形或其他结果。 |"
+          }
+        ]
+      },
+      {
+        "name": "result",
+        "name_status": "stated_in_source",
+        "raw_label": "`result`",
+        "definition": "已知结果和来源评价，区分即时结果与后续影响。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 440,
+            "quote": "| `result` | 已知结果和来源评价，区分即时结果与后续影响。 |"
+          }
+        ]
+      },
+      {
+        "name": "outcome_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`outcome_boundary`",
+        "definition": "本事件结果与其他地区、时期、行动的区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 441,
+            "quote": "| `outcome_boundary` | 本事件结果与其他地区、时期、行动的区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "source_basis",
+        "name_status": "stated_in_source",
+        "raw_label": "`source_basis`",
+        "definition": "支撑时间、参与、过程、结果的不同证据。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 442,
+            "quote": "| `source_basis` | 支撑时间、参与、过程、结果的不同证据。 |"
+          }
+        ]
+      },
+      {
+        "name": "causation_boundary",
+        "name_status": "stated_in_source",
+        "raw_label": "`causation_boundary`",
+        "definition": "时间先后、叙事解释与因果效应之间的证据区别。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 443,
+            "quote": "| `causation_boundary` | 时间先后、叙事解释与因果效应之间的证据区别。 |"
+          }
+        ]
+      },
+      {
+        "name": "academic_significance",
+        "name_status": "stated_in_source",
+        "raw_label": "`academic_significance`",
+        "definition": "对具体研究问题的价值，写出原因和证据归属。",
+        "requirement": "unspecified",
+        "requirement_basis": "来源称此为「核心内容字段逐项说明」并声明「字段扩展以对象知识为依据，不以此表为删除白名单」，未规定逐字段必填性，故不擅自标 required。",
+        "layer": "content",
+        "source_refs": [
+          {
+            "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+            "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+            "line": 444,
+            "quote": "| `academic_significance` | 对具体研究问题的价值，写出原因和证据归属。 |"
+          }
+        ]
+      }
+    ]
+  },
+  "content_groups": {},
+  "relation_fields": [],
+  "nested_fields": [
+    {
+      "name": "sources[].citation",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].citation`",
+      "definition": "作者／编者、标题、出版项等可引用书目信息。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 147,
+          "quote": "| `sources[].citation` | 作者／编者、标题、出版项等可引用书目信息。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].location",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].location`",
+      "definition": "章节、页码、图号、具体段落或网页分节。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 148,
+          "quote": "| `sources[].location` | 章节、页码、图号、具体段落或网页分节。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].url",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].url`",
+      "definition": "具体来源页面；链接尚在不等于当次已成功访问。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 149,
+          "quote": "| `sources[].url` | 具体来源页面；链接尚在不等于当次已成功访问。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].evidence_ref.doc_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.doc_id`",
+      "definition": "真实来源目录标识；没有摄入目录的外部页面不编造 doc_id。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 150,
+          "quote": "| `sources[].evidence_ref.doc_id` | 真实来源目录标识；没有摄入目录的外部页面不编造 doc_id。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].evidence_ref.source_file",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.source_file`",
+      "definition": "真实存在的原文文件。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 151,
+          "quote": "| `sources[].evidence_ref.source_file` | 真实存在的原文文件。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].evidence_ref.chapter_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.chapter_id`",
+      "definition": "对应章节标识。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 152,
+          "quote": "| `sources[].evidence_ref.chapter_id` | 对应章节标识。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].evidence_ref.chunk_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.chunk_id`",
+      "definition": "有真实切块记录才填。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 153,
+          "quote": "| `sources[].evidence_ref.chunk_id` | 有真实切块记录才填。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].evidence_ref.line_start",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.line_start`、`line_end`",
+      "definition": "当前原文实际跨度；不要沿用已漂移的行号。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 154,
+          "quote": "| `sources[].evidence_ref.line_start`、`line_end` | 当前原文实际跨度；不要沿用已漂移的行号。 |"
+        }
+      ]
+    },
+    {
+      "name": "sources[].evidence_ref.source_file_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.source_file_status`",
+      "definition": "精确原文尚未定位时记录 `needs_precise_source_file` 等实际状态；不填写假路径。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "evidence",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 155,
+          "quote": "| `sources[].evidence_ref.source_file_status` | 精确原文尚未定位时记录 `needs_precise_source_file` 等实际状态；不填写假路径。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].relation_type",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].relation_type`",
+      "definition": "当前受控词表中的谓词，必须符合端点类别和方向。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 165,
+          "quote": "| `relations[].relation_type` | 当前受控词表中的谓词，必须符合端点类别和方向。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].target",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].target`",
+      "definition": "实际存在的目标文件；本包在输出目录，故使用可解析的相对路径。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 166,
+          "quote": "| `relations[].target` | 实际存在的目标文件；本包在输出目录，故使用可解析的相对路径。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].target_type",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].target_type`",
+      "definition": "目标的真实对象类型。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 167,
+          "quote": "| `relations[].target_type` | 目标的真实对象类型。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].note",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].note`",
+      "definition": "用自然语言解释关系的具体含义。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 168,
+          "quote": "| `relations[].note` | 用自然语言解释关系的具体含义。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].evidence",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].evidence`",
+      "definition": "支持该关系的内容，而非仅重复关系名字。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 169,
+          "quote": "| `relations[].evidence` | 支持该关系的内容，而非仅重复关系名字。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].evidence_ref",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].evidence_ref`",
+      "definition": "本地原文定位或外部 URL；指向能支持关系的证据。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 170,
+          "quote": "| `relations[].evidence_ref` | 本地原文定位或外部 URL；指向能支持关系的证据。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].claim_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].claim_id`",
+      "definition": "确有对应 Claim 时的标识；不能虚构来满足格式。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 171,
+          "quote": "| `relations[].claim_id` | 确有对应 Claim 时的标识；不能虚构来满足格式。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].confidence",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].confidence`",
+      "definition": "本条关系的把握，不机械继承整条 KU 分数。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 172,
+          "quote": "| `relations[].confidence` | 本条关系的把握，不机械继承整条 KU 分数。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].relation_source",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].relation_source`",
+      "definition": "explicit、inferred_by_model、inferred_by_rule、migrated_from_related 等真实产生方式；explicit 本身不等于来源原文直说。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 173,
+          "quote": "| `relations[].relation_source` | explicit、inferred_by_model、inferred_by_rule、migrated_from_related 等真实产生方式；explicit 本身不等于来源原文直说。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].review_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].review_status`",
+      "definition": "evidence_backed_relation、needs_evidence、weak_inference、conflict 等实际状态。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 174,
+          "quote": "| `relations[].review_status` | evidence_backed_relation、needs_evidence、weak_inference、conflict 等实际状态。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].bidirectional_required",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].bidirectional_required`",
+      "definition": "依关系契约是否需要逆向投影。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 175,
+          "quote": "| `relations[].bidirectional_required` | 依关系契约是否需要逆向投影。 |"
+        }
+      ]
+    },
+    {
+      "name": "relations[].inverse_relation_type",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations[].inverse_relation_type`",
+      "definition": "词表规定的逆向谓词，不靠英文直觉临时造词。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 176,
+          "quote": "| `relations[].inverse_relation_type` | 词表规定的逆向谓词，不靠英文直觉临时造词。 |"
+        }
+      ]
+    },
+    {
+      "name": "weak_associations[].target",
+      "name_status": "stated_in_source",
+      "raw_label": "`weak_associations[].target`",
+      "definition": "比较或背景联系的对象。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 177,
+          "quote": "| `weak_associations[].target` | 比较或背景联系的对象。 |"
+        }
+      ]
+    },
+    {
+      "name": "weak_associations[].reason",
+      "name_status": "stated_in_source",
+      "raw_label": "`weak_associations[].reason`",
+      "definition": "联系有什么研究价值。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 178,
+          "quote": "| `weak_associations[].reason` | 联系有什么研究价值。 |"
+        }
+      ]
+    },
+    {
+      "name": "weak_associations[].confidence",
+      "name_status": "stated_in_source",
+      "raw_label": "`weak_associations[].confidence`",
+      "definition": "对该候选联系的把握。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 179,
+          "quote": "| `weak_associations[].confidence` | 对该候选联系的把握。 |"
+        }
+      ]
+    },
+    {
+      "name": "weak_associations[].evidence_gap",
+      "name_status": "stated_in_source",
+      "raw_label": "`weak_associations[].evidence_gap`",
+      "definition": "与正式关系相比缺什么证据或方向判断。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 180,
+          "quote": "| `weak_associations[].evidence_gap` | 与正式关系相比缺什么证据或方向判断。 |"
+        }
+      ]
+    },
+    {
+      "name": "topic",
+      "name_status": "stated_in_source",
+      "raw_label": "`topic`",
+      "definition": "真实 Topic 文档路径。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "structure",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 188,
+          "quote": "| `topic` | 真实 Topic 文档路径。 |"
+        }
+      ]
+    },
+    {
+      "name": "role",
+      "name_status": "stated_in_source",
+      "raw_label": "`role`",
+      "definition": "key_person、key_institution、geographical_context、representative_work、source_publication、term_anchor、procedure、evidence_event、historical_context、boundary_case 等适合角色。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "structure",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 189,
+          "quote": "| `role` | key_person、key_institution、geographical_context、representative_work、source_publication、term_anchor、procedure、evidence_event、historical_context、boundary_case 等适合角色。 |"
+        }
+      ]
+    },
+    {
+      "name": "primary",
+      "name_status": "stated_in_source",
+      "raw_label": "`primary`",
+      "definition": "是否是主要议题归属，不表示唯一归属。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "structure",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 190,
+          "quote": "| `primary` | 是否是主要议题归属，不表示唯一归属。 |"
+        }
+      ]
+    },
+    {
+      "name": "scope_note",
+      "name_status": "stated_in_source",
+      "raw_label": "`scope_note`",
+      "definition": "对这个研究问题能贡献什么材料，为什么关联。",
+      "requirement": "unspecified",
+      "requirement_basis": "来源以字段路径形式给出，未规定必填性",
+      "layer": "structure",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 191,
+          "quote": "| `scope_note` | 对这个研究问题能贡献什么材料，为什么关联。 |"
+        }
+      ]
+    }
+  ],
+  "content_sections": [],
+  "admission_questions": [],
+  "decision_rules": [],
+  "type_field_observations": [],
+  "enum_observations": [
+    {
+      "entry": "L1",
+      "meaning": "Wikipedia REST API",
+      "limit": "身份命中不能验证全部贡献、关系与评价。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 201,
+          "quote": "| L1 | Wikipedia REST API | 身份命中不能验证全部贡献、关系与评价。 |"
+        }
+      ]
+    },
+    {
+      "entry": "L2",
+      "meaning": "Wikidata API",
+      "limit": "标识／属性与全文证据不同。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 202,
+          "quote": "| L2 | Wikidata API | 标识／属性与全文证据不同。 |"
+        }
+      ]
+    },
+    {
+      "entry": "L3",
+      "meaning": "浏览器与开放网页核验",
+      "limit": "必须说明读到哪一页、哪一部分。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 203,
+          "quote": "| L3 | 浏览器与开放网页核验 | 必须说明读到哪一页、哪一部分。 |"
+        }
+      ]
+    },
+    {
+      "entry": "L4",
+      "meaning": "搜索入口",
+      "limit": "搜索摘要不等于原文核读。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 204,
+          "quote": "| L4 | 搜索入口 | 搜索摘要不等于原文核读。 |"
+        }
+      ]
+    },
+    {
+      "entry": "L5",
+      "meaning": "Scholar／CrossRef 等学术索引",
+      "limit": "书目命中与论文论证核对不同。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 205,
+          "quote": "| L5 | Scholar／CrossRef 等学术索引 | 书目命中与论文论证核对不同。 |"
+        }
+      ]
+    },
+    {
+      "entry": "L6",
+      "meaning": "图书／档案站点",
+      "limit": "区分目录、影像、全文及实际读到的范围。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 206,
+          "quote": "| L6 | 图书／档案站点 | 区分目录、影像、全文及实际读到的范围。 |"
+        }
+      ]
+    },
+    {
+      "entry": "L7",
+      "meaning": "模型内部知识兜底",
+      "limit": "不等于外部验证，也不是本地原文核读的代号。",
+      "source_refs": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+          "line": 207,
+          "quote": "| L7 | 模型内部知识兜底 | 不等于外部验证，也不是本地原文核读的代号。 |"
+        }
+      ]
+    }
+  ],
+  "sub_type_enums": [],
+  "extraction_log": [
+    {
+      "id": "info.types",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "heading_types",
+      "emit": "types",
+      "items": 8,
+      "span": [
+        211,
+        431
+      ]
+    },
+    {
+      "id": "info.common_fields.required",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "common_fields",
+      "items": 12,
+      "span": [
+        73,
+        89
+      ]
+    },
+    {
+      "id": "info.common_fields.conditional",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "conditional_fields",
+      "items": 30,
+      "span": [
+        90,
+        124
+      ]
+    },
+    {
+      "id": "info.legacy_name_fields",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "conditional_fields",
+      "items": 7,
+      "span": [
+        127,
+        138
+      ]
+    },
+    {
+      "id": "info.nested.sources",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "nested_fields",
+      "items": 9,
+      "span": [
+        143,
+        160
+      ]
+    },
+    {
+      "id": "info.nested.relations",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "nested_fields",
+      "items": 16,
+      "span": [
+        161,
+        181
+      ]
+    },
+    {
+      "id": "info.nested.topic",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "nested_fields",
+      "items": 4,
+      "span": [
+        184,
+        194
+      ]
+    },
+    {
+      "id": "info.verification_levels",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "enum_observations",
+      "items": 7,
+      "span": [
+        195,
+        210
+      ]
+    },
+    {
+      "id": "info.type_fields::person",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 21,
+      "span": [
+        215,
+        244
+      ]
+    },
+    {
+      "id": "info.type_fields::institution",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 19,
+      "span": [
+        245,
+        272
+      ]
+    },
+    {
+      "id": "info.type_fields::place",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 16,
+      "span": [
+        273,
+        297
+      ]
+    },
+    {
+      "id": "info.type_fields::work",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 22,
+      "span": [
+        298,
+        328
+      ]
+    },
+    {
+      "id": "info.type_fields::publication",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 26,
+      "span": [
+        329,
+        363
+      ]
+    },
+    {
+      "id": "info.type_fields::term",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 21,
+      "span": [
+        364,
+        393
+      ]
+    },
+    {
+      "id": "info.type_fields::procedure",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 19,
+      "span": [
+        394,
+        421
+      ]
+    },
+    {
+      "id": "info.type_fields::event",
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "kind": "table",
+      "emit": "type_specific_fields",
+      "items": 17,
+      "span": [
+        422,
+        448
+      ]
+    }
+  ],
+  "unresolved": [],
+  "generated_at": "2026-12-07 20:04:18",
+  "generator": "my-agent/01-types/scripts/adapt_types.py",
+  "discipline": {
+    "source_only": true,
+    "no_fabrication": "每条类型/字段均带 source_refs；未观测到的英文 id 保持 null；不补字段、不合并体系",
+    "not_a_knowledge_unit": "本注册表是类型定义，不含任何具体知识元"
+  }
+}

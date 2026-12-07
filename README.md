@@ -14,6 +14,8 @@
 
 逐篇精读覆盖 311 个阅读区段、318 条对象陈述及 79 条关系读法。296 条图注均保留原 PDF 页码，19 张示例图可直接浏览。对象陈述按阅读记录计数；56 张卡与 11 条既有候选关系沿用第二步编目。关系复核与研究主题保留候选状态。
 
+新增设计史文献批次，来源目录登记 16 份 MinerU Markdown。第一步只整理四套并列的类型与字段规则，尚未抽取具体知识元，生效基线仍未选定。查看[适配报告](04-processing/reports/design-history-16/step-1-type-adaptation/README.md)、[来源清单](02-sources/design-history-16/source-manifest.json)或[类型字段总表](01-rules/design-history-16/registry/TYPE-FIELD-TABLE.md)。
+
 公开仓库保存蒸馏成果、引用摘录、选用示例图与出版方入口。完整论文、转写与整页图证使用本地材料及出版方入口。行号对应来源登记表里的转写版本。
 
 [核对报告](04-processing/reports/art-deco/verification.md)

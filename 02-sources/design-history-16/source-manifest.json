@@ -1,0 +1,244 @@
+{
+  "batch_id": "design-history-16-md",
+  "source_root_label": "Desktop/设计史论文献",
+  "source_count": 16,
+  "pdf_count_in_input_directory": 0,
+  "sources": [
+    {
+      "source_id": "DH-MD-01",
+      "source_path": "设计史论文献/MinerU_markdown_202612080121396_2127df2c.md",
+      "format": "MinerU Markdown",
+      "bytes": 36642,
+      "line_count": 457,
+      "sha256": "8c2a152ecc038eec67dee094f907f9fd8e1ec4575986ff3b8d0a00ea3eece73b",
+      "heading_candidates": [
+        "现代设计在中国的早期探索——以刘既漂为线索",
+        "Preliminary Exploration of Modern Design in China: Taking Liu Jipiao as the Clue",
+        "一、刘既漂对现代主义的理解与表达",
+        "(一）刘既漂对现代主义的拥抱"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-02",
+      "source_path": "设计史论文献/MinerU_markdown_202612080122565_a09aa79e.md",
+      "format": "MinerU Markdown",
+      "bytes": 37711,
+      "line_count": 367,
+      "sha256": "b9f27b6c7cfe0fc1bc4b38ec36d55e248554fd2ef20e3e16d1680c4dd4983888",
+      "heading_candidates": [
+        "设计学研究议题动向分析——以《设计问题》的文献计量 学研究为例",
+        "Analysis of Trends in Design Research Topics: A Bibliometric Study of Design Issues",
+        "一、数据来源与研究方法",
+        "二、《设计问题》关键词、高产作者、高被引文献分析 （一）关键词分析"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-03",
+      "source_path": "设计史论文献/MinerU_markdown_202612080122631_0b6a5bd9.md",
+      "format": "MinerU Markdown",
+      "bytes": 28839,
+      "line_count": 230,
+      "sha256": "e71b3f7502aef1733ed590dc63fb60f1b6d5cbf95ac4369e5ef1bd9473b208f0",
+      "heading_candidates": [
+        "宋元玻璃世俗化转向与工艺自觉的生成",
+        "Secularization of Glass in Song and Yuan Dynasties and Formation of Craft Consciousness",
+        "一、宋元玻璃工艺的发展及时代特征",
+        "（一）入宋前玻璃工艺的多元源流与技术分野"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-04",
+      "source_path": "设计史论文献/MinerU_markdown_202612080135369_ea186bb5.md",
+      "format": "MinerU Markdown",
+      "bytes": 29680,
+      "line_count": 249,
+      "sha256": "c6f2e31c97dd6d025d23cebc7998510df45815b138f69d149e76ad5444e491aa",
+      "heading_candidates": [
+        "20世纪30年代颜水龙台湾工艺调查研究",
+        "Shui-long Yen's Surveys on Taiwan Crafts in the 1930s",
+        "一、工艺调查的起始经过",
+        "二、工艺振兴策略的提出"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-05",
+      "source_path": "设计史论文献/MinerU_markdown_202612080135694_e43fa217.md",
+      "format": "MinerU Markdown",
+      "bytes": 40193,
+      "line_count": 281,
+      "sha256": "a816c889c5708ac95d292398474b9ec213fbe64c7824bb211b1966530cd20ed4",
+      "heading_candidates": [
+        "自然·制度·文化交互视角下的唐宋女性服饰审美 转型逻辑",
+        "Logic of Aesthetic Transformation in Women's Attire in the Tang and Song Dynasties from Natural, Institutional and Cultural Interactive Perspectives",
+        "一、自然环境的变迁对于女性服饰的影响",
+        "（一）宋代的气候"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-06",
+      "source_path": "设计史论文献/MinerU_markdown_202612080136079_93997933.md",
+      "format": "MinerU Markdown",
+      "bytes": 28127,
+      "line_count": 135,
+      "sha256": "1ffec981993cc78ab6f5bf8a46c968837d14734aaf10461c05c3377645dbae53",
+      "heading_candidates": [
+        "日本藏近代中国传统工艺文献整理与价值探析",
+        "Organization and Value Analysis of Modern Chinese Traditional Craft Documents Collected in Japan",
+        "一、日本藏近代中国传统工艺文献产生的背景",
+        "二、日本藏近代中国传统工艺文献概况"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-07",
+      "source_path": "设计史论文献/MinerU_markdown_202612080137085_37410586.md",
+      "format": "MinerU Markdown",
+      "bytes": 40665,
+      "line_count": 139,
+      "sha256": "d14e22e988247934f49b2f6301784333a393ab662c6797d72edd3b39630a558f",
+      "heading_candidates": [
+        "On the Need for Mapping Design Inequalities Mona Sloane",
+        "The Rise of Design and Inequality",
+        "Mapping Design Inequalities"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-08",
+      "source_path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+      "format": "MinerU Markdown",
+      "bytes": 53726,
+      "line_count": 275,
+      "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+      "heading_candidates": [
+        "UC San Diego",
+        "UC San Diego Previously Published Works",
+        "Title",
+        "Permalink"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-09",
+      "source_path": "设计史论文献/MinerU_markdown_202612080141440_bf7fbd25.md",
+      "format": "MinerU Markdown",
+      "bytes": 41930,
+      "line_count": 253,
+      "sha256": "d1fac4a77774a7c27dbbac25cf602b58d5855de5d48d5a3972703b5b36d31c7f",
+      "heading_candidates": [
+        "Design with the past through organizational exaptation in rural Hong Kong",
+        "Introduction",
+        "Organisational innovation by designing with the past",
+        "Organizational exaptation"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-10",
+      "source_path": "设计史论文献/MinerU_markdown_202612080142236_0a9a0cd2.md",
+      "format": "MinerU Markdown",
+      "bytes": 35361,
+      "line_count": 137,
+      "sha256": "f9176619e9e9d7737b1bc56875d7d40014cf3771571850cc9fc30aac52323187",
+      "heading_candidates": [
+        "Graphic Design as a University Discipline in Argentina, 1958–1985 Veronica Devalle",
+        "National University of Cuyo (Province of Mendoza)",
+        "CIDI and Other Centers of Design",
+        "The UNLP"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-11",
+      "source_path": "设计史论文献/MinerU_markdown_202612080142334_b69ebba5.md",
+      "format": "MinerU Markdown",
+      "bytes": 102967,
+      "line_count": 694,
+      "sha256": "05601509ae87ebe144f0588d3924fb05d7aa25a9d5f79155a5bb008c466d84be",
+      "heading_candidates": [
+        "Inspiration andfixation: Questions, methods, findings, and challenges",
+        "1 What is design fixation?",
+        "2 Variables manipulated in the studies",
+        "2.1 External stimuli"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-12",
+      "source_path": "设计史论文献/MinerU_markdown_202612080142430_1731f4d6.md",
+      "format": "MinerU Markdown",
+      "bytes": 59278,
+      "line_count": 475,
+      "sha256": "e2b35d4d70e3477274022e124bd7bb257bbde267adcf7d99135d02cb8a449fb5",
+      "heading_candidates": [
+        "Enhancing novelty with knowledge-based support for Biologically-Inspired Design",
+        "Enhancing novelty with knowledge-based support for Biologically-Inspired Design",
+        "Abstract",
+        "1. Background"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-13",
+      "source_path": "设计史论文献/MinerU_markdown_202612080142693_1b8d76d7.md",
+      "format": "MinerU Markdown",
+      "bytes": 47011,
+      "line_count": 199,
+      "sha256": "c065bf17b6724e857ac537590d1a1b4d98e4d0ee0808f31597d91d0a1bedf12a",
+      "heading_candidates": [
+        "Devious Design: Digital Infrastructure Challenges for Experimental Ethnography Lindsay Poirier",
+        "Critically Reflective Design Practice",
+        "Reading the Design Logics of Digital Infrastructure",
+        "Creation and Maintenance"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-14",
+      "source_path": "设计史论文献/MinerU_markdown_202612080142984_f817740c.md",
+      "format": "MinerU Markdown",
+      "bytes": 58499,
+      "line_count": 692,
+      "sha256": "0965effd9b46f1118ce19ab2ff8b334ebc95223aca810fba6e006051a561ca7d",
+      "heading_candidates": [
+        "‘A dialogue between the real-world and the operational model’ e The realities ofdesign in Bruce Archer’s 1968 doctoral thesis",
+        "1 The prehistory of the Archer thesis",
+        "2 Some influences on the Archer thesis",
+        "3 Archer’s thesis document"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-15",
+      "source_path": "设计史论文献/MinerU_markdown_202612080143066_d70d36dd.md",
+      "format": "MinerU Markdown",
+      "bytes": 26343,
+      "line_count": 163,
+      "sha256": "f25518da4e1a021fb728d614a45d4f5139f7d64375783cefa28ac355473882d1",
+      "heading_candidates": [
+        "Cameron Tonkinwise"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    },
+    {
+      "source_id": "DH-MD-16",
+      "source_path": "设计史论文献/MinerU_markdown_202612080143758_274f9f47.md",
+      "format": "MinerU Markdown",
+      "bytes": 49041,
+      "line_count": 225,
+      "sha256": "0cfb9b550e4db1696589ebe891198f425bda0dda689a8a5807930f8f469b9d1d",
+      "heading_candidates": [
+        "is design finished? dematerialisation and changing things",
+        "actively relating to things",
+        "mis-taking things",
+        "finishing things off"
+      ],
+      "bibliographic_status": "未在第一步核定"
+    }
+  ]
+}

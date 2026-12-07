@@ -1,0 +1,14 @@
+{
+  "active_system_id": null,
+  "status": "UNSELECTED",
+  "candidate_systems": [
+    "kds-15",
+    "info-ku-8",
+    "pnp-9",
+    "wf-v4.0-8"
+  ],
+  "note": "未替用户选定基线。四套体系的差异见 DIFF-REPORT.md；确认后把 active_system_id 改为其中之一，第二步才启动。",
+  "selected_by": null,
+  "selected_at": null,
+  "last_adapted_at": "2026-12-07 20:04:18"
+}

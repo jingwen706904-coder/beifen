@@ -1,0 +1,65 @@
+{
+  "batch_id": "design-history-16-md",
+  "status": "ADAPTED_NO_SEMANTIC_DECISION",
+  "source_count": 16,
+  "active_system_id": null,
+  "systems": {
+    "kds-15": {
+      "label": "KDS 手册 · 15 类",
+      "types": 15,
+      "common_fields": 14,
+      "conditional_fields": 0,
+      "type_fields": 0,
+      "content_groups": 0,
+      "relation_fields": 0,
+      "content_sections": 5,
+      "type_field_observations": 5,
+      "unresolved": 0
+    },
+    "info-ku-8": {
+      "label": "INFO-KU · 8 类完整写作示范",
+      "types": 8,
+      "common_fields": 12,
+      "conditional_fields": 37,
+      "type_fields": 161,
+      "content_groups": 0,
+      "relation_fields": 0,
+      "content_sections": 0,
+      "type_field_observations": 0,
+      "unresolved": 0
+    },
+    "pnp-9": {
+      "label": "PNP-KU · 九类写作格式",
+      "types": 9,
+      "common_fields": 17,
+      "conditional_fields": 13,
+      "type_fields": 0,
+      "content_groups": 111,
+      "relation_fields": 13,
+      "content_sections": 2,
+      "type_field_observations": 0,
+      "unresolved": 0
+    },
+    "wf-v4.0-8": {
+      "label": "workflow 副本 v4.0 · 8 类",
+      "types": 8,
+      "common_fields": 12,
+      "conditional_fields": 30,
+      "type_fields": 202,
+      "content_groups": 0,
+      "relation_fields": 0,
+      "content_sections": 6,
+      "type_field_observations": 0,
+      "unresolved": 0
+    }
+  },
+  "knowledge_units_extracted": 0,
+  "new_types_added": 0,
+  "new_fields_added": 0,
+  "notes": [
+    "四套已有类型规范并列保留，未选定全局生效基线。",
+    "本批论文只登记来源清单，没有从论文正文抽取具体对象或判断类型。",
+    "后续如发现类型或字段缺口，先登记带出处的候选，再按系统规则审查。",
+    "KDS 手册只提供五类专有字段的数量与核心字段概览；未提供的详细字段不作补写。"
+  ]
+}

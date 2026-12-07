@@ -1,0 +1,2507 @@
+{
+  "system_id": "pnp-9",
+  "label": "PNP-KU · 九类写作格式",
+  "origin": "《knowledge-unit-writing-guide.md》",
+  "documents": [
+    {
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "role": "rule",
+      "note": "第 2 节共用元数据、第 4 节九类登记数与字段分组、第 6 节关系记录字段。",
+      "bytes": 46100,
+      "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+      "line_count": 532
+    },
+    {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "role": "corpus",
+      "note": "18 篇真实卡片全文示例。仅登记为语料，不用它生成规则；第二步/第四步可用来反向观察实际出现过的字段。",
+      "bytes": 700267,
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line_count": 5908
+    }
+  ],
+  "types": [
+    {
+      "id": "person",
+      "id_status": "stated_in_source",
+      "label_zh": "人物",
+      "label_raw": "`person`（人物）",
+      "registry_count": "1,262",
+      "directory": "`04-knowledge/units/persons/`",
+      "boundary": "具体人物；亲缘、师承、职务和称号分别表达",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 160,
+          "quote": "| `person`（人物） | 1,262 | `04-knowledge/units/persons/` | 具体人物；亲缘、师承、职务和称号分别表达 |"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "id_status": "stated_in_source",
+      "label_zh": "家族",
+      "label_raw": "`family`（家族）",
+      "registry_count": "98",
+      "directory": "`04-knowledge/units/families/`",
+      "boundary": "有据家族／支系；不以同姓或受雇推定成员",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 161,
+          "quote": "| `family`（家族） | 98 | `04-knowledge/units/families/` | 有据家族／支系；不以同姓或受雇推定成员 |"
+        }
+      ]
+    },
+    {
+      "id": "institution",
+      "id_status": "stated_in_source",
+      "label_zh": "机构与政治实体",
+      "label_raw": "`institution`（机构与政治实体）",
+      "registry_count": "208",
+      "directory": "`04-knowledge/units/institutions/`",
+      "boundary": "组织及政治实体；不同于同名建筑和城市",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 162,
+          "quote": "| `institution`（机构与政治实体） | 208 | `04-knowledge/units/institutions/` | 组织及政治实体；不同于同名建筑和城市 |"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "id_status": "stated_in_source",
+      "label_zh": "地点及建筑空间",
+      "label_raw": "`place`（地点及建筑空间）",
+      "registry_count": "328",
+      "directory": "`04-knowledge/units/places/`",
+      "boundary": "地理与建筑空间；不与政治行动主体或内部作品合并",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 163,
+          "quote": "| `place`（地点及建筑空间） | 328 | `04-knowledge/units/places/` | 地理与建筑空间；不与政治行动主体或内部作品合并 |"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "id_status": "stated_in_source",
+      "label_zh": "艺术作品与设计对象",
+      "label_raw": "`work`（艺术作品与设计对象）",
+      "registry_count": "537",
+      "directory": "`04-knowledge/units/works/`",
+      "boundary": "独立艺术／设计对象；区分原作、复制、草图、方案及构件",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 164,
+          "quote": "| `work`（艺术作品与设计对象） | 537 | `04-knowledge/units/works/` | 独立艺术／设计对象；区分原作、复制、草图、方案及构件 |"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "id_status": "stated_in_source",
+      "label_zh": "文献与档案",
+      "label_raw": "`archive`（文献与档案）",
+      "registry_count": "584",
+      "directory": "`04-knowledge/units/archives/`",
+      "boundary": "档案及学术文献；区分原件、抄本、版本、刊录及转引",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 165,
+          "quote": "| `archive`（文献与档案） | 584 | `04-knowledge/units/archives/` | 档案及学术文献；区分原件、抄本、版本、刊录及转引 |"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "id_status": "stated_in_source",
+      "label_zh": "概念与术语",
+      "label_raw": "`term`（概念与术语）",
+      "registry_count": "196",
+      "directory": "`04-knowledge/units/terms/`",
+      "boundary": "概念、词义和用法；不同于具体实例或一次事件",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 166,
+          "quote": "| `term`（概念与术语） | 196 | `04-knowledge/units/terms/` | 概念、词义和用法；不同于具体实例或一次事件 |"
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "id_status": "stated_in_source",
+      "label_zh": "程序、机制与惯例",
+      "label_raw": "`procedure`（程序、机制与惯例）",
+      "registry_count": "40",
+      "directory": "`04-knowledge/units/procedures/`",
+      "boundary": "一般程序、机制或惯例；不从单一个案制造通则",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 167,
+          "quote": "| `procedure`（程序、机制与惯例） | 40 | `04-knowledge/units/procedures/` | 一般程序、机制或惯例；不从单一个案制造通则 |"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "id_status": "stated_in_source",
+      "label_zh": "事件",
+      "label_raw": "`event`（事件）",
+      "registry_count": "114",
+      "directory": "`04-knowledge/units/events/`",
+      "boundary": "一次具体发生及其阶段；区分计划、尝试、取消与实际发生",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 168,
+          "quote": "| `event`（事件） | 114 | `04-knowledge/units/events/` | 一次具体发生及其阶段；区分计划、尝试、取消与实际发生 |"
+        }
+      ]
+    }
+  ],
+  "structure_nodes": [],
+  "deprecated_types": [],
+  "common_fields": [
+    {
+      "name": "title",
+      "name_status": "stated_in_source",
+      "raw_label": "`title`",
+      "definition": "`中文名（English name）`。人物有据全名优先；无通行译名时采用忠实暂译并在内容注明；书信可用双语描述性题名",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 25,
+          "quote": "| `title` | 字符串，单值 | `中文名（English name）`。人物有据全名优先；无通行译名时采用忠实暂译并在内容注明；书信可用双语描述性题名 |"
+        }
+      ],
+      "form": "字符串，单值"
+    },
+    {
+      "name": "name_en",
+      "name_status": "stated_in_source",
+      "raw_label": "`name_en`",
+      "definition": "与 title 中的英文名指向同一对象；英文惯用名与意大利语等原语名分清",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 26,
+          "quote": "| `name_en` | 字符串，单值 | 与 title 中的英文名指向同一对象；英文惯用名与意大利语等原语名分清 |"
+        }
+      ],
+      "form": "字符串，单值"
+    },
+    {
+      "name": "type",
+      "name_status": "stated_in_source",
+      "raw_label": "`type`",
+      "definition": "`person` / `family` / `institution` / `place` / `work` / `archive` / `term` / `procedure` / `event`",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 27,
+          "quote": "| `type` | 受控字符串 | `person` / `family` / `institution` / `place` / `work` / `archive` / `term` / `procedure` / `event` |"
+        }
+      ],
+      "form": "受控字符串"
+    },
+    {
+      "name": "evidence_status",
+      "name_status": "stated_in_source",
+      "raw_label": "`evidence_status`",
+      "definition": "依真实支持情况填写；整卡状态不代替逐事实的证据范围",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 28,
+          "quote": "| `evidence_status` | 受控字符串 | 依真实支持情况填写；整卡状态不代替逐事实的证据范围 |"
+        }
+      ],
+      "form": "受控字符串"
+    },
+    {
+      "name": "sources",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources`",
+      "definition": "登记实际采用的来源；不同非连续页段分别定位，或逐段说明对应关系",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 29,
+          "quote": "| `sources` | 对象列表，允许多条 | 登记实际采用的来源；不同非连续页段分别定位，或逐段说明对应关系 |"
+        }
+      ],
+      "form": "对象列表，允许多条"
+    },
+    {
+      "name": "sources[].citation",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].citation`",
+      "definition": "来源书目信息，默认 Chicago 17；详见第8节",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 30,
+          "quote": "| `sources[].citation` | 字符串 | 来源书目信息，默认 Chicago 17；详见第8节 |"
+        }
+      ],
+      "form": "字符串"
+    },
+    {
+      "name": "sources[].location",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].location`",
+      "definition": "书籍明写章节、印刷页、必要的 PDF 页及行段；网页用实际小节／属性／记录位置",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 31,
+          "quote": "| `sources[].location` | 字符串 | 书籍明写章节、印刷页、必要的 PDF 页及行段；网页用实际小节／属性／记录位置 |"
+        }
+      ],
+      "form": "字符串"
+    },
+    {
+      "name": "sources[].sentence_summary",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].sentence_summary`",
+      "definition": "对支持本卡内容的句意作简短转述；不是逐字引文，也不是整本书的泛泛介绍",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 32,
+          "quote": "| `sources[].sentence_summary` | 字符串 | 对支持本卡内容的句意作简短转述；不是逐字引文，也不是整本书的泛泛介绍 |"
+        }
+      ],
+      "form": "字符串"
+    },
+    {
+      "name": "sources[].original_quotes",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].original_quotes`",
+      "definition": "保存实际原书摘录；无原书直接出处的来源不造空引文占位",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 33,
+          "quote": "| `sources[].original_quotes` | 对象列表，按原书出处启用 | 保存实际原书摘录；无原书直接出处的来源不造空引文占位 |"
+        }
+      ],
+      "form": "对象列表，按原书出处启用"
+    },
+    {
+      "name": "sources[].original_quotes[].source_span",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].original_quotes[].source_span`",
+      "definition": "每条摘录自己的精确定位；不连续位置分条",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 34,
+          "quote": "| `sources[].original_quotes[].source_span` | 字符串 | 每条摘录自己的精确定位；不连续位置分条 |"
+        }
+      ],
+      "form": "字符串"
+    },
+    {
+      "name": "sources[].original_quotes[].text",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].original_quotes[].text`",
+      "definition": "保留实际原文和断行；不把句意摘要反译为引文，不把 OCR 冒称扫描页逐字校勘",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 35,
+          "quote": "| `sources[].original_quotes[].text` | 原语言字符串，可用块标量 | 保留实际原文和断行；不把句意摘要反译为引文，不把 OCR 冒称扫描页逐字校勘 |"
+        }
+      ],
+      "form": "原语言字符串，可用块标量"
+    },
+    {
+      "name": "sources[].evidence_ref",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref`",
+      "definition": "用于本地可追溯来源的原始定位；外部网页按实际 URL、访问日期、记录／版本定位，不伪填下列本地路径",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 36,
+          "quote": "| `sources[].evidence_ref` | 定位对象 | 用于本地可追溯来源的原始定位；外部网页按实际 URL、访问日期、记录／版本定位，不伪填下列本地路径 |"
+        }
+      ],
+      "form": "定位对象"
+    },
+    {
+      "name": "sources[].evidence_ref.doc_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.doc_id`",
+      "definition": "实际来源标识，须能与来源登记／过程证据对应",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 37,
+          "quote": "| `sources[].evidence_ref.doc_id` | 字符串 | 实际来源标识，须能与来源登记／过程证据对应 |"
+        }
+      ],
+      "form": "字符串"
+    },
+    {
+      "name": "sources[].evidence_ref.source_file",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.source_file`",
+      "definition": "实际来源文件路径；不得填不存在的假路径",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 38,
+          "quote": "| `sources[].evidence_ref.source_file` | 路径字符串 | 实际来源文件路径；不得填不存在的假路径 |"
+        }
+      ],
+      "form": "路径字符串"
+    },
+    {
+      "name": "sources[].evidence_ref.source_span",
+      "name_status": "stated_in_source",
+      "raw_label": "`sources[].evidence_ref.source_span`",
+      "definition": "具体行范围及适用的印刷页、PDF 页；来源版本指纹可引用登记和过程，不在每卡重复全清单",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 39,
+          "quote": "| `sources[].evidence_ref.source_span` | 字符串 | 具体行范围及适用的印刷页、PDF 页；来源版本指纹可引用登记和过程，不在每卡重复全清单 |"
+        }
+      ],
+      "form": "字符串"
+    },
+    {
+      "name": "created",
+      "name_status": "stated_in_source",
+      "raw_label": "`created`",
+      "definition": "对应实际创建日期",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 40,
+          "quote": "| `created` | `YYYY-MM-DD` | 对应实际创建日期 |"
+        }
+      ],
+      "form": "`YYYY-MM-DD`"
+    },
+    {
+      "name": "updated",
+      "name_status": "stated_in_source",
+      "raw_label": "`updated`",
+      "definition": "对应实际更新日期；不能代替验证日期",
+      "requirement": "required",
+      "requirement_basis": "小节标题「最小字段及来源子字段」；form/definition 列原文完整保留，其中按载体条件启用的子字段在 definition 中已写明，不改写。",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 41,
+          "quote": "| `updated` | `YYYY-MM-DD` | 对应实际更新日期；不能代替验证日期 |"
+        }
+      ],
+      "form": "`YYYY-MM-DD`"
+    }
+  ],
+  "conditional_fields": [
+    {
+      "name": "sub_type",
+      "name_status": "stated_in_source",
+      "raw_label": "`sub_type`",
+      "definition": "如建筑、书信、文献载体等有实际区分需要时使用；不因此增加第十类知识元",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 47,
+          "quote": "| `sub_type` | 具体子类字符串 | 如建筑、书信、文献载体等有实际区分需要时使用；不因此增加第十类知识元 |"
+        }
+      ],
+      "value_hint": "具体子类字符串"
+    },
+    {
+      "name": "tags",
+      "name_status": "stated_in_source",
+      "raw_label": "`tags`",
+      "definition": "按实际内容选用；标签不自动成为知识关系或发现层级",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 48,
+          "quote": "| `tags` | 标签 | 按实际内容选用；标签不自动成为知识关系或发现层级 |"
+        }
+      ],
+      "value_hint": "标签"
+    },
+    {
+      "name": "process_ref",
+      "name_status": "stated_in_source",
+      "raw_label": "`process_ref`",
+      "definition": "连接既有阅读、对齐或裁决记录；不复制过程正文进卡",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 49,
+          "quote": "| `process_ref` | 必要过程定位 | 连接既有阅读、对齐或裁决记录；不复制过程正文进卡 |"
+        }
+      ],
+      "value_hint": "必要过程定位"
+    },
+    {
+      "name": "confidence",
+      "name_status": "stated_in_source",
+      "raw_label": "`confidence`",
+      "definition": "有判断依据才赋值；不默认全库同一值",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 50,
+          "quote": "| `confidence` | `low` / `medium` / `high` | 有判断依据才赋值；不默认全库同一值 |"
+        }
+      ],
+      "value_hint": "`low` / `medium` / `high`"
+    },
+    {
+      "name": "consensus",
+      "name_status": "stated_in_source",
+      "raw_label": "`consensus`",
+      "definition": "记录实际共识状态；来源多不自动等于 confirmed",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 51,
+          "quote": "| `consensus` | `tentative` / `disputed` / `confirmed` | 记录实际共识状态；来源多不自动等于 confirmed |"
+        }
+      ],
+      "value_hint": "`tentative` / `disputed` / `confirmed`"
+    },
+    {
+      "name": "verification_level",
+      "name_status": "stated_in_source",
+      "raw_label": "`verification_level`",
+      "definition": "仅在实际核验后填写；本说明不另解释或重定义各级",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 52,
+          "quote": "| `verification_level` | 既有接口兼容的 `L1–L7` | 仅在实际核验后填写；本说明不另解释或重定义各级 |"
+        }
+      ],
+      "value_hint": "既有接口兼容的 `L1–L7`"
+    },
+    {
+      "name": "last_verified",
+      "name_status": "stated_in_source",
+      "raw_label": "`last_verified`",
+      "definition": "只有实际验证事件发生后才填写",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 53,
+          "quote": "| `last_verified` | 实际验证日期 | 只有实际验证事件发生后才填写 |"
+        }
+      ],
+      "value_hint": "实际验证日期"
+    },
+    {
+      "name": "review_due",
+      "name_status": "stated_in_source",
+      "raw_label": "`review_due`",
+      "definition": "无复查安排不制造日期",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 54,
+          "quote": "| `review_due` | 明确复查安排 | 无复查安排不制造日期 |"
+        }
+      ],
+      "value_hint": "明确复查安排"
+    },
+    {
+      "name": "source_count",
+      "name_status": "stated_in_source",
+      "raw_label": "`source_count`",
+      "definition": "如存储，必须与实际来源绑定一致；也可派生",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 55,
+          "quote": "| `source_count` | 去重来源数 | 如存储，必须与实际来源绑定一致；也可派生 |"
+        }
+      ],
+      "value_hint": "去重来源数"
+    },
+    {
+      "name": "version",
+      "name_status": "stated_in_source",
+      "raw_label": "`version`",
+      "definition": "普通文档不强制填初稿版本；Git 和过程记录追溯修改",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 56,
+          "quote": "| `version` | 既有机器接口兼容字段 | 普通文档不强制填初稿版本；Git 和过程记录追溯修改 |"
+        }
+      ],
+      "value_hint": "既有机器接口兼容字段"
+    },
+    {
+      "name": "topic_memberships",
+      "name_status": "stated_in_source",
+      "raw_label": "`topic_memberships`、`primary_theme`、`primary_dimension`、`primary_domain`",
+      "definition": "仅在相关涌现结构实际形成后使用；目前不为格式完整而填写",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 57,
+          "quote": "| `topic_memberships`、`primary_theme`、`primary_dimension`、`primary_domain` | 已形成结构的归属 | 仅在相关涌现结构实际形成后使用；目前不为格式完整而填写 |"
+        }
+      ],
+      "value_hint": "已形成结构的归属"
+    },
+    {
+      "name": "relations",
+      "name_status": "stated_in_source",
+      "raw_label": "`relations`",
+      "definition": "现有 frontmatter.relations 只作迁移对照，不是新写正式关系的入口",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 58,
+          "quote": "| `relations` | 历史兼容字段 | 现有 frontmatter.relations 只作迁移对照，不是新写正式关系的入口 |"
+        }
+      ],
+      "value_hint": "历史兼容字段"
+    },
+    {
+      "name": "weak_associations",
+      "name_status": "stated_in_source",
+      "raw_label": "`weak_associations`",
+      "definition": "不自动转正；共现与正文链接同样不自动成为正式边",
+      "requirement": "conditional",
+      "requirement_basis": "小节标题「按实际情况启用的字段」",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 59,
+          "quote": "| `weak_associations` | 弱关联的历史兼容表达 | 不自动转正；共现与正文链接同样不自动成为正式边 |"
+        }
+      ],
+      "value_hint": "弱关联的历史兼容表达"
+    }
+  ],
+  "type_fields": {},
+  "content_groups": {
+    "*": [
+      {
+        "group": "履历／沿革",
+        "elements": "时间或起止时间；活动类型；活动内容；关联人物／机构；地点；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 142,
+            "quote": "| 履历／沿革 | 时间或起止时间；活动类型；活动内容；关联人物／机构；地点；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "历史名称",
+        "elements": "适用时间；名称；语言；适用范围；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 143,
+            "quote": "| 历史名称 | 适用时间；名称；语言；适用范围；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "参与者／成员",
+        "elements": "人物／机构／家族或已有实体引用；具体角色；适用时间；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 144,
+            "quote": "| 参与者／成员 | 人物／机构／家族或已有实体引用；具体角色；适用时间；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "所有权变迁",
+        "elements": "时间；所有者；权利范围；取得／转移方式；关联对象；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 145,
+            "quote": "| 所有权变迁 | 时间；所有者；权利范围；取得／转移方式；关联对象；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "管理／使用／存放",
+        "elements": "时间；管理者／使用者／保管机构（按角色分条）；地点；对象范围；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 146,
+            "quote": "| 管理／使用／存放 | 时间；管理者／使用者／保管机构（按角色分条）；地点；对象范围；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "作品清单",
+        "elements": "作品名称或已有实体引用；本实体的角色；时间；完成／存世／归属状态；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 147,
+            "quote": "| 作品清单 | 作品名称或已有实体引用；本实体的角色；时间；完成／存世／归属状态；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "评价",
+        "elements": "评价者；时间；所评方面；评价内容；原话或转述；出处与定位",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 148,
+            "quote": "| 评价 | 评价者；时间；所评方面；评价内容；原话或转述；出处与定位 |"
+          }
+        ]
+      },
+      {
+        "group": "研究文献",
+        "elements": "文献题名或已有 archive 引用；作者／编者责任；年份；出版信息；相关性；已读／仅书目线索；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 149,
+            "quote": "| 研究文献 | 文献题名或已有 archive 引用；作者／编者责任；年份；出版信息；相关性；已读／仅书目线索；证据 |"
+          }
+        ]
+      }
+    ],
+    "person": [
+      {
+        "group": "姓名",
+        "elements": "全名；惯用名；别名；昵称；原语拼写。人物规范展示名以有据全名为主，不变更稳定路径",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 178,
+            "quote": "| 姓名 | 全名；惯用名；别名；昵称；原语拼写。人物规范展示名以有据全名为主，不变更稳定路径 |"
+          }
+        ]
+      },
+      {
+        "group": "称号与头衔",
+        "elements": "荣誉称号、贵族头衔、其他称谓分别成条：名称；性质；授予者；授予／适用时间；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 179,
+            "quote": "| 称号与头衔 | 荣誉称号、贵族头衔、其他称谓分别成条：名称；性质；授予者；授予／适用时间；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "性别；出生日期；死亡日期；出生地；去世地；国籍或历史政治归属；文化归属",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 180,
+            "quote": "| 基本信息 | 性别；出生日期；死亡日期；出生地；去世地；国籍或历史政治归属；文化归属 |"
+          }
+        ]
+      },
+      {
+        "group": "身份",
+        "elements": "画家、素描家、赞助人等分别成条：身份标签；必要的活动时期／语境；证据。示例不是每人必有的身份",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 181,
+            "quote": "| 身份 | 画家、素描家、赞助人等分别成条：身份标签；必要的活动时期／语境；证据。示例不是每人必有的身份 |"
+          }
+        ]
+      },
+      {
+        "group": "亲缘",
+        "elements": "父亲；母亲；配偶；女儿；儿子；姐妹；兄弟；其他亲属。各关系分别记录对象、关系性质、必要时间及证据；配偶、子女等允许多条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 182,
+            "quote": "| 亲缘 | 父亲；母亲；配偶；女儿；儿子；姐妹；兄弟；其他亲属。各关系分别记录对象、关系性质、必要时间及证据；配偶、子女等允许多条 |"
+          }
+        ]
+      },
+      {
+        "group": "家族归属",
+        "elements": "家族；支系；归属方式；时间；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 183,
+            "quote": "| 家族归属 | 家族；支系；归属方式；时间；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "教育与师承",
+        "elements": "时间；教师或机构；学习内容；地点；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 184,
+            "quote": "| 教育与师承 | 时间；教师或机构；学习内容；地点；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "职业与生平履历",
+        "elements": "依通用履历格式逐条记录工作、迁居、任职、委托、购置等活动",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 185,
+            "quote": "| 职业与生平履历 | 依通用履历格式逐条记录工作、迁居、任职、委托、购置等活动 |"
+          }
+        ]
+      },
+      {
+        "group": "作品",
+        "elements": "依作品清单格式；本人著述／书信另列 archive 引用，不混入研究该人物的文献",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 186,
+            "quote": "| 作品 | 依作品清单格式；本人著述／书信另列 archive 引用，不混入研究该人物的文献 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "分别依通用评价、研究文献格式记录",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 187,
+            "quote": "| 评价与研究 | 分别依通用评价、研究文献格式记录 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[弗朗西斯·詹姆斯·赫伯特·哈斯克尔](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/persons/francis-haskell.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 197,
+            "quote": "| 1 | [弗朗西斯·詹姆斯·赫伯特·哈斯克尔](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/persons/francis-haskell.md) | 521 | 428 | 9,787 | 1,153 | 8 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[卡拉瓦乔](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/persons/caravaggio.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 198,
+            "quote": "| 2 | [卡拉瓦乔](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/persons/caravaggio.md) | 412 | 214 | 35,551 | 10,789 | 9 |"
+          }
+        ]
+      }
+    ],
+    "family": [
+      {
+        "group": "名称",
+        "elements": "中文规范名；英文规范名；原语名；别名；历史名称条目",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 211,
+            "quote": "| 名称 | 中文规范名；英文规范名；原语名；别名；历史名称条目 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "家族／支系性质；起源地点；最早有据活动时间；终止时间（若有证据）；主要活动地域",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 212,
+            "quote": "| 基本信息 | 家族／支系性质；起源地点；最早有据活动时间；终止时间（若有证据）；主要活动地域 |"
+          }
+        ]
+      },
+      {
+        "group": "起源与支系",
+        "elements": "起源叙述及性质（史料记载／传说／研究判断）；上属家族；支系。每条记录所指对象、时期、依据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 213,
+            "quote": "| 起源与支系 | 起源叙述及性质（史料记载／传说／研究判断）；上属家族；支系。每条记录所指对象、时期、依据 |"
+          }
+        ]
+      },
+      {
+        "group": "成员",
+        "elements": "按成员格式：人物；成员角色；所属支系；活动时期；归属依据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 214,
+            "quote": "| 成员 | 按成员格式：人物；成员角色；所属支系；活动时期；归属依据 |"
+          }
+        ]
+      },
+      {
+        "group": "联姻",
+        "elements": "时间；婚姻双方人物；相关家族／支系；证据，不仅列两个家族名",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 215,
+            "quote": "| 联姻 | 时间；婚姻双方人物；相关家族／支系；证据，不仅列两个家族名 |"
+          }
+        ]
+      },
+      {
+        "group": "称号与继承",
+        "elements": "称号；实际持有人；适用时期；继承前后对象；继承方式；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 216,
+            "quote": "| 称号与继承 | 称号；实际持有人；适用时期；继承前后对象；继承方式；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "赞助活动",
+        "elements": "时间；行动者；受助者／受托者；作品或项目；行为；地点；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 217,
+            "quote": "| 赞助活动 | 时间；行动者；受助者／受托者；作品或项目；行为；地点；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "财产与收藏",
+        "elements": "宅邸、地产、作品／收藏分别登记对象；所有权变迁、管理与存放依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 218,
+            "quote": "| 财产与收藏 | 宅邸、地产、作品／收藏分别登记对象；所有权变迁、管理与存放依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "家族沿革",
+        "elements": "迁徙、分支、继承等事件按时间逐条；已在专门列表详记者仅引用",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 219,
+            "quote": "| 家族沿革 | 迁徙、分支、继承等事件按时间逐条；已在专门列表详记者仅引用 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 220,
+            "quote": "| 评价与研究 | 依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[阿尔多布兰迪尼家族](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/families/aldobrandini-family.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 228,
+            "quote": "| 1 | [阿尔多布兰迪尼家族](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/families/aldobrandini-family.md) | 118 | 48 | 3,537 | 2,645 | 8 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[博尔盖塞家族](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/families/borghese-family.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 229,
+            "quote": "| 2 | [博尔盖塞家族](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/families/borghese-family.md) | 109 | 60 | 3,267 | 2,171 | 8 |"
+          }
+        ]
+      }
+    ],
+    "institution": [
+      {
+        "group": "名称",
+        "elements": "中文规范名；英文规范名；原语名；简称；别名；历史名称条目",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 242,
+            "quote": "| 名称 | 中文规范名；英文规范名；原语名；简称；别名；历史名称条目 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "机构性质；成立时间；终止时间；职能；有据管辖范围",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 243,
+            "quote": "| 基本信息 | 机构性质；成立时间；终止时间；职能；有据管辖范围 |"
+          }
+        ]
+      },
+      {
+        "group": "地点",
+        "elements": "所在地；机构地址；迁址记录。按时期区分总部、分支及活动场所",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 244,
+            "quote": "| 地点 | 所在地；机构地址；迁址记录。按时期区分总部、分支及活动场所 |"
+          }
+        ]
+      },
+      {
+        "group": "创设与组织",
+        "elements": "创设者；上属机构；下属组织；前身；继承机构；各项附时间、关系性质与证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 245,
+            "quote": "| 创设与组织 | 创设者；上属机构；下属组织；前身；继承机构；各项附时间、关系性质与证据 |"
+          }
+        ]
+      },
+      {
+        "group": "负责人",
+        "elements": "人物；职位；任职开始；任职结束；职责；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 246,
+            "quote": "| 负责人 | 人物；职位；任职开始；任职结束；职责；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "成员",
+        "elements": "人物／机构；成员身份；加入时间；退出时间；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 247,
+            "quote": "| 成员 | 人物／机构；成员身份；加入时间；退出时间；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "活动与变更",
+        "elements": "成立、合并、拆分、制度调整、项目等依时间逐条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 248,
+            "quote": "| 活动与变更 | 成立、合并、拆分、制度调整、项目等依时间逐条 |"
+          }
+        ]
+      },
+      {
+        "group": "赞助与收藏",
+        "elements": "赞助对象、项目、收藏对象及行动角色；财产所有权与管理权分条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 249,
+            "quote": "| 赞助与收藏 | 赞助对象、项目、收藏对象及行动角色；财产所有权与管理权分条 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 250,
+            "quote": "| 评价与研究 | 依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[圣路加学院](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/institutions/accademia-di-san-luca.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 258,
+            "quote": "| 1 | [圣路加学院](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/institutions/accademia-di-san-luca.md) | 209 | 131 | 10,067 | 2,149 | 11 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[科雷尔博物馆](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/institutions/museo-correr.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 259,
+            "quote": "| 2 | [科雷尔博物馆](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/institutions/museo-correr.md) | 146 | 69 | 5,046 | 1,542 | 5 |"
+          }
+        ]
+      }
+    ],
+    "place": [
+      {
+        "group": "名称",
+        "elements": "中文地名；英文地名；原语地名；别名；历史名称条目",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 272,
+            "quote": "| 名称 | 中文地名；英文地名；原语地名；别名；历史名称条目 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "地点性质；地理位置；坐标；必要的空间范围说明",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 273,
+            "quote": "| 基本信息 | 地点性质；地理位置；坐标；必要的空间范围说明 |"
+          }
+        ]
+      },
+      {
+        "group": "分期归属",
+        "elements": "时间；行政／政治归属对象；归属层级或性质；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 274,
+            "quote": "| 分期归属 | 时间；行政／政治归属对象；归属层级或性质；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "历史角色",
+        "elements": "时间；城市／地区的功能或地位；关联政权／机构；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 275,
+            "quote": "| 历史角色 | 时间；城市／地区的功能或地位；关联政权／机构；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "空间沿革",
+        "elements": "建置、范围变动、功能变化依时间逐条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 276,
+            "quote": "| 空间沿革 | 建置、范围变动、功能变化依时间逐条 |"
+          }
+        ]
+      },
+      {
+        "group": "相关活动",
+        "elements": "本章事件；活动时间；参与者；具体场所；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 277,
+            "quote": "| 相关活动 | 本章事件；活动时间；参与者；具体场所；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 278,
+            "quote": "| 评价与研究 | 依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "建筑基本信息",
+        "elements": "建筑类型；用途；建造开始；建造完成；现存状态及其观察／来源日期",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 288,
+            "quote": "| 建筑基本信息 | 建筑类型；用途；建造开始；建造完成；现存状态及其观察／来源日期 |"
+          }
+        ]
+      },
+      {
+        "group": "营建参与者",
+        "elements": "设计师；建造者；委托人；赞助人。各角色逐条注明人物／机构、参与时间及范围",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 289,
+            "quote": "| 营建参与者 | 设计师；建造者；委托人；赞助人。各角色逐条注明人物／机构、参与时间及范围 |"
+          }
+        ]
+      },
+      {
+        "group": "营建沿革",
+        "elements": "时间；新建／扩建／改建／修复／毁损；具体部位；参与者；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 290,
+            "quote": "| 营建沿革 | 时间；新建／扩建／改建／修复／毁损；具体部位；参与者；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "所有权",
+        "elements": "按通用所有权格式，明确时期、所有者及取得／转移方式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 291,
+            "quote": "| 所有权 | 按通用所有权格式，明确时期、所有者及取得／转移方式 |"
+          }
+        ]
+      },
+      {
+        "group": "管理与使用",
+        "elements": "管理者、使用者分别成条，记录时期、用途及范围",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 292,
+            "quote": "| 管理与使用 | 管理者、使用者分别成条，记录时期、用途及范围 |"
+          }
+        ]
+      },
+      {
+        "group": "内部空间与作品",
+        "elements": "空间或作品引用；具体部位；安置／迁出时间；证据；空间归 place、独立作品归 work",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 293,
+            "quote": "| 内部空间与作品 | 空间或作品引用；具体部位；安置／迁出时间；证据；空间归 place、独立作品归 work |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[罗马](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/places/rome.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 301,
+            "quote": "| 1 | [罗马](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/places/rome.md) | 697 | 557 | 17,942 | 4,269 | 30 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[威尼斯](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/places/venice.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 302,
+            "quote": "| 2 | [威尼斯](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/places/venice.md) | 356 | 221 | 14,447 | 4,427 | 20 |"
+          }
+        ]
+      }
+    ],
+    "work": [
+      {
+        "group": "题名",
+        "elements": "中文题名；英文题名；原题名；别题；题名性质（原题／后拟／描述性暂题）",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 315,
+            "quote": "| 题名 | 中文题名；英文题名；原题名；别题；题名性质（原题／后拟／描述性暂题） |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "作品类型；媒介；材质；技法；主题／题材；作品描述",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 316,
+            "quote": "| 基本信息 | 作品类型；媒介；材质；技法；主题／题材；作品描述 |"
+          }
+        ]
+      },
+      {
+        "group": "尺寸",
+        "elements": "尺寸项目；数值；单位；测量范围（画面／载体／带框等）；证据，每项分开",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 317,
+            "quote": "| 尺寸 | 尺寸项目；数值；单位；测量范围（画面／载体／带框等）；证据，每项分开 |"
+          }
+        ]
+      },
+      {
+        "group": "创作者",
+        "elements": "人物／作坊；创作角色；具体部位；参与时期；归属状态；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 318,
+            "quote": "| 创作者 | 人物／作坊；创作角色；具体部位；参与时期；归属状态；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "委托与赞助",
+        "elements": "委托人；赞助人；付款人；委托条件分别记录，角色不互相推定",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 319,
+            "quote": "| 委托与赞助 | 委托人；赞助人；付款人；委托条件分别记录，角色不互相推定 |"
+          }
+        ]
+      },
+      {
+        "group": "创作过程",
+        "elements": "委托时间；创作开始；创作完成；创作地点；草图、方案、修改等按时间成条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 320,
+            "quote": "| 创作过程 | 委托时间；创作开始；创作完成；创作地点；草图、方案、修改等按时间成条 |"
+          }
+        ]
+      },
+      {
+        "group": "版本与存世",
+        "elements": "原作／复制／草图等版本性质；相关版本引用；完成状态；存世状态及状态日期",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 321,
+            "quote": "| 版本与存世 | 原作／复制／草图等版本性质；相关版本引用；完成状态；存世状态及状态日期 |"
+          }
+        ]
+      },
+      {
+        "group": "所有权与流传",
+        "elements": "依通用所有权变迁格式，不把中介、借展机构视为所有者",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 322,
+            "quote": "| 所有权与流传 | 依通用所有权变迁格式，不把中介、借展机构视为所有者 |"
+          }
+        ]
+      },
+      {
+        "group": "保管与存放",
+        "elements": "时间；保管机构；实际存放地点；馆藏编号；对象范围；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 323,
+            "quote": "| 保管与存放 | 时间；保管机构；实际存放地点；馆藏编号；对象范围；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 324,
+            "quote": "| 评价与研究 | 依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[乔瓦尼·佩萨罗总督纪念碑](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/works/monument-to-doge-giovanni-pesaro.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 334,
+            "quote": "| 1 | [乔瓦尼·佩萨罗总督纪念碑](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/works/monument-to-doge-giovanni-pesaro.md) | 279 | 208 | 4,635 | 1,555 | 7 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[圭多·本蒂沃利奥枢机肖像](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/works/van-dyck-cardinal-bentivoglio.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 335,
+            "quote": "| 2 | [圭多·本蒂沃利奥枢机肖像](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/works/van-dyck-cardinal-bentivoglio.md) | 276 | 189 | 6,300 | 1,672 | 4 |"
+          }
+        ]
+      }
+    ],
+    "archive": [
+      {
+        "group": "题名",
+        "elements": "中文题名；英文题名；原题名；别题；原题／自拟题性质",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 348,
+            "quote": "| 题名 | 中文题名；英文题名；原题名；别题；原题／自拟题性质 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "文献类型；语言；载体；内容摘要；涉及对象或已有实体引用",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 349,
+            "quote": "| 基本信息 | 文献类型；语言；载体；内容摘要；涉及对象或已有实体引用 |"
+          }
+        ]
+      },
+      {
+        "group": "责任者",
+        "elements": "作者；编者；译者；抄写者分别成条，注明责任范围与时期",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 350,
+            "quote": "| 责任者 | 作者；编者；译者；抄写者分别成条，注明责任范围与时期 |"
+          }
+        ]
+      },
+      {
+        "group": "通信对象",
+        "elements": "发信人；收信人；抄送人等按实际文献分别记录，不套用到非通信文献",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 351,
+            "quote": "| 通信对象 | 发信人；收信人；抄送人等按实际文献分别记录，不套用到非通信文献 |"
+          }
+        ]
+      },
+      {
+        "group": "成文",
+        "elements": "成文时间；成文地点；签署时间；寄发时间；寄发地点，按实际情况选用",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 352,
+            "quote": "| 成文 | 成文时间；成文地点；签署时间；寄发时间；寄发地点，按实际情况选用 |"
+          }
+        ]
+      },
+      {
+        "group": "版本",
+        "elements": "版本名称／版次；日期；与其他版本的关系；对应文献引用；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 353,
+            "quote": "| 版本 | 版本名称／版次；日期；与其他版本的关系；对应文献引用；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "出版",
+        "elements": "出版者；出版地；出版年；期刊名；卷；期；页码；DOI／ISBN 等各自独立，限定具体版本",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 354,
+            "quote": "| 出版 | 出版者；出版地；出版年；期刊名；卷；期；页码；DOI／ISBN 等各自独立，限定具体版本 |"
+          }
+        ]
+      },
+      {
+        "group": "保管",
+        "elements": "保管机构；馆藏／档案系列；索书号；卷册；叶码／页码；馆藏记录日期",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 355,
+            "quote": "| 保管 | 保管机构；馆藏／档案系列；索书号；卷册；叶码／页码；馆藏记录日期 |"
+          }
+        ]
+      },
+      {
+        "group": "刊录与转引",
+        "elements": "刊录／引用文献；对应版本；引用位置；全文／节录／转述性质；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 356,
+            "quote": "| 刊录与转引 | 刊录／引用文献；对应版本；引用位置；全文／节录／转述性质；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "相关研究",
+        "elements": "相关研究文献依通用格式；实际阅读版本、范围与核验过程记03",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 357,
+            "quote": "| 相关研究 | 相关研究文献依通用格式；实际阅读版本、范围与核验过程记03 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[《赞助人与画家》](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/archives/patrons-and-painters.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 365,
+            "quote": "| 1 | [《赞助人与画家》](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/archives/patrons-and-painters.md) | 1,337 | 872 | 196,466 | 2,115 | 18 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[罗马法国学院主管与王室建筑总监通信集](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/archives/montaiglon-academy-correspondence.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 366,
+            "quote": "| 2 | [罗马法国学院主管与王室建筑总监通信集](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/archives/montaiglon-academy-correspondence.md) | 167 | 95 | 4,459 | 1,360 | 4 |"
+          }
+        ]
+      }
+    ],
+    "term": [
+      {
+        "group": "名称",
+        "elements": "中文名称；英文名称；原语词形；变体；缩略语",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 379,
+            "quote": "| 名称 | 中文名称；英文名称；原语词形；变体；缩略语 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "定义；适用范围；不适用边界；必要的时代／地域限定",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 380,
+            "quote": "| 基本信息 | 定义；适用范围；不适用边界；必要的时代／地域限定 |"
+          }
+        ]
+      },
+      {
+        "group": "释义",
+        "elements": "每种有据释义单列：定义者／来源；定义内容；时间；语境；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 381,
+            "quote": "| 释义 | 每种有据释义单列：定义者／来源；定义内容；时间；语境；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "历史用法",
+        "elements": "时间；使用者；文献／活动语境；具体含义；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 382,
+            "quote": "| 历史用法 | 时间；使用者；文献／活动语境；具体含义；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "概念辨析",
+        "elements": "相关概念；相同点；差别；可否替换及条件；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 383,
+            "quote": "| 概念辨析 | 相关概念；相同点；差别；可否替换及条件；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "来源实例",
+        "elements": "来源对象；具体用例；章页／段落；所体现的含义",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 384,
+            "quote": "| 来源实例 | 来源对象；具体用例；章页／段落；所体现的含义 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 385,
+            "quote": "| 评价与研究 | 依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[祭坛画](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/terms/altarpiece.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 393,
+            "quote": "| 1 | [祭坛画](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/terms/altarpiece.md) | 186 | 129 | 2,298 | 1,992 | 10 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[定金](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/terms/caparra.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 394,
+            "quote": "| 2 | [定金](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/terms/caparra.md) | 151 | 116 | 1,181 | 1,135 | 9 |"
+          }
+        ]
+      }
+    ],
+    "procedure": [
+      {
+        "group": "名称",
+        "elements": "中文名称；英文名称；原语称谓；别名",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 407,
+            "quote": "| 名称 | 中文名称；英文名称；原语称谓；别名 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "目的；适用条件；适用范围；输入；预期输出，各自独立",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 408,
+            "quote": "| 基本信息 | 目的；适用条件；适用范围；输入；预期输出，各自独立 |"
+          }
+        ]
+      },
+      {
+        "group": "参与角色",
+        "elements": "角色名称；职责；参与环节；证据，不与特定案例人物混写",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 409,
+            "quote": "| 参与角色 | 角色名称；职责；参与环节；证据，不与特定案例人物混写 |"
+          }
+        ]
+      },
+      {
+        "group": "步骤",
+        "elements": "顺序；触发条件；行动；执行角色；输入；输出／后续环节；证据，每步一条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 410,
+            "quote": "| 步骤 | 顺序；触发条件；行动；执行角色；输入；输出／后续环节；证据，每步一条 |"
+          }
+        ]
+      },
+      {
+        "group": "规则与例外",
+        "elements": "规则或条件；适用情境；允许的变体／例外；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 411,
+            "quote": "| 规则与例外 | 规则或条件；适用情境；允许的变体／例外；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "历史变化",
+        "elements": "时间；改变的环节／规则；地域或制度语境；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 412,
+            "quote": "| 历史变化 | 时间；改变的环节／规则；地域或制度语境；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "实施案例",
+        "elements": "时间；实际参与者；地点；作品／文献引用；实施过程；实际结果；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 413,
+            "quote": "| 实施案例 | 时间；实际参与者；地点；作品／文献引用；实施过程；实际结果；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "评价与研究",
+        "elements": "依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 414,
+            "quote": "| 评价与研究 | 依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[委托合同订立惯例](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/procedures/commission-contracting.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 422,
+            "quote": "| 1 | [委托合同订立惯例](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/procedures/commission-contracting.md) | 295 | 257 | 1,119 | 1,073 | 5 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[定金、进度款与结算](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/procedures/commission-payment.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 423,
+            "quote": "| 2 | [定金、进度款与结算](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/procedures/commission-payment.md) | 136 | 104 | 1,143 | 1,097 | 3 |"
+          }
+        ]
+      }
+    ],
+    "event": [
+      {
+        "group": "名称",
+        "elements": "中文名称；英文名称；原称／别称；题名性质",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 436,
+            "quote": "| 名称 | 中文名称；英文名称；原称／别称；题名性质 |"
+          }
+        ]
+      },
+      {
+        "group": "基本信息",
+        "elements": "事件性质；开始时间；结束时间；地点；事件描述",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 437,
+            "quote": "| 基本信息 | 事件性质；开始时间；结束时间；地点；事件描述 |"
+          }
+        ]
+      },
+      {
+        "group": "参与者",
+        "elements": "人物／机构／家族；具体角色；参与阶段；证据",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 438,
+            "quote": "| 参与者 | 人物／机构／家族；具体角色；参与阶段；证据 |"
+          }
+        ]
+      },
+      {
+        "group": "背景与缘起",
+        "elements": "条件；相关先行事件；来源归因。事实背景和因果解释分开",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 439,
+            "quote": "| 背景与缘起 | 条件；相关先行事件；来源归因。事实背景和因果解释分开 |"
+          }
+        ]
+      },
+      {
+        "group": "经过",
+        "elements": "时间；阶段；行动者；行动；地点；直接结果；证据，每项行动成条",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 440,
+            "quote": "| 经过 | 时间；阶段；行动者；行动；地点；直接结果；证据，每项行动成条 |"
+          }
+        ]
+      },
+      {
+        "group": "结果与后续",
+        "elements": "实际结果；发生时间；涉及对象；来源解释的后续影响及其判断主体",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 441,
+            "quote": "| 结果与后续 | 实际结果；发生时间；涉及对象；来源解释的后续影响及其判断主体 |"
+          }
+        ]
+      },
+      {
+        "group": "相关对象",
+        "elements": "作品；文献；地点；程序等已有实体引用及其与事件的具体联系",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 442,
+            "quote": "| 相关对象 | 作品；文献；地点；程序等已有实体引用及其与事件的具体联系 |"
+          }
+        ]
+      },
+      {
+        "group": "不同叙述与研究",
+        "elements": "各来源叙述的主体和范围；字段保留异文值，裁决理由记03，研究文献依通用格式",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 443,
+            "quote": "| 不同叙述与研究 | 各来源叙述的主体和范围；字段保留异文值，裁决理由记03，研究文献依通用格式 |"
+          }
+        ]
+      },
+      {
+        "group": "1",
+        "elements": "[圭尔奇诺西西里祭坛画图像询问](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/events/guercino-iconography-query-1665.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 451,
+            "quote": "| 1 | [圭尔奇诺西西里祭坛画图像询问](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/events/guercino-iconography-query-1665.md) | 93 | 59 | 2,596 | 1,689 | 5 |"
+          }
+        ]
+      },
+      {
+        "group": "2",
+        "elements": "[卡迪纳尔安东尼奥在纳沃纳广场组织的中世纪式骑士比武](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/events/cardinal-antonio-medieval-joust-piazza-navona-1634.md)",
+        "source_refs": [
+          {
+            "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+            "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+            "line": 452,
+            "quote": "| 2 | [卡迪纳尔安东尼奥在纳沃纳广场组织的中世纪式骑士比武](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/events/cardinal-antonio-medieval-joust-piazza-navona-1634.md) | 86 | 40 | 2,511 | 1,970 | 3 |"
+          }
+        ]
+      }
+    ]
+  },
+  "relation_fields": [
+    {
+      "name": "relation_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`relation_id`",
+      "definition": "稳定关系记录ID",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 491,
+          "quote": "| `relation_id` | 稳定关系记录ID |"
+        }
+      ]
+    },
+    {
+      "name": "subject_ku_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`subject_ku_id`",
+      "definition": "明确的主语KU端点",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 492,
+          "quote": "| `subject_ku_id` | 明确的主语KU端点 |"
+        }
+      ]
+    },
+    {
+      "name": "object_ku_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`object_ku_id`",
+      "definition": "明确的宾语KU端点",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 493,
+          "quote": "| `object_ku_id` | 明确的宾语KU端点 |"
+        }
+      ]
+    },
+    {
+      "name": "predicate",
+      "name_status": "stated_in_source",
+      "raw_label": "`predicate`",
+      "definition": "受控谓词；应表达真实角色并满足端点类型限制",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 494,
+          "quote": "| `predicate` | 受控谓词；应表达真实角色并满足端点类型限制 |"
+        }
+      ]
+    },
+    {
+      "name": "time",
+      "name_status": "stated_in_source",
+      "raw_label": "`time`",
+      "definition": "实际适用时间、约年或区间，不从一端对象日期推导",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 495,
+          "quote": "| `time` | 实际适用时间、约年或区间，不从一端对象日期推导 |"
+        }
+      ]
+    },
+    {
+      "name": "role",
+      "name_status": "stated_in_source",
+      "raw_label": "`role`",
+      "definition": "具体参与角色、创作职责或其他有据角色",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 496,
+          "quote": "| `role` | 具体参与角色、创作职责或其他有据角色 |"
+        }
+      ]
+    },
+    {
+      "name": "scope",
+      "name_status": "stated_in_source",
+      "raw_label": "`scope`",
+      "definition": "关系适用的作品、版本、部位、活动或事实范围",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 497,
+          "quote": "| `scope` | 关系适用的作品、版本、部位、活动或事实范围 |"
+        }
+      ]
+    },
+    {
+      "name": "origin",
+      "name_status": "stated_in_source",
+      "raw_label": "`origin`",
+      "definition": "区分原书记载、外部来源等现有来源类型",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 498,
+          "quote": "| `origin` | 区分原书记载、外部来源等现有来源类型 |"
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "name_status": "stated_in_source",
+      "raw_label": "`status`",
+      "definition": "当前表采用 `formal`、`pending`、`rejected`；待证或被否定项不能按正式事实展示",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 499,
+          "quote": "| `status` | 当前表采用 `formal`、`pending`、`rejected`；待证或被否定项不能按正式事实展示 |"
+        }
+      ]
+    },
+    {
+      "name": "source_id",
+      "name_status": "stated_in_source",
+      "raw_label": "`source_id`",
+      "definition": "支持此关系的实际来源ID",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 500,
+          "quote": "| `source_id` | 支持此关系的实际来源ID |"
+        }
+      ]
+    },
+    {
+      "name": "source_span",
+      "name_status": "stated_in_source",
+      "raw_label": "`source_span`",
+      "definition": "具体页段、行段或记录位置",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 501,
+          "quote": "| `source_span` | 具体页段、行段或记录位置 |"
+        }
+      ]
+    },
+    {
+      "name": "source_file",
+      "name_status": "stated_in_source",
+      "raw_label": "`source_file`",
+      "definition": "实际证据文件或所采用的来源定位",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 502,
+          "quote": "| `source_file` | 实际证据文件或所采用的来源定位 |"
+        }
+      ]
+    },
+    {
+      "name": "note",
+      "name_status": "stated_in_source",
+      "raw_label": "`note`",
+      "definition": "必要的事实限定与说明；详细裁决理由仍在过程",
+      "requirement": "unspecified",
+      "requirement_basis": "关系层记录列，未规定必填性",
+      "layer": "relation",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 503,
+          "quote": "| `note` | 必要的事实限定与说明；详细裁决理由仍在过程 |"
+        }
+      ]
+    }
+  ],
+  "nested_fields": [],
+  "content_sections": [
+    {
+      "section": "内容",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 95,
+          "quote": "## 内容"
+        }
+      ]
+    },
+    {
+      "section": "关系与证据",
+      "source_refs": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+          "line": 117,
+          "quote": "## 关系与证据"
+        }
+      ]
+    }
+  ],
+  "admission_questions": [],
+  "decision_rules": [],
+  "type_field_observations": [],
+  "enum_observations": [],
+  "sub_type_enums": [],
+  "extraction_log": [
+    {
+      "id": "pnp.types",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "types",
+      "items": 9,
+      "span": [
+        158,
+        171
+      ]
+    },
+    {
+      "id": "pnp.common_fields.required",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "common_fields",
+      "items": 17,
+      "span": [
+        19,
+        42
+      ]
+    },
+    {
+      "id": "pnp.common_fields.conditional",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "conditional_fields",
+      "items": 13,
+      "span": [
+        43,
+        60
+      ]
+    },
+    {
+      "id": "pnp.content_skeleton",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "fenced",
+      "emit": "content_sections",
+      "items": 2,
+      "span": [
+        92,
+        129
+      ]
+    },
+    {
+      "id": "pnp.generic_entry_groups",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 8,
+      "span": [
+        140,
+        150
+      ]
+    },
+    {
+      "id": "pnp.type_groups::person",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 12,
+      "span": [
+        172,
+        204
+      ]
+    },
+    {
+      "id": "pnp.type_groups::family",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 12,
+      "span": [
+        205,
+        235
+      ]
+    },
+    {
+      "id": "pnp.type_groups::institution",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 11,
+      "span": [
+        236,
+        265
+      ]
+    },
+    {
+      "id": "pnp.type_groups::place",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 15,
+      "span": [
+        266,
+        308
+      ]
+    },
+    {
+      "id": "pnp.type_groups::work",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 12,
+      "span": [
+        309,
+        341
+      ]
+    },
+    {
+      "id": "pnp.type_groups::archive",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 12,
+      "span": [
+        342,
+        372
+      ]
+    },
+    {
+      "id": "pnp.type_groups::term",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 9,
+      "span": [
+        373,
+        400
+      ]
+    },
+    {
+      "id": "pnp.type_groups::procedure",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 10,
+      "span": [
+        401,
+        429
+      ]
+    },
+    {
+      "id": "pnp.type_groups::event",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "content_groups",
+      "items": 10,
+      "span": [
+        430,
+        458
+      ]
+    },
+    {
+      "id": "pnp.relation_record_fields",
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "kind": "table",
+      "emit": "relation_fields",
+      "items": 13,
+      "span": [
+        485,
+        504
+      ]
+    }
+  ],
+  "unresolved": [],
+  "generated_at": "2026-12-07 20:04:18",
+  "generator": "my-agent/01-types/scripts/adapt_types.py",
+  "discipline": {
+    "source_only": true,
+    "no_fabrication": "每条类型/字段均带 source_refs；未观测到的英文 id 保持 null；不补字段、不合并体系",
+    "not_a_knowledge_unit": "本注册表是类型定义，不含任何具体知识元"
+  }
+}

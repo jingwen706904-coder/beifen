@@ -24,3 +24,5 @@
 | AD20 | [Masterpieces of Jeweller's Art in the Egyptian Style Made by Cartier in the Period of Art Deco](art-deco/AD20/README.md) |
 
 [结构化来源登记](registry.yml)
+
+设计史文献批次登记了 16 份 MinerU Markdown，见 [来源清单](design-history-16/source-manifest.json)。
