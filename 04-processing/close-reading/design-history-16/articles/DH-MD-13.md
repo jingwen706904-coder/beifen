@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080142693_1b8d76d7.md；作者Lindsay Poirier。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080142693_1b8d76d7.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–31，题名与导言：作者关注学术共同体如何把理论/方法承诺转为数字平台结构。既有基础设施内含历史、控制方式和知识分类逻辑；本文通过PECE平台提出devious design。

@@ -397,6 +397,11 @@ def main():
         "semantic_decisions": 0,
     }
 
+    ledger_path = OUT / "chapters/article-section-ledger.jsonl"
+    if ledger_path.exists():
+        current_ledger = [json.loads(line) for line in ledger_path.read_text(encoding="utf-8-sig").splitlines() if line.strip()]
+        if any(row.get("reading_status") != "not_started" for row in current_ledger):
+            raise RuntimeError("已有逐篇精读进度；为防止覆盖，不重建初始队列。")
     OUT.mkdir(parents=True, exist_ok=True)
     write_json(OUT / "workflow-profile.json", profile)
     write_json(OUT / "observations/signals.json", {"signals": signal_rows})
@@ -404,7 +409,7 @@ def main():
     write_json(OUT / "reports/mechanical-adaptations.json", mechanical)
     write_json(OUT / "reports/run-status.json", run_status)
     write_json(OUT / "reports/validation.json", validation)
-    write_jsonl(OUT / "chapters/article-section-ledger.jsonl", unit_rows)
+    write_jsonl(ledger_path, unit_rows)
 
     signal_md = [
         "# 工作流调整信号", "",

@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080142430_1731f4d6.md；作者D. Vandevenne、T. Pieters、J.R. Duflou；KU Leuven等机构。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080142430_1731f4d6.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–29，题名、摘要和研究问题：量化AskNature知识支持工具对仿生设计产出的影响，并测试把生物照片改成原理示意图是否改善新颖性。文中把仿生设计列为Design-by-Analogy的跨域类型。

@@ -41,3 +41,7 @@ The 1929 West Lake Exposition was held in Hangzhou. [AD01，L125]
 相关的 1 条原文断言已登记在[候选关系表](../../../04-processing/pools/stage2-relations.md)。
 
 [查看逐条证据](../../evidence/events/west-lake-1929.md)
+
+## 跨批次候选对照
+
+[查看设计史文献与已有知识卡的对照](../../candidates/design-history-16/CROSS-BATCH-MATCHES.md)。新来源的对应关系和主张仍待审，不改变本卡已核定陈述。

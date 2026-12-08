@@ -7,6 +7,6 @@
 - [跨体系候选整理](review_design_history_candidates.py)生成筛选候选与边界审查表。
 - [设计史第三步适配](adapt_design_history_workflow.py)建立逐篇逐段工作流、信号、提案和阅读队列。
 - [设计史第三步核验](validate_design_history_workflow.py)检查源行引用、全篇行覆盖、候选状态和工作流规则锚点。
-- [设计史第四步精读索引生成](build_design_history_close_reading_audit.py)按本机原始Markdown重建主张、关系、图示证据索引和精读队列；需要原始文献位于桌面“设计史论文献”目录。
+- [设计史第四步精读索引生成](build_design_history_close_reading_audit.py)按仓库内原始Markdown重建主张、关系、图示证据索引和精读队列；缺少仓库转写时尝试桌面“设计史论文献”目录。
 
 在仓库根目录运行脚本。来源文件需放在本机桌面的“设计史论文献”目录，规则来源需保留在本机“知识库”目录。

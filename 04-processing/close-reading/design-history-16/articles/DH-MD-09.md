@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080141440_bf7fbd25.md；作者Markus Wernli、Kam-Fai Chan、Daniel Keith Elkin；Design Issues 41(4), 2025；DOI 10.1162/DESI.a.713。文件自述为已刊论文的作者最终稿。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080141440_bf7fbd25.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–11，出版信息与摘要：案例为香港乡郊社会企业Soil Trust；作者把organizational exaptation用作重用地方资源、创造新组织功能的分析视角。摘要结论说“不是历史决定论，而是重新演绎既有资源”。

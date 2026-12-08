@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080137593_12ab860d.md；作者Donald A. Norman、Roberto Verganti；文本前部含UC San Diego仓储元数据。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080137593_12ab860d.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–36，仓储元数据：L1–35是UC San Diego、题名、永久链接、期刊、作者、日期、DOI、同行评审标记等仓储字段；它们不是论文论证章节。L37再次出现文章题名与作者。
@@ -23,9 +25,7 @@
 | human-centered design / HCD | 方法哲学/过程框架；和“design research”有交叠但本文区分 | L41–54、193–207 |
 | incremental innovation、radical innovation | 创新类别/理论概念；本文限于产品/服务创新 | L84–96 |
 | technology change、meaning change | 分析维度/驱动因素，不是具体事件 | L70、140、213–223 |
-| AskNature（非本文提及） | 不在本篇候选范围 | — |
 | Nintendo Wii、Microsoft Kinect、Swatch | 设计产品/作品；作为案例而非概念 | L161、169、181–187 |
-| Biomimicry? | 不属于本篇；注意跨文献去重不能串文 | — |
 | Memphis、Family Follows Fiction | 前者设计团体/实验实践，后者项目；Alessi是公司/机构 | L239–249 |
 | 四象限研究类型 | 作者提出的分类结构；不能无条件套作全局知识元类型 | L225–249 |
 

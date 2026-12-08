@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080143758_274f9f47.md；作者Cameron Tonkinwise。文件含网站界面文字“full screen print”和页码导航（L5–7），应作为网页抓取残留。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080143758_274f9f47.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–17，题名与开篇：借Vilém Flusser论“物”作为障碍，提出现代社会并非只有家中物件存量过多，更有物品不断通过家庭的吞吐量和快速废弃。作者把设计者和产品更替机制放入问题框架。

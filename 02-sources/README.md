@@ -3,6 +3,8 @@
 - [《装饰艺术运动》（2012）来源登记](../batches/book-2012/02-sources/README.md) · [书影与图版](../batches/book-2012/02-sources/facsimile/README.md)
 - [20 篇 Art Deco 研究文献的结构化登记](registry.yml)
 - [16 份设计史文献的来源清单](design-history-16/source-manifest.json)
+- [16份设计史文献的原始转写与逐篇入口](design-history-16/README.md)
+- [《世界设计史》37章批次来源登记](../batches/world-design-history-37/sources/chapter-inventory.json)
 
 ## Art Deco 研究文献
 

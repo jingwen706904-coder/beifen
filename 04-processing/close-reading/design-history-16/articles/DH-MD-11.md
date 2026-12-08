@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080142334_b69ebba5.md；作者Luis A. Vasconcelos、Nathan Crilly；2015年综述论文。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080142334_b69ebba5.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–19，摘要与导言：综述25项采用相近实验方式的研究，辨认14个操纵变量；本文的贡献是方法论比较和解释差异，不是合并计算整体效应。

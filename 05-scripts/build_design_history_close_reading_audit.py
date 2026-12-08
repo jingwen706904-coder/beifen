@@ -21,11 +21,21 @@ QUEUE_PATH = BATCH / "04-processing" / "workflow" / "design-history-16" / "chapt
 CLOSE = BATCH / "04-processing" / "close-reading" / "design-history-16"
 SOURCE_ROOT = Path.home() / "Desktop" / "设计史论文献"
 
+
+def resolve_source(item: dict) -> Path:
+    repository_path = item.get("repository_transcript_path")
+    if repository_path:
+        candidate = BATCH / repository_path
+        if candidate.is_file():
+            return candidate
+    return SOURCE_ROOT / Path(item["source_path"]).name
+
 MD_IMAGE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 HTML_IMG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
 HTML_SRC = re.compile(r"\bsrc=[\"']([^\"']+)[\"']", re.IGNORECASE)
 HTML_ALT = re.compile(r"\balt=[\"']([^\"']*)[\"']", re.IGNORECASE)
 CAPTION = re.compile(r"^\s*(?:图\s*\d+(?:[.．-]\d+)*|(?:Figure|Fig\.?|FIGURE)\s*\d+(?:[.．:-]\d+)*)(?:\s|[.、:：])", re.IGNORECASE)
+BODY_FIGURE_REFERENCE = re.compile(r"^\s*(?:Figure|Fig\.?)\s*\d+\s+(?:shows?|illustrates?|depicts?|presents?|provides?|compares?|displays?|demonstrates?)\b", re.IGNORECASE)
 FIG_MENTION = re.compile(r"(?<![A-Za-z])(?:Figure|Figures|Fig\.?|图)\s*\d+(?:\s*(?:[-–~—至、,]\s*\d+))*", re.IGNORECASE)
 LINE_REF = re.compile(r"L(\d+)(?:\s*[–—-]\s*(\d+))?")
 
@@ -51,10 +61,14 @@ def source_ref(source_id: str, item: dict, lines: list[str], line_no: int) -> di
 
 def split_ref_ranges(text: str) -> list[tuple[int, int]]:
     result = []
-    for start, end in LINE_REF.findall(text):
-        a = int(start)
-        b = int(end) if end else a
-        result.append((a, b))
+    groups = re.findall(r"L\d+(?:\s*[–—-]\s*\d+)?(?:[、,，]\s*(?:L)?\d+(?:\s*[–—-]\s*\d+)?)*", text)
+    for group in groups:
+        for segment in re.split(r"[、,，]", group):
+            match = re.search(r"(?:L)?(\d+)(?:\s*[–—-]\s*(\d+))?", segment.strip())
+            if match:
+                a = int(match.group(1))
+                b = int(match.group(2) or a)
+                result.append((a, b))
     return result
 
 
@@ -172,7 +186,7 @@ def scan_figures(manifest: dict, source_lines: dict[str, list[str]]) -> tuple[li
         caption_rows = []
         callouts = []
         for line_no, line in enumerate(lines, 1):
-            if CAPTION.match(line) and not line.lstrip().startswith("#"):
+            if CAPTION.match(line) and not BODY_FIGURE_REFERENCE.match(line) and not line.lstrip().startswith("#"):
                 caption_rows.append((line_no, line))
             for match in MD_IMAGE.finditer(line):
                 image_rows.append((line_no, match.group(2), match.group(1), "markdown_image"))
@@ -186,7 +200,7 @@ def scan_figures(manifest: dict, source_lines: dict[str, list[str]]) -> tuple[li
                 callouts.append({"source_ref": source_ref(sid, item, lines, line_no), "mentions": matched})
         for number, (line_no, path, alt, syntax) in enumerate(image_rows, 1):
             candidates = sorted((row for row in caption_rows if abs(row[0] - line_no) <= 8), key=lambda row: abs(row[0] - line_no))
-            resolved = (SOURCE_ROOT / path).exists() or (SOURCE_ROOT / Path(item["source_path"]).name).parent.joinpath(path).exists()
+            resolved = (SOURCE_ROOT / path).exists() or resolve_source(item).parent.joinpath(path).exists()
             evidence.append({
                 "evidence_id": f"CR-FIG-{sid}-{number:03d}",
                 "source_id": sid,
@@ -283,7 +297,7 @@ def main() -> None:
     report_missing = []
     bad_citations = []
     for item in manifest["sources"]:
-        source_path = SOURCE_ROOT / Path(item["source_path"]).name
+        source_path = resolve_source(item)
         content = source_path.read_bytes()
         lines = content.decode("utf-8").splitlines()
         source_lines[item["source_id"]] = lines

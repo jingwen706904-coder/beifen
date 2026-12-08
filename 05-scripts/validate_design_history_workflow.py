@@ -76,10 +76,13 @@ def main():
             continue
         for endpoint in ("start_source_ref", "end_source_ref"):
             verify_ref(task[endpoint], f"ledger[{index}].{endpoint}")
-        if any(task[key] != "not_started" for key in (
-            "reading_status", "knowledge_unit_status", "relation_status", "figure_status",
-        )):
-            errors.append(f"新队列任务不应伪报完成：{task['task_id']}")
+        allowed_reading = {"已逐节精读", "已识别为书目区", "结构标题已核", "已核对仓储元数据"}
+        if task.get("reading_status") not in allowed_reading:
+            errors.append(f"阅读状态无效或未完成：{task['task_id']}")
+        if not task.get("close_reading_report"):
+            errors.append(f"缺少逐篇精读报告链接：{task['task_id']}")
+        if task.get("formal_card_built") or task.get("formal_edge_built"):
+            errors.append(f"逐篇审查不得生成未授权的正式卡或关系边：{task['task_id']}")
 
     total_lines = 0
     for source_id, source in sources.items():

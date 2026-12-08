@@ -21,6 +21,8 @@
 
 [设计史文献逐篇逐段阅读队列](../04-processing/workflow/design-history-16/chapters/READING-QUEUE.md)
 
+[设计史候选知识入口](candidates/design-history-16/README.md) · [分类浏览](candidates/design-history-16/CANDIDATES-BY-RANGE.md) · [与已有知识卡对照](candidates/design-history-16/CROSS-BATCH-MATCHES.md) · [16篇逐篇精读](../04-processing/close-reading/design-history-16/README.md) · [《世界设计史》37章批次](../batches/world-design-history-37/BATCH-README.md)
+
 ## 证据与图示
 
 - 研究文献的[卡片数据索引](units/_index.json)、[陈述判读](evidence/_claim_reviews.jsonl)、[示例图](evidence/figures/README.md)和[结构候选](structure/README.md)

@@ -35,3 +35,7 @@ As quoted in the paper, Liu treats architecture as fine art as a combination of 
 本批未登记此对象的正式关系。
 
 [查看逐条证据](../../evidence/concepts/architecture-as-fine-art.md)
+
+## 跨批次候选对照
+
+[查看设计史文献与已有知识卡的对照](../../candidates/design-history-16/CROSS-BATCH-MATCHES.md)。新来源的对应关系和主张仍待审，不改变本卡已核定陈述。

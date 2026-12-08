@@ -2,6 +2,8 @@
 
 来源：MinerU_markdown_202612080142984_f817740c.md；作者Stephen Boyd Davis、Simone Gristwood；2017年Design Studies文章。
 
+[查看原文转写](../../../../02-sources/design-history-16/transcripts/MinerU_markdown_202612080142984_f817740c.md)（图片资源缺失；行号与原始文件一致）。
+
 ## 逐节精读
 
 - L1–42，题名、摘要与背景：研究一份单一文献——L. Bruce Archer 1968年博士论文The Structure of Design Processes。文章追踪Archer从线性、算法式设计模型到受复杂项目经验影响而修正观点的过程。医院病床项目显示需求冲突、制造、护理、安全、管理等交织；图1为可调高度病床机制。

@@ -1,6 +1,6 @@
 # 知识蒸馏仓库
 
-本库收录 **20 篇 Art Deco 研究文献**与 **《装饰艺术运动》（高兵强等，2012）** 的蒸馏成果，合计 **161 张知识卡、161 份证据表**。
+本库收录 **20 篇 Art Deco 研究文献**、**《装饰艺术运动》（高兵强等，2012）**、**《世界设计史》（I、II 两卷，37 章）**及**16篇设计史文献**。前两批合计161张知识卡和161份证据表；《世界设计史》按其批次口径记录37章、729小节及候选与审查成果。16篇设计史文献的对象、主张和关系目前保留候选状态。
 
 [两批知识卡的分类入口](03-knowledge/README.md) · [来源总目录](02-sources/README.md) · [批次与同一对象对照](batches/README.md)
 
@@ -8,7 +8,8 @@
 |---|---|---|
 | 20 篇 Art Deco 研究文献 | 56 张卡 / 56 份证据表 / 111 条陈述 / 19 张示例图 | [逐篇精读](04-processing/reports/art-deco/README.md) |
 | 《装饰艺术运动》（2012） | 105 张卡 / 105 份证据表 / 48 条关系 / 31 条图注 / 52 条边界案例 | [批次目录](batches/book-2012/README.md) |
-| 设计史文献 | 16 篇 / 205 个精读单元 / 127 个实体候选 / 100 条主张 / 105 条关系候选 | [第四步逐篇精读](04-processing/close-reading/design-history-16/README.md) |
+| 设计史文献 | 16 篇 / 205 个阅读单元 / 125 条对象候选 / 99 条主张候选 / 105 条关系候选 | [逐篇精读](04-processing/close-reading/design-history-16/README.md) |
+| 《世界设计史》（I、II 两卷） | 37 章 / 729 小节 / 12,537 条知识元记录 / 4,541 条关系记录 / 768 条图示记录 | [批次目录](batches/world-design-history-37/BATCH-README.md) |
 
 Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用行号和核对记录。
 
@@ -78,7 +79,7 @@ Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用
 
 ## 设计史文献
 
-来源目录登记16份MinerU Markdown；输入中没有原始PDF和图片资产。第二步整理了83个跨体系候选与18组边界案例，第三步把14段标题前置内容（384行）补入队列，205个阅读单元覆盖全部4,971行。第四步完成16篇逐篇精读，记录127个实体候选、100条知识主张、105条关系主张、48个图像引用、37条图注和84行图号指引；来源指纹、行号和内部链接核对通过。正式卡和正式关系边均为0，生效基线仍未选定。查看[第二步报告](04-processing/reports/design-history-16/step-2-discovery/README.md)、[候选与边界审查](03-knowledge/candidates/design-history-16/boundary-review.md)、[第三步工作流](04-processing/workflow/design-history-16/README.md)或[第四步精读总目录](04-processing/close-reading/design-history-16/README.md)。
+本批保存16份MinerU Markdown原文转写，输入没有原始PDF和图片资产。第二步整理了83个跨体系候选与18组边界案例，205个阅读单元覆盖全部4,971行。第四步逐篇记录125条对象候选、99条知识主张、105条关系主张、48个图像引用、36条自动识别的图注候选和84行图号指引；标题式图注另见逐篇报告。这些是本批记录数，部分条目包含多个对象，不能直接相加为知识元总数。正式卡和正式关系边均为0，生效基线仍未选定。查看[来源与原文](02-sources/design-history-16/README.md)、[知识库候选入口](03-knowledge/candidates/design-history-16/README.md)、[已有卡片对照](03-knowledge/candidates/design-history-16/CROSS-BATCH-MATCHES.md)或[逐篇精读](04-processing/close-reading/design-history-16/README.md)。
 
 ## 复核
 

@@ -12,7 +12,8 @@
   "heading_units": 191,
   "preamble_units": 14,
   "reading_units": 205,
-  "coverage_status": "READY_FOR_AGENT_READING",
+  "coverage_status": "READING_RECORDED_PROVISIONAL",
+  "close_reading_report": "04-processing/close-reading/design-history-16/README.md",
   "formal_cards": 0,
   "semantic_decisions": 0
 }

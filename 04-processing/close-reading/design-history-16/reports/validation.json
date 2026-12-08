@@ -24,12 +24,12 @@
   "invalid_source_line_citations": [],
   "section_units": 205,
   "source_lines_covered_by_original_ledger": 4971,
-  "knowledge_unit_candidates": 127,
-  "knowledge_claim_candidates": 100,
+  "knowledge_unit_candidates": 125,
+  "knowledge_claim_candidates": 99,
   "relation_claim_candidates": 105,
   "figure_image_references_markdown": 40,
   "figure_image_references_html": 8,
-  "figure_caption_lines": 37,
+  "figure_caption_lines": 36,
   "input_image_assets_present": 0,
   "figure_callout_lines": 84,
   "formal_cards_created": 0,
@@ -97,7 +97,7 @@
       "source_id": "DH-MD-08",
       "markdown_image_references": 2,
       "html_image_references": 0,
-      "caption_lines": 4,
+      "caption_lines": 3,
       "figure_callout_lines": 15,
       "image_assets_found_in_input": 0
     },
@@ -211,7 +211,7 @@
     },
     {
       "source_id": "DH-MD-08",
-      "knowledge_unit_candidates": 8,
+      "knowledge_unit_candidates": 6,
       "knowledge_claim_candidates": 7,
       "relation_claim_candidates": 7
     },
@@ -254,7 +254,7 @@
     {
       "source_id": "DH-MD-15",
       "knowledge_unit_candidates": 8,
-      "knowledge_claim_candidates": 6,
+      "knowledge_claim_candidates": 5,
       "relation_claim_candidates": 5
     },
     {
