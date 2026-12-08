@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4fc">
+  <title>知序 · 我的知识图谱</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./vendor/d3.v7.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="知序首页"><span class="brand-mark"><i></i></span><span>知序 <small>KNOWLEDGE ATLAS</small></span></a>
+      <div class="search-wrap" id="search-wrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="search" type="search" placeholder="搜索人物、作品、概念…" autocomplete="off" aria-label="搜索知识库" aria-autocomplete="list" aria-controls="search-results">
+        <kbd>⌘ K</kbd>
+        <div id="search-results" class="search-results" role="listbox" aria-label="搜索结果" hidden></div>
+      </div>
+      <nav class="top-nav" aria-label="页面导航"><a class="active" href="#atlas">知识图谱</a><a href="https://github.com/jingwen706904-coder/tjw" target="_blank" rel="noopener noreferrer">GitHub 仓库 <span>↗</span></a></nav>
+      <div class="top-action"><span class="live-dot"></span><span id="sync-label">正在连接知识库</span></div>
+    </header>
+
+    <main id="atlas" class="dashboard">
+      <aside class="left-column">
+        <div class="intro"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR KNOWLEDGE, CONNECTED</div><h1>知识在这里<br><em>彼此相遇。</em></h1><p>从一本书、一篇文献开始，<br>沿着线索发现更多关联。</p></div>
+        <section class="summary-card" aria-label="知识库概况">
+          <div class="card-heading"><div><span class="card-kicker">知识库概览</span><h2>你的知识版图</h2></div><span class="summary-icon">✳</span></div>
+          <div class="summary-main"><strong id="total-count">—</strong><span>条可探索记录<small>含候选、图示及目录</small></span></div>
+          <div class="summary-rule"></div>
+          <div class="summary-grid"><div><strong id="unit-count">—</strong><span>书中知识记录</span></div><div><strong id="relation-count">—</strong><span>书中关系记录</span></div></div>
+        </section>
+        <section class="legend-section"><div class="section-label"><span>探索入口</span><small>8 个模块</small></div><div id="module-list" class="module-list"></div></section>
+        <div class="left-foot"><span class="tiny-star">✺</span><span>知识并非孤岛<br><small>每一个节点，都有它的来处</small></span></div>
+      </aside>
+
+      <section class="graph-card" aria-label="可交互知识图谱">
+        <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div><div class="aurora aurora-three"></div>
+        <div class="graph-header"><div><div class="graph-kicker"><span class="pulse-dot"></span> LIVE KNOWLEDGE MAP</div><h2>知识星图 <span>✳</span></h2><p>点击节点探索，沿着关系继续发现</p></div><button id="reset" class="ghost-button" title="返回初始视图">⟲ <span>重置视图</span></button></div>
+        <div class="graph-stage" id="graph-stage"><svg id="graph" aria-label="知识图谱画布" role="img"></svg><div id="loading" class="loading"><span class="loading-orbit"></span>正在整理知识星图…</div><div id="graph-error" class="error-box" hidden></div></div>
+        <div class="graph-footer"><div class="interaction-hint"><span>✥</span> 拖拽节点 <b>·</b> 滚轮缩放 <b>·</b> 拖动画布</div><div class="graph-tools"><button id="zoom-out" aria-label="缩小">−</button><span id="zoom-level">100%</span><button id="zoom-in" aria-label="放大">＋</button><button id="fit" aria-label="适应画布" title="适应画布">⛶</button></div></div>
+      </section>
+
+      <aside class="right-column">
+        <div class="right-title"><div><span class="card-kicker">当前视图</span><h2>探索详情</h2></div><span class="right-sparkle">✳</span></div>
+        <div id="detail-panel" class="detail-card"><div class="detail-empty"><div class="empty-orbit"><span>✦</span></div><h3>从一个节点开始</h3><p>点击图中的圆点，查看它的内容、来源与相关线索。</p></div></div>
+        <section class="context-card"><div class="section-label"><span>资料来源</span><small>本次索引</small></div><div class="source-row"><span class="source-icon lavender">▤</span><div><strong>世界设计史</strong><small>37 章 · 逐节精读</small></div><b id="world-total">—</b></div><div class="source-row"><span class="source-icon peach">◈</span><div><strong>装饰艺术运动</strong><small>2012 书籍知识卡</small></div><b id="book-total">—</b></div><div class="source-row"><span class="source-icon blue">☷</span><div><strong>设计史论文</strong><small>16 篇 · 候选待审</small></div><b id="paper-total">—</b></div></section>
+        <div class="reading-note"><span>✧</span><p><strong>关于图中的连线</strong><br>细线表示目录归属；虚线表示资料中记录的候选关系。</p></div>
+      </aside>
+    </main>
+    <footer class="page-footer"><span>知序 · 你的设计知识地图</span><span id="snapshot-info">来源版本载入中</span><a href="https://github.com/jingwen706904-coder/tjw" target="_blank" rel="noopener noreferrer">查看 GitHub ↗</a></footer>
+  </div>
+</body>
+</html>

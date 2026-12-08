@@ -1,0 +1,230 @@
+(() => {
+  'use strict';
+  const COLORS = {
+    world1: '#817be0', world2: '#9c83e2', book: '#df86be', art: '#6f9ddd',
+    'papers-cn': '#85b4cf', 'papers-en': '#ae9adc', claims: '#e49fbd', relations: '#8faddc', root: '#9d75d8'
+  };
+  const PAGE_SIZE = 8;
+  const REPO = 'https://github.com/jingwen706904-coder/tjw';
+  const $ = id => document.getElementById(id);
+  const svg = d3.select('#graph');
+  const viewport = svg.append('g').attr('class', 'viewport');
+  const treeLayer = viewport.append('g');
+  const relationLayer = viewport.append('g');
+  const labelLayer = viewport.append('g');
+  const nodeLayer = viewport.append('g');
+  let data, byId, children, simulation, nodes = [], relations = [], positionCache = new Map();
+  let expanded = new Set(['root']), limits = new Map(), required = new Map();
+  let selected = 'root', highlighted = null, width = 800, height = 700, searchTimer;
+
+  const zoom = d3.zoom().scaleExtent([0.025, 100]).on('zoom', event => {
+    viewport.attr('transform', event.transform);
+    $('zoom-level').textContent = `${Math.round(event.transform.k * 100)}%`;
+  });
+  svg.call(zoom).on('dblclick.zoom', null);
+
+  function color(id) { return COLORS[id] || '#a18ed8'; }
+  function sourceUrl(path) { return path ? `${REPO}/blob/${data.commit}/${path.split('/').map(encodeURIComponent).join('/')}` : REPO; }
+  function safeText(value) { return String(value ?? ''); }
+  function prettyStatus(status) {
+    return ({admit: '已纳入（书批次标记）', pending: '待审', reject: '未纳入', '待审候选': '待审候选', '待审主张': '待审主张', '待审关系': '待审关系', '知识卡': '知识卡'})[status] || status || '';
+  }
+  function appendText(parent, tag, text, className) {
+    const el = document.createElement(tag); if (className) el.className = className; el.textContent = safeText(text); parent.appendChild(el); return el;
+  }
+  function countChildren(id) { return (children.get(id) || []).length; }
+  function size(node) {
+    if (node.id === 'root') return 57;
+    if (node.kind === 'module') return 39;
+    if (node.kind === 'more') return 22;
+    if (node.kind === 'chapter' || node.kind === 'paper' || node.kind === 'category') return 28;
+    if (node.kind === 'section') return 24;
+    return 18;
+  }
+  function shortLabel(value, n = 8) {
+    value = safeText(value).replace(/\s+/g, ' ').trim();
+    return value.length > n ? value.slice(0, n - 1) + '…' : value;
+  }
+  function labelParts(node) {
+    if (node.id === 'root') return ['我的', '知识库'];
+    if (node.kind === 'module') return [shortLabel(node.label, 9)];
+    return [shortLabel(node.label, node.kind === 'more' ? 6 : node.radius <= 28 ? 6 : 8)];
+  }
+  function buildVisible() {
+    const result = [], treeLinks = [];
+    function visit(id, depth) {
+      const raw = byId.get(id); if (!raw) return;
+      const existing = positionCache.get(id) || {};
+      const node = {...raw, depth, ...existing};
+      node.radius = size(node); result.push(node);
+      if (!expanded.has(id)) return;
+      const all = children.get(id) || [];
+      const limit = limits.get(id) ?? PAGE_SIZE;
+      const pinned = required.get(id) || new Set();
+      const shown = all.filter((child, i) => i < limit || pinned.has(child));
+      for (const child of shown) { treeLinks.push({source: id, target: child}); visit(child, depth + 1); }
+      if (shown.length < all.length) {
+        const moreId = `more:${id}`;
+        const old = positionCache.get(moreId) || {};
+        const more = {id: moreId, parent: id, group: raw.group, kind: 'more', label: `还有 ${all.length - shown.length} 项`, radius: 22, depth: depth + 1, ...old};
+        result.push(more); treeLinks.push({source: id, target: moreId});
+      }
+    }
+    visit('root', 0);
+    const visible = new Set(result.map(n => n.id));
+    const cross = (data.semantic_links || []).filter(r => visible.has(r.source) && visible.has(r.target));
+    return {result, treeLinks, cross};
+  }
+  function segmentLines(node) {
+    const parts = labelParts(node); const text = d3.select(this).select('text.node-label'); text.selectAll('*').remove();
+    parts.forEach((part, i) => text.append('tspan').attr('x', 0).attr('dy', i ? '1.1em' : `${-(parts.length - 1) * .48}em`).text(part));
+  }
+  function update() {
+    if (simulation) simulation.stop();
+    nodes.forEach(n => positionCache.set(n.id, {x:n.x, y:n.y, vx:n.vx, vy:n.vy}));
+    const visible = buildVisible(); nodes = visible.result; relations = visible.cross;
+    const visibleMap = new Map(nodes.map(n => [n.id, n]));
+    const rootNode = visibleMap.get('root');
+    nodes.forEach((n, i) => {
+      if (!Number.isFinite(n.x) || !Number.isFinite(n.y)) {
+        const parent = visibleMap.get(n.parent) || rootNode;
+        const angle = i * 2.399963; const distance = n.kind === 'module' ? 210 : 85;
+        n.x = (parent?.x ?? width / 2) + Math.cos(angle) * distance;
+        n.y = (parent?.y ?? height / 2) + Math.sin(angle) * distance;
+      }
+      n.fx = null; n.fy = null;
+    });
+    const tree = treeLayer.selectAll('line').data(visible.treeLinks, d => `${d.source}-${d.target}`).join('line').attr('class', 'tree-line');
+    const cross = relationLayer.selectAll('line').data(relations, d => d.id).join('line').attr('class', 'semantic-line');
+    const crossLabels = labelLayer.selectAll('text').data(relations.filter(r => r.predicate), d => d.id).join('text').attr('class','line-label').text(d => d.predicate);
+    const selection = nodeLayer.selectAll('g.node').data(nodes, d => d.id).join(
+      enter => {
+        const g = enter.append('g').attr('class','node').attr('tabindex', 0).attr('role','button');
+        g.append('circle').attr('class','highlight-ring');
+        g.append('circle').attr('class','node-shadow');
+        g.append('circle').attr('class','main-circle');
+        g.append('text').attr('class','node-label');
+        g.append('text').attr('class','node-sub');
+        g.append('title');
+        return g;
+      }, update => update, exit => exit.remove()
+    );
+    selection.attr('class', d => `node ${d.radius < 35 ? 'small' : ''} ${d.id === highlighted ? 'is-highlight' : ''}`)
+      .attr('aria-label', d => `${d.label}${d.expandable ? (expanded.has(d.id) ? '，点击折叠' : '，点击展开') : ''}`)
+      .attr('aria-expanded', d => d.expandable ? String(expanded.has(d.id)) : null)
+      .on('click', (event,d) => { event.stopPropagation(); selectNode(d, true); })
+      .on('keydown', (event,d) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectNode(d, true); } });
+    selection.select('circle.highlight-ring').attr('r', d => d.radius + 7);
+    selection.select('circle.node-shadow').attr('r', d => d.radius + 9).attr('fill', d => color(d.group)).attr('opacity', d => d.kind === 'module' || d.id === 'root' ? .08 : .03);
+    selection.select('circle.main-circle').attr('r', d => d.radius).attr('fill', d => d.kind === 'more' ? '#fff' : d.radius >= 35 ? `url(#grad-${d.group})` : '#fff')
+      .attr('stroke', d => d.radius < 35 ? color(d.group) : '#ffffffb3').attr('stroke-width', d => d.radius < 35 ? 3 : 1.5)
+      .attr('filter', d => d.radius >= 35 ? 'url(#node-glow)' : null);
+    selection.each(segmentLines);
+    selection.select('text.node-sub').attr('y', d => d.id === 'root' ? 25 : d.radius >= 35 ? 16 : d.radius >= 24 ? 14 : 12)
+      .text(d => d.kind === 'more' ? '+' : countChildren(d.id) ? `${countChildren(d.id)} 项 ${expanded.has(d.id) ? '−' : '+'}` : '');
+    selection.select('title').text(d => d.label);
+    selection.call(d3.drag().on('start', (event,d) => {
+      if (!event.active) simulation.alphaTarget(.18).restart(); d.fx=d.x; d.fy=d.y;
+    }).on('drag', (event,d) => { d.fx=event.x; d.fy=event.y; }).on('end', (event,d) => {
+      if (!event.active) simulation.alphaTarget(0); d.fx=null; d.fy=null;
+    }));
+    simulation = d3.forceSimulation(nodes)
+      .force('link', d3.forceLink(visible.treeLinks).id(d => d.id).distance(d => d.source.id === 'root' ? Math.min(width,height)*.31 : d.target.depth===2 ? 120 : 75).strength(.32))
+      .force('charge', d3.forceManyBody().strength(d => d.id==='root' ? -850 : d.kind==='module' ? -520 : -125))
+      .force('collide', d3.forceCollide().radius(d => d.radius + (d.kind==='module'? 17 : 10)).iterations(3))
+      .force('centerX', d3.forceX(width/2).strength(d => d.id==='root' ? .22 : .015))
+      .force('centerY', d3.forceY(height/2+10).strength(d => d.id==='root' ? .22 : .015))
+      .force('radial', d3.forceRadial(d => d.kind==='module' ? Math.min(width,height)*.32 : 0, width/2,height/2+10).strength(d => d.kind==='module' ? .15 : 0))
+      .velocityDecay(.34).alpha(.8).on('tick', () => {
+        tree.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
+        cross.attr('x1',d=>visibleMap.get(d.source)?.x).attr('y1',d=>visibleMap.get(d.source)?.y).attr('x2',d=>visibleMap.get(d.target)?.x).attr('y2',d=>visibleMap.get(d.target)?.y);
+        crossLabels.attr('x',d=>(visibleMap.get(d.source).x+visibleMap.get(d.target).x)/2).attr('y',d=>(visibleMap.get(d.source).y+visibleMap.get(d.target).y)/2);
+        selection.attr('transform',d=>`translate(${d.x},${d.y})`);
+      });
+  }
+  function defineGradients() {
+    const defs = svg.append('defs');
+    for (const [key,value] of Object.entries(COLORS)) {
+      const gradient = defs.append('radialGradient').attr('id',`grad-${key}`).attr('cx','30%').attr('cy','20%').attr('r','85%');
+      gradient.append('stop').attr('offset','0%').attr('stop-color',d3.color(value).brighter(.55));
+      gradient.append('stop').attr('offset','60%').attr('stop-color',value);
+      gradient.append('stop').attr('offset','100%').attr('stop-color',d3.color(value).darker(.36));
+    }
+    const filter=defs.append('filter').attr('id','node-glow').attr('x','-80%').attr('y','-80%').attr('width','260%').attr('height','260%');
+    filter.append('feGaussianBlur').attr('in','SourceAlpha').attr('stdDeviation','7').attr('result','blur');
+    filter.append('feOffset').attr('in','blur').attr('dy','5').attr('result','shadow');
+    filter.append('feComponentTransfer').append('feFuncA').attr('type','linear').attr('slope','.27');
+    const merge=filter.append('feMerge');merge.append('feMergeNode');merge.append('feMergeNode').attr('in','SourceGraphic');
+  }
+  function showDetail(node) {
+    const panel=$('detail-panel'); panel.replaceChildren();
+    const box=document.createElement('div');box.className='detail-content';panel.appendChild(box);
+    const names={root:'知识库',module:'探索模块',chapter:'书籍章节',section:'小节',paper:'文献',unit:'知识记录',card:'知识卡',candidate:'对象候选',claim:'研究主张',relation:'关系线索',figure:'图示记录',category:'分类'};
+    appendText(box,'span',names[node.kind] || '知识节点','detail-tag');
+    appendText(box,'h3',node.label);
+    const lines=[]; if(node.type) lines.push(`类型：${node.type}`); if(node.status) lines.push(`状态：${prettyStatus(node.status)}`); if(node.description) lines.push(node.description);
+    if(!lines.length) lines.push(countChildren(node.id)?`包含 ${countChildren(node.id)} 个下级条目，点击节点展开。`:'选择来源查看完整内容。');
+    appendText(box,'p',lines.join('\n'));
+    if(node.evidence) appendText(box,'div',`原文线索：${node.evidence}`,'evidence');
+    const links=document.createElement('div');links.className='detail-links';box.appendChild(links);
+    if(node.source){const a=document.createElement('a');a.href=sourceUrl(node.source);a.target='_blank';a.rel='noopener noreferrer';a.textContent='查看 GitHub 来源 ↗';links.appendChild(a);}
+    if(node.expandable){const button=document.createElement('button');button.type='button';button.textContent=expanded.has(node.id)?'收起下级':'展开下级';button.addEventListener('click',()=>selectNode(node,true));links.appendChild(button);}
+  }
+  function selectNode(node, toggle) {
+    if(node.kind==='more'){limits.set(node.parent,(limits.get(node.parent)||PAGE_SIZE)+PAGE_SIZE);update();return;}
+    selected=node.id;highlighted=null;
+    if(toggle && node.expandable){if(expanded.has(node.id)) expanded.delete(node.id);else expanded.add(node.id);update();setTimeout(fitGraph,650);}
+    else nodeLayer.selectAll('.node').classed('is-highlight',false);
+    showDetail(node);
+  }
+  function focusNode(id, highlight = true) {
+    const target=byId.get(id);if(!target)return;
+    let cur=target;
+    while(cur?.parent){expanded.add(cur.parent);if(!required.has(cur.parent))required.set(cur.parent,new Set());required.get(cur.parent).add(cur.id);cur=byId.get(cur.parent);}
+    selected=id;highlighted=highlight?id:null;update();showDetail(target);
+    setTimeout(()=>{
+      const node=nodes.find(n=>n.id===id);if(!node)return;
+      const k=Math.min(1.35,Math.max(.8,d3.zoomTransform(svg.node()).k));
+      svg.transition().duration(700).call(zoom.transform,d3.zoomIdentity.translate(width/2-k*node.x,height/2-k*node.y).scale(k));
+    },350);
+  }
+  function renderModuleList(){
+    const holder=$('module-list');holder.replaceChildren();
+    (children.get('root')||[]).forEach(id=>{const n=byId.get(id);const b=document.createElement('button');b.type='button';b.className='module-item';b.style.setProperty('--glow',`${color(id)}22`);
+      const dot=document.createElement('i');dot.style.background=color(id);b.appendChild(dot);appendText(b,'span',n.label);appendText(b,'small',countChildren(id));b.addEventListener('click',()=>{expanded.add(id);focusNode(id,false);});holder.appendChild(b);});
+  }
+  function setupSearch(){
+    const input=$('search'), list=$('search-results'); let results=[]; let active=-1;
+    function hide(){list.hidden=true;active=-1;}
+    function choose(i){if(!results[i])return;input.value=results[i].label;hide();focusNode(results[i].id);}
+    function render(){const query=input.value.trim().toLocaleLowerCase();list.replaceChildren();active=-1;
+      if(!query){hide();return;}
+      const found=data.nodes.filter(n=>n.id!=='root' && `${n.label} ${n.type||''}`.toLocaleLowerCase().includes(query));
+      found.sort((a,b)=>Number(b.label.toLocaleLowerCase().startsWith(query))-Number(a.label.toLocaleLowerCase().startsWith(query))||a.label.length-b.label.length);
+      results=found.slice(0,12);list.hidden=false;
+      if(!results.length){appendText(list,'div','没有找到匹配的知识点','search-empty');return;}
+      results.forEach((node,i)=>{const b=document.createElement('button');b.type='button';b.className='search-result';b.setAttribute('role','option');appendText(b,'strong',node.label);appendText(b,'small',`${byId.get(node.group)?.label || ''} · ${node.type||node.kind}${node.status?' · '+prettyStatus(node.status):''}`);b.addEventListener('click',()=>choose(i));list.appendChild(b);});
+      if(found.length>results.length)appendText(list,'div',`显示前 ${results.length} 条，共 ${found.length} 条；可输入更多关键词。`,'search-empty');
+    }
+    input.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,130);});
+    input.addEventListener('keydown',e=>{if(e.key==='Escape')hide();if(e.key==='Enter'){e.preventDefault();if(results.length)choose(Math.max(0,active));}if(e.key==='ArrowDown'&&results.length){e.preventDefault();active=Math.min(results.length-1,active+1);list.querySelectorAll('button')[active]?.focus();}});
+    document.addEventListener('click',e=>{if(!$('search-wrap').contains(e.target))hide();});
+    document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();input.focus();input.select();}});
+  }
+  function measure(){const rect=$('graph-stage').getBoundingClientRect();width=rect.width;height=rect.height;svg.attr('viewBox',`0 0 ${width} ${height}`);}
+  function fitGraph(){if(!nodes.length)return;const pad=70, x0=d3.min(nodes,d=>d.x-d.radius)-pad,x1=d3.max(nodes,d=>d.x+d.radius)+pad,y0=d3.min(nodes,d=>d.y-d.radius)-pad,y1=d3.max(nodes,d=>d.y+d.radius)+pad;const k=Math.min(1.25,width/(x1-x0),height/(y1-y0));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(width/2-k*(x0+x1)/2,height/2-k*(y0+y1)/2).scale(k));}
+  function init(d){
+    data=d;byId=new Map(d.nodes.map(n=>[n.id,n]));children=new Map();d.nodes.forEach(n=>{if(n.parent){if(!children.has(n.parent))children.set(n.parent,[]);children.get(n.parent).push(n.id);}});
+    defineGradients();measure();$('loading').hidden=true;
+    $('total-count').textContent=d.nodes.length.toLocaleString('zh-CN');$('unit-count').textContent=d.stats.world_units.toLocaleString('zh-CN');$('relation-count').textContent=d.stats.world_relations.toLocaleString('zh-CN');
+    $('world-total').textContent='37 章';$('book-total').textContent=`${d.stats.book_cards} 卡`;$('paper-total').textContent=`${d.stats.papers} 篇`;
+    $('sync-label').textContent='GitHub 资料快照';$('snapshot-info').textContent=`资料版本 ${d.commit.slice(0,7)} · ${new Date(d.generated_at).toLocaleDateString('zh-CN')}`;
+    renderModuleList();setupSearch();update();
+    $('reset').addEventListener('click',()=>{expanded=new Set(['root']);limits=new Map();required=new Map();highlighted=null;selected='root';$('search').value='';$('search-results').hidden=true;positionCache.clear();update();svg.transition().duration(650).call(zoom.transform,d3.zoomIdentity);showDetail(byId.get('root'));});
+    $('zoom-in').addEventListener('click',()=>svg.transition().duration(250).call(zoom.scaleBy,1.25));$('zoom-out').addEventListener('click',()=>svg.transition().duration(250).call(zoom.scaleBy,.8));
+    $('fit').addEventListener('click',fitGraph);
+    let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{measure();update();},180);});
+  }
+  const read = url => fetch(url).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.text();});
+  read('./data/manifest.json').then(text=>JSON.parse(text)).then(manifest=>Promise.all(manifest.parts.map(part=>read(`./data/${part}`)))).then(parts=>JSON.parse(parts.join(''))).then(init).catch(error=>{$('loading').hidden=true;$('sync-label').textContent='资料加载失败';const box=$('graph-error');box.hidden=false;box.textContent=`无法加载知识库数据（${error.message}）。请通过网站地址或本地服务器打开。`;console.error(error);});
+})();

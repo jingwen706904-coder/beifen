@@ -1,5 +1,7 @@
 # 知识蒸馏仓库
 
+[打开交互知识图谱](https://jingwen706904-coder.github.io/tjw/knowledge-graph/) · [图谱使用说明](knowledge-graph/README.md)
+
 本库收录 **20 篇 Art Deco 研究文献**、**《装饰艺术运动》（高兵强等，2012）**、**《世界设计史》（I、II 两卷，37 章）**及**16篇设计史文献**。前两批合计161张知识卡和161份证据表；《世界设计史》按其批次口径记录37章、729小节及候选与审查成果。16篇设计史文献的对象、主张和关系目前保留候选状态。
 
 [两批知识卡的分类入口](03-knowledge/README.md) · [来源总目录](02-sources/README.md) · [批次与同一对象对照](batches/README.md)
