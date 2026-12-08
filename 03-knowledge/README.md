@@ -19,6 +19,8 @@
 
 [设计史文献跨体系候选与边界审查](candidates/design-history-16/boundary-review.md)
 
+[设计史文献逐篇逐段阅读队列](../04-processing/workflow/design-history-16/chapters/READING-QUEUE.md)
+
 ## 证据与图示
 
 - 研究文献的[卡片数据索引](units/_index.json)、[陈述判读](evidence/_claim_reviews.jsonl)、[示例图](evidence/figures/README.md)和[结构候选](structure/README.md)

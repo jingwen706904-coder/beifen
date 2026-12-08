@@ -8,7 +8,7 @@
 |---|---|---|
 | 20 篇 Art Deco 研究文献 | 56 张卡 / 56 份证据表 / 111 条陈述 / 19 张示例图 | [逐篇精读](04-processing/reports/art-deco/README.md) |
 | 《装饰艺术运动》（2012） | 105 张卡 / 105 份证据表 / 48 条关系 / 31 条图注 / 52 条边界案例 | [批次目录](batches/book-2012/README.md) |
-| 设计史文献 | 16 份来源已登记，类型基线待选 | [第一步适配报告](04-processing/reports/design-history-16/step-1-type-adaptation/README.md) |
+| 设计史文献 | 16 篇 / 205 个逐篇逐段阅读单元 / 83 个跨体系候选 | [第三步工作流](04-processing/workflow/design-history-16/README.md) |
 
 Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用行号和核对记录。
 
@@ -26,7 +26,7 @@ Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用
 
 逐篇精读覆盖 311 个阅读区段、318 条对象陈述及 79 条关系读法。296 条图注均保留原 PDF 页码，19 张示例图可直接浏览。对象陈述按阅读记录计数；56 张卡与 11 条既有候选关系沿用第二步编目。关系复核与研究主题保留候选状态。
 
-首批论文归档保存蒸馏成果、引用摘录、选用示例图与出版方入口。完整论文、转写与整页图证使用本地材料及出版方入口。行号对应来源登记表里的转写版本。
+首批论文归档保存蒸馏成果、引用摘录、选用示例图与出版方入口。设计史文献批次包含转写来源、候选与工作流记录。完整论文和整页图证使用本地材料及出版方入口。
 
 [核对报告](04-processing/reports/art-deco/verification.md)
 
@@ -78,7 +78,7 @@ Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用
 
 ## 设计史文献
 
-来源目录登记 16 份 MinerU Markdown。第二步整理了 83 个跨体系候选与 18 组边界案例，正式卡为 0，生效基线仍未选定。另有 1,743 条高召回字面提及供复查。查看[第二步报告](04-processing/reports/design-history-16/step-2-discovery/README.md)、[候选与边界审查](03-knowledge/candidates/design-history-16/boundary-review.md)或[来源清单](02-sources/design-history-16/source-manifest.json)。
+来源目录登记 16 份 MinerU Markdown。第二步整理了 83 个跨体系候选与 18 组边界案例。第三步把 14 个标题前置段（384 行）补入逐篇逐段队列，现有 205 个阅读单元覆盖全部 4,971 行。正式卡为 0，生效基线仍未选定。查看[第二步报告](04-processing/reports/design-history-16/step-2-discovery/README.md)、[候选与边界审查](03-knowledge/candidates/design-history-16/boundary-review.md)或[第三步工作流](04-processing/workflow/design-history-16/README.md)。
 
 ## 复核
 

@@ -1,0 +1,18 @@
+{
+  "batch_id": "design-history-16-md",
+  "status": "OK",
+  "workflow_version": "DH16-article-v0.1",
+  "global_baseline_version": "v0.1",
+  "global_active_system_id": null,
+  "signals": 7,
+  "proposals": 4,
+  "proposals_applied": 0,
+  "mechanical_auto_applied": 1,
+  "articles": 16,
+  "heading_units": 191,
+  "preamble_units": 14,
+  "reading_units": 205,
+  "coverage_status": "READY_FOR_AGENT_READING",
+  "formal_cards": 0,
+  "semantic_decisions": 0
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source_files": 16,
+  "source_lines": 4971,
+  "reading_units": 205,
+  "preamble_units": 14,
+  "signals": 7,
+  "proposals": 4,
+  "applied_semantic_proposals": 0,
+  "verified_source_refs": 487,
+  "errors": []
+}

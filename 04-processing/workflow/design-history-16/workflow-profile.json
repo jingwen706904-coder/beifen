@@ -1,0 +1,92 @@
+{
+  "workflow_id": "my-agent-design-history-article-processing",
+  "version": "DH16-article-v0.1",
+  "version_status": "batch_profile",
+  "global_baseline": {
+    "version": "v0.1",
+    "active_system_id": null,
+    "selection_status": "unselected",
+    "source": "01-rules/design-history-16/registry/active-types.json"
+  },
+  "batch_id": "design-history-16-md",
+  "source_manifest": "02-sources/design-history-16/source-manifest.json",
+  "input_format": "MinerU Markdown",
+  "article_count": 16,
+  "article_order": "source_id_ascending",
+  "unit_order": "line_start_ascending_within_article",
+  "required_outputs_per_unit": [
+    "knowledge_unit",
+    "relation",
+    "figure_evidence"
+  ],
+  "initial_reading_status": "not_started",
+  "segmentation": {
+    "before": "只覆盖 H2 标题段，未单列首个 H2 前置内容。",
+    "after": "每篇文献前置段（如有）加全部 H2 标题段，按行号连续覆盖。",
+    "observed_heading_levels": [
+      2
+    ],
+    "heading_units": 191,
+    "preamble_units": 14,
+    "preamble_lines": 384,
+    "reading_units": 205,
+    "all_source_lines_covered": true
+  },
+  "rule_refs": [
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 533,
+      "quote": "| 新来源 | 先登记 registry.yml → 转写检查 → 阅读提炼 |"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 483,
+      "quote": "| **阅读提炼** | 切分 → 逐段读 → 消歧 → 判角色/类型/准入 → 建卡或补卡 | 新来源 |"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 614,
+      "quote": "1. 按章节切分 `full.md`，以行号为定位单位；"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 529,
+      "quote": "### 8.5 工作流如何调整"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 202,
+      "quote": "| ①–③ | 人/Agent | 脚本不判类型、不判准入 |"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 341,
+      "quote": "4. **每个值可追溯**——句末带来源与定位，不能只写书名。"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 473,
+      "quote": "- 证据不足保持 `pending`，不因带引注自动转正。"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 535,
+      "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 537,
+      "quote": "| 谓词缺口 | 进候选关系池，攒够 ≥5 条或跨 3 来源再评估 |"
+    }
+  ],
+  "note": "仅供本批文章使用，不改变全局 workflow-baseline.json 或 active-types.json。"
+}

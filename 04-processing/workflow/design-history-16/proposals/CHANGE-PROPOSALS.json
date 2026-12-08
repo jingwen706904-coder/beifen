@@ -1,0 +1,136 @@
+{
+  "proposals": [
+    {
+      "proposal_id": "DH-P01",
+      "state": "candidate",
+      "class": "B_semantic_proposal_only",
+      "title": "区分仓储元数据标题与论文正文标题",
+      "signal_ids": [
+        "SIG-04"
+      ],
+      "proposal": "人工核对 DH-MD-08 的 Title、Permalink、Journal、Authors 和 DOI 等条目的用途后，再标记为来源元数据。",
+      "threshold": {
+        "required": "人工核对标题用途",
+        "met": false,
+        "met_means": "标题文本观察不构成语义分类。"
+      },
+      "apply_blockers": [
+        "需人工核对仓储导出区与正文边界"
+      ],
+      "apply_allowed": false,
+      "applied": false,
+      "rule_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 533,
+          "quote": "| 新来源 | 先登记 registry.yml → 转写检查 → 阅读提炼 |"
+        },
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 483,
+          "quote": "| **阅读提炼** | 切分 → 逐段读 → 消歧 → 判角色/类型/准入 → 建卡或补卡 | 新来源 |"
+        }
+      ]
+    },
+    {
+      "proposal_id": "DH-P02",
+      "state": "needs_evidence",
+      "class": "B_semantic_proposal_only",
+      "title": "增加图像引用的资产可用性复核环节",
+      "signal_ids": [
+        "SIG-06"
+      ],
+      "proposal": "提取示例图前核对原始 PDF 或图像资产；不能取得时保留图号/图注原文并登记缺失状态。",
+      "threshold": {
+        "required": "核实各图片引用所指向的资产",
+        "met": false,
+        "met_means": "资产存在不等于图像语义已判读。"
+      },
+      "apply_blockers": [
+        "40 条图片引用均没有本地图片文件",
+        "邻近行图注探测是机械线索"
+      ],
+      "apply_allowed": false,
+      "applied": false,
+      "rule_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 341,
+          "quote": "4. **每个值可追溯**——句末带来源与定位，不能只写书名。"
+        }
+      ]
+    },
+    {
+      "proposal_id": "DH-P03",
+      "state": "no_delta",
+      "class": "B_semantic_proposal_only",
+      "title": "关系线索继续人工确认端点、方向和谓词",
+      "signal_ids": [
+        "SIG-06"
+      ],
+      "proposal": "335 条关系线索只作定位，逐条审读后再登记正式关系。",
+      "threshold": {
+        "required": "按 8.5 审查新增谓词缺口",
+        "met": false,
+        "met_means": "线索行数量不是已成立关系或新增谓词数。"
+      },
+      "apply_blockers": [],
+      "apply_allowed": false,
+      "applied": false,
+      "note": "现行规则已覆盖，本轮没有新增规则。",
+      "rule_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 537,
+          "quote": "| 谓词缺口 | 进候选关系池，攒够 ≥5 条或跨 3 来源再评估 |"
+        },
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 473,
+          "quote": "- 证据不足保持 `pending`，不因带引注自动转正。"
+        }
+      ]
+    },
+    {
+      "proposal_id": "DH-P04",
+      "state": "blocked",
+      "class": "B_semantic_proposal_only",
+      "title": "正式知识卡等待基线选择与语义裁决",
+      "signal_ids": [
+        "SIG-05",
+        "SIG-07"
+      ],
+      "proposal": "完成逐段候选审阅后，用户先选定唯一类型基线，再判类型、角色、准入。",
+      "threshold": {
+        "required": "基线选择并完成候选语义审查",
+        "met": false,
+        "met_means": "候选数不等于正式知识元数。"
+      },
+      "apply_blockers": [
+        "active_system_id = null",
+        "候选无最终类型与准入判定"
+      ],
+      "apply_allowed": false,
+      "applied": false,
+      "rule_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 202,
+          "quote": "| ①–③ | 人/Agent | 脚本不判类型、不判准入 |"
+        },
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 535,
+          "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |"
+        }
+      ]
+    }
+  ]
+}

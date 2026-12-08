@@ -1,7 +1,10 @@
 {
   "status": "DISCOVERY_ONLY_NO_CARDS",
   "source_count": 16,
-  "section_count": 191,
+  "section_count": 205,
+  "heading_section_count": 191,
+  "preamble_count": 14,
+  "preamble_line_count": 384,
   "distinct_surface_mentions": 1743,
   "relation_line_candidates": 335,
   "figure_observations": 40,
@@ -21,49 +24,49 @@
   "per_source": {
     "DH-MD-01": {
       "lines": 457,
-      "sections": 12,
+      "sections": 13,
       "surface_mentions": 81,
       "relation_lines": 39,
       "figure_observations": 13
     },
     "DH-MD-02": {
       "lines": 367,
-      "sections": 10,
+      "sections": 11,
       "surface_mentions": 121,
       "relation_lines": 34,
       "figure_observations": 1
     },
     "DH-MD-03": {
       "lines": 230,
-      "sections": 13,
+      "sections": 14,
       "surface_mentions": 50,
       "relation_lines": 23,
       "figure_observations": 0
     },
     "DH-MD-04": {
       "lines": 249,
-      "sections": 13,
+      "sections": 14,
       "surface_mentions": 61,
       "relation_lines": 27,
       "figure_observations": 1
     },
     "DH-MD-05": {
       "lines": 281,
-      "sections": 13,
+      "sections": 14,
       "surface_mentions": 67,
       "relation_lines": 32,
       "figure_observations": 3
     },
     "DH-MD-06": {
       "lines": 135,
-      "sections": 11,
+      "sections": 12,
       "surface_mentions": 40,
       "relation_lines": 31,
       "figure_observations": 0
     },
     "DH-MD-07": {
       "lines": 139,
-      "sections": 2,
+      "sections": 3,
       "surface_mentions": 273,
       "relation_lines": 8,
       "figure_observations": 0
@@ -77,42 +80,42 @@
     },
     "DH-MD-09": {
       "lines": 253,
-      "sections": 13,
+      "sections": 14,
       "surface_mentions": 71,
       "relation_lines": 18,
       "figure_observations": 6
     },
     "DH-MD-10": {
       "lines": 137,
-      "sections": 5,
+      "sections": 6,
       "surface_mentions": 146,
       "relation_lines": 29,
       "figure_observations": 0
     },
     "DH-MD-11": {
       "lines": 694,
-      "sections": 25,
+      "sections": 26,
       "surface_mentions": 44,
       "relation_lines": 19,
       "figure_observations": 0
     },
     "DH-MD-12": {
       "lines": 475,
-      "sections": 23,
+      "sections": 24,
       "surface_mentions": 40,
       "relation_lines": 16,
       "figure_observations": 3
     },
     "DH-MD-13": {
       "lines": 199,
-      "sections": 9,
+      "sections": 10,
       "surface_mentions": 214,
       "relation_lines": 10,
       "figure_observations": 4
     },
     "DH-MD-14": {
       "lines": 692,
-      "sections": 12,
+      "sections": 13,
       "surface_mentions": 130,
       "relation_lines": 22,
       "figure_observations": 7
@@ -126,7 +129,7 @@
     },
     "DH-MD-16": {
       "lines": 225,
-      "sections": 7,
+      "sections": 8,
       "surface_mentions": 131,
       "relation_lines": 6,
       "figure_observations": 0

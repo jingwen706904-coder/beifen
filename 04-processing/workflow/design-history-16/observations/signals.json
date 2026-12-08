@@ -1,0 +1,344 @@
+{
+  "signals": [
+    {
+      "signal_id": "SIG-01",
+      "status": "observed",
+      "summary": "输入为 16 份 MinerU Markdown，来源目录没有 PDF。",
+      "measurements": {
+        "markdown_files": 16,
+        "pdf_files": 0
+      },
+      "artifact": "02-sources/design-history-16/source-manifest.json",
+      "workflow_implication": "按文章清单读取转写文本，并保留原始 PDF 缺失状态。"
+    },
+    {
+      "signal_id": "SIG-02",
+      "status": "observed",
+      "summary": "16 份转写中识别到 191 个 H2 标题段，未识别到 H3-H6。",
+      "measurements": {
+        "heading_sections": 191,
+        "levels": [
+          2
+        ]
+      },
+      "artifact": "03-knowledge/candidates/design-history-16/coverage.jsonl",
+      "workflow_implication": "按文章顺序建立 H2 阅读段任务。"
+    },
+    {
+      "signal_id": "SIG-03",
+      "status": "observed",
+      "summary": "首个 H2 标题前有 14 段前置内容，共 384 行。",
+      "measurements": {
+        "preamble_units": 14,
+        "preamble_lines": 384
+      },
+      "source_refs": [
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080121396_2127df2c.md",
+          "sha256": "8c2a152ecc038eec67dee094f907f9fd8e1ec4575986ff3b8d0a00ea3eece73b",
+          "line": 1,
+          "quote": "# 现代设计在中国的早期探索——以刘既漂为线索"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080121396_2127df2c.md",
+          "sha256": "8c2a152ecc038eec67dee094f907f9fd8e1ec4575986ff3b8d0a00ea3eece73b",
+          "line": 29,
+          "quote": "20世纪初，沪、粤是“新学”和“旧学”在中国交织的重 要场域。刘既漂（1901—1992 年）生于广东梅县，县立中 学毕业后到上海中华艺术大学求学，两座沿海城市对刘 既漂产生深远影响。而后，他与林风眠、林文铮等相继赴 法，成为近代中国较早旅欧研习艺术与建筑的留学生之 一。关于刘既漂研究近年呈上升趋势，特别是“美术建 筑”概念的阐释、从装饰艺术讨论现代设计、“调和中西” 理念与图案教育等话题讨论较为深入。由此，引发笔者 重读刘既漂相关文献"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080122565_a09aa79e.md",
+          "sha256": "b9f27b6c7cfe0fc1bc4b38ec36d55e248554fd2ef20e3e16d1680c4dd4983888",
+          "line": 1,
+          "quote": "[国家社科基金艺术学重点项目推介]"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080122565_a09aa79e.md",
+          "sha256": "b9f27b6c7cfe0fc1bc4b38ec36d55e248554fd2ef20e3e16d1680c4dd4983888",
+          "line": 27,
+          "quote": "Design Issues，中文译名《设计问题》，1984 年创刊 于美国，由麻省理工学院出版社（MIT Press）以每年4期 的频率出版发行，收录于A&HCI 引文数据库，专注于探索 设计背后的文化和思想议题，聚焦于设计史、人机交互、 服务设计、组织设计、发展设计、产品设计方法论等领 域。科瑞唯安期刊引证报告（Journal Citation Reports， 简称JCR）表明该期刊2024年的影响因子为0.9，同年期 刊引文指标（"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080122631_0b6a5bd9.md",
+          "sha256": "e71b3f7502aef1733ed590dc63fb60f1b6d5cbf95ac4369e5ef1bd9473b208f0",
+          "line": 1,
+          "quote": "# 宋元玻璃世俗化转向与工艺自觉的生成"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080122631_0b6a5bd9.md",
+          "sha256": "e71b3f7502aef1733ed590dc63fb60f1b6d5cbf95ac4369e5ef1bd9473b208f0",
+          "line": 31,
+          "quote": "在中国历史语境中，玻璃常被称作璆琳、陆离、璧 流离、流离、颇黎、玻瓈、玻璃、琉璃、瑠璃、料器<sup>[1]</sup>等。 之所以有这么多名词变形，一则源于西方玻璃工艺传 入后语言翻译的多样性；另外一个重要的原因则是在 于中国古代玻璃工艺发展缺乏自身独立性。宋元时期 是中国工艺美术发展的高峰时期，一直是学界研究的 热点，此时的玻璃艺术作为中国古代与陶瓷、青铜、金 银等并列的工艺门类，却并未得到相应的关注。然而 事实情况是，宋元时期的玻"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080135369_ea186bb5.md",
+          "sha256": "c6f2e31c97dd6d025d23cebc7998510df45815b138f69d149e76ad5444e491aa",
+          "line": 1,
+          "quote": "# 20世纪30年代颜水龙台湾工艺调查研究"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080135369_ea186bb5.md",
+          "sha256": "c6f2e31c97dd6d025d23cebc7998510df45815b138f69d149e76ad5444e491aa",
+          "line": 25,
+          "quote": "被誉为“台湾工艺之父”的艺术家颜水龙，活跃于绘画 和工艺美术领域<sup>①</sup> 。他早年留学日本东京美术学校学习 西洋画。1929 年毕业后前往巴黎继续学习油画，后回到 台湾。最初以油画创作为主的颜水龙，在 1935 年深入兰 屿接触雅美人文化后领悟到本土工艺的重要性，逐渐转 向工艺美术。通过田野调查，他系统梳理台湾工艺，并希 望借办学培育工艺人才，凭现代设计推动工艺产业振兴。 1951年，颜水龙受聘于省政府建设厅顾问，辅导各"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080135694_e43fa217.md",
+          "sha256": "a816c889c5708ac95d292398474b9ec213fbe64c7824bb211b1966530cd20ed4",
+          "line": 1,
+          "quote": "# 自然·制度·文化交互视角下的唐宋女性服饰审美 转型逻辑"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080135694_e43fa217.md",
+          "sha256": "a816c889c5708ac95d292398474b9ec213fbe64c7824bb211b1966530cd20ed4",
+          "line": 25,
+          "quote": "法国 19 世纪史学家兼文艺批评家丹纳认为，不同的 精神气候产生了不同的美学思潮与艺术流派。他曾说 过：“要了解一件艺术品，一个艺术家，一群艺术家，必须 正确地设想他们所属的时代的精神和风俗概况。这是艺 术品最后的解释，也是决定一切的基本原因。这一点已 经由经验证实：只要翻一下艺术史上各个重要的时代，就 可看到某种艺术是和某些时代精神与风俗情况同时出 现，同时消灭的<sup>[1]</sup>。”在前后三百多年具有特殊时代背景的 宋代，"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080136079_93997933.md",
+          "sha256": "1ffec981993cc78ab6f5bf8a46c968837d14734aaf10461c05c3377645dbae53",
+          "line": 1,
+          "quote": "# 日本藏近代中国传统工艺文献整理与价值探析"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080136079_93997933.md",
+          "sha256": "1ffec981993cc78ab6f5bf8a46c968837d14734aaf10461c05c3377645dbae53",
+          "line": 39,
+          "quote": "传统工艺是中华优秀传统文化的重要组成部分。 1997 年以来，我国在保护和振兴传统工艺方面做了大量 卓有成效的工作。从 1997 年颁布《传统工艺美术保护条 例》、2003 年我国开展非遗保护，到 2017 年《关于实施中 华优秀传统文化传承发展工程的意见》《中国传统工艺振 兴计划》，再到2022年《关于推动传统工艺高质量传承发 展的通知》等国家战略，无不强调对传统工艺文献的研究 整理、传播利用等，以进一步推动中外文明交流互鉴。在 此语"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137085_37410586.md",
+          "sha256": "d14e22e988247934f49b2f6301784333a393ab662c6797d72edd3b39630a558f",
+          "line": 1,
+          "quote": "# On the Need for Mapping Design Inequalities Mona Sloane"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137085_37410586.md",
+          "sha256": "d14e22e988247934f49b2f6301784333a393ab662c6797d72edd3b39630a558f",
+          "line": 17,
+          "quote": "To provide an overview of the emerging field of design inequalities, this introduction does two things: First, it describes the parallel rise of design and inequality and introduces relevant scholarly concepts and debate"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080141440_bf7fbd25.md",
+          "sha256": "d1fac4a77774a7c27dbbac25cf602b58d5855de5d48d5a3972703b5b36d31c7f",
+          "line": 1,
+          "quote": "This is the Pre-Published Version. This is the author’s final version of the following article: Markus Wernli, Kam-Fai Chan, Daniel Keith Elkin; Design with the Past through Organizationa Exaptation in Rural Hong Kong. D"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080141440_bf7fbd25.md",
+          "sha256": "d1fac4a77774a7c27dbbac25cf602b58d5855de5d48d5a3972703b5b36d31c7f",
+          "line": 11,
+          "quote": "Abstract: Overcoming eco-social disconnects between urban and rural areas is a critical design challenge. This article explores organizational exaptation as a strategy to regenerate opportunities in rural regions with sc"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142236_0a9a0cd2.md",
+          "sha256": "f9176619e9e9d7737b1bc56875d7d40014cf3771571850cc9fc30aac52323187",
+          "line": 1,
+          "quote": "# Graphic Design as a University Discipline in Argentina, 1958–1985 Veronica Devalle"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142236_0a9a0cd2.md",
+          "sha256": "f9176619e9e9d7737b1bc56875d7d40014cf3771571850cc9fc30aac52323187",
+          "line": 37,
+          "quote": "Having made these clarifications, I review the institutions—both universities and other higher education bodies— that were pioneers of design education in Argentina. The cases to be addressed are the National University "
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142334_b69ebba5.md",
+          "sha256": "05601509ae87ebe144f0588d3924fb05d7aa25a9d5f79155a5bb008c466d84be",
+          "line": 1,
+          "quote": "# Inspiration andfixation: Questions, methods, findings, and challenges"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142334_b69ebba5.md",
+          "sha256": "05601509ae87ebe144f0588d3924fb05d7aa25a9d5f79155a5bb008c466d84be",
+          "line": 19,
+          "quote": "The rest of the paper is structured as follows. To establish a broader context for our analysis, Section 1 reviews the early psychological research related to fixation and compares it to empirical design research, presen"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142430_1731f4d6.md",
+          "sha256": "e2b35d4d70e3477274022e124bd7bb257bbde267adcf7d99135d02cb8a449fb5",
+          "line": 1,
+          "quote": "# Enhancing novelty with knowledge-based support for Biologically-Inspired Design"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142430_1731f4d6.md",
+          "sha256": "e2b35d4d70e3477274022e124bd7bb257bbde267adcf7d99135d02cb8a449fb5",
+          "line": 19,
+          "quote": "# Enhancing novelty with knowledge-based support for Biologically-Inspired Design"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142693_1b8d76d7.md",
+          "sha256": "c065bf17b6724e857ac537590d1a1b4d98e4d0ee0808f31597d91d0a1bedf12a",
+          "line": 1,
+          "quote": "# Devious Design: Digital Infrastructure Challenges for Experimental Ethnography Lindsay Poirier"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142693_1b8d76d7.md",
+          "sha256": "c065bf17b6724e857ac537590d1a1b4d98e4d0ee0808f31597d91d0a1bedf12a",
+          "line": 31,
+          "quote": "The PECE design team has approached PECE not only as a critical design project in the digital humanities,8 but also as an experimental research project—one that considers how best to leverage digital infrastructure in bu"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142984_f817740c.md",
+          "sha256": "0965effd9b46f1118ce19ab2ff8b334ebc95223aca810fba6e006051a561ca7d",
+          "line": 1,
+          "quote": "# ‘A dialogue between the real-world and the operational model’ e The realities ofdesign in Bruce Archer’s 1968 doctoral thesis"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080142984_f817740c.md",
+          "sha256": "0965effd9b46f1118ce19ab2ff8b334ebc95223aca810fba6e006051a561ca7d",
+          "line": 42,
+          "quote": "Figure 1 Bed height adjustment mechanism e a simple (though quite costly) resolution of two opposing requirements. Prototype for the King’s Fund Hospital Bed designed by Kenneth Agnew at the Royal College of Art under Br"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080143758_274f9f47.md",
+          "sha256": "0cfb9b550e4db1696589ebe891198f425bda0dda689a8a5807930f8f469b9d1d",
+          "line": 1,
+          "quote": "# is design finished? dematerialisation and changing things"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080143758_274f9f47.md",
+          "sha256": "0cfb9b550e4db1696589ebe891198f425bda0dda689a8a5807930f8f469b9d1d",
+          "line": 17,
+          "quote": "In fact, the real issue in regard to the unsustainability of our households is not just the number of things in them (and our rented storage adjuncts) at any one time. It is less our standing stock than our throughputs. "
+        }
+      ],
+      "workflow_implication": "将标题前内容也列入精读队列，由阅读者辨认实际内容。"
+    },
+    {
+      "signal_id": "SIG-04",
+      "status": "needs_review",
+      "summary": "DH-MD-08 的二级标题含仓储元数据字段，不能都视为正文小节。",
+      "measurements": {
+        "source_id": "DH-MD-08",
+        "metadata_headings": 10
+      },
+      "source_refs": [
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 1,
+          "quote": "## UC San Diego"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 3,
+          "quote": "## UC San Diego Previously Published Works"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 5,
+          "quote": "## Title"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 9,
+          "quote": "## Permalink"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 13,
+          "quote": "## Journal"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 17,
+          "quote": "## ISSN"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 21,
+          "quote": "## Authors"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 27,
+          "quote": "## Publication Date"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 31,
+          "quote": "## DOI"
+        },
+        {
+          "path": "设计史论文献/MinerU_markdown_202612080137593_12ab860d.md",
+          "sha256": "1bb7cf1aab22467a2a85639c4beb330dcbbd29fe3cfd3dd6e46bc9f78d924e1f",
+          "line": 35,
+          "quote": "## Peer reviewed"
+        }
+      ],
+      "workflow_implication": "精读前检查标题用途，记录元数据与正文段落的边界。"
+    },
+    {
+      "signal_id": "SIG-05",
+      "status": "observed",
+      "summary": "机器字面池与人工跨体系候选分别留存，语义类型裁决和正式卡均为零。",
+      "measurements": {
+        "surface_mentions": 1743,
+        "cross_system_candidates": 83,
+        "boundary_cases": 18,
+        "semantic_type_decisions": 0,
+        "formal_cards": 0,
+        "active_system_id": null
+      },
+      "artifact": "03-knowledge/candidates/design-history-16/stats.json",
+      "rule_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 202,
+          "quote": "| ①–③ | 人/Agent | 脚本不判类型、不判准入 |"
+        }
+      ],
+      "workflow_implication": "分开记录机器召回、人工筛选、类型裁决与正式建卡状态。"
+    },
+    {
+      "signal_id": "SIG-06",
+      "status": "observed",
+      "summary": "335 行关系线索未判端点；40 条图片引用没有本地文件，邻近行图注探测识别到 2 条。",
+      "measurements": {
+        "relation_lines": 335,
+        "figure_observations": 40,
+        "caption_hits": 2,
+        "missing_images": 40
+      },
+      "artifacts": [
+        "03-knowledge/candidates/design-history-16/relation-candidates.jsonl",
+        "03-knowledge/candidates/design-history-16/figure-observations.jsonl"
+      ],
+      "rule_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 473,
+          "quote": "- 证据不足保持 `pending`，不因带引注自动转正。"
+        },
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 341,
+          "quote": "4. **每个值可追溯**——句末带来源与定位，不能只写书名。"
+        }
+      ],
+      "workflow_implication": "关系和图像均保留为线索，人工复核后再登记结果。"
+    },
+    {
+      "signal_id": "SIG-07",
+      "status": "blocked",
+      "summary": "类型基线尚未选择，正式卡的类型/角色/准入裁决不能启动。",
+      "measurements": {
+        "active_system_id": null,
+        "formal_cards": 0
+      },
+      "artifact": "01-rules/design-history-16/registry/active-types.json",
+      "workflow_implication": "准备逐篇精读队列；正式卡等待类型基线选择与语义裁决。"
+    }
+  ]
+}

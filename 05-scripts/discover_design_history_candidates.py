@@ -82,7 +82,30 @@ def excerpt(line, start, end, limit=220):
 def section_map(lines):
     active = []
     sections = []
-    current_start = 1
+    first_body_heading = None
+    for line_no, line in enumerate(lines, 1):
+        match = HEADING_RE.match(line.strip())
+        if match and len(match.group(1)) >= 2:
+            first_body_heading = line_no
+            break
+    if first_body_heading is None:
+        return [{
+            "section_id": "P000",
+            "unit_kind": "unheaded_document",
+            "heading_path": ["全文（无识别到的二级标题）"],
+            "heading_line": None,
+            "line_start": 1,
+            "line_end": len(lines),
+        }]
+    if first_body_heading > 1:
+        sections.append({
+            "section_id": "P000",
+            "unit_kind": "document_preamble",
+            "heading_path": ["文档前置段"],
+            "heading_line": None,
+            "line_start": 1,
+            "line_end": first_body_heading - 1,
+        })
     for line_no, line in enumerate(lines, 1):
         match = HEADING_RE.match(line.strip())
         if not match or len(match.group(1)) < 2:
@@ -93,15 +116,23 @@ def section_map(lines):
         active.append((level, match.group(2).strip()))
         sections.append({
             "section_id": None,
+            "unit_kind": "heading_segment",
             "heading_path": [item[1] for item in active],
             "heading_line": line_no,
             "line_start": line_no,
             "line_end": len(lines),
         })
+    heading_index = 0
     for index, section in enumerate(sections):
-        section["section_id"] = f"S{index+1:03d}"
-        if index + 1 < len(sections):
-            section["line_end"] = sections[index + 1]["line_start"] - 1
+        if section["unit_kind"] != "heading_segment":
+            continue
+        heading_index += 1
+        section["section_id"] = f"S{heading_index:03d}"
+        next_section = next(
+            (item for item in sections[index + 1:] if item["unit_kind"] == "heading_segment"),
+            None,
+        )
+        section["line_end"] = next_section["line_start"] - 1 if next_section else len(lines)
     return sections
 
 
@@ -273,9 +304,16 @@ def main():
             coverage.append({
                 "source_id": source_id,
                 "section_id": section["section_id"],
+                "unit_kind": section["unit_kind"],
                 "heading_path": section["heading_path"],
                 "line_start": section["line_start"],
                 "line_end": section["line_end"],
+                "start_source_ref": source_ref(
+                    source["source_path"], digest, lines, section["line_start"],
+                ),
+                "end_source_ref": source_ref(
+                    source["source_path"], digest, lines, section["line_end"],
+                ),
                 "surface_mention_hits": candidate_counts_by_section[(source_id, section["section_id"])],
                 "relation_line_candidates": relation_count,
                 "figure_observations": figure_count,
@@ -297,6 +335,12 @@ def main():
         "status": "DISCOVERY_ONLY_NO_CARDS",
         "source_count": len(manifest["sources"]),
         "section_count": len(coverage),
+        "heading_section_count": sum(row["unit_kind"] == "heading_segment" for row in coverage),
+        "preamble_count": sum(row["unit_kind"] == "document_preamble" for row in coverage),
+        "preamble_line_count": sum(
+            row["line_end"] - row["line_start"] + 1
+            for row in coverage if row["unit_kind"] == "document_preamble"
+        ),
         "distinct_surface_mentions": len(objects),
         "relation_line_candidates": len(relations),
         "figure_observations": len(figures),
@@ -321,14 +365,14 @@ def main():
         "> 状态：DISCOVERY_ONLY_NO_CARDS。此批次只登记原文锚点候选，不生成正式知识卡。",
         "",
         f"- 来源：{len(manifest['sources'])} 份 MinerU Markdown。",
-        f"- 章节式阅读段：{len(coverage)}。",
+        f"- 正文标题段：{stats['heading_section_count']}；文档前置段：{stats['preamble_count']}（{stats['preamble_line_count']} 行）。",
         f"- 去重的字面候选字符串：{len(objects)}。",
         f"- 关系线索行：{len(relations)}。",
         f"- 图像引用观测：{len(figures)}，其中本地图片缺失 {stats['images_missing_locally']}。",
         f"- 邻近行可识别图注：{stats['figures_with_caption']}。",
         f"- 逐字引用复核：由 validate_design_history_candidates.py 完成。",
         "",
-        "| 来源 | 行数 | 分节数 | 字面候选 | 关系线索行 | 图片观测 |",
+        "| 来源 | 行数 | 阅读单元 | 字面候选 | 关系线索行 | 图片观测 |",
         "|---|---:|---:|---:|---:|---:|",
         *rows,
         "",
@@ -342,6 +386,9 @@ def main():
         "status": stats["status"],
         "sources": stats["source_count"],
         "sections": stats["section_count"],
+        "heading_sections": stats["heading_section_count"],
+        "preambles": stats["preamble_count"],
+        "preamble_lines": stats["preamble_line_count"],
         "distinct_surface_mentions": stats["distinct_surface_mentions"],
         "relation_lines": stats["relation_line_candidates"],
         "figures": stats["figure_observations"],

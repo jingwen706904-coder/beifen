@@ -5,5 +5,7 @@
 - [设计史第二步核对](validate_design_history_candidates.py)复核候选、关系线索、图片观测、边界记录和规则来源。
 - [候选发现](discover_design_history_candidates.py)重新扫描设计史 Markdown 中的字面候选、关系线索和图片引用。
 - [跨体系候选整理](review_design_history_candidates.py)生成筛选候选与边界审查表。
+- [设计史第三步适配](adapt_design_history_workflow.py)建立逐篇逐段工作流、信号、提案和阅读队列。
+- [设计史第三步核验](validate_design_history_workflow.py)检查源行引用、全篇行覆盖、候选状态和工作流规则锚点。
 
 在仓库根目录运行脚本。来源文件需放在本机桌面的“设计史论文献”目录，规则来源需保留在本机“知识库”目录。

@@ -5,3 +5,5 @@
 [设计史文献第一步类型适配报告](reports/design-history-16/step-1-type-adaptation/README.md)
 
 [设计史文献第二步候选发现报告](reports/design-history-16/step-2-discovery/README.md)
+
+[设计史文献第三步工作流调整](workflow/design-history-16/README.md)
