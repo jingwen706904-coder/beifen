@@ -6,6 +6,7 @@ The GitHub token is optional for public data. Set GITHUB_TOKEN to increase the A
 import base64
 import concurrent.futures
 import datetime
+import gzip
 import json
 import os
 import re
@@ -177,15 +178,17 @@ def main():
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
     data_dir = ROOT / "data"
     data_dir.mkdir(exist_ok=True)
-    for old in data_dir.glob("part-[0-9][0-9][0-9].txt"):
-        old.unlink()
+    for pattern in ("part-[0-9][0-9][0-9].txt", "part-[0-9][0-9][0-9].bin"):
+        for old in data_dir.glob(pattern):
+            old.unlink()
+    compressed = gzip.compress(payload.encode("utf-8"), compresslevel=9, mtime=0)
     parts = []
-    for i in range(0, len(payload), 300000):
-        name = f"part-{len(parts) + 1:03d}.txt"
-        (data_dir / name).write_text(payload[i:i + 300000], encoding="utf-8")
+    for i in range(0, len(compressed), 400000):
+        name = f"part-{len(parts) + 1:03d}.bin"
+        (data_dir / name).write_bytes(compressed[i:i + 400000])
         parts.append(name)
-    (data_dir / "manifest.json").write_text(json.dumps({"commit": commit, "parts": parts}, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(json.dumps({"commit": commit, "stats": data["stats"], "bytes": len(payload.encode("utf-8")), "parts": len(parts)}, ensure_ascii=False), flush=True)
+    (data_dir / "manifest.json").write_text(json.dumps({"commit": commit, "encoding": "gzip", "parts": parts}, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(json.dumps({"commit": commit, "stats": data["stats"], "bytes": len(payload.encode("utf-8")), "compressed_bytes": len(compressed), "parts": len(parts)}, ensure_ascii=False), flush=True)
 
 
 if __name__ == "__main__":
