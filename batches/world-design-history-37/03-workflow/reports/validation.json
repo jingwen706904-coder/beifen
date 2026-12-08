@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "generated_at": "2026-12-07 20:35:32",
+  "scope": "只校验可追溯性、观测重算、授权门禁与状态诚实；不证明语义正确",
+  "stats": {
+    "anchor_warnings": 0,
+    "anchors_rechecked": 38,
+    "coverage_rows_checked": 1071,
+    "derived_metrics_rechecked": 6,
+    "mechanical_records_checked": 2,
+    "observations_rechecked": 31,
+    "proposals_checked": 10,
+    "refs_checked": 1225,
+    "signals_checked": 12,
+    "thresholds_rechecked": 3
+  },
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "not_checked": [
+    "提案合理性",
+    "关系成立与方向",
+    "图示观测语义",
+    "基线选择",
+    "CLI 授权调用者身份"
+  ]
+}

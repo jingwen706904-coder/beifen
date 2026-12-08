@@ -1,0 +1,1725 @@
+{
+  "unit_id": "ex-02-procedure-L5555-5693",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 5555,
+    "line_end": 5693,
+    "heading": "定金、进度款与结算（Advances, instalments and final payment）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 5545,
+      "quote": "### 示例2：定金、进度款与结算（Advances, instalments and final payment）"
+    },
+    "example_no": 2,
+    "corpus_type": "procedure",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "\"定金、进度款与结算（Advances, instalments and final payment）\"",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5557,
+            "quote": "title: \"定金、进度款与结算（Advances, instalments and final payment）\""
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "\"Advances, instalments and final payment\"",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5558,
+            "quote": "name_en: \"Advances, instalments and final payment\""
+          }
+        },
+        {
+          "name": "type",
+          "value": "procedure",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5559,
+            "quote": "type: procedure"
+          }
+        },
+        {
+          "name": "created",
+          "value": "2026-09-09",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5560,
+            "quote": "created: 2026-09-09"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "2026-09-14",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5561,
+            "quote": "updated: 2026-09-14"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5562,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "procedure",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": false,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "info-ku-8",
+          "pnp-9",
+          "wf-v4.0-8"
+        ],
+        "unmapped_systems": [
+          "kds-15"
+        ]
+      },
+      "corpus_type_observation": {
+        "value": "procedure",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5230,
+          "quote": "## 程序、机制与惯例 `procedure`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5661,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5663,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 艺术委托的付款可以包括预付、分期、月付及结算，也可能因信任、代理担保或争议而变化。承诺金额、支付指令、账簿记收与最终结清是不同事实；不能相互代替。（S1–S3）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5665,
+                "quote": "**中文：** 艺术委托的付款可以包括预付、分期、月付及结算，也可能因信任、代理担保或争议而变化。承诺金额、支付指令、账簿记收与最终结清是不同事实；不能相互代替。（S1–S3）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** Commission payments could include advances, instalments, monthly payments and a final balance, with variations arising from trust, guarantees or disputes. Promised amounts, payment orders, recorded receipts and final settlement are distinct facts and must not substitute for one another. (S1–S3)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5667,
+                "quote": "**English:** Commission payments could include advances, instalments, monthly payments and a final balance, with variations arising from trust, guarantees or disputes. Promised amounts, payment orders, recorded receipts and final settlement are distinct facts and must not substitute for one another. (S1–S3)"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "程序字段",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5669,
+            "quote": "### 程序字段"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "内容",
+                "依据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5671,
+                "quote": "| 字段 | 内容 | 依据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "付款方／收款方",
+                "按具体委托登记；代理人、担保人不自动等同付款义务人",
+                "S1、S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5673,
+                "quote": "| 付款方／收款方 | 按具体委托登记；代理人、担保人不自动等同付款义务人 | S1、S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "约定项目",
+                "总价、预付款、各期金额、触发条件、材料与食宿责任",
+                "S1–S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5674,
+                "quote": "| 约定项目 | 总价、预付款、各期金额、触发条件、材料与食宿责任 | S1–S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "日期",
+                "约定日、下令日、实付／入账日、完成日分别记录",
+                "对S1–S3证据差异的整理"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5675,
+                "quote": "| 日期 | 约定日、下令日、实付／入账日、完成日分别记录 | 对S1–S3证据差异的整理 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "币种",
+                "保留lire、scudi、ducats等原文；不无据混算",
+                "S1、S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5676,
+                "quote": "| 币种 | 保留lire、scudi、ducats等原文；不无据混算 | S1、S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "阶段结果",
+                "约定、已付、未付、争议、结清或未知",
+                "材料有支持才填"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5677,
+                "quote": "| 阶段结果 | 约定、已付、未付、争议、结清或未知 | 材料有支持才填 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "金额变动",
+                "追加、减价、转记、退还逐条对应来源",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5678,
+                "quote": "| 金额变动 | 追加、减价、转记、退还逐条对应来源 | S3 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "过程与变体",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5680,
+            "quote": "### 过程与变体"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "先读取约定的付款安排，再按书信、命令或账簿核实执行，最后才能判断余额与是否结清。大型壁画月付并不保证每月金额相同，材料代供也不必计入画家实际收款。（S1–S2）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5682,
+                "quote": "先读取约定的付款安排，再按书信、命令或账簿核实执行，最后才能判断余额与是否结清。大型壁画月付并不保证每月金额相同，材料代供也不必计入画家实际收款。（S1–S2）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "NGA目录转述Guercino1649–1650账簿时保留题名、金额修改及两作品款项可能转移的学术解释；不能把预付与后来名为结算的数值机械相加。1653中介担保下免预付的例子，进一步说明付款程序不固定为一条必经路线。（S3）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5684,
+                "quote": "NGA目录转述Guercino1649–1650账簿时保留题名、金额修改及两作品款项可能转移的学术解释；不能把预付与后来名为结算的数值机械相加。1653中介担保下免预付的例子，进一步说明付款程序不固定为一条必经路线。（S3）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "已补足的[Camassei付款文字](../archives/camassei-sebastian-receipt.md)属于付款令，其日期／执行人矛盾须按该卡处置；[Mola1657条款](../archives/mola-pamfili-contract-1657.md)的签署与实付另有边界。导航不把两卡全部事实转写为本程序的普遍规定。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5686,
+                "quote": "已补足的[Camassei付款文字](../archives/camassei-sebastian-receipt.md)属于付款令，其日期／执行人矛盾须按该卡处置；[Mola1657条款](../archives/mola-pamfili-contract-1657.md)的签署与实付另有边界。导航不把两卡全部事实转写为本程序的普遍规定。"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5688,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5671,
+            "quote": "| 字段 | 内容 | 依据 |"
+          }
+        },
+        {
+          "label": "付款方／收款方",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5673,
+            "quote": "| 付款方／收款方 | 按具体委托登记；代理人、担保人不自动等同付款义务人 | S1、S3 |"
+          }
+        },
+        {
+          "label": "约定项目",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5674,
+            "quote": "| 约定项目 | 总价、预付款、各期金额、触发条件、材料与食宿责任 | S1–S2 |"
+          }
+        },
+        {
+          "label": "日期",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5675,
+            "quote": "| 日期 | 约定日、下令日、实付／入账日、完成日分别记录 | 对S1–S3证据差异的整理 |"
+          }
+        },
+        {
+          "label": "币种",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5676,
+            "quote": "| 币种 | 保留lire、scudi、ducats等原文；不无据混算 | S1、S3 |"
+          }
+        },
+        {
+          "label": "阶段结果",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5677,
+            "quote": "| 阶段结果 | 约定、已付、未付、争议、结清或未知 | 材料有支持才填 |"
+          }
+        },
+        {
+          "label": "金额变动",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5678,
+            "quote": "| 金额变动 | 追加、减价、转记、退还逐条对应来源 | S3 |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [],
+      "count": 0,
+      "section_notes": [
+        {
+          "text": "当前没有正式关系。正文中的导航与线索不自动形成关系边。",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5691,
+            "quote": "当前没有正式关系。正文中的导航与线索不自动形成关系边。"
+          }
+        }
+      ],
+      "frontmatter_relation_keys": [],
+      "frontmatter_relation_observations": []
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 13；OCR L478–523",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5565,
+            "quote": "  location: 第一章；印刷页 13；OCR L478–523"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "定金、分期或月付、材料和食宿责任；lire、scudi、ducats 各保留语境。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5566,
+            "quote": "  sentence_summary: 定金、分期或月付、材料和食宿责任；lire、scudi、ducats 各保留语境。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5567,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5568,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5569,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 478–523; print pp. 13",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5570,
+            "quote": "    source_span: lines 478–523; print pp. 13"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5571,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 478–523\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5572,
+            "quote": "  - source_span: \"lines 478–523\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5573,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 14；OCR L528–552",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5621,
+            "quote": "  location: 第一章；印刷页 14；OCR L528–552"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "客户身份与画家报价影响酬金，不能混算币种。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5622,
+            "quote": "  sentence_summary: 客户身份与画家报价影响酬金，不能混算币种。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5623,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5624,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5625,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 528–552; print pp. 14",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5626,
+            "quote": "    source_span: lines 528–552; print pp. 14"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5627,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 528–552\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5628,
+            "quote": "  - source_span: \"lines 528–552\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5629,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"PDF页索引181、185–187；正文及注5–13完整读取，账簿原件未读\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5656,
+            "quote": "  location: \"PDF页索引181、185–187；正文及注5–13完整读取，账簿原件未读\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"1649预付款、两半身人物、付款金额涂改及同题移转；1653中介担保免预付款的书信转述。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5657,
+            "quote": "  sentence_summary: \"1649预付款、两半身人物、付款金额涂改及同题移转；1653中介担保免预付款的书信转述。\""
+          }
+        }
+      ],
+      "source_record_count": 20,
+      "continuation_lines": [
+        {
+          "line": 5574,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5574,
+            "quote": "      The final clause in any contract naturally referred to the price and financial arrange­"
+          }
+        },
+        {
+          "line": 5575,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5575,
+            "quote": "      ments. Certain formulas were always adhered to. Some proportion of the sum agreed"
+          }
+        },
+        {
+          "line": 5576,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5576,
+            "quote": "      was paid at once as a deposit. This ranged widely from a minimum of about one-seventh"
+          }
+        },
+        {
+          "line": 5577,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5577,
+            "quote": "      to a maximum of nearly a half. If the work was a picture, the artist was very often"
+          }
+        },
+        {
+          "line": 5578,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5578,
+            "quote": "      given a further payment when it was half finished and the remainder on completion,"
+          }
+        },
+        {
+          "line": 5579,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5579,
+            "quote": "      together with a final bonus. And, of course, there were many variations possible in this"
+          }
+        },
+        {
+          "line": 5580,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5580,
+            "quote": "      treatment. In the case of large-scale frescoes, the artist was usually paid at a regular"
+          }
+        },
+        {
+          "line": 5581,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5581,
+            "quote": "      monthly rate.1"
+          }
+        },
+        {
+          "line": 5582,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5582,
+            "quote": "      More interesting and significant than obvious arrangements of this kind is the"
+          }
+        },
+        {
+          "line": 5583,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5583,
+            "quote": "      question of expenses incurred by the artist in his work. ‘The usual thing is to pay painters"
+          }
+        },
+        {
+          "line": 5584,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5584,
+            "quote": "      for the stretcher, the priming and for ultramarine’, wrote an agent to a prospective"
+          }
+        },
+        {
+          "line": 5585,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5585,
+            "quote": "      patron in 1647, and this is confirmed in many other documents.2 Once again variations"
+          }
+        },
+        {
+          "line": 5586,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5586,
+            "quote": "      were possible3—sometimes the painter was responsible for all expenses; on other occa­"
+          }
+        },
+        {
+          "line": 5587,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5587,
+            "quote": "      sions he was given the canvas and had to pay for the ultramarine himself; very rarely"
+          }
+        },
+        {
+          "line": 5588,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5588,
+            "quote": "      he was told, as in mediaeval days, that the colours he bought must be of the very finest"
+          }
+        },
+        {
+          "line": 5589,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5589,
+            "quote": "      quality.4 The patron invariably paid for the scaffolding needed for ceiling frescoes,"
+          }
+        },
+        {
+          "line": 5590,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5590,
+            "quote": "      and if the work took place away from the painter’s residence he would also provide"
+          }
+        },
+        {
+          "line": 5591,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5591,
+            "quote": "      board and lodging for him. It was claimed of Prince Pamfili, for instance, that he"
+          }
+        },
+        {
+          "line": 5592,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5592,
+            "quote": "      treated Pier Francesco Mola, who was decorating his villa at Valmontone, Eke one of"
+          }
+        },
+        {
+          "line": 5593,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5593,
+            "quote": "      his own retinue, giving him ‘fowl, veal and similar delicacies’.5"
+          }
+        },
+        {
+          "line": 5594,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5594,
+            "quote": "      Prices for the work itself were regulated in widely different ways: many artists"
+          }
+        },
+        {
+          "line": 5595,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5595,
+            "quote": "      had fixed charges for the principal figures in the composition, excluding those in the"
+          }
+        },
+        {
+          "line": 5596,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5596,
+            "quote": "      background. Thus Domenichino was paid 130 ducats for each figure in his frescoes in"
+          }
+        },
+        {
+          "line": 5597,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5597,
+            "quote": "      Naples Cathedral and Lanfranco too. This system was very widespread and allowed"
+          }
+        },
+        {
+          "line": 5598,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5598,
+            "quote": "      painters to make regular increases in price as their reputations grew.6 However, the"
+          }
+        },
+        {
+          "line": 5599,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5599,
+            "quote": "      1 Many examples of different kinds of payment could be given bere. In 1639 Francesco Albani was"
+          }
+        },
+        {
+          "line": 5600,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5600,
+            "quote": "      given an exceptionally high proportion of the total sum as caparra—450 out of a 1000 lire (Gualandi, I,"
+          }
+        },
+        {
+          "line": 5601,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5601,
+            "quote": "      p. 19). More typical is the case of Pier Francesco Mola who for his frescoes at Valmontone was to be given"
+          }
+        },
+        {
+          "line": 5602,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5602,
+            "quote": "      3 00 scudi immediately and the remaining 1000 in stages as he worked (Montalto, p. 2 8 7); or of Ciro Ferri"
+          }
+        },
+        {
+          "line": 5603,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5603,
+            "quote": "      who was given 50 scudi as caparra and promised 180 more on completion of an altarpiece in Cortona for"
+          }
+        },
+        {
+          "line": 5604,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5604,
+            "quote": "      Annibale Laparclli (Gualandi, IV, p. 117)."
+          }
+        },
+        {
+          "line": 5605,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5605,
+            "quote": "      2 ‘è solito che si paghi a tutti i pittori il telato, imprimitura, et oltremare ...’—letter from Berlingete"
+          }
+        },
+        {
+          "line": 5606,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5606,
+            "quote": "      Gessi to Don Cesare Leopardi d’Osimo, dated io July 1647, published by Gualandi, I, p. 40. And again:"
+          }
+        },
+        {
+          "line": 5607,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5607,
+            "quote": "      ‘. . . Sappia che questo è lo stile che si pratica con ogni minimo pittore, cioè consegnarli la tela impresa, e"
+          }
+        },
+        {
+          "line": 5608,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5608,
+            "quote": "      qualche denaro anticipato . . .'—letter from Carlo Quarisinini to Conte Ventura Carrara, dated 11 July"
+          }
+        },
+        {
+          "line": 5609,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5609,
+            "quote": "      1696, in Bottari, V, p. 186."
+          }
+        },
+        {
+          "line": 5610,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5610,
+            "quote": "      3 In 1633 Camassei agreed in his contract with Urban Vili (see p. io, note 1) to pay himself sor ‘tela"
+          }
+        },
+        {
+          "line": 5611,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5611,
+            "quote": "      colore e azzurri’; in 1639 Bonifazio Gozadini promised to supply Albani with the canvas and necessary"
+          }
+        },
+        {
+          "line": 5612,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5612,
+            "quote": "      ultramarine for his altarpiece in the Chiesa de’ Servi in Bologna (Luzio, p. 48): in 1657 Prince Pamfili"
+          }
+        },
+        {
+          "line": 5613,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5613,
+            "quote": "      agreed to pay for ‘il bianco macinato, pennelli, e coccioli smaltirli, terra verde, verdetti, lacche fine, e"
+          }
+        },
+        {
+          "line": 5614,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5614,
+            "quote": "      pavonazzo di sole et azzurro oltramare’ to be used by Pier Francesco Mola in his frescoes at Valmontone,"
+          }
+        },
+        {
+          "line": 5615,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5615,
+            "quote": "      while the artist was to pay for the remaining colours, paper, etc. (Montalto, p. 287)."
+          }
+        },
+        {
+          "line": 5616,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5616,
+            "quote": "      4 For instance Camillo Gavasetti agreed in 1624 to use ‘colori de’ più fini’ for Iris frescoes in Piacenza"
+          }
+        },
+        {
+          "line": 5617,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5617,
+            "quote": "      —Gualandi, I, p. 91."
+          }
+        },
+        {
+          "line": 5618,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5618,
+            "quote": "      5 Montalto, pp. 287 and 289."
+          }
+        },
+        {
+          "line": 5619,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5619,
+            "quote": "      6 See letters from Mattia Preti and Artemisia Gentileschi—Ruffo, pp. 239 and 48."
+          }
+        },
+        {
+          "line": 5630,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5630,
+            "quote": "      status of the client was often as important as that of the artist in determining the price."
+          }
+        },
+        {
+          "line": 5631,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5631,
+            "quote": "      In the 1620s the Sienese doctor and art lover, Giulio Mancini, wrote that a munificent"
+          }
+        },
+        {
+          "line": 5632,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5632,
+            "quote": "      patron would not condescend to go into the question at all, but would reward the artist"
+          }
+        },
+        {
+          "line": 5633,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5633,
+            "quote": "      as he saw fit.1 It is true enough that we do find some examples of this. In 1617, for"
+          }
+        },
+        {
+          "line": 5634,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5634,
+            "quote": "      instance, the Duke of Mantua wrote to Guido Reni asking him for a painting of Justice"
+          }
+        },
+        {
+          "line": 5635,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5635,
+            "quote": "      embracing Peace. He gave the measurements, but made no mention of the price beyond"
+          }
+        },
+        {
+          "line": 5636,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5636,
+            "quote": "      saying that Guido would be ‘generously rewarded’.2 And artists were clearly glad to"
+          }
+        },
+        {
+          "line": 5637,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5637,
+            "quote": "      respond to such offers. The somewhat eccentric Paolo Guidotti used to say that he gave"
+          }
+        },
+        {
+          "line": 5638,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5638,
+            "quote": "      away his paintings as ‘free gifts’, but he had no hesitation in accepting the most expen­"
+          }
+        },
+        {
+          "line": 5639,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5639,
+            "quote": "      sive presents in return.3 Claude Lorrain was equally shrewd: ‘Or ce qui est pire’, wrote"
+          }
+        },
+        {
+          "line": 5640,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5640,
+            "quote": "      Cardinal Leopold de Medici’s agent in 1662 about the possibility of buying a picture"
+          }
+        },
+        {
+          "line": 5641,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5641,
+            "quote": "      by him, ‘c’est qu’il faudra le payer largement car il ne fixe un prix qu’aux gens de"
+          }
+        },
+        {
+          "line": 5642,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5642,
+            "quote": "      mediocre condition.’4 But in fact even by Mancini’s date it is probable that such aristo­"
+          }
+        },
+        {
+          "line": 5643,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5643,
+            "quote": "      cratic largesse was the relic of an earlier age and already in decline. Painting was far"
+          }
+        },
+        {
+          "line": 5644,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5644,
+            "quote": "      more commercialised than these rare instances suggest. ‘If His Highness wants to be"
+          }
+        },
+        {
+          "line": 5645,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5645,
+            "quote": "      served well and quickly,’ wrote the Mantuan agent in Rome to a ducal chancellor, ‘he"
+          }
+        },
+        {
+          "line": 5646,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5646,
+            "quote": "      must, indeed it is indispensable that he should, send some money here to give as a"
+          }
+        },
+        {
+          "line": 5647,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5647,
+            "quote": "      deposit to these painters. They have let it be clearly understood that they will only work"
+          }
+        },
+        {
+          "line": 5648,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5648,
+            "quote": "      for those who give them money [in advance]; otherwise it will be quite impossible to"
+          }
+        },
+        {
+          "line": 5649,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5649,
+            "quote": "      get anything good from them.’5 And against the example of a Claude we must record"
+          }
+        },
+        {
+          "line": 5650,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5650,
+            "quote": "      the uncompromising rigidity with which Guercino enforced his own practice of"
+          }
+        },
+        {
+          "line": 5651,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5651,
+            "quote": "      charging a certain sum for every figure painted: ‘As my ordinary price for each figure"
+          }
+        },
+        {
+          "line": 5652,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5652,
+            "quote": "      is 125 ducats,’ he wrote to one of his most enthusiastic patrons, ‘and as Your Excellency"
+          }
+        },
+        {
+          "line": 5653,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5653,
+            "quote": "      has restricted Yourself to 80 ducats, you will have just a bit more than half of one"
+          }
+        },
+        {
+          "line": 5654,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5654,
+            "quote": "      figure.’6"
+          }
+        }
+      ],
+      "figure_observations": [],
+      "figure_observation_count": 0,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 5553,
+        "quote": "原文件 SHA-256：`25b13d012cdd54608bdaad396f2e59431a3336d86630e329de8f84e6b45011dc`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5671,
+          "quote": "| 字段 | 内容 | 依据 |"
+        }
+      },
+      {
+        "label": "付款方／收款方",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5673,
+          "quote": "| 付款方／收款方 | 按具体委托登记；代理人、担保人不自动等同付款义务人 | S1、S3 |"
+        }
+      },
+      {
+        "label": "约定项目",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5674,
+          "quote": "| 约定项目 | 总价、预付款、各期金额、触发条件、材料与食宿责任 | S1–S2 |"
+        }
+      },
+      {
+        "label": "日期",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5675,
+          "quote": "| 日期 | 约定日、下令日、实付／入账日、完成日分别记录 | 对S1–S3证据差异的整理 |"
+        }
+      },
+      {
+        "label": "币种",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5676,
+          "quote": "| 币种 | 保留lire、scudi、ducats等原文；不无据混算 | S1、S3 |"
+        }
+      },
+      {
+        "label": "阶段结果",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5677,
+          "quote": "| 阶段结果 | 约定、已付、未付、争议、结清或未知 | 材料有支持才填 |"
+        }
+      },
+      {
+        "label": "金额变动",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5678,
+          "quote": "| 金额变动 | 追加、减价、转记、退还逐条对应来源 | S3 |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "doc_id",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5568,
+              "quote": "    doc_id: patrons-and-painters"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5624,
+              "quote": "    doc_id: patrons-and-painters"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5567,
+              "quote": "  evidence_ref:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5623,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 3,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5565,
+              "quote": "  location: 第一章；印刷页 13；OCR L478–523"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5621,
+              "quote": "  location: 第一章；印刷页 14；OCR L528–552"
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5571,
+              "quote": "  original_quotes:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5627,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 3,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5566,
+              "quote": "  sentence_summary: 定金、分期或月付、材料和食宿责任；lire、scudi、ducats 各保留语境。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5622,
+              "quote": "  sentence_summary: 客户身份与画家报价影响酬金，不能混算币种。"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5569,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5625,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5570,
+              "quote": "    source_span: lines 478–523; print pp. 13"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5572,
+              "quote": "  - source_span: \"lines 478–523\""
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5573,
+              "quote": "    text: |2-"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5629,
+              "quote": "    text: |2-"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-02-procedure-L5555-5693",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5562,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 149
+}

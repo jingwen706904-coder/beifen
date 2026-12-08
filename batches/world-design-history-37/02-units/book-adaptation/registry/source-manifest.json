@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-07 20:18:12",
+  "book_root": "世界设计史",
+  "path_base": "C:/Users/TJW/Desktop",
+  "chapter_text_count": 41,
+  "rule_documents": [
+    {
+      "path": "知识库/知识蒸馏系统搭建手册(1).md",
+      "role": "discovery_boundary_authority",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "lines": 1032
+    },
+    {
+      "path": "知识库/COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml",
+      "role": "controlled_predicate_vocabulary",
+      "sha256": "7b97958c53b2f1ef4c72dcf8d37592816802e3634b73ac3801501037065c3f54",
+      "lines": 134
+    }
+  ],
+  "note": "只读取真实存在的章节文本；PDF 仅由第一步登记，不从 PDF 重新 OCR。"
+}

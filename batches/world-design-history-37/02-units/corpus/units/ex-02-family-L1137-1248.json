@@ -1,0 +1,1629 @@
+{
+  "unit_id": "ex-02-family-L1137-1248",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 1137,
+    "line_end": 1248,
+    "heading": "博尔盖塞家族（Borghese Family）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 1127,
+      "quote": "### 示例2：博尔盖塞家族（Borghese Family）"
+    },
+    "example_no": 2,
+    "corpus_type": "family",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "博尔盖塞家族（Borghese Family）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1139,
+            "quote": "title: 博尔盖塞家族（Borghese Family）"
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "Borghese Family",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1140,
+            "quote": "name_en: Borghese Family"
+          }
+        },
+        {
+          "name": "type",
+          "value": "family",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1141,
+            "quote": "type: family"
+          }
+        },
+        {
+          "name": "created",
+          "value": "2026-09-09",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1142,
+            "quote": "created: 2026-09-09"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "2026-09-14",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1143,
+            "quote": "updated: 2026-09-14"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1144,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "family",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": false,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": false,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "kds-15",
+          "pnp-9"
+        ],
+        "unmapped_systems": [
+          "info-ku-8",
+          "wf-v4.0-8"
+        ]
+      },
+      "corpus_type_observation": {
+        "value": "family",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 989,
+          "quote": "## 家族 `family`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1199,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1201,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 博尔盖塞是起源于锡耶纳、在罗马发展为重要赞助与收藏主体的家族。本章讨论其宅邸及大规模赞助；外部资料将相关活动落实到保禄五世、希皮奥内及后来的不同世代。家族、个人、别墅与收藏机构分别表达，历史收藏不等于家族现时拥有全部馆藏。[S1、S2、S7、S8]",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1203,
+                "quote": "**中文：** 博尔盖塞是起源于锡耶纳、在罗马发展为重要赞助与收藏主体的家族。本章讨论其宅邸及大规模赞助；外部资料将相关活动落实到保禄五世、希皮奥内及后来的不同世代。家族、个人、别墅与收藏机构分别表达，历史收藏不等于家族现时拥有全部馆藏。[S1、S2、S7、S8]"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** The Borghese originated in Siena and became major patrons and collectors in Rome. The chapter discusses their residences and large-scale patronage; supplementary sources distinguish the activities of Paul V, Scipione and later generations. The family, individual members, villa and museum remain separate entities, and historical collecting does not establish present family ownership of every museum object. [S1, S2, S7, S8]",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1205,
+                "quote": "**English:** The Borghese originated in Siena and became major patrons and collectors in Rome. The chapter discusses their residences and large-scale patronage; supplementary sources distinguish the activities of Paul V, Scipione and later generations. The family, individual members, villa and museum remain separate entities, and historical collecting does not establish present family ownership of every museum object. [S1, S2, S7, S8]"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "基本信息与结构化字段",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1207,
+            "quote": "### 基本信息与结构化字段"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "当前内容",
+                "依据与限制"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1209,
+                "quote": "| 字段 | 当前内容 | 依据与限制 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "名称",
+                "Borghese；英文 House of Borghese / Borghese family，历史拼法 Borghesi",
+                "S5；S6 P1705：意大利语 Borghese，normal，无声明引用"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1211,
+                "quote": "| 名称 | Borghese；英文 House of Borghese / Borghese family，历史拼法 Borghesi | S5；S6 P1705：意大利语 Borghese，normal，无声明引用 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "性质与地域",
+                "贵族家族；锡耶纳起源，在罗马发展",
+                "S7；S6 P31→Q13417114，P495/P937→Q2751（Siena）标签已核；P937 引捷克国家图书馆记录，原站未读"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1212,
+                "quote": "| 性质与地域 | 贵族家族；锡耶纳起源，在罗马发展 | S7；S6 P31→Q13417114，P495/P937→Q2751（Siena）标签已核；P937 引捷克国家图书馆记录，原站未读 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "教皇与赞助人",
+                "卡米洛·博尔盖塞，即保禄五世（Camillo Borghese / Paul V）；希皮奥内·卡法雷利·博尔盖塞（Scipione Caffarelli Borghese）",
+                "S7；已有 [Paul V](../persons/paul-v.md) 与 [Scipione 卡](../persons/cardinal-borghese-ch1.md)，正文链接不自动成边"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1213,
+                "quote": "| 教皇与赞助人 | 卡米洛·博尔盖塞，即保禄五世（Camillo Borghese / Paul V）；希皮奥内·卡法雷利·博尔盖塞（Scipione Caffarelli Borghese） | S7；已有 [Paul V](../persons/paul-v.md) 与 [Scipione 卡](../persons/cardinal-borghese-ch1.md)，正文链接不自动成边 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "收藏标识",
+                "Q683074（Borghese Collection）",
+                "S6 P1830 指向此项，标签已读；normal、无限定词与引用，只保留历史收藏关联线索，不认定全部现馆藏的产权"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1214,
+                "quote": "| 收藏标识 | Q683074（Borghese Collection） | S6 P1830 指向此项，标签已读；normal、无限定词与引用，只保留历史收藏关联线索，不认定全部现馆藏的产权 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "外部标识",
+                "Wikidata Q241133；GND 119194368；VIAF 2385145857057122921148、32801181",
+                "S6；两项 VIAF 并列，不静默合并。相应引用包含检索日期／VIAF 来源，原站未独立核对"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1215,
+                "quote": "| 外部标识 | Wikidata Q241133；GND 119194368；VIAF 2385145857057122921148、32801181 | S6；两项 VIAF 并列，不静默合并。相应引用包含检索日期／VIAF 来源，原站未独立核对 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "分期的活动与财产变化",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1217,
+            "quote": "### 分期的活动与财产变化"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "时期",
+                "行动者与内容",
+                "依据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1219,
+                "quote": "| 时期 | 行动者与内容 | 依据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "本章印刷页 5、15",
+                "家族宅邸容纳博洛尼亚画家作品；Haskell 将统治家族的赞助能力与可用财源联系。这是作者的历史解释，不能化为所有成员的统一属性",
+                "S1 L111–116；S2 L585–590"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1221,
+                "quote": "| 本章印刷页 5、15 | 家族宅邸容纳博洛尼亚画家作品；Haskell 将统治家族的赞助能力与可用财源联系。这是作者的历史解释，不能化为所有成员的统一属性 | S1 L111–116；S2 L585–590 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1605 年起",
+                "Camillo 成为保禄五世，家族在罗马的地位上升；Scipione 成为突出收藏赞助人",
+                "S7"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1222,
+                "quote": "| 1605 年起 | Camillo 成为保禄五世，家族在罗马的地位上升；Scipione 成为突出收藏赞助人 | S7 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1607–1613 年及后续",
+                "别墅工程先由 Flaminio Ponzio 主持，Giovanni Vasanzio 接续；属特定营建活动，不能据姓氏归给每位家族成员",
+                "S7"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1223,
+                "quote": "| 1607–1613 年及后续 | 别墅工程先由 Flaminio Ponzio 主持，Giovanni Vasanzio 接续；属特定营建活动，不能据姓氏归给每位家族成员 | S7 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1770 年起",
+                "Marcantonio IV 推动装饰改造，Antonio Asprucci 主持",
+                "S7"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1224,
+                "quote": "| 1770 年起 | Marcantonio IV 推动装饰改造，Antonio Asprucci 主持 | S7 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1807 年",
+                "Camillo Borghese 向拿破仑出售古代雕塑，造成旧藏迁出",
+                "S7；数量及每件作品的去向未在本卡扩填"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1225,
+                "quote": "| 1807 年 | Camillo Borghese 向拿破仑出售古代雕塑，造成旧藏迁出 | S7；数量及每件作品的去向未在本卡扩填 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1833／1902 年",
+                "收藏的继承约束与国家购藏是不同事件；据此不能把 WD 无日期的 owns 当作当前产权",
+                "S8 首页及 1833 条"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1226,
+                "quote": "| 1833／1902 年 | 收藏的继承约束与国家购藏是不同事件；据此不能把 WD 无日期的 owns 当作当前产权 | S8 首页及 1833 条 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "联姻、支系与研究入口",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1228,
+            "quote": "### 联姻、支系与研究入口"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "S5 提及 Paolo Borghese 与 Olimpia Aldobrandini 的婚姻，以及后来的 Borghese-Aldobrandini、Borghese-Salviati 等支系。这里只保留名称和关联线索，不预制完整族谱；Paolo 生年在同页两处不一致，成员日期与具体继承权暂不接收。[S5]",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1230,
+                "quote": "S5 提及 Paolo Borghese 与 Olimpia Aldobrandini 的婚姻，以及后来的 Borghese-Aldobrandini、Borghese-Salviati 等支系。这里只保留名称和关联线索，不预制完整族谱；Paolo 生年在同页两处不一致，成员日期与具体继承权暂不接收。[S5]"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "S8 可继续定位 1607 年相关清册、1633 年前的藏画清册及 1833 年继承约束记录；本轮只读馆方目录说明，未读清册原件。对应来源中的 AAV Arch. Borghese 346, n. 7、470 及 AGB B/2a 为后续查证定位，不另造档案卡。英文百科所列 1922 年 *Almanach de Gotha* 同样只作未读谱系文献线索。[S5、S8]",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1232,
+                "quote": "S8 可继续定位 1607 年相关清册、1633 年前的藏画清册及 1833 年继承约束记录；本轮只读馆方目录说明，未读清册原件。对应来源中的 AAV Arch. Borghese 346, n. 7、470 及 AGB B/2a 为后续查证定位，不另造档案卡。英文百科所列 1922 年 *Almanach de Gotha* 同样只作未读谱系文献线索。[S5、S8]"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1234,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        },
+        {
+          "heading": "身份与外部链接",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1243,
+            "quote": "### 身份与外部链接"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "- [Wikipedia（en）](https://en.wikipedia.org/wiki/House_of_Borghese)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1245,
+                "quote": "- [Wikipedia（en）](https://en.wikipedia.org/wiki/House_of_Borghese)"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- [Wikidata Q241133](https://www.wikidata.org/wiki/Q241133)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1246,
+                "quote": "- [Wikidata Q241133](https://www.wikidata.org/wiki/Q241133)"
+              }
+            }
+          ]
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1209,
+            "quote": "| 字段 | 当前内容 | 依据与限制 |"
+          }
+        },
+        {
+          "label": "名称",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1211,
+            "quote": "| 名称 | Borghese；英文 House of Borghese / Borghese family，历史拼法 Borghesi | S5；S6 P1705：意大利语 Borghese，normal，无声明引用 |"
+          }
+        },
+        {
+          "label": "性质与地域",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1212,
+            "quote": "| 性质与地域 | 贵族家族；锡耶纳起源，在罗马发展 | S7；S6 P31→Q13417114，P495/P937→Q2751（Siena）标签已核；P937 引捷克国家图书馆记录，原站未读 |"
+          }
+        },
+        {
+          "label": "教皇与赞助人",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1213,
+            "quote": "| 教皇与赞助人 | 卡米洛·博尔盖塞，即保禄五世（Camillo Borghese / Paul V）；希皮奥内·卡法雷利·博尔盖塞（Scipione Caffarelli Borghese） | S7；已有 [Paul V](../persons/paul-v.md) 与 [Scipione 卡](../persons/cardinal-borghese-ch1.md)，正文链接不自动成边 |"
+          }
+        },
+        {
+          "label": "收藏标识",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1214,
+            "quote": "| 收藏标识 | Q683074（Borghese Collection） | S6 P1830 指向此项，标签已读；normal、无限定词与引用，只保留历史收藏关联线索，不认定全部现馆藏的产权 |"
+          }
+        },
+        {
+          "label": "外部标识",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1215,
+            "quote": "| 外部标识 | Wikidata Q241133；GND 119194368；VIAF 2385145857057122921148、32801181 | S6；两项 VIAF 并列，不静默合并。相应引用包含检索日期／VIAF 来源，原站未独立核对 |"
+          }
+        },
+        {
+          "label": "时期",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1219,
+            "quote": "| 时期 | 行动者与内容 | 依据 |"
+          }
+        },
+        {
+          "label": "本章印刷页 5、15",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1221,
+            "quote": "| 本章印刷页 5、15 | 家族宅邸容纳博洛尼亚画家作品；Haskell 将统治家族的赞助能力与可用财源联系。这是作者的历史解释，不能化为所有成员的统一属性 | S1 L111–116；S2 L585–590 |"
+          }
+        },
+        {
+          "label": "1605 年起",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1222,
+            "quote": "| 1605 年起 | Camillo 成为保禄五世，家族在罗马的地位上升；Scipione 成为突出收藏赞助人 | S7 |"
+          }
+        },
+        {
+          "label": "1607–1613 年及后续",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1223,
+            "quote": "| 1607–1613 年及后续 | 别墅工程先由 Flaminio Ponzio 主持，Giovanni Vasanzio 接续；属特定营建活动，不能据姓氏归给每位家族成员 | S7 |"
+          }
+        },
+        {
+          "label": "1770 年起",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1224,
+            "quote": "| 1770 年起 | Marcantonio IV 推动装饰改造，Antonio Asprucci 主持 | S7 |"
+          }
+        },
+        {
+          "label": "1807 年",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1225,
+            "quote": "| 1807 年 | Camillo Borghese 向拿破仑出售古代雕塑，造成旧藏迁出 | S7；数量及每件作品的去向未在本卡扩填 |"
+          }
+        },
+        {
+          "label": "1833／1902 年",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1226,
+            "quote": "| 1833／1902 年 | 收藏的继承约束与国家购藏是不同事件；据此不能把 WD 无日期的 owns 当作当前产权 | S8 首页及 1833 条 |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[希皮奥内·博尔盖塞枢机（Cardinal Scipione Borghese）](../persons/cardinal-borghese-ch1.md)",
+          "target_links": [
+            {
+              "text": "希皮奥内·博尔盖塞枢机（Cardinal Scipione Borghese）",
+              "path_raw": "../persons/cardinal-borghese-ch1.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "希皮奥内·卡法雷利·博尔盖塞以亲缘与改姓进入博尔盖塞家族；本边只记成员身份；原断言与证据见发出端卡片“希皮奥内·博尔盖塞枢机（Cardinal Scipione Borghese）”：[来源](https://galleriaborghese.cultura.gov.it/il-museo/la-villa/)；src-47965a47c8c3ac07；博尔盖塞家族卡 S7；Scipione 段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1239,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [希皮奥内·博尔盖塞枢机（Cardinal Scipione Borghese）](../persons/cardinal-borghese-ch1.md) | 希皮奥内·卡法雷利·博尔盖塞以亲缘与改姓进入博尔盖塞家族；本边只记成员身份；原断言与证据见发出端卡片“希皮奥内·博尔盖塞枢机（Cardinal Scipione Borghese）”：[来源](https://galleriaborghese.cultura.gov.it/il-museo/la-villa/)；src-47965a47c8c3ac07；博尔盖塞家族卡 S7；Scipione 段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[保罗·博尔盖塞（Paolo Borghese）](../persons/paolo-borghese.md)",
+          "target_links": [
+            {
+              "text": "保罗·博尔盖塞（Paolo Borghese）",
+              "path_raw": "../persons/paolo-borghese.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "Paolo Borghese是Marcantonio II Borghese与Camilla Orsini之子，属于博尔盖塞家族；时间：约1622／1624–1646；角色：博尔盖塞家族成员；范围：只表示家族归属，不与1904–1985年同名人物混同；原断言与证据见发出端卡片“保罗·博尔盖塞（Paolo Borghese）”：[来源](https://en.wikipedia.org/wiki/Paolo_Borghese_(1622%E2%80%931646))；src-fb8c5accc4b97f5c；导言与家庭段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1240,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [保罗·博尔盖塞（Paolo Borghese）](../persons/paolo-borghese.md) | Paolo Borghese是Marcantonio II Borghese与Camilla Orsini之子，属于博尔盖塞家族；时间：约1622／1624–1646；角色：博尔盖塞家族成员；范围：只表示家族归属，不与1904–1985年同名人物混同；原断言与证据见发出端卡片“保罗·博尔盖塞（Paolo Borghese）”：[来源](https://en.wikipedia.org/wiki/Paolo_Borghese_(1622%E2%80%931646))；src-fb8c5accc4b97f5c；导言与家庭段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[保禄五世（Paul V）](../persons/paul-v.md)",
+          "target_links": [
+            {
+              "text": "保禄五世（Paul V）",
+              "path_raw": "../persons/paul-v.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "世俗名卡米洛·博尔盖塞，属于博尔盖塞家族；教皇职务与家族身份分开；原断言与证据见发出端卡片“保禄五世（Paul V）”：[来源](https://galleriaborghese.cultura.gov.it/il-museo/la-villa/)；src-47965a47c8c3ac07；家族卡 S7；馆方家族上升与保禄五世段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1241,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [保禄五世（Paul V）](../persons/paul-v.md) | 世俗名卡米洛·博尔盖塞，属于博尔盖塞家族；教皇职务与家族身份分开；原断言与证据见发出端卡片“保禄五世（Paul V）”：[来源](https://galleriaborghese.cultura.gov.it/il-museo/la-villa/)；src-47965a47c8c3ac07；家族卡 S7；馆方家族上升与保禄五世段 |"
+          }
+        }
+      ],
+      "count": 3,
+      "section_notes": [],
+      "frontmatter_relation_keys": [],
+      "frontmatter_relation_observations": []
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 5；OCR L111–116",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1147,
+            "quote": "  location: 第一章；印刷页 5；OCR L111–116"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "本章把 Borghese 与其他家族的城乡宅邸列为博洛尼亚画家早期绘画和壁画的安置场所。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1148,
+            "quote": "  sentence_summary: 本章把 Borghese 与其他家族的城乡宅邸列为博洛尼亚画家早期绘画和壁画的安置场所。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1149,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1150,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1151,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 111–116; print pp. 5",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1152,
+            "quote": "    source_span: lines 111–116; print pp. 5"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1153,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 111–116\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1154,
+            "quote": "  - source_span: \"lines 111–116\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1155,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 15；OCR L585–590",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1163,
+            "quote": "  location: 第一章；印刷页 15；OCR L585–590"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "Borghese 与 Barberini 家族为大额艺术赞助的例子。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1164,
+            "quote": "  sentence_summary: Borghese 与 Barberini 家族为大额艺术赞助的例子。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1165,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1166,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1167,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 585–590; print pp. 15",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1168,
+            "quote": "    source_span: lines 585–590; print pp. 15"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1169,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 585–590\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1170,
+            "quote": "  - source_span: \"lines 585–590\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1171,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "导言身份段；REV-034 初步对齐，非全文补足",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1179,
+            "quote": "  location: 导言身份段；REV-034 初步对齐，非全文补足"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "罗马教皇赞助背景中的博尔盖塞家族；不与城市、宫殿或枢机个人混同。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1180,
+            "quote": "  sentence_summary: 罗马教皇赞助背景中的博尔盖塞家族；不与城市、宫殿或枢机个人混同。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "labels／descriptions／P31／适用身份字段及 enwiki sitelink；判断范围见正文",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1182,
+            "quote": "  location: labels／descriptions／P31／适用身份字段及 enwiki sitelink；判断范围见正文"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "罗马教皇赞助背景中的博尔盖塞家族；不与城市、宫殿或枢机个人混同。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1183,
+            "quote": "  sentence_summary: 罗马教皇赞助背景中的博尔盖塞家族；不与城市、宫殿或枢机个人混同。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "完整阅读信息框、导言、Borghese (Borghesi) of Siena、Borghese of Rome、成员列表、References、Sources 及图注",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1185,
+            "quote": "  location: 完整阅读信息框、导言、Borghese (Borghesi) of Siena、Borghese of Rome、成员列表、References、Sources 及图注"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "锡耶纳与罗马的家族历史、联姻和后期支系；创始人、年代与继承说法须与字段和馆方资料分别核对，未整体接收。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1186,
+            "quote": "  sentence_summary: 锡耶纳与罗马的家族历史、联姻和后期支系；创始人、年代与继承说法须与字段和馆方资料分别核对，未整体接收。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "labels；P31/P580、P1705、P937、P495、P1830、P112、P227、P214；逐声明核限定词、rank 与引用",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1188,
+            "quote": "  location: labels；P31/P580、P1705、P937、P495、P1830、P112、P227、P214；逐声明核限定词、rank 与引用"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "原语名 Borghese、锡耶纳地域与收藏对象标识可限定采用；P112 与百科创始人不同，P1830 无年代，不自动认定现所有权。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1189,
+            "quote": "  sentence_summary: 原语名 Borghese、锡耶纳地域与收藏对象标识可限定采用；P112 与百科创始人不同，P1830 无年代，不自动认定现所有权。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "Vicende e fasi costruttive della Villa 正文，起源／营建、1770 年改造、1807 年销售段",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1191,
+            "quote": "  location: Vicende e fasi costruttive della Villa 正文，起源／营建、1770 年改造、1807 年销售段"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "馆方将家族上升与保禄五世、Scipione 联系；记录 1607 年起营建、后期改造及 1807 年古代雕塑出售，须区分家族与各代行动者。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1192,
+            "quote": "  sentence_summary: 馆方将家族上升与保禄五世、Scipione 联系；记录 1607 年起营建、后期改造及 1807 年古代雕塑出售，须区分家族与各代行动者。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "首页说明；Inventari e Descrizioni 的 1607、Ante 1633、1833 条及 1902 年购藏说明",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1194,
+            "quote": "  location: 首页说明；Inventari e Descrizioni 的 1607、Ante 1633、1833 条及 1902 年购藏说明"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "馆方说明通过历次清册追踪作品进出，1833 年 fidecommisso 与 1902 年国家购藏为不同节点；档案简介不是原件已读。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1195,
+            "quote": "  sentence_summary: 馆方说明通过历次清册追踪作品进出，1833 年 fidecommisso 与 1902 年国家购藏为不同节点；档案简介不是原件已读。"
+          }
+        }
+      ],
+      "source_record_count": 30,
+      "continuation_lines": [
+        {
+          "line": 1156,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1156,
+            "quote": "      This essentia] pattern, which will have to be expanded and modified in later pages,"
+          }
+        },
+        {
+          "line": 1157,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1157,
+            "quote": "      determined the sites of the more significant works of modern art in Rome. There were,"
+          }
+        },
+        {
+          "line": 1158,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1158,
+            "quote": "      first, the great town and country houses, all of which—Aldôbrandini, Peretti, Borghese"
+          }
+        },
+        {
+          "line": 1159,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1159,
+            "quote": "      and so on—contained early pictures and frescoes by the Bolognese painters. Secondly,"
+          }
+        },
+        {
+          "line": 1160,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1160,
+            "quote": "      there were the churches. The most important was naturally St Peter’s, whose decoration"
+          }
+        },
+        {
+          "line": 1161,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1161,
+            "quote": "      was under the direct supervision of the Pope, but there were many others which were"
+          }
+        },
+        {
+          "line": 1172,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1172,
+            "quote": "      supplanted its favoured artists. And underlying this was one constant threat. Only the"
+          }
+        },
+        {
+          "line": 1173,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1173,
+            "quote": "      family that actually had its hand in the treasury was able to provide patronage on the"
+          }
+        },
+        {
+          "line": 1174,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1174,
+            "quote": "      enormous scale that was associated with ruling clans such as the Borghese and the"
+          }
+        },
+        {
+          "line": 1175,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1175,
+            "quote": "      Barberini. Should there be, for some reason or another, any financial restriction, it was"
+          }
+        },
+        {
+          "line": 1176,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1176,
+            "quote": "      obvious that a very large number of artists, previously engaged in regular employment,"
+          }
+        },
+        {
+          "line": 1177,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1177,
+            "quote": "      would be thrown on to the market."
+          }
+        }
+      ],
+      "figure_observations": [],
+      "figure_observation_count": 0,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 1135,
+        "quote": "原文件 SHA-256：`77a00326e9e6493b8ca80cfd144bd79509dd7f07928496452d1e95b366ece362`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1209,
+          "quote": "| 字段 | 当前内容 | 依据与限制 |"
+        }
+      },
+      {
+        "label": "名称",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1211,
+          "quote": "| 名称 | Borghese；英文 House of Borghese / Borghese family，历史拼法 Borghesi | S5；S6 P1705：意大利语 Borghese，normal，无声明引用 |"
+        }
+      },
+      {
+        "label": "性质与地域",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1212,
+          "quote": "| 性质与地域 | 贵族家族；锡耶纳起源，在罗马发展 | S7；S6 P31→Q13417114，P495/P937→Q2751（Siena）标签已核；P937 引捷克国家图书馆记录，原站未读 |"
+        }
+      },
+      {
+        "label": "教皇与赞助人",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1213,
+          "quote": "| 教皇与赞助人 | 卡米洛·博尔盖塞，即保禄五世（Camillo Borghese / Paul V）；希皮奥内·卡法雷利·博尔盖塞（Scipione Caffarelli Borghese） | S7；已有 [Paul V](../persons/paul-v.md) 与 [Scipione 卡](../persons/cardinal-borghese-ch1.md)，正文链接不自动成边 |"
+        }
+      },
+      {
+        "label": "收藏标识",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1214,
+          "quote": "| 收藏标识 | Q683074（Borghese Collection） | S6 P1830 指向此项，标签已读；normal、无限定词与引用，只保留历史收藏关联线索，不认定全部现馆藏的产权 |"
+        }
+      },
+      {
+        "label": "外部标识",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1215,
+          "quote": "| 外部标识 | Wikidata Q241133；GND 119194368；VIAF 2385145857057122921148、32801181 | S6；两项 VIAF 并列，不静默合并。相应引用包含检索日期／VIAF 来源，原站未独立核对 |"
+        }
+      },
+      {
+        "label": "时期",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1219,
+          "quote": "| 时期 | 行动者与内容 | 依据 |"
+        }
+      },
+      {
+        "label": "本章印刷页 5、15",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1221,
+          "quote": "| 本章印刷页 5、15 | 家族宅邸容纳博洛尼亚画家作品；Haskell 将统治家族的赞助能力与可用财源联系。这是作者的历史解释，不能化为所有成员的统一属性 | S1 L111–116；S2 L585–590 |"
+        }
+      },
+      {
+        "label": "1605 年起",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1222,
+          "quote": "| 1605 年起 | Camillo 成为保禄五世，家族在罗马的地位上升；Scipione 成为突出收藏赞助人 | S7 |"
+        }
+      },
+      {
+        "label": "1607–1613 年及后续",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1223,
+          "quote": "| 1607–1613 年及后续 | 别墅工程先由 Flaminio Ponzio 主持，Giovanni Vasanzio 接续；属特定营建活动，不能据姓氏归给每位家族成员 | S7 |"
+        }
+      },
+      {
+        "label": "1770 年起",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1224,
+          "quote": "| 1770 年起 | Marcantonio IV 推动装饰改造，Antonio Asprucci 主持 | S7 |"
+        }
+      },
+      {
+        "label": "1807 年",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1225,
+          "quote": "| 1807 年 | Camillo Borghese 向拿破仑出售古代雕塑，造成旧藏迁出 | S7；数量及每件作品的去向未在本卡扩填 |"
+        }
+      },
+      {
+        "label": "1833／1902 年",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1226,
+          "quote": "| 1833／1902 年 | 收藏的继承约束与国家购藏是不同事件；据此不能把 WD 无日期的 owns 当作当前产权 | S8 首页及 1833 条 |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "doc_id",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1150,
+              "quote": "    doc_id: patrons-and-painters"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1166,
+              "quote": "    doc_id: patrons-and-painters"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1149,
+              "quote": "  evidence_ref:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1165,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 8,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1147,
+              "quote": "  location: 第一章；印刷页 5；OCR L111–116"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1163,
+              "quote": "  location: 第一章；印刷页 15；OCR L585–590"
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1153,
+              "quote": "  original_quotes:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1169,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 8,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1148,
+              "quote": "  sentence_summary: 本章把 Borghese 与其他家族的城乡宅邸列为博洛尼亚画家早期绘画和壁画的安置场所。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1164,
+              "quote": "  sentence_summary: Borghese 与 Barberini 家族为大额艺术赞助的例子。"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1151,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1167,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1152,
+              "quote": "    source_span: lines 111–116; print pp. 5"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1154,
+              "quote": "  - source_span: \"lines 111–116\""
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1155,
+              "quote": "    text: |2-"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1171,
+              "quote": "    text: |2-"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-02-family-L1137-1248",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1144,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 123
+}

@@ -1,0 +1,4110 @@
+{
+ "canonical_total": 67,
+ "used": 63,
+ "unused": [
+  "cited_by",
+  "compiler_of",
+  "subject_of",
+  "translation_of"
+ ],
+ "counts": {
+  "created_by": 1349,
+  "introduced_by": 341,
+  "influenced_by": 202,
+  "associated_institution": 172,
+  "published_by": 149,
+  "member_of": 147,
+  "derived_from": 127,
+  "part_of": 125,
+  "creator_of": 110,
+  "illustrated_by": 102,
+  "operated_by": 96,
+  "located_at": 88,
+  "associated_person": 87,
+  "authored_by": 79,
+  "influenced": 69,
+  "commissioned_by": 63,
+  "predecessor_of": 62,
+  "successor_of": 58,
+  "contains": 58,
+  "contributed_by": 57,
+  "author_of": 53,
+  "renamed_from": 48,
+  "uses_procedure": 45,
+  "text_author_of": 45,
+  "supported_by": 38,
+  "instantiates": 37,
+  "has_subject": 31,
+  "replaces": 30,
+  "illustrator_of": 30,
+  "exemplified_by": 26,
+  "text_authored_by": 24,
+  "includes_unit": 23,
+  "commentary_by": 21,
+  "challenged_by": 19,
+  "commentator_on": 18,
+  "variant_of": 17,
+  "contributor_to": 16,
+  "challenges_claim": 15,
+  "commissioner_of": 15,
+  "occurred_at": 15,
+  "hosted_by": 14,
+  "visualizes": 14,
+  "operates": 12,
+  "popularized_by": 10,
+  "host_of": 10,
+  "compiled_by": 8,
+  "publisher_of": 8,
+  "associated_work": 8,
+  "visualized_in": 7,
+  "name_authority_for": 7,
+  "location_of": 6,
+  "cites": 6,
+  "merged_into": 6,
+  "operationalizes": 4,
+  "operationalized_by": 4,
+  "scene_of": 4,
+  "same_as": 3,
+  "introducer_of": 3,
+  "source_of": 3,
+  "procedure_used_by": 3,
+  "supports_claim": 2,
+  "disambiguates": 1,
+  "popularizer_of": 1
+ },
+ "gap_notes": [
+  {
+   "note": "缺 student_of 谓词。",
+   "count": 3,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s03",
+     "rid": "ch14-s03-r01"
+    },
+    {
+     "chapter": "ch14",
+     "section": "ch14-s03",
+     "rid": "ch14-s03-r02"
+    },
+    {
+     "chapter": "ch14",
+     "section": "ch14-s10",
+     "rid": "ch14-s10-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺 competes_with 谓词。",
+   "count": 2,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s02",
+     "rid": "ch14-s02-r02"
+    },
+    {
+     "chapter": "ch14",
+     "section": "ch14-s09",
+     "rid": "ch14-s09-r02"
+    }
+   ]
+  },
+  {
+   "note": "原文陈述的是「石器时代结束」与「文明社会出现」在时间上大致吻合，属同期／时间吻合关系；67 条正式谓词里没有 concurrent_with、overlaps_in_time 一类，occurred_at 只接地点，故落 null，不挪用 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch01"
+   ],
+   "samples": [
+    {
+     "chapter": "ch01",
+     "section": "ch01-s01",
+     "rid": "ch01-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "原文是「得名于」——命名上的来源关系；67 条正式谓词只有 name_authority_for（命名权威方）、located_at（位于），前者指授权命名者、后者指空间位置，都不等于「名称取自某地」。故落 null。",
+   "count": 1,
+   "chapters": [
+    "ch01"
+   ],
+   "samples": [
+    {
+     "chapter": "ch01",
+     "section": "ch01-s04",
+     "rid": "ch01-s04-r01"
+    }
+   ]
+  },
+  {
+   "note": "「事件—参与者」在 67 条正式谓词里没有条目；受控表只有 legacy_generic_types 里的 involves_person（旧通用谓词，非正式），故不建边、不挪用 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch02"
+   ],
+   "samples": [
+    {
+     "chapter": "ch02",
+     "section": "ch02-s01",
+     "rid": "ch02-s01-r09"
+    }
+   ]
+  },
+  {
+   "note": "原文说乌鲁克文化与早期苏美尔文明「有重叠」，受控 73 条无 overlap／contemporary 谓词，不硬塞 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch02"
+   ],
+   "samples": [
+    {
+     "chapter": "ch02",
+     "section": "ch02-s01",
+     "rid": "ch02-s01-r10"
+    }
+   ]
+  },
+  {
+   "note": "印章的功能原文明确说「尚未确定」，两种猜测（宗教护身符／辨别商品）都不能写成正式关系；无谓词可用，故不建边。",
+   "count": 1,
+   "chapters": [
+    "ch02"
+   ],
+   "samples": [
+    {
+     "chapter": "ch02",
+     "section": "ch02-s05",
+     "rid": "ch02-s05-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺「共享同一社会身份／被归入同一阶层」的谓词：67 条里没有 identity 或 class-membership 类关系，member_of 只适用于组织成员，用它会把阶层写成机构。",
+   "count": 1,
+   "chapters": [
+    "ch03"
+   ],
+   "samples": [
+    {
+     "chapter": "ch03",
+     "section": "ch03-s01",
+     "rid": "ch03-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺「书体是既有字母系统的变体／演化形态」的谓词：原文只说「创造了更多被称为安色尔字体的圆形文字」，「更多」指增补还是变体未定，variant_of 与 derived_from 都会替原文下判断，故留空。",
+   "count": 1,
+   "chapters": [
+    "ch03"
+   ],
+   "samples": [
+    {
+     "chapter": "ch03",
+     "section": "ch03-s03",
+     "rid": "ch03-s03-r02"
+    }
+   ]
+  },
+  {
+   "note": "缺「以某人之名命名」的谓词：67 条里 name_authority_for 指命名权威（谁有权定名），不是「被命名」；renamed_from 只适用于新旧名的更替，用它会把「命名」写成「改名」。",
+   "count": 1,
+   "chapters": [
+    "ch03"
+   ],
+   "samples": [
+    {
+     "chapter": "ch03",
+     "section": "ch03-s07",
+     "rid": "ch03-s07-r04"
+    }
+   ]
+  },
+  {
+   "note": "原文本句是「容易让人回想起罗马的克尔利斯椅」，属形制类比／类型学联想，不是发生学上的来源；受控 67 条无 reminiscent_of／typologically_related 谓词，故不挪用 derived_from。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s03",
+     "rid": "ch04-s03-r08"
+    }
+   ]
+  },
+  {
+   "note": "原文是「芒福德认为时钟是……重大发明」，属学者对器物的评价性论断；受控表的 supports_claim／challenges_claim 要求一端为 claim 类知识元，本小节未把「论断」立为知识元，故记缺口而不硬建边。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s03",
+     "rid": "ch04-s03-r09"
+    }
+   ]
+  },
+  {
+   "note": "原文把马镫、马具、颈圈并列为「从中国传入欧洲」的技术，属技术传播关系；受控 67 条无 diffused_from／transmitted_from 谓词（derived_from 指形制来源，不指地域传播）。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s03",
+     "rid": "ch04-s03-r10"
+    }
+   ]
+  },
+  {
+   "note": "原文「格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范」是「以……为典范」的援引关系；受控表有 exemplified_by（以实例说明）但方向相反、语义不同，无「援引为典范」谓词。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s04",
+     "rid": "ch04-s04-r06"
+    }
+   ]
+  },
+  {
+   "note": "原文「（泥金手绘本）也像古腾堡版本的《圣经》一样成为首批印制书的模板」，是「同为模板」的并列／类比，不是同一物也不互为来源；受控 67 条有 same_as 但要求同一实体，故不用，记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s05",
+     "rid": "ch04-s05-r07"
+    }
+   ]
+  },
+  {
+   "note": "原文说该诗集由「一个女修道院编撰」，写本制作在缮写室完成，但本小节并未直说该诗集出自缮写室；「修道院编撰」与「缮写室制作」之间缺一个中间环节，且无「编撰机构＝缮写室」的正式谓词，故不建边。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s05",
+     "rid": "ch04-s05-r08"
+    }
+   ]
+  },
+  {
+   "note": "原文「他于 610 年昭示了宗教经典《古兰经》」是「降示／启示」关系；受控 67 条无 revealed_to／revealed_by，也不宜用 authored_by（经典在教义上非人力著作）。记缺口，不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s08",
+     "rid": "ch04-s08-r01"
+    }
+   ]
+  },
+  {
+   "note": "原文「他师从本特·艾巴瑞」是师生关系；受控 67 条无 taught_by／student_of（influenced_by 过弱且不表师承），记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s08",
+     "rid": "ch04-s08-r07"
+    }
+   ]
+  },
+  {
+   "note": "原文只说纸张「表面比羊皮纸更为光滑」「有助于精致草写体的传播扩散」；待补的真实关系是「纸张—书体载体」，受控表无 medium_of／written_on 谓词，故不建边（不用 related_to 兜底）。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s08",
+     "rid": "ch04-s08-r09"
+    }
+   ]
+  },
+  {
+   "note": "原文「这种陶罐逐渐在佛罗伦萨……生产制造」是「产地」关系；受控表 located_at 指存放／所在而非生产地，occurred_at 要求事件类主语，器类无产地谓词（无 produced_at／manufactured_in）。记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s09",
+     "rid": "ch04-s09-r04"
+    }
+   ]
+  },
+  {
+   "note": "原文「随后又传播至西西里岛首府巴勒莫」，是器物／工艺的传播关系；受控 67 条无 spread_to／transmitted_to（derived_from 不表地域传播）。记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s09",
+     "rid": "ch04-s09-r05"
+    }
+   ]
+  },
+  {
+   "note": "原文「兄弟几人还构思了一些乐器：一种是水力驱动的风琴」，是「构思／设想」关系；受控表有 created_by 但原文用「构思（预想）」而非造出，需保留「想到」与「做出」的强度差异，故记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch04"
+   ],
+   "samples": [
+    {
+     "chapter": "ch04",
+     "section": "ch04-s10",
+     "rid": "ch04-s10-r10"
+    }
+   ]
+  },
+  {
+   "note": "受控 67 条谓词中没有「限制／阻碍／制约」(constrains) 一类：原文「受到种姓制度的阻碍」是负面制约关系，用 influenced_by 会反转语义，故记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch05"
+   ],
+   "samples": [
+    {
+     "chapter": "ch05",
+     "section": "ch05-s01",
+     "rid": "ch05-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "受控表有 uses_procedure（用于工序），但没有「使用某器物／工具」(uses_tool)：「定窑……使用了呈阶梯式叠置的筒形窑具」是窑场对窑具的使用，硬套 uses_procedure 会把器物误当流程。",
+   "count": 1,
+   "chapters": [
+    "ch05"
+   ],
+   "samples": [
+    {
+     "chapter": "ch05",
+     "section": "ch05-s03",
+     "rid": "ch05-s03-r07"
+    }
+   ]
+  },
+  {
+   "note": "缺「由某种材料制成／以某物为原料」(uses_material) 谓词：喷火器与火药是材料—器物关系，67 条里只有 uses_procedure（流程）、part_of（部分），都不合。",
+   "count": 1,
+   "chapters": [
+    "ch05"
+   ],
+   "samples": [
+    {
+     "chapter": "ch05",
+     "section": "ch05-s03",
+     "rid": "ch05-s03-r08"
+    }
+   ]
+  },
+  {
+   "note": "与 s01 同一缺口：种姓制度对生产力与工匠地位是「限制／压制」，67 条谓词无 constrains／limits；用 influenced_by 会把负面约束写成中性影响，故记缺口而不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch05"
+   ],
+   "samples": [
+    {
+     "chapter": "ch05",
+     "section": "ch05-s07",
+     "rid": "ch05-s07-r07"
+    }
+   ]
+  },
+  {
+   "note": "同一缺口（s03 已记）：陶工对模具是「使用工具」，67 条只有 uses_procedure，没有 uses_tool；「用来制造碗的基本形状的陶土模具」无法与使用方建边。",
+   "count": 1,
+   "chapters": [
+    "ch05"
+   ],
+   "samples": [
+    {
+     "chapter": "ch05",
+     "section": "ch05-s09",
+     "rid": "ch05-s09-r05"
+    }
+   ]
+  },
+  {
+   "note": "本应有的「取代／继承」关系无法确认：原文句子在「他们最终被图勒（Thule）的原始因纽特人」处被截断，缺谓语（应为「取代」）与后续宾语，方向与时间都只能推测，故 predicate=null 而不硬填 replaces。",
+   "count": 1,
+   "chapters": [
+    "ch05"
+   ],
+   "samples": [
+    {
+     "chapter": "ch05",
+     "section": "ch05-s10",
+     "rid": "ch05-s10-r02"
+    }
+   ]
+  },
+  {
+   "note": "缺「材料／装药供给于武器」的谓词：受控表只有 uses_procedure、part_of、source_of 等，均不能表达「火药作为发射药装填于火炮」。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s01",
+     "rid": "ch06-s01-r07"
+    }
+   ]
+  },
+  {
+   "note": "缺「得名于／以…命名」谓词：受控表有 name_authority_for，但指命名权威（机构对人名／地名的权威），不能表达「器物名取自建筑名」。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s05",
+     "rid": "ch06-s05-r06"
+    }
+   ]
+  },
+  {
+   "note": "缺「以某字体／字型排印」的谓词：uses_procedure 的宾语须是工序，字体是术语而非可执行流程；part_of 方向相反。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s10",
+     "rid": "ch06-s10-r06"
+    }
+   ]
+  },
+  {
+   "note": "缺「竞争／同业对抗」谓词：受控表有 challenges_claim、challenged_by，但仅用于主张层面，不能表达企业间的市场竞争。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s11",
+     "rid": "ch06-s11-r06"
+    }
+   ]
+  },
+  {
+   "note": "缺「相关／共变／互为条件」谓词：受控表有 influenced／influenced_by（单向因果），会把原文的「相伴相生」误写成因果，故留空。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s13",
+     "rid": "ch06-s13-r05"
+    }
+   ]
+  },
+  {
+   "note": "缺「军事攻击／征服」谓词：受控表只有 challenges_claim 与 challenged_by（限于主张层面），无法表达武力进攻。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s14",
+     "rid": "ch06-s14-r08"
+    }
+   ]
+  },
+  {
+   "note": "缺「类比／可比」谓词：受控表没有 comparison／analogous_to；原文亦未指定方向，故 predicate=null 且不强行定向。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s14",
+     "rid": "ch06-s14-r09"
+    }
+   ]
+  },
+  {
+   "note": "缺「交战／军事对抗」谓词：受控表只有 challenges_claim（主张层面），不能表达国家间战争。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s17",
+     "rid": "ch06-s17-r05"
+    }
+   ]
+  },
+  {
+   "note": "缺「军备竞赛／同业竞争」谓词：受控谓词无 competition 类项。",
+   "count": 1,
+   "chapters": [
+    "ch06"
+   ],
+   "samples": [
+    {
+     "chapter": "ch06",
+     "section": "ch06-s17",
+     "rid": "ch06-s17-r06"
+    }
+   ]
+  },
+  {
+   "note": "缺「统治者授予／让渡权力给机构」类谓词：受控表无 grant/authorize/delegate_to，commission 系只覆盖委托制作，故留 null。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s01",
+     "rid": "ch07-s01-r01"
+    }
+   ]
+  },
+  {
+   "note": "缺「征服／击败／吞并」类谓词：challenged_by 只表示提出挑战，不含领土吞并与政权终结；conquered_by 未在受控表内，故留 null 不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s02",
+     "rid": "ch07-s02-r05"
+    }
+   ]
+  },
+  {
+   "note": "缺「使用／率先采用器物」谓词：uses_procedure 的客体必须是工序，procedure_used_by 方向相反（工序→使用者）；人物或人群对器物的直接使用无谓词可用，故留 null。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s07",
+     "rid": "ch07-s07-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺「字体／材料被用于某出版物」的谓词：uses_procedure 只覆盖工具对工序，visualized_in 是图像对载体，applied_to 未在受控表内；此为全书排印史的高频关系，属明确缺口。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s09",
+     "rid": "ch07-s09-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺「功能类比／同构」谓词：受控表有 same_as（同一）与 variant_of（变体），都不含「不同时空中的功能等价」，用 same_as 会把类比写成同一，故留 null。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s11",
+     "rid": "ch07-s11-r05"
+    }
+   ]
+  },
+  {
+   "note": "缺「技术／器物传入某地」的谓词：introduced_by 只覆盖「某物由某人引入」（物→人），introduced_to 不存在；本节只有接受地没有引入者，方向无法落成受控谓词。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s13",
+     "rid": "ch07-s13-r04"
+    }
+   ]
+  },
+  {
+   "note": "缺「技术被掠取／移植到他地」的谓词：受控表无 transferred_to／looted_by，introduced_by 只覆盖「某物由某人引入」且语义为和平引入，故留 null。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s15",
+     "rid": "ch07-s15-r04"
+    }
+   ]
+  },
+  {
+   "note": "缺「条约签署／缔约方」谓词：text_authored_by 只覆盖文本作者，signed_by／party_to 均不在受控表内，故留 null。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s16",
+     "rid": "ch07-s16-r02"
+    }
+   ]
+  },
+  {
+   "note": "缺「以某技术／工具印制某出版物」的谓词：procedure_used_by 方向为工序→使用者，且印刷术与活字是手段而非使用者；printed_with 不在受控表内。",
+   "count": 1,
+   "chapters": [
+    "ch07"
+   ],
+   "samples": [
+    {
+     "chapter": "ch07",
+     "section": "ch07-s17",
+     "rid": "ch07-s17-r03"
+    }
+   ]
+  },
+  {
+   "note": "「A改良B」在67条正式谓词里无对应；derived_from会把人物误当作品来源，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s01",
+     "rid": "ch08-s01-r01"
+    }
+   ]
+  },
+  {
+   "note": "「竞争对手」是无向关系，受控表无 competes_with；不用 challenged_by 强加方向。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s01",
+     "rid": "ch08-s01-r09"
+    }
+   ]
+  },
+  {
+   "note": "缺「效率优于」谓词；successor_of 会补出原文没有的替代关系。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s01",
+     "rid": "ch08-s01-r11"
+    }
+   ]
+  },
+  {
+   "note": "「场景并列」在受控表无对应谓词；part_of 会补出原文没有的层级。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s38",
+     "rid": "ch08-s38-r01"
+    }
+   ]
+  },
+  {
+   "note": "「相邻场景」无正式谓词；successor_of 会误把印刷顺序当作历史继承。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s39",
+     "rid": "ch08-s39-r01"
+    }
+   ]
+  },
+  {
+   "note": "「新奇字体并列」无正式谓词；variant_of 会补出原文没有的派生关系。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s40",
+     "rid": "ch08-s40-r02"
+    }
+   ]
+  },
+  {
+   "note": "「相似而有区别」在受控表无谓词；successor_of 会补出原文没有的先后。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s47",
+     "rid": "ch08-s47-r04"
+    }
+   ]
+  },
+  {
+   "note": "「遗作—整理出版者」无正式谓词；published_by 会把作者误写为出版者。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s50",
+     "rid": "ch08-s50-r05"
+    }
+   ]
+  },
+  {
+   "note": "「机构接管机构」在67条正式谓词里无对应；member_of 会改变原文所述关系。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s52",
+     "rid": "ch08-s52-r04"
+    }
+   ]
+  },
+  {
+   "note": "「同类组织并列」无正式谓词；predecessor_of 会补出原文没有的继承。",
+   "count": 1,
+   "chapters": [
+    "ch08"
+   ],
+   "samples": [
+    {
+     "chapter": "ch08",
+     "section": "ch08-s53",
+     "rid": "ch08-s53-r07"
+    }
+   ]
+  },
+  {
+   "note": "「器物—制造（批量生产）者」在 67 条里没有 manufactured_by / produced_by：created_by 指创作行为，published_by 指出版发行，都不覆盖「以设计师为名由厂商生产」这层。",
+   "count": 1,
+   "chapters": [
+    "ch09"
+   ],
+   "samples": [
+    {
+     "chapter": "ch09",
+     "section": "ch09-s03",
+     "rid": "ch09-s03-r02"
+    }
+   ]
+  },
+  {
+   "note": "原句把「空想家」扶手椅归在「艾哈德公司的产品」语境之下，但企业与单件器物的从属关系在 67 条里只有 created_by（创作）与 includes_unit（集合→成员），「企业出品单件产品」没有谓词。",
+   "count": 1,
+   "chapters": [
+    "ch09"
+   ],
+   "samples": [
+    {
+     "chapter": "ch09",
+     "section": "ch09-s05",
+     "rid": "ch09-s05-r07"
+    }
+   ]
+  },
+  {
+   "note": "「学生—老师」的师承关系在 67 条里没有 student_of / teacher_of / taught_by；influenced_by 只表示影响，不能替代受业关系。",
+   "count": 1,
+   "chapters": [
+    "ch09"
+   ],
+   "samples": [
+    {
+     "chapter": "ch09",
+     "section": "ch09-s07",
+     "rid": "ch09-s07-r04"
+    }
+   ]
+  },
+  {
+   "note": "同上：企业量产器物缺少 produced_by/manufactured_by，created_by 只能指向设计者，无法同时表达「公司生产」。",
+   "count": 1,
+   "chapters": [
+    "ch09"
+   ],
+   "samples": [
+    {
+     "chapter": "ch09",
+     "section": "ch09-s09",
+     "rid": "ch09-s09-r06"
+    }
+   ]
+  },
+  {
+   "note": "原文只说皮尔斯公司「从米莱斯那里购买了」《泡泡》，受控表无「购自／来源」谓词；不硬塞 created_by（购买不等于创作），故留空谓词。",
+   "count": 1,
+   "chapters": [
+    "ch09"
+   ],
+   "samples": [
+    {
+     "chapter": "ch09",
+     "section": "ch09-s14",
+     "rid": "ch09-s14-r05"
+    }
+   ]
+  },
+  {
+   "note": "缺「外包／代工生产」谓词：主语为委托方（商行），宾语为承制方（杰弗里公司），受控表中最接近的 produced_by 方向相反且不存在。",
+   "count": 1,
+   "chapters": [
+    "ch10"
+   ],
+   "samples": [
+    {
+     "chapter": "ch10",
+     "section": "ch10-s02",
+     "rid": "ch10-s02-r15"
+    }
+   ]
+  },
+  {
+   "note": "缺「委托制造／代工」谓词：中心语是设计方（世纪行会），宾语是承制商（杰弗里公司），67 条中无对应。",
+   "count": 1,
+   "chapters": [
+    "ch10"
+   ],
+   "samples": [
+    {
+     "chapter": "ch10",
+     "section": "ch10-s03",
+     "rid": "ch10-s03-r07"
+    }
+   ]
+  },
+  {
+   "note": "缺「投产／批量制造」谓词：主语为设计原作，宾语为制造商，67 条中最接近的 operationalized_by 语义不符。",
+   "count": 1,
+   "chapters": [
+    "ch10"
+   ],
+   "samples": [
+    {
+     "chapter": "ch10",
+     "section": "ch10-s04",
+     "rid": "ch10-s04-r08"
+    }
+   ]
+  },
+  {
+   "note": "缺「经销／代销」谓词：主语为经营者（利伯提），宾语为其经营壁纸的来源公司（杰弗里公司），67 条中无对应。",
+   "count": 1,
+   "chapters": [
+    "ch10"
+   ],
+   "samples": [
+    {
+     "chapter": "ch10",
+     "section": "ch10-s07",
+     "rid": "ch10-s07-r06"
+    }
+   ]
+  },
+  {
+   "note": "缺「倡议设立／推动成立」谓词：主语为被设立的系，宾语为倡议者，67 条中最接近的 created_by 表示实际创建，语义不符。",
+   "count": 1,
+   "chapters": [
+    "ch10"
+   ],
+   "samples": [
+    {
+     "chapter": "ch10",
+     "section": "ch10-s09",
+     "rid": "ch10-s09-r02"
+    }
+   ]
+  },
+  {
+   "note": "「家族统治政治实体」在67条正式谓词中没有对应（无 rules / governs）；不用 operates 等硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch11"
+   ],
+   "samples": [
+    {
+     "chapter": "ch11",
+     "section": "ch11-s04",
+     "rid": "ch11-s04-r02"
+    }
+   ]
+  },
+  {
+   "note": "「战争导致成员资格丧失」在67条正式谓词中没有对应（challenged_by 仅表直接挑战），不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch11"
+   ],
+   "samples": [
+    {
+     "chapter": "ch11",
+     "section": "ch11-s04",
+     "rid": "ch11-s04-r03"
+    }
+   ]
+  },
+  {
+   "note": "「相似于」在67条正式谓词中没有对应，variant_of/derived_from 均会改变原文语义，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch11"
+   ],
+   "samples": [
+    {
+     "chapter": "ch11",
+     "section": "ch11-s09",
+     "rid": "ch11-s09-r04"
+    }
+   ]
+  },
+  {
+   "note": "「经济危机—政治挫折」在67条正式谓词中没有精确条目，不硬塞 predecessor_of。",
+   "count": 1,
+   "chapters": [
+    "ch11"
+   ],
+   "samples": [
+    {
+     "chapter": "ch11",
+     "section": "ch11-s12",
+     "rid": "ch11-s12-r04"
+    }
+   ]
+  },
+  {
+   "note": "「父子血缘」在67条谓词中无 parent_of / child_of，用 predicate=null 保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch11"
+   ],
+   "samples": [
+    {
+     "chapter": "ch11",
+     "section": "ch11-s12",
+     "rid": "ch11-s12-r05"
+    }
+   ]
+  },
+  {
+   "note": "「作品在展览中展出」不在67条谓词内（无 exhibited_at），故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s12",
+     "rid": "ch12-s12-r01"
+    }
+   ]
+  },
+  {
+   "note": "「思想气氛影响设计委托」无正式谓词；不硬塞 created_by。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s14",
+     "rid": "ch12-s14-r11"
+    }
+   ]
+  },
+  {
+   "note": "「小组作品在展览上引起注意」无正式谓词（无 exhibited_at），故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s16",
+     "rid": "ch12-s16-r06"
+    }
+   ]
+  },
+  {
+   "note": "「赞助」不在67条谓词内。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s19",
+     "rid": "ch12-s19-r06"
+    }
+   ]
+  },
+  {
+   "note": "「作品在展览中获奖」无正式谓词（无 exhibited_at），故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s21",
+     "rid": "ch12-s21-r04"
+    }
+   ]
+  },
+  {
+   "note": "「禁令引发复兴运动」无正式谓词（无 caused_by），故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s22",
+     "rid": "ch12-s22-r01"
+    }
+   ]
+  },
+  {
+   "note": "「出资支持杂志」无正式谓词。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s22",
+     "rid": "ch12-s22-r13"
+    }
+   ]
+  },
+  {
+   "note": "「作品在博览会上获奖」无正式谓词（无 exhibited_at），故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s24",
+     "rid": "ch12-s24-r06"
+    }
+   ]
+  },
+  {
+   "note": "「产品被某店展示」无正式谓词；exhibited_at 只适用于事件性展出，故记为谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch12"
+   ],
+   "samples": [
+    {
+     "chapter": "ch12",
+     "section": "ch12-s24",
+     "rid": "ch12-s24-r07"
+    }
+   ]
+  },
+  {
+   "note": "铁路推动全国性市场形成，属 enable／cause 关系；67 条正式谓词无对应，故不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch13"
+   ],
+   "samples": [
+    {
+     "chapter": "ch13",
+     "section": "ch13-s01",
+     "rid": "ch13-s01-r02"
+    }
+   ]
+  },
+  {
+   "note": "禁欲主义导致成员无法再生，属 cause／prevent 关系；67 条谓词无对应。",
+   "count": 1,
+   "chapters": [
+    "ch13"
+   ],
+   "samples": [
+    {
+     "chapter": "ch13",
+     "section": "ch13-s02",
+     "rid": "ch13-s02-r07"
+    }
+   ]
+  },
+  {
+   "note": "「外立面与内置组构之间缺少连贯」是设计批评层面的不对应，67 条谓词无 lack_of_coherence 之类条目。",
+   "count": 1,
+   "chapters": [
+    "ch13"
+   ],
+   "samples": [
+    {
+     "chapter": "ch13",
+     "section": "ch13-s03",
+     "rid": "ch13-s03-r07"
+    }
+   ]
+  },
+  {
+   "note": "「蒂芙尼与惠勒合作建公司」在 67 条谓词中无 collaborate_with，故记为谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch13"
+   ],
+   "samples": [
+    {
+     "chapter": "ch13",
+     "section": "ch13-s07",
+     "rid": "ch13-s07-r06"
+    }
+   ]
+  },
+  {
+   "note": "原文「算不上他在1903年设计的魏乐志字体的前身」否定了 predecessor_of，67 条谓词中也没有「非前身」关系，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch13"
+   ],
+   "samples": [
+    {
+     "chapter": "ch13",
+     "section": "ch13-s24",
+     "rid": "ch13-s24-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺 war_causes_territorial_transfer / transforms_into 类谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s02",
+     "rid": "ch14-s02-r01"
+    }
+   ]
+  },
+  {
+   "note": "缺 founded / owns 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s02",
+     "rid": "ch14-s02-r05"
+    }
+   ]
+  },
+  {
+   "note": "缺 acquires 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s02",
+     "rid": "ch14-s02-r07"
+    }
+   ]
+  },
+  {
+   "note": "缺 editor_of 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s03",
+     "rid": "ch14-s03-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺 founded / member_of 明确表述。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s09",
+     "rid": "ch14-s09-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺 signed_by 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s13",
+     "rid": "ch14-s13-r02"
+    }
+   ]
+  },
+  {
+   "note": "缺 employs 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s13",
+     "rid": "ch14-s13-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺 led_to / influenced 的实体结果谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s13",
+     "rid": "ch14-s13-r09"
+    }
+   ]
+  },
+  {
+   "note": "缺 merged_with／survivor 信息，不能判定 merged_into 方向。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s14",
+     "rid": "ch14-s14-r02"
+    }
+   ]
+  },
+  {
+   "note": "缺 led_to／established_by 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s14",
+     "rid": "ch14-s14-r06"
+    }
+   ]
+  },
+  {
+   "note": "缺 named_after 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch14"
+   ],
+   "samples": [
+    {
+     "chapter": "ch14",
+     "section": "ch14-s14",
+     "rid": "ch14-s14-r07"
+    }
+   ]
+  },
+  {
+   "note": "生产组织—产品关系在 67 条正式谓词中无 produces／outputs，不能用 related_to 凑数。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s01",
+     "rid": "ch15-s01-r04"
+    }
+   ]
+  },
+  {
+   "note": "组织对历史进程「起作用」无正式谓词（involved_in 不在受控表）。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s01",
+     "rid": "ch15-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "术语—提出者／引用关系无 coined_by／cited_from 正式谓词，cites 的方向与语义不合。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s01",
+     "rid": "ch15-s01-r06"
+    }
+   ]
+  },
+  {
+   "note": "67 条谓词里无 bans／censorship，challenges_claim 是主张层面的挑战，语义不合。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s02",
+     "rid": "ch15-s02-r03"
+    }
+   ]
+  },
+  {
+   "note": "「拉动需求」属经济因果，受控表无对应正式谓词。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s02",
+     "rid": "ch15-s02-r04"
+    }
+   ]
+  },
+  {
+   "note": "设计者与出版者围绕同一书籍的协作关系无 designed_for／published_with 正式谓词。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s03",
+     "rid": "ch15-s03-r08"
+    }
+   ]
+  },
+  {
+   "note": "受控表无 produces／output_of 谓词，part_of 会把产出误说成比赛组成部分。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s05",
+     "rid": "ch15-s05-r03"
+    }
+   ]
+  },
+  {
+   "note": "共同发明关系在 67 条谓词里无 co-invented_by 条目，不硬塞 introduced_by 与戈布尔说并列为定论。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s07",
+     "rid": "ch15-s07-r07"
+    }
+   ]
+  },
+  {
+   "note": "术语之间的对立／区分关系无正式谓词，disambiguates 语义不合。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s07",
+     "rid": "ch15-s07-r10"
+    }
+   ]
+  },
+  {
+   "note": "法律许可／合法化关系在 67 条谓词中无对应项，不挪用 supported_by。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s11",
+     "rid": "ch15-s11-r11"
+    }
+   ]
+  },
+  {
+   "note": "67 条谓词里有 publisher_of、commentary_by，但无 editor_of／edited_by，不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s16",
+     "rid": "ch15-s16-r07"
+    }
+   ]
+  },
+  {
+   "note": "「相伴相生」非因果、非时间先后，受控表无 correlates_with 谓词。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s16",
+     "rid": "ch15-s16-r08"
+    }
+   ]
+  },
+  {
+   "note": "「第二所」这种序号关系在受控谓词里无条目，不能硬塞 successor_of。",
+   "count": 1,
+   "chapters": [
+    "ch15"
+   ],
+   "samples": [
+    {
+     "chapter": "ch15",
+     "section": "ch15-s17",
+     "rid": "ch15-s17-r04"
+    }
+   ]
+  },
+  {
+   "note": "「展会强化观念」缺正式谓词；受控表无 reinforce／mediate 类条目，不挪用 influenced 硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s01",
+     "rid": "ch16-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "「战争导致领土接管」的因果—归属关系无正式谓词；occurred_at 只接地点事件，不适用。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s01",
+     "rid": "ch16-s01-r04"
+    }
+   ]
+  },
+  {
+   "note": "「策划展览」在 67 条谓词里没有条目；created_by 指向成品创作，不承接活动策划。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s02",
+     "rid": "ch16-s02-r01"
+    }
+   ]
+  },
+  {
+   "note": "「现象／基础设施导致术语所指的社会变化」无正式谓词，不硬塞 influenced。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s02",
+     "rid": "ch16-s02-r06"
+    }
+   ]
+  },
+  {
+   "note": "「赠予／进献」关系在受控表无对应条目，commissioned_by 表委托制作，含义不同。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s02",
+     "rid": "ch16-s02-r07"
+    }
+   ]
+  },
+  {
+   "note": "67 条谓词无 student_of／teacher_of；member_of 指组织成员，不承接个人师生关系。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s03",
+     "rid": "ch16-s03-r08"
+    }
+   ]
+  },
+  {
+   "note": "原文未直说「撰写」，虽称其权威著作，text_author_of 仍属推定，宁记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s03",
+     "rid": "ch16-s03-r13"
+    }
+   ]
+  },
+  {
+   "note": "「召集团队完成装饰」在受控表中无对应谓词；commissioned_by 需明确委托制作，原文只说召集。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s04",
+     "rid": "ch16-s04-r04"
+    }
+   ]
+  },
+  {
+   "note": "「会议催生协会」在 67 条谓词里无对应条目；created_by 要求明确创作者，此处不用。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s05",
+     "rid": "ch16-s05-r03"
+    }
+   ]
+  },
+  {
+   "note": "「培训／协助」关系不在 67 条谓词表中；associated_person 只表示笼统关联，不足以承接明确的师徒培训。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s06",
+     "rid": "ch16-s06-r01"
+    }
+   ]
+  },
+  {
+   "note": "「为某书铸刻铅字」不在 67 条谓词内；illustrated_by 指插图，不承接铅字制作贡献。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s06",
+     "rid": "ch16-s06-r05"
+    }
+   ]
+  },
+  {
+   "note": "「新型号冲击旧型号销量」在 67 条谓词中无对应条目；replaces 需要明确取代陈述。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s07",
+     "rid": "ch16-s07-r03"
+    }
+   ]
+  },
+  {
+   "note": "「击败／交战」在受控表中无对应谓词，challenged_by 属于观点辩驳，不借用。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s07",
+     "rid": "ch16-s07-r05"
+    }
+   ]
+  },
+  {
+   "note": "「军事占领／取得殖民地」在受控 67 条谓词中无对应条目，不挪用 located_at。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s08",
+     "rid": "ch16-s08-r03"
+    }
+   ]
+  },
+  {
+   "note": "「财富未带来中产阶级」是否定性的社会因果判断，67 条谓词无对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s08",
+     "rid": "ch16-s08-r04"
+    }
+   ]
+  },
+  {
+   "note": "「文字刻于图像边框」在受控表中无对应谓词；visualized_in 表示画面呈现，不承接铭刻承载。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s09",
+     "rid": "ch16-s09-r04"
+    }
+   ]
+  },
+  {
+   "note": "「博览会传统传承」在 67 条谓词中无对应条目；predecessor_of 只适用同类实体先后，不能直接承接「传统」。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s11",
+     "rid": "ch16-s11-r03"
+    }
+   ]
+  },
+  {
+   "note": "「吞并／纳入」不在受控谓词表内，merged_into 需要两个组织合并的明确陈述。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s11",
+     "rid": "ch16-s11-r05"
+    }
+   ]
+  },
+  {
+   "note": "「重获控制权／建立贸易垄断」在 67 条谓词中无对应条目，operates 需要明确运营行为陈述。",
+   "count": 1,
+   "chapters": [
+    "ch16"
+   ],
+   "samples": [
+    {
+     "chapter": "ch16",
+     "section": "ch16-s12",
+     "rid": "ch16-s12-r06"
+    }
+   ]
+  },
+  {
+   "note": "技术条件与后续广泛应用之间缺 enable／facilitate 类谓词，不硬塞 uses_procedure。",
+   "count": 1,
+   "chapters": [
+    "ch17"
+   ],
+   "samples": [
+    {
+     "chapter": "ch17",
+     "section": "ch17-s01",
+     "rid": "ch17-s01-r01"
+    }
+   ]
+  },
+  {
+   "note": "「技术奠基」关系在67条正式谓词中无精确条目。",
+   "count": 1,
+   "chapters": [
+    "ch17"
+   ],
+   "samples": [
+    {
+     "chapter": "ch17",
+     "section": "ch17-s01",
+     "rid": "ch17-s01-r02"
+    }
+   ]
+  },
+  {
+   "note": "「荷兰版X」这一类仿照关系在67条正式谓词中无对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch17"
+   ],
+   "samples": [
+    {
+     "chapter": "ch17",
+     "section": "ch17-s21",
+     "rid": "ch17-s21-r01"
+    }
+   ]
+  },
+  {
+   "note": "「公司原型／仿照对象」在67条正式谓词中没有对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch17"
+   ],
+   "samples": [
+    {
+     "chapter": "ch17",
+     "section": "ch17-s22",
+     "rid": "ch17-s22-r02"
+    }
+   ]
+  },
+  {
+   "note": "「编辑」责任关系在67条正式谓词中无条目，不挪用 authored_by。",
+   "count": 1,
+   "chapters": [
+    "ch17"
+   ],
+   "samples": [
+    {
+     "chapter": "ch17",
+     "section": "ch17-s25",
+     "rid": "ch17-s25-r04"
+    }
+   ]
+  },
+  {
+   "note": "「广告形象促进品牌」缺 promote／brand_building 类正式谓词，不硬塞 supported_by。",
+   "count": 1,
+   "chapters": [
+    "ch17"
+   ],
+   "samples": [
+    {
+     "chapter": "ch17",
+     "section": "ch17-s27",
+     "rid": "ch17-s27-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺「以历史人物为惯例起点／先例」谓词；predecessor_of 只表前后相继，不表惯例延续，故留空。",
+   "count": 1,
+   "chapters": [
+    "ch18"
+   ],
+   "samples": [
+    {
+     "chapter": "ch18",
+     "section": "ch18-s10",
+     "rid": "ch18-s10-r02"
+    }
+   ]
+  },
+  {
+   "note": "缺「人物招募人物成为团体成员」谓词；member_of 只能记已成立关系，不能记招募动作。",
+   "count": 1,
+   "chapters": [
+    "ch18"
+   ],
+   "samples": [
+    {
+     "chapter": "ch18",
+     "section": "ch18-s11",
+     "rid": "ch18-s11-r12"
+    }
+   ]
+  },
+  {
+   "note": "缺「推测性创作者／归属存疑」谓词；creator_of 断言作者身份，会抹去原文的不确定性。",
+   "count": 1,
+   "chapters": [
+    "ch18"
+   ],
+   "samples": [
+    {
+     "chapter": "ch18",
+     "section": "ch18-s12",
+     "rid": "ch18-s12-r07"
+    }
+   ]
+  },
+  {
+   "note": "「导火索/引发」这类因果关系在 67 条正式谓词中没有对应（无 caused／triggered／preceded_by），不建边。",
+   "count": 1,
+   "chapters": [
+    "ch19"
+   ],
+   "samples": [
+    {
+     "chapter": "ch19",
+     "section": "ch19-s01",
+     "rid": "ch19-s01-r04"
+    }
+   ]
+  },
+  {
+   "note": "「企业收购/持有生产线」在 67 条正式谓词里没有对应（无 acquired／owned／produced_by 的反向），只能记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch19"
+   ],
+   "samples": [
+    {
+     "chapter": "ch19",
+     "section": "ch19-s02",
+     "rid": "ch19-s02-r07"
+    }
+   ]
+  },
+  {
+   "note": "「击沉」这一暴力对抗关系在 67 条正式谓词中无对应；不能用 related_to 掩盖。",
+   "count": 1,
+   "chapters": [
+    "ch19"
+   ],
+   "samples": [
+    {
+     "chapter": "ch19",
+     "section": "ch19-s03",
+     "rid": "ch19-s03-r02"
+    }
+   ]
+  },
+  {
+   "note": "「人—团体成员身份」虽有 member_of，但此处 membership 的授予方与团体性质未定；且团体本身 decision=pending，暂记为谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch20"
+   ],
+   "samples": [
+    {
+     "chapter": "ch20",
+     "section": "ch20-s01",
+     "rid": "ch20-s01-r01"
+    }
+   ]
+  },
+  {
+   "note": "「作品/刊物—表现手段」的采用关系，67 条正式谓词中只有 uses_procedure（限工序），故留空。",
+   "count": 1,
+   "chapters": [
+    "ch20"
+   ],
+   "samples": [
+    {
+     "chapter": "ch20",
+     "section": "ch20-s01",
+     "rid": "ch20-s01-r06"
+    }
+   ]
+  },
+  {
+   "note": "「人物—政治主体领导关系」在 67 条正式谓词中无对应条目（associated_person 属 legacy 通用谓词，禁用）。",
+   "count": 1,
+   "chapters": [
+    "ch20"
+   ],
+   "samples": [
+    {
+     "chapter": "ch20",
+     "section": "ch20-s02",
+     "rid": "ch20-s02-r01"
+    }
+   ]
+  },
+  {
+   "note": "「人物向机构提出倡议」在 67 条正式谓词中没有对应项（cited_by／commentary_by 均不合），故留空。",
+   "count": 1,
+   "chapters": [
+    "ch20"
+   ],
+   "samples": [
+    {
+     "chapter": "ch20",
+     "section": "ch20-s04",
+     "rid": "ch20-s04-r08"
+    }
+   ]
+  },
+  {
+   "note": "「事件/出版物促成机构设立」在 67 条正式谓词中没有因果类条目，introduced_by 指人物引介，故记 predicate=null。",
+   "count": 1,
+   "chapters": [
+    "ch20"
+   ],
+   "samples": [
+    {
+     "chapter": "ch20",
+     "section": "ch20-s11",
+     "rid": "ch20-s11-r08"
+    }
+   ]
+  },
+  {
+   "note": "受控 67 条谓词无 head_of／leads_state，「成为首脑」不能硬塞为 member_of 或 operated_by，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s01",
+     "rid": "ch21-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "缺少「宣布成立／创建政体」谓词，created_by 会把政党误当作品的作者，故不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s01",
+     "rid": "ch21-s01-r04"
+    }
+   ]
+  },
+  {
+   "note": "「武装叛乱对抗政权」不在受控谓词表内，challenges_claim 只用于主张，故不建正式边。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s01",
+     "rid": "ch21-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "「人物—人物争论」无正式谓词；challenges_claim 的对象是主张而非人物，故记为谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s02",
+     "rid": "ch21-s02-r01"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无「担任校长／任职于」，member_of 也不准确，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s02",
+     "rid": "ch21-s02-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无 agrees_with／shares_view，不支持「观点一致」，故保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s02",
+     "rid": "ch21-s02-r06"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无「任教／授课于」，operates 与 operated_by 均指运营，不能替代教学关系。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s04",
+     "rid": "ch21-s04-r12"
+    }
+   ]
+  },
+  {
+   "note": "「支持复校」缺少正式谓词，supported_by 的对象是主张而非机构，故不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s04",
+     "rid": "ch21-s04-r14"
+    }
+   ]
+  },
+  {
+   "note": "「展览显示审美转向」是证据关系，不受控谓词表无 demonstrates／indicates，不能挪用 exemplifies_by。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s05",
+     "rid": "ch21-s05-r02"
+    }
+   ]
+  },
+  {
+   "note": "「学者对问题感兴趣」不是 supported_by／cites，受控表无对应谓词，故保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s05",
+     "rid": "ch21-s05-r04"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词没有 manufactures／produces，published_by 只用于出版，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s06",
+     "rid": "ch21-s06-r09"
+    }
+   ]
+  },
+  {
+   "note": "「以人名命名作品」在受控表中无 named_after；name_authority_for 用于名称权威，不可挪用，故保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s08",
+     "rid": "ch21-s08-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无 dismisses／removes_from_office，operated_by 方向相反，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s09",
+     "rid": "ch21-s09-r03"
+    }
+   ]
+  },
+  {
+   "note": "「团队参加项目」无正式谓词，occurred_at 用于事件地点，不能替代参与关系。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s09",
+     "rid": "ch21-s09-r04"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无「担任校长」，member_of 不足以表达领导职位，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s10",
+     "rid": "ch21-s10-r02"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无 closes／dissolves，replaces 方向不符，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s10",
+     "rid": "ch21-s10-r03"
+    }
+   ]
+  },
+  {
+   "note": "「投资／资助建筑项目」在受控谓词中无条目，commissioned_by 会误作委托，故保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s12",
+     "rid": "ch21-s12-r01"
+    }
+   ]
+  },
+  {
+   "note": "「公司生产产品」无正式谓词，published_by 只用于出版，故保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s12",
+     "rid": "ch21-s12-r04"
+    }
+   ]
+  },
+  {
+   "note": "「公司承接设计师作品并投放市场」无正式谓词，created_by 会把公司误作创作者，故保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s12",
+     "rid": "ch21-s12-r12"
+    }
+   ]
+  },
+  {
+   "note": "受控谓词无 competes_with／rival_of，challenges_claim 用于主张，故保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch21"
+   ],
+   "samples": [
+    {
+     "chapter": "ch21",
+     "section": "ch21-s17",
+     "rid": "ch21-s17-r05"
+    }
+   ]
+  },
+  {
+   "note": "「字体—展会官方采用」在受控表中无对应谓词；不挪用 uses_procedure 或 associated_institution。",
+   "count": 1,
+   "chapters": [
+    "ch22"
+   ],
+   "samples": [
+    {
+     "chapter": "ch22",
+     "section": "ch22-s15",
+     "rid": "ch22-s15-r08"
+    }
+   ]
+  },
+  {
+   "note": "「公司—销售对象作品」的分销关系无正式谓词；受控表无 distributes／sells／retails，保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch23"
+   ],
+   "samples": [
+    {
+     "chapter": "ch23",
+     "section": "ch23-s04",
+     "rid": "ch23-s04-r08"
+    }
+   ]
+  },
+  {
+   "note": "「器物—材料」关系无正式谓词，受控表只有 uses_procedure，不能把材料当工序。",
+   "count": 1,
+   "chapters": [
+    "ch23"
+   ],
+   "samples": [
+    {
+     "chapter": "ch23",
+     "section": "ch23-s05",
+     "rid": "ch23-s05-r05"
+    }
+   ]
+  },
+  {
+   "note": "「产品—竞品」关系无正式谓词，受控表无 competes_with／rival_of。",
+   "count": 1,
+   "chapters": [
+    "ch23"
+   ],
+   "samples": [
+    {
+     "chapter": "ch23",
+     "section": "ch23-s07",
+     "rid": "ch23-s07-r07"
+    }
+   ]
+  },
+  {
+   "note": "「作品—字体」的使用关系无正式谓词，不能把字体当 uses_procedure。",
+   "count": 1,
+   "chapters": [
+    "ch23"
+   ],
+   "samples": [
+    {
+     "chapter": "ch23",
+     "section": "ch23-s08",
+     "rid": "ch23-s08-r06"
+    }
+   ]
+  },
+  {
+   "note": "「所有者—船只」关系无正式谓词，受控表无 owns／owned_by。",
+   "count": 1,
+   "chapters": [
+    "ch23"
+   ],
+   "samples": [
+    {
+     "chapter": "ch23",
+     "section": "ch23-s09",
+     "rid": "ch23-s09-r05"
+    }
+   ]
+  },
+  {
+   "note": "「字体—委托出版社」关系无正式谓词，受控表无 designed_for／commissioned_for。",
+   "count": 1,
+   "chapters": [
+    "ch23"
+   ],
+   "samples": [
+    {
+     "chapter": "ch23",
+     "section": "ch23-s12",
+     "rid": "ch23-s12-r07"
+    }
+   ]
+  },
+  {
+   "note": "「事件—领导者／参与者」在 67 条正式谓词里没有条目；legacy 的 involves_person 不属正式谓词，不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s01",
+     "rid": "ch24-s01-r02"
+    }
+   ]
+  },
+  {
+   "note": "「独立呼声导致政变」是因果关系，受控表无 causes／leads_to／triggered_by，故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s01",
+     "rid": "ch24-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "「内战—取胜将领」仍是事件参与者关系，受控表无对应正式谓词，保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s01",
+     "rid": "ch24-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "「杂志传达价值观」是载体—内容的表达关系，67 条谓词无 expresses／conveys，不挪用 exemplified_by。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s03",
+     "rid": "ch24-s03-r06"
+    }
+   ]
+  },
+  {
+   "note": "「宣言—签署者」在 67 条正式谓词中无 signatory／signed_by 条目，不把 created_by 硬套到文件签署上。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s05",
+     "rid": "ch24-s05-r07"
+    }
+   ]
+  },
+  {
+   "note": "「协会委托厨房」的委托—承接/所属关系在 67 条谓词中没有对应条目，commissioned_by 方向会颠倒，故留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s06",
+     "rid": "ch24-s06-r06"
+    }
+   ]
+  },
+  {
+   "note": "「两件产品基于同一悬臂原则」是共享原理关系，67 条谓词无对应项，不写成 derived_from（无先后派生）。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s06",
+     "rid": "ch24-s06-r08"
+    }
+   ]
+  },
+  {
+   "note": "「抢占市场份额」是竞争／替代关系，67 条谓词无 competes_with／replaces 的合适条目（replaces 需明言取代）。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s07",
+     "rid": "ch24-s07-r07"
+    }
+   ]
+  },
+  {
+   "note": "「航空公司购买飞机」的所有／采购关系在 67 条谓词中无条目，不挪用 uses_procedure。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s07",
+     "rid": "ch24-s07-r08"
+    }
+   ]
+  },
+  {
+   "note": "「设计师反对另一设计师的布局」是立场对立，67 条谓词无 opposes／critiques 的正式条目。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s08",
+     "rid": "ch24-s08-r01"
+    }
+   ]
+  },
+  {
+   "note": "「认为某人的客观风格太过严肃」是审美判断，67 条谓词无对应批评／评价条目。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s11",
+     "rid": "ch24-s11-r05"
+    }
+   ]
+  },
+  {
+   "note": "「把摄影理念运用到期刊设计」是影响／应用关系，67 条谓词无 has_applied 类条目，不写成 created_by。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s12",
+     "rid": "ch24-s12-r10"
+    }
+   ]
+  },
+  {
+   "note": "「运动—同名期刊」是载体与传播关系，67 条谓词无 represented_by／organ_of 类条目，不硬套 same_as。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s17",
+     "rid": "ch24-s17-r01"
+    }
+   ]
+  },
+  {
+   "note": "「弟弟／兄长」是亲属关系，受控谓词表无 sibling_of／relative_of，不能借 associated_person（旧通用谓词）。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s17",
+     "rid": "ch24-s17-r03"
+    }
+   ]
+  },
+  {
+   "note": "「保守派委员会因政治原因将设计师排除在外」是排斥／资格关系，67 条谓词无对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s18",
+     "rid": "ch24-s18-r04"
+    }
+   ]
+  },
+  {
+   "note": "「字体存在于印刷店中」是馆藏／配置关系，67 条谓词无 located_at（要求地点）之外的条目，不硬套。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s19",
+     "rid": "ch24-s19-r01"
+    }
+   ]
+  },
+  {
+   "note": "「政治海报反对某运动」是反对／宣传关系，67 条谓词无 opposes／critiques 的正式条目。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s19",
+     "rid": "ch24-s19-r07"
+    }
+   ]
+  },
+  {
+   "note": "「战争—统帅」是事件参与者关系，67 条正式谓词无对应条目；legacy 的 involves_person 不可用。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s27",
+     "rid": "ch24-s27-r01"
+    }
+   ]
+  },
+  {
+   "note": "「杂志反驳某种观点」是论战立场关系，67 条谓词无 argues_against／opposes 的正式条目。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s29",
+     "rid": "ch24-s29-r05"
+    }
+   ]
+  },
+  {
+   "note": "「大众传媒开放使百货公司能刊登整版广告」是条件／促成关系，67 条谓词无对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch24"
+   ],
+   "samples": [
+    {
+     "chapter": "ch24",
+     "section": "ch24-s30",
+     "rid": "ch24-s30-r05"
+    }
+   ]
+  },
+  {
+   "note": "重要性比较在 67 条谓词中无对应条目，不硬塞 related_to 或 influences 类旧谓词。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s01",
+     "rid": "ch25-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控表无 imitates／modeled_on；且原文用「可能」，不宜转为 derived_from 的确定继承关系。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s03",
+     "rid": "ch25-s03-r04"
+    }
+   ]
+  },
+  {
+   "note": "不借用 merged_into（原文指两家公司合并为斯柯达分支，未说一方消亡的方向），保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s06",
+     "rid": "ch25-s06-r05"
+    }
+   ]
+  },
+  {
+   "note": "derived_from 会把「很可能」写成确定继承关系；受控表也没有「设计影响」类谓词，故不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s06",
+     "rid": "ch25-s06-r06"
+    }
+   ]
+  },
+  {
+   "note": "受控表有 challenged_by／challenges_claim，但那是论点层面的挑战，不能表达组织权力压制。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s19",
+     "rid": "ch25-s19-r02"
+    }
+   ]
+  },
+  {
+   "note": "受控表没有 caused／deprived_of；不把事件强行记作 controls 或 part_of。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s25",
+     "rid": "ch25-s25-r02"
+    }
+   ]
+  },
+  {
+   "note": "67 条谓词没有 studied_with／collaborated_with；不挪用 associated_person 掩盖共同研究的含义。",
+   "count": 1,
+   "chapters": [
+    "ch25"
+   ],
+   "samples": [
+    {
+     "chapter": "ch25",
+     "section": "ch25-s27",
+     "rid": "ch25-s27-r02"
+    }
+   ]
+  },
+  {
+   "note": "「领导人关闭院校」这一行政废止关系在67条正式谓词中缺失，故记 predicate=null。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s01",
+     "rid": "ch27-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "「A把自己比作B」在67条正式谓词中没有对应条目，不能用 related_to 充当。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s03",
+     "rid": "ch27-s03-r06"
+    }
+   ]
+  },
+  {
+   "note": "「放弃某传统」在67条谓词中缺失，不能改写为 influenced_by。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s04",
+     "rid": "ch27-s04-r12"
+    }
+   ]
+  },
+  {
+   "note": "「设计组织采用另一组织的生产与营销模式」在67条谓词里没有对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s05",
+     "rid": "ch27-s05-r13"
+    }
+   ]
+  },
+  {
+   "note": "「商品名以另一商品名为来源」没有正式谓词，且原文用「很可能」，记缺口。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s07",
+     "rid": "ch27-s07-r07"
+    }
+   ]
+  },
+  {
+   "note": "「室内设计师—船舶」的局部设计关系没有正式谓词。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s09",
+     "rid": "ch27-s09-r14"
+    }
+   ]
+  },
+  {
+   "note": "「出版物采用某字体」在受控谓词表中缺失，不能用 uses_procedure 冒充。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s12",
+     "rid": "ch27-s12-r02"
+    }
+   ]
+  },
+  {
+   "note": "「人物更改产品名」缺少正式谓词，不能写成 created_by。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s18",
+     "rid": "ch27-s18-r02"
+    }
+   ]
+  },
+  {
+   "note": "「企业为政治组织供应制服」无正式谓词，保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s18",
+     "rid": "ch27-s18-r09"
+    }
+   ]
+  },
+  {
+   "note": "「让人联想起」不足以证成 influenced_by，保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch27"
+   ],
+   "samples": [
+    {
+     "chapter": "ch27",
+     "section": "ch27-s22",
+     "rid": "ch27-s22-r10"
+    }
+   ]
+  },
+  {
+   "note": "受控67条没有 occupied／controlled_by；不挪用 located_at 或 related_to，保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch29"
+   ],
+   "samples": [
+    {
+     "chapter": "ch29",
+     "section": "ch29-s02",
+     "rid": "ch29-s02-r01"
+    }
+   ]
+  },
+  {
+   "note": "受控67条没有 opposes_platform／voice_of 一类谓词；不把批判性立场硬塞为 has_subject。",
+   "count": 1,
+   "chapters": [
+    "ch29"
+   ],
+   "samples": [
+    {
+     "chapter": "ch29",
+     "section": "ch29-s05",
+     "rid": "ch29-s05-r02"
+    }
+   ]
+  },
+  {
+   "note": "受控67条没有 contrasts_with／opposes_image 一类谓词，不硬塞 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch29"
+   ],
+   "samples": [
+    {
+     "chapter": "ch29",
+     "section": "ch29-s07",
+     "rid": "ch29-s07-r02"
+    }
+   ]
+  },
+  {
+   "note": "受控67条没有 coordinated_with／responded_to 一类谓词，不硬塞 part_of。",
+   "count": 1,
+   "chapters": [
+    "ch29"
+   ],
+   "samples": [
+    {
+     "chapter": "ch29",
+     "section": "ch29-s27",
+     "rid": "ch29-s27-r01"
+    }
+   ]
+  },
+  {
+   "note": "「战争刺激协会形成」是因果促成关系，67 条谓词无 causes／stimulates；introduced_by 通常要求施动者为人物或机构，故留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s02",
+     "rid": "ch30-s02-r01"
+    }
+   ]
+  },
+  {
+   "note": "机车以总统名义命名，受控谓词无「named_after／以……命名」条目，不挪用 renamed_from（那是改名）。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s02",
+     "rid": "ch30-s02-r05"
+    }
+   ]
+  },
+  {
+   "note": "「监督展馆装饰」在 67 条正式谓词中无对应（无 supervised_design_of），不硬塞 created_by。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s03",
+     "rid": "ch30-s03-r04"
+    }
+   ]
+  },
+  {
+   "note": "「编辑某刊」在 67 条正式谓词中无对应（无 editor_of），不冒充 text_author_of。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s06",
+     "rid": "ch30-s06-r03"
+    }
+   ]
+  },
+  {
+   "note": "原文只说两家出版社「竞争」，67 条正式谓词无 competitor_of／rival_of，不硬塞 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s07",
+     "rid": "ch30-s07-r08"
+    }
+   ]
+  },
+  {
+   "note": "「比赛中赢得一等奖」在 67 条谓词里无「won_award_at」等条目，不挪用 member_of。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s08",
+     "rid": "ch30-s08-r06"
+    }
+   ]
+  },
+  {
+   "note": "「与……合作」在 67 条谓词中无对应（无 collaborated_with），不硬塞 associated_person。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s09",
+     "rid": "ch30-s09-r06"
+    }
+   ]
+  },
+  {
+   "note": "「合作」在 67 条谓词中无对应（无 collaborated_with），不硬塞 associated_person。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s13",
+     "rid": "ch30-s13-r05"
+    }
+   ]
+  },
+  {
+   "note": "「资源出售／特许权给予」在 67 条谓词中无对应，不挪用 supported_by。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s22",
+     "rid": "ch30-s22-r10"
+    }
+   ]
+  },
+  {
+   "note": "「合伙创办」在 67 条谓词中无对应，不硬塞 member_of。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s25",
+     "rid": "ch30-s25-r07"
+    }
+   ]
+  },
+  {
+   "note": "「在某大会上提议」在 67 条谓词中没有「proposed_at」条目，不硬塞 occurred_at。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s28",
+     "rid": "ch30-s28-r03"
+    }
+   ]
+  },
+  {
+   "note": "「视觉相似／模仿」在 67 条谓词中无对应，不硬塞 derived_from。",
+   "count": 1,
+   "chapters": [
+    "ch30"
+   ],
+   "samples": [
+    {
+     "chapter": "ch30",
+     "section": "ch30-s31",
+     "rid": "ch30-s31-r04"
+    }
+   ]
+  },
+  {
+   "note": "原文陈述的是群体与国家的联系，67 条正式谓词中无对应的关联关系。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s01",
+     "rid": "ch31-s01-r03"
+    }
+   ]
+  },
+  {
+   "note": "67 条正式谓词中有 merged_into、replaces，但没有表达企业收购的谓词。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s08",
+     "rid": "ch31-s08-r01"
+    }
+   ]
+  },
+  {
+   "note": "企业收购关系在受控表中缺失。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s08",
+     "rid": "ch31-s08-r02"
+    }
+   ]
+  },
+  {
+   "note": "受控表没有表示「展览内容由某人指导」的谓词。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s10",
+     "rid": "ch31-s10-r04"
+    }
+   ]
+  },
+  {
+   "note": "受控表没有表示「取得控股权益」的关系谓词。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s14",
+     "rid": "ch31-s14-r07"
+    }
+   ]
+  },
+  {
+   "note": "受控表没有表达「以另一动物形象替换商标形象」的谓词。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s20",
+     "rid": "ch31-s20-r02"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「公司收购刊物」的谓词，不用 merged_into 冒充。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s22",
+     "rid": "ch31-s22-r09"
+    }
+   ]
+  },
+  {
+   "note": "「视觉处理让人回想起」不是明确影响或来源关系，受控表没有对应谓词。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s24",
+     "rid": "ch31-s24-r06"
+    }
+   ]
+  },
+  {
+   "note": "受控表没有「拒绝加入」的谓词，不用 member_of 反写。",
+   "count": 1,
+   "chapters": [
+    "ch31"
+   ],
+   "samples": [
+    {
+     "chapter": "ch31",
+     "section": "ch31-s25",
+     "rid": "ch31-s25-r05"
+    }
+   ]
+  },
+  {
+   "note": "「事件—所建政治主体」在67条正式谓词中没有条目；created_by 的宾语通常是创作者而非事件，故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s01",
+     "rid": "ch32-s01-r02"
+    }
+   ]
+  },
+  {
+   "note": "「出版物—政策立场」缺正式谓词；supported_by 的方向与原文不符，不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s01",
+     "rid": "ch32-s01-r09"
+    }
+   ]
+  },
+  {
+   "note": "文字系统之间的「取代」缺少正式谓词；replaces 偏器物／实体替代，此处记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s03",
+     "rid": "ch32-s03-r07"
+    }
+   ]
+  },
+  {
+   "note": "展会之间的相似关系缺正式谓词；same_as 表示同一实体，不能表达相似。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s04",
+     "rid": "ch32-s04-r09"
+    }
+   ]
+  },
+  {
+   "note": "「进口商—品牌—商品」的代理关系在67条谓词中无条目，不硬塞 source_of。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s04",
+     "rid": "ch32-s04-r10"
+    }
+   ]
+  },
+  {
+   "note": "「人物—政策主张的反对」在67谓词中无条目；challenges_claim 用于论点而非政策，不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s08",
+     "rid": "ch32-s08-r01"
+    }
+   ]
+  },
+  {
+   "note": "「资源发现—产业衰落」的因果关系在67谓词中无条目，不硬塞 cites。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s15",
+     "rid": "ch32-s15-r07"
+    }
+   ]
+  },
+  {
+   "note": "「条件—发展障碍」在67谓词中无条目，不硬塞 challenges_claim。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s16",
+     "rid": "ch32-s16-r05"
+    }
+   ]
+  },
+  {
+   "note": "组织之间的命名相似关系无正式谓词；same_as 会误示同一实体。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s18",
+     "rid": "ch32-s18-r18"
+    }
+   ]
+  },
+  {
+   "note": "「历史人物／政策的类比」在67谓词中无条目，不硬塞 same_as。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s20",
+     "rid": "ch32-s20-r20"
+    }
+   ]
+  },
+  {
+   "note": "「筹款失败—机构关闭」的因果关系在67谓词中无条目。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s21",
+     "rid": "ch32-s21-r04"
+    }
+   ]
+  },
+  {
+   "note": "「工程师—工厂规划与组织」在67条正式谓词中没有条目；planned_by 非受控谓词，故记谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch32"
+   ],
+   "samples": [
+    {
+     "chapter": "ch32",
+     "section": "ch32-s38",
+     "rid": "ch32-s38-r08"
+    }
+   ]
+  },
+  {
+   "note": "「乡村实践—城市作坊」是对照关系，67 条正式谓词里无对应条目，不挪用 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch34"
+   ],
+   "samples": [
+    {
+     "chapter": "ch34",
+     "section": "ch34-s03",
+     "rid": "ch34-s03-r03"
+    }
+   ]
+  },
+  {
+   "note": "「创办并编辑期刊」缺少正式谓词，不用 author_of 硬套。",
+   "count": 1,
+   "chapters": [
+    "ch34"
+   ],
+   "samples": [
+    {
+     "chapter": "ch34",
+     "section": "ch34-s04",
+     "rid": "ch34-s04-r02"
+    }
+   ]
+  },
+  {
+   "note": "「父子」亲属关系无正式谓词，故留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch34"
+   ],
+   "samples": [
+    {
+     "chapter": "ch34",
+     "section": "ch34-s06",
+     "rid": "ch34-s06-r03"
+    }
+   ]
+  },
+  {
+   "note": "「关闭部门」缺少正式谓词，不硬塞 successor_of。",
+   "count": 1,
+   "chapters": [
+    "ch34"
+   ],
+   "samples": [
+    {
+     "chapter": "ch34",
+     "section": "ch34-s08",
+     "rid": "ch34-s08-r06"
+    }
+   ]
+  },
+  {
+   "note": "「客户／委托设计」关系无精确谓词，commissioned_by 方向不合原文，故留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch34"
+   ],
+   "samples": [
+    {
+     "chapter": "ch34",
+     "section": "ch34-s14",
+     "rid": "ch34-s14-r05"
+    }
+   ]
+  },
+  {
+   "note": "受控 67 条谓词无「推翻／导致覆灭」，legacy 的 involves_person 不适用，保留谓词缺口。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s01",
+     "rid": "ch35-s01-r01"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「导火索／起因于」谓词，cites／influenced 均不精确，保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s01",
+     "rid": "ch35-s01-r04"
+    }
+   ]
+  },
+  {
+   "note": "缺「政策作用于地点」谓词；located_at 方向相反，故不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s01",
+     "rid": "ch35-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「接受主张」谓词，supported_by 会误作证据支持，保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s01",
+     "rid": "ch35-s01-r06"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「同类仿制路径」谓词；英国纺织机械未单列为本节知识元，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s03",
+     "rid": "ch35-s03-r04"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「课程教授某风格」谓词；associated_institution 只用于人物与组织，故不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s04",
+     "rid": "ch35-s04-r06"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「同类型竞争厂商」谓词；原文只并列列举，不建竞争边。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s05",
+     "rid": "ch35-s05-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「组织属于／推动某社会运动」谓词；part_of 会误作正式隶属，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s06",
+     "rid": "ch35-s06-r01"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「抵制／由外交事件引发」谓词；introduced_by 只用于明确引入方，保留缺口。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s06",
+     "rid": "ch35-s06-r02"
+    }
+   ]
+  },
+  {
+   "note": "「国货」这一判定对象未单列为本节知识元；disambiguates 需要明确的被辨析对象，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s06",
+     "rid": "ch35-s06-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控表的 renamed_from 需要两个同名实体前后承接；此处公司原名缺失，不把人物当旧名，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s07",
+     "rid": "ch35-s07-r11"
+    }
+   ]
+  },
+  {
+   "note": "受控 67 条谓词没有「竞争对手」条目；competed_by 不在受控表，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s08",
+     "rid": "ch35-s08-r02"
+    }
+   ]
+  },
+  {
+   "note": "challenges_claim 的对象应是主张而非政府；受控表无「批判政权」谓词，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s09",
+     "rid": "ch35-s09-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「参与编辑」谓词；contributed_by 的对象应是作品而非团体，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s10",
+     "rid": "ch35-s10-r02"
+    }
+   ]
+  },
+  {
+   "note": "「激怒」是情绪反应，受控表无对应谓词；challenged_by 会误作观点挑战，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s10",
+     "rid": "ch35-s10-r05"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「风格转向某流派」谓词，且所模仿的艺术家不在本节 uid 内，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s10",
+     "rid": "ch35-s10-r13"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「机构采用某字体」谓词；associated_institution 的主语应是人物，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s11",
+     "rid": "ch35-s11-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「编辑刊物」谓词；illustrated_by 会误作绘画，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s12",
+     "rid": "ch35-s12-r04"
+    }
+   ]
+  },
+  {
+   "note": "同上，「编辑」关系无正式谓词，保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s12",
+     "rid": "ch35-s12-r05"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「以作品作对比／贬抑」谓词；challenges_claim 需要明确主张，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s13",
+     "rid": "ch35-s13-r05"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「加入组织后获得通信能力」谓词；introduced_by 的对象应为引入方，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s16",
+     "rid": "ch35-s16-r02"
+    }
+   ]
+  },
+  {
+   "note": "上海的办公室未单列为本节知识元，受控表也无「本地分部」谓词，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s16",
+     "rid": "ch35-s16-r03"
+    }
+   ]
+  },
+  {
+   "note": "受控表无「改革方案针对某系统」谓词；intended_for 不在 67 条正式谓词内，故保留 null。",
+   "count": 1,
+   "chapters": [
+    "ch35"
+   ],
+   "samples": [
+    {
+     "chapter": "ch35",
+     "section": "ch35-s16",
+     "rid": "ch35-s16-r05"
+    }
+   ]
+  },
+  {
+   "note": "「事件之后建立政权」在67条正式谓词中无对应条目，不挪用 caused/related_to。",
+   "count": 1,
+   "chapters": [
+    "ch36"
+   ],
+   "samples": [
+    {
+     "chapter": "ch36",
+     "section": "ch36-s01",
+     "rid": "ch36-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "「称赞／评价」关系在67条谓词中无对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch36"
+   ],
+   "samples": [
+    {
+     "chapter": "ch36",
+     "section": "ch36-s04",
+     "rid": "ch36-s04-r07"
+    }
+   ]
+  },
+  {
+   "note": "「观念被政治目标利用」没有正式谓词，不借用 related_to。",
+   "count": 1,
+   "chapters": [
+    "ch36"
+   ],
+   "samples": [
+    {
+     "chapter": "ch36",
+     "section": "ch36-s06",
+     "rid": "ch36-s06-r07"
+    }
+   ]
+  },
+  {
+   "note": "「替代字体」关系在67条谓词中无精确对应，不硬塞 replaces。",
+   "count": 1,
+   "chapters": [
+    "ch36"
+   ],
+   "samples": [
+    {
+     "chapter": "ch36",
+     "section": "ch36-s08",
+     "rid": "ch36-s08-r03"
+    }
+   ]
+  },
+  {
+   "note": "「政策被政治人物反对」在67条谓词中无对应条目。",
+   "count": 1,
+   "chapters": [
+    "ch36"
+   ],
+   "samples": [
+    {
+     "chapter": "ch36",
+     "section": "ch36-s14",
+     "rid": "ch36-s14-r04"
+    }
+   ]
+  },
+  {
+   "note": "事件—签约方在 67 条正式谓词里无条目；involves_person 属 legacy 旧通用谓词，不可用 related_to 代替。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s01",
+     "rid": "ch37-s01-r02"
+    }
+   ]
+  },
+  {
+   "note": "「作战方式—依托部队」没有正式谓词，uses_procedure 要求对象为工序，故留空不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s01",
+     "rid": "ch37-s01-r05"
+    }
+   ]
+  },
+  {
+   "note": "「把某计划称为某名」是命名行为，67 条谓词无 named_by；name_authority_for 指名称规范来源，不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s02",
+     "rid": "ch37-s02-r12"
+    }
+   ]
+  },
+  {
+   "note": "「器物—命名来源」在 67 条谓词里无 named_after；name_authority_for 指规范名来源，不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s05",
+     "rid": "ch37-s05-r05"
+    }
+   ]
+  },
+  {
+   "note": "uses_procedure 只接工序，contains/uses 类材料关系不在 67 条谓词内，留空不硬塞。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s10",
+     "rid": "ch37-s10-r06"
+    }
+   ]
+  },
+  {
+   "note": "member_of 要求成员资格，原文只说「支持者」；受控表无 supports_organization，故留空。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s21",
+     "rid": "ch37-s21-r05"
+    }
+   ]
+  },
+  {
+   "note": "「为组织招募人员」在 67 条谓词里无条目；member_of 方向相反且要求成员资格，不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s24",
+     "rid": "ch37-s24-r08"
+    }
+   ]
+  },
+  {
+   "note": "「条件—产物」没有正式谓词，derived_from 要求明确的来源关系，不挪用。",
+   "count": 1,
+   "chapters": [
+    "ch37"
+   ],
+   "samples": [
+    {
+     "chapter": "ch37",
+     "section": "ch37-s29",
+     "rid": "ch37-s29-r05"
+    }
+   ]
+  }
+ ]
+}

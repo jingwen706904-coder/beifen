@@ -1,0 +1,3010 @@
+{
+  "unit_id": "ex-01-institution-L1265-1476",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 1265,
+    "line_end": 1476,
+    "heading": "圣路加学院（Accademia di S. Luca）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 1255,
+      "quote": "### 示例1：圣路加学院（Accademia di S. Luca）"
+    },
+    "example_no": 1,
+    "corpus_type": "institution",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "\"圣路加学院（Accademia di S. Luca）\"",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1267,
+            "quote": "title: \"圣路加学院（Accademia di S. Luca）\""
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "\"Accademia di S. Luca\"",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1268,
+            "quote": "name_en: \"Accademia di S. Luca\""
+          }
+        },
+        {
+          "name": "type",
+          "value": "institution",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1269,
+            "quote": "type: institution"
+          }
+        },
+        {
+          "name": "created",
+          "value": "2026-09-09",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1270,
+            "quote": "created: 2026-09-09"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "2026-09-14",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1271,
+            "quote": "updated: 2026-09-14"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1272,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "institution",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "kds-15",
+          "info-ku-8",
+          "pnp-9",
+          "wf-v4.0-8"
+        ],
+        "unmapped_systems": []
+      },
+      "corpus_type_observation": {
+        "value": "institution",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1251,
+          "quote": "## 机构与政治实体 `institution`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1398,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1400,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 圣路加学院是罗马绘画、雕塑与建筑艺术的专业组织；1577年获教皇设院授权，1593年以祖卡里为首任Prince展开组织与教学。第一章关注其职业声望、教皇保护、章程及会员边界，法令授予与实际执行须分开。（S1–4、S9）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1402,
+                "quote": "**中文：** 圣路加学院是罗马绘画、雕塑与建筑艺术的专业组织；1577年获教皇设院授权，1593年以祖卡里为首任Prince展开组织与教学。第一章关注其职业声望、教皇保护、章程及会员边界，法令授予与实际执行须分开。（S1–4、S9）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** The Accademia di San Luca is a Roman professional institution for painting, sculpture and architecture. Papal authorization was granted in 1577, and organization and teaching developed under its first Prince, Federico Zuccari, in 1593. Chapter 1 concerns professional standing, papal protection, statutes and membership boundaries; legal privileges and their implementation must be distinguished. (S1–4, S9)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1404,
+                "quote": "**English:** The Accademia di San Luca is a Roman professional institution for painting, sculpture and architecture. Papal authorization was granted in 1577, and organization and teaching developed under its first Prince, Federico Zuccari, in 1593. Chapter 1 concerns professional standing, papal protection, statutes and membership boundaries; legal privileges and their implementation must be distinguished. (S1–4, S9)"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "名称与机构信息",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1406,
+            "quote": "### 名称与机构信息"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "内容",
+                "依据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1408,
+                "quote": "| 字段 | 内容 | 依据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "通用名",
+                "圣路加学院／Accademia di San Luca；本章 Accademia di S. Luca",
+                "S1、S7"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1410,
+                "quote": "| 通用名 | 圣路加学院／Accademia di San Luca；本章 Accademia di S. Luca | S1、S7 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "现用名",
+                "Accademia Nazionale di San Luca；“Nazionale”为后期名称，非17世纪原称",
+                "S9"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1411,
+                "quote": "| 现用名 | Accademia Nazionale di San Luca；“Nazionale”为后期名称，非17世纪原称 | S9 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "性质与领域",
+                "绘画、雕塑、建筑三艺术的学术与专业组织；收藏、档案保管及历史教学活动",
+                "S9、S10"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1412,
+                "quote": "| 性质与领域 | 绘画、雕塑、建筑三艺术的学术与专业组织；收藏、档案保管及历史教学活动 | S9、S10 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "所在城市",
+                "罗马（Rome）；WD P159=Q220，无引用；机构官网支持",
+                "S8–10"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1413,
+                "quote": "| 所在城市 | 罗马（Rome）；WD P159=Q220，无引用；机构官网支持 | S8–10 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "教学范围",
+                "早期在学院及艺术家工作室教学；1874年失去原教学职能，不将现代美术学校与本学院混同",
+                "S9"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1414,
+                "quote": "| 教学范围 | 早期在学院及艺术家工作室教学；1874年失去原教学职能，不将现代美术学校与本学院混同 | S9 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "当前驻地",
+                "Palazzo Carpegna，1934年4月24日新址启用；地址 Piazza dell’Accademia di San Luca 77, Roma",
+                "S9、S10"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1415,
+                "quote": "| 当前驻地 | Palazzo Carpegna，1934年4月24日新址启用；地址 Piazza dell’Accademia di San Luca 77, Roma | S9、S10 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "政治地理",
+                "17世纪罗马教皇统治语境；WD P17现代Italy不回填古代法人国籍",
+                "S1、S8"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1416,
+                "quote": "| 政治地理 | 17世纪罗马教皇统治语境；WD P17现代Italy不回填古代法人国籍 | S1、S8 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "管理称号",
+                "早期Prince与后期President分期记录，现代称号不倒用",
+                "S9"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1417,
+                "quote": "| 管理称号 | 早期Prince与后期President分期记录，现代称号不倒用 | S9 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "沿革与成员",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1419,
+            "quote": "### 沿革与成员"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "- 1478年12月17日：绘画与细密画行业前身组织更新章程；不是现学院在该日成立的直接证明。（S9、S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1421,
+                "quote": "- 1478年12月17日：绘画与细密画行业前身组织更新章程；不是现学院在该日成立的直接证明。（S9、S11）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1577年10月13日：Gregory XIII brief授权设立学院及相关团体，Girolamo Muziano为推动者。WD P571的1577仅年精度、normal，引用维基来源；采用官网更具体的事件表述。（S8、S9、S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1422,
+                "quote": "- 1577年10月13日：Gregory XIII brief授权设立学院及相关团体，Girolamo Muziano为推动者。WD P571的1577仅年精度、normal，引用维基来源；采用官网更具体的事件表述。（S8、S9、S11）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1588年5月31日：Sixtus V提供圣玛尔蒂娜教堂及邻近设施。（S9）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1423,
+                "quote": "- 1588年5月31日：Sixtus V提供圣玛尔蒂娜教堂及邻近设施。（S9）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1593年：Federico Zuccari任首位Prince，发展三艺术的共同教学与组织；本章1593–1594年的“振兴”是这一阶段，不将其改为唯一创立年。（S1、S9）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1424,
+                "quote": "- 1593年：Federico Zuccari任首位Prince，发展三艺术的共同教学与组织；本章1593–1594年的“振兴”是这一阶段，不将其改为唯一创立年。（S1、S9）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1606年4月19日：Paul V授予每年圣路加节释放一名被判刑者的权利，官方目录1.1.4。Wikipedia写1605，采用官方文书目录日期，未读赦免个案或brief原文。（S7、S9、S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1425,
+                "quote": "- 1606年4月19日：Paul V授予每年圣路加节释放一名被判刑者的权利，官方目录1.1.4。Wikipedia写1605，采用官方文书目录日期，未读赦免个案或brief原文。（S7、S9、S11）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1621年：Gregory XV确认章程；官方目录有对应章程brief，另见章程卡。（S1、S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1426,
+                "quote": "- 1621年：Gregory XV确认章程；官方目录有对应章程brief，另见章程卡。（S1、S11）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 17世纪：Francesco Barberini为保护人；1633年取得征税及公共委托措施，本章说未充分实行、后撤回。具体措施的不同法律沿革见事件卡。（S1、S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1427,
+                "quote": "- 17世纪：Francesco Barberini为保护人；1633年取得征税及公共委托措施，本章说未充分实行、后撤回。具体措施的不同法律沿革见事件卡。（S1、S11）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 早期会员不限历史画家；1645年后镀金工地位改变，Van Laer及Cerquozzi的会员身份用于说明职业边界。画家帮与学院成员可以重叠。（S2–4）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1428,
+                "quote": "- 早期会员不限历史画家；1645年后镀金工地位改变，Van Laer及Cerquozzi的会员身份用于说明职业边界。画家帮与学院成员可以重叠。（S2–4）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1702年起Clementini竞赛；1768年起Balestra竞赛。WP后者1763与官网不同，本卡采用官网。（S7、S9）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1429,
+                "quote": "- 1702年起Clementini竞赛；1768年起Balestra竞赛。WP后者1763与官网不同，本卡采用官网。（S7、S9）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 1872年获Reale称号；1948年改Nazionale。1934年迁入Palazzo Carpegna，分清称号与迁址日期。（S9）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1430,
+                "quote": "- 1872年获Reale称号；1948年改Nazionale。1934年迁入Palazzo Carpegna，分清称号与迁址日期。（S9）"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "档案与研究",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1432,
+            "quote": "### 档案与研究"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "- 学院自有档案含机构记录与个人文书；2025年目录覆盖1478–1980，早期年份包含前身组织资料，不证明机构身份自始不变。（S10、S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1434,
+                "quote": "- 学院自有档案含机构记录与个人文书；2025年目录覆盖1478–1980，早期年份包含前身组织资料，不证明机构身份自始不变。（S10、S11）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- NGA早期学院研究使用的1589–1635公证文书主要来自罗马国家档案馆；不能把研究数据库内每件原件都归为学院保管。（S10）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1435,
+                "quote": "- NGA早期学院研究使用的1589–1635公证文书主要来自罗马国家档案馆；不能把研究数据库内每件原件都归为学院保管。（S10）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 本章关于1633政策的论述在Wikipedia中被转引，仍是一条Haskell引文链，不形成第二份独立史实证据。（S1、S7）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1436,
+                "quote": "- 本章关于1633政策的论述在Wikipedia中被转引，仍是一条Haskell引文链，不形成第二份独立史实证据。（S1、S7）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- 具体章程条文及执行个案待原件；章程目录和简史不能替代逐条法律文本。（S11）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1437,
+                "quote": "- 具体章程条文及执行个案待原件；章程目录和简史不能替代逐条法律文本。（S11）"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1439,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        },
+        {
+          "heading": "身份与外部链接",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1471,
+            "quote": "### 身份与外部链接"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "- [Wikipedia（英文）](https://en.wikipedia.org/wiki/Accademia_di_San_Luca)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1473,
+                "quote": "- [Wikipedia（英文）](https://en.wikipedia.org/wiki/Accademia_di_San_Luca)"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- [Wikidata Q338523](https://www.wikidata.org/wiki/Q338523)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1474,
+                "quote": "- [Wikidata Q338523](https://www.wikidata.org/wiki/Q338523)"
+              }
+            }
+          ]
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1408,
+            "quote": "| 字段 | 内容 | 依据 |"
+          }
+        },
+        {
+          "label": "通用名",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1410,
+            "quote": "| 通用名 | 圣路加学院／Accademia di San Luca；本章 Accademia di S. Luca | S1、S7 |"
+          }
+        },
+        {
+          "label": "现用名",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1411,
+            "quote": "| 现用名 | Accademia Nazionale di San Luca；“Nazionale”为后期名称，非17世纪原称 | S9 |"
+          }
+        },
+        {
+          "label": "性质与领域",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1412,
+            "quote": "| 性质与领域 | 绘画、雕塑、建筑三艺术的学术与专业组织；收藏、档案保管及历史教学活动 | S9、S10 |"
+          }
+        },
+        {
+          "label": "所在城市",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1413,
+            "quote": "| 所在城市 | 罗马（Rome）；WD P159=Q220，无引用；机构官网支持 | S8–10 |"
+          }
+        },
+        {
+          "label": "教学范围",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1414,
+            "quote": "| 教学范围 | 早期在学院及艺术家工作室教学；1874年失去原教学职能，不将现代美术学校与本学院混同 | S9 |"
+          }
+        },
+        {
+          "label": "当前驻地",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1415,
+            "quote": "| 当前驻地 | Palazzo Carpegna，1934年4月24日新址启用；地址 Piazza dell’Accademia di San Luca 77, Roma | S9、S10 |"
+          }
+        },
+        {
+          "label": "政治地理",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1416,
+            "quote": "| 政治地理 | 17世纪罗马教皇统治语境；WD P17现代Italy不回填古代法人国籍 | S1、S8 |"
+          }
+        },
+        {
+          "label": "管理称号",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1417,
+            "quote": "| 管理称号 | 早期Prince与后期President分期记录，现代称号不倒用 | S9 |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[安德烈亚·普罗卡奇尼（Andrea Procaccini）](../persons/andrea-procaccini.md)",
+          "target_links": [
+            {
+              "text": "安德烈亚·普罗卡奇尼（Andrea Procaccini）",
+              "path_raw": "../persons/andrea-procaccini.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1715年列为圣路加学院成员；本边不包含其西班牙宫廷任职；原断言与证据见发出端卡片“安德烈亚·普罗卡奇尼（Andrea Procaccini）”：[来源](https://en.wikipedia.org/w/index.php?oldid=1366087864)；本卡 S5；生平段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1444,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [安德烈亚·普罗卡奇尼（Andrea Procaccini）](../persons/andrea-procaccini.md) | 1715年列为圣路加学院成员；本边不包含其西班牙宫廷任职；原断言与证据见发出端卡片“安德烈亚·普罗卡奇尼（Andrea Procaccini）”：[来源](https://en.wikipedia.org/w/index.php?oldid=1366087864)；本卡 S5；生平段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[贝内代托·卢蒂（Benedetto Luti）](../persons/benedetto-luti.md)",
+          "target_links": [
+            {
+              "text": "贝内代托·卢蒂（Benedetto Luti）",
+              "path_raw": "../persons/benedetto-luti.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1694年4月12日当选圣路加学院成员；原断言与证据见发出端卡片“贝内代托·卢蒂（Benedetto Luti）”：[来源](https://www.treccani.it/enciclopedia/benedetto-luti_(Dizionario-Biografico)/)；src-20955f837289b882；本卡 S7；1694年入会段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1445,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [贝内代托·卢蒂（Benedetto Luti）](../persons/benedetto-luti.md) | 1694年4月12日当选圣路加学院成员；原断言与证据见发出端卡片“贝内代托·卢蒂（Benedetto Luti）”：[来源](https://www.treccani.it/enciclopedia/benedetto-luti_(Dizionario-Biografico)/)；src-20955f837289b882；本卡 S7；1694年入会段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[卡洛·马拉塔（Carlo Maratta）](../persons/carlo-maratta.md)",
+          "target_links": [
+            {
+              "text": "卡洛·马拉塔（Carlo Maratta）",
+              "path_raw": "../persons/carlo-maratta.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1662年8月27日加入学院，后多次任负责人；成员与职务分开；原断言与证据见发出端卡片“卡洛·马拉塔（Carlo Maratta）”：[来源](https://www.treccani.it/enciclopedia/carlo-maratti_(Dizionario-Biografico)/)；src-144e2d762a97d5e0；本卡 S7；1662年入会及后续任职段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1446,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [卡洛·马拉塔（Carlo Maratta）](../persons/carlo-maratta.md) | 1662年8月27日加入学院，后多次任负责人；成员与职务分开；原断言与证据见发出端卡片“卡洛·马拉塔（Carlo Maratta）”：[来源](https://www.treccani.it/enciclopedia/carlo-maratti_(Dizionario-Biografico)/)；src-144e2d762a97d5e0；本卡 S7；1662年入会及后续任职段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[奇罗·费里（Ciro Ferri）](../persons/ciro-ferri.md)",
+          "target_links": [
+            {
+              "text": "奇罗·费里（Ciro Ferri）",
+              "path_raw": "../persons/ciro-ferri.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1657年6月3日成为圣路加学院成员；原断言与证据见发出端卡片“奇罗·费里（Ciro Ferri）”：[来源](https://www.treccani.it/enciclopedia/ciro-ferri_(Dizionario-Biografico)/)；本卡 S9；学院成员段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1447,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [奇罗·费里（Ciro Ferri）](../persons/ciro-ferri.md) | 1657年6月3日成为圣路加学院成员；原断言与证据见发出端卡片“奇罗·费里（Ciro Ferri）”：[来源](https://www.treccani.it/enciclopedia/ciro-ferri_(Dizionario-Biografico)/)；本卡 S9；学院成员段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[费德里科·祖卡里（Federico Zuccari）](../persons/federigo-zuccari.md)",
+          "target_links": [
+            {
+              "text": "费德里科·祖卡里（Federico Zuccari）",
+              "path_raw": "../persons/federigo-zuccari.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1593–1594 年尝试振兴学院，不作为首次创立的证明；时间：1593–1594；角色：首任Prince及组织领导者；范围：学院振兴／实际组织阶段；不等同1577年设院授权；原断言与证据见发出端卡片“费德里科·祖卡里（Federico Zuccari）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 681–683; print pp. 17",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1448,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [费德里科·祖卡里（Federico Zuccari）](../persons/federigo-zuccari.md) | 1593–1594 年尝试振兴学院，不作为首次创立的证明；时间：1593–1594；角色：首任Prince及组织领导者；范围：学院振兴／实际组织阶段；不等同1577年设院授权；原断言与证据见发出端卡片“费德里科·祖卡里（Federico Zuccari）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 681–683; print pp. 17 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[菲利波·劳里（Filippo Lauri）](../persons/filippo-lauri.md)",
+          "target_links": [
+            {
+              "text": "菲利波·劳里（Filippo Lauri）",
+              "path_raw": "../persons/filippo-lauri.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1654年加入圣路加学院；原断言与证据见发出端卡片“菲利波·劳里（Filippo Lauri）”：[来源](https://www.treccani.it/enciclopedia/filippo-lauri_(Dizionario-Biografico)/)；src-79d298a0fbfb3835；本卡 S6；1654年入会段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1449,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [菲利波·劳里（Filippo Lauri）](../persons/filippo-lauri.md) | 1654年加入圣路加学院；原断言与证据见发出端卡片“菲利波·劳里（Filippo Lauri）”：[来源](https://www.treccani.it/enciclopedia/filippo-lauri_(Dizionario-Biografico)/)；src-79d298a0fbfb3835；本卡 S6；1654年入会段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[弗朗切斯科·巴贝里尼（Francesco Barberini）](../persons/francesco-barberini.md)",
+          "target_links": [
+            {
+              "text": "弗朗切斯科·巴贝里尼（Francesco Barberini）",
+              "path_raw": "../persons/francesco-barberini.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "Francesco 任学院 Cardinal Protector；不与 Antonio 的家户混同；角色：Cardinal Protector；范围：学院保护职位；不与Antonio Barberini家户混同；原断言与证据见发出端卡片“弗朗切斯科·巴贝里尼（Francesco Barberini）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 694–696; print pp. 17",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1450,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [弗朗切斯科·巴贝里尼（Francesco Barberini）](../persons/francesco-barberini.md) | Francesco 任学院 Cardinal Protector；不与 Antonio 的家户混同；角色：Cardinal Protector；范围：学院保护职位；不与Antonio Barberini家户混同；原断言与证据见发出端卡片“弗朗切斯科·巴贝里尼（Francesco Barberini）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 694–696; print pp. 17 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[弗朗切斯科·特雷维萨尼（Francesco Trevisani）](../persons/francesco-trevisani.md)",
+          "target_links": [
+            {
+              "text": "弗朗切斯科·特雷维萨尼（Francesco Trevisani）",
+              "path_raw": "../persons/francesco-trevisani.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1697年加入圣路加学院；原断言与证据见发出端卡片“弗朗切斯科·特雷维萨尼（Francesco Trevisani）”：[来源](https://www.treccani.it/enciclopedia/francesco-trevisani_(Dizionario-Biografico)/)；本卡 S6；1697年入会段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1451,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [弗朗切斯科·特雷维萨尼（Francesco Trevisani）](../persons/francesco-trevisani.md) | 1697年加入圣路加学院；原断言与证据见发出端卡片“弗朗切斯科·特雷维萨尼（Francesco Trevisani）”：[来源](https://www.treccani.it/enciclopedia/francesco-trevisani_(Dizionario-Biografico)/)；本卡 S6；1697年入会段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[贾钦托·布兰迪（Giacinto Brandi）](../persons/giacinto-brandi.md)",
+          "target_links": [
+            {
+              "text": "贾钦托·布兰迪（Giacinto Brandi）",
+              "path_raw": "../persons/giacinto-brandi.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "曾任圣路加学院Prince；会议参与和负责人职务支持成员归属；原断言与证据见发出端卡片“贾钦托·布兰迪（Giacinto Brandi）”：[来源](https://www.treccani.it/enciclopedia/giacinto-brandi_(Dizionario-Biografico)/)；src-54f6d0159c4013fc；本卡 S7；学院活动与任职段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1452,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [贾钦托·布兰迪（Giacinto Brandi）](../persons/giacinto-brandi.md) | 曾任圣路加学院Prince；会议参与和负责人职务支持成员归属；原断言与证据见发出端卡片“贾钦托·布兰迪（Giacinto Brandi）”：[来源](https://www.treccani.it/enciclopedia/giacinto-brandi_(Dizionario-Biografico)/)；src-54f6d0159c4013fc；本卡 S7；学院活动与任职段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[乔万尼·巴蒂斯塔·帕塞里（Giovanni Battista Passeri）](../persons/giambattista-passeri.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·巴蒂斯塔·帕塞里（Giovanni Battista Passeri）",
+              "path_raw": "../persons/giambattista-passeri.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1638年6月12日加入学院；当前依据DBI对学院登记的引用，原登记未亲阅；原断言与证据见发出端卡片“乔万尼·巴蒂斯塔·帕塞里（Giovanni Battista Passeri）”：[来源](https://www.treccani.it/enciclopedia/giovanni-battista-passeri_(Dizionario-Biografico)/)；src-f077147fae9cb50f；本卡 S10；1638年学院登记段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1453,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [乔万尼·巴蒂斯塔·帕塞里（Giovanni Battista Passeri）](../persons/giambattista-passeri.md) | 1638年6月12日加入学院；当前依据DBI对学院登记的引用，原登记未亲阅；原断言与证据见发出端卡片“乔万尼·巴蒂斯塔·帕塞里（Giovanni Battista Passeri）”：[来源](https://www.treccani.it/enciclopedia/giovanni-battista-passeri_(Dizionario-Biografico)/)；src-f077147fae9cb50f；本卡 S10；1638年学院登记段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[乔万尼·玛丽亚·莫兰迪（Giovanni Maria Morandi）](../persons/giammaria-morandi.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·玛丽亚·莫兰迪（Giovanni Maria Morandi）",
+              "path_raw": "../persons/giammaria-morandi.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1657年7月1日入学院，后任Prince；原断言与证据见发出端卡片“乔万尼·玛丽亚·莫兰迪（Giovanni Maria Morandi）”：[来源](https://www.treccani.it/enciclopedia/giovanni-maria-morandi_(Dizionario-Biografico)/)；src-c5198859fd73d54a；本卡 S6；1657年入会段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1454,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [乔万尼·玛丽亚·莫兰迪（Giovanni Maria Morandi）](../persons/giammaria-morandi.md) | 1657年7月1日入学院，后任Prince；原断言与证据见发出端卡片“乔万尼·玛丽亚·莫兰迪（Giovanni Maria Morandi）”：[来源](https://www.treccani.it/enciclopedia/giovanni-maria-morandi_(Dizionario-Biografico)/)；src-c5198859fd73d54a；本卡 S6；1657年入会段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[乔万尼·安德烈亚·卡尔洛内（Giovanni Andrea Carlone）](../persons/gianandrea-carlone.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·安德烈亚·卡尔洛内（Giovanni Andrea Carlone）",
+              "path_raw": "../persons/gianandrea-carlone.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1675年9月11日获圣路加学院接纳；原断言与证据见发出端卡片“乔万尼·安德烈亚·卡尔洛内（Giovanni Andrea Carlone）”：[来源](https://www.treccani.it/enciclopedia/giovanni-andrea-carlone_(Dizionario-Biografico)/)；src-86c5823bfdafd4e7；本卡 S6；1675年接纳段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1455,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [乔万尼·安德烈亚·卡尔洛内（Giovanni Andrea Carlone）](../persons/gianandrea-carlone.md) | 1675年9月11日获圣路加学院接纳；原断言与证据见发出端卡片“乔万尼·安德烈亚·卡尔洛内（Giovanni Andrea Carlone）”：[来源](https://www.treccani.it/enciclopedia/giovanni-andrea-carlone_(Dizionario-Biografico)/)；src-86c5823bfdafd4e7；本卡 S6；1675年接纳段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[乔万尼·兰弗兰科（Giovanni Lanfranco）](../persons/giovanni-lanfranco.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·兰弗兰科（Giovanni Lanfranco）",
+              "path_raw": "../persons/giovanni-lanfranco.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1631至1632年任学院Prince，足以支持成员归属；学院原档未读；原断言与证据见发出端卡片“乔万尼·兰弗兰科（Giovanni Lanfranco）”：[来源](https://www.treccani.it/enciclopedia/giovanni-lanfranco_(Dizionario-Biografico)/)；本卡 S8；1631–1632任职段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1456,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [乔万尼·兰弗兰科（Giovanni Lanfranco）](../persons/giovanni-lanfranco.md) | 1631至1632年任学院Prince，足以支持成员归属；学院原档未读；原断言与证据见发出端卡片“乔万尼·兰弗兰科（Giovanni Lanfranco）”：[来源](https://www.treccani.it/enciclopedia/giovanni-lanfranco_(Dizionario-Biografico)/)；本卡 S8；1631–1632任职段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[乔万尼·奥达齐（Giovanni Odazzi）](../persons/giovanni-odazzi.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·奥达齐（Giovanni Odazzi）",
+              "path_raw": "../persons/giovanni-odazzi.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1706年加入圣路加学院；原断言与证据见发出端卡片“乔万尼·奥达齐（Giovanni Odazzi）”：[来源](https://www.treccani.it/enciclopedia/giovanni-odazzi_(Dizionario-Biografico)/)；src-b3ca5c2bc7c50042；本卡 S6；1706年入会段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1457,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [乔万尼·奥达齐（Giovanni Odazzi）](../persons/giovanni-odazzi.md) | 1706年加入圣路加学院；原断言与证据见发出端卡片“乔万尼·奥达齐（Giovanni Odazzi）”：[来源](https://www.treccani.it/enciclopedia/giovanni-odazzi_(Dizionario-Biografico)/)；src-b3ca5c2bc7c50042；本卡 S6；1706年入会段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[朱塞佩·盖齐（Giuseppe Ghezzi）](../persons/giuseppe-ghezzi.md)",
+          "target_links": [
+            {
+              "text": "朱塞佩·盖齐（Giuseppe Ghezzi）",
+              "path_raw": "../persons/giuseppe-ghezzi.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1674年经特别程序加入学院并任秘书；与其Arcadia成员身份分开；原断言与证据见发出端卡片“朱塞佩·盖齐（Giuseppe Ghezzi）”：[来源](https://www.treccani.it/enciclopedia/giuseppe-ghezzi_(Dizionario-Biografico)/)；src-4ede02d687367290；本卡 S6；1674年学院段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1458,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [朱塞佩·盖齐（Giuseppe Ghezzi）](../persons/giuseppe-ghezzi.md) | 1674年经特别程序加入学院并任秘书；与其Arcadia成员身份分开；原断言与证据见发出端卡片“朱塞佩·盖齐（Giuseppe Ghezzi）”：[来源](https://www.treccani.it/enciclopedia/giuseppe-ghezzi_(Dizionario-Biografico)/)；src-4ede02d687367290；本卡 S6；1674年学院段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 由其授予权利（`privilege_granted_by`，反向投影）",
+          "target_text": "[格列高利十五世（Gregory XV）](../persons/gregory-xv.md)",
+          "target_links": [
+            {
+              "text": "格列高利十五世（Gregory XV）",
+              "path_raw": "../persons/gregory-xv.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1621 年确认学院章程；时间：1621；角色：章程确认者；范围：确认学院章程；具体文本版本未知；原断言与证据见发出端卡片“格列高利十五世（Gregory XV）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 690–691; print pp. 17",
+          "predicate_candidates": [
+            "privilege_granted_by"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "privilege_granted_by"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1459,
+            "quote": "| ← 由其授予权利（`privilege_granted_by`，反向投影） | [格列高利十五世（Gregory XV）](../persons/gregory-xv.md) | 1621 年确认学院章程；时间：1621；角色：章程确认者；范围：确认学院章程；具体文本版本未知；原断言与证据见发出端卡片“格列高利十五世（Gregory XV）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 690–691; print pp. 17 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[古列尔莫·科尔泰塞（Guglielmo Cortese）](../persons/guglielmo-cortese.md)",
+          "target_links": [
+            {
+              "text": "古列尔莫·科尔泰塞（Guglielmo Cortese）",
+              "path_raw": "../persons/guglielmo-cortese.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1657年7月加入学院，1660年任primo rettore；原断言与证据见发出端卡片“古列尔莫·科尔泰塞（Guglielmo Cortese）”：[来源](https://www.treccani.it/enciclopedia/guillaume-courtois_(Dizionario-Biografico)/)；src-616879e189949a68；本卡 S6；学院段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1460,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [古列尔莫·科尔泰塞（Guglielmo Cortese）](../persons/guglielmo-cortese.md) | 1657年7月加入学院，1660年任primo rettore；原断言与证据见发出端卡片“古列尔莫·科尔泰塞（Guglielmo Cortese）”：[来源](https://www.treccani.it/enciclopedia/guillaume-courtois_(Dizionario-Biografico)/)；src-616879e189949a68；本卡 S6；学院段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[米开朗基罗·切尔阔齐（Michelangelo Cerquozzi）](../persons/michelangelo-cerquozzi.md)",
+          "target_links": [
+            {
+              "text": "米开朗基罗·切尔阔齐（Michelangelo Cerquozzi）",
+              "path_raw": "../persons/michelangelo-cerquozzi.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "脚注明确 Cerquozzi 是学院会员；原断言与证据见发出端卡片“米开朗基罗·切尔阔齐（Michelangelo Cerquozzi）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 753–754; print pp. 18",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1461,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [米开朗基罗·切尔阔齐（Michelangelo Cerquozzi）](../persons/michelangelo-cerquozzi.md) | 脚注明确 Cerquozzi 是学院会员；原断言与证据见发出端卡片“米开朗基罗·切尔阔齐（Michelangelo Cerquozzi）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 753–754; print pp. 18 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[保罗·圭多蒂（Paolo Guidotti）](../persons/paolo-guidotti.md)",
+          "target_links": [
+            {
+              "text": "保罗·圭多蒂（Paolo Guidotti）",
+              "path_raw": "../persons/paolo-guidotti.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1605至1606年任书记、1619年任Prince，支持成员归属；原断言与证据见发出端卡片“保罗·圭多蒂（Paolo Guidotti）”：[来源](https://www.treccani.it/enciclopedia/guidotti-paolo-detto-il-cavalier-borghese_(Dizionario-Biografico)/)；src-17b418b72765ed43；本卡 S6；学院职务段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1462,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [保罗·圭多蒂（Paolo Guidotti）](../persons/paolo-guidotti.md) | 1605至1606年任书记、1619年任Prince，支持成员归属；原断言与证据见发出端卡片“保罗·圭多蒂（Paolo Guidotti）”：[来源](https://www.treccani.it/enciclopedia/guidotti-paolo-detto-il-cavalier-borghese_(Dizionario-Biografico)/)；src-17b418b72765ed43；本卡 S6；学院职务段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 由其授予权利（`privilege_granted_by`，反向投影）",
+          "target_text": "[保禄五世（Paul V）](../persons/paul-v.md)",
+          "target_links": [
+            {
+              "text": "保禄五世（Paul V）",
+              "path_raw": "../persons/paul-v.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1605 年授学院每年圣路加节释放一名死刑犯的权利，依本章转述；时间：1605；角色：年度赦免权授予者；范围：圣路加节释放一名死刑犯的权利；据第一章转述；原断言与证据见发出端卡片“保禄五世（Paul V）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 687–689; print pp. 17",
+          "predicate_candidates": [
+            "privilege_granted_by"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "privilege_granted_by"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1463,
+            "quote": "| ← 由其授予权利（`privilege_granted_by`，反向投影） | [保禄五世（Paul V）](../persons/paul-v.md) | 1605 年授学院每年圣路加节释放一名死刑犯的权利，依本章转述；时间：1605；角色：年度赦免权授予者；范围：圣路加节释放一名死刑犯的权利；据第一章转述；原断言与证据见发出端卡片“保禄五世（Paul V）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 687–689; print pp. 17 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[彼得·范拉尔（Pieter van Laer）](../persons/pieter-van-laer.md)",
+          "target_links": [
+            {
+              "text": "彼得·范拉尔（Pieter van Laer）",
+              "path_raw": "../persons/pieter-van-laer.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "脚注明确 Van Laer 是学院会员；与画家帮身份可以并存；原断言与证据见发出端卡片“彼得·范拉尔（Pieter van Laer）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 753–754; print pp. 18",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1464,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [彼得·范拉尔（Pieter van Laer）](../persons/pieter-van-laer.md) | 脚注明确 Van Laer 是学院会员；与画家帮身份可以并存；原断言与证据见发出端卡片“彼得·范拉尔（Pieter van Laer）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 753–754; print pp. 18 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[皮耶特罗·达·科尔托纳（Pietro da Cortona）](../persons/pietro-da-cortona.md)",
+          "target_links": [
+            {
+              "text": "皮耶特罗·达·科尔托纳（Pietro da Cortona）",
+              "path_raw": "../persons/pietro-da-cortona.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1634年起任学院负责人；不同来源对任期终点有异文；原断言与证据见发出端卡片“皮耶特罗·达·科尔托纳（Pietro da Cortona）”：[来源](https://istitutocentraleperlagrafica.cultura.gov.it/tutti-gli-archivi/mostre/pietro-da-cortona-e-il-disegno-205.html)；src-c4c34ccc0aa892d9；本卡 S9；1634–1636学院负责人段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1465,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [皮耶特罗·达·科尔托纳（Pietro da Cortona）](../persons/pietro-da-cortona.md) | 1634年起任学院负责人；不同来源对任期终点有异文；原断言与证据见发出端卡片“皮耶特罗·达·科尔托纳（Pietro da Cortona）”：[来源](https://istitutocentraleperlagrafica.cultura.gov.it/tutti-gli-archivi/mostre/pietro-da-cortona-e-il-disegno-205.html)；src-c4c34ccc0aa892d9；本卡 S9；1634–1636学院负责人段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[彼得罗·奥托博尼（Pietro Ottoboni）](../persons/pietro-ottoboni.md)",
+          "target_links": [
+            {
+              "text": "彼得罗·奥托博尼（Pietro Ottoboni）",
+              "path_raw": "../persons/pietro-ottoboni.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "1702年成为圣路加学院荣誉会员；荣誉资格与管理职务分开；原断言与证据见发出端卡片“彼得罗·奥托博尼（Pietro Ottoboni）”：[来源](https://www.treccani.it/enciclopedia/pietro-ottoboni_(Dizionario-Biografico)/)；src-c28e687a7f2dd974；本卡 S7；1702年段",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1466,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [彼得罗·奥托博尼（Pietro Ottoboni）](../persons/pietro-ottoboni.md) | 1702年成为圣路加学院荣誉会员；荣誉资格与管理职务分开；原断言与证据见发出端卡片“彼得罗·奥托博尼（Pietro Ottoboni）”：[来源](https://www.treccani.it/enciclopedia/pietro-ottoboni_(Dizionario-Biografico)/)；src-c28e687a7f2dd974；本卡 S7；1702年段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 争执（`disputed_with`，反向投影）",
+          "target_text": "[画家帮（Schildersbent）](schildersbent.md)",
+          "target_links": [
+            {
+              "text": "画家帮（Schildersbent）",
+              "path_raw": "schildersbent.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "第一章明确记画家帮成功抵制圣路加学院向包括外国人在内的罗马艺术家征税；该边限于征税争议，不表示两个组织在所有事务上敌对；时间：17世纪前期；角色：征税争议方；范围：抵制学院向罗马艺术家征税的尝试；原断言与证据见发出端卡片“画家帮（Schildersbent）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 819–833; print pp. 20",
+          "predicate_candidates": [
+            "disputed_with"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "disputed_with"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1467,
+            "quote": "| ← 争执（`disputed_with`，反向投影） | [画家帮（Schildersbent）](schildersbent.md) | 第一章明确记画家帮成功抵制圣路加学院向包括外国人在内的罗马艺术家征税；该边限于征税争议，不表示两个组织在所有事务上敌对；时间：17世纪前期；角色：征税争议方；范围：抵制学院向罗马艺术家征税的尝试；原断言与证据见发出端卡片“画家帮（Schildersbent）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 819–833; print pp. 20 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 为其所涉对象（`subject_of`，反向投影）",
+          "target_text": "[圣路加学院章程（1621 年确认）（Statutes of the Accademia di S. Luca (confirmed in 1621)）](../archives/accademia-statutes-confirmed-1621.md)",
+          "target_links": [
+            {
+              "text": "圣路加学院章程（1621 年确认）（Statutes of the Accademia di S. Luca (confirmed in 1621)）",
+              "path_raw": "../archives/accademia-statutes-confirmed-1621.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "所述章程属于该学院，具体文本版本未知；角色：受章程规范的机构；范围：第一章所述1621年获确认的章程；具体文本版本未知；原断言与证据见发出端卡片“圣路加学院章程（1621 年确认）（Statutes of the Accademia di S. Luca (confirmed in 1621)）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 690–691; print pp. 17",
+          "predicate_candidates": [
+            "subject_of"
+          ],
+          "controlled_vocab_hit": [
+            "subject_of"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1468,
+            "quote": "| ← 为其所涉对象（`subject_of`，反向投影） | [圣路加学院章程（1621 年确认）（Statutes of the Accademia di S. Luca (confirmed in 1621)）](../archives/accademia-statutes-confirmed-1621.md) | 所述章程属于该学院，具体文本版本未知；角色：受章程规范的机构；范围：第一章所述1621年获确认的章程；具体文本版本未知；原断言与证据见发出端卡片“圣路加学院章程（1621 年确认）（Statutes of the Accademia di S. Luca (confirmed in 1621)）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 690–691; print pp. 17 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 参与事件（`participated_in`，反向投影）",
+          "target_text": "[圣路加学院征税及公共委托措施（1633）（Taxation and Public-Commission Measures of the Accademia di S. Luca (1633)）](../events/accademia-tax-privilege-1633.md)",
+          "target_links": [
+            {
+              "text": "圣路加学院征税及公共委托措施（1633）（Taxation and Public-Commission Measures of the Accademia di S. Luca (1633)）",
+              "path_raw": "../events/accademia-tax-privilege-1633.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "学院为征税及公共委托排他措施的受益机构；措施未全面施行并撤回；时间：1633；角色：拟议征税及公共委托排他措施的受益机构；范围：措施未全面施行并撤回；原断言与证据见发出端卡片“圣路加学院征税及公共委托措施（1633）（Taxation and Public-Commission Measures of the Accademia di S. Luca (1633)）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 678–722; print pp. 17–18",
+          "predicate_candidates": [
+            "participated_in"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "participated_in"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1469,
+            "quote": "| ← 参与事件（`participated_in`，反向投影） | [圣路加学院征税及公共委托措施（1633）（Taxation and Public-Commission Measures of the Accademia di S. Luca (1633)）](../events/accademia-tax-privilege-1633.md) | 学院为征税及公共委托排他措施的受益机构；措施未全面施行并撤回；时间：1633；角色：拟议征税及公共委托排他措施的受益机构；范围：措施未全面施行并撤回；原断言与证据见发出端卡片“圣路加学院征税及公共委托措施（1633）（Taxation and Public-Commission Measures of the Accademia di S. Luca (1633)）”：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 678–722; print pp. 17–18 |"
+          }
+        }
+      ],
+      "count": 26,
+      "section_notes": [],
+      "frontmatter_relation_keys": [],
+      "frontmatter_relation_observations": []
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 17, 18；OCR L678–698,717–722",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1275,
+            "quote": "  location: 第一章；印刷页 17, 18；OCR L678–698,717–722"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "祖卡里尝试振兴学院；教皇特权、1621 章程确认、Francesco 保护人与 1633 措施相继出现，末项未充分施行且撤回。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1276,
+            "quote": "  sentence_summary: 祖卡里尝试振兴学院；教皇特权、1621 章程确认、Francesco 保护人与 1633 措施相继出现，末项未充分施行且撤回。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1277,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1278,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1279,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 678–698,717–722; print pp. 17, 18",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1280,
+            "quote": "    source_span: lines 678–698,717–722; print pp. 17, 18"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1281,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 678–698\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1282,
+            "quote": "  - source_span: \"lines 678–698\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1283,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 717–722\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1305,
+            "quote": "  - source_span: \"lines 717–722\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1306,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 18；OCR L723–736",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1314,
+            "quote": "  location: 第一章；印刷页 18；OCR L723–736"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "早期会员不限历史画家；1645 后镀金工转为次等会员，晚期教条不能倒推早期。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1315,
+            "quote": "  sentence_summary: 早期会员不限历史画家；1645 后镀金工转为次等会员，晚期教条不能倒推早期。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1316,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1317,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1318,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 723–736; print pp. 18",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1319,
+            "quote": "    source_span: lines 723–736; print pp. 18"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1320,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 723–736\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1321,
+            "quote": "  - source_span: \"lines 723–736\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1322,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 18；OCR L753–754",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1338,
+            "quote": "  location: 第一章；印刷页 18；OCR L753–754"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "Van Laer 与 Cerquozzi 为学院会员。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1339,
+            "quote": "  sentence_summary: Van Laer 与 Cerquozzi 为学院会员。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1340,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1341,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1342,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 753–754; print pp. 18",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1343,
+            "quote": "    source_span: lines 753–754; print pp. 18"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1344,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 753–754\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1345,
+            "quote": "  - source_span: \"lines 753–754\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1346,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 20；OCR L819–833",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1350,
+            "quote": "  location: 第一章；印刷页 20；OCR L819–833"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "画家帮反对学院征税，但群体成员与学院会员可重叠。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1351,
+            "quote": "  sentence_summary: 画家帮反对学院征税，但群体成员与学院会员可重叠。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1352,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1353,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1354,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 819–833; print pp. 20",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1355,
+            "quote": "    source_span: lines 819–833; print pp. 20"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1356,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 819–833\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1357,
+            "quote": "  - source_span: \"lines 819–833\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1358,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"导言身份段；REV-034 初步对齐，非全文补足\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1375,
+            "quote": "  location: \"导言身份段；REV-034 初步对齐，非全文补足\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"罗马艺术家学院，英文页明确 Federico Zuccari 在 1593 年任负责人；不把该年认作唯一创立时间。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1376,
+            "quote": "  sentence_summary: \"罗马艺术家学院，英文页明确 Federico Zuccari 在 1593 年任负责人；不把该年认作唯一创立时间。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"labels／descriptions／P31／适用身份字段及 enwiki sitelink；判断范围见正文\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1378,
+            "quote": "  location: \"labels／descriptions／P31／适用身份字段及 enwiki sitelink；判断范围见正文\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"罗马艺术家学院，英文页明确 Federico Zuccari 在 1593 年任负责人；不把该年认作唯一创立时间。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1379,
+            "quote": "  sentence_summary: \"罗马艺术家学院，英文页明确 Federico Zuccari 在 1593 年任负责人；不把该年认作唯一创立时间。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"全文：信息框、正文、负责人表、图注及书目；不含外链全文\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1381,
+            "quote": "  location: \"全文：信息框、正文、负责人表、图注及书目；不含外链全文\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"机构沿革；授赦年份、建筑师准入和后期竞赛年代与官方资料有异；1633段引Haskell，非独立互证。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1382,
+            "quote": "  sentence_summary: \"机构沿革；授赦年份、建筑师准入和后期竞赛年代与官方资料有异；1633段引Haskell，非独立互证。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"P31/P571/P17/P159及rank、限定词、引用、enwiki\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1384,
+            "quote": "  location: \"P31/P571/P17/P159及rank、限定词、引用、enwiki\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"1577为年精度创立项；现代意大利驻罗马机构属性不回填17世纪政体。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1385,
+            "quote": "  sentence_summary: \"1577为年精度创立项；现代意大利驻罗马机构属性不回填17世纪政体。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"机构史全文\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1387,
+            "quote": "  location: \"机构史全文\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"1478前身、1577授权、1593首任Prince、1606赦免权、1874教学分离、1934迁址。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1388,
+            "quote": "  sentence_summary: \"1478前身、1577授权、1593首任Prince、1606赦免权、1874教学分离、1934迁址。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"档案说明全文\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1390,
+            "quote": "  location: \"档案说明全文\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"学院档案与个人基金、NGA所用罗马国家档案馆公证资料的保管主体有别。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1391,
+            "quote": "  sentence_summary: \"学院档案与个人基金、NGA所用罗马国家档案馆公证资料的保管主体有别。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"PDF封面及印刷pp.22–28所列条目；选页阅读\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1393,
+            "quote": "  location: \"PDF封面及印刷pp.22–28所列条目；选页阅读\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"1606-04-19赦免brief、1633-07-11征税brief、1621与1623章程文书分别登记。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1394,
+            "quote": "  sentence_summary: \"1606-04-19赦免brief、1633-07-11征税brief、1621与1623章程文书分别登记。\""
+          }
+        }
+      ],
+      "source_record_count": 52,
+      "continuation_lines": [
+        {
+          "line": 1284,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1284,
+            "quote": "      Certainly the winning of a place in society was an overriding preoccupation with"
+          }
+        },
+        {
+          "line": 1285,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1285,
+            "quote": "      artists in the seventeenth century if we are to believe their biographers. It was this"
+          }
+        },
+        {
+          "line": 1286,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1286,
+            "quote": "      motive that inspired their renewed efforts to put their professional association, the"
+          }
+        },
+        {
+          "line": 1287,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1287,
+            "quote": "      Accademia di S. Luca, on a sound footing. This body had suffered several generations"
+          }
+        },
+        {
+          "line": 1288,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1288,
+            "quote": "      of almost continuous decline after Federigo Zuccari’s well-meant, but not very"
+          }
+        },
+        {
+          "line": 1289,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1289,
+            "quote": "      successful, attempts to bring it to life in 1593 and 1594.4 Every time a new pope came"
+          }
+        },
+        {
+          "line": 1290,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1290,
+            "quote": "      to the throne attempts were made to improve the status of the institution and encourage"
+          }
+        },
+        {
+          "line": 1291,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1291,
+            "quote": "      discrimination between serious artists and mechanical craftsmen. The popes were lavish"
+          }
+        },
+        {
+          "line": 1292,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1292,
+            "quote": "      ' with magniloquent gestures: ‘Painting is a most noble profession, quite different from"
+          }
+        },
+        {
+          "line": 1293,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1293,
+            "quote": "      the mechanical crafts’, recognised the clerk of the Apostolic Chamber in 1601, and in"
+          }
+        },
+        {
+          "line": 1294,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1294,
+            "quote": "      1605 Paul V granted the Accademia the annual right on the feast of St Luke to free one"
+          }
+        },
+        {
+          "line": 1295,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1295,
+            "quote": "      man condemned to death. These were steps in the right direction, but hardly decisive"
+          }
+        },
+        {
+          "line": 1296,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1296,
+            "quote": "      ones. Gregory XV was encouraging, and in 1621 he confirmed the statutes of the"
+          }
+        },
+        {
+          "line": 1297,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1297,
+            "quote": "      Accademia, but he died before he could do anything else. It was left to Urban VIII to"
+          }
+        },
+        {
+          "line": 1298,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1298,
+            "quote": "      establish its absolute authority in the art world of Rome and finally crush any oppo­"
+          }
+        },
+        {
+          "line": 1299,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1299,
+            "quote": "      sition from the gilds.5 Fully as important as any legal decision in the matter was the"
+          }
+        },
+        {
+          "line": 1300,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1300,
+            "quote": "      moral support given to the Accademia by the appointment of the Pope’s nephew,"
+          }
+        },
+        {
+          "line": 1301,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1301,
+            "quote": "      Cardinal Francesco Barberini, as its protector, despite the fact that the Cardinal some­"
+          }
+        },
+        {
+          "line": 1302,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1302,
+            "quote": "      times declined to take its side in subsequent disputes.6 In 1633 the Accademia was given"
+          }
+        },
+        {
+          "line": 1303,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1303,
+            "quote": "      the right to raise taxes on all the artists in Rome, whether or not they belonged to it,"
+          }
+        },
+        {
+          "line": 1304,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1304,
+            "quote": "      as well as on picture dealers and others living on the fringes of the art world. All public"
+          }
+        },
+        {
+          "line": 1307,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1307,
+            "quote": "      commissions were to be the monopoly of the Accademia. The measures aroused furious"
+          }
+        },
+        {
+          "line": 1308,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1308,
+            "quote": "      opposition and were never fully enforced. Eventually they had to be withdrawn. But"
+          }
+        },
+        {
+          "line": 1309,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1309,
+            "quote": "      they served their purpose of giving new dignity to established artists. Indeed, quite"
+          }
+        },
+        {
+          "line": 1310,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1310,
+            "quote": "      apart from the financial benefits that accrued from Urban VIII’s brief, this was certainly"
+          }
+        },
+        {
+          "line": 1311,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1311,
+            "quote": "      one of their aims, for in all their complaints the Academicians showed an unresting"
+          }
+        },
+        {
+          "line": 1312,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1312,
+            "quote": "      concern for their own social status."
+          }
+        },
+        {
+          "line": 1323,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1323,
+            "quote": "      Yet it is interesting that within the Accademia itself there was not nearly as much"
+          }
+        },
+        {
+          "line": 1324,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1324,
+            "quote": "      rigidity as might be expected, or as became the practice in later academies founded on"
+          }
+        },
+        {
+          "line": 1325,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1325,
+            "quote": "      roughly the same lines. Thus membership was by no means confined to ‘history pain­"
+          }
+        },
+        {
+          "line": 1326,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1326,
+            "quote": "      ters’, and artists whose subject-matter was considered thoroughly objectionable had"
+          }
+        },
+        {
+          "line": 1327,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1327,
+            "quote": "      no difficulty in being admitted.1 Moreover, even near craftsmen, such as gilders, seem"
+          }
+        },
+        {
+          "line": 1328,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1328,
+            "quote": "      to have belonged at first and did not become second-class members until 1645.2 Indeed,"
+          }
+        },
+        {
+          "line": 1329,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1329,
+            "quote": "      it was only_later, in the second half of the seventeenth century, largely under the"
+          }
+        },
+        {
+          "line": 1330,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1330,
+            "quote": "      influence of the French, that the Academy became an inflexible body closely associated"
+          }
+        },
+        {
+          "line": 1331,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1331,
+            "quote": "      with a specific doctrine. The aim of its founders and early supporters had been very"
+          }
+        },
+        {
+          "line": 1332,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1332,
+            "quote": "      different. In an age which revelled in such organisations the Accademia gave respect­"
+          }
+        },
+        {
+          "line": 1333,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1333,
+            "quote": "      ability to the artists who belonged to it and hence to art itself. It emphasised the intel­"
+          }
+        },
+        {
+          "line": 1334,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1334,
+            "quote": "      lectual aspects of creation somewhat at the expense of the mechanical. It enjoyed a"
+          }
+        },
+        {
+          "line": 1335,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1335,
+            "quote": "      prominent position in the life of Rome and played some part in bringing together"
+          }
+        },
+        {
+          "line": 1336,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1336,
+            "quote": "      artists, dilettantes and critics.3"
+          }
+        },
+        {
+          "line": 1347,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1347,
+            "quote": "      1 Both Pieter van Laer and Cerquozzi (for whom see Chapter 5) were members—see the list pub­"
+          }
+        },
+        {
+          "line": 1348,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1348,
+            "quote": "      lished by Hoogewerff, 1913, pp. 49-50."
+          }
+        },
+        {
+          "line": 1359,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1359,
+            "quote": "      On a higher level, but not very edifying, were the antics of the bentveughels, the"
+          }
+        },
+        {
+          "line": 1360,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1360,
+            "quote": "      colony of Dutch and Flemish artists living in Rome. The Schildersbent, a sort of mutual"
+          }
+        },
+        {
+          "line": 1361,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1361,
+            "quote": "      aid society to protect the interests of Northern artists in the city, was formed in 1623?"
+          }
+        },
+        {
+          "line": 1362,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1362,
+            "quote": "      It thus ran parallel to similar efforts made by the Italian artists to organise the Accademia"
+          }
+        },
+        {
+          "line": 1363,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1363,
+            "quote": "      di S. Luca at just the same time. But the very name of the society—‘birds of a feather’—"
+          }
+        },
+        {
+          "line": 1364,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1364,
+            "quote": "      and the absence of statutes or fixed leadership point to the differences in standing between"
+          }
+        },
+        {
+          "line": 1365,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1365,
+            "quote": "      the two organisations. This did not stop the bentveughels (largely through influential"
+          }
+        },
+        {
+          "line": 1366,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1366,
+            "quote": "      support) from successfully resisting the Accademia’s attempt to impose a tax on all"
+          }
+        },
+        {
+          "line": 1367,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1367,
+            "quote": "      artists, including foreigners, living in Rome. Most of these Northerners lived in the"
+          }
+        },
+        {
+          "line": 1368,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1368,
+            "quote": "      district around the Via Margutta near the Piazza di Spagna, and their activities inaugur­"
+          }
+        },
+        {
+          "line": 1369,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1369,
+            "quote": "      ated a ‘Bohemian’ tradition which survives in the area to this day. They indulged in"
+          }
+        },
+        {
+          "line": 1370,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1370,
+            "quote": "      lavish banquets, mock ceremonials and pagan ‘baptisms’ and often attracted the atten­"
+          }
+        },
+        {
+          "line": 1371,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1371,
+            "quote": "      tions of the police. All this must have been fairly repugnant to the respectable artists of"
+          }
+        },
+        {
+          "line": 1372,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1372,
+            "quote": "      official Rome, but it did not stop the most characteristic of the bentveughels, Pieter Van"
+          }
+        },
+        {
+          "line": 1373,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1373,
+            "quote": "      Laer, from being a member of the Accademia di S. Luca.3"
+          }
+        }
+      ],
+      "figure_observations": [],
+      "figure_observation_count": 0,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 1263,
+        "quote": "原文件 SHA-256：`104034d12d618cd4f54e50891197034068b465e36916341d528dc18ca1b60fd3`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1408,
+          "quote": "| 字段 | 内容 | 依据 |"
+        }
+      },
+      {
+        "label": "通用名",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1410,
+          "quote": "| 通用名 | 圣路加学院／Accademia di San Luca；本章 Accademia di S. Luca | S1、S7 |"
+        }
+      },
+      {
+        "label": "现用名",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1411,
+          "quote": "| 现用名 | Accademia Nazionale di San Luca；“Nazionale”为后期名称，非17世纪原称 | S9 |"
+        }
+      },
+      {
+        "label": "性质与领域",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1412,
+          "quote": "| 性质与领域 | 绘画、雕塑、建筑三艺术的学术与专业组织；收藏、档案保管及历史教学活动 | S9、S10 |"
+        }
+      },
+      {
+        "label": "所在城市",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1413,
+          "quote": "| 所在城市 | 罗马（Rome）；WD P159=Q220，无引用；机构官网支持 | S8–10 |"
+        }
+      },
+      {
+        "label": "教学范围",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1414,
+          "quote": "| 教学范围 | 早期在学院及艺术家工作室教学；1874年失去原教学职能，不将现代美术学校与本学院混同 | S9 |"
+        }
+      },
+      {
+        "label": "当前驻地",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1415,
+          "quote": "| 当前驻地 | Palazzo Carpegna，1934年4月24日新址启用；地址 Piazza dell’Accademia di San Luca 77, Roma | S9、S10 |"
+        }
+      },
+      {
+        "label": "政治地理",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1416,
+          "quote": "| 政治地理 | 17世纪罗马教皇统治语境；WD P17现代Italy不回填古代法人国籍 | S1、S8 |"
+        }
+      },
+      {
+        "label": "管理称号",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1417,
+          "quote": "| 管理称号 | 早期Prince与后期President分期记录，现代称号不倒用 | S9 |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "doc_id",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1278,
+              "quote": "    doc_id: patrons-and-painters"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1317,
+              "quote": "    doc_id: patrons-and-painters"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1277,
+              "quote": "  evidence_ref:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1316,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 11,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1275,
+              "quote": "  location: 第一章；印刷页 17, 18；OCR L678–698,717–722"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1314,
+              "quote": "  location: 第一章；印刷页 18；OCR L723–736"
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1281,
+              "quote": "  original_quotes:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1320,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 11,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1276,
+              "quote": "  sentence_summary: 祖卡里尝试振兴学院；教皇特权、1621 章程确认、Francesco 保护人与 1633 措施相继出现，末项未充分施行且撤回。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1315,
+              "quote": "  sentence_summary: 早期会员不限历史画家；1645 后镀金工转为次等会员，晚期教条不能倒推早期。"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1279,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1318,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 9,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1280,
+              "quote": "    source_span: lines 678–698,717–722; print pp. 17, 18"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1282,
+              "quote": "  - source_span: \"lines 678–698\""
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1283,
+              "quote": "    text: |2-"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1306,
+              "quote": "    text: |2-"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-01-institution-L1265-1476",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1272,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 214
+}

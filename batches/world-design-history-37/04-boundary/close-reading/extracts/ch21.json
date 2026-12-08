@@ -1,0 +1,7521 @@
+{
+ "chapter": "ch21",
+ "label": "第21章魏玛德国",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第21章魏玛德国/full.md",
+ "source_sha256": "fe279bde9690ddeb74be6ae16cba46d3bde718de2831c36dcac33e1a956f93b0",
+ "read_mode": "逐小节精读：每小节逐段读完 text 行，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；不收无陈述的名单，不补原文没有的类型、谓词与图注。",
+ "sections": [
+  {
+   "sid": "ch21-s01",
+   "title": "简介",
+   "heading_line": 5,
+   "span": [
+    5,
+    14
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "威廉二世（Kaiser Wilhelm I）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德皇，一战后出逃荷兰，君主政权因此终结。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "德皇威廉二世（Kaiser Wilhelm I）出逃至荷兰"
+      }
+     ],
+     "uid": "ch21-s01-u01"
+    },
+    {
+     "name": "社会民主党",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与实质权能陈述：接手权力、宣布共和国、主导国会并撰写宪法。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "社会民主党宣布德国为共和国"
+      },
+      {
+       "line": 9,
+       "quote": "它逐渐成为国会中最大的政党"
+      }
+     ],
+     "uid": "ch21-s01-u02"
+    },
+    {
+     "name": "斯巴达克斯联盟（Spartacus League）",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称且有行动陈述：在柏林兴起暴动，被正规军队镇压。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "斯巴达克斯联盟（Spartacus League）在柏林兴起的暴动"
+      }
+     ],
+     "uid": "ch21-s01-u03"
+    },
+    {
+     "name": "自由军团",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "pending",
+     "type_basis": "原文称「自发性治安团体」，有镇压革命的行动；是否具备政治主体的权能未明说。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "求助于自由军团一类的自发性治安团体"
+      }
+     ],
+     "uid": "ch21-s01-u04"
+    },
+    {
+     "name": "表现主义艺术",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "弥散共享的艺术实践与形态，有「领军者」与作品受委托的陈述。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "委托表现主义艺术的领军者绘制海报"
+      }
+     ],
+     "uid": "ch21-s01-u05"
+    },
+    {
+     "name": "马克思·佩克斯坦（Max Pechstein）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：表现主义艺术家，受委托绘制海报。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "马克思·佩克斯坦（Max Pechstein"
+      }
+     ],
+     "uid": "ch21-s01-u06"
+    },
+    {
+     "name": "《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被绘制的海报，可移动、可观看，作者与标题均原文点名。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "马克思·佩克斯坦绘制的《别在混乱中扼死新生的自由"
+      }
+     ],
+     "uid": "ch21-s01-u07"
+    },
+    {
+     "name": "魏玛（Weimar）",
+     "type": "地点",
+     "type_id": "place",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：议会在此召开，且为歌德、席勒生活过的城市。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "议会在魏玛(Weimar)召开"
+      }
+     ],
+     "uid": "ch21-s01-u08"
+    },
+    {
+     "name": "魏玛共和国",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有宪法、议会与首脑的国家政体，原文多处以之为主语。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在魏玛共和国内部还是充满了包括左翼和右翼在内的极端组织"
+      }
+     ],
+     "uid": "ch21-s01-u09"
+    },
+    {
+     "name": "德国共产党",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有成立年代（1919）与路线陈述（明显的左倾主义）。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "成立于1919年的共产党内部显现出了明显的左倾主义"
+      }
+     ],
+     "uid": "ch21-s01-u10"
+    },
+    {
+     "name": "德国国家社会主义工人党",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称、领导者与选举表现陈述，是右翼极端势力的聚集体。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "领导的德国国家社会主义工人党"
+      }
+     ],
+     "uid": "ch21-s01-u11"
+    },
+    {
+     "name": "阿道夫·希特勒（Adolf Hitler）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：纳粹党领导者，1933年成为共和国首脑。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "希特勒，这个民主政权最大的竞争对手"
+      }
+     ],
+     "uid": "ch21-s01-u12"
+    },
+    {
+     "name": "道威斯计划",
+     "type": "观念",
+     "type_id": null,
+     "decision": "pending",
+     "type_basis": "是一项赔款支付方案而非一次性事件或出版物；原文强调其「制定」与稳定金融的效果，落点两可。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "1924年制定的赔款支付计划（道威斯计划）稳定了德国的金融状况"
+      }
+     ],
+     "uid": "ch21-s01-u13"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s01-u06",
+     "predicate": "author_of",
+     "object_uid": "ch21-s01-u07",
+     "direction_basis": "原文「马克思·佩克斯坦绘制的」，人物为作者、海报为作品。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "马克思·佩克斯坦绘制的《别在混乱中扼死新生的自由"
+      }
+     ],
+     "rid": "ch21-s01-r01"
+    },
+    {
+     "subject_uid": "ch21-s01-u11",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s01-u12",
+     "direction_basis": "原文「由阿道夫·希特勒领导的……党」，党为被领导者，人物为领导者。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "由阿道夫·希特勒（Adolf Hitler）领导"
+      }
+     ],
+     "rid": "ch21-s01-r02"
+    },
+    {
+     "subject_uid": "ch21-s01-u12",
+     "predicate": null,
+     "object_uid": "ch21-s01-u09",
+     "direction_basis": "原文说希特勒成为共和国首脑；「人物—政权首脑」关系无正式谓词可承载。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "在1933年1月30日成为共和国的首脑"
+      }
+     ],
+     "predicate_gap_note": "受控 67 条谓词无 head_of／leads_state，「成为首脑」不能硬塞为 member_of 或 operated_by，故保留谓词缺口。",
+     "rid": "ch21-s01-r03"
+    },
+    {
+     "subject_uid": "ch21-s01-u02",
+     "predicate": null,
+     "object_uid": "ch21-s01-u09",
+     "direction_basis": "原文以社会民主党为主语「宣布德国为共和国」；「宣布建立政权」无对应谓词。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "社会民主党宣布德国为共和国"
+      }
+     ],
+     "predicate_gap_note": "缺少「宣布成立／创建政体」谓词，created_by 会把政党误当作品的作者，故不挪用。",
+     "rid": "ch21-s01-r04"
+    },
+    {
+     "subject_uid": "ch21-s01-u03",
+     "predicate": null,
+     "object_uid": "ch21-s01-u09",
+     "direction_basis": "原文说斯巴达克斯联盟在柏林兴起暴动，指向对政权的武装对抗。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "在柏林兴起的暴动"
+      }
+     ],
+     "predicate_gap_note": "「武装叛乱对抗政权」不在受控谓词表内，challenges_claim 只用于主张，故不建正式边。",
+     "rid": "ch21-s01-r05"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "原文同一句里写「德皇威廉二世」却附英文 Kaiser Wilhelm I（一世），中文世代与西文序数冲突，无法确定所指，不代判。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "德皇威廉二世（Kaiser Wilhelm I）"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「道威斯计划」既有制定年代与效果（像事件），又是一项赔款支付方案（像观念／文件）；15 类中无「计划／政策」专类，故 pending。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "1924年制定的赔款支付计划（道威斯计划）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「这场海报运动」在原文承担联合各组织、支持议会的功能，但 15 类无「运动／宣传行动」类型，无法登记为知识元。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "这场海报运动的主要目的就在于将德国的各个组织联合起来"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s02",
+   "title": "制造联盟，艺术委员会和十一月学社",
+   "heading_line": 15,
+   "span": [
+    15,
+    28
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "德意志制造联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有成员、主席、会议与展览章程式活动，可说「在联盟之内」。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "德意志制造联盟成员赫尔曼·穆特休斯"
+      }
+     ],
+     "uid": "ch21-s02-u01"
+    },
+    {
+     "name": "赫尔曼·穆特休斯（HermanMuthesius）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：制造联盟成员，就标准化与威尔德争论。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "德意志制造联盟成员赫尔曼·穆特休斯"
+      }
+     ],
+     "uid": "ch21-s02-u02"
+    },
+    {
+     "name": "亨利·凡·德·威尔德（Henry Vande Velde)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：主张工业生产中保持艺术个性，与穆特休斯争论。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "亨利·凡·德·威尔德（Henry Vande Velde)就标准化问题"
+      }
+     ],
+     "uid": "ch21-s02-u03"
+    },
+    {
+     "name": "汉斯·波尔兹格(Hans Polzig,18691936)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：时任制造联盟主席，发表区分工业与手工的主题演讲。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "时任联盟主席的建筑师汉斯·波尔兹格(Hans Polzig,18691936)"
+      }
+     ],
+     "uid": "ch21-s02-u04"
+    },
+    {
+     "name": "罗伯特·博世（RobertBosch，1861—1942）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：机械制造生产商，主张优质设计，对波尔兹格言论极为愤慨。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "主张优质设计的机械制造生产商罗伯特·博世（RobertBosch，1861—19"
+      }
+     ],
+     "uid": "ch21-s02-u05"
+    },
+    {
+     "name": "艺术委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "pending",
+     "type_basis": "原文称「左翼艺术与建筑家团体」，有共同立场但无章程或成员资格陈述。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "左翼艺术与建筑家团体艺术委员会"
+      }
+     ],
+     "uid": "ch21-s02-u06"
+    },
+    {
+     "name": "十一月学社（十一月组织）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "pending",
+     "type_basis": "原文称「激进艺术组织」，有反感工业设计、营造前工业理想世界的陈述；组织性细节未给出。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "激进艺术组织十一月学社（十一月组织）"
+      }
+     ],
+     "uid": "ch21-s02-u07"
+    },
+    {
+     "name": "沃尔特·格罗皮乌斯(Walter Gropius, 1883—1969）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1919年任包豪斯校长、制造联盟成员，有多项设计经历。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "沃尔特·格罗皮乌斯(Walter Gropius, 1883—1969）"
+      }
+     ],
+     "uid": "ch21-s02-u08"
+    },
+    {
+     "name": "包豪斯",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有校长、教职员、宣言与办学理念，可说「在包豪斯之内」。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "他在1919年4月成为包豪斯的校长"
+      }
+     ],
+     "uid": "ch21-s02-u09"
+    },
+    {
+     "name": "彼得·贝伦斯（Peter Behrens）工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与工作陈述：格罗皮乌斯在此为 AEG 做设计指导。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "曾短暂地任职于彼得·贝伦斯（Peter Behrens）工作室"
+      }
+     ],
+     "uid": "ch21-s02-u10"
+    },
+    {
+     "name": "法格斯鞋楦厂",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造且不可移动，原文称为德国最早的玻璃幕墙建筑。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "设计了德国最早的玻璃幕墙建筑—法格斯鞋楦厂"
+      }
+     ],
+     "uid": "ch21-s02-u11"
+    },
+    {
+     "name": "布朗诺·陶特（Bruno Taut, 18801938）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师、制造联盟成员，与格罗皮乌斯观点一致。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "建筑师布朗诺·陶特（Bruno Taut, 18801938）观点一致"
+      }
+     ],
+     "uid": "ch21-s02-u12"
+    },
+    {
+     "name": "《阿尔卑斯山的建筑》(Alpine Architecture)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名与内容陈述：陶特在其中宣称应重回小型社会，正文还指向彩图05。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "《阿尔卑斯山的建筑》(Alpine Architecture)（彩图 05)"
+      }
+     ],
+     "uid": "ch21-s02-u13"
+    },
+    {
+     "name": "弗雷德里克·温斯洛·泰勒(Frederick Winslow Taylor)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其科学生产观被各派援引为理论支撑。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "弗雷德里克·温斯洛·泰勒(Frederick Winslow Taylor)的科"
+      }
+     ],
+     "uid": "ch21-s02-u14"
+    },
+    {
+     "name": "科学生产观",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "可下定义并被引用：艺术委员会、包豪斯与标准化支持者都试图从中找理论支撑。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "泰勒(Frederick Winslow Taylor)的科学生产观中找到关于德"
+      }
+     ],
+     "uid": "ch21-s02-u15"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s02-u02",
+     "predicate": null,
+     "object_uid": "ch21-s02-u03",
+     "direction_basis": "原文「穆特休斯与……威尔德就标准化问题展开了一场激烈的争论」，双方并列，无主动方。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "就标准化问题展开了一场激烈的争论"
+      }
+     ],
+     "predicate_gap_note": "「人物—人物争论」无正式谓词；challenges_claim 的对象是主张而非人物，故记为谓词缺口。",
+     "rid": "ch21-s02-r01"
+    },
+    {
+     "subject_uid": "ch21-s02-u04",
+     "predicate": "member_of",
+     "object_uid": "ch21-s02-u01",
+     "direction_basis": "原文「时任联盟主席」，人物为成员、联盟为整体。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "时任联盟主席的建筑师汉斯·波尔兹格"
+      }
+     ],
+     "rid": "ch21-s02-r02"
+    },
+    {
+     "subject_uid": "ch21-s02-u08",
+     "predicate": null,
+     "object_uid": "ch21-s02-u09",
+     "direction_basis": "原文「他在1919年4月成为包豪斯的校长」，是任职关系而非创作或成员关系。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "他在1919年4月成为包豪斯的校长"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无「担任校长／任职于」，member_of 也不准确，故保留谓词缺口。",
+     "rid": "ch21-s02-r03"
+    },
+    {
+     "subject_uid": "ch21-s02-u11",
+     "predicate": "created_by",
+     "object_uid": "ch21-s02-u08",
+     "direction_basis": "原文以格罗皮乌斯为主语「设计了德国最早的玻璃幕墙建筑」，建筑为被创作对象。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "设计了德国最早的玻璃幕墙建筑—法格斯鞋楦厂"
+      }
+     ],
+     "rid": "ch21-s02-r04"
+    },
+    {
+     "subject_uid": "ch21-s02-u13",
+     "predicate": "text_author_of",
+     "object_uid": "ch21-s02-u12",
+     "direction_basis": "原文「他在《阿尔卑斯山的建筑》……中宣称」，陶特为该书作者与论述者。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "他在《阿尔卑斯山的建筑》(Alpine Architecture)"
+      }
+     ],
+     "rid": "ch21-s02-r05"
+    },
+    {
+     "subject_uid": "ch21-s02-u12",
+     "predicate": null,
+     "object_uid": "ch21-s02-u08",
+     "direction_basis": "原文说两人在协会中「观点一致」，是状态关系而非影响或因果。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "格罗皮乌斯与协会的创建者之一建筑师布朗诺·陶特"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无 agrees_with／shares_view，不支持「观点一致」，故保留缺口。",
+     "rid": "ch21-s02-r06"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "原文明说格罗皮乌斯「从未解释过」为何转向手工业，只能「进行猜测」；这一转变原因属推测，不能写成确定结论。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "我们只能对个中缘由进行猜测"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "艺术委员会与十一月学社被称作「团体／组织」，但原文未给章程、成员资格或 antagonists 之外的结构，机构与政治主体两读，故 pending。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "左翼艺术与建筑家团体艺术委员会"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「就标准化问题展开争论」「担任校长」「观点一致」三种关系在受控谓词表中均无合适条目，已分别记为 predicate=null。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "就标准化问题展开了一场激烈的争论"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "波尔兹格与陶特的生卒年在正文中写作「18691936」「18801938」，丢失连接号；精读卡保留原文不补字。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "Hans Polzig,18691936"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节正文提到《阿尔卑斯山的建筑》（彩图 05），但工作单 figures 为空，本地无该彩图资产，不造图不补路径。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "（彩图 05)与"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s03",
+   "title": "前卫艺术：达达主义与构成派",
+   "heading_line": 29,
+   "span": [
+    29,
+    101
+   ],
+   "read": {
+    "paragraphs_read": 26,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "达达主义（柏林达达派）",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与明确政治/艺术立场陈述，跨越苏黎世与柏林的松散实践群体。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "柏林的达达主义者那样在1917年至"
+      }
+     ],
+     "uid": "ch21-s03-u01"
+    },
+    {
+     "name": "伏尔泰酒馆(the Cabarbet Voltaive)",
+     "type": "地点",
+     "type_id": "place",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：达达主义者在苏黎世于此组织不定期抗议活动。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "不定期地在伏尔泰酒馆(the Cabarbet Voltaive)中组织分裂抗议"
+      }
+     ],
+     "uid": "ch21-s03-u02"
+    },
+    {
+     "name": "理查德·胡尔森贝克(RichardHuelsenbeck）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：从苏黎世回柏林并带回「达达」之名。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "理查德·胡尔森贝克(RichardHuelsenbeck）从苏黎世回到柏林"
+      }
+     ],
+     "uid": "ch21-s03-u03"
+    },
+    {
+     "name": "维兰特·赫兹菲尔德(Wieland Herzfelde，1896—1988)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在马利克出版社发行左翼出版物。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "维兰特·赫兹菲尔德(Wieland Herzfelde，1896—1988)"
+      }
+     ],
+     "uid": "ch21-s03-u04"
+    },
+    {
+     "name": "马利克出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、出版行为与书目，可说「在出版社之内」。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "在马利克出版社开始了一项与胡尔森贝克无甚关联的商业冒险行为"
+      }
+     ],
+     "uid": "ch21-s03-u05"
+    },
+    {
+     "name": "《新青年》（NeueJugend）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版者、期数与被停刊的陈述。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "第一份政治性报纸名为《新青年》（NeueJugend）"
+      }
+     ],
+     "uid": "ch21-s03-u06"
+    },
+    {
+     "name": "赫尔穆特·赫兹菲尔德(Helmut Herzfelde, 1891—1968)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：担任《新青年》设计工作并改名。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "赫尔穆特·赫兹菲尔德(Helmut Herzfelde, 1891—1968)担"
+      }
+     ],
+     "uid": "ch21-s03-u07"
+    },
+    {
+     "name": "约翰·哈特菲尔德（John Heartfeld）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：原赫尔穆特改名，采用理性构图与罗马字体。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德（John Heartfeld"
+      }
+     ],
+     "uid": "ch21-s03-u08"
+    },
+    {
+     "name": "路德维希·霍尔韦恩（LudwigHohlwein）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其海报艺术为哈特菲尔德早年仰慕并学习。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "年轻时对路德维希·霍尔韦恩（LudwigHohlwein）海报艺术的仰慕"
+      }
+     ],
+     "uid": "ch21-s03-u09"
+    },
+    {
+     "name": "达达俱乐部",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "pending",
+     "type_basis": "原文以「达达俱乐部」为名开展表演与阅读活动，但无章程或成员资格陈述。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他们以“达达俱乐部”为名在不同的画廊和剧场中开展"
+      }
+     ],
+     "uid": "ch21-s03-u10"
+    },
+    {
+     "name": "劳尔·豪斯曼（Raoul Hausmann， 1886—1971）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计俱乐部标志、创作蒙太奇与诗歌表演。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "劳尔·豪斯曼（Raoul Hausmann， 1886—1971）"
+      }
+     ],
+     "uid": "ch21-s03-u11"
+    },
+    {
+     "name": "汉娜·霍克（Hannah Hoch,1889—1978）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：字体与书籍装帧设计师，创作大幅蒙太奇。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "汉娜·霍克（Hannah Hoch,1889—1978）"
+      }
+     ],
+     "uid": "ch21-s03-u12"
+    },
+    {
+     "name": "约翰内斯·巴德（Johannes Baader, 1875—1955)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：达达俱乐部成员，出现在霍克蒙太奇图像中。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "约翰内斯·巴德（Johannes Baader, 1875—1955)"
+      }
+     ],
+     "uid": "ch21-s03-u13"
+    },
+    {
+     "name": "弗兰兹·荣格（Franz Jung, 1888—1961）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：加入达达俱乐部的艺术家与作家。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "弗兰兹·荣格（Franz Jung, 1888—1961）"
+      }
+     ],
+     "uid": "ch21-s03-u14"
+    },
+    {
+     "name": "乔治·格罗兹（George Grosz， 1893—1959)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：达达俱乐部成员，聚焦党派政治并继续讽刺绘画。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "乔治·格罗兹（George Grosz， 1893—1959)"
+      }
+     ],
+     "uid": "ch21-s03-u15"
+    },
+    {
+     "name": "《达达俱乐部计划书》",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的平面作品，用锯齿状文字排成标志，图21.01有图证。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）"
+      }
+     ],
+     "uid": "ch21-s03-u16"
+    },
+    {
+     "name": "蒙太奇",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "可下定义：收集并重新排列图像碎片以展现新内涵的技术。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "蒙太奇可以通过收集并重新排列图像碎片来展现一种全新的内涵"
+      }
+     ],
+     "uid": "ch21-s03-u17"
+    },
+    {
+     "name": "《柏林画报》(Berliner IllustrirteZeitung）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名与类型陈述：作为周刊，是达达派蒙太奇原始图像来源之一。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "以《柏林画报》(Berliner IllustrirteZeitung）为代表的"
+      }
+     ],
+     "uid": "ch21-s03-u18"
+    },
+    {
+     "name": "《人人足球》(Jedermann sein eigner Fussball)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版者、年份与封面设计陈述；图21.02有图证。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "政治主题报纸《人人足球》(Jedermann sein eigner Fussb"
+      }
+     ],
+     "uid": "ch21-s03-u19"
+    },
+    {
+     "name": "《塔特林在家中》（Tatlin atHome）",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被创作的蒙太奇作品，描绘机械大脑男子，图21.03有图证。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "他创作的《塔特林在家中》（Tatlin atHome）描绘了一个有着机械大脑的男"
+      }
+     ],
+     "uid": "ch21-s03-u20"
+    },
+    {
+     "name": "塔特林",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计第三国际纪念塔的苏俄艺术家，作品标题指向他。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "设计了第三国际纪念塔的苏俄艺术家塔特林"
+      }
+     ],
+     "uid": "ch21-s03-u21"
+    },
+    {
+     "name": "《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被创作的恢宏蒙太奇作品，含政治图像、滚珠轴承与齿轮等陈述。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "在她的那件恢宏的蒙太奇作品《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》"
+      }
+     ],
+     "uid": "ch21-s03-u22"
+    },
+    {
+     "name": "第一国际达达展",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "一次性、有具体时间（1920年夏）与展陈内容的展览事件。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "一场名为“第一国际达达展”(the FirstInternational Dad"
+      }
+     ],
+     "uid": "ch21-s03-u23"
+    },
+    {
+     "name": "鲁道夫·施力希特（Rudolf Schlichter）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在展览中创作猪头与军服并置的作品嘲讽军队。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "鲁道夫·施力希特（Rudolf Schlichter）创作的作品"
+      }
+     ],
+     "uid": "ch21-s03-u24"
+    },
+    {
+     "name": "德国构成派",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有活跃年代（1922—1923）与共同艺术语言诉求的松散实践群体。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "德国的构成主义者则希望在艺术、建筑及设计中找到一种具有客观性的艺术语言"
+      }
+     ],
+     "uid": "ch21-s03-u25"
+    },
+    {
+     "name": "凡·杜斯伯格（Teovan Doesburg，1883—1931）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：荷兰人，《风格》创办者、德国构成派核心成员。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesbu"
+      }
+     ],
+     "uid": "ch21-s03-u26"
+    },
+    {
+     "name": "埃尔·李西茨基（El Lissitzky）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄罗斯人，建筑出身，做《物象》封面与版式。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "埃尔·李西茨基（El Lissitzky）是俄罗斯人"
+      }
+     ],
+     "uid": "ch21-s03-u27"
+    },
+    {
+     "name": "拉兹洛·莫霍利·纳吉(László Moholy-Nagy)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：匈牙利人，其构成主义绘画影响凡·杜斯伯格。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "拉兹洛·莫霍利·纳吉(László Moholy-Nagy)则是匈牙利人"
+      }
+     ],
+     "uid": "ch21-s03-u28"
+    },
+    {
+     "name": "伊利亚·爱伦堡（Ilya Ehrenburg）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄罗斯作家，与李西茨基合作编辑《物象》。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）"
+      }
+     ],
+     "uid": "ch21-s03-u29"
+    },
+    {
+     "name": "《物象》（Veshch）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、期数、编辑与使用「构成艺术」一词的陈述。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "合作编辑了两期文化杂志《物象》（Veshch）"
+      }
+     ],
+     "uid": "ch21-s03-u30"
+    },
+    {
+     "name": "《物象》封面",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的封面，用黑色斜线配水平标题，图21.04有图证。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "在这两期《物象》封面上，他用醒目的黑色斜线"
+      }
+     ],
+     "uid": "ch21-s03-u31"
+    },
+    {
+     "name": "《机械》(Mécano)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版年（1922—1923）、四期与版式特征陈述。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "他同时还在《机械》(Mécano)杂志中表明了自己达达主义者的身份"
+      }
+     ],
+     "uid": "ch21-s03-u32"
+    },
+    {
+     "name": "库尔特·施维特斯(Kurt Schwitters, 1887—1949)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：拼贴艺术家、诗人、广告设计师与杂志出版者。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "库尔特·施维特斯(Kurt Schwitters, 1887—1949)"
+      }
+     ],
+     "uid": "ch21-s03-u33"
+    },
+    {
+     "name": "「墨茨」(Merz)单人运动",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有命名由来（德语「商业」后四字母）与单人运动性质的陈述。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "施维特斯开始了一项名为“墨茨”(Merz)的单人运动"
+      }
+     ],
+     "uid": "ch21-s03-u34"
+    },
+    {
+     "name": "《墨茨》杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有不定期出版、年份与排版内容陈述。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "他于1923年开始不定期出版一本同名的在小范围内流传的杂志"
+      }
+     ],
+     "uid": "ch21-s03-u35"
+    },
+    {
+     "name": "《版式形貌》(Topography of Typography)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有标题、作者与所讨论问题的陈述，刊于《墨茨》第四期。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》(Topography o"
+      }
+     ],
+     "uid": "ch21-s03-u36"
+    },
+    {
+     "name": "《墨茨Ⅱ》封面",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的杂志封面，对应为百利金产品所做新设计，图21.05有图证。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "墨茨的目标就是在广告设计界引入全新的思想（图21.05）"
+      }
+     ],
+     "uid": "ch21-s03-u37"
+    },
+    {
+     "name": "《墨茨剧场》海报",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的海报，用复杂版式与箭头引导多方向阅读，图21.06有图证。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "李西茨基的海报运用了极为复杂的版式形态"
+      }
+     ],
+     "uid": "ch21-s03-u38"
+    },
+    {
+     "name": "墨茨广告中心",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "由施维特斯经营，有商业客户与设计项目的陈述。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师"
+      }
+     ],
+     "uid": "ch21-s03-u39"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s03-u01",
+     "predicate": "introduced_by",
+     "object_uid": "ch21-s03-u03",
+     "direction_basis": "原文「胡尔森贝克……带回了『达达』这个名字」，达达为被引入者。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "从苏黎世回到柏林后便带回了“达达”这个名字"
+      }
+     ],
+     "rid": "ch21-s03-r01"
+    },
+    {
+     "subject_uid": "ch21-s03-u08",
+     "predicate": "renamed_from",
+     "object_uid": "ch21-s03-u07",
+     "direction_basis": "原文「将自己的德国姓名改为……约翰·哈特菲尔德」，后者为改名后的名字。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德"
+      }
+     ],
+     "rid": "ch21-s03-r02"
+    },
+    {
+     "subject_uid": "ch21-s03-u06",
+     "predicate": "published_by",
+     "object_uid": "ch21-s03-u05",
+     "direction_basis": "原文「这家出版社公开出版的第一份政治性报纸名为《新青年》」。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "这家出版社公开出版的第一份政治性报纸名为《新青年》"
+      }
+     ],
+     "rid": "ch21-s03-r03"
+    },
+    {
+     "subject_uid": "ch21-s03-u16",
+     "predicate": "created_by",
+     "object_uid": "ch21-s03-u11",
+     "direction_basis": "原文「豪斯曼……用散乱排列的锯齿状文字设计了俱乐部的标志」，作品为被创作对象。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他用散乱排列的锯齿状文字设计了俱乐部的标志"
+      }
+     ],
+     "rid": "ch21-s03-r04"
+    },
+    {
+     "subject_uid": "ch21-s03-u08",
+     "predicate": "uses_procedure",
+     "object_uid": "ch21-s03-u17",
+     "direction_basis": "原文以哈特菲尔德等三人为主语「善于使用蒙太奇技术」。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "哈特菲尔德、豪斯曼和霍克是柏林达达派内善于使用蒙太奇技术的中坚力量"
+      }
+     ],
+     "rid": "ch21-s03-r05"
+    },
+    {
+     "subject_uid": "ch21-s03-u19",
+     "predicate": "published_by",
+     "object_uid": "ch21-s03-u05",
+     "direction_basis": "原文「由马利克出版社公开发行于1919年的政治主题报纸《人人足球》」。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》"
+      }
+     ],
+     "rid": "ch21-s03-r06"
+    },
+    {
+     "subject_uid": "ch21-s03-u20",
+     "predicate": "created_by",
+     "object_uid": "ch21-s03-u11",
+     "direction_basis": "原文紧接上句「他创作的《塔特林在家中》」，「他」指豪斯曼。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "他创作的《塔特林在家中》（Tatlin atHome）"
+      }
+     ],
+     "rid": "ch21-s03-r07"
+    },
+    {
+     "subject_uid": "ch21-s03-u22",
+     "predicate": "created_by",
+     "object_uid": "ch21-s03-u12",
+     "direction_basis": "原文「在她的那件恢宏的蒙太奇作品……中」，「她」指霍克。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "在她的那件恢宏的蒙太奇作品《用达达牌厨刀割掉"
+      }
+     ],
+     "rid": "ch21-s03-r08"
+    },
+    {
+     "subject_uid": "ch21-s03-u26",
+     "predicate": "member_of",
+     "object_uid": "ch21-s03-u25",
+     "direction_basis": "原文「凡·杜斯伯格……也是德国构成派的核心成员」，人物为成员。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "也是德国构成派的核心成员"
+      }
+     ],
+     "rid": "ch21-s03-r09"
+    },
+    {
+     "subject_uid": "ch21-s03-u30",
+     "predicate": "compiled_by",
+     "object_uid": "ch21-s03-u27",
+     "direction_basis": "原文「李西茨基还与……爱伦堡合作编辑了两期文化杂志《物象》」。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "合作编辑了两期文化杂志《物象》（Veshch）"
+      }
+     ],
+     "rid": "ch21-s03-r10"
+    },
+    {
+     "subject_uid": "ch21-s03-u31",
+     "predicate": "part_of",
+     "object_uid": "ch21-s03-u30",
+     "direction_basis": "原文「李西茨基为《物象》所做的封面」，封面是刊物的组成部分。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "李西茨基为《物象》所做的封面"
+      }
+     ],
+     "rid": "ch21-s03-r11"
+    },
+    {
+     "subject_uid": "ch21-s03-u36",
+     "predicate": "part_of",
+     "object_uid": "ch21-s03-u35",
+     "direction_basis": "原文「在第四期刊物上，他刊出了……《版式形貌》」，宣言刊于该刊。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》"
+      }
+     ],
+     "rid": "ch21-s03-r12"
+    },
+    {
+     "subject_uid": "ch21-s03-u34",
+     "predicate": "introduced_by",
+     "object_uid": "ch21-s03-u33",
+     "direction_basis": "原文「施维特斯开始了一项名为『墨茨』(Merz)的单人运动」。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "施维特斯开始了一项名为“墨茨”(Merz)的单人运动"
+      }
+     ],
+     "rid": "ch21-s03-r13"
+    },
+    {
+     "subject_uid": "ch21-s03-u38",
+     "predicate": "created_by",
+     "object_uid": "ch21-s03-u27",
+     "direction_basis": "原文「李西茨基的海报运用了极为复杂的版式形态」，图21.06注明作者为李西茨基。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "李西茨基的海报运用了极为复杂的版式形态"
+      }
+     ],
+     "rid": "ch21-s03-r14"
+    },
+    {
+     "subject_uid": "ch21-s03-u37",
+     "predicate": "created_by",
+     "object_uid": "ch21-s03-u33",
+     "direction_basis": "原文说施维特斯在第二期杂志上为百利金产品所做新设计，对应图21.05。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "施维特斯在第二期杂志上为百利金产品所做的一系列新设计"
+      }
+     ],
+     "rid": "ch21-s03-r15"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s03-f01",
+     "caption_no": "21.01",
+     "caption_line": 40,
+     "caption_quote": "图21.01：劳尔·豪斯曼，《达达俱乐部计划书》，1918年，Merrill C.Berman 收藏。",
+     "image": "images/05919fdd54eaee71a7361abca48718fa69f7bfb60b4febafc7e4282f8ef21fac.jpg",
+     "shows": "劳尔·豪斯曼为达达俱乐部计划书设计的散乱锯齿状文字标志，对应「用散乱排列的锯齿状文字设计了俱乐部的标志」。",
+     "linked_uids": [
+      "ch21-s03-u16"
+     ]
+    },
+    {
+     "fid": "ch21-s03-f02",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/f6e771f88acc035a924d213d6a102f26834d111752df78728a1f17ee3a9be612.jpg",
+     "shows": "《人人足球》封面剪贴政治家与军队领导者照片并配哥特体标题，对应「剪切后粘贴在一把女式折扇的扇面上」。",
+     "linked_uids": [
+      "ch21-s03-u19"
+     ]
+    },
+    {
+     "fid": "ch21-s03-f03",
+     "caption_no": "21.03",
+     "caption_line": 64,
+     "caption_quote": "图 21.03：《塔特林在家中》，蒙太奇，1920年。版权信息：The Gallery Collection/Corbis. © ADAGP， Parisand DACS, London 2014",
+     "image": "images/cff351f4bdc7d89318c36820a626287c5d4cec11efd42121821b88aadbd69e6e.jpg",
+     "shows": "《塔特林在家中》蒙太奇呈现机械大脑男子，对应「描绘了一个有着机械大脑的男子」。",
+     "linked_uids": [
+      "ch21-s03-u20"
+     ]
+    },
+    {
+     "fid": "ch21-s03-f04",
+     "caption_no": "21.04",
+     "caption_line": 78,
+     "caption_quote": "图21.04：埃尔·李西茨基，《物象》封面，1922年。",
+     "image": "images/512477ae385f2317973817dd4ec3455630fd6e87b511cdf080b8feaddd930d6b.jpg",
+     "shows": "李西茨基为《物象》设计的封面，黑色斜线配水平标题，对应「建构了一幅充满动感的画面」。",
+     "linked_uids": [
+      "ch21-s03-u31"
+     ]
+    },
+    {
+     "fid": "ch21-s03-f05",
+     "caption_no": "21.05",
+     "caption_line": 89,
+     "caption_quote": "图21.05：库尔特·施维特斯，《墨茨Ⅱ》封面，1924年。版权信息：Photo Scala, Florence/BPK, Bildagentur fuer Kunst, Kulrur undGeschichte, Berlin. © DACS 2014.",
+     "image": "images/2ac04b36e67302f440655e695622a9b2c4df2a9a4533c6d48f79d9b78cc86544.jpg",
+     "shows": "施维特斯《墨茨Ⅱ》封面，对应「在广告设计界引入全新的思想」的拼贴版式。",
+     "linked_uids": [
+      "ch21-s03-u37"
+     ]
+    },
+    {
+     "fid": "ch21-s03-f06",
+     "caption_no": "21.06",
+     "caption_line": 92,
+     "caption_quote": "图21.06：埃尔·李西茨基，《墨茨剧场》，海报，1923年。版权信息：INTERFOTO/Alamy.",
+     "image": "images/fda70427d6c0708ac6be58227da1706b465e58690f398db577b48c3c6b63ae10.jpg",
+     "shows": "李西茨基《墨茨剧场》海报，以图形文本与箭头引导多方向阅读，对应「极为复杂的版式形态」。",
+     "linked_uids": [
+      "ch21-s03-u38"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图21.02的图注文字被并入正文 L49（「图21.02：约翰·赫特菲尔德……」），而工作单该图 caption_no／caption_line／caption_quote 均为 null，图片行在 L51，与本章其他图文顺序不同。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "图21.02：约翰·赫特菲尔德，《人人足球》封面"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「约翰·哈特菲尔德」「约翰·赫特菲尔德」与英文 John Heartfeld 在同节交替出现，是否同一人、译名如何统一未定义，不合并。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "约翰·赫特菲尔德，《人人足球》封面"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「蒙太奇」既是可重复的技术（工序），又是有名称的术语与艺术风格；15 类中没有跨这两者的位置，此处按可下定义登记为术语。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "蒙太奇是一项具有反抗精神的技术"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "伏尔泰酒馆的英文写作「the Cabarbet Voltaive」，疑为 Cabaret Voltaire 的转写错误；精读卡保留原文不改写。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "the Cabarbet Voltaive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s04",
+   "title": "魏玛时期的包豪斯",
+   "heading_line": 102,
+   "span": [
+    102,
+    161
+   ],
+   "read": {
+    "paragraphs_read": 21,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "包豪斯",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有校长、工作室、教程与宣言，可说「在包豪斯之内」。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "他已是魏玛包豪斯的校长了"
+      }
+     ],
+     "uid": "ch21-s04-u01"
+    },
+    {
+     "name": "沃尔特·格罗皮乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：魏玛包豪斯校长，引入形式导师并推动办学理念。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "格罗皮乌斯更为重视工作室的手工艺性质"
+      }
+     ],
+     "uid": "ch21-s04-u02"
+    },
+    {
+     "name": "亨利·凡·德·维尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为魏玛工艺美术学校设计校舍，其校舍与教员被包豪斯沿用。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍"
+      }
+     ],
+     "uid": "ch21-s04-u03"
+    },
+    {
+     "name": "形式导师",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "原文给出角色定义：艺术家担任、任务是介绍新思想，可下定义。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "在每一个工作室中都配备了一位艺术家或“形式导师”"
+      }
+     ],
+     "uid": "ch21-s04-u04"
+    },
+    {
+     "name": "工作室导师",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "原文给出角色定义：手工艺人担任，与形式导师背景不同，可下定义。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "他们就如同手工艺人或“工作室导师”一般"
+      }
+     ],
+     "uid": "ch21-s04-u05"
+    },
+    {
+     "name": "《包豪斯宣言》封面",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被创作的木刻版画，绘有社会主义大教堂，图21.07有图证。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "绘有社会主义大教堂的宣言封面"
+      }
+     ],
+     "uid": "ch21-s04-u06"
+    },
+    {
+     "name": "里奥奈尔·法宁格(Lyonel Feininger,1871—1956）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：包豪斯教员，创作宣言封面的木刻版画。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "里奥奈尔·法宁格(Lyonel Feininger,1871—1956）创作的木"
+      }
+     ],
+     "uid": "ch21-s04-u07"
+    },
+    {
+     "name": "包豪斯校徽",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的标志，环绕学校名称的人物侧面头像，图21.08有图证。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "成为包豪斯的校徽，并沿用至最终闭校（图21.08)"
+      }
+     ],
+     "uid": "ch21-s04-u08"
+    },
+    {
+     "name": "奥斯卡·施莱默（Oskar Schlemmer, 1888—1943)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：创作校徽，后接管剧场工作室。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "由奥斯卡·施莱默（OskarSchlemmer）创作的环绕着学校名称的人物侧面头"
+      }
+     ],
+     "uid": "ch21-s04-u09"
+    },
+    {
+     "name": "基础课",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "原文给出定义与功能：为学生进入专业工作室打基础的关键环节。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "基础课是包豪斯教程中至关重要的一个环节"
+      }
+     ],
+     "uid": "ch21-s04-u10"
+    },
+    {
+     "name": "约翰内斯·伊顿(Johannes Itten,1888—1967）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：瑞士艺术家，受聘担任基础课教学并灌输信仰。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "瑞士艺术家约翰内斯·伊顿(Johannes Itten,1888—1967）被格"
+      }
+     ],
+     "uid": "ch21-s04-u11"
+    },
+    {
+     "name": "伊顿对比理论",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "可下定义并有实践陈述：通过纹理雕刻、对比色与特殊材质的练习培养视觉词汇。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "贯穿有无数练习的基础课程是伊顿对比理论的中心"
+      }
+     ],
+     "uid": "ch21-s04-u12"
+    },
+    {
+     "name": "贝妮塔·奥特(Benita Otte， 1892—1976）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：编织工作室学生，创作手工编织地毯。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "编织工作室中的学生贝妮塔·奥特(Benita Otte， 1892—1976）"
+      }
+     ],
+     "uid": "ch21-s04-u13"
+    },
+    {
+     "name": "手工编织地毯",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的可观看织物，展现纤维、色彩、形状和质感的对比互补，图21.09有图证。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "创作的样式复杂的手工编织地毯"
+      }
+     ],
+     "uid": "ch21-s04-u14"
+    },
+    {
+     "name": "格哈德·马克斯(Gerhard Marcks，18891981)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：陶器工作室形式导师，其学生完成陶器作品。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "表现主义雕塑家格哈德·马克斯(Gerhard Marcks，18891981)"
+      }
+     ],
+     "uid": "ch21-s04-u15"
+    },
+    {
+     "name": "乔格·穆赫(Georg Muche， 1895—1986)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：教员，编织工作室形式导师并协助伊顿教授基础课。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "乔格·穆赫(Georg Muche， 1895—1986"
+      }
+     ],
+     "uid": "ch21-s04-u16"
+    },
+    {
+     "name": "保罗·克利（Paul Klee, 18791940）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：瑞士画家，教授补充伊顿的基础设计课程。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "瑞士画家保罗·克利（Paul Klee, 18791940）"
+      }
+     ],
+     "uid": "ch21-s04-u17"
+    },
+    {
+     "name": "瓦西里·康定斯基（WassilyKandinsky， 1866—1944）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄罗斯艺术家，理论对工作室生产有影响。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "俄罗斯艺术家瓦西里·康定斯基（WassilyKandinsky， 1866—19"
+      }
+     ],
+     "uid": "ch21-s04-u18"
+    },
+    {
+     "name": "拜火教(Mazdaznan)",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与信仰实践陈述：伊顿崇拜并灌输给新生，食堂因此仅供素食。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "他对拜火教(Mazdaznan）的精神信仰极为崇拜"
+      }
+     ],
+     "uid": "ch21-s04-u19"
+    },
+    {
+     "name": "拉兹洛·莫霍利·纳吉",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1923年加入教员团队，取代伊顿并接管基础课。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "莫霍利·纳吉取代了伊顿"
+      }
+     ],
+     "uid": "ch21-s04-u20"
+    },
+    {
+     "name": "玛瑞安·布兰德（Marianne Brandt, 1893—1983）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：金属工作室唯一女性，参与设计茶壶、水罐和果盘。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "工作室内唯一的女性，玛瑞安·布兰德（Marianne Brandt, 1893—"
+      }
+     ],
+     "uid": "ch21-s04-u21"
+    },
+    {
+     "name": "卡尔·雅各布·尤克尔(Karl Jacob Jucker， 1902—1997）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：试图设计可移动式灯具并与华根菲尔德合作。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "卡尔·雅各布·尤克尔(Karl Jacob Jucker， 1902—1997）"
+      }
+     ],
+     "uid": "ch21-s04-u22"
+    },
+    {
+     "name": "威廉·华根菲尔德(Wilhelm Wagenfeld， 18891949",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与尤克尔合作设计台灯。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "威廉·华根菲尔德(Wilhelm Wagenfeld， 18891949"
+      }
+     ],
+     "uid": "ch21-s04-u23"
+    },
+    {
+     "name": "台灯",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的灯具，由环形底座、管状灯柱与半球灯罩组成，图21.10有图证。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "合作设计出的台灯，运用了莫霍利在茶具或其他金属手工艺品制作中使用的几何设计语言"
+      }
+     ],
+     "uid": "ch21-s04-u24"
+    },
+    {
+     "name": "阿道夫·萨默菲尔德（Adolf Sommerfield）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：柏林木材商，委托格罗皮乌斯设计别墅。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅"
+      }
+     ],
+     "uid": "ch21-s04-u25"
+    },
+    {
+     "name": "萨默菲尔德别墅",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造且不可移动，综合木刻、彩色玻璃与家具设计，正文有结构陈述。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "萨默菲尔德回收的柚木木材在很大程度上决定了这座别墅的原始面貌"
+      }
+     ],
+     "uid": "ch21-s04-u26"
+    },
+    {
+     "name": "约斯特·施密特(JoostSchmidt，1893—1948）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计别墅雕花外梁、门与墙及1923年展览海报。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "约斯特·施密特(JoostSchmidt，1893—1948）设计了雕花外梁"
+      }
+     ],
+     "uid": "ch21-s04-u27"
+    },
+    {
+     "name": "约瑟夫·亚伯斯(Josef Albers，1888—1976)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计别墅的细密图案彩色玻璃画。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "彩色玻璃画则由约瑟夫·亚伯斯(Josef Albers，1888—1976)设计"
+      }
+     ],
+     "uid": "ch21-s04-u28"
+    },
+    {
+     "name": "马塞尔·布劳耶",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：家具工作室学生，设计大厅家具与樱桃木座椅。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "马塞尔·布劳耶设计的形式端庄的大厅家具"
+      }
+     ],
+     "uid": "ch21-s04-u29"
+    },
+    {
+     "name": "樱桃木座椅",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的座椅，运用里特维尔德线形结构、以织物代替木板，图21.11有图证。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "他1922年设计的一把樱桃木座椅"
+      }
+     ],
+     "uid": "ch21-s04-u30"
+    },
+    {
+     "name": "格里特·里特维尔德（Gerrit Rietveld）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：荷兰家具设计师，其简约型风格被布劳耶采用。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）"
+      }
+     ],
+     "uid": "ch21-s04-u31"
+    },
+    {
+     "name": "霍恩街住宅（Haus am Horn）",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造且不可移动，1923年为包豪斯展会设计，用最新材料与厨房设备。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn)"
+      }
+     ],
+     "uid": "ch21-s04-u32"
+    },
+    {
+     "name": "阿尔玛·布赫(Alma Buscher, 1899—1944)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：家具工作室唯一女学生，专注儿童实木家具与玩具。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "家具工作室唯一的女学生阿尔玛·布赫(Alma Buscher, 1899—194"
+      }
+     ],
+     "uid": "ch21-s04-u33"
+    },
+    {
+     "name": "1923年包豪斯展览",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "一次性、有具体年份与展示内容的展览，成为公共关系成功案例。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "他发起的这个汇集了各工作室学生作品的展览"
+      }
+     ],
+     "uid": "ch21-s04-u34"
+    },
+    {
+     "name": "赫伯特·拜耳（Herbert Bayer, 1900—1985）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计展览图册封面，后来转向新版式。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图"
+      }
+     ],
+     "uid": "ch21-s04-u35"
+    },
+    {
+     "name": "展览图册封面",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的封面，用巨大无衬线字体与蓝红配色，正文指向彩图08。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "设计的展览图册封面"
+      }
+     ],
+     "uid": "ch21-s04-u36"
+    },
+    {
+     "name": "《新版式》（TheNewTypography）随笔",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有篇名、作者与原文引述，刊于展览图册。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "他还在图册中发表了一篇名为《新版式》（TheNewTypography）的随笔"
+      }
+     ],
+     "uid": "ch21-s04-u37"
+    },
+    {
+     "name": "扬·奇肖尔德（JanTschichold）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：年轻版式设计师，参观展览后受启发。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "年轻的版式设计师扬·奇肖尔德（JanTschichold）"
+      }
+     ],
+     "uid": "ch21-s04-u38"
+    },
+    {
+     "name": "图林根政府",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与权能陈述：作为办校资金支持者施加压力并缩减经费。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "办校资金支持者图林根政府不断施加的压力"
+      }
+     ],
+     "uid": "ch21-s04-u39"
+    },
+    {
+     "name": "弗里茨·赫西（FritzHesse）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德绍市长，推动包豪斯在德绍复校。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "因为弗里茨·赫西（FritzHesse）市长清楚地意识到"
+      }
+     ],
+     "uid": "ch21-s04-u40"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s04-u06",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u07",
+     "direction_basis": "原文「宣言封面是由……法宁格创作的木刻版画」。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "里奥奈尔·法宁格(Lyonel Feininger,1871—1956）创作的木"
+      }
+     ],
+     "rid": "ch21-s04-r01"
+    },
+    {
+     "subject_uid": "ch21-s04-u08",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u09",
+     "direction_basis": "原文「由奥斯卡·施莱默创作的……头像成为包豪斯的校徽」。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "由奥斯卡·施莱默（OskarSchlemmer）创作的环绕着学校名称的人物侧面头"
+      }
+     ],
+     "rid": "ch21-s04-r02"
+    },
+    {
+     "subject_uid": "ch21-s04-u14",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u13",
+     "direction_basis": "原文「编织工作室中的学生贝妮塔·奥特……创作的手工编织地毯」。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "创作的样式复杂的手工编织地毯"
+      }
+     ],
+     "rid": "ch21-s04-r03"
+    },
+    {
+     "subject_uid": "ch21-s04-u24",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u22",
+     "direction_basis": "原文「尤克尔……与威廉·华根菲尔德合作设计出的台灯」，台灯为被创作对象。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "合作设计出的台灯，运用了莫霍利在茶具或其他金属手工艺品制作中使用的几何设计语言"
+      }
+     ],
+     "rid": "ch21-s04-r04"
+    },
+    {
+     "subject_uid": "ch21-s04-u24",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u23",
+     "direction_basis": "同上，华根菲尔德为合作设计者之一。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "他与威廉·华根菲尔德(Wilhelm Wagenfeld"
+      }
+     ],
+     "rid": "ch21-s04-r05"
+    },
+    {
+     "subject_uid": "ch21-s04-u30",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u29",
+     "direction_basis": "原文「他1922年设计的一把樱桃木座椅」，「他」指布劳耶。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "他1922年设计的一把樱桃木座椅"
+      }
+     ],
+     "rid": "ch21-s04-r06"
+    },
+    {
+     "subject_uid": "ch21-s04-u29",
+     "predicate": "influenced_by",
+     "object_uid": "ch21-s04-u31",
+     "direction_basis": "原文说布劳耶兴趣转向里特维尔德倡导的简约型风格并用于该椅。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "所倡导的简约型风格上"
+      }
+     ],
+     "rid": "ch21-s04-r07"
+    },
+    {
+     "subject_uid": "ch21-s04-u20",
+     "predicate": "replaces",
+     "object_uid": "ch21-s04-u11",
+     "direction_basis": "原文「莫霍利·纳吉取代了伊顿」，后者为被替代者。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "莫霍利·纳吉取代了伊顿"
+      }
+     ],
+     "rid": "ch21-s04-r08"
+    },
+    {
+     "subject_uid": "ch21-s04-u36",
+     "predicate": "created_by",
+     "object_uid": "ch21-s04-u35",
+     "direction_basis": "原文「学生赫伯特·拜耳……设计的展览图册封面」。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图"
+      }
+     ],
+     "rid": "ch21-s04-r09"
+    },
+    {
+     "subject_uid": "ch21-s04-u37",
+     "predicate": "text_author_of",
+     "object_uid": "ch21-s04-u20",
+     "direction_basis": "原文「他还在图册中发表了一篇名为《新版式》的随笔」，「他」指莫霍利·纳吉。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "他还在图册中发表了一篇名为《新版式》（TheNewTypography）的随笔"
+      }
+     ],
+     "rid": "ch21-s04-r10"
+    },
+    {
+     "subject_uid": "ch21-s04-u38",
+     "predicate": "influenced_by",
+     "object_uid": "ch21-s04-u34",
+     "direction_basis": "原文「在参观了包豪斯的展览之后，他受到了极大的启发」。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "在参观了包豪斯的展览之后，他受到了极大的启发"
+      }
+     ],
+     "rid": "ch21-s04-r11"
+    },
+    {
+     "subject_uid": "ch21-s04-u10",
+     "predicate": null,
+     "object_uid": "ch21-s04-u11",
+     "direction_basis": "原文「伊顿被格罗皮乌斯聘请来担任这门课程的教学工作」，是任课关系。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "被格罗皮乌斯聘请来担任这门课程的教学工作"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无「任教／授课于」，operates 与 operated_by 均指运营，不能替代教学关系。",
+     "rid": "ch21-s04-r12"
+    },
+    {
+     "subject_uid": "ch21-s04-u16",
+     "predicate": "influenced_by",
+     "object_uid": "ch21-s04-u11",
+     "direction_basis": "原文以陶特/穆赫的挂毯设计与伊顿影响相连，但用词是「也许」。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "这也许就是他的挂毯设计明显受到伊顿影响的原因"
+      }
+     ],
+     "rid": "ch21-s04-r13"
+    },
+    {
+     "subject_uid": "ch21-s04-u40",
+     "predicate": null,
+     "object_uid": "ch21-s04-u01",
+     "direction_basis": "原文说赫西市长意识到包豪斯有助其现代化工业城市梦想，促成复校。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "包豪斯的出现能够为他实现创建现代化工业城市的梦想起到重要的辅助作用"
+      }
+     ],
+     "predicate_gap_note": "「支持复校」缺少正式谓词，supported_by 的对象是主张而非机构，故不硬塞。",
+     "rid": "ch21-s04-r14"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s04-f01",
+     "caption_no": "21.07",
+     "caption_line": 111,
+     "caption_quote": "图21.07：里奥奈尔·法宁格，《包豪斯宣言》，插图，1919年。",
+     "image": "images/966c798c2606e7ff01f86428b49ed0e07c50a212daafec5ea7da51dec60c0556.jpg",
+     "shows": "法宁格木刻的社会主义大教堂封面，对应「绘有社会主义大教堂的宣言封面」。",
+     "linked_uids": [
+      "ch21-s04-u06"
+     ]
+    },
+    {
+     "fid": "ch21-s04-f02",
+     "caption_no": "21.08",
+     "caption_line": 119,
+     "caption_quote": "图21.08：奥斯卡·施莱默，包豪斯标志，1922年。版权信息：Bauhaus-Archiv， Berlin.",
+     "image": "images/db23b3b1c50e79365d93a66d65f6c6dbcb963b92ee4836eea1ca0a54a9a4be01.jpg",
+     "shows": "施莱默设计的包豪斯标志，以人物侧面头像环绕校名，对应「成为包豪斯的校徽」。",
+     "linked_uids": [
+      "ch21-s04-u08"
+     ]
+    },
+    {
+     "fid": "ch21-s04-f03",
+     "caption_no": "21.09",
+     "caption_line": 128,
+     "caption_quote": "图 21.09：贝妮塔·奥特，儿童房小地毯，1923 年。版权信息：akg-images.",
+     "image": "images/8cd2ba14b6720a0bf64ef2c5a1db9e25e8fb1fecea14bc118b8f9d564737b88c.jpg",
+     "shows": "奥特为儿童房编织的小地毯，展现纹理与色彩对比，对应「纤维、色彩、形状和质感之间的对比及互补关系」。",
+     "linked_uids": [
+      "ch21-s04-u14"
+     ]
+    },
+    {
+     "fid": "ch21-s04-f04",
+     "caption_no": "21.10",
+     "caption_line": 139,
+     "caption_quote": "图21.10：卡尔·雅各布·尤克尔和威廉·华根菲尔德，台灯，1924年。",
+     "image": "images/46632cd8a9d3c61fa330def64885af0837c2a577870b429ca3dcfe8e9acadb27.jpg",
+     "shows": "尤克尔与华根菲尔德设计的台灯，环形底座、管状灯柱与半球灯罩，对应正文的形态描述。",
+     "linked_uids": [
+      "ch21-s04-u24"
+     ]
+    },
+    {
+     "fid": "ch21-s04-f05",
+     "caption_no": "21.11",
+     "caption_line": 146,
+     "caption_quote": "图21.11：马塞尔·布劳耶，椅子，1922年。版权信息：akg-images.",
+     "image": "images/3d6c6e2d23acef5ff76db4c8ec5f8a2038cc31ae028aa307f9c05b62bfa075f4.jpg",
+     "shows": "布劳耶1922年樱桃木座椅，以织物取代里特维尔德常用木板，对应正文「以织物取代了……木板」。",
+     "linked_uids": [
+      "ch21-s04-u30"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「形式导师」「工作室导师」是角色而非自然人；既非人物（单个自然人），也不完全等同术语，15 类无「社会角色」专类，故 pending 不成立时按可下定义登记为术语。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "在每一个工作室中都配备了一位艺术家或“形式导师”"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文说穆赫的挂毯设计「也许」受到伊顿影响，是作者推测；精读卡保留 influenced_by 关系但不得写成确定结论。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "这也许就是他的挂毯设计明显受到伊顿影响的原因"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "乔格·穆赫生卒年在正文为 1895—1986 并附译者注称 1987 才正确，华根菲尔德生卒年也有类似笔误注；保留原文不代改。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "此处可能为笔误)"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "正文两处引用彩图07、彩图08，但工作单 figures 只列图21.07—21.11，本地无彩图资产，不造图。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "（彩图07）。这"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "L136 正文末尾嵌入了图21.10的版权信息「版权信息：V&A Images/Alamy.© DACS 2014.」，而正式图注在 L139，属图注串入正文。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "版权信息：V&A Images/Alamy.© DACS 2014."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s05",
+   "title": "合理化设计和更新生产力",
+   "heading_line": 162,
+   "span": [
+    162,
+    169
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "「无装饰的形式」（Form ohneOrnament）展",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "一次性、有年份（1924）与展出原则的展览。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "组织了一场名为“无装饰的形式”（Form ohneOrnament）展"
+      }
+     ],
+     "uid": "ch21-s05-u01"
+    },
+    {
+     "name": "新写实主义（Neue Sachlichkeit）",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "可下定义的理性审美观念，有年代区间与标志性地位陈述。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "转而支持被称作“新写实主义”（Neue Sachlichkeit）的理性审美观念"
+      }
+     ],
+     "uid": "ch21-s05-u02"
+    },
+    {
+     "name": "德意志制造联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有组织名与行为陈述：逐渐摆脱表现主义理想、未能推广优质设计。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "制造联盟正在逐渐摆脱战后的即时表现主义理想"
+      }
+     ],
+     "uid": "ch21-s05-u03"
+    },
+    {
+     "name": "德国通用电气公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与生产陈述：最大电器产品生产商，战前成绩由贝伦斯创造。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "作为德国最大的电器产品生产商，德国通用电气公司并未能超越其战前"
+      }
+     ],
+     "uid": "ch21-s05-u04"
+    },
+    {
+     "name": "彼得·贝伦斯",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：战前为通用电气公司创造设计成绩的设计指导。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "由设计指导彼得·贝伦斯所创造的成绩"
+      }
+     ],
+     "uid": "ch21-s05-u05"
+    },
+    {
+     "name": "西门子公司（Siemens & Halske)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与业务扩展陈述：由电话起家扩至小家电，成为通用电气的竞争对手。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "这一设计缺陷也存在于西门子公司（Siemens & Halske)"
+      }
+     ],
+     "uid": "ch21-s05-u06"
+    },
+    {
+     "name": "「普罗多斯」（Protos）流水线",
+     "type": "工序",
+     "type_id": null,
+     "decision": "pending",
+     "type_basis": "可重复的生产过程，有产品清单；但原文称「有一条……流水线」，也可能指设备本体。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "有一条名为“普罗多斯”（Protos）的流水线"
+      }
+     ],
+     "uid": "ch21-s05-u07"
+    },
+    {
+     "name": "弗雷德里克·温斯洛·泰勒(Frederick WinslowTaylor）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其科学生产观被管理者与联盟同时援引。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "弗雷德里克·温斯洛·泰勒(Frederick WinslowTaylor）在他的"
+      }
+     ],
+     "uid": "ch21-s05-u08"
+    },
+    {
+     "name": "合理化方案",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "可下定义：意味着效率与标准，贯穿生产、调运与市场营销全过程。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "在大公司中，所谓合理化方案就意味着效率和标准"
+      }
+     ],
+     "uid": "ch21-s05-u09"
+    },
+    {
+     "name": "德国标准委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有成立年份（1916）、倡导行为与推行范围的陈述。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "这项合理化运动由德国标准委员会所倡导"
+      }
+     ],
+     "uid": "ch21-s05-u10"
+    },
+    {
+     "name": "德国工业标准（DIN）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "pending",
+     "type_basis": "原文说「出版了一系列工业标准」，但 DIN 同时是标准编号体系，出版物与术语两可。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "为此所出版的一系列工业标准被称为“德国工业标准”或称“DIN”"
+      }
+     ],
+     "uid": "ch21-s05-u11"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s05-u03",
+     "predicate": "host_of",
+     "object_uid": "ch21-s05-u01",
+     "direction_basis": "原文「德意志制造联盟组织了一场名为……展」，联盟为主办方。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "德意志制造联盟组织了一场名为“无装饰的形式”（Form ohneOrnament"
+      }
+     ],
+     "rid": "ch21-s05-r01"
+    },
+    {
+     "subject_uid": "ch21-s05-u01",
+     "predicate": null,
+     "object_uid": "ch21-s05-u02",
+     "direction_basis": "原文「这次展览已经明确地显示出制造联盟正在逐渐摆脱……转而支持……」。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "这次展览已经明确地显示出制造联盟正在逐渐摆脱"
+      }
+     ],
+     "predicate_gap_note": "「展览显示审美转向」是证据关系，不受控谓词表无 demonstrates／indicates，不能挪用 exemplifies_by。",
+     "rid": "ch21-s05-r02"
+    },
+    {
+     "subject_uid": "ch21-s05-u10",
+     "predicate": "published_by",
+     "object_uid": "ch21-s05-u11",
+     "direction_basis": "原文「为此所出版的一系列工业标准被称为……DIN」，委员会为出版方。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "为此所出版的一系列工业标准被称为“德国工业标准”"
+      }
+     ],
+     "rid": "ch21-s05-r03"
+    },
+    {
+     "subject_uid": "ch21-s05-u08",
+     "predicate": null,
+     "object_uid": "ch21-s05-u09",
+     "direction_basis": "原文说泰勒在其科学生产观研究中对「为什么大公司不关注设计」表现出明显兴趣。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "在他的科学生产观研究中对此表现出了极为明显的兴趣"
+      }
+     ],
+     "predicate_gap_note": "「学者对问题感兴趣」不是 supported_by／cites，受控表无对应谓词，故保留缺口。",
+     "rid": "ch21-s05-r04"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「普罗多斯」流水线既像可重复的生产过程（工序），又像有名字的设备集合（作品）；原文只说「有一条」，未裁决，故 pending。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "有一条名为“普罗多斯”（Protos）的流水线"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "DIN 既是「出版的一系列工业标准」（出版物），又是标准编号与纸张尺寸体系（术语／观念），单一定位会丢失信息。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "被称为“德国工业标准”或称“DIN”"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 0 张图：正文点名吊灯、吹风机、真空吸尘器与收音机等具体产品，却没有图注或图片行支撑。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "生产了大量诸如吊灯、吹风机、真空吸尘器以及收音机之类的各式产品"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s06",
+   "title": "国产货",
+   "heading_line": 170,
+   "span": [
+    170,
+    212
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "耶钠玻璃厂",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与委托设计陈述：马克斯与华根菲尔德为其设计玻璃咖啡壶。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "为耶钠玻璃厂设计了一件玻璃咖啡壶"
+      }
+     ],
+     "uid": "ch21-s06-u01"
+    },
+    {
+     "name": "格哈德·马克斯(Gerhard Marcks，18891981)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：包豪斯陶器工作室形式导师，参与设计咖啡壶。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "包豪斯陶器工作室的形式导师格哈德·马克斯(Gerhard Marcks，1889"
+      }
+     ],
+     "uid": "ch21-s06-u02"
+    },
+    {
+     "name": "威廉·华根菲尔德(WilhelmWagenfeld，1900—1990）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：金属工作室学生，为耶钠玻璃厂与肖特公司设计。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德(WilhelmWagenfeld"
+      }
+     ],
+     "uid": "ch21-s06-u03"
+    },
+    {
+     "name": "辛特拉(Sintrax) 咖啡壶",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的玻璃器皿，有塑性外形陈述，图21.12有图证。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "设计了一件玻璃咖啡壶，其时尚的塑性外形"
+      }
+     ],
+     "uid": "ch21-s06-u04"
+    },
+    {
+     "name": "肖特公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与委托陈述：华根菲尔德继续为其设计玻璃器皿。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "华根菲尔德继续为肖特公司设计玻璃器皿"
+      }
+     ],
+     "uid": "ch21-s06-u05"
+    },
+    {
+     "name": "玛格丽特·弗里德兰德·维尔登海恩(Marguerite Friedlander-Wildenhain, 18961985)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为柏林皇家瓷厂提供设计，成为现代陶瓷生产引领者。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "玛格丽特·弗里德兰德·维尔登海恩(Marguerite Friedlander-"
+      }
+     ],
+     "uid": "ch21-s06-u06"
+    },
+    {
+     "name": "特鲁多·佩特里(Trude Petri， 19061989）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计哈雷茶具的金色弦纹与乌尔比诺釉瓷餐具。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "特鲁多·佩特里(Trude Petri， 19061989）"
+      }
+     ],
+     "uid": "ch21-s06-u07"
+    },
+    {
+     "name": "柏林皇家瓷厂（KPM）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、设计指导与产品陈述，可说「在瓷厂之内」。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "为柏林皇家瓷厂（KPM）提供的设计使其成为现代陶瓷生产中的引领者"
+      }
+     ],
+     "uid": "ch21-s06-u08"
+    },
+    {
+     "name": "巩特尔·旺·佩奇曼(Günther von Pechmann，1882—卒年不详)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1929年起任瓷厂设计指导，战前制造联盟领军人物。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "巩特尔·旺·佩奇曼(Günther von Pechmann，1882—卒年不详"
+      }
+     ],
+     "uid": "ch21-s06-u09"
+    },
+    {
+     "name": "哈雷(Halle)系列产品",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的茶具，有金色弦纹装饰陈述，图21.13有图证。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "弗里德兰德·维尔登海恩设计了她的哈雷(Halle)系列产品"
+      }
+     ],
+     "uid": "ch21-s06-u10"
+    },
+    {
+     "name": "乌尔比诺釉瓷餐具",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的餐具，有茶壶糖缸附属造型与切削矮宽的杯碟陈述。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "设计的乌尔比诺釉瓷餐具应当是柏林皇家瓷厂最具代表性的新式陶瓷产品"
+      }
+     ],
+     "uid": "ch21-s06-u11"
+    },
+    {
+     "name": "赫尔曼·格雷奇(Herman Gretsch， 18951950)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1931年为阿茨贝格设计1382型餐具。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "赫尔曼·格雷奇(Herman Gretsch， 18951950)"
+      }
+     ],
+     "uid": "ch21-s06-u12"
+    },
+    {
+     "name": "阿茨贝格(Arzberg，译者注：亦可称“欧瓷宝”）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与委托生产陈述：委托格雷奇设计1382型简约功能主义餐具。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "为陶瓷生产商阿茨贝格(Arzberg"
+      }
+     ],
+     "uid": "ch21-s06-u13"
+    },
+    {
+     "name": "戴姆勒公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与技术陈述：最早研发全冲程引擎，后与奔驰合并。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "德国的戴姆勒奔驰公司是最早研发出全冲程引擎的汽车生产商"
+      }
+     ],
+     "uid": "ch21-s06-u14"
+    },
+    {
+     "name": "亨利·福特",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在汽车生产中引进流水线，开创廉价汽车生产方式。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "而亨利·福特却在汽车生产中引进了流水线"
+      }
+     ],
+     "uid": "ch21-s06-u15"
+    },
+    {
+     "name": "欧宝（Opel）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、设计师委托与多款车型生产陈述，可说「在公司之内」。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "欧宝（Opel）可能是其中第一个正式引入设计的汽车公司"
+      }
+     ],
+     "uid": "ch21-s06-u16"
+    },
+    {
+     "name": "恩斯特·诺伊曼-尼安德（Ernst Neumann-Neander)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国汽车工业最早的设计引导者，设计欧宝13/30。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "恩斯特·诺伊曼-尼安德（Ernst Neumann-Neander)是德国汽车工"
+      }
+     ],
+     "uid": "ch21-s06-u17"
+    },
+    {
+     "name": "爱德蒙·仑普勒（Edmund Rumpler,1872—1940)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：维也纳航空工程师，提出流线型设计概念。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "维也纳航空工程师爱德蒙·仑普勒（Edmund Rumpler,1872—1940"
+      }
+     ],
+     "uid": "ch21-s06-u18"
+    },
+    {
+     "name": "「泪滴车」(Tropfen Auto)",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的汽车，1921年柏林汽车展展出，是仑普勒的研究成果。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "1921年柏林汽车展上所展出的“泪滴车”(Tropfen Auto)就是他的研究"
+      }
+     ],
+     "uid": "ch21-s06-u19"
+    },
+    {
+     "name": "「树蛙」（Tree Frog）汽车",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的绿色双人座敞篷汽车，1924年投产，图21.14有图证。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "1924年，公司开始生产一款广为流行的绿色双人座汽车“树蛙”（Tree Frog"
+      }
+     ],
+     "uid": "ch21-s06-u20"
+    },
+    {
+     "name": "「梅赛德斯」（Mercedes）型赛车",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的赛车，有低重心底盘、压制钢框架与蜂巢冷却器等革新陈述。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "戴姆勒公司推出了一款更轻更小的“梅赛德斯”（Mercedes）型赛车"
+      }
+     ],
+     "uid": "ch21-s06-u21"
+    },
+    {
+     "name": "威廉·迈巴赫（Wilhelm Maybach，1846—1929)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：戴姆勒工程师，其梅赛德斯赛车设计获巨大成功。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "戴姆勒工程师威廉·迈巴赫（Wilhelm Maybach，1846—1929)的"
+      }
+     ],
+     "uid": "ch21-s06-u22"
+    },
+    {
+     "name": "梅赛德斯-奔驰",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "由戴姆勒与奔驰合并而成，有成立年份（1926）与品牌标志陈述。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "自1926年起，合并后的公司被称作“梅赛德斯-奔驰”"
+      }
+     ],
+     "uid": "ch21-s06-u23"
+    },
+    {
+     "name": "「格鲁斯」（Grosser）型轿车",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的昂贵轿车，有宽敞车身与弧线挡泥板陈述，图21.15有图证。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "公司所产的“格鲁斯”（Grosser）型轿车更是将这一点发挥到了极致"
+      }
+     ],
+     "uid": "ch21-s06-u24"
+    },
+    {
+     "name": "霍希公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有创办年份（1899）、豪华车定位与委托设计陈述。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "创办于1899年的霍希公司是一家专门生产豪华型汽车的厂家"
+      }
+     ],
+     "uid": "ch21-s06-u25"
+    },
+    {
+     "name": "宝马（BMW）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有全称、成立年份（1928）与设计部门陈述。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "“宝马”（BMW）是巴伐利亚汽车制造厂的简称"
+      }
+     ],
+     "uid": "ch21-s06-u26"
+    },
+    {
+     "name": "阿德勒公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、跨行业生产与委托格罗皮乌斯设计车身的陈述。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "阿德勒公司也同时涉及自行车、打字机和摩托车等领域"
+      }
+     ],
+     "uid": "ch21-s06-u27"
+    },
+    {
+     "name": "沃尔特·格罗皮乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：前包豪斯校长，受阿德勒委托设计6型与8型车身。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "公司委托前包豪斯校长沃尔特·格罗皮乌斯设计了一款线条平直且整体平滑无装饰的车身"
+      }
+     ],
+     "uid": "ch21-s06-u28"
+    },
+    {
+     "name": "「士官」（Kadett）型汽车",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的汽车，有圆角驾驶室与拱形梁架的形式陈述。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "1932年的“士官”（Kadett）型汽车就是此类新产品"
+      }
+     ],
+     "uid": "ch21-s06-u29"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s06-u04",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u02",
+     "direction_basis": "原文「马克斯与……华根菲尔德为耶钠玻璃厂设计了一件玻璃咖啡壶」。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "包豪斯陶器工作室的形式导师格哈德·马克斯"
+      }
+     ],
+     "rid": "ch21-s06-r01"
+    },
+    {
+     "subject_uid": "ch21-s06-u04",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u03",
+     "direction_basis": "同上，华根菲尔德为共同设计者。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德"
+      }
+     ],
+     "rid": "ch21-s06-r02"
+    },
+    {
+     "subject_uid": "ch21-s06-u10",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u06",
+     "direction_basis": "原文「弗里德兰德·维尔登海恩设计了她的哈雷系列产品」。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "弗里德兰德·维尔登海恩设计了她的哈雷(Halle)系列产品"
+      }
+     ],
+     "rid": "ch21-s06-r03"
+    },
+    {
+     "subject_uid": "ch21-s06-u10",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u07",
+     "direction_basis": "原文「这套质朴的茶具上装饰着的金色弦纹由佩特里设计」。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "这套质朴的茶具上装饰着的金色弦纹由佩特里设计"
+      }
+     ],
+     "rid": "ch21-s06-r04"
+    },
+    {
+     "subject_uid": "ch21-s06-u19",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u18",
+     "direction_basis": "原文「泪滴车……就是他的研究成果」，「他」指仑普勒。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "1921年柏林汽车展上所展出的“泪滴车”(Tropfen Auto)就是他的研究"
+      }
+     ],
+     "rid": "ch21-s06-r05"
+    },
+    {
+     "subject_uid": "ch21-s06-u21",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u22",
+     "direction_basis": "原文「戴姆勒工程师威廉·迈巴赫……的这项设计获得了巨大的成功」。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "戴姆勒工程师威廉·迈巴赫（Wilhelm Maybach，1846—1929)的"
+      }
+     ],
+     "rid": "ch21-s06-r06"
+    },
+    {
+     "subject_uid": "ch21-s06-u23",
+     "predicate": "renamed_from",
+     "object_uid": "ch21-s06-u14",
+     "direction_basis": "原文说戴姆勒与奔驰合并后「自1926年起，合并后的公司被称作梅赛德斯-奔驰」。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "自1926年起，合并后的公司被称作“梅赛德斯-奔驰”"
+      }
+     ],
+     "rid": "ch21-s06-r07"
+    },
+    {
+     "subject_uid": "ch21-s06-u28",
+     "predicate": "created_by",
+     "object_uid": "ch21-s06-u27",
+     "direction_basis": "原文「公司委托前包豪斯校长沃尔特·格罗皮乌斯设计了一款……车身」。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "公司委托前包豪斯校长沃尔特·格罗皮乌斯设计了一款线条平直且整体平滑无装饰的车身"
+      }
+     ],
+     "rid": "ch21-s06-r08"
+    },
+    {
+     "subject_uid": "ch21-s06-u20",
+     "predicate": null,
+     "object_uid": "ch21-s06-u16",
+     "direction_basis": "原文「公司开始生产一款广为流行的绿色双人座汽车『树蛙』」，是公司生产产品的关系。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "1924年，公司开始生产一款广为流行的绿色双人座汽车“树蛙”"
+      }
+     ],
+     "predicate_gap_note": "受控谓词没有 manufactures／produces，published_by 只用于出版，故保留谓词缺口。",
+     "rid": "ch21-s06-r09"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s06-f01",
+     "caption_no": "21.12",
+     "caption_line": 175,
+     "caption_quote": "图 21.12：格哈德·马克斯与威廉·华根菲尔德，辛特拉(Sintrax) 咖啡壶，20 世纪 30 年代初。版权信息： 2014. Digital image, The Museum of Modern Art,New York/Scala, Florence. © DACS 2014.",
+     "image": "images/27e1c1ac0a604e1fa1a994f0eded4ddcda1f8aba2cbacf7ef4663da66266ccf8.jpg",
+     "shows": "马克斯与华根菲尔德设计的辛特拉玻璃咖啡壶，对应「时尚的塑性外形」。",
+     "linked_uids": [
+      "ch21-s06-u04"
+     ]
+    },
+    {
+     "fid": "ch21-s06-f02",
+     "caption_no": "21.13",
+     "caption_line": 182,
+     "caption_quote": "图21.13:玛格丽特·弗里德兰德·维尔登海恩及特鲁多·佩特里，哈雷茶具，1930年。索尼亚-佛罗里达国际大学，迈阿密海滩，佛罗里达，米歇尔·沃尔夫森收藏，TD1994.177.1-3.摄影：布鲁斯·怀特。",
+     "image": "images/112d6a55a4d619fd23d4256fca0cde64223733f4a8b9c2d5027c3dad2e36eb69.jpg",
+     "shows": "弗里德兰德·维尔登海恩与佩特里的哈雷茶具，对应「质朴的茶具」与金色弦纹描述。",
+     "linked_uids": [
+      "ch21-s06-u10"
+     ]
+    },
+    {
+     "fid": "ch21-s06-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/8daa6593a21cdb45455a7b26b95ed3a03d0a2fcf40652721537e9eb33a5cc7c2.jpg",
+     "shows": "欧宝「树蛙」绿色双人座汽车，对应「小巧的绿色车身征服消费者」。",
+     "linked_uids": [
+      "ch21-s06-u20"
+     ]
+    },
+    {
+     "fid": "ch21-s06-f04",
+     "caption_no": "21.15",
+     "caption_line": 207,
+     "caption_quote": "图 21.15：梅赛德斯奔驰，格鲁斯，20世纪30年代。版权信息：Daimler AG.",
+     "image": "images/e9a1a320003d2e43516923f76f65411caf107b6d1ce8d9c4a97e8e67c8f903a4.jpg",
+     "shows": "梅赛德斯奔驰「格鲁斯」轿车，对应「宽敞的车身、巨大的弧线型挡泥板和圆润的车身线条」。",
+     "linked_uids": [
+      "ch21-s06-u24"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图21.14的图注「图21.14：树蛙，欧宝，1924年。」被嵌在正文 L188 末尾；工作单该图 caption_no／caption_line／caption_quote 为 null，图片行在 L190。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "图21.14：树蛙，欧宝，1924年。"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "华根菲尔德的生卒年在本节写「1900—1990」，在 s04 写「18891949」且原文自注可能是笔误；两处冲突，保留各自原文不代改。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "WilhelmWagenfeld，1900—1990"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「辛特拉(Sintrax) 咖啡壶」与后文「辛特拉咖啡渗滤壶(Sintrax coffee percolator)」同指与否未定义，本节按图注登记为咖啡壶。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "为耶钠玻璃厂设计了一件玻璃咖啡壶"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文说奥布里奇的车身设计「从未付诸生产」，却「依然可被视为欧宝公司最早的设计尝试」；属评价性判断，不写成已生产的事实。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "虽然，这个设计从未付诸生产，但它依然可被视为欧宝公司最早的设计尝试"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s07",
+   "title": "德绍及柏林时期的包豪斯",
+   "heading_line": 213,
+   "span": [
+    213,
+    214
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "本小节工作单 text_status=empty，span[213,214] 内没有正文字行，标题「德绍及柏林时期的包豪斯」下无转写内容；按规范不建任何知识元或关系，仅登记该空节事实，图数为 0。"
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s08",
+   "title": "格罗皮乌斯时代",
+   "heading_line": 215,
+   "span": [
+    215,
+    257
+   ],
+   "read": {
+    "paragraphs_read": 15,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "沃尔特·格罗皮乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1926年撰文定义德绍包豪斯的产品目标。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "格罗皮乌斯曾在1926年写道"
+      }
+     ],
+     "uid": "ch21-s08-u01"
+    },
+    {
+     "name": "马塞尔·布劳耶（Marcel Breuer,1902—1981）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德绍时期掌管家具工作室并设计瓦西里椅。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "马塞尔·布劳耶（Marcel Breuer,1902—1981）掌管家具工作室"
+      }
+     ],
+     "uid": "ch21-s08-u02"
+    },
+    {
+     "name": "根塔·斯托尔兹(Gunta Stötzl, 1897—1983)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：协助管理纺织工作室，1927年取代穆赫。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "根塔·斯托尔兹(Gunta Stötzl, 1897—1983)协助乔格·穆赫管"
+      }
+     ],
+     "uid": "ch21-s08-u03"
+    },
+    {
+     "name": "赫伯特·拜耳（Herbert Bayer,1900—1985）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：把绘画工作室转为广告、展示与印刷方向，设计通用字母表。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "赫伯特·拜耳（Herbert Bayer,1900—1985）将绘画工作室的工作"
+      }
+     ],
+     "uid": "ch21-s08-u04"
+    },
+    {
+     "name": "汉尼克·舍佩尔（HinnerkScheper,18971957）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：负责壁画工作室并设计校舍墙面色彩体系。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "汉尼克·舍佩尔（HinnerkScheper,18971957）则负责壁画工作室"
+      }
+     ],
+     "uid": "ch21-s08-u05"
+    },
+    {
+     "name": "汉斯·迈耶(Hannes Meyer，1889—1954)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1927年受聘领导新建成的建筑学院。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "格罗皮乌斯聘请了瑞士建筑师汉斯·迈耶(Hannes Meyer，1889—195"
+      }
+     ],
+     "uid": "ch21-s08-u06"
+    },
+    {
+     "name": "建筑学院",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、领导者与建筑项目陈述，可说「在学院之内」。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "领导新建成的建筑学院"
+      }
+     ],
+     "uid": "ch21-s08-u07"
+    },
+    {
+     "name": "包豪斯校舍",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造且不可移动，1926年完工，功能空间整合于一栋建筑，图21.16有图证。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "这座完工于1926年的建筑物充分地展示了新生的现代主义运动所倡导的理性主义概念"
+      }
+     ],
+     "uid": "ch21-s08-u08"
+    },
+    {
+     "name": "德绍市政府",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "出资兴建包豪斯校舍，是有明确出资行为的市政主体。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "由德绍市政府出资兴建的包豪斯校舍"
+      }
+     ],
+     "uid": "ch21-s08-u09"
+    },
+    {
+     "name": "瓦西里椅",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的钢管椅，有镀镍钢管框架与织物/皮革椅面陈述，图21.17有图证。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "1925年由马塞尔·布劳耶设计的瓦西里椅"
+      }
+     ],
+     "uid": "ch21-s08-u10"
+    },
+    {
+     "name": "瓦西里·康定斯基",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：同事画家，瓦西里椅以他命名。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "为同事画家瓦西里·康定斯基设计的"
+      }
+     ],
+     "uid": "ch21-s08-u11"
+    },
+    {
+     "name": "玛丽安·布兰德(Marianne Brandt)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：金属工作室学生，设计康登床头灯。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "由玛丽安·布兰德(Marianne Brandt)和其他同学在金属工作室设计的灯"
+      }
+     ],
+     "uid": "ch21-s08-u12"
+    },
+    {
+     "name": "「康登」（Kandem）床头灯",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的灯具，灯罩与底座间可旋转，图21.18有图证。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "床头灯“康登”（Kandem）"
+      }
+     ],
+     "uid": "ch21-s08-u13"
+    },
+    {
+     "name": "康汀·马修（Körting& Matthiesen）公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与生产销售陈述：生产布兰德的康登床头灯。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "莱比锡城的康汀·马修（Körting& Matthiesen）公司生产了布兰德的"
+      }
+     ],
+     "uid": "ch21-s08-u14"
+    },
+    {
+     "name": "约瑟夫·亚伯斯（JosephAlbers,1888—1976）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与莫霍利共同承担基础课，创造「作文体」。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "约瑟夫·亚伯斯（JosephAlbers,1888—1976）共同承担基础课程"
+      }
+     ],
+     "uid": "ch21-s08-u15"
+    },
+    {
+     "name": "拉兹洛·莫霍利·纳吉",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：基础课教师、金属工作室管理者与丛书编辑。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "莫霍利·纳吉和之前的学生约瑟夫·亚伯斯"
+      }
+     ],
+     "uid": "ch21-s08-u16"
+    },
+    {
+     "name": "通用字母表",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的字母表，以纯小写字母与圆环弧线组合，图21.19有图证。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "沃图21.19：赫伯特·拜耳，通用字母表，1925年。"
+      }
+     ],
+     "uid": "ch21-s08-u17"
+    },
+    {
+     "name": "沃尔特·博斯曼博士(Dr. Walter Portsmann)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工程师，其大写字母无效率的见解被拜耳采纳。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "尔特·博斯曼博士(Dr. Walter Portsmann)的意见"
+      }
+     ],
+     "uid": "ch21-s08-u18"
+    },
+    {
+     "name": "《演讲与写作》（Sprachund Schrift）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名、作者、年份与论点陈述。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "1920年出版的专著《演讲与写作》（Sprachund Schrift）"
+      }
+     ],
+     "uid": "ch21-s08-u19"
+    },
+    {
+     "name": "「作文体」(combination writing)",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的字体系统，以10种造型模块为基础。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "约瑟夫·亚伯斯创造了他的“作文体”(combination writing)"
+      }
+     ],
+     "uid": "ch21-s08-u20"
+    },
+    {
+     "name": "包豪斯丛书",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有编辑、计划册数（50）与实出册数（14）的陈述。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "合作编辑一套有关于包豪斯的系列丛书"
+      }
+     ],
+     "uid": "ch21-s08-u21"
+    },
+    {
+     "name": "《写生教学》(PedagogicalSketchbook)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名与作者，列于包豪斯丛书已出版书目中。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "保罗·克利的《写生教学》(PedagogicalSketchbook)"
+      }
+     ],
+     "uid": "ch21-s08-u22"
+    },
+    {
+     "name": "《点线面》(Point and Line to Plane)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名与作者，列于包豪斯丛书已出版书目中。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "瓦西里·康定斯基的《点线面》(Point and Line to Plane)"
+      }
+     ],
+     "uid": "ch21-s08-u23"
+    },
+    {
+     "name": "《绘画摄影》(Painting Photography Film)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名与作者，列于包豪斯丛书已出版书目中。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "莫霍利·纳吉的《绘画摄影》(Painting Photography Film)"
+      }
+     ],
+     "uid": "ch21-s08-u24"
+    },
+    {
+     "name": "路西娅（Lucia）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：莫霍利第一任妻子，拍摄丛书许多照片。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "许多照片都由莫霍利的第一任妻子路西娅（Lucia）拍摄"
+      }
+     ],
+     "uid": "ch21-s08-u25"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s08-u08",
+     "predicate": "created_by",
+     "object_uid": "ch21-s08-u01",
+     "direction_basis": "原文以格罗皮乌斯为主语把各工作室整合进包豪斯校舍，图21.16注明作者。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "格罗皮乌斯将所有的工作室都整合在了由德绍市政府出资兴建的包豪斯校舍中"
+      }
+     ],
+     "rid": "ch21-s08-r01"
+    },
+    {
+     "subject_uid": "ch21-s08-u10",
+     "predicate": "created_by",
+     "object_uid": "ch21-s08-u02",
+     "direction_basis": "原文「1925年由马塞尔·布劳耶设计的瓦西里椅」。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "1925年由马塞尔·布劳耶设计的瓦西里椅"
+      }
+     ],
+     "rid": "ch21-s08-r02"
+    },
+    {
+     "subject_uid": "ch21-s08-u10",
+     "predicate": null,
+     "object_uid": "ch21-s08-u11",
+     "direction_basis": "原文「为同事画家瓦西里·康定斯基设计的，故而取名为『瓦西里椅』」。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "故而取名为“瓦西里椅”(Wassily)"
+      }
+     ],
+     "predicate_gap_note": "「以人名命名作品」在受控表中无 named_after；name_authority_for 用于名称权威，不可挪用，故保留缺口。",
+     "rid": "ch21-s08-r03"
+    },
+    {
+     "subject_uid": "ch21-s08-u13",
+     "predicate": "created_by",
+     "object_uid": "ch21-s08-u12",
+     "direction_basis": "原文「由玛丽安·布兰德和其他同学在金属工作室设计的灯具」。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "由玛丽安·布兰德(Marianne Brandt)和其他同学在金属工作室设计的灯"
+      }
+     ],
+     "rid": "ch21-s08-r04"
+    },
+    {
+     "subject_uid": "ch21-s08-u13",
+     "predicate": "published_by",
+     "object_uid": "ch21-s08-u14",
+     "direction_basis": "原文「康汀·马修公司生产了布兰德的知名设计——床头灯『康登』」。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "公司生产了布兰德的知名设计—床头灯“康登”（Kandem）"
+      }
+     ],
+     "rid": "ch21-s08-r05"
+    },
+    {
+     "subject_uid": "ch21-s08-u17",
+     "predicate": "created_by",
+     "object_uid": "ch21-s08-u04",
+     "direction_basis": "图21.19图注「赫伯特·拜耳，通用字母表，1925年」，拜耳为设计者。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "沃图21.19：赫伯特·拜耳，通用字母表，1925年。"
+      }
+     ],
+     "rid": "ch21-s08-r06"
+    },
+    {
+     "subject_uid": "ch21-s08-u17",
+     "predicate": "influenced_by",
+     "object_uid": "ch21-s08-u18",
+     "direction_basis": "原文「拜耳还采纳了工程师……博斯曼博士的意见」。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "尔特·博斯曼博士(Dr. Walter Portsmann)的意见"
+      }
+     ],
+     "rid": "ch21-s08-r07"
+    },
+    {
+     "subject_uid": "ch21-s08-u19",
+     "predicate": "text_author_of",
+     "object_uid": "ch21-s08-u18",
+     "direction_basis": "原文「他在1920年出版的专著《演讲与写作》……中认为大写字母是无效率的」。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "他在1920年出版的专著《演讲与写作》（Sprachund Schrift）"
+      }
+     ],
+     "rid": "ch21-s08-r08"
+    },
+    {
+     "subject_uid": "ch21-s08-u21",
+     "predicate": "created_by",
+     "object_uid": "ch21-s08-u15",
+     "direction_basis": "原文「约瑟夫·亚伯斯创造了他的『作文体』」。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "约瑟夫·亚伯斯创造了他的“作文体”(combination writing)"
+      }
+     ],
+     "rid": "ch21-s08-r09"
+    },
+    {
+     "subject_uid": "ch21-s08-u22",
+     "predicate": "includes_unit",
+     "object_uid": "ch21-s08-u23",
+     "direction_basis": "原文「其中包括保罗·克利的《写生教学》」。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "其中包括保罗·克利的《写生教学》(PedagogicalSketchbook)"
+      }
+     ],
+     "rid": "ch21-s08-r10"
+    },
+    {
+     "subject_uid": "ch21-s08-u22",
+     "predicate": "includes_unit",
+     "object_uid": "ch21-s08-u24",
+     "direction_basis": "原文同句列出康定斯基的《点线面》。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "瓦西里·康定斯基的《点线面》(Point and Line to Plane)"
+      }
+     ],
+     "rid": "ch21-s08-r11"
+    },
+    {
+     "subject_uid": "ch21-s08-u22",
+     "predicate": "includes_unit",
+     "object_uid": "ch21-s08-u25",
+     "direction_basis": "原文同句列出莫霍利的《绘画摄影》。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "莫霍利·纳吉的《绘画摄影》(Painting Photography Film)"
+      }
+     ],
+     "rid": "ch21-s08-r12"
+    },
+    {
+     "subject_uid": "ch21-s08-u22",
+     "predicate": "compiled_by",
+     "object_uid": "ch21-s08-u16",
+     "direction_basis": "原文「格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书」。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书"
+      }
+     ],
+     "rid": "ch21-s08-r13"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s08-f01",
+     "caption_no": "21.16",
+     "caption_line": 222,
+     "caption_quote": "图 21.16：沃尔特·格罗皮乌斯，包豪斯校舍，德绍，1926年。版权信息：Getty Images.",
+     "image": "images/39551304073b3ae3895f8eca042e613bd74e141d70c8b44b618f41719afa7c2b.jpg",
+     "shows": "格罗皮乌斯设计的德绍包豪斯校舍，玻璃幕墙翼面与功能分区可见，对应「所有功能空间都被包含在一座独立的建筑物中」。",
+     "linked_uids": [
+      "ch21-s08-u08"
+     ]
+    },
+    {
+     "fid": "ch21-s08-f02",
+     "caption_no": "21.17",
+     "caption_line": 235,
+     "caption_quote": "图21.17：马塞尔·布劳耶，瓦西里椅，1925年。版权信息：ArcaidImages/Alamy",
+     "image": "images/6023d5b4e2931f219d73b6e17f56380d8ce24820c9dfed917ee3f900b38dcfaf.jpg",
+     "shows": "布劳耶瓦西里椅，镀镍钢管框架配织物或皮革椅面，对应「有镀镍钢管制成的框架和织物质地的椅面与靠背」。",
+     "linked_uids": [
+      "ch21-s08-u10"
+     ]
+    },
+    {
+     "fid": "ch21-s08-f03",
+     "caption_no": "21.18",
+     "caption_line": 242,
+     "caption_quote": "图21.18：玛瑞安·布兰德，康登台灯，1928年。版权信息： 2014. Digital image,, The Museum of Modern Art,New York/Scala, Florence. © DACS 2014.",
+     "image": "images/eee788d5fb54c121dc9d7fb93c31ce6dac9a5a14b6d23b90820cd19bcecb930f.jpg",
+     "shows": "布兰德康登台灯，灯罩与底座间可旋转支架，对应「自由地变换灯光的照射角度」。",
+     "linked_uids": [
+      "ch21-s08-u13"
+     ]
+    },
+    {
+     "fid": "ch21-s08-f04",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/783c4bb408f8399e15435eab410a8c7934ac7a74f8de70d578fe8f338a4904f0.jpg",
+     "shows": "拜耳通用字母表，纯小写字母以圆环弧线组合，对应「排斥传统的罗马字母，并常使用几种基本元素来组合画面」。",
+     "linked_uids": [
+      "ch21-s08-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图21.19的图注「沃图21.19：赫伯特·拜耳，通用字母表，1925年。」被并入正文 L244 且「沃」字粘连，工作单该图 caption 字段为 null，图片行在 L246。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "沃图21.19：赫伯特·拜耳，通用字母表，1925年。"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文「布劳耶的设计灵感可能来源于自行车的钢管车把」是推测，不能写成确定的来源关系。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "布劳耶的设计灵感可能来源于自行车的钢管车把"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「建筑学院」既有学院的组织含义（机构），又指向新建成的建筑物；原文未切分，按机构登记。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "领导新建成的建筑学院"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「以人名命名作品」「公司生产产品」两种关系在受控谓词表中均无条目，已记为 predicate=null 并保留缺口。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "故而取名为“瓦西里椅”(Wassily)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s09",
+   "title": "迈耶时期",
+   "heading_line": 258,
+   "span": [
+    258,
+    267
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "汉斯·迈耶",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：接任校长，左倾现代社会主义者，注重社会经济角度建房。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "汉斯·迈耶成为新的校长"
+      }
+     ],
+     "uid": "ch21-s09-u01"
+    },
+    {
+     "name": "格罗皮乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：聘请迈耶并与其政见相近。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "实际上，迈耶与格罗皮乌斯并无太大的差异"
+      }
+     ],
+     "uid": "ch21-s09-u02"
+    },
+    {
+     "name": "建筑学院",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与支撑托腾住宅项目的陈述。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "建筑学院成为格罗皮乌斯在德绍完成托腾住宅(Törten housing)时最为重"
+      }
+     ],
+     "uid": "ch21-s09-u03"
+    },
+    {
+     "name": "托腾住宅(Törten housing)",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造且不可移动，由标准化组件构成，有廉价高效住宅模式的陈述。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "在德绍完成托腾住宅(Törten housing)"
+      }
+     ],
+     "uid": "ch21-s09-u04"
+    },
+    {
+     "name": "古斯塔夫·哈森福鲁格(Gustav Hassenpfug，1907—1997)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：用亚伯斯模块单元制成木制折叠桌椅。",
+     "evidence": [
+      {
+       "line": 262,
+       "quote": "古斯塔夫·哈森福鲁格(Gustav Hassenpfug，1907—1997)"
+      }
+     ],
+     "uid": "ch21-s09-u05"
+    },
+    {
+     "name": "欣·布雷登迪克（Hin Bredendieck,1904—1995）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：用钢管和胶合板设计折叠椅。",
+     "evidence": [
+      {
+       "line": 262,
+       "quote": "欣·布雷登迪克（Hin Bredendieck,1904—1995）运用钢管和胶"
+      }
+     ],
+     "uid": "ch21-s09-u06"
+    },
+    {
+     "name": "约斯特·施密特",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：成为雕塑工作室负责人，制定视觉原理教学方法。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "包豪斯曾经的学生约斯特·施密特成为雕塑工作室的负责人"
+      }
+     ],
+     "uid": "ch21-s09-u07"
+    },
+    {
+     "name": "I. G. 法尔本（I.G.Farben）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与订单陈述：大型化学工厂，其报纸广告订单由施密特部门获得。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "I. G. 法尔本（I.G.Farben）这家大型化学工厂所有报纸广告的订单"
+      }
+     ],
+     "uid": "ch21-s09-u08"
+    },
+    {
+     "name": "沃尔特·佩德汉斯(Walter Pederhans，18971960）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1929年成立的摄影工作室掌管者，擅长静物特写。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "掌管者沃尔特·佩德汉斯(Walter Pederhans，18971960）"
+      }
+     ],
+     "uid": "ch21-s09-u09"
+    },
+    {
+     "name": "墙纸设计",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的产品，由壁画工作室完成，有销售450万卷的陈述。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "迈耶最为成功的商业运作，便是由汉尼克·舍佩尔率领的壁画工作室完成的墙纸设计"
+      }
+     ],
+     "uid": "ch21-s09-u10"
+    },
+    {
+     "name": "埃米尔·拉施（Emil Rasch）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：墙纸生产商，委托包豪斯设计墙纸。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "受墙纸生产商埃米尔·拉施（Emil Rasch）委托而设计的这些墙纸"
+      }
+     ],
+     "uid": "ch21-s09-u11"
+    },
+    {
+     "name": "德绍市政委员会",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与解职权能陈述：因迈耶政治态度命其辞职。",
+     "evidence": [
+      {
+       "line": 266,
+       "quote": "德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ],
+     "uid": "ch21-s09-u12"
+    },
+    {
+     "name": "包豪斯旅(Bauhaus Brigade)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "pending",
+     "type_basis": "原文称「这支被称作……的团队」，有成员与行动但无章程或成员资格陈述。",
+     "evidence": [
+      {
+       "line": 266,
+       "quote": "这支被称作“包豪斯旅”(Bauhaus Brigade)的团队"
+      }
+     ],
+     "uid": "ch21-s09-u13"
+    },
+    {
+     "name": "斯大林第一个五年计划",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "一次性、有名称与具体建筑项目的计划事件。",
+     "evidence": [
+      {
+       "line": 266,
+       "quote": "“斯大林第一个五年计划”（Stalin's FirstFive-Year Pla"
+      }
+     ],
+     "uid": "ch21-s09-u14"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s09-u04",
+     "predicate": "supported_by",
+     "object_uid": "ch21-s09-u03",
+     "direction_basis": "原文「建筑学院成为……托腾住宅时最为重要的支撑者」，住宅为被支撑对象。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "建筑学院成为格罗皮乌斯在德绍完成托腾住宅(Törten housing)时最为重"
+      }
+     ],
+     "rid": "ch21-s09-r01"
+    },
+    {
+     "subject_uid": "ch21-s09-u10",
+     "predicate": "commissioned_by",
+     "object_uid": "ch21-s09-u11",
+     "direction_basis": "原文「受墙纸生产商埃米尔·拉施委托而设计的这些墙纸」。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "受墙纸生产商埃米尔·拉施（Emil Rasch）委托而设计的这些墙纸"
+      }
+     ],
+     "rid": "ch21-s09-r02"
+    },
+    {
+     "subject_uid": "ch21-s09-u12",
+     "predicate": null,
+     "object_uid": "ch21-s09-u01",
+     "direction_basis": "原文「德绍市政委员会最终决定命他辞去校长一职」，是机构对人物的解职行为。",
+     "evidence": [
+      {
+       "line": 266,
+       "quote": "德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无 dismisses／removes_from_office，operated_by 方向相反，故保留谓词缺口。",
+     "rid": "ch21-s09-r03"
+    },
+    {
+     "subject_uid": "ch21-s09-u13",
+     "predicate": null,
+     "object_uid": "ch21-s09-u14",
+     "direction_basis": "原文「这支团队……以饱满的热情参加了……建筑项目」，是团队参与项目。",
+     "evidence": [
+      {
+       "line": 266,
+       "quote": "中一个充满野心的建筑项目"
+      }
+     ],
+     "predicate_gap_note": "「团队参加项目」无正式谓词，occurred_at 用于事件地点，不能替代参与关系。",
+     "rid": "ch21-s09-r04"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「包豪斯旅」是离校学生组成的团队，原文既称「团队」又给专名；机构（有成员资格）与集合两读，故 pending。",
+     "evidence": [
+      {
+       "line": 266,
+       "quote": "这支被称作“包豪斯旅”(Bauhaus Brigade)的团队"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文以「实际上」引出迈耶与格罗皮乌斯「并无太大的差异」的比较判断，属作者裁断而非可验证陈述。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "实际上，迈耶与格罗皮乌斯并无太大的差异"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「I. G. 法尔本（I.G.Farben）」与「斯大林第一个五年计划（Stalin's FirstFive-Year Plan）」中西文间空格缺失，保留原文。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "I. G. 法尔本（I.G.Farben）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s10",
+   "title": "米斯时代",
+   "heading_line": 268,
+   "span": [
+    268,
+    273
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "米斯·凡·德·罗(Mies van derRohe,1886—1969）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：接任校长，把研究重心转向建筑。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "建筑师米斯·凡·德·罗(Mies van derRohe,1886—1969）取"
+      }
+     ],
+     "uid": "ch21-s10-u01"
+    },
+    {
+     "name": "丽丽·莱许（Lilly Reich，1885—1947）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1932年起掌管室内设计学院与纺织工作室。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "自1932年起，室内建筑师丽丽·莱许（Lilly Reich，1885—1947"
+      }
+     ],
+     "uid": "ch21-s10-u02"
+    },
+    {
+     "name": "室内设计学院",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、主管与部门整合陈述，可说「在学院之内」。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "家具、金属和壁画工作室被整合为独立的室内设计学院"
+      }
+     ],
+     "uid": "ch21-s10-u03"
+    },
+    {
+     "name": "阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：最早在室内设计研讨会中注意到家庭家具价格问题。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "曾经的学生阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+      }
+     ],
+     "uid": "ch21-s10-u04"
+    },
+    {
+     "name": "德意志制造联盟家用标准化家具大赛",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "有年份（1931）与获奖结果的一次性竞赛。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "在1931年德意志制造联盟家用标准化家具大赛中获得了奖项"
+      }
+     ],
+     "uid": "ch21-s10-u05"
+    },
+    {
+     "name": "德绍议会",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与关闭学校的权能陈述，成员含众多纳粹党人。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "已经包含有众多纳粹党人的德绍议会关闭了包豪斯"
+      }
+     ],
+     "uid": "ch21-s10-u06"
+    },
+    {
+     "name": "包豪斯",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有校址迁移与关闭陈述，可说「在学校之内」。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "米斯将学校搬到了柏林一间空置的电话工厂里"
+      }
+     ],
+     "uid": "ch21-s10-u07"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s10-u03",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s10-u02",
+     "direction_basis": "原文「丽丽·莱许掌管着这个部门」，部门为被管理者。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "自1932年起，室内建筑师丽丽·莱许（Lilly Reich，1885—1947"
+      }
+     ],
+     "rid": "ch21-s10-r01"
+    },
+    {
+     "subject_uid": "ch21-s10-u01",
+     "predicate": null,
+     "object_uid": "ch21-s10-u07",
+     "direction_basis": "原文「在担任校长一职时，他极为关注独户住宅的设计」，是任职关系。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "在担任校长一职时"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无「担任校长」，member_of 不足以表达领导职位，故保留谓词缺口。",
+     "rid": "ch21-s10-r02"
+    },
+    {
+     "subject_uid": "ch21-s10-u06",
+     "predicate": null,
+     "object_uid": "ch21-s10-u07",
+     "direction_basis": "原文「德绍议会关闭了包豪斯」，是政治主体对机构的关闭行为。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "已经包含有众多纳粹党人的德绍议会关闭了包豪斯"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无 closes／dissolves，replaces 方向不符，故保留谓词缺口。",
+     "rid": "ch21-s10-r03"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「室内设计学院」被原文称为「独立的学院」，既是机构又有实体空间含义；未给章程或建筑描述，按机构登记。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "家具、金属和壁画工作室被整合为独立的室内设计学院"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 0 张图：正文涉及独户住宅、家具与标准化大赛，却无任何图注或图片行。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "他极为关注独户住宅的设计"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s11",
+   "title": "其他设计院校",
+   "heading_line": 274,
+   "span": [
+    274,
+    289
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "克里斯汀·戴尔(Christian Dell,1893—1974)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：曾在包豪斯金属工作室任技术教员，在法兰克福开展类似项目。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "曾在包豪斯金属工作室担任技术教员的克里斯汀·戴尔(Christian Dell,"
+      }
+     ],
+     "uid": "ch21-s11-u01"
+    },
+    {
+     "name": "伯恩哈德·潘科(Bernhard Pankok， 18721943）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：前青年风格设计师，率领斯图加特艺术学院开展家居与版式项目。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "伯恩哈德·潘科(Bernhard Pankok， 18721943）率领的艺术学"
+      }
+     ],
+     "uid": "ch21-s11-u02"
+    },
+    {
+     "name": "哈雷艺术和设计学院（Burg Giebichensteinin Halle)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有创办年份（1915）、创办者、校长与工作室陈述。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "成立于1915年的哈雷艺术和设计学院（Burg Giebichensteinin"
+      }
+     ],
+     "uid": "ch21-s11-u03"
+    },
+    {
+     "name": "保罗·泰尔施(Paul Tiersch， 18791928）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：创办哈雷艺校，试图通过大型艺术项目实现制造联盟理念。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "保罗·泰尔施(Paul Tiersch， 18791928）在创办这所学校时"
+      }
+     ],
+     "uid": "ch21-s11-u04"
+    },
+    {
+     "name": "格哈德·马克斯",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：从包豪斯转任哈雷艺校，1928年成为校长。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教"
+      }
+     ],
+     "uid": "ch21-s11-u05"
+    },
+    {
+     "name": "威廉·华根菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与马克斯在哈雷艺校合作设计辛特拉咖啡渗滤壶。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena GlassC"
+      }
+     ],
+     "uid": "ch21-s11-u06"
+    },
+    {
+     "name": "耶钠玻璃制品公司（Jena GlassCompany）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与委托设计陈述。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "为耶钠玻璃制品公司（Jena GlassCompany）设计"
+      }
+     ],
+     "uid": "ch21-s11-u07"
+    },
+    {
+     "name": "辛特拉咖啡渗滤壶(Sintrax coffee percolator)",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的咖啡渗滤壶，有「著名」评价与共同设计者陈述。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "辛特拉咖啡渗滤壶(Sintrax coffee percolator)"
+      }
+     ],
+     "uid": "ch21-s11-u08"
+    },
+    {
+     "name": "沃尔夫冈·廷佩尔(Wolfgang Tümpel,1903—1978）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：金属工作室毕业生，在灯具、碗、茶壶设计上备受赞誉。",
+     "evidence": [
+      {
+       "line": 282,
+       "quote": "沃尔夫冈·廷佩尔(Wolfgang Tümpel,1903—1978）则成为在灯"
+      }
+     ],
+     "uid": "ch21-s11-u09"
+    },
+    {
+     "name": "伊顿学校",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有创办年份（1926）、地点、课程与教师团队陈述。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "1926年，他在柏林开办了自己的学校"
+      }
+     ],
+     "uid": "ch21-s11-u10"
+    },
+    {
+     "name": "约翰内斯·伊顿",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：离开包豪斯后开办自己的学校并延续基础课。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "1923年，约翰内斯·伊顿离开了包豪斯"
+      }
+     ],
+     "uid": "ch21-s11-u11"
+    },
+    {
+     "name": "黎曼学校（Riemann-Schule)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有创办年份（1902）、创办者、课程与学生人数陈述。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "另一所是柏林的黎曼学校（Riemann-"
+      }
+     ],
+     "uid": "ch21-s11-u12"
+    },
+    {
+     "name": "黎曼夫妇(Albert and KlaraRiemann）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认为两名自然人（以夫妇并列），创办黎曼学校。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "Schule)，它由黎曼夫妇(Albert and KlaraRiemann）创"
+      }
+     ],
+     "uid": "ch21-s11-u13"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s11-u08",
+     "predicate": "created_by",
+     "object_uid": "ch21-s11-u05",
+     "direction_basis": "原文「马克斯在哈雷艺校与威廉·华根菲尔德一起……设计了……壶」。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "马克思在哈雷艺校与威廉·华根菲尔德一起"
+      }
+     ],
+     "rid": "ch21-s11-r01"
+    },
+    {
+     "subject_uid": "ch21-s11-u08",
+     "predicate": "created_by",
+     "object_uid": "ch21-s11-u06",
+     "direction_basis": "同上，华根菲尔德为共同设计者。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "一起为耶钠玻璃制品公司（Jena GlassCompany）设计了那款著名的辛特"
+      }
+     ],
+     "rid": "ch21-s11-r02"
+    },
+    {
+     "subject_uid": "ch21-s11-u03",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s11-u05",
+     "direction_basis": "原文「1928年，他成为该校的校长」。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "1928年，他成为该校的校长"
+      }
+     ],
+     "rid": "ch21-s11-r03"
+    },
+    {
+     "subject_uid": "ch21-s11-u10",
+     "predicate": "created_by",
+     "object_uid": "ch21-s11-u11",
+     "direction_basis": "原文「1926年，他在柏林开办了自己的学校」，「他」指伊顿。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "1926年，他在柏林开办了自己的学校"
+      }
+     ],
+     "rid": "ch21-s11-r04"
+    },
+    {
+     "subject_uid": "ch21-s11-u12",
+     "predicate": "created_by",
+     "object_uid": "ch21-s11-u13",
+     "direction_basis": "原文「它由黎曼夫妇……创办于1902年」。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "Schule)，它由黎曼夫妇(Albert and KlaraRiemann）创"
+      }
+     ],
+     "rid": "ch21-s11-r05"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "「辛特拉(Sintrax) 咖啡壶」与「辛特拉咖啡渗滤壶(Sintrax coffee percolator)」是否同一设计未定义，且分见两节，不跨节建边。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "辛特拉咖啡渗滤壶(Sintrax coffee percolator)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「Burg Giebichensteinin Halle」缺空格；「Albert and KlaraRiemann」人名粘连；保留原文逐字。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "Albert and KlaraRiemann"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 0 张图：正文点名辛特拉咖啡渗滤壶与多所学校的家具设计，却没有图注或图片行。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "设计了那款著名的辛特拉咖啡渗滤壶"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s12",
+   "title": "建筑与新室内",
+   "heading_line": 290,
+   "span": [
+    290,
+    341
+   ],
+   "read": {
+    "paragraphs_read": 21,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "布里茨住宅",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造的马蹄形环状大型住宅，有公共绿地与投资目的陈述。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "在柏林，布朗诺·陶特将自己对大众表现主义的期望展现在了“布里茨住宅”这个大型项目"
+      }
+     ],
+     "uid": "ch21-s12-u01"
+    },
+    {
+     "name": "布朗诺·陶特",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：把大众表现主义期望展现在布里茨住宅项目中。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "布朗诺·陶特将自己对大众表现主义的期望"
+      }
+     ],
+     "uid": "ch21-s12-u02"
+    },
+    {
+     "name": "社会主义建筑组织（GEHAG）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与投资行为陈述：投资布里茨住宅以向工薪阶层提供廉价住宅。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "社会主义建筑组织（GEHAG）在投资布里茨住宅时就希望能够为工薪阶层提供廉价的都"
+      }
+     ],
+     "uid": "ch21-s12-u03"
+    },
+    {
+     "name": "「新法兰克福」",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "pending",
+     "type_basis": "既被称「多学科设计团队」，又被称「城市整体环境设计项目」；机构与项目两读，故 pending。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "梅组建了一个名为“新法兰克福”（TheNewFrankfurt）的多学科设计团队"
+      }
+     ],
+     "uid": "ch21-s12-u04"
+    },
+    {
+     "name": "恩斯特·梅",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：组建新法兰克福团队并带设计队赴苏联。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "恩斯特·梅（Ermst May）带领了一个设计队伍前往苏联"
+      }
+     ],
+     "uid": "ch21-s12-u05"
+    },
+    {
+     "name": "费迪南·克莱默(Ferdinand Kramer，1898—1985)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被梅带入市政建设部门，设计标准化家具与加热器。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "他将建筑师费迪南·克莱默(Ferdinand Kramer，1898—1985)"
+      }
+     ],
+     "uid": "ch21-s12-u06"
+    },
+    {
+     "name": "弗兰兹·舒斯特(Franz Schuster,1892—1972)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与克莱默共同创造廉价的标准化家具。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "奥地利设计师弗兰兹·舒斯特(Franz Schuster,1892—1972)"
+      }
+     ],
+     "uid": "ch21-s12-u07"
+    },
+    {
+     "name": "豪斯特（Hausrat）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、性质（非营利性生产商）与批量生产、提供就业的陈述。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "由市政府设立的非营利性生产商豪斯特（Hausrat）批量生产"
+      }
+     ],
+     "uid": "ch21-s12-u08"
+    },
+    {
+     "name": "「克莱默加热器」（Kramer-Ofen）",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的廉价铸铁熨斗，有年份（1926）与生产商陈述。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "1926年，他还设计了一款名为“克莱默加热器”（Kramer-Ofen）的廉价铸"
+      }
+     ],
+     "uid": "ch21-s12-u09"
+    },
+    {
+     "name": "雨果·博世（HugoBuderus）公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与生产陈述：生产克莱默加热器，善于制作加热产品。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "由善于制作加热产品的雨果·博世（HugoBuderus）公司生产"
+      }
+     ],
+     "uid": "ch21-s12-u10"
+    },
+    {
+     "name": "《法兰克福记录者》(Frankfurt Register)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版者（市政府）与所载产品清单的陈述。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "人们还可以在《法兰克福记录者》(Frankfurt"
+      }
+     ],
+     "uid": "ch21-s12-u11"
+    },
+    {
+     "name": "法兰克福厨房",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的厨房系统，有连续橱柜、金属抽屉与工厂预组件陈述，图21.20有图证。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "法兰克福厨房是这些公寓中的代表"
+      }
+     ],
+     "uid": "ch21-s12-u12"
+    },
+    {
+     "name": "玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky，1897—2000",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法兰克福厨房设计师，受梅的社会愿景启发。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky，"
+      }
+     ],
+     "uid": "ch21-s12-u13"
+    },
+    {
+     "name": "凯瑟琳·比彻(CatherineBeecher)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其效率家居观念激发了许特·利霍茨基。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "受美国人凯瑟琳·比彻(CatherineBeecher)"
+      }
+     ],
+     "uid": "ch21-s12-u14"
+    },
+    {
+     "name": "《新家政：家庭管理中的效率研究》(The New Housekeeping:Efficiency Studies in Home Management)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名、作者与1922年德译本陈述，其中合理性家居观念收获拥趸。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "她的著作《新家政：家庭管理中的效率研究》(The New Housekeepin"
+      }
+     ],
+     "uid": "ch21-s12-u15"
+    },
+    {
+     "name": "沃尔特·德雷赛尔(WalterDexel，1890—1973）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：新法兰克福项目设计顾问，负责城市广告与户外灯光广告位置。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "图像设计师和画廊负责人沃尔特·德雷赛尔(WalterDexel，1890—197"
+      }
+     ],
+     "uid": "ch21-s12-u16"
+    },
+    {
+     "name": "卡尔·彼得·罗尔(Karl Peter Rohl, 1890—1975)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为医疗行业不同专业设计标准化公共识别系统。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "艺术家卡尔·彼得·罗尔(Karl Peter Rohl, 1890—1975)也"
+      }
+     ],
+     "uid": "ch21-s12-u17"
+    },
+    {
+     "name": "罗伯特·米歇尔（Robert Michel,1897—1983）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在巨大户外广告牌上绘制构成主义风格画面。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "另一位艺术家罗伯特·米歇尔（Robert Michel,1897—1983）"
+      }
+     ],
+     "uid": "ch21-s12-u18"
+    },
+    {
+     "name": "汉斯·莱斯蒂科（HansLeistikow，18801962）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：城市图像设计师，负责海报到书封的设计监管。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "汉斯·莱斯蒂科（HansLeistikow，18801962）是城市的图像设计师"
+      }
+     ],
+     "uid": "ch21-s12-u19"
+    },
+    {
+     "name": "魏森霍夫国际建筑展",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "一次性、有年份（1927）与参展建筑师名单的展览。",
+     "evidence": [
+      {
+       "line": 315,
+       "quote": "魏森霍夫国际建筑展成为建筑设计中最先进思想的展示平台"
+      }
+     ],
+     "uid": "ch21-s12-u20"
+    },
+    {
+     "name": "米斯·凡·德·罗",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：主持魏森霍夫展，设计其中公寓大楼与MR10椅。",
+     "evidence": [
+      {
+       "line": 315,
+       "quote": "在建筑师米斯·凡·德·罗的主持下"
+      }
+     ],
+     "uid": "ch21-s12-u21"
+    },
+    {
+     "name": "勒·柯布西耶(Le Corbusier)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：魏森霍夫展参展的欧洲建筑界领军人物。",
+     "evidence": [
+      {
+       "line": 315,
+       "quote": "勒·柯布西耶(Le Corbusier)"
+      }
+     ],
+     "uid": "ch21-s12-u22"
+    },
+    {
+     "name": "汉斯·夏隆(Hans Scharoun，1893—1972）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：魏森霍夫展参展的欧洲建筑界领军人物。",
+     "evidence": [
+      {
+       "line": 315,
+       "quote": "汉斯·夏隆(Hans Scharoun，1893—1972）"
+      }
+     ],
+     "uid": "ch21-s12-u23"
+    },
+    {
+     "name": "马特·斯坦(Mart Stam, 1899—1986)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计第一把悬臂椅，参与魏森霍夫展低收入住宅设计。",
+     "evidence": [
+      {
+       "line": 315,
+       "quote": "马特·斯坦(Mart Stam, 1899—1986)"
+      }
+     ],
+     "uid": "ch21-s12-u24"
+    },
+    {
+     "name": "MR10型悬臂钢管椅",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的镀铬钢管椅，黑皮革或柳条椅面靠背，图21.21有图证。",
+     "evidence": [
+      {
+       "line": 323,
+       "quote": "图 21.21：米斯·凡·德·罗，MR10型悬臂钢管椅，1927 年。"
+      }
+     ],
+     "uid": "ch21-s12-u25"
+    },
+    {
+     "name": "马塞尔·布劳耶",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：魏森霍夫展参展者，1928年设计西斯卡椅。",
+     "evidence": [
+      {
+       "line": 317,
+       "quote": "马塞尔·布劳耶在包豪斯完成的这个先锋设计曾被马特·斯坦"
+      }
+     ],
+     "uid": "ch21-s12-u26"
+    },
+    {
+     "name": "「西斯卡椅」(the Cesca chair)",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的悬臂椅，仅结构部分用钢管，木材与藤条做椅面靠背。",
+     "evidence": [
+      {
+       "line": 332,
+       "quote": "也就是“西斯卡椅”(the Cesca chair)"
+      }
+     ],
+     "uid": "ch21-s12-u27"
+    },
+    {
+     "name": "巴塞罗那德国馆",
+     "type": "建筑",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "被建造的博览会建筑，附有两张镀铬金属条框架椅与玻璃咖啡桌。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ],
+     "uid": "ch21-s12-u28"
+    },
+    {
+     "name": "布尔诺椅(the Brno chair)",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的座椅，以单根镀铬金属扁条框架支撑，悬浮于半空。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "布尔诺椅（the Brno chair）巧妙地悬浮在半空中"
+      }
+     ],
+     "uid": "ch21-s12-u29"
+    },
+    {
+     "name": "托尼特（Tonet）公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、市场行为与生产记录：首家向大众市场介绍钢管家具的商家。",
+     "evidence": [
+      {
+       "line": 336,
+       "quote": "奥地利托尼特（Tonet）公司这样的少数家具生产商发现了一个有关于新设计的潜在市"
+      }
+     ],
+     "uid": "ch21-s12-u30"
+    },
+    {
+     "name": "阿道夫·施内克(Adolf Schneck,1883—1971）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：斯图加特工艺美术学校的廉价家具设计师。",
+     "evidence": [
+      {
+       "line": 317,
+       "quote": "斯图加特工艺美术学校的阿道夫·施内克(Adolf Schneck,1883—19"
+      }
+     ],
+     "uid": "ch21-s12-u31"
+    },
+    {
+     "name": "海勒劳德国艺术与手工工坊(German Workshops for Arts and Crafts)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、历史起点与1927年机器生产转型的陈述。",
+     "evidence": [
+      {
+       "line": 319,
+       "quote": "海勒劳德国艺术与手工工坊(German Workshops for Arts a"
+      }
+     ],
+     "uid": "ch21-s12-u32"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s12-u01",
+     "predicate": null,
+     "object_uid": "ch21-s12-u03",
+     "direction_basis": "原文「社会主义建筑组织（GEHAG）在投资布里茨住宅时就希望……」。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "社会主义建筑组织（GEHAG）在投资布里茨住宅时就希望能够"
+      }
+     ],
+     "predicate_gap_note": "「投资／资助建筑项目」在受控谓词中无条目，commissioned_by 会误作委托，故保留缺口。",
+     "rid": "ch21-s12-r01"
+    },
+    {
+     "subject_uid": "ch21-s12-u04",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u05",
+     "direction_basis": "原文「梅组建了一个名为『新法兰克福』的多学科设计团队」。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "梅组建了一个名为“新法兰克福”（TheNewFrankfurt）的多学科设计团队"
+      }
+     ],
+     "rid": "ch21-s12-r02"
+    },
+    {
+     "subject_uid": "ch21-s12-u09",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u06",
+     "direction_basis": "原文「1926年，他还设计了一款名为『克莱默加热器』的廉价铸铁熨斗」。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "1926年，他还设计了一款名为“克莱默加热器”（Kramer-Ofen）的廉价铸"
+      }
+     ],
+     "rid": "ch21-s12-r03"
+    },
+    {
+     "subject_uid": "ch21-s12-u09",
+     "predicate": null,
+     "object_uid": "ch21-s12-u10",
+     "direction_basis": "原文「这款产品由善于制作加热产品的雨果·博世公司生产」。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "这款产品由善于制作加热产品的雨果·博世（HugoBuderus）公司生产"
+      }
+     ],
+     "predicate_gap_note": "「公司生产产品」无正式谓词，published_by 只用于出版，故保留缺口。",
+     "rid": "ch21-s12-r04"
+    },
+    {
+     "subject_uid": "ch21-s12-u12",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u13",
+     "direction_basis": "原文「其设计师玛格丽特·许特·利霍茨基」并述其受梅的社会愿景启发。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky"
+      }
+     ],
+     "rid": "ch21-s12-r05"
+    },
+    {
+     "subject_uid": "ch21-s12-u12",
+     "predicate": "influenced_by",
+     "object_uid": "ch21-s12-u15",
+     "direction_basis": "原文「这一观点是受美国人凯瑟琳·比彻……的激发，她的著作……」。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "她的著作《新家政：家庭管理中的效率研究》(The New Housekeepin"
+      }
+     ],
+     "rid": "ch21-s12-r06"
+    },
+    {
+     "subject_uid": "ch21-s12-u24",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u20",
+     "direction_basis": "图21.21图注「米斯·凡·德·罗，MR10型悬臂钢管椅，1927年」。",
+     "evidence": [
+      {
+       "line": 323,
+       "quote": "图 21.21：米斯·凡·德·罗，MR10型悬臂钢管椅，1927 年。"
+      }
+     ],
+     "rid": "ch21-s12-r07"
+    },
+    {
+     "subject_uid": "ch21-s12-u24",
+     "predicate": "derived_from",
+     "object_uid": "ch21-s12-u23",
+     "direction_basis": "原文「这个模板却是米斯……由斯坦那里得到的灵感，他提出了悬臂的构想」。",
+     "evidence": [
+      {
+       "line": 330,
+       "quote": "这个模板却是米斯·凡·德·罗在魏森霍夫国际展的策划会议上由斯坦那里得到的灵感"
+      }
+     ],
+     "rid": "ch21-s12-r08"
+    },
+    {
+     "subject_uid": "ch21-s12-u26",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u25",
+     "direction_basis": "原文「1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构，也就是『西斯卡椅』」。",
+     "evidence": [
+      {
+       "line": 332,
+       "quote": "1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构"
+      }
+     ],
+     "rid": "ch21-s12-r09"
+    },
+    {
+     "subject_uid": "ch21-s12-u28",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u20",
+     "direction_basis": "原文「他重新使用悬臂的概念为……图根德哈特住宅设计椅子」，「他」指米斯。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "米斯重新使用悬臂的概念为捷克斯洛伐克布尔诺市的图根德哈特住宅"
+      }
+     ],
+     "rid": "ch21-s12-r10"
+    },
+    {
+     "subject_uid": "ch21-s12-u27",
+     "predicate": "created_by",
+     "object_uid": "ch21-s12-u20",
+     "direction_basis": "原文「当他在巴塞罗那国际博览会上设计德国馆时」。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ],
+     "rid": "ch21-s12-r11"
+    },
+    {
+     "subject_uid": "ch21-s12-u29",
+     "predicate": null,
+     "object_uid": "ch21-s12-u25",
+     "direction_basis": "原文「托尼特生产的第一件钢管椅来自马塞尔·布劳耶」。",
+     "evidence": [
+      {
+       "line": 336,
+       "quote": "托尼特生产的第一件钢管椅来自马塞尔·布劳耶"
+      }
+     ],
+     "predicate_gap_note": "「公司承接设计师作品并投放市场」无正式谓词，created_by 会把公司误作创作者，故保留缺口。",
+     "rid": "ch21-s12-r12"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s12-f01",
+     "caption_no": "21.20",
+     "caption_line": 313,
+     "caption_quote": "图 21.20：玛格丽特·许特·利霍茨基，法兰克福厨房，1926 年。版权信息：akg-images/ullstein bild.",
+     "image": "images/c605f0e40612d631028fba73a6cde7e95020e719baeee225ccd7d12c336fc38e.jpg",
+     "shows": "许特·利霍茨基设计的法兰克福厨房，连续橱柜与金属抽屉可见，对应「自带垃圾桶的砧板组成了一个连续的橱柜空间」。",
+     "linked_uids": [
+      "ch21-s12-u12"
+     ]
+    },
+    {
+     "fid": "ch21-s12-f02",
+     "caption_no": "21.21",
+     "caption_line": 323,
+     "caption_quote": "图 21.21：米斯·凡·德·罗，MR10型悬臂钢管椅，1927 年。",
+     "image": "images/c14660de070c3c4cd8dcc9b58438670cfa2690008821ad8a36ec05d5eb27320e.jpg",
+     "shows": "米斯MR10型悬臂钢管椅，镀铬钢管框架配深色椅面，对应「线条简单，且在椅面和靠背部分使用了黑色皮革或柳条」。",
+     "linked_uids": [
+      "ch21-s12-u24"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L296 句子「在法兰克福，建筑项目的规模虽然更大，但」中断，L298 以「梅组建了……」续接，主语开头缺失；L310 又写作「恩斯特·梅（Ermst May）」，拼写有误。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "在法兰克福，建筑项目的规模虽然更大，但"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "L319 正文「始自新」后被图21.21的图片行与图注行打断，L326 才续「艺术时期」，图注插入造成句子断裂。",
+     "evidence": [
+      {
+       "line": 319,
+       "quote": "Crafts)始自新"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「赫内斯设计中最具特色的基础产品」中的「赫内斯」未在本节前文作为设计师出现，指代不明，不代判。",
+     "evidence": [
+      {
+       "line": 328,
+       "quote": "赫内斯设计中最具特色的基础产品"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "译名「玛格丽特·许特·利霍茨基」与译者注所称 Margarete 不一致，原文明确说明保留译名，不改写。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "译名仍然保持使用“玛格丽特”"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「新法兰克福」既被称为多学科设计团队，又被称为城市整体环境设计项目，机构与事件两读，故 pending。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "梅组建了一个名为“新法兰克福”（TheNewFrankfurt）的多学科设计团队"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s13",
+   "title": "资本主义广告、大众传播媒体和共产主义宣传",
+   "heading_line": 342,
+   "span": [
+    342,
+    349
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "摄影杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有名称类别与功能陈述：为摄影师提供工作、引进图像编辑角色并重新定义艺术主管职能。",
+     "evidence": [
+      {
+       "line": 344,
+       "quote": "魏玛德国也培养了一批充满生命力的加载有图像的摄影杂志"
+      }
+     ],
+     "uid": "ch21-s13-u01"
+    },
+    {
+     "name": "艺术主管",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "pending",
+     "type_basis": "原文说其职能被重新定义，是可下定义的角色，但无人物或机构那样明确的边界。",
+     "evidence": [
+      {
+       "line": 344,
+       "quote": "并重新定义了艺术主管的职能"
+      }
+     ],
+     "uid": "ch21-s13-u02"
+    },
+    {
+     "name": "扬·奇肖尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其新版式在技术与模式上挑战传统商业美术。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "扬·奇肖尔德的新版式，在技术与模式上对商业美术的传统方式提出了严峻的挑战"
+      }
+     ],
+     "uid": "ch21-s13-u03"
+    },
+    {
+     "name": "新版式",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "可下定义的现代图像设计准则，有照片取代绘画、无衬线字体等要点。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "像“新版式”那样在主流的图像杂志上推广视觉战略"
+      }
+     ],
+     "uid": "ch21-s13-u04"
+    },
+    {
+     "name": "商业美术",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有传统方式与手绘字体等实践陈述，是新版式挑战的对象。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "对商业美术的传统方式提出了严峻的挑战"
+      }
+     ],
+     "uid": "ch21-s13-u05"
+    },
+    {
+     "name": "约翰·哈特菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：左翼设计师，在海报与出版物上使用批判讽刺元素。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "如约翰·哈特菲尔德这样的左翼设计师"
+      }
+     ],
+     "uid": "ch21-s13-u06"
+    },
+    {
+     "name": "德国黑体字母",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有名称与功能陈述：纳粹以之作为民族主义形式取代国际现代主义。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格"
+      }
+     ],
+     "uid": "ch21-s13-u07"
+    },
+    {
+     "name": "国际现代主义的设计风格",
+     "type": "文化",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称与影响范围陈述：几乎影响所有图像设计领域，却为纳粹所不满。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "现代主义几乎影响了所有的图像设计领域"
+      }
+     ],
+     "uid": "ch21-s13-u08"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s13-u05",
+     "predicate": "challenged_by",
+     "object_uid": "ch21-s13-u04",
+     "direction_basis": "原文「新版式，在技术与模式上对商业美术的传统方式提出了严峻的挑战」。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "在技术与模式上对商业美术的传统方式提出了严峻的挑战"
+      }
+     ],
+     "rid": "ch21-s13-r01"
+    },
+    {
+     "subject_uid": "ch21-s13-u07",
+     "predicate": "replaces",
+     "object_uid": "ch21-s13-u08",
+     "direction_basis": "原文「旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格」。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格"
+      }
+     ],
+     "rid": "ch21-s13-r02"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「艺术主管」是被重新定义的职能角色，既非自然人也非机构或工序；15 类无「职业／角色」专类，故 pending。",
+     "evidence": [
+      {
+       "line": 344,
+       "quote": "并重新定义了艺术主管的职能"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「新版式」既是可下定义的准则（观念），又是有名称的设计运动（文化）；原文未切分，此处按准则登记为观念。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "像“新版式”那样在主流的图像杂志上推广视觉战略"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文以「也许在魏玛政权内产生的最大冲突」开头，是作者的比较判断而非可验证事实。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "也许在魏玛政权内产生的最大冲突就是关于现代与传统的争论"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s14",
+   "title": "商业艺术",
+   "heading_line": 350,
+   "span": [
+    350,
+    381
+   ],
+   "read": {
+    "paragraphs_read": 12,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "德国广告艺术协会(Bund der DeutschenGebrauchsgraphiker）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有成立年份（1919）与会员陈述，可说「在协会之内」。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "成立于1919年的德国广告艺术协会会员(Bund der DeutschenGe"
+      }
+     ],
+     "uid": "ch21-s14-u01"
+    },
+    {
+     "name": "「国际广告艺术」(Gebrauchsgraphik）",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有名称与适用范围比较陈述，可下定义。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "“国际广告艺术”(Gebrauchsgraphik）的名称得到了比“广告艺术”("
+      }
+     ],
+     "uid": "ch21-s14-u02"
+    },
+    {
+     "name": "《国际广告艺术》杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版年（1926）与内容陈述，刊登各国设计团体新闻。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "它还成为一本1926年出版的重要商业艺术杂志的名称"
+      }
+     ],
+     "uid": "ch21-s14-u03"
+    },
+    {
+     "name": "路德维希·霍尔韦恩",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：海报设计领头人，擅长用色彩与上流社会形象。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "路德维希·霍尔韦恩是海报设计的领头人"
+      }
+     ],
+     "uid": "ch21-s14-u04"
+    },
+    {
+     "name": "《德国夏天》海报",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的海报，描绘优雅服饰与精美食物，图21.22有图证。",
+     "evidence": [
+      {
+       "line": 363,
+       "quote": "图21.22：路德维希·霍尔韦恩，《德国夏天》，海报，1930年。"
+      }
+     ],
+     "uid": "ch21-s14-u05"
+    },
+    {
+     "name": "瓦伦汀·兹特拉（Valentin Zietara，1883—1935）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：慕尼黑商业艺术家。",
+     "evidence": [
+      {
+       "line": 360,
+       "quote": "瓦伦汀·兹特拉（Valentin Zietara，1883—1935）"
+      }
+     ],
+     "uid": "ch21-s14-u06"
+    },
+    {
+     "name": "奥托·欧特勒（Otto Ottler, 1891—1965）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有个人风格，有时模仿霍尔韦恩对上层社会男女的描绘。",
+     "evidence": [
+      {
+       "line": 360,
+       "quote": "奥托·欧特勒（Otto Ottler, 1891—1965）"
+      }
+     ],
+     "uid": "ch21-s14-u07"
+    },
+    {
+     "name": "沃尔特·施纳肯伯格(WalterSchnackenberg，18801961)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：参考19世纪90年代法国酒吧海报创造插画风格。",
+     "evidence": [
+      {
+       "line": 360,
+       "quote": "沃尔特·施纳肯伯格(WalterSchnackenberg，18801961)"
+      }
+     ],
+     "uid": "ch21-s14-u08"
+    },
+    {
+     "name": "弗里茨·罗森（Fritz Rosen,1856—1935)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1922年接手伯恩哈特工作室并继续合作。",
+     "evidence": [
+      {
+       "line": 365,
+       "quote": "弗里茨·罗森（Fritz Rosen,1856—1935)"
+      }
+     ],
+     "uid": "ch21-s14-u09"
+    },
+    {
+     "name": "鲁西安·伯恩哈特（LucianBernhard）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1922年前往纽约，其工作室由罗森接手。",
+     "evidence": [
+      {
+       "line": 365,
+       "quote": "鲁西安·伯恩哈特（LucianBernhard）前往纽约后接手了他的工作室"
+      }
+     ],
+     "uid": "ch21-s14-u10"
+    },
+    {
+     "name": "尤里乌斯·克林格(Julius Klinger, 1876—1920)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：维也纳人，以幽默扭曲图像为特征。",
+     "evidence": [
+      {
+       "line": 365,
+       "quote": "尤里乌斯·克林格(Julius Klinger, 1876—1920)"
+      }
+     ],
+     "uid": "ch21-s14-u11"
+    },
+    {
+     "name": "朵拉·蒙克梅耶·科蒂(DoraMönkmeyer Corty，1890—1973)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德累斯顿海报艺术家，也设计大量商标。",
+     "evidence": [
+      {
+       "line": 367,
+       "quote": "朵拉·蒙克梅耶·科蒂(DoraMönkmeyer Corty，1890—1973"
+      }
+     ],
+     "uid": "ch21-s14-u12"
+    },
+    {
+     "name": "弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：版式与书籍设计背景，活跃于制造联盟并监管多项设计。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺"
+      }
+     ],
+     "uid": "ch21-s14-u13"
+    },
+    {
+     "name": "杰里米·安斯利",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，称埃姆克为「现代保守主义者」。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "历史学家杰里米·安斯利认为埃姆克是“现代保守主义者”"
+      }
+     ],
+     "uid": "ch21-s14-u14"
+    },
+    {
+     "name": "威廉·德夫克（WilhelmDefke）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：商标设计师，对商标设计深入分析。",
+     "evidence": [
+      {
+       "line": 371,
+       "quote": "威廉·德夫克（WilhelmDefke）对商标设计进行了深入地分析"
+      }
+     ],
+     "uid": "ch21-s14-u15"
+    },
+    {
+     "name": "《朱克》海报",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的海报，图21.23有图证。",
+     "evidence": [
+      {
+       "line": 378,
+       "quote": "图21.23：威廉·德夫克，《朱克》，海报，1925年。"
+      }
+     ],
+     "uid": "ch21-s14-u16"
+    },
+    {
+     "name": "O.W.H.哈丹克",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：以商标和包装设计为成就，与豪斯诺伊尔堡长期合作。",
+     "evidence": [
+      {
+       "line": 373,
+       "quote": "O.W.H.哈丹克为人所熟知的是在商标和包装设计上的成就"
+      }
+     ],
+     "uid": "ch21-s14-u17"
+    },
+    {
+     "name": "H. K. 弗伦策尔（H. K.Frenzel）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《国际广告艺术》编辑，力推霍尔韦恩并拥护美国广告设计。",
+     "evidence": [
+      {
+       "line": 375,
+       "quote": "编辑 H. K. 弗伦策尔（H. K.Frenzel）是活跃的德国商业艺术家"
+      }
+     ],
+     "uid": "ch21-s14-u18"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s14-u05",
+     "predicate": "created_by",
+     "object_uid": "ch21-s14-u04",
+     "direction_basis": "图21.22图注「路德维希·霍尔韦恩，《德国夏天》，海报，1930年」。",
+     "evidence": [
+      {
+       "line": 363,
+       "quote": "图21.22：路德维希·霍尔韦恩，《德国夏天》，海报，1930年。"
+      }
+     ],
+     "rid": "ch21-s14-r01"
+    },
+    {
+     "subject_uid": "ch21-s14-u16",
+     "predicate": "created_by",
+     "object_uid": "ch21-s14-u15",
+     "direction_basis": "图21.23图注「威廉·德夫克，《朱克》，海报，1925年」。",
+     "evidence": [
+      {
+       "line": 378,
+       "quote": "图21.23：威廉·德夫克，《朱克》，海报，1925年。"
+      }
+     ],
+     "rid": "ch21-s14-r02"
+    },
+    {
+     "subject_uid": "ch21-s14-u09",
+     "predicate": "replaces",
+     "object_uid": "ch21-s14-u10",
+     "direction_basis": "原文「弗里茨·罗森在1922年鲁西安·伯恩哈特前往纽约后接手了他的工作室」。",
+     "evidence": [
+      {
+       "line": 365,
+       "quote": "鲁西安·伯恩哈特（LucianBernhard）前往纽约后接手了他的工作室"
+      }
+     ],
+     "rid": "ch21-s14-r03"
+    },
+    {
+     "subject_uid": "ch21-s14-u03",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s14-u18",
+     "direction_basis": "原文「编辑 H. K. 弗伦策尔……是活跃的德国商业艺术家」。",
+     "evidence": [
+      {
+       "line": 375,
+       "quote": "编辑 H. K. 弗伦策尔（H. K.Frenzel）是活跃的德国商业艺术家"
+      }
+     ],
+     "rid": "ch21-s14-r04"
+    },
+    {
+     "subject_uid": "ch21-s14-u04",
+     "predicate": "popularized_by",
+     "object_uid": "ch21-s14-u18",
+     "direction_basis": "原文「他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望」。",
+     "evidence": [
+      {
+       "line": 375,
+       "quote": "他曾经力推过海报设计师路德维希·霍尔韦恩"
+      }
+     ],
+     "rid": "ch21-s14-r05"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s14-f01",
+     "caption_no": "21.22",
+     "caption_line": 363,
+     "caption_quote": "图21.22：路德维希·霍尔韦恩，《德国夏天》，海报，1930年。版权信息：INTERFOTO/Alamy. © DACS 2014.",
+     "image": "images/650b8ee203b779b70ac5cf3d4f3cf1f13b4779cce289d9bca98ef53091406512.jpg",
+     "shows": "霍尔韦恩《德国夏天》海报，描绘优雅上流社会男女与精美食物，对应正文对「身着优雅的服饰，吃着精美的食物」的描述。",
+     "linked_uids": [
+      "ch21-s14-u05"
+     ]
+    },
+    {
+     "fid": "ch21-s14-f02",
+     "caption_no": "21.23",
+     "caption_line": 378,
+     "caption_quote": "图21.23：威廉·德夫克，《朱克》，海报，1925年。版权信息：Collection Merrill C.Berman. Photo: Jim Frank andJoelle Jensen",
+     "image": "images/5e35e49fa8813649a60399480b688d2fac35cb5c8d51fcb36a5341f5c1be7e94.jpg",
+     "shows": "德夫克《朱克》海报，对应正文「对商标设计进行了深入地分析」与「创建了抽象的形式」的字体取向。",
+     "linked_uids": [
+      "ch21-s14-u16"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "「历史学家杰里米·安斯利认为埃姆克是『现代保守主义者』」是学者评价，不是原文直接断言的事实。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "历史学家杰里米·安斯利认为埃姆克是“现代保守主义者”"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一人物在本节前后写作「弗里茨·海尔默特·埃姆克」与「艾姆克」，译名不统一，不合并为两条。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "艾姆克曾是活跃的德意志制造联盟成员"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「威利·维尔伯（Willy Willrab.生卒不详）」句点误用，「J. V. Engehard」「Max Bittrof18901972」亦有拼写或空格缺失。",
+     "evidence": [
+      {
+       "line": 365,
+       "quote": "威利·维尔伯（Willy Willrab.生卒不详）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「多面手」是对商业艺术家身份的描述，15 类无「职业身份」类型可承接，只能留在 type_basis 描述里。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "魏玛的许多商业艺术家都是多面手"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s15",
+   "title": "字体设计",
+   "heading_line": 382,
+   "span": [
+    382,
+    398
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "「商业异体」(Akzidenz Grotesk)",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名与年代陈述：德国早期无衬线字体样式，19世纪晚期停用。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "“商业异体”(Akzidenz Grotesk)是德国早期的无衬线字体样式"
+      }
+     ],
+     "uid": "ch21-s15-u01"
+    },
+    {
+     "name": "「几何体」(Erbar)",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名与定义陈述：德国最早现代几何形式无衬线字体。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "德国最早的现代几何形式无衬线字体“几何体”(Erbar)"
+      }
+     ],
+     "uid": "ch21-s15-u02"
+    },
+    {
+     "name": "雅各布·艾尔巴尔(JacobErbar，1878—1935）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1926年设计几何体字体。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "雅各布·艾尔巴尔(JacobErbar，1878—1935）在1926年设计的"
+      }
+     ],
+     "uid": "ch21-s15-u03"
+    },
+    {
+     "name": "保罗·伦纳(Paul Renner, 1878—1956)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：制造联盟早期支持者，设计未来体并任职印刷学校。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "德意志制造联盟的早期支持者保罗·伦纳(Paul Renner, 1878—195"
+      }
+     ],
+     "uid": "ch21-s15-u04"
+    },
+    {
+     "name": "「未来体」（Futura）",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名与形式陈述：强烈几何形式的无衬线字体，图21.24有图证。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "在他的无衬线“未来体”（Futura）旁构成了有趣的平行线"
+      }
+     ],
+     "uid": "ch21-s15-u05"
+    },
+    {
+     "name": "鲍尔铸字厂",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与采用／命名字体的行为陈述。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "鲍尔铸字厂使用了“未来”字体"
+      }
+     ],
+     "uid": "ch21-s15-u06"
+    },
+    {
+     "name": "金世博铸字厂",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与委托设计师、发布字体的陈述。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫（Rudolf Koch，1876—1"
+      }
+     ],
+     "uid": "ch21-s15-u07"
+    },
+    {
+     "name": "鲁道夫·柯赫（Rudolf Koch，1876—1934)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计卡贝尔、齐柏林与诺伊兰字体。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫"
+      }
+     ],
+     "uid": "ch21-s15-u08"
+    },
+    {
+     "name": "「卡贝尔」(Kabel)",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名与风格陈述：使用传统书法、加宽字母，在标准化之外更具装饰性。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "设计“卡贝尔”(Kabel)字体"
+      }
+     ],
+     "uid": "ch21-s15-u09"
+    },
+    {
+     "name": "「诺伊兰」(Neuland)",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名与外形陈述：薄型无衬线黑体字母表，外形粗糙令人回想中世纪版画。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "创造了一款名为“诺伊兰”(Neuland)的薄型无衬线黑体字母表"
+      }
+     ],
+     "uid": "ch21-s15-u10"
+    },
+    {
+     "name": "「黑人」（Negro）",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名与命名动机陈述：鲍尔铸字厂给伯恩哈特设计的字体取此名。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "他们给鲁西安·伯恩哈特设计的字体取名“黑人”（Negro）"
+      }
+     ],
+     "uid": "ch21-s15-u11"
+    },
+    {
+     "name": "乔治·特朗普（Trump，1896—1985）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：跟随施耐德勒学习，是最成功的学生之一。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "特朗普（Trump，1896—1985）跟随斯图加特艺术学院的字体设计教师"
+      }
+     ],
+     "uid": "ch21-s15-u12"
+    },
+    {
+     "name": "F.H.恩斯特·施耐德勒(F. H. Ernst Schneidler, 1882—1956)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：斯图加特艺术学院教师，试图创造「斯图加特学校」版式。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "F.H.恩斯特·施耐德勒(F. H. Ernst Schneidler, 188"
+      }
+     ],
+     "uid": "ch21-s15-u13"
+    },
+    {
+     "name": "伊姆雷·赖纳（Imre Reiner,1900—1987)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：施耐德勒学生，1931年移居瑞士后设计柯文纳斯字体。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "伊姆雷·赖纳（Imre Reiner,1900—1987)"
+      }
+     ],
+     "uid": "ch21-s15-u14"
+    },
+    {
+     "name": "「柯文纳斯」（Corvinus）",
+     "type": "术语",
+     "type_id": "term",
+     "decision": "admit",
+     "type_basis": "有字体名、年代与来源陈述：源自19世纪现代风，以手写文字为基础。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "伊姆雷·赖纳设计出了“柯文纳斯”（Corvinus）"
+      }
+     ],
+     "uid": "ch21-s15-u15"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s15-u02",
+     "predicate": "created_by",
+     "object_uid": "ch21-s15-u03",
+     "direction_basis": "原文「雅各布·艾尔巴尔……在1926年设计的」指几何体字体。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "雅各布·艾尔巴尔(JacobErbar，1878—1935）在1926年设计的"
+      }
+     ],
+     "rid": "ch21-s15-r01"
+    },
+    {
+     "subject_uid": "ch21-s15-u05",
+     "predicate": "created_by",
+     "object_uid": "ch21-s15-u04",
+     "direction_basis": "原文「在他的无衬线『未来体』（Futura）旁」，「他」指伦纳。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "在他的无衬线“未来体”（Futura）旁构成了有趣的平行线"
+      }
+     ],
+     "rid": "ch21-s15-r02"
+    },
+    {
+     "subject_uid": "ch21-s15-u05",
+     "predicate": "published_by",
+     "object_uid": "ch21-s15-u06",
+     "direction_basis": "原文「1927年，鲍尔铸字厂使用了『未来』字体」。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "鲍尔铸字厂使用了“未来”字体"
+      }
+     ],
+     "rid": "ch21-s15-r03"
+    },
+    {
+     "subject_uid": "ch21-s15-u09",
+     "predicate": "created_by",
+     "object_uid": "ch21-s15-u08",
+     "direction_basis": "原文「金世博铸字厂委托厂内造型设计师鲁道夫·柯赫……设计『卡贝尔』字体」。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫"
+      }
+     ],
+     "rid": "ch21-s15-r04"
+    },
+    {
+     "subject_uid": "ch21-s15-u12",
+     "predicate": "influenced_by",
+     "object_uid": "ch21-s15-u13",
+     "direction_basis": "原文「特朗普……跟随斯图加特艺术学院的字体设计教师……施耐德勒学习」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "跟随斯图加特艺术学院的字体设计教师"
+      }
+     ],
+     "rid": "ch21-s15-r05"
+    },
+    {
+     "subject_uid": "ch21-s15-u15",
+     "predicate": "created_by",
+     "object_uid": "ch21-s15-u14",
+     "direction_basis": "原文「伊姆雷·赖纳设计出了『柯文纳斯』（Corvinus）」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "伊姆雷·赖纳设计出了“柯文纳斯”（Corvinus）"
+      }
+     ],
+     "rid": "ch21-s15-r06"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s15-f01",
+     "caption_no": "21.24",
+     "caption_line": 393,
+     "caption_quote": "图21.24：保罗·伦纳，未来，促销材料，1929年。版权信息：CollectionMerrill C. Berman. Photo: Jim Frank &Joelle Jensen. © DACS 2014.",
+     "image": "images/6c3e698ce92fa1ff388c6ca91c794eb44328d73fecae975d68701945e6db0151.jpg",
+     "shows": "保罗·伦纳「未来」体促销材料，对应正文「在他的无衬线『未来体』（Futura）旁构成了有趣的平行线」。",
+     "linked_uids": [
+      "ch21-s15-u05"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L395 末尾「1931年一款名为“乔治·特朗普」在 L397 以「特朗普（Trump，1896—1985）」续接，跨行断裂且首字重复。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "1931年一款名为“乔治·特朗普"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文以「更为蓄意的种族歧视事件」评价鲍尔铸字厂的字体命名，是作者判断；仅登记为边界疑点，不扩写。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "鲍尔铸字厂发生了一件更为蓄意的种族歧视事件"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "字体名既是可下设计的字形样式（术语），又是可铸字销售的成稿（作品）；15 类无「字体」专类，按可下定义登记为术语。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "德国早期的无衬线字体样式"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s16",
+   "title": "新版式",
+   "heading_line": 399,
+   "span": [
+    399,
+    421
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "扬·奇肖尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：新版式主要倡导者，十项准则作者。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在"
+      }
+     ],
+     "uid": "ch21-s16-u01"
+    },
+    {
+     "name": "新版式",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "可下定义的现代图像设计准则，有禁装饰、无衬线、非对称排列等要点。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "这是现代图像设计的准则所在"
+      }
+     ],
+     "uid": "ch21-s16-u02"
+    },
+    {
+     "name": "国家图形艺术学院(State Academy forthe Graphic Arts)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、地点与学习经历陈述。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "在莱比锡城的国家图形艺术学院(State Academy forthe Grap"
+      }
+     ],
+     "uid": "ch21-s16-u03"
+    },
+    {
+     "name": "沃尔特·蒂曼（Walter Tiemann1876—1951）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：国家图形艺术学院校长。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "版式和书籍装帧设计师沃尔特·蒂曼（Walter Tiemann1876—1951"
+      }
+     ],
+     "uid": "ch21-s16-u04"
+    },
+    {
+     "name": "1923年包豪斯展",
+     "type": "事件",
+     "type_id": "event",
+     "decision": "admit",
+     "type_basis": "一次性、有年份与地点的展览，促使奇肖尔德转变设计风格。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "1923年，奇肖尔德在魏玛参观了正在进行中的包豪斯展"
+      }
+     ],
+     "uid": "ch21-s16-u05"
+    },
+    {
+     "name": "拉兹洛·莫霍利·纳吉",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其新版式尝试对奇肖尔德产生最强烈影响。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "其中最强烈的影响当来自莫霍利·纳吉在新版式上所做的尝试"
+      }
+     ],
+     "uid": "ch21-s16-u06"
+    },
+    {
+     "name": "《关于两个正方形》(About Two Squares)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名、作者与出版地（柏林）陈述，对奇肖尔德产生革新性影响。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "《关于两个正方形》(About Two Squares)"
+      }
+     ],
+     "uid": "ch21-s16-u07"
+    },
+    {
+     "name": "《为了声音》（FortheVoice）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名与作者陈述，对奇肖尔德产生革新性影响。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "《为了声音》（FortheVoice）也对奇肖尔德产生了影响"
+      }
+     ],
+     "uid": "ch21-s16-u08"
+    },
+    {
+     "name": "十项准则",
+     "type": "观念",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有条目数与具体内容陈述，公开于1925年10月特刊。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "奇肖尔德的十项准则是对莫霍利·纳吉"
+      }
+     ],
+     "uid": "ch21-s16-u09"
+    },
+    {
+     "name": "《版式传播》(Typographic Communication)特刊",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版年月与所载准则陈述。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "1925年10月出版的德国印刷期刊《版式传播》(Typographic Comm"
+      }
+     ],
+     "uid": "ch21-s16-u10"
+    },
+    {
+     "name": "德国图书印刷大师学校(Master Schoolfor German Book Printers)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、地点与任教经历陈述。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "保罗·伦纳邀请奇肖尔德前往慕尼黑的德国图书印刷大师学校(Master Schoo"
+      }
+     ],
+     "uid": "ch21-s16-u11"
+    },
+    {
+     "name": "《无名女人》(Die Frau ohne Namen)海报",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被设计的电影海报，用折角线与电影截图传达动感，正文指向彩图09。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "他在为乔格·雅各比(Georg Jacoby)的海报《无名女人》(Die Fra"
+      }
+     ],
+     "uid": "ch21-s16-u12"
+    },
+    {
+     "name": "《新版式》(Die Neue Typographie)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名、作者、出版年（1928）与应用门类陈述。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "1928年，奇肖尔德出版了他最为重要的著作《新版式》(Die Neue Typo"
+      }
+     ],
+     "uid": "ch21-s16-u13"
+    },
+    {
+     "name": "马克斯·布肖茨(Max Burchartz，1887—1961）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与肯尼斯创办德国第一个现代图像设计工作室。",
+     "evidence": [
+      {
+       "line": 411,
+       "quote": "马克斯·布肖茨(Max Burchartz，1887—1961）"
+      }
+     ],
+     "uid": "ch21-s16-u14"
+    },
+    {
+     "name": "「广告构造」（WERBEBAU）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、创办年份（1924）、地点与业务陈述。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室“广告构造”（WERBEB"
+      }
+     ],
+     "uid": "ch21-s16-u15"
+    },
+    {
+     "name": "安东·斯坦科夫斯基",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：布肖茨学生，1929年移居瑞士后成为构成派平面设计创始人。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "安东·斯坦科夫斯基是他的一名学生"
+      }
+     ],
+     "uid": "ch21-s16-u16"
+    },
+    {
+     "name": "「新广告设计师环」(circle of new advertisingdesigners)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、创立者（1928）、年份与展览活动陈述。",
+     "evidence": [
+      {
+       "line": 418,
+       "quote": "库尔特·施维特斯创立了“新广告设计师环（circle of new advert"
+      }
+     ],
+     "uid": "ch21-s16-u17"
+    },
+    {
+     "name": "《注视》（GefesselterBlick）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版团体与平台地位陈述，图21.25有图证。",
+     "evidence": [
+      {
+       "line": 418,
+       "quote": "成员们组织出版的《注视》（GefesselterBlick）也成为魏玛时代最为重"
+      }
+     ],
+     "uid": "ch21-s16-u18"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s16-u02",
+     "predicate": "popularized_by",
+     "object_uid": "ch21-s16-u01",
+     "direction_basis": "原文「扬·奇肖尔德是『新版式』的主要倡导者」。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "扬·奇肖尔德是“新版式”的主要倡导者"
+      }
+     ],
+     "rid": "ch21-s16-r01"
+    },
+    {
+     "subject_uid": "ch21-s16-u09",
+     "predicate": "derived_from",
+     "object_uid": "ch21-s16-u06",
+     "direction_basis": "原文「十项准则是对莫霍利·纳吉有关于『新版式当有目的』之说发出的回声」。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "奇肖尔德的十项准则是对莫霍利·纳吉"
+      }
+     ],
+     "rid": "ch21-s16-r02"
+    },
+    {
+     "subject_uid": "ch21-s16-u13",
+     "predicate": "text_author_of",
+     "object_uid": "ch21-s16-u01",
+     "direction_basis": "原文「1928年，奇肖尔德出版了他最为重要的著作《新版式》」。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "1928年，奇肖尔德出版了他最为重要的著作《新版式》(Die Neue Typo"
+      }
+     ],
+     "rid": "ch21-s16-r03"
+    },
+    {
+     "subject_uid": "ch21-s16-u12",
+     "predicate": "created_by",
+     "object_uid": "ch21-s16-u01",
+     "direction_basis": "原文「他在为乔格·雅各比的海报《无名女人》中运用了折角线与电影中的截图」。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "他在为乔格·雅各比(Georg Jacoby)的海报《无名女人》(Die Fra"
+      }
+     ],
+     "rid": "ch21-s16-r04"
+    },
+    {
+     "subject_uid": "ch21-s16-u15",
+     "predicate": "created_by",
+     "object_uid": "ch21-s16-u14",
+     "direction_basis": "原文「布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室」。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室"
+      }
+     ],
+     "rid": "ch21-s16-r05"
+    },
+    {
+     "subject_uid": "ch21-s16-u18",
+     "predicate": "published_by",
+     "object_uid": "ch21-s16-u17",
+     "direction_basis": "原文「成员们组织出版的《注视》……成为魏玛时代最为重要的新广告设计研究平台」。",
+     "evidence": [
+      {
+       "line": 418,
+       "quote": "成员们组织出版的《注视》（GefesselterBlick）"
+      }
+     ],
+     "rid": "ch21-s16-r06"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s16-f01",
+     "caption_no": "21.25",
+     "caption_line": 416,
+     "caption_quote": "图 21.25：《注视》，封面，1930年。Merrill C. Berman 收藏。摄影：JimFrank and Joelle Jensen.",
+     "image": "images/7f4c9588f7f738030f929f62dc1de315abcb0d380836c51c0911cea574d3fa4c.jpg",
+     "shows": "《注视》封面，1930年，对应「成员们组织出版的《注视》成为魏玛时代最重要的新广告设计研究平台」。",
+     "linked_uids": [
+      "ch21-s16-u18"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "正文引用彩图09《无名女人》海报，但工作单 figures 只有图21.25，本地无彩图资产。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "（彩图09）。如"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "本节「《版式传播》(Typographic Communication)1925年10月特刊」与 s08「《印刷信息》(Typographische Mitteilungen)1925年10月特刊」是否为同一刊物未定义，译名与刊名均不同，不合并。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "1925年10月出版的德国印刷期刊《版式传播》(Typographic Comm"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「Master Schoolfor」「State Academy forthe」「瑞十风格」等处缺空格或错字，保留原文不改写。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "1929年移居瑞士后便成为瑞十风格的“构成派”平面设计创始人"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「新版式」既是准则（观念）又是设计运动（文化），原文未切分；此处按准则登记为观念。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "这是现代图像设计的准则所在"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s17",
+   "title": "画报出版社",
+   "heading_line": 422,
+   "span": [
+    422,
+    433
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "《柏林画报》（Berliner Illustrirte Zeitung)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有创办年份（1892）、发行量（1928年160万册）与隶属关系陈述。",
+     "evidence": [
+      {
+       "line": 424,
+       "quote": "创立于1892年的《柏林画报》（Berliner Illustrirte Zei"
+      }
+     ],
+     "uid": "ch21-s17-u01"
+    },
+    {
+     "name": "慕尼黑画报社(Münchner Illustrierte Presse)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有成立年份（1923）与竞争对手关系陈述。",
+     "evidence": [
+      {
+       "line": 424,
+       "quote": "其主要的竞争对手慕尼黑画报社(Münchner Illustrierte Pre"
+      }
+     ],
+     "uid": "ch21-s17-u02"
+    },
+    {
+     "name": "乌尔斯坦因出版公司",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与所属刊物陈述：《柏林画报》隶属该公司，并出版其他画报期刊。",
+     "evidence": [
+      {
+       "line": 426,
+       "quote": "该杂志隶属于乌尔斯坦因出版公司"
+      }
+     ],
+     "uid": "ch21-s17-u03"
+    },
+    {
+     "name": "《竞技》(Arena)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、艺术总监与「短命」陈述。",
+     "evidence": [
+      {
+       "line": 426,
+       "quote": "由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》(Arena)"
+      }
+     ],
+     "uid": "ch21-s17-u04"
+    },
+    {
+     "name": "约翰·哈特菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：任《竞技》艺术总监。",
+     "evidence": [
+      {
+       "line": 426,
+       "quote": "由约翰·哈特菲尔德任艺术总监的短命的体育杂志"
+      }
+     ],
+     "uid": "ch21-s17-u05"
+    },
+    {
+     "name": "库尔特·科尔夫（KurtKorf，生卒不详）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：曾任《柏林画报》编辑，培养摄影记者并推动图片报道。",
+     "evidence": [
+      {
+       "line": 428,
+       "quote": "库尔特·科尔夫（KurtKorf，生卒不详）曾担任《柏林画报》的编辑"
+      }
+     ],
+     "uid": "ch21-s17-u06"
+    },
+    {
+     "name": "奥斯卡·巴纳克（OskarBarmack，1879—1936）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1913年发明轻便型莱卡相机。",
+     "evidence": [
+      {
+       "line": 430,
+       "quote": "1913年奥斯卡·巴纳克（OskarBarmack，1879—1936）发明的轻"
+      }
+     ],
+     "uid": "ch21-s17-u07"
+    },
+    {
+     "name": "轻便型莱卡相机",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的相机，使用35毫米电影胶卷，可多次曝光。",
+     "evidence": [
+      {
+       "line": 430,
+       "quote": "发明的轻便型莱卡相机"
+      }
+     ],
+     "uid": "ch21-s17-u08"
+    },
+    {
+     "name": "阿曼诺克斯（Ermanox）相机",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被制作的相机，1925年上市，感光镜头令室内摄影不依赖闪光灯。",
+     "evidence": [
+      {
+       "line": 430,
+       "quote": "1925年上市销售的阿曼诺克斯（Ermanox）相机"
+      }
+     ],
+     "uid": "ch21-s17-u09"
+    },
+    {
+     "name": "斯蒂凡·洛伦特(StefanLorant,1901—1997)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《慕尼黑画报》驻柏林办公室主编，以双页排版组织照片。",
+     "evidence": [
+      {
+       "line": 432,
+       "quote": "《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特(StefanLorant,190"
+      }
+     ],
+     "uid": "ch21-s17-u10"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s17-u01",
+     "predicate": "published_by",
+     "object_uid": "ch21-s17-u03",
+     "direction_basis": "原文「该杂志隶属于乌尔斯坦因出版公司」。",
+     "evidence": [
+      {
+       "line": 426,
+       "quote": "该杂志隶属于乌尔斯坦因出版公司"
+      }
+     ],
+     "rid": "ch21-s17-r01"
+    },
+    {
+     "subject_uid": "ch21-s17-u04",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s17-u05",
+     "direction_basis": "原文「由约翰·哈特菲尔德任艺术总监的……《竞技》」。",
+     "evidence": [
+      {
+       "line": 426,
+       "quote": "由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》(Arena)"
+      }
+     ],
+     "rid": "ch21-s17-r02"
+    },
+    {
+     "subject_uid": "ch21-s17-u01",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s17-u06",
+     "direction_basis": "原文「库尔特·科尔夫……曾担任《柏林画报》的编辑」。",
+     "evidence": [
+      {
+       "line": 428,
+       "quote": "库尔特·科尔夫（KurtKorf，生卒不详）曾担任《柏林画报》的编辑"
+      }
+     ],
+     "rid": "ch21-s17-r03"
+    },
+    {
+     "subject_uid": "ch21-s17-u08",
+     "predicate": "created_by",
+     "object_uid": "ch21-s17-u07",
+     "direction_basis": "原文「1913年奥斯卡·巴纳克……发明的轻便型莱卡相机」。",
+     "evidence": [
+      {
+       "line": 430,
+       "quote": "1913年奥斯卡·巴纳克（OskarBarmack，1879—1936）发明的轻"
+      }
+     ],
+     "rid": "ch21-s17-r04"
+    },
+    {
+     "subject_uid": "ch21-s17-u02",
+     "predicate": null,
+     "object_uid": "ch21-s17-u01",
+     "direction_basis": "原文「其主要的竞争对手慕尼黑画报社」，二者为竞争关系。",
+     "evidence": [
+      {
+       "line": 424,
+       "quote": "其主要的竞争对手慕尼黑画报社(Münchner Illustrierte Pre"
+      }
+     ],
+     "predicate_gap_note": "受控谓词无 competes_with／rival_of，challenges_claim 用于主张，故保留谓词缺口。",
+     "rid": "ch21-s17-r05"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节 0 张图：正文详述画报、图片报道与莱卡/阿曼诺克斯相机，却没有任何图注或图片行。",
+     "evidence": [
+      {
+       "line": 430,
+       "quote": "这些相机都使用可多次曝光的35毫米电影胶卷"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「奥斯卡·巴纳克（OskarBarmack，1879—1936）」的西文拼写与通行写法不一致；保留原文不代改。",
+     "evidence": [
+      {
+       "line": 430,
+       "quote": "奥斯卡·巴纳克（OskarBarmack，1879—1936）"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「慕尼黑画报社」既指杂志也指出版机构，原文在知识竞赛与主编归属间切换，按机构登记。",
+     "evidence": [
+      {
+       "line": 424,
+       "quote": "其主要的竞争对手慕尼黑画报社(Münchner Illustrierte Pre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch21-s18",
+   "title": "左翼平面设计",
+   "heading_line": 434,
+   "span": [
+    434,
+    471
+   ],
+   "read": {
+    "paragraphs_read": 12,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "《新青年》（Neue Jugend)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名与出版者、设计者陈述，是较早批判政府的出版物。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "《新青年》（Neue Jugend)"
+      }
+     ],
+     "uid": "ch21-s18-u01"
+    },
+    {
+     "name": "《人人足球》(Jederman sein eigener Fussball)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名与设计者陈述，是较早批判政府的报纸。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "《人人足球》(Jederman sein eigener Fussball)"
+      }
+     ],
+     "uid": "ch21-s18-u02"
+    },
+    {
+     "name": "约翰·哈特菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计两份批判性报纸，任马利克出版社艺术总监。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "它们均由约翰·哈特菲尔德设计"
+      }
+     ],
+     "uid": "ch21-s18-u03"
+    },
+    {
+     "name": "维兰特·赫兹菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：马利克出版社的出版者。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "并由维兰特·赫兹菲尔德的马利克出版社出版"
+      }
+     ],
+     "uid": "ch21-s18-u04"
+    },
+    {
+     "name": "马利克出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有出版书目、艺术总监与出版年份陈述。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "马利克出版社曾短暂地出版了一些文化政治期刊"
+      }
+     ],
+     "uid": "ch21-s18-u05"
+    },
+    {
+     "name": "库尔特·图霍夫斯基",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：作家，以反语称赞马利克出版社的书皮封套。",
+     "evidence": [
+      {
+       "line": 442,
+       "quote": "如果我不是图霍夫斯基，那么我愿成为马利克出版社的书皮封套"
+      }
+     ],
+     "uid": "ch21-s18-u06"
+    },
+    {
+     "name": "厄普顿·辛克莱（Upton Sinclair）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：美国左翼作家，有四本作品收入红色系列小说。",
+     "evidence": [
+      {
+       "line": 440,
+       "quote": "4本美国左翼作家厄普顿·辛克莱（Upton Sinclair）的作品"
+      }
+     ],
+     "uid": "ch21-s18-u07"
+    },
+    {
+     "name": "《油》(Oil)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有书名、作者、翻译出版年份与封面设计陈述，图21.26有图证。",
+     "evidence": [
+      {
+       "line": 440,
+       "quote": "在1927年翻译出版的辛克莱小说《油》（Oil"
+      }
+     ],
+     "uid": "ch21-s18-u08"
+    },
+    {
+     "name": "古腾堡读书俱乐部(BüchergildeGutenberg）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称与成立年份（1924），以为大众提供廉价书籍为目标。",
+     "evidence": [
+      {
+       "line": 444,
+       "quote": "古腾堡读书俱乐部(BüchergildeGutenberg）和图书行会（Büch"
+      }
+     ],
+     "uid": "ch21-s18-u09"
+    },
+    {
+     "name": "图书行会（Bücherkreis）",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、成立年份（1924）与奇肖尔德封面设计陈述。",
+     "evidence": [
+      {
+       "line": 444,
+       "quote": "图书行会（Bücherkreis）都成立于1924年"
+      }
+     ],
+     "uid": "ch21-s18-u10"
+    },
+    {
+     "name": "布朗诺·德雷斯勒（Bruno Dressler）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国图书印刷协会成员，与社会民主党关系紧密。",
+     "evidence": [
+      {
+       "line": 444,
+       "quote": "布朗诺·德雷斯勒（Bruno Dressler）不仅是德国图书印刷协会"
+      }
+     ],
+     "uid": "ch21-s18-u11"
+    },
+    {
+     "name": "威利·明岑贝格（Willi Münzenberg，1889—1940)",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：苏联宣传员、德国共产党成员，创建多个前沿组织。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "苏联最重要的宣传员是威利·明岑贝格（Willi Münzenberg，1889—"
+      }
+     ],
+     "uid": "ch21-s18-u12"
+    },
+    {
+     "name": "国际工人救济组织（IntermationaleArbeiterhilfe)",
+     "type": "机构",
+     "type_id": "institution",
+     "decision": "admit",
+     "type_basis": "有名称、成立背景与成员规模陈述。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "成立了国际工人救济组织（IntermationaleArbeiterhilfe"
+      }
+     ],
+     "uid": "ch21-s18-u13"
+    },
+    {
+     "name": "《工人画报》（ArbeiterIllustrierte Zeitung)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、出版年（1924）、读者群与前身陈述。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "自1924年开始出版以来，它已拥有了广泛的工人读者群体"
+      }
+     ],
+     "uid": "ch21-s18-u14"
+    },
+    {
+     "name": "《苏联画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名与创办者陈述，为《工人画报》前身。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "《工人画报》的前身是《苏联画报》"
+      }
+     ],
+     "uid": "ch21-s18-u15"
+    },
+    {
+     "name": "德国共产党（KPD）",
+     "type": "政治主体",
+     "type_id": null,
+     "decision": "admit",
+     "type_basis": "有名称、机关刊物与视觉宣传政策陈述。",
+     "evidence": [
+      {
+       "line": 458,
+       "quote": "保守的KPD政党在视觉宣传政策方面的制约"
+      }
+     ],
+     "uid": "ch21-s18-u16"
+    },
+    {
+     "name": "《棍棒》（Der Knüppel）",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、党派归属与编辑设计者陈述。",
+     "evidence": [
+      {
+       "line": 458,
+       "quote": "他成为KPD政党旗下嘲讽类杂志《棍棒》（Der Knüppel）"
+      }
+     ],
+     "uid": "ch21-s18-u17"
+    },
+    {
+     "name": "《红旗》(Die Rote Fahne)",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有刊名、党报性质与编辑设计者陈述。",
+     "evidence": [
+      {
+       "line": 458,
+       "quote": "和党报《红旗》(Die Rote Fahne)的编辑及设计师"
+      }
+     ],
+     "uid": "ch21-s18-u18"
+    },
+    {
+     "name": "A/Z杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "decision": "admit",
+     "type_basis": "有名称、发行量（45万册）与哈特菲尔德供稿陈述。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "1930年，哈特菲尔德开始为发行量已达到45万册的A/Z杂志工作"
+      }
+     ],
+     "uid": "ch21-s18-u19"
+    },
+    {
+     "name": "《超人阿道夫，吞下金子并喷出锡》",
+     "type": "作品",
+     "type_id": "work",
+     "decision": "admit",
+     "type_basis": "被创作的蒙太奇照片，以金币组成希特勒的脊梁，图21.27有图证。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "在一幅名为《超人阿道夫，吞下金子并喷出锡》(Adolf the Superman"
+      }
+     ],
+     "uid": "ch21-s18-u20"
+    },
+    {
+     "name": "列宁（Lenin）",
+     "type": "人物",
+     "type_id": "person",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1921年要求明岑贝格组织国际支援救济饥荒。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "1921年，列宁（Lenin）要求明岑贝格组织一场国际支援"
+      }
+     ],
+     "uid": "ch21-s18-u21"
+    }
+   ],
+   "relations": [
+    {
+     "subject_uid": "ch21-s18-u01",
+     "predicate": "created_by",
+     "object_uid": "ch21-s18-u03",
+     "direction_basis": "原文「两份报纸，它们均由约翰·哈特菲尔德设计」。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "它们均由约翰·哈特菲尔德设计"
+      }
+     ],
+     "rid": "ch21-s18-r01"
+    },
+    {
+     "subject_uid": "ch21-s18-u02",
+     "predicate": "created_by",
+     "object_uid": "ch21-s18-u03",
+     "direction_basis": "同上，《人人足球》亦由哈特菲尔德设计。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "《人人足球》(Jederman sein eigener Fussball)两份"
+      }
+     ],
+     "rid": "ch21-s18-r02"
+    },
+    {
+     "subject_uid": "ch21-s18-u01",
+     "predicate": "published_by",
+     "object_uid": "ch21-s18-u05",
+     "direction_basis": "原文「并由维兰特·赫兹菲尔德的马利克出版社出版」。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "并由维兰特·赫兹菲尔德的马利克出版社出版"
+      }
+     ],
+     "rid": "ch21-s18-r03"
+    },
+    {
+     "subject_uid": "ch21-s18-u08",
+     "predicate": "illustrated_by",
+     "object_uid": "ch21-s18-u03",
+     "direction_basis": "原文「哈特菲尔德是出版社的艺术总监，并设计了所有的书籍封面」。",
+     "evidence": [
+      {
+       "line": 440,
+       "quote": "哈特菲尔德是出版社的艺术总监，并设计了所有的书籍封面"
+      }
+     ],
+     "rid": "ch21-s18-r04"
+    },
+    {
+     "subject_uid": "ch21-s18-u14",
+     "predicate": "predecessor_of",
+     "object_uid": "ch21-s18-u15",
+     "direction_basis": "原文「《工人画报》的前身是《苏联画报》」，后者在先。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "《工人画报》的前身是《苏联画报》"
+      }
+     ],
+     "rid": "ch21-s18-r05"
+    },
+    {
+     "subject_uid": "ch21-s18-u13",
+     "predicate": "created_by",
+     "object_uid": "ch21-s18-u12",
+     "direction_basis": "原文「他随后在德国的左翼团体中寻求支持者，成立了国际工人救济组织」。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "成立了国际工人救济组织（IntermationaleArbeiterhilfe"
+      }
+     ],
+     "rid": "ch21-s18-r06"
+    },
+    {
+     "subject_uid": "ch21-s18-u18",
+     "predicate": "operated_by",
+     "object_uid": "ch21-s18-u03",
+     "direction_basis": "原文「他成为KPD政党旗下嘲讽类杂志《棍棒》和党报《红旗》的编辑及设计师」。",
+     "evidence": [
+      {
+       "line": 458,
+       "quote": "和党报《红旗》(Die Rote Fahne)的编辑及设计师"
+      }
+     ],
+     "rid": "ch21-s18-r07"
+    },
+    {
+     "subject_uid": "ch21-s18-u20",
+     "predicate": "created_by",
+     "object_uid": "ch21-s18-u03",
+     "direction_basis": "原文「哈特菲尔德描绘了希特勒那由金币组成的细弱脊梁的病态形象」。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "哈特菲尔德描绘了希特勒那由金币组成的细弱脊梁的病态形象"
+      }
+     ],
+     "rid": "ch21-s18-r08"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch21-s18-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/3c98f8f0f40654bb727142724d72c3ed2c7e2944cb3bb952a67d1693919ecbd7.jpg",
+     "shows": "《油》封面图之一，对应哈特菲尔德在封面并排摆放油田开发商与好莱坞明星肖像并在脸上叠加油塔与美元。",
+     "linked_uids": [
+      "ch21-s18-u08"
+     ]
+    },
+    {
+     "fid": "ch21-s18-f02",
+     "caption_no": "21.26",
+     "caption_line": 451,
+     "caption_quote": "图21.26：约翰·哈特菲尔德，《油》，封面和封底。",
+     "image": "images/d5ed071c1e7814c583c20baaf1fb95c7df8d34721865e611fbff354c68ee36ac.jpg",
+     "shows": "《油》封面与封底，图21.26图注所指的整体设计，对应「哈特菲尔德会使用封面与封底构成互补的图像」。",
+     "linked_uids": [
+      "ch21-s18-u08"
+     ]
+    },
+    {
+     "fid": "ch21-s18-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/1503f426eb5b3160972a43421a74c23f8233b3e0c8070d0ea067e0d3de4324be.jpg",
+     "shows": "《油》封面图之三，与另两图共用图21.26图注，对应蒙太奇照片封面设计。",
+     "linked_uids": [
+      "ch21-s18-u08"
+     ]
+    },
+    {
+     "fid": "ch21-s18-f04",
+     "caption_no": "21.27",
+     "caption_line": 468,
+     "caption_quote": "图 21.27：约翰·哈特菲尔德，超人阿道夫，AIZ蒙太奇，1932年。",
+     "image": "images/ea0138559b340e9898c96f24d196f0010a1c3e91c734595873d170ebad44b646.jpg",
+     "shows": "《超人阿道夫，吞下金子并喷出锡》AIZ蒙太奇，对应「由金币组成的细弱脊梁的病态形象」。",
+     "linked_uids": [
+      "ch21-s18-u20"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图21.26的三条图片行（L446/L448/L450）共用一个图注（L451），其中两条 caption_no 为 null；无法从工作单判定哪张是封面、哪张是封底。",
+     "evidence": [
+      {
+       "line": 451,
+       "quote": "图21.26：约翰·哈特菲尔德，《油》，封面和封底。"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "《人人足球》在 s03 写作「Jedermann sein eigner Fussball」，本节的「Jederman sein eigener Fussball」拼写不同，未定义别名。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "《人人足球》(Jederman sein eigener Fussball)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「IntermationaleArbeiterhilfe」疑为 Internationale Arbeiterhilfe 的转写错误；「A/Z杂志」与后文「AIZ」写法不一。",
+     "evidence": [
+      {
+       "line": 456,
+       "quote": "IntermationaleArbeiterhilfe"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文说哈特菲尔德「更多地是以一位共产主义者的身份在工作」，是作者对优先级的主观判断。",
+     "evidence": [
+      {
+       "line": 458,
+       "quote": "他更多地是以一位共产主义者的身份在工作"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

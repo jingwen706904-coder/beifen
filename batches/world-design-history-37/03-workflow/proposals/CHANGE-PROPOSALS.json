@@ -1,0 +1,1271 @@
+{
+  "generated_at": "2026-12-07 20:31:36",
+  "proposals": [
+    {
+      "proposal_id": "P-01",
+      "title": "选定生效基线后锁定类型/字段映射",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L2",
+      "situation": "8.5 规则变化 → 同步文档与证据规则",
+      "rule_refs": [
+        {
+          "anchor_id": "A08",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 534,
+          "quote": "| 规则变化 | 同步 README.md、07-pipeline.md、08-quality.md 及相关证据规则 |",
+          "label": "8.5 规则变化 → 同步文档与证据规则"
+        },
+        {
+          "anchor_id": "A09",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 535,
+          "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |",
+          "label": "8.5 类型新增须攒够同类，不得为单个案例新增"
+        },
+        {
+          "anchor_id": "B12",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/08-inspection/system-review/SKILL.md",
+          "sha256": "1d8e5401a5d88baf6fcc2b59a246e50b36975246971e985c6fdd7c18325434f1",
+          "line": 40,
+          "quote": "6. 用户确认采纳后才路由 `system-upgrade`；本 Skill 不直接写回。",
+          "label": "用户确认采纳后才升级规则"
+        }
+      ],
+      "signal_ids": [
+        "SIG-01"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/01-types/registry/active-types.json",
+            "json_path": "active_system_id",
+            "value": null,
+            "ref": {
+              "path": "my-agent/01-types/registry/active-types.json",
+              "sha256": "6c994b24faadd2d763426ed08213721542337c61d9c702e355d86bcdffe17bf0",
+              "line": 2,
+              "quote": "  \"active_system_id\": null,",
+              "key": "active_system_id",
+              "needle": "\"active_system_id\": null",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "用户显式确认",
+        "observed": "null",
+        "required": "一套体系或用户写明的混合规则",
+        "met": false,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "blocked",
+      "state_reason": "active_system_id = null；这是用户裁决项，脚本不得代选（A09 不裁决、B12 需用户确认）。",
+      "proposed_change": "由用户指定 active_system_id（或写明混合规则），随后锁定 02-units 的字段对齐口径并同步契约文档。",
+      "affects": [
+        "my-agent/01-types/registry/active-types.json",
+        "my-agent/02-units/README.md",
+        "my-agent/contracts/four-step-contract.md"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "候选状态 `blocked` 不允许 apply",
+        "8.5 量化门槛未达成",
+        "需用户显式确认采纳（B12 / B13）"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-02",
+      "title": "章节到位后按章→节→小节登记与切分（已完成 discovery 层）",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L2",
+      "situation": "8.5 新来源 → 先登记 → 转写检查 → 阅读提炼",
+      "rule_refs": [
+        {
+          "anchor_id": "A05",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 507,
+          "quote": "1. 登记来源        02-sources/registry.yml",
+          "label": "8.3 一次完整流程第 1 步"
+        },
+        {
+          "anchor_id": "A13",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 608,
+          "quote": "逐条处置覆盖疑点与收尾疑点：真缺文补、跨栏截断拼合、噪声不补。**保留行号与修订依据**。",
+          "label": "转写检查保留行号与修订依据"
+        },
+        {
+          "anchor_id": "A14",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 614,
+          "quote": "1. 按章节切分 `full.md`，以行号为定位单位；",
+          "label": "按章节切分，以行号为定位单位"
+        },
+        {
+          "anchor_id": "A15",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 615,
+          "quote": "2. 逐段读，发现「有名字且有陈述」的对象 → **【提示词 1】**",
+          "label": "逐段读发现对象（提示词 1）"
+        }
+      ],
+      "signal_ids": [
+        "SIG-02",
+        "SIG-12"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/sources/chapter-inventory.json",
+            "json_path": "file_count",
+            "value": 45,
+            "ref": {
+              "path": "my-agent/sources/chapter-inventory.json",
+              "sha256": "4e6697a8e11ad62bc688fb7935462f93d8d9719a6d23436717972b6327ce09d5",
+              "line": 18,
+              "quote": "  \"file_count\": 45,",
+              "key": "file_count",
+              "needle": "\"file_count\": 45",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/ingest-status.json",
+            "json_path": "status",
+            "value": "NO_INPUT",
+            "ref": {
+              "path": "my-agent/02-units/reports/ingest-status.json",
+              "sha256": "7b9c4c2d2785deb29f8526a196a5cf1f0cbc4f547a6fb7ed7ea5fad6f8a64a4a",
+              "line": 8,
+              "quote": "  \"status\": \"NO_INPUT\",",
+              "key": "status",
+              "needle": "\"status\": \"NO_INPUT\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/ingest-status.json",
+            "json_path": "cards_written",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/reports/ingest-status.json",
+              "sha256": "7b9c4c2d2785deb29f8526a196a5cf1f0cbc4f547a6fb7ed7ea5fad6f8a64a4a",
+              "line": 12,
+              "quote": "  \"cards_written\": 0,",
+              "key": "cards_written",
+              "needle": "\"cards_written\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/ingest-status.json",
+            "json_path": "chapter_file_count",
+            "value": 45,
+            "ref": {
+              "path": "my-agent/02-units/reports/ingest-status.json",
+              "sha256": "7b9c4c2d2785deb29f8526a196a5cf1f0cbc4f547a6fb7ed7ea5fad6f8a64a4a",
+              "line": 6,
+              "quote": "  \"chapter_file_count\": 45,",
+              "key": "chapter_file_count",
+              "needle": "\"chapter_file_count\": 45",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ],
+        [
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.segments",
+            "value": 1034,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557506,
+              "quote": "    \"segments\": 1034,",
+              "key": "segments",
+              "needle": "\"segments\": 1034",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.objects",
+            "value": 10617,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557507,
+              "quote": "    \"objects\": 10617,",
+              "key": "objects",
+              "needle": "\"objects\": 10617",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.relations",
+            "value": 5029,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557508,
+              "quote": "    \"relations\": 5029,",
+              "key": "relations",
+              "needle": "\"relations\": 5029",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.figures",
+            "value": 649,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557509,
+              "quote": "    \"figures\": 649,",
+              "key": "figures",
+              "needle": "\"figures\": 649",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.cards_built",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557511,
+              "quote": "    \"cards_built\": 0,",
+              "key": "cards_built",
+              "needle": "\"cards_built\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.semantic_decisions_made",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557514,
+              "quote": "    \"semantic_decisions_made\": 0",
+              "key": "semantic_decisions_made",
+              "needle": "\"semantic_decisions_made\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/reports/validation.json",
+            "json_path": "status",
+            "value": "PASS",
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/reports/validation.json",
+              "sha256": "94d6436e19ab1362767e55a0f959896dee26a981872cb9f0376d38df0880a525",
+              "line": 2,
+              "quote": "  \"status\": \"PASS\",",
+              "key": "status",
+              "needle": "\"status\": \"PASS\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "真实章节文件存在",
+        "observed": "45 个已登记章节文件",
+        "required": "≥1 个已登记章节文件",
+        "met": true,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "candidate",
+      "state_reason": "chapter-inventory.json file_count = 45，真实章节已登记；第一/二步已按章→节→小节生成发现台账（1034 段）。discovery 层已完成，但语义精读与正式建卡仍待基线 + Agent 裁决。",
+      "proposed_change": "保持发现台账；下一步由 Agent 逐段语义精读，登记 source_id / work_id / 独立性组后走正式建卡。",
+      "affects": [
+        "my-agent/sources/chapter-inventory.json",
+        "my-agent/03-workflow/chapters/COVERAGE-LEDGER.md",
+        "my-agent/03-workflow/chapters/TASK-QUEUE.md",
+        "my-agent/02-units/book-adaptation/chapters/CHAPTER-DISCOVERY.md"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "discovery 层完成不等于语义精读完成：需 Agent 逐段判类型/角色/准入与用户确认基线，脚本不自动建卡"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-03",
+      "title": "类型覆盖差异只入 Other 池，不新增类型",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L3",
+      "situation": "8.5 类型/子类新增 → 攒够同类再涌现",
+      "rule_refs": [
+        {
+          "anchor_id": "A09",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 535,
+          "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |",
+          "label": "8.5 类型新增须攒够同类，不得为单个案例新增"
+        },
+        {
+          "anchor_id": "B07",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/pipeline.md",
+          "sha256": "d9825985fe21380c23bbb765e70f44d55bc82ee642a00de6261f68375fd1e556",
+          "line": 87,
+          "quote": "L3 冲突、建模和结构变化：专项审查，不自动 apply",
+          "label": "L3 结构/建模变化不自动 apply"
+        }
+      ],
+      "signal_ids": [
+        "SIG-04",
+        "SIG-03"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/02-units/corpus/gaps.json",
+            "json_path": "pools[gap_kind=unmapped_types].count",
+            "value": 6,
+            "ref": {
+              "path": "my-agent/02-units/corpus/gaps.json",
+              "sha256": "6cc254848e9a44ad4f4d1122e71ef9a9524a32b1ceea085ec99f3e6941a75377",
+              "line": 16,
+              "quote": "      \"count\": 6,",
+              "key": "count",
+              "needle": "\"count\": 6",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ],
+        [
+          {
+            "file": "my-agent/02-units/reports/adaptation-stats.json",
+            "json_path": "cards",
+            "value": 18,
+            "ref": {
+              "path": "my-agent/02-units/reports/adaptation-stats.json",
+              "sha256": "d4ba0c4a586e943330af751a7e92d9c539f07cc7f0e1e1f1596576bf99b64eed",
+              "line": 24,
+              "quote": "  \"cards\": 18,",
+              "key": "cards",
+              "needle": "\"cards\": 18",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/adaptation-stats.json",
+            "json_path": "formal_cards_written",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/reports/adaptation-stats.json",
+              "sha256": "d4ba0c4a586e943330af751a7e92d9c539f07cc7f0e1e1f1596576bf99b64eed",
+              "line": 28,
+              "quote": "  \"formal_cards_written\": 0,",
+              "key": "formal_cards_written",
+              "needle": "\"formal_cards_written\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/corpus/ledger.json",
+            "json_path": "decision_summary.pending",
+            "value": 18,
+            "ref": {
+              "path": "my-agent/02-units/corpus/ledger.json",
+              "sha256": "3e4d6db3956659ab743ab112e8003ba42b132b0fba5eae0dbae014c2f26dc9e3",
+              "line": 7,
+              "quote": "    \"pending\": 18,",
+              "key": "pending",
+              "needle": "\"pending\": 18",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/corpus/ledger.json",
+            "json_path": "decision_summary.admit",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/corpus/ledger.json",
+              "sha256": "3e4d6db3956659ab743ab112e8003ba42b132b0fba5eae0dbae014c2f26dc9e3",
+              "line": 6,
+              "quote": "    \"admit\": 0,",
+              "key": "admit",
+              "needle": "\"admit\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "攒够同类再涌现；不得为单个案例新增",
+        "observed": "6 项（selftest，不计正式统计）",
+        "required": "正式运行中同类对象攒够后由 Agent 判定同类性",
+        "met": false,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "candidate",
+      "state_reason": "6 项差异全部来自 selftest 语料；门槛按正式运行统计，当前不计入且不得为单个案例新增。",
+      "proposed_change": "保留四套并列体系，不合并、不补英文 id；差异交第四步边界审查，由用户裁决。",
+      "affects": [
+        "my-agent/01-types/registry/（四套并列，本步不修改）",
+        "my-agent/04-boundary/"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "8.5 量化门槛未达成",
+        "需用户显式确认采纳（B12 / B13）"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-04",
+      "title": "谓词缺口达标项只进入「再评估」，不自动转正",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L3",
+      "situation": "8.5 谓词缺口 → ≥5 条或跨 3 来源再评估",
+      "rule_refs": [
+        {
+          "anchor_id": "A11",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 537,
+          "quote": "| 谓词缺口 | 进候选关系池，攒够 ≥5 条或跨 3 来源再评估 |",
+          "label": "8.5 谓词缺口攒够 ≥5 条或跨 3 来源再评估"
+        },
+        {
+          "anchor_id": "A20",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 439,
+          "quote": "**规则**：审阅完成 ≠ 支持成立。partial / unsupported / unverifiable 仍须修订或补证。",
+          "label": "审阅完成不等于支持成立"
+        },
+        {
+          "anchor_id": "B06",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/pipeline.md",
+          "sha256": "d9825985fe21380c23bbb765e70f44d55bc82ee642a00de6261f68375fd1e556",
+          "line": 86,
+          "quote": "L2 语义审查：自动收集和整理，Agent 决策",
+          "label": "L2 语义审查由 Agent 决策"
+        }
+      ],
+      "signal_ids": [
+        "SIG-05",
+        "SIG-03"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/02-units/corpus/gaps.json",
+            "json_path": "pools[gap_kind=predicate_gaps].count",
+            "value": 18,
+            "ref": {
+              "path": "my-agent/02-units/corpus/gaps.json",
+              "sha256": "6cc254848e9a44ad4f4d1122e71ef9a9524a32b1ceea085ec99f3e6941a75377",
+              "line": 72,
+              "quote": "      \"count\": 18,",
+              "key": "count",
+              "needle": "\"count\": 18",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ],
+        [
+          {
+            "file": "my-agent/02-units/reports/adaptation-stats.json",
+            "json_path": "cards",
+            "value": 18,
+            "ref": {
+              "path": "my-agent/02-units/reports/adaptation-stats.json",
+              "sha256": "d4ba0c4a586e943330af751a7e92d9c539f07cc7f0e1e1f1596576bf99b64eed",
+              "line": 24,
+              "quote": "  \"cards\": 18,",
+              "key": "cards",
+              "needle": "\"cards\": 18",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/adaptation-stats.json",
+            "json_path": "formal_cards_written",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/reports/adaptation-stats.json",
+              "sha256": "d4ba0c4a586e943330af751a7e92d9c539f07cc7f0e1e1f1596576bf99b64eed",
+              "line": 28,
+              "quote": "  \"formal_cards_written\": 0,",
+              "key": "formal_cards_written",
+              "needle": "\"formal_cards_written\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/corpus/ledger.json",
+            "json_path": "decision_summary.pending",
+            "value": 18,
+            "ref": {
+              "path": "my-agent/02-units/corpus/ledger.json",
+              "sha256": "3e4d6db3956659ab743ab112e8003ba42b132b0fba5eae0dbae014c2f26dc9e3",
+              "line": 7,
+              "quote": "    \"pending\": 18,",
+              "key": "pending",
+              "needle": "\"pending\": 18",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/corpus/ledger.json",
+            "json_path": "decision_summary.admit",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/corpus/ledger.json",
+              "sha256": "3e4d6db3956659ab743ab112e8003ba42b132b0fba5eae0dbae014c2f26dc9e3",
+              "line": 6,
+              "quote": "    \"admit\": 0,",
+              "key": "admit",
+              "needle": "\"admit\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "≥5 条或跨 3 来源再评估",
+        "observed": "18 项，达标 2 项，跨来源数 1",
+        "required": "达标后由 Agent 逐条语义复核 + 用户裁决",
+        "met": true,
+        "met_means": "仅表示达到「再评估」条件，不表示谓词可转正或提案可实施"
+      },
+      "state": "needs_evidence",
+      "state_reason": "2 项达到 ≥5 条（friend_of=6, holder_of=7），但全部来自同一 selftest 语料文件、未经 Agent 语义复核；「再评估」≠ 转正，且不得自动建边。",
+      "proposed_change": "把达标谓词列为待复核清单，交第四步；不写回 relation-types.yml、不自动建关系。",
+      "affects": [
+        "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml（只读，不修改）",
+        "my-agent/04-boundary/"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "达标只到「再评估」线；未经 Agent 逐条语义复核与用户裁决，不得实施"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-05",
+      "title": "字段缺口 0 项：无需调整",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L2",
+      "situation": "8.5 字段缺口 → ≥5 个对象再转正",
+      "rule_refs": [
+        {
+          "anchor_id": "A10",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 536,
+          "quote": "| 字段缺口 | 进字段候选池，攒够 ≥5 个对象再转正 |",
+          "label": "8.5 字段缺口攒够 ≥5 个对象再转正"
+        }
+      ],
+      "signal_ids": [
+        "SIG-06"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/02-units/corpus/gaps.json",
+            "json_path": "pools[gap_kind=unregistered_fields].count",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/corpus/gaps.json",
+              "sha256": "6cc254848e9a44ad4f4d1122e71ef9a9524a32b1ceea085ec99f3e6941a75377",
+              "line": 9,
+              "quote": "      \"count\": 0,",
+              "key": "count",
+              "needle": "\"count\": 0",
+              "match_count": 3,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "攒够 ≥5 个对象再转正",
+        "observed": "0 项",
+        "required": "≥5 个对象",
+        "met": false,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "no_delta",
+      "state_reason": "0 项，不构成调整需求；不制造空提案、不固定生成空队列（automation-risk-policy Output contract）。",
+      "proposed_change": "保持现状。",
+      "affects": [],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "候选状态 `no_delta` 不允许 apply",
+        "8.5 量化门槛未达成"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-06",
+      "title": "示例图维持「图示证据资产」登记，不新增类型",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L3",
+      "situation": "8.5 类型/子类新增 + 第一步真实观测",
+      "rule_refs": [
+        {
+          "anchor_id": "A09",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 535,
+          "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |",
+          "label": "8.5 类型新增须攒够同类，不得为单个案例新增"
+        },
+        {
+          "anchor_id": "B07",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/pipeline.md",
+          "sha256": "d9825985fe21380c23bbb765e70f44d55bc82ee642a00de6261f68375fd1e556",
+          "line": 87,
+          "quote": "L3 冲突、建模和结构变化：专项审查，不自动 apply",
+          "label": "L3 结构/建模变化不自动 apply"
+        }
+      ],
+      "signal_ids": [
+        "SIG-07"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/02-units/corpus/gaps.json",
+            "json_path": "pools[gap_kind=figure_field_observations].count",
+            "value": 140,
+            "ref": {
+              "path": "my-agent/02-units/corpus/gaps.json",
+              "sha256": "6cc254848e9a44ad4f4d1122e71ef9a9524a32b1ceea085ec99f3e6941a75377",
+              "line": 240,
+              "quote": "      \"count\": 140,",
+              "key": "count",
+              "needle": "\"count\": 140",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "derived": "corpus_counts",
+            "metric": "figure_observations",
+            "value": 140,
+            "note": "由 02-units/corpus/units/*.json 全部真实卡逐张重算；校验器再次重算比对。"
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "不得为单个案例新增；反复出现结构性需求再入池",
+        "observed": "140 条字面观测（未逐条语义复核）",
+        "required": "正式精读中出现可复现的结构性需求",
+        "met": false,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "no_delta",
+      "state_reason": "四套体系均无「示例图」类型；140 条是字面观测且可能含非图示语境。不得为单张图新增类型。",
+      "proposed_change": "维持 `figure.registration = evidence_asset_not_new_type`；若章节精读反复出现无法表达的情形，记入第四步缺口池。",
+      "affects": [
+        "my-agent/03-workflow/config/workflow-baseline.json 的 figure.registration（本步不修改）",
+        "my-agent/04-boundary/"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "候选状态 `no_delta` 不允许 apply",
+        "8.5 量化门槛未达成"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-07",
+      "title": "增量发现保持未触发",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L3",
+      "situation": "第九章攒批：新增/修改 KU 攒够 20 个",
+      "rule_refs": [
+        {
+          "anchor_id": "A12",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 557,
+          "quote": "**攒批**：新增/修改 KU 攒够 20 个，Agent 触发一次增量发现（只重推理受影响的节点）。",
+          "label": "增量发现攒批门槛 20 KU"
+        },
+        {
+          "anchor_id": "B07",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/pipeline.md",
+          "sha256": "d9825985fe21380c23bbb765e70f44d55bc82ee642a00de6261f68375fd1e556",
+          "line": 87,
+          "quote": "L3 冲突、建模和结构变化：专项审查，不自动 apply",
+          "label": "L3 结构/建模变化不自动 apply"
+        }
+      ],
+      "signal_ids": [
+        "SIG-09"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/02-units/reports/adaptation-stats.json",
+            "json_path": "formal_cards_written",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/reports/adaptation-stats.json",
+              "sha256": "d4ba0c4a586e943330af751a7e92d9c539f07cc7f0e1e1f1596576bf99b64eed",
+              "line": 28,
+              "quote": "  \"formal_cards_written\": 0,",
+              "key": "formal_cards_written",
+              "needle": "\"formal_cards_written\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "攒够 20 个新 KU 触发一次增量发现",
+        "observed": "0/20",
+        "required": "20",
+        "met": false,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "deferred",
+      "state_reason": "正式 KU 0 个，未达 20 门槛；发现是纯语义推理，不能由脚本触发。",
+      "proposed_change": "保持未触发；正式建卡后按计数重新观测。",
+      "affects": [
+        "N11"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "候选状态 `deferred` 不允许 apply",
+        "8.5 量化门槛未达成"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-08",
+      "title": "规则同步：把第三步已实现的机械流程写入契约（事实同步，非规则变更）",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L2",
+      "situation": "8.5 规则变化 → 同步 README / pipeline / quality 及相关证据规则",
+      "rule_refs": [
+        {
+          "anchor_id": "A08",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 534,
+          "quote": "| 规则变化 | 同步 README.md、07-pipeline.md、08-quality.md 及相关证据规则 |",
+          "label": "8.5 规则变化 → 同步文档与证据规则"
+        },
+        {
+          "anchor_id": "A06",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 518,
+          "quote": "### 8.4 修改后必做",
+          "label": "规则/代码变更后必须重建与回归"
+        },
+        {
+          "anchor_id": "B13",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/08-inspection/system-review/SKILL.md",
+          "sha256": "1d8e5401a5d88baf6fcc2b59a246e50b36975246971e985c6fdd7c18325434f1",
+          "line": 73,
+          "quote": "无 findings 是合法结果，但必须说明已审查范围。未经确认不得把建议记为 implemented，也不得自动修改规则、知识或运行状态。",
+          "label": "未确认的建议不得记为已实施"
+        },
+        {
+          "anchor_id": "B14",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/07-output/retrospect/SKILL.md",
+          "sha256": "fd13d149588bc1da81ca72b2de7c11d8c73f4f17e5c64dd5b834d8a0cf778f0d",
+          "line": 50,
+          "quote": "- 不把零候选输出标为 `applied` 或旧值 `filed_back`。",
+          "label": "零候选不得标为 applied"
+        }
+      ],
+      "signal_ids": [
+        "SIG-10"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/01-types/reports/validation.json",
+            "json_path": "result",
+            "value": "PASS",
+            "ref": {
+              "path": "my-agent/01-types/reports/validation.json",
+              "sha256": "93959b7a1b5573f41ba9550dfa7abf6f6ca84f78d19d921f6c6a53fc30394b30",
+              "line": 2,
+              "quote": "  \"result\": \"PASS\",",
+              "key": "result",
+              "needle": "\"result\": \"PASS\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/validation.json",
+            "json_path": "status",
+            "value": "PASS",
+            "ref": {
+              "path": "my-agent/02-units/reports/validation.json",
+              "sha256": "97c3a53609e1d988408e2e59d9435d6530236ee05bf868b8ded316aaae37f4b1",
+              "line": 2,
+              "quote": "  \"status\": \"PASS\",",
+              "key": "status",
+              "needle": "\"status\": \"PASS\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "用户确认采纳后才升级规则",
+        "observed": "本次交付已同步文档，未改动任何既有语义规则",
+        "required": "用户显式确认",
+        "met": false,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "candidate",
+      "state_reason": "文档同步是事实记录；未经用户确认，不得把本提案或任何 B 类建议记为 implemented。",
+      "proposed_change": "更新 README / 四步契约 / SKILL 中的第三步状态描述；不改类型、字段、谓词、准入规则。",
+      "affects": [
+        "my-agent/README.md",
+        "my-agent/contracts/four-step-contract.md",
+        "my-agent/skills/03-adapt-workflow/SKILL.md"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "8.5 量化门槛未达成",
+        "需用户显式确认采纳（B12 / B13）"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-09",
+      "title": "真实书 discovery 层纳入 8.2 阅读提炼流程，语义精读仍待 Agent",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L2",
+      "situation": "8.2 切分→逐段读→发现对象；8.5 规则变化同步文档",
+      "rule_refs": [
+        {
+          "anchor_id": "A04",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 492,
+          "quote": "切分（书籍结构）→ 逐段读 → 发现对象",
+          "label": "8.2 阅读提炼连续过程"
+        },
+        {
+          "anchor_id": "A15",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 615,
+          "quote": "2. 逐段读，发现「有名字且有陈述」的对象 → **【提示词 1】**",
+          "label": "逐段读发现对象（提示词 1）"
+        },
+        {
+          "anchor_id": "A06",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 518,
+          "quote": "### 8.4 修改后必做",
+          "label": "规则/代码变更后必须重建与回归"
+        },
+        {
+          "anchor_id": "A08",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 534,
+          "quote": "| 规则变化 | 同步 README.md、07-pipeline.md、08-quality.md 及相关证据规则 |",
+          "label": "8.5 规则变化 → 同步文档与证据规则"
+        }
+      ],
+      "signal_ids": [
+        "SIG-12",
+        "SIG-11"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.segments",
+            "value": 1034,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557506,
+              "quote": "    \"segments\": 1034,",
+              "key": "segments",
+              "needle": "\"segments\": 1034",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.objects",
+            "value": 10617,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557507,
+              "quote": "    \"objects\": 10617,",
+              "key": "objects",
+              "needle": "\"objects\": 10617",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.relations",
+            "value": 5029,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557508,
+              "quote": "    \"relations\": 5029,",
+              "key": "relations",
+              "needle": "\"relations\": 5029",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.figures",
+            "value": 649,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557509,
+              "quote": "    \"figures\": 649,",
+              "key": "figures",
+              "needle": "\"figures\": 649",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.cards_built",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557511,
+              "quote": "    \"cards_built\": 0,",
+              "key": "cards_built",
+              "needle": "\"cards_built\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+            "json_path": "stats.semantic_decisions_made",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/registry/book-unit-adaptation.json",
+              "sha256": "7427e3c58c1819d4c07a7339847d130a2c7843eee4bb200e3ffc9bf5019968ec",
+              "line": 557514,
+              "quote": "    \"semantic_decisions_made\": 0",
+              "key": "semantic_decisions_made",
+              "needle": "\"semantic_decisions_made\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/book-adaptation/reports/validation.json",
+            "json_path": "status",
+            "value": "PASS",
+            "ref": {
+              "path": "my-agent/02-units/book-adaptation/reports/validation.json",
+              "sha256": "94d6436e19ab1362767e55a0f959896dee26a981872cb9f0376d38df0880a525",
+              "line": 2,
+              "quote": "  \"status\": \"PASS\",",
+              "key": "status",
+              "needle": "\"status\": \"PASS\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ],
+        [
+          {
+            "file": "my-agent/01-types/book-adaptation/registry/book-type-adaptation.json",
+            "json_path": "status",
+            "value": "ADAPTED_NO_SEMANTIC_DECISION",
+            "ref": {
+              "path": "my-agent/01-types/book-adaptation/registry/book-type-adaptation.json",
+              "sha256": "bd4529f7ffca4bf123a95f2c5df029476691e6813a8782e676824e3ac492b73c",
+              "line": 3,
+              "quote": "  \"status\": \"ADAPTED_NO_SEMANTIC_DECISION\",",
+              "key": "status",
+              "needle": "\"status\": \"ADAPTED_NO_SEMANTIC_DECISION\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/01-types/book-adaptation/reports/validation.json",
+            "json_path": "status",
+            "value": "PASS",
+            "ref": {
+              "path": "my-agent/01-types/book-adaptation/reports/validation.json",
+              "sha256": "cc8039f107011b43b2e02e3d228767a64e849b251bf660facf2af6df615266be",
+              "line": 2,
+              "quote": "  \"status\": \"PASS\",",
+              "key": "status",
+              "needle": "\"status\": \"PASS\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/01-types/book-adaptation/reports/validation.json",
+            "json_path": "stats.refs_ok",
+            "value": 2774,
+            "ref": {
+              "path": "my-agent/01-types/book-adaptation/reports/validation.json",
+              "sha256": "cc8039f107011b43b2e02e3d228767a64e849b251bf660facf2af6df615266be",
+              "line": 6,
+              "quote": "    \"refs_ok\": 2774,",
+              "key": "refs_ok",
+              "needle": "\"refs_ok\": 2774",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "真实章节 discovery 已跑通且校验 PASS",
+        "observed": "1034 段、34040 SourceRef PASS、0 建卡",
+        "required": "Agent 逐段语义精读 + 用户确认基线后走正式建卡",
+        "met": true,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "candidate",
+      "state_reason": "第一/二步已用真实章节跑通 discovery（1034 段/10617 对象候选），工具链稳定；但手册 8.2 的『判新/旧→过闸门→建卡』属语义任务，脚本不做，不能把发现台账当成已精读。",
+      "proposed_change": "在契约/SKILL 记录 discovery 已完成、语义精读待办；不修改任何类型/字段/准入规则。",
+      "affects": [
+        "my-agent/contracts/four-step-contract.md",
+        "my-agent/skills/02-adapt-units/SKILL.md",
+        "my-agent/02-units/book-adaptation/README.md"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "真实书 discovery 是事实记录；语义精读、基线选定与状态回写均需 Agent + 用户显式确认，B 类不自动生效"
+      ],
+      "apply_allowed": false
+    },
+    {
+      "proposal_id": "P-10",
+      "title": "正式建卡 blocker 由『章节未交付』更新为『基线未选 + 语义裁决未做』",
+      "adjustment_class": "B_semantic_proposal_only",
+      "risk_level": "L2",
+      "situation": "8.5 规则变化 → 同步状态描述；先报告后回写",
+      "rule_refs": [
+        {
+          "anchor_id": "A17",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 638,
+          "quote": "python 05-scripts/status.py            # 先报告，不回写",
+          "label": "状态派生先报告，不回写"
+        },
+        {
+          "anchor_id": "A18",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 639,
+          "quote": "python 05-scripts/status.py --fix      # 用户授权后回写",
+          "label": "用户授权后才回写"
+        },
+        {
+          "anchor_id": "B10",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/apply-gates.md",
+          "sha256": "aec4b7d1a8f53be0ed4509cfe527a962a218638561aa5e34b7219d571e6cb152",
+          "line": 14,
+          "quote": "6. Agent 已完成语义阅读与类型裁决；机械覆盖检查不能替代该判断。",
+          "label": "覆盖检查不能替代 Agent 语义裁决"
+        },
+        {
+          "anchor_id": "A08",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 534,
+          "quote": "| 规则变化 | 同步 README.md、07-pipeline.md、08-quality.md 及相关证据规则 |",
+          "label": "8.5 规则变化 → 同步文档与证据规则"
+        }
+      ],
+      "signal_ids": [
+        "SIG-02",
+        "SIG-01"
+      ],
+      "signal_evidence": [
+        [
+          {
+            "file": "my-agent/sources/chapter-inventory.json",
+            "json_path": "file_count",
+            "value": 45,
+            "ref": {
+              "path": "my-agent/sources/chapter-inventory.json",
+              "sha256": "4e6697a8e11ad62bc688fb7935462f93d8d9719a6d23436717972b6327ce09d5",
+              "line": 18,
+              "quote": "  \"file_count\": 45,",
+              "key": "file_count",
+              "needle": "\"file_count\": 45",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/ingest-status.json",
+            "json_path": "status",
+            "value": "NO_INPUT",
+            "ref": {
+              "path": "my-agent/02-units/reports/ingest-status.json",
+              "sha256": "7b9c4c2d2785deb29f8526a196a5cf1f0cbc4f547a6fb7ed7ea5fad6f8a64a4a",
+              "line": 8,
+              "quote": "  \"status\": \"NO_INPUT\",",
+              "key": "status",
+              "needle": "\"status\": \"NO_INPUT\"",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/ingest-status.json",
+            "json_path": "cards_written",
+            "value": 0,
+            "ref": {
+              "path": "my-agent/02-units/reports/ingest-status.json",
+              "sha256": "7b9c4c2d2785deb29f8526a196a5cf1f0cbc4f547a6fb7ed7ea5fad6f8a64a4a",
+              "line": 12,
+              "quote": "  \"cards_written\": 0,",
+              "key": "cards_written",
+              "needle": "\"cards_written\": 0",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          },
+          {
+            "file": "my-agent/02-units/reports/ingest-status.json",
+            "json_path": "chapter_file_count",
+            "value": 45,
+            "ref": {
+              "path": "my-agent/02-units/reports/ingest-status.json",
+              "sha256": "7b9c4c2d2785deb29f8526a196a5cf1f0cbc4f547a6fb7ed7ea5fad6f8a64a4a",
+              "line": 6,
+              "quote": "  \"chapter_file_count\": 45,",
+              "key": "chapter_file_count",
+              "needle": "\"chapter_file_count\": 45",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ],
+        [
+          {
+            "file": "my-agent/01-types/registry/active-types.json",
+            "json_path": "active_system_id",
+            "value": null,
+            "ref": {
+              "path": "my-agent/01-types/registry/active-types.json",
+              "sha256": "6c994b24faadd2d763426ed08213721542337c61d9c702e355d86bcdffe17bf0",
+              "line": 2,
+              "quote": "  \"active_system_id\": null,",
+              "key": "active_system_id",
+              "needle": "\"active_system_id\": null",
+              "match_count": 1,
+              "locator": "value_row"
+            }
+          }
+        ]
+      ],
+      "threshold": {
+        "basis": "状态诚实：blockers 须与磁盘真实状态一致",
+        "observed": "file_count=45，cards_written=0，active_system_id=null",
+        "required": "用户确认同步文案 + 选定基线",
+        "met": true,
+        "met_means": "表示达到该情形的量化门槛；仍不替代语义复核与用户授权"
+      },
+      "state": "candidate",
+      "state_reason": "真实章节已交付，旧文案『章节未交付』已与事实不符；ingest-status.json 由生成器重跑后已只剩真实阻塞项『基线未选』。语义精读未做体现在 book-adaptation 的 discovery-only 状态。此处只提案同步状态描述，不自行改 active_system_id、不建卡。",
+      "proposed_change": "更新 ingest-status.json / 契约 / SKILL 中 blocker 表述；不改任何语义规则、不回写派生状态。",
+      "affects": [
+        "my-agent/02-units/reports/ingest-status.json",
+        "my-agent/contracts/four-step-contract.md",
+        "my-agent/skills/03-adapt-workflow/SKILL.md"
+      ],
+      "auto_apply_allowed": false,
+      "applied_at": null,
+      "authorized_by": null,
+      "apply_blockers": [
+        "真实书 discovery 是事实记录；语义精读、基线选定与状态回写均需 Agent + 用户显式确认，B 类不自动生效"
+      ],
+      "apply_allowed": false
+    }
+  ],
+  "auto_applied_count": 0,
+  "applied_count": 0,
+  "apply_allowed_count": 0,
+  "note": "B 类提案；默认全部未获授权、未实施。见 proposals/approvals.json（若存在）。"
+}

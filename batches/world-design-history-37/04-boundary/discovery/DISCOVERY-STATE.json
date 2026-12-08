@@ -1,0 +1,273 @@
+{
+  "generated_at": "2026-12-07 20:31:41",
+  "triggered": false,
+  "graph_readiness": {
+    "status": "NOT_READY",
+    "why": "图谱是派生层：必须先有正式 relations.json 与已裁决的结构层级。本批 11 条关系仍是候选（pending），结构节点 0 个，KU 没有 Topic membership。此时渲染图谱只会造边、造节点或为布局推断归属。",
+    "observed": {
+      "ku_cards": 56,
+      "relation_candidates": 11,
+      "relation_candidates_pending": 11,
+      "formal_relations": 0,
+      "structure_nodes": 0,
+      "ku_with_topic_membership": 0,
+      "relation_candidate_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+        "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+        "line": 1,
+        "quote": "{\"subject\": \"units/persons/liu-jipiao\", \"object\": \"units/buildings/china-pavilion-1925\", \"source_reading\": \"任建筑师兼总监\", \"verdict\": \"pending\", \"source_id\": \"AD04\", \"location\": \"L118\", \"original_quote\": \"served as the architect and general director of the Chinese pavilion at the 1925 Exposition Internat",
+        "key": "verdict",
+        "value": "pending"
+      }
+    },
+    "hard_rules": [
+      "手册 L184：_relation_reviews.jsonl 门禁通过后才导出 relations.json / graph.html。",
+      "手册 L114：graph.json / graph.html 是派生数据，不是权威数据。",
+      "手册 L652：索引、图谱、结构索引与数据必须一致。",
+      "副本 knowledge-graph L66：缺失 Theme 或 Topic membership 的 KU 必须显示为待组织状态，不得为布局效果推断正式归属。",
+      "副本 knowledge-graph L30：图谱数据来自 KU + 正式层级 + 权威 relation index。"
+    ],
+    "anchors": [
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 184,
+        "quote": "│   _relation_reviews.jsonl 门禁 → relations.json / graph.html  │"
+      },
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 652,
+        "quote": "**检查点**：索引、图谱、结构索引与数据一致。"
+      },
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 114,
+        "quote": "│   ├── graph.json                 图谱（派生）"
+      },
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 523,
+        "quote": "python 05-scripts/graph.py             # 重建关系与图谱"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/09-display/knowledge-graph/SKILL.md",
+        "sha256": "88f6e8a646899996af921466e25bc38ed9d8fb5e74dbad0176c94924672e42a2",
+        "line": 66,
+        "quote": "- 缺失 Theme 或 Topic membership 的 KU 必须显示为待组织状态，不得为布局效果推断正式归属。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/09-display/knowledge-graph/SKILL.md",
+        "sha256": "88f6e8a646899996af921466e25bc38ed9d8fb5e74dbad0176c94924672e42a2",
+        "line": 30,
+        "quote": "1. **数据生成** — 运行 `scripts/build_knowledge_graph_data.py`，从 KU、正式层级和权威 relation index 提取图谱数据"
+      }
+    ],
+    "future": "正式关系通过门禁、且结构层级经 Agent 语义裁决与用户确认后，按手册 L523 的 graph.py 重建；随后按 L652 检查索引、图谱、结构索引一致。",
+    "note": "本步不生成任何图谱节点、边或 HTML，也不推断 KU 的层级归属。"
+  },
+  "numeric_gate": {
+    "threshold": "攒批：新增/修改 KU 攒够 20 个，Agent 触发一次增量发现",
+    "anchor": {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 557,
+      "quote": "**攒批**：新增/修改 KU 攒够 20 个，Agent 触发一次增量发现（只重推理受影响的节点）。"
+    },
+    "admitted_units_in_batch": 56,
+    "numeric_threshold": 20,
+    "count_ge_20": true,
+    "triggered": false,
+    "reason": "计数达到只是可观测量；手册 P7 / L817 要求纯语义推理，副本 evolve-hierarchy L26、L32 明确不得由数量阈值自动晋升、脚本不得自动决定 placement。是否触发一次增量发现由 Agent 判定。",
+    "anchors": [
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 51,
+        "quote": "| P7 | 知识发现靠纯语义推理，涌现不写死 | Topic→Theme→Dimension→Domain |"
+      },
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 817,
+        "quote": "- 纯语义推理，不用聚类算法。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/evolve-hierarchy/SKILL.md",
+        "sha256": "a465c7a412f631a732dfdc2d99f117b75b22d8c22b3ddb0c44bd02ebd5bfe837",
+        "line": 26,
+        "quote": "3. 新 Dimension 与 Domain 分别满足 `01-domain/dimension-registry.md` 和 `01-domain/domain-registry.md`，不得由数量阈值自动晋升。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/evolve-hierarchy/SKILL.md",
+        "sha256": "a465c7a412f631a732dfdc2d99f117b75b22d8c22b3ddb0c44bd02ebd5bfe837",
+        "line": 32,
+        "quote": "脚本可计算增量、链接和覆盖率，不得自动决定 Domain、Dimension、Theme、Topic 或 KU placement。`hierarchy_stress_test.py` 默认只输出 JSON 摘要，只有显式 `--queue-output` 才生成语义待审队列。"
+      }
+    ],
+    "catalog_ref": {
+      "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+      "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+      "line": 1,
+      "quote": "{\"name\": \"刘既漂\", \"type\": \"人物\", \"role\": \"actor\", \"decision\": \"admit\", \"ku_id\": \"units/persons/liu-jipiao\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"论文记载，刘既漂于1918至1927年间在法国求学。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 71, \"quote\": \"From 1918 to 1927, he studied in France, where he graduated from the Université",
+      "key": "decision",
+      "value": "admit"
+    }
+  },
+  "layers": [
+    {
+      "level": 1,
+      "name": "Domain",
+      "criterion": "Domain 层：多个 Dimension 围绕",
+      "anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 551,
+        "quote": "| **Domain** | 多个 Dimension 围绕的总问题域 | 多个 Dimension 围绕 |"
+      }
+    },
+    {
+      "level": 2,
+      "name": "Dimension",
+      "criterion": "Dimension 层：多个 Theme 共享",
+      "anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 550,
+        "quote": "| **Dimension** | 多个 Theme 共享的分析轴 | 多个 Theme 共享 |"
+      }
+    },
+    {
+      "level": 3,
+      "name": "Theme",
+      "criterion": "Theme 层：多个 Topic 共现",
+      "anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 549,
+        "quote": "| **Theme** | 多个 Topic 反复共现的稳定问题群 | 多个 Topic 共现 |"
+      }
+    },
+    {
+      "level": 4,
+      "name": "Topic",
+      "criterion": "Topic 层：≥2 KU 且能说清问题",
+      "anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 548,
+        "quote": "| **Topic** | 一组 KU 围绕一个可研究问题 | ≥2 个 KU 且能说清问题 |"
+      }
+    },
+    {
+      "level": 5,
+      "name": "KU",
+      "criterion": "KU 层成立门槛：过准入",
+      "anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 547,
+        "quote": "| **KU** | 知识元（15 类） | 过准入 |"
+      }
+    }
+  ],
+  "nodes_created": {
+    "topic": 0,
+    "theme": 0,
+    "dimension": 0,
+    "domain": 0
+  },
+  "ku_count_observed": 56,
+  "ku_index_ref": {
+    "path": "my-agent/02-units/batches/ArtDeco-KU/03-knowledge/units/_index.json",
+    "sha256": "5c9034d10b7f905c547f5f50596776ad3485985a8386d2200a72acf933789ebe",
+    "line": 3,
+    "quote": "\"ku_id\": \"units/persons/liu-jipiao\",",
+    "key": "ku_id",
+    "value": "units/persons/liu-jipiao",
+    "match_count": 1
+  },
+  "structure_nodes_from_step1": 0,
+  "deprecated_types_from_step1": 0,
+  "separation_note": "结构节点（domain/dimension/theme/topic）、claim、废弃类型不混入知识元类型；副本 build-hierarchy L24 规定 cluster 只作发现候选、不是结构节点。",
+  "separation_anchors": [
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/build-hierarchy/SKILL.md",
+      "sha256": "f7d483b57b285ca9362ceb95c89fbf5f2f83ba7fb2ce0c82f8494029d2b0225b",
+      "line": 24,
+      "quote": "cluster             可扫描任意层级的发现候选，不是结构节点"
+    },
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/build-hierarchy/SKILL.md",
+      "sha256": "f7d483b57b285ca9362ceb95c89fbf5f2f83ba7fb2ce0c82f8494029d2b0225b",
+      "line": 27,
+      "quote": "正式节点分别物化在 `04-knowledge/structure/domains/`、`dimensions/`、`themes/` 和 `topics/`。Level 4 只组织 8 类 KU；claim 保留在 assertion/evidence 层。"
+    }
+  ],
+  "why_not_triggered": [
+    "手册 P7 / L817：知识发现靠纯语义推理，不用聚类算法；本步不生成任何 Topic/Theme/Dimension/Domain 节点。",
+    "手册 L553 / L818 / L819：多对多网状、不写死层级、不预设；失去支撑进休眠池，不删除。",
+    "副本 evolve-hierarchy L26 / L32：不得由数量阈值自动晋升；脚本不得自动决定 placement。",
+    "副本 build-hierarchy L13：层级是可演化的解释结构，不是自动分类结果。",
+    "副本 system-review L40 / L73：用户确认采纳后才路由升级；未经确认不得记为 implemented。"
+  ],
+  "anchors": [
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 51,
+      "quote": "| P7 | 知识发现靠纯语义推理，涌现不写死 | Topic→Theme→Dimension→Domain |"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 553,
+      "quote": "**多对多网状**：一个 KU 属于多个 Topic；层级重叠交叉，不是树状排他。"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 817,
+      "quote": "- 纯语义推理，不用聚类算法。"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 818,
+      "quote": "- 多对多网状，一个 KU 可属多个 Topic。"
+    },
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 819,
+      "quote": "- 不写死层级，不预设；失去支撑的进休眠池，不删除。"
+    },
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/evolve-hierarchy/SKILL.md",
+      "sha256": "a465c7a412f631a732dfdc2d99f117b75b22d8c22b3ddb0c44bd02ebd5bfe837",
+      "line": 20,
+      "quote": "无变化信号时不运行全库重评。"
+    },
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/evolve-hierarchy/SKILL.md",
+      "sha256": "a465c7a412f631a732dfdc2d99f117b75b22d8c22b3ddb0c44bd02ebd5bfe837",
+      "line": 28,
+      "quote": "5. 审批后调用 `build-hierarchy` 更新；未通过则保留候选，不修改正式 hierarchy。"
+    },
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/build-hierarchy/SKILL.md",
+      "sha256": "f7d483b57b285ca9362ceb95c89fbf5f2f83ba7fb2ce0c82f8494029d2b0225b",
+      "line": 13,
+      "quote": "> 层级是可演化的解释结构，不是自动分类结果。默认只审查变化集合；只有用户明确要求全量重建、现有覆盖证明异常或结构契约迁移时才扫描全部 KU。"
+    },
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/build-hierarchy/SKILL.md",
+      "sha256": "f7d483b57b285ca9362ceb95c89fbf5f2f83ba7fb2ce0c82f8494029d2b0225b",
+      "line": 38,
+      "quote": "批量写回必须先形成逐对象语义决定；需要机械执行时使用 `scripts/apply_topic_memberships.py` 消费带 Topic 哈希和 Git 基线的精确计划。该执行器不得生成或推荐 membership。增量批次必须显式声明 `existing_hierarchy_policy: merge`；执行器合并已审 membership、保留未被计划替换的既有关系并跳过无变化对象，禁止隐式覆盖整组 membership。"
+    }
+  ],
+  "unverified": "本步不判研究问题、不判 KU 归属、不判共现稳定性；这些是 Agent 的语义工作。"
+}

@@ -1,0 +1,158 @@
+{
+ "workflow_id": "adbook-chapter-distillation",
+ "version": "v0.1",
+ "version_status": "baseline",
+ "batch_id": "ADBook-KU",
+ "note": "批次工作流基线：节点与参数只写真实规范已写出的部分；参数分规范绑定/用户硬约束/引擎默认三类，引擎默认可自动适配但留痕可回滚。",
+ "nodes": [
+  {
+   "id": "N1",
+   "name": "登记来源",
+   "rule": "L507"
+  },
+  {
+   "id": "N2",
+   "name": "按章切分",
+   "rule": "L614"
+  },
+  {
+   "id": "N3",
+   "name": "类型适配",
+   "rule": "L535"
+  },
+  {
+   "id": "N4",
+   "name": "逐段读、列候选对象",
+   "rule": "L615"
+  },
+  {
+   "id": "N5",
+   "name": "Agent 判读与建卡",
+   "rule": "L619"
+  },
+  {
+   "id": "N6",
+   "name": "机械校验（行号与引文复现）",
+   "rule": "L84"
+  },
+  {
+   "id": "N7",
+   "name": "索引与覆盖台账",
+   "rule": "L619"
+  },
+  {
+   "id": "N8",
+   "name": "工作流观察与调整",
+   "rule": "L534"
+  }
+ ],
+ "parameters": [
+  {
+   "id": "active_types",
+   "value": 11,
+   "type": "规范绑定",
+   "origin": "type-adaptation.json"
+  },
+  {
+   "id": "disabled_types",
+   "value": [
+    "家族",
+    "政治主体",
+    "文明",
+    "档案"
+   ],
+   "type": "用户待定",
+   "origin": "SIG-01"
+  },
+  {
+   "id": "dir_map",
+   "value": {
+    "人物": "persons",
+    "机构": "institutions",
+    "地点": "places",
+    "建筑": "buildings",
+    "作品": "works",
+    "出版物": "publications",
+    "事件": "events",
+    "术语": "terms",
+    "观念": "concepts",
+    "工序": "procedures",
+    "文化": "cultures"
+   },
+   "type": "引擎默认",
+   "origin": "A-01"
+  },
+  {
+   "id": "slug_rule",
+   "value": "中文名 + 生卒年或机构后缀",
+   "type": "引擎默认",
+   "origin": "A-02"
+  },
+  {
+   "id": "evidence_rule",
+   "value": "整行引用 + 行号",
+   "type": "规范绑定",
+   "origin": "A-03 / SIG-05"
+  },
+  {
+   "id": "coverage_rule",
+   "value": "图注为分母、人名单列",
+   "type": "引擎默认",
+   "origin": "A-04"
+  },
+  {
+   "id": "relation_gate",
+   "value": "关闭（P-05 待定）",
+   "type": "用户待定",
+   "origin": "SIG-04"
+  },
+  {
+   "id": "figure_asset",
+   "value": "关闭（P-08 待定）",
+   "type": "用户待定",
+   "origin": "SIG-08"
+  },
+  {
+   "id": "conflict_rule",
+   "value": "并列保留 + 标“待核”",
+   "type": "引擎默认",
+   "origin": "SIG-06"
+  },
+  {
+   "id": "granularity",
+   "value": "章 → 节 → 小节",
+   "type": "用户硬约束",
+   "origin": "U2"
+  }
+ ],
+ "user_requirements": [
+  {
+   "id": "U1",
+   "text": "不编造：来源没说的不写，未知写“未核/未载/不适用”。"
+  },
+  {
+   "id": "U2",
+   "text": "一章一章精读，按章→节→小节逐层处理，不整章粗读后概括。"
+  },
+  {
+   "id": "U3",
+   "text": "每小节提取知识元、知识关系、示例图三类。"
+  },
+  {
+   "id": "U4",
+   "text": "引文逐字，图不存在不造图注、不造路径。"
+  },
+  {
+   "id": "U5",
+   "text": "先出候选清单，再批量建卡；不追数量。"
+  }
+ ],
+ "candidate_states_allowed": [
+  "candidate",
+  "blocked",
+  "needs_evidence",
+  "no_delta",
+  "deferred"
+ ],
+ "generated_at": "2026-12-07"
+}

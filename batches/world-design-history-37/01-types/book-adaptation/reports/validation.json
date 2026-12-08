@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "第一步（重做）机械校验；不含语义正确性判断",
+  "stats": {
+    "refs": 2774,
+    "refs_ok": 2774,
+    "chapters": 45,
+    "reports": 45,
+    "images": 791,
+    "captions": 649
+  },
+  "error_count": 0,
+  "errors": [],
+  "not_checked": [
+    "probe 命中的对象是否真属于该类型",
+    "手册字段是否覆盖该类全部属性",
+    "小节标题是否应进一步拆分",
+    "图注与图片内容是否对应"
+  ]
+}

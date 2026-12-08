@@ -1,0 +1,1164 @@
+{
+ "section": "七、材料的表象与真实",
+ "range": "ADB04:455-633",
+ "units": [
+  {
+   "slug": "edgar-brandt",
+   "type": "人物",
+   "title": "埃德加·勃兰特",
+   "name_en": "Edgar Brandt",
+   "desc_zh": "法国铁匠、铁艺设计师，生于巴黎，1902年创建“勃兰特建设”公司；其铁艺制品（门、烧烤架、收音机外壳、灯架等）曾是南锡新艺术运动期间的重要作品，20年代赴美发展，被认为是装饰艺术运动中金属器件设计最重要的代表人物，后在瑞士日内瓦去世。",
+   "desc_en": "French ironsmith and wrought-iron designer born in Paris, founder of the Brandt firm in 1902; his ironwork (doors, grills, radio cases, lamp stands) was among the notable work of the Nancy Art Nouveau period, and after moving to the United States in the 1920s he became regarded as the most important figure in Art Deco metalwork. He died in Geneva.",
+   "desc_cite": [
+    {
+     "line": 466,
+     "contains": "Edgar Brandt, 1880—1960"
+    },
+    {
+     "line": 470,
+     "contains": "被认为是装饰艺术运动中金属器件设计最重要的代表人物"
+    },
+    {
+     "line": 470,
+     "contains": "后在瑞士日内瓦去世"
+    }
+   ],
+   "body": [
+    {
+     "field": "身份",
+     "text": "法国铁匠、铁艺设计师。",
+     "cites": [
+      {
+       "line": 468,
+       "contains": "法国铁匠，铁艺设计师"
+      }
+     ]
+    },
+    {
+     "field": "早年经历",
+     "text": "生于巴黎，受教于维尔松专业学校和布莱维特高级技术学校，曾在南锡的工厂当学徒，1902年创建“勃兰特建设”公司。",
+     "cites": [
+      {
+       "line": 468,
+       "contains": "受教于维尔松专业学校和布莱维特高级技术学校"
+      },
+      {
+       "line": 468,
+       "contains": "1902年创建“勃兰特建设”公司"
+      }
+     ]
+    },
+    {
+     "field": "战事经历",
+     "text": "曾参加第一次世界大战，战后开始研制武器，其设计的多口径迫击炮成为多国争相仿制的利器。",
+     "cites": [
+      {
+       "line": 468,
+       "contains": "后参加第一次世界大战"
+      },
+      {
+       "line": 468,
+       "contains": "其设计的铁质武器，尤其是多口径迫击炮"
+      }
+     ]
+    },
+    {
+     "field": "代表领域",
+     "text": "铁艺制品包括门、烧烤架、收音机外壳、灯架等，曾经是新艺术运动期间南锡的重要作品之一。",
+     "cites": [
+      {
+       "line": 470,
+       "contains": "铁艺制品，包括门、烧烤架、收音机外壳、灯架等"
+      }
+     ]
+    },
+    {
+     "field": "赴美与影响",
+     "text": "20年代去美国发展，引领了铁艺设计在装饰艺术运动方面的新气象，起到引路人的作用。",
+     "cites": [
+      {
+       "line": 470,
+       "contains": "20年代去美国发展"
+      },
+      {
+       "line": 479,
+       "contains": "勃兰特在这方面起到了引路人的作用"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ferrobrandt",
+   "type": "机构",
+   "title": "铁勃兰特（Ferrobrandt）",
+   "name_en": "Ferrobrandt",
+   "desc_zh": "勃兰特于20年代在纽约开办的设计工作室，设计出品内饰栅栏窗、照明器械以及新建楼宇所需的金属饰件；工坊雇用上百名设计师、制图员和工匠。",
+   "desc_en": "The design studio Brandt opened in New York in the 1920s, producing interior grilles and windows, lighting fixtures and metalwork for new buildings; the workshop employed over a hundred designers, draughtsmen and craftsmen.",
+   "desc_cite": [
+    {
+     "line": 481,
+     "contains": "20年代在纽约开办了自己的设计工作室“铁勃兰特”（Ferrobrandt）"
+    }
+   ],
+   "body": [
+    {
+     "field": "业务范围",
+     "text": "设计出品内饰栅栏窗、照明器械以及新造的楼宇建筑所需的金属饰件。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "设计出品内饰栅栏窗、照明器械以及新造的楼宇建筑所需的金属饰件"
+      }
+     ]
+    },
+    {
+     "field": "规模",
+     "text": "工坊雇用着上百名设计师、制图员和工匠。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "他的工坊雇用着上百名设计师、制图员和工匠"
+      }
+     ]
+    },
+    {
+     "field": "技术基础",
+     "text": "基本业务是采用氧乙炔高温熔接技术，把复杂元素或部件整融为一体，并以电镀法赋予金属器件多种颜色。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "其基本业务是采用氧乙炔高温熔接技术"
+      }
+     ]
+    },
+    {
+     "field": "意义",
+     "text": "体现了美国设计师谋求在机械年代进行更好的装饰性表达的艺术动机。",
+     "cites": [
+      {
+       "line": 479,
+       "contains": "勃兰特的努力正体现了美国设计师谋求在机械年代进行更好的装饰性表达的艺术动机"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "oxyacetylene-electroplating",
+   "type": "工序",
+   "title": "氧乙炔高温熔接与电镀",
+   "name_en": "Oxyacetylene welding and electroplating",
+   "desc_zh": "铁勃兰特工坊的两项基本工艺：以氧乙炔高温熔接技术把各种复杂元素或部件整融为一体，再以电镀法（铜、锌、镍等）为金属器件赋予多种颜色。",
+   "desc_en": "Two core processes of the Ferrobrandt workshop: oxyacetylene high-temperature welding to fuse complex elements or components into one body, and electroplating (copper, zinc, nickel) to give metalwork a range of colours.",
+   "desc_cite": [
+    {
+     "line": 481,
+     "contains": "采用氧乙炔高温熔接技术，将各种复杂元素或部件整融为一体"
+    }
+   ],
+   "body": [
+    {
+     "field": "熔接",
+     "text": "以氧乙炔高温把各种复杂元素或部件整融为一体。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "将各种复杂元素或部件整融为一体"
+      }
+     ]
+    },
+    {
+     "field": "电镀",
+     "text": "以电镀法赋予金属器件多种颜色，涉及铜、锌、镍等金属。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "以电镀法"
+      },
+      {
+       "line": 481,
+       "contains": "赋予金属器件多种颜色"
+      }
+     ]
+    },
+    {
+     "field": "技术定位",
+     "text": "该套工艺服务于将手工技术融入对新型锻炼材料的打造过程。",
+     "cites": [
+      {
+       "line": 479,
+       "contains": "致力于将手工技术融入到对新型锻炼材料的打造过程中"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "brandt-five-panel-screen",
+   "type": "作品",
+   "title": "五块金属面板装饰屏",
+   "name_en": "Five-panel metal screen",
+   "desc_zh": "勃兰特在巴黎博览会上提交的装饰屏，由五块金属面板组合而成，大部分区域被塑造为花叶形状，最抢眼处是对金属面层光度及纹理的刻意突出；作品融合“工艺美术”“新艺术”“装饰艺术”三种风格元素。",
+   "desc_en": "A decorative screen submitted by Brandt at the Paris Exposition, made of five combined metal panels, mostly shaped into foliate forms, with deliberate emphasis on the sheen and texture of the metal surface; it fuses elements of Arts and Crafts, Art Nouveau and Art Deco.",
+   "desc_cite": [
+    {
+     "line": 481,
+     "contains": "这是一幅由五块金属面板组合而成的装饰屏"
+    }
+   ],
+   "body": [
+    {
+     "field": "形制",
+     "text": "由五块金属面板组合而成，大部分区域被塑造为花叶形状。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "其大部分区域被塑造为花叶形状"
+      }
+     ]
+    },
+    {
+     "field": "材质表现",
+     "text": "最为抢眼之处是对金属面层光度及纹理的刻意突出，其色彩及质地与花叶的本源特征十分吻合。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "最为抢眼之处是对金属面层光度及纹理的刻意突出"
+      },
+      {
+       "line": 481,
+       "contains": "其色彩及质地与花叶的本源特征十分吻合"
+      }
+     ]
+    },
+    {
+     "field": "风格融合",
+     "text": "融合了“工艺美术”（手工炼制）、“新艺术”（花叶造型）、“装饰艺术”（现代金属材质）三种风格元素。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "融合了“工艺美术”（手工炼制）"
+      }
+     ]
+    },
+    {
+     "field": "评价",
+     "text": "勃兰特的作品由此构成了一种艺术表征。",
+     "cites": [
+      {
+       "line": 481,
+       "contains": "于此，勃兰特的作品构成了一种艺术表征"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "rene-paul-chambellan",
+   "type": "人物",
+   "title": "勒内·保罗·钱伯兰",
+   "name_en": "Rene Paul Chambellan",
+   "desc_zh": "美国新泽西州雕塑设计师，与勃兰特志向相似，设计内饰栅栏，并为纽约第42大街钱宁大厦的大厅提供金属饰件。",
+   "desc_en": "American sculptor-designer from New Jersey who, sharing Brandt's ambitions, designed interior grilles and supplied metalwork for the lobby of the Chanin Building on 42nd Street in New York.",
+   "desc_cite": [
+    {
+     "line": 483,
+     "contains": "来自美国新泽西州的雕塑设计师钱伯兰（Rene Paul Chambellan，1893—1955）"
+    }
+   ],
+   "body": [
+    {
+     "field": "身份与地域",
+     "text": "来自美国新泽西州的雕塑设计师。",
+     "cites": [
+      {
+       "line": 483,
+       "contains": "来自美国新泽西州的雕塑设计师钱伯兰"
+      }
+     ]
+    },
+    {
+     "field": "业务范围",
+     "text": "也设计内饰栅栏。",
+     "cites": [
+      {
+       "line": 483,
+       "contains": "他也设计内饰栅栏"
+      }
+     ]
+    },
+    {
+     "field": "钱宁大厦项目",
+     "text": "为位于纽约第42大街的钱宁大厦（Chanin Building）的大厅提供金属饰件。",
+     "cites": [
+      {
+       "line": 483,
+       "contains": "为位于纽约第42大街的钱宁大厦（Chanin Building）的大厅提供金属饰件"
+      }
+     ]
+    },
+    {
+     "field": "志向",
+     "text": "与勃兰特具有相似志向。",
+     "cites": [
+      {
+       "line": 483,
+       "contains": "与勃兰特具有相似志向的还有"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "chanin-building-doors",
+   "type": "作品",
+   "title": "钱宁大厦金属门（门饰）",
+   "name_en": "Chanin Building metal doors",
+   "desc_zh": "钱伯兰1928年为纽约钱宁大厦设计的大门，主要材质为铁和铜，以完全对称的构图象征工业的装饰性；大厦楼上部分空间的金属门亦出自其手，门边缘饰交错盘缠的嵌齿轮造型，造型曲折如波纹涟漪。现藏于库珀－赫维特国家设计博物馆。",
+   "desc_en": "Doors designed by Chambellan in 1928 for New York's Chanin Building, mainly of iron and copper, with a fully symmetrical composition symbolizing the decorative character of industry; he also made the metal doors of some upper floors, their edges set with interlocking cogwheels. Now in the Cooper-Hewitt National Design Museum.",
+   "desc_cite": [
+    {
+     "line": 477,
+     "contains": "主要材质为铁和铜"
+    },
+    {
+     "line": 477,
+     "contains": "钱伯兰 1928 年为纽约的钱宁大厦所设计的大门"
+    }
+   ],
+   "body": [
+    {
+     "field": "材质",
+     "text": "主要材质为铁和铜。",
+     "cites": [
+      {
+       "line": 477,
+       "contains": "主要材质为铁和铜"
+      }
+     ]
+    },
+    {
+     "field": "构图与象征",
+     "text": "象征工业的装饰性和完全对称的构图，形成完美的装饰艺术作品。",
+     "cites": [
+      {
+       "line": 477,
+       "contains": "象征工业的装饰性和完全对称的构图"
+      }
+     ]
+    },
+    {
+     "field": "馆藏",
+     "text": "现藏于纽约史密斯索尼亚（Smithsonian）研究院的库珀－赫维特国家设计博物馆。",
+     "cites": [
+      {
+       "line": 477,
+       "contains": "现藏于纽约史密斯索尼亚（Smithsonian）研究院的库珀－赫维特国家设计博物馆"
+      }
+     ]
+    },
+    {
+     "field": "楼上金属门",
+     "text": "大厦楼上部分空间的金属门也出自钱氏之手，造型曲折如波纹涟漪，门边缘饰交错盘缠的嵌齿轮，给人以丰沛的动感。",
+     "cites": [
+      {
+       "line": 483,
+       "contains": "此大厦楼上部分空间的金属门也出自钱氏之手"
+      },
+      {
+       "line": 483,
+       "contains": "给人以丰沛的动感"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paul-frankl",
+   "type": "人物",
+   "title": "保罗·弗兰克",
+   "name_en": "Paul Frankl",
+   "desc_zh": "装饰艺术运动家具设计师、建筑师、画家和作家，生于维也纳富商家庭，在柏林完成学业后于1914年赴纽约，20年代开设“弗兰克展示室”；主张贯通“法国风格”与“美国路径”，既重视经典传统材料，也青睐胶木、铝材、镍铜合金、瓷板等新材质。",
+   "desc_en": "Art Deco furniture designer, architect, painter and writer, born to a wealthy Viennese family, trained in Berlin and in New York from 1914, where he opened the Frankl showroom in the 1920s. He sought to connect the 'French style' with the 'American path', valuing classic traditional materials while favouring new ones such as Bakelite, aluminium, nickel-copper alloy and ceramic board.",
+   "desc_cite": [
+    {
+     "line": 508,
+     "contains": "弗兰克（Paul Frankl，1887—1958）"
+    },
+    {
+     "line": 510,
+     "contains": "装饰艺术运动家具设计师、建筑师、画家和作家"
+    }
+   ],
+   "body": [
+    {
+     "field": "身份",
+     "text": "装饰艺术运动家具设计师、建筑师、画家和作家。",
+     "cites": [
+      {
+       "line": 510,
+       "contains": "装饰艺术运动家具设计师、建筑师、画家和作家"
+      }
+     ]
+    },
+    {
+     "field": "早年与赴美",
+     "text": "生于奥地利维也纳一富商家庭，在德国柏林工艺专科学校完成学业，1914年到美国纽约。",
+     "cites": [
+      {
+       "line": 510,
+       "contains": "生于奥地利维也纳一富商家庭"
+      },
+      {
+       "line": 510,
+       "contains": "1914年到美国纽约"
+      }
+     ]
+    },
+    {
+     "field": "展示室与定居",
+     "text": "20年代开设“弗兰克展示室”，后该展室成为美国现代设计的展示中心；后去洛杉矶定居。",
+     "cites": [
+      {
+       "line": 512,
+       "contains": "后该展室成为美国现代设计的展示中心"
+      }
+     ]
+    },
+    {
+     "field": "著述",
+     "text": "曾撰著多本有关艺术设计的书籍并为杂志撰稿，主要有《新标尺：今天以文字和图片表现的装饰艺术》。",
+     "cites": [
+      {
+       "line": 512,
+       "contains": "《新标尺：今天以文字和图片表现的装饰艺术》"
+      }
+     ]
+    },
+    {
+     "field": "材料取向",
+     "text": "一方面重视使用经典传统材料，另一方面也十分青睐新材质，胶木、铝材、镍铜合金、瓷板等都在其设计优选之列。",
+     "cites": [
+      {
+       "line": 485,
+       "contains": "他一方面重视使用经典传统材料，另一方面也十分青睐新材质"
+      },
+      {
+       "line": 485,
+       "contains": "胶木、铝材、镍铜合金、瓷板等都在他的设计优选之列"
+      }
+     ]
+    },
+    {
+     "field": "推崇瓷板玻璃",
+     "text": "福特公司（Libby-Ford）广泛提供的优质多彩瓷板玻璃（Vitrolite glass）正是其所推崇的“新材料”之一。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "而这正是上面提到的设计师弗兰克所推崇的“新材料”之一"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "new-materials-vocabulary",
+   "type": "观念",
+   "title": "新材料作为“20世纪的艺术语词”",
+   "name_en": "New materials as the artistic vocabulary of the 20th century",
+   "desc_zh": "弗兰克的主张：胶木、铝材、镍铜合金、瓷板等新材料才是“20世纪的艺术语词”，新材料必将呼唤新的形式，艺术家要做的是创造出使用这些语词的新的“语法”；他并断言美国若在巴黎博览会展出实物比例的摩天大楼，其贡献将超过欧洲所有艺术贡献的总和。",
+   "desc_en": "Frankl's thesis: new materials such as Bakelite, aluminium, nickel-copper alloy and ceramic board are the 'artistic vocabulary of the 20th century'; new materials will call for new forms, and the artist's task is to invent the new 'grammar' that uses this vocabulary. He also claimed that an actual-size skyscraper exhibited by the United States at the Paris Exposition would contribute more to contemporary art than all of Europe's contributions combined.",
+   "desc_cite": [
+    {
+     "line": 485,
+     "contains": "他认为这些新材料才是“20世纪的艺术语词”"
+    }
+   ],
+   "body": [
+    {
+     "field": "材料清单",
+     "text": "胶木、铝材、镍铜合金、瓷板等新材料在其设计优选之列。",
+     "cites": [
+      {
+       "line": 485,
+       "contains": "胶木、铝材、镍铜合金、瓷板等都在他的设计优选之列"
+      }
+     ]
+    },
+    {
+     "field": "推论",
+     "text": "新的材料必将呼唤新的形式，艺术家所要做的就是创造出使用这些语词的新的“语法”。",
+     "cites": [
+      {
+       "line": 485,
+       "contains": "新的材料必将呼唤新的形式"
+      },
+      {
+       "line": 485,
+       "contains": "艺术家所要做的就是创造出使用这些语词的新的“语法”"
+      }
+     ]
+    },
+    {
+     "field": "摩天楼展品论",
+     "text": "若美国在巴黎博览会上拿出一个实物比例的摩天大楼作为展品，其行为对当代艺术的贡献会比欧洲所有艺术贡献的总和还要大。",
+     "cites": [
+      {
+       "line": 485,
+       "contains": "如果美国在巴黎博览会上拿出一个实物比例的摩天大楼作为展品"
+      }
+     ]
+    },
+    {
+     "field": "立场",
+     "text": "谋求将“法国风格”与“美国路径”贯通起来。",
+     "cites": [
+      {
+       "line": 485,
+       "contains": "弗兰克也谋求将“法国风格”与“美国路径”贯通起来"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fortune-magazine",
+   "type": "出版物",
+   "title": "《财富》",
+   "name_en": "Fortune",
+   "desc_zh": "美国著名财经杂志，在20世纪30年代大萧条的背景下，将当时的塑料业戏称为“萧条之子”（child of the depression）。",
+   "desc_en": "Well-known American business magazine which, amid the Great Depression of the 1930s, dubbed the plastics industry of the day the 'child of the depression'.",
+   "desc_cite": [
+    {
+     "line": 516,
+     "contains": "著名财经杂志《财富》（Fortune）"
+    }
+   ],
+   "body": [
+    {
+     "field": "命名行为",
+     "text": "将当时的塑料业戏称为“萧条之子”（child of the depression）。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "将当时的塑料业戏称为“萧条之子”（child of the depression）"
+      }
+     ]
+    },
+    {
+     "field": "语境",
+     "text": "该戏称出现在美国受经济大萧条影响、塑料比木材和金属更为廉价的背景下。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "塑料是比木材和金属更为廉价的材料"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "child-of-the-depression",
+   "type": "术语",
+   "title": "“萧条之子”",
+   "name_en": "child of the depression",
+   "desc_zh": "《财富》杂志对20世纪30年代美国塑料业的戏称，指塑料在经济大萧条中作为木材与金属的廉价替代品而兴起的处境；该词同时指向塑料用途扩大背后的经济考量。",
+   "desc_en": "Fortune's nickname for the American plastics industry in the 1930s, referring to its rise as a cheap substitute for wood and metal during the Depression and to the economic considerations behind its wider use.",
+   "desc_cite": [
+    {
+     "line": 516,
+     "contains": "将当时的塑料业戏称为“萧条之子”"
+    }
+   ],
+   "body": [
+    {
+     "field": "替代对象",
+     "text": "各种塑料被用来作为木材和金属材料在装饰方面的替代品。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "各种塑料被用来作为木材和金属材料在装饰方面的替代品"
+      }
+     ]
+    },
+    {
+     "field": "动因",
+     "text": "除适当的艺术考量之外，还有经济考量：塑料比木材和金属更为廉价。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "这其中除了适当的艺术考量之外，还有着经济考量"
+      }
+     ]
+    },
+    {
+     "field": "生产便利",
+     "text": "塑料可在模具中一次注塑成型，无需太多手工处理，比木质及金属包装廉价并且易于制作。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "可以在模具中一次注塑成型，无需太多手工处理"
+      }
+     ]
+    },
+    {
+     "field": "产品应用",
+     "text": "早期收音机的外壳及其若干内部元件，均是由合成树脂制作而成的。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "早期收音机的外壳及其若干内部元件，均是由合成树脂制作而成的"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "walter-teague-concept-house",
+   "type": "作品",
+   "title": "迪亚格的玻璃“概念房”",
+   "name_en": "Teague's all-glass concept house",
+   "desc_zh": "设计师迪亚格提出的一种“概念房”：一种全玻璃式的房子，里里外外包括所有家具设备均为半透明彩色玻璃制造；该构想并未成为现实。",
+   "desc_en": "A 'concept house' proposed by designer Walter Teague: an all-glass house, inside and out, with all furniture and equipment made of translucent coloured glass; the concept never became reality.",
+   "desc_cite": [
+    {
+     "line": 536,
+     "contains": "设计师迪亚格（Walter Teague）还提出了一种“概念房”"
+    }
+   ],
+   "body": [
+    {
+     "field": "构想内容",
+     "text": "一种全玻璃式的房子，里里外外、包括所有家具设备，均为半透明彩色玻璃制造。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "包括所有家具设备，均为半透明彩色玻璃制造"
+      }
+     ]
+    },
+    {
+     "field": "结果",
+     "text": "这一“概念”并未成为现实。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "迪亚格的这一“概念”并未成为现实"
+      }
+     ]
+    },
+    {
+     "field": "构思来源",
+     "text": "构想借助玻璃所诱发的想象力。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "借助玻璃所诱发的想象力"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "keck-crystal-house",
+   "type": "作品",
+   "title": "凯克“水晶房”",
+   "name_en": "Keck's Crystal House",
+   "desc_zh": "设计师凯克1934年为“芝加哥百年进步展”所做的三层结构玻璃住宅：除钢框架和混凝土地板及屋顶外，所有墙壁都由透明或半透明玻璃板做成，实现了迪亚格所设想“概念”的一半。",
+   "desc_en": "George Keck's three-storey glass house for the 1934 Century of Progress exhibition in Chicago: apart from the steel frame and concrete floor and roof, all its walls were made of transparent or translucent glass panels, realizing half of Teague's concept.",
+   "desc_cite": [
+    {
+     "line": 536,
+     "contains": "于1934年为“芝加哥百年进步展”所做的三层结构的“水晶房”作品"
+    }
+   ],
+   "body": [
+    {
+     "field": "结构与材料",
+     "text": "除钢框架和混凝土地板及屋顶外，其所有墙壁都是由透明或半透明玻璃板做成的。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "除了钢框架和混凝土地板及屋顶，其所有墙壁都是由透明或半透明玻璃板做成的"
+      }
+     ]
+    },
+    {
+     "field": "与概念房的关系",
+     "text": "该作品实现了迪亚格所设想的“概念”的一半。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "这个作品实现了迪亚格所设想的“概念”的一半"
+      }
+     ]
+    },
+    {
+     "field": "时代背景",
+     "text": "1929年大萧条之后，美国一些商铺将店面外墙改造为透明或半透明的彩色玻璃面板（辅以金属支撑框架）。",
+     "cites": [
+      {
+       "line": 536,
+       "contains": "美国一些商铺遂将其店面外墙改造为透明或半透明的彩色玻璃面板"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "verre-eglomise",
+   "type": "工序",
+   "title": "玻璃画（Verre églomisé）",
+   "name_en": "Verre églomisé",
+   "desc_zh": "来自法国的术语，指在玻璃上绘制画面的工艺：先在玻璃背面画出图画轮廓、分区填涂色彩，以胶粘剂将玻璃液粘附于玻璃上形成类似镜面的效果，并经蚀刻工艺反射；同时把镀金工艺与逆向画法结合构成装饰图案。该工艺可追溯至前罗马时期，20世纪二三十年代成为装饰艺术家具装饰手法之一。",
+   "desc_en": "A French term for painting on glass: outlines are drawn on the reverse side, colours filled in by area, glass paint adhered with adhesive to produce a mirror-like effect revealed through etching, and gilding combined with reverse painting to form decorative patterns. Traceable to pre-Roman times, it became a common furniture decoration technique in the Art Deco period of the 1920s-30s.",
+   "desc_cite": [
+    {
+     "line": 542,
+     "contains": "这是来自法国的术语，即在玻璃上绘制的画面"
+    }
+   ],
+   "body": [
+    {
+     "field": "术语与定义",
+     "text": "来自法国的术语，指在玻璃上绘制的画面。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "在玻璃上绘制的画面"
+      }
+     ]
+    },
+    {
+     "field": "基本做法",
+     "text": "一般先在玻璃背面画出图画轮廓，然后在不同区域填涂色彩。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "一般是先在玻璃背面画出图画轮廓，然后在不同的区域填涂色彩"
+      }
+     ]
+    },
+    {
+     "field": "镜面效果",
+     "text": "常见方法是用胶粘剂将玻璃液粘附于玻璃上，出现类似镜面一般的效果，并通过蚀刻工艺反射而出。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "出现类似镜面一般的效果，并通过蚀刻工艺反射而出"
+      }
+     ]
+    },
+    {
+     "field": "材质",
+     "text": "玻璃绘画的材质很多，还有金、银粉，不透明油彩等，现在更多使用丙烯酸油彩。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "还有金、银粉，不透明油彩等，现在更多使用丙烯酸油彩"
+      }
+     ]
+    },
+    {
+     "field": "源流",
+     "text": "工艺可追溯到前罗马时期，所知最早的一幅玻璃画是4世纪时的作品；经13—16世纪在意大利的发展，最著名的玻璃画画家是切尼尼。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "所知最早的一幅玻璃画是4世纪时的作品"
+      },
+      {
+       "line": 542,
+       "contains": "最著名的玻璃画画家是切尼尼"
+      }
+     ]
+    },
+    {
+     "field": "命名",
+     "text": "“玻璃画”（Verre églomisé）一词来自18世纪法国室内设计师和艺术品商人格洛梅，是他将这门工艺普及于世。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "这个词还是来自于18世纪法国室内设计师和艺术品商人格洛梅"
+      }
+     ]
+    },
+    {
+     "field": "近代转型",
+     "text": "印象派兴起后，这门绘画技术被以康定斯基为首的艺术家重新定义，获得新的艺术价值；到20世纪70年代在匈牙利获得复兴。",
+     "cites": [
+      {
+       "line": 542,
+       "contains": "这门绘画技术被以康定斯基为首的艺术家重新定义"
+      },
+      {
+       "line": 542,
+       "contains": "到20世纪70年代，玻璃画尤其在匈牙利获得复兴"
+      }
+     ]
+    },
+    {
+     "field": "家具装饰应用",
+     "text": "主要工艺是将金银薄片和漆彩固定为玻璃的表面，并施以必要的浮雕技术，是20世纪二三十年代装饰艺术运动期间工艺设计师常用的家具装饰手法之一。",
+     "cites": [
+      {
+       "line": 612,
+       "contains": "主要工艺是将金银薄片和漆彩固定为玻璃的表面，并施以必要的浮雕技术"
+      },
+      {
+       "line": 612,
+       "contains": "装饰艺术运动期间工艺设计师常用的家具装饰手法之一"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "plastic-authenticity-debate",
+   "type": "观念",
+   "title": "塑料与“美的真实性”之争",
+   "name_en": "The debate over plastics and 'aesthetic authenticity'",
+   "desc_zh": "围绕塑料等新型材料的对立评价：批评者认为以塑料为代表的新材料只是原始自然材料的模仿性替代品、缺乏“诚实性”，当作品过多依赖这类“替代物”时其“美的真实性”值得商榷；支持者则认为无须为使用塑料道歉，因其易成型、耐久、色彩多样、触感良好且价格便宜。",
+   "desc_en": "Opposing evaluations of plastics and other new materials: critics hold that such materials are merely imitative substitutes for natural materials, lacking 'honesty', so that work relying on them raises doubts about its 'aesthetic authenticity'; defenders see no need to apologize for plastic, citing its ease of moulding, durability, colour range, pleasant touch and low cost.",
+   "desc_cite": [
+    {
+     "line": 514,
+     "contains": "这种艺术品之“美的真实性”问题值得商榷"
+    },
+    {
+     "line": 487,
+     "contains": "有些新型材料也时常受到人们的质疑，如塑料"
+    }
+   ],
+   "body": [
+    {
+     "field": "质疑起点",
+     "text": "有些新型材料时常受到人们的质疑，如塑料。",
+     "cites": [
+      {
+       "line": 487,
+       "contains": "有些新型材料也时常受到人们的质疑，如塑料"
+      }
+     ]
+    },
+    {
+     "field": "批评方观点",
+     "text": "以塑料为代表的很多新材料不过是原始自然材料的模仿性替代品，因而缺乏其自身的艺术品质。",
+     "cites": [
+      {
+       "line": 487,
+       "contains": "以塑料为代表的很多新材料不过是原始自然材料的模仿性"
+      },
+      {
+       "line": 503,
+       "contains": "的简单替代品，因而缺乏其自身的艺术品质"
+      }
+     ]
+    },
+    {
+     "field": "替代物案例",
+     "text": "制作电影胶片的明胶材料长时期被用来模仿象牙和龟壳的品质效果；胶木最初则被作为硬质橡胶和紫胶的替代物使用，例如在抽屉拉手装饰中以胶木替代黑檀木。",
+     "cites": [
+      {
+       "line": 503,
+       "contains": "在很长一段时期中也被用来模仿象牙和龟壳的品质效果"
+      },
+      {
+       "line": 503,
+       "contains": "胶木最初是被作为硬质橡胶和紫胶（Shellac）的替代物使用的"
+      }
+     ]
+    },
+    {
+     "field": "核心命题",
+     "text": "当数量过多的装饰艺术作品依赖这些“替代物”时，其“美的真实性”问题值得商榷。",
+     "cites": [
+      {
+       "line": 514,
+       "contains": "当数量的装饰艺术作品过多地依赖于上述这些“替代物”"
+      }
+     ]
+    },
+    {
+     "field": "反方观点",
+     "text": "另一些人认为无须为使用塑料而作任何道歉，塑料具有易成型、耐久、色彩多样、触感良好、价格便宜等多种特点，这就足够了。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "另一些人则认为无须为使用塑料而作任何道歉"
+      },
+      {
+       "line": 516,
+       "contains": "塑料具有易成型、耐久、色彩多样、触感良好、价格便宜等多种特点"
+      }
+     ]
+    },
+    {
+     "field": "相关论断",
+     "text": "穆勒－芒克认为塑料成了“现代设计”的重要载体形式，通过它一系列吸引“眼球”而富有神秘感的设计方案得以实现。",
+     "cites": [
+      {
+       "line": 516,
+       "contains": "塑料成了“现代设计”的重要载体形式"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "subject": "edgar-brandt",
+   "predicate": "创办",
+   "object": "ferrobrandt",
+   "evidence": {
+    "line": 481,
+    "contains": "20年代在纽约开办了自己的设计工作室“铁勃兰特”（Ferrobrandt）"
+   },
+   "note": "工作室是勃兰特把手工炼制与机器年代装饰表达嫁接起来的实体载体。"
+  },
+  {
+   "subject": "ferrobrandt",
+   "predicate": "采用",
+   "object": "oxyacetylene-electroplating",
+   "evidence": {
+    "line": 481,
+    "contains": "其基本业务是采用氧乙炔高温熔接技术"
+   },
+   "note": "熔接与电镀是工坊的两项基本业务手段，构成其批量生产金属饰件的技术前提。"
+  },
+  {
+   "subject": "edgar-brandt",
+   "predicate": "创作",
+   "object": "brandt-five-panel-screen",
+   "evidence": {
+    "line": 481,
+    "contains": "在巴黎博览会上，勃兰特提交了一个令人印象深刻的作品"
+   },
+   "note": "该屏被视为其融合“工艺美术”“新艺术”“装饰艺术”三种风格元素的代表。"
+  },
+  {
+   "subject": "rene-paul-chambellan",
+   "predicate": "设计",
+   "object": "chanin-building-doors",
+   "evidence": {
+    "line": 483,
+    "contains": "此大厦楼上部分空间的金属门也出自钱氏之手"
+   },
+   "note": "大厦大厅金属饰件与楼上金属门属同一项目，分述于477、483两行。"
+  },
+  {
+   "subject": "fortune-magazine",
+   "predicate": "戏称",
+   "object": "child-of-the-depression",
+   "evidence": {
+    "line": 516,
+    "contains": "将当时的塑料业戏称为“萧条之子”（child of the depression）"
+   },
+   "note": "术语“萧条之子”由此进入装饰艺术材料论述。"
+  },
+  {
+   "subject": "child-of-the-depression",
+   "predicate": "构成背景",
+   "object": "plastic-authenticity-debate",
+   "evidence": {
+    "line": 516,
+    "contains": "塑料是比木材和金属更为廉价的材料"
+   },
+   "note": "经济动因（廉价替代）是“美的真实性”之争中为塑料辩护一方的现实依据。"
+  },
+  {
+   "subject": "paul-frankl",
+   "predicate": "提出",
+   "object": "new-materials-vocabulary",
+   "evidence": {
+    "line": 485,
+    "contains": "他认为这些新材料才是“20世纪的艺术语词”"
+   },
+   "note": "该主张把材料选择提升为形式与“语法”创造的问题。"
+  },
+  {
+   "subject": "keck-crystal-house",
+   "predicate": "部分实现",
+   "object": "walter-teague-concept-house",
+   "evidence": {
+    "line": 536,
+    "contains": "这个作品实现了迪亚格所设想的“概念”的一半"
+   },
+   "note": "水晶房以钢框架、混凝土板与玻璃墙替代了迪亚格“全玻璃”的极端构想。"
+  }
+ ],
+ "figures": [
+  {
+   "caption_line": 475,
+   "title": "门饰",
+   "object": "作品：钱宁大厦大门（铁、铜）",
+   "shows": "美国雕塑家钱伯兰1928年为纽约钱宁大厦设计的大门，主要材质为铁和铜，完全对称的构图象征工业的装饰性；现藏于库珀－赫维特国家设计博物馆。",
+   "card_slug": "chanin-building-doors",
+   "note": "图注标题“门饰”是作品名而非材料名，归入钱宁大厦金属门一条；勿与“金属工艺”类条目混同。"
+  },
+  {
+   "caption_line": 489,
+   "title": "收音机",
+   "object": "作品：发达（Fada）公司流线型塑料收音机",
+   "shows": "美国20世纪40年代产品，流线型（或子弹形）外壳，塑料，发达（Fada）无线电电子公司制作，现藏于英国维多利亚和阿尔博特博物馆（V&A）。",
+   "card_slug": "plastic-authenticity-debate",
+   "note": "作为塑料应用的实例挂靠观念条目；正文另称早期收音机外壳及若干内部元件由合成树脂制作。"
+  },
+  {
+   "caption_line": 499,
+   "title": "梳妆台",
+   "object": "作品：弗兰克约1930年漆木梳妆台",
+   "shows": "弗兰克约1930年的作品，基座为漆木，配有铜和玻璃镜子，整体线条流畅、一气呵成；现由私人收藏。",
+   "card_slug": "paul-frankl",
+   "note": "图注无专名，以“作者＋年代＋类型”拟称，不虚构作品名。"
+  },
+  {
+   "caption_line": 524,
+   "title": "《诺曼底》（Normandie）",
+   "object": "作品：穆勒－芒克1935年镀镍铜质水罐",
+   "shows": "美国设计师穆勒－芒克1935年设计的水罐，镀镍铜质，也曾批量生产，现藏于纽约大都会艺术博物馆。",
+   "card_slug": "",
+   "note": "标题《诺曼底》为水罐的作品名，易误读为船舶；作者穆勒－芒克在本节仅此一见，未单列人物元。"
+  },
+  {
+   "caption_line": 532,
+   "title": "《摩天楼椅》（Skyscraper chair）",
+   "object": "作品：费蒂1927年摩天楼椅",
+   "shows": "美国设计师费蒂1927年的作品，形象地表现20年代摩天大楼风靡一时的社会现实；框架以黑色和金色涂漆，红色皮面包覆靠背和椅面。",
+   "card_slug": "",
+   "note": "以家具形式转译摩天楼形象，可与本节“新材料/新形式”主题关联，但原文未涉及材质创新论述。"
+  },
+  {
+   "caption_line": 540,
+   "title": "玻璃画（Verre églomisé）",
+   "object": "工序：玻璃背面绘画工艺",
+   "shows": "法语术语，指在玻璃上绘制的画面：先在玻璃背面勾轮廓、分区填色，以胶粘剂粘附玻璃液形成镜面效果并经蚀刻反射；可追溯至前罗马时期，18世纪由格洛梅普及，20世纪70年代在匈牙利复兴。",
+   "card_slug": "verre-eglomise",
+   "note": "此标题下为工艺通论而非单件作品，是全节唯一的“术语＋工序”型图注，须与610行同名图注（桌面局部实例）区分。"
+  },
+  {
+   "caption_line": 547,
+   "title": "几何纹样",
+   "object": "作品：羊绒几何纹样小地毯",
+   "shows": "一块羊绒织成的小地毯，属织造物品，具有鲜明的几何样式，融合了立体主义、民俗艺术、东方风格及非洲风格的元素。",
+   "card_slug": "",
+   "note": "以纹样类型命名的图注，指向具体织物；可作为“几何装饰语汇”的例证，材料（羊绒）不单列。"
+  },
+  {
+   "caption_line": 554,
+   "title": "浅浮雕",
+   "object": "工艺：家具浅浮雕（椅子扶手细节）",
+   "shows": "源自新艺术运动的装饰风格，设计师运用手工雕刻技术，为家具增添华丽的浮雕装饰细节；图示为一款椅子扶手的浮雕细节。",
+   "card_slug": "",
+   "note": "标题指工艺手法而非作品，属“工序”性质的图注；因本节未给作品名与作者，未单列知识元。"
+  },
+  {
+   "caption_line": 564,
+   "title": "象牙镶嵌",
+   "object": "工艺：木桌边缘的几何形象牙镶嵌",
+   "shows": "木桌边缘镶嵌几何形象牙装饰，木材的深红色与象牙的白色形成鲜明对照，简洁而不失典雅。",
+   "card_slug": "",
+   "note": "标题指镶嵌工艺；象牙属材料，按边界案例处理，不硬塞类型。"
+  },
+  {
+   "caption_line": 571,
+   "title": "鸟眼枫木",
+   "object": "材料：鸟眼枫木（饰面木材）",
+   "shows": "枫木的一种，具明亮褐色纹样，连绵的小圆点恰似鸟的眼睛；18世纪末曾是时尚胶合板的主要原材料，20世纪20年代被重新发现其装饰性，多为法国装饰艺术风格设计师采用。",
+   "card_slug": "",
+   "note": "典型“材料即图注标题”案例：无独立类型，见 boundary_cases。"
+  },
+  {
+   "caption_line": 589,
+   "title": "檀木镶嵌",
+   "object": "工艺：以檀木薄木板作橱柜饰面",
+   "shows": "以檀木天然纹理作为家具装饰手段，图示为一款以檀木为装饰薄木板的橱柜；檀木质地紧密坚硬、抗侵蚀、手感滑润、色彩绚丽并具天然香气。",
+   "card_slug": "",
+   "note": "标题兼指材料与手法，本条按“镶嵌/饰面手法”描述，材料本身见 boundary_cases。"
+  },
+  {
+   "caption_line": 624,
+   "title": "胶合板",
+   "object": "材料：胶合板（几何纹样拼合桌面）",
+   "shows": "装饰艺术盛行时代受设计师青睐的新式材料，图示为以不同几何纹样组合而成的桌面细节；虽为人工合成、缺少天然性，但为家具设计与制作提供便利。",
+   "card_slug": "",
+   "note": "图注即材料名，作品本体信息（作者、年代、藏地）缺失，不宜单列作品元。"
+  }
+ ],
+ "boundary_cases": [
+  {
+   "object": "鸟眼枫木",
+   "problem": "图注即材料名（571—573行），但材料不在允许类型表内；若强行归为“作品”会与“枫木饰面家具”重复，归为“术语”又与既有术语（如玻璃画）粒度不一。",
+   "suggest": "不建议单列 unit：作“术语·材料”候选取值登记，或在具体家具作品中作为 material 字段值；若第四步建材料词表，则并入缺口池统一处理。",
+   "evidence": {
+    "line": 573,
+    "contains": "鸟眼枫木是其中一种"
+   }
+  },
+  {
+   "object": "檀木",
+   "problem": "591行整条图注以木材品种立题，正文实为“以檀木天然纹理作饰面”的手法描述；材料与工序混于同一图注。",
+   "suggest": "材料（檀木）作材质字段或缺口池；“以檀木天然纹理作装饰薄木板”的饰面手法可考虑并入“镶嵌/饰面”工序族，不另立作品元。",
+   "evidence": {
+    "line": 591,
+    "contains": "以檀木的天然纹理作为家具装饰的手段"
+   }
+  },
+  {
+   "object": "胶合板",
+   "problem": "626行标题为新材料名，配图却是“桌面细节”，既非可命名的作品，也不是纯工艺，材料属性最突出。",
+   "suggest": "按“材料”处理：进第四步缺口池（与鸟眼枫木、檀木同池），在相关家具条目中作材质字段；“人造合成、便利性”的评断可引为材料观念的证据。",
+   "evidence": {
+    "line": 626,
+    "contains": "胶合板作为新式材料之一，受到设计师的青睐"
+   }
+  },
+  {
+   "object": "装饰玻璃（蚀刻玻璃）",
+   "problem": "596—598行的图注讲碗橱门上的蚀刻玻璃，兼具材料（玻璃）与工艺（蚀刻）双重身份，与540、610行的“玻璃画”易混。",
+   "suggest": "不入独立类型：作碗橱门类作品的材质字段；若要立目，归入“玻璃装饰工艺”术语族并注明与 verre-eglomise 的区别（蚀刻/隐私功能 vs 背面绘画）。",
+   "evidence": {
+    "line": 598,
+    "contains": "这是一款装饰在碗橱门上的蚀刻玻璃"
+   }
+  },
+  {
+   "object": "胶木（Bakelite）",
+   "problem": "503行以“替代物”身份出现（替代硬质橡胶、紫胶，乃至在拉手中替代黑檀木），是材料而非作品；其历史意义在于替代关系。",
+   "suggest": "不单列：作为“塑料”材料条目的子项/别名处理，或在相关器物（如抽屉拉手）中作材质字段；替代关系宜用 relations 表达。",
+   "evidence": {
+    "line": 503,
+    "contains": "胶木最初是被作为硬质橡胶和紫胶（Shellac）的替代物使用的"
+   }
+  },
+  {
+   "object": "塑料",
+   "problem": "516行围绕塑料展开的是价值判断（诚实性、美的真实性、廉价便利），材料本身无类型可归；若按材料建元，会把观念史内容降格为材质条目。",
+   "suggest": "材料本体不入类型；已把其论争提炼为观念元 plastic-authenticity-debate，把“萧条之子”提炼为术语元。塑料作为材质字段与缺口池条目保留。",
+   "evidence": {
+    "line": 516,
+    "contains": "各种塑料被用来作为木材和金属材料在装饰方面的替代品"
+   }
+  },
+  {
+   "object": "瓷板玻璃（Vitrolite glass）",
+   "problem": "536行中的“福特公司（Libby-Ford）……瓷板玻璃（Vitrolite glass）”是商品名/牌号与材料名的混合体，既像机构产品也像材料。",
+   "suggest": "按材料（含商品名）登记入缺口池；供货商 Libby-Ford 若需立目应单列为“机构”，不与材料合并；本条仅作弗兰克“新材料”主张的例证。",
+   "evidence": {
+    "line": 536,
+    "contains": "广泛提供优质多彩的瓷板玻璃（Vitrolite glass）"
+   }
+  },
+  {
+   "object": "象牙",
+   "problem": "564—566行标题为“象牙镶嵌”，正文讲木桌边缘的象牙装饰；象牙是材料，镶嵌是工艺，两者共用一条图注。",
+   "suggest": "材料（象牙）作材质字段/缺口池；“象牙镶嵌”若立目应按“工序”，并注意与胶木替代黑檀木一类“替代关系”形成对照。",
+   "evidence": {
+    "line": 566,
+    "contains": "镶嵌有几何形象牙装饰"
+   }
+  }
+ ]
+}

@@ -1,0 +1,790 @@
+{
+  "system_id": "kds-15",
+  "label": "KDS 手册 · 15 类",
+  "origin": "《知识蒸馏系统搭建手册(1).md》",
+  "documents": [
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "role": "rule",
+      "note": "第 4 章十五类与判定顺序、第 5 章元数据 14 项与内容五节、5.5 类型专有字段数、准入四问。",
+      "bytes": 45518,
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line_count": 1032
+    }
+  ],
+  "types": [
+    {
+      "id": "person",
+      "id_status": "observed_alias_only",
+      "label_zh": "人物",
+      "question": "X 是谁，做了什么？",
+      "admission_test": "可指认到单个自然人，且来源有实质陈述",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 217,
+          "quote": "| 1 | 人物 | X 是谁，做了什么？ | 可指认到单个自然人，且来源有实质陈述 |"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "id_status": "observed_alias_only",
+      "label_zh": "家族",
+      "question": "这个亲缘群体是谁？",
+      "admission_test": "成员资格由血缘／婚姻／收养决定",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 218,
+          "quote": "| 2 | 家族 | 这个亲缘群体是谁？ | 成员资格由血缘／婚姻／收养决定 |"
+        }
+      ]
+    },
+    {
+      "id": "institution",
+      "id_status": "observed_alias_only",
+      "label_zh": "机构",
+      "question": "这个组织是什么？",
+      "admission_test": "成员资格由章程／职务／加入程序决定，不行使公共权力",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 219,
+          "quote": "| 3 | 机构 | 这个组织是什么？ | 成员资格由章程／职务／加入程序决定，不行使公共权力 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "政治主体",
+      "question": "这个统治实体如何统治？",
+      "admission_test": "可立法／征税／司法／外交／行政强制",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 220,
+          "quote": "| 4 | 政治主体 | 这个统治实体如何统治？ | 可立法／征税／司法／外交／行政强制 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "文明",
+      "question": "这个文明综合体是什么？",
+      "admission_test": "已进入国家阶段的最大社会文化单位",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 221,
+          "quote": "| 5 | 文明 | 这个文明综合体是什么？ | 已进入国家阶段的最大社会文化单位 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "文化",
+      "question": "这种文化形态是什么？",
+      "admission_test": "弥散共享的实践／形态／传统／运动，无固定组织边界",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 222,
+          "quote": "| 6 | 文化 | 这种文化形态是什么？ | 弥散共享的实践／形态／传统／运动，无固定组织边界 |"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "id_status": "observed_alias_only",
+      "label_zh": "地点",
+      "question": "这个地理实体在哪？",
+      "admission_test": "可说「在……之内」",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 223,
+          "quote": "| 7 | 地点 | 这个地理实体在哪？ | 可说「在……之内」 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "建筑",
+      "question": "这栋建筑是什么？",
+      "admission_test": "被建造、不可移动、可进入",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 224,
+          "quote": "| 8 | 建筑 | 这栋建筑是什么？ | 被建造、不可移动、可进入 |"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "id_status": "observed_alias_only",
+      "label_zh": "作品",
+      "question": "这件东西是什么？",
+      "admission_test": "被制作、可移动、可观看／触摸",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 225,
+          "quote": "| 9 | 作品 | 这件东西是什么？ | 被制作、可移动、可观看／触摸 |"
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "id_status": "observed_alias_only",
+      "label_zh": "出版物",
+      "question": "这部出版物是什么？",
+      "admission_test": "经刊行、具书目身份",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 226,
+          "quote": "| 10 | 出版物 | 这部出版物是什么？ | 经刊行、具书目身份 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "档案",
+      "question": "这份文献是什么？",
+      "admission_test": "未刊、文献形态",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 227,
+          "quote": "| 11 | 档案 | 这份文献是什么？ | 未刊、文献形态 |"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "id_status": "observed_alias_only",
+      "label_zh": "术语",
+      "question": "这个词是什么意思？",
+      "admission_test": "可下定义，指向一个具体词",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 228,
+          "quote": "| 12 | 术语 | 这个词是什么意思？ | 可下定义，指向一个具体词 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "观念",
+      "question": "这个观念主张什么？",
+      "admission_test": "需一个以上术语才能说清的思想整体",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 229,
+          "quote": "| 13 | 观念 | 这个观念主张什么？ | 需一个以上术语才能说清的思想整体 |"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "id_status": "observed_alias_only",
+      "label_zh": "事件",
+      "question": "发生了什么？",
+      "admission_test": "一次性、有起止时间与参与者",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 230,
+          "quote": "| 14 | 事件 | 发生了什么？ | 一次性、有起止时间与参与者 |"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "id_status": "not_stated_in_source",
+      "label_zh": "工序",
+      "question": "一般怎么做？",
+      "admission_test": "可重复、有角色与步骤",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 231,
+          "quote": "| 15 | 工序 | 一般怎么做？ | 可重复、有角色与步骤 |"
+        }
+      ]
+    }
+  ],
+  "structure_nodes": [],
+  "deprecated_types": [],
+  "common_fields": [
+    {
+      "name": "title",
+      "name_status": "stated_in_source",
+      "raw_label": "标题 `title`",
+      "definition": "`中文名（English name）`",
+      "requirement": "required",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 309,
+          "quote": "| 1 | 标题 `title` | 是 | `中文名（English name）` |"
+        }
+      ],
+      "required_cell_raw": "是"
+    },
+    {
+      "name": "name_en",
+      "name_status": "stated_in_source",
+      "raw_label": "英文名 `name_en`",
+      "definition": "",
+      "requirement": "required",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 310,
+          "quote": "| 2 | 英文名 `name_en` | 是 | |"
+        }
+      ],
+      "required_cell_raw": "是"
+    },
+    {
+      "name": "type",
+      "name_status": "stated_in_source",
+      "raw_label": "类型 `type`",
+      "definition": "15 类之一",
+      "requirement": "required",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 311,
+          "quote": "| 3 | 类型 `type` | 是 | 15 类之一 |"
+        }
+      ],
+      "required_cell_raw": "是"
+    },
+    {
+      "name": "sources",
+      "name_status": "stated_in_source",
+      "raw_label": "来源 `sources`",
+      "definition": "每条含 `citation`、`location`、`doc_id`",
+      "requirement": "required",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 312,
+          "quote": "| 4 | 来源 `sources` | 是 | 每条含 `citation`、`location`、`doc_id` |"
+        }
+      ],
+      "required_cell_raw": "是"
+    },
+    {
+      "name": "created",
+      "name_status": "stated_in_source",
+      "raw_label": "创建 `created`",
+      "definition": "",
+      "requirement": "required",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 313,
+          "quote": "| 5 | 创建 `created` | 是 | |"
+        }
+      ],
+      "required_cell_raw": "是"
+    },
+    {
+      "name": "updated",
+      "name_status": "stated_in_source",
+      "raw_label": "更新 `updated`",
+      "definition": "每次实质更新一行：日期 + 摘要",
+      "requirement": "required",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 314,
+          "quote": "| 6 | 更新 `updated` | 是 | 每次实质更新一行：日期 + 摘要 |"
+        }
+      ],
+      "required_cell_raw": "是"
+    },
+    {
+      "name": "aliases",
+      "name_status": "stated_in_source",
+      "raw_label": "别名 `aliases`",
+      "definition": "显示名之外的一切名称形式",
+      "requirement": "optional",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 315,
+          "quote": "| 7 | 别名 `aliases` | 否 | 显示名之外的一切名称形式 |"
+        }
+      ],
+      "required_cell_raw": "否"
+    },
+    {
+      "name": "sub_type",
+      "name_status": "stated_in_source",
+      "raw_label": "子类 `sub_type`",
+      "definition": "受控子类",
+      "requirement": "optional",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 316,
+          "quote": "| 8 | 子类 `sub_type` | 否 | 受控子类 |"
+        }
+      ],
+      "required_cell_raw": "否"
+    },
+    {
+      "name": "status",
+      "name_status": "stated_in_source",
+      "raw_label": "状态 `status`",
+      "definition": "`active / superseded`",
+      "requirement": "optional",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 317,
+          "quote": "| 9 | 状态 `status` | 否 | `active / superseded` |"
+        }
+      ],
+      "required_cell_raw": "否"
+    },
+    {
+      "name": "conflicts",
+      "name_status": "stated_in_source",
+      "raw_label": "争议 `conflicts`",
+      "definition": "异文与各自依据",
+      "requirement": "optional",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 318,
+          "quote": "| 10 | 争议 `conflicts` | 否 | 异文与各自依据 |"
+        }
+      ],
+      "required_cell_raw": "否"
+    },
+    {
+      "name": "evidence_status",
+      "name_status": "stated_in_source",
+      "raw_label": "证据状态 `evidence_status`",
+      "definition": "不手填",
+      "requirement": "derived",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 319,
+          "quote": "| 11 | 证据状态 `evidence_status` | **派生** | 不手填 |"
+        }
+      ],
+      "required_cell_raw": "**派生**"
+    },
+    {
+      "name": "confidence",
+      "name_status": "stated_in_source",
+      "raw_label": "置信度 `confidence`",
+      "definition": "不手填",
+      "requirement": "derived",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 320,
+          "quote": "| 12 | 置信度 `confidence` | **派生** | 不手填 |"
+        }
+      ],
+      "required_cell_raw": "**派生**"
+    },
+    {
+      "name": "links",
+      "name_status": "stated_in_source",
+      "raw_label": "外部链接 `links`",
+      "definition": "Wikidata／Wikipedia／权威库",
+      "requirement": "optional",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 321,
+          "quote": "| 13 | 外部链接 `links` | 否 | Wikidata／Wikipedia／权威库 |"
+        }
+      ],
+      "required_cell_raw": "否"
+    },
+    {
+      "name": "location",
+      "name_status": "stated_in_source",
+      "raw_label": "所在地 `location`",
+      "definition": "粗粒度所在地",
+      "requirement": "optional",
+      "requirement_basis": "表格「必填」列：是→required；否→optional；派生→derived",
+      "layer": "metadata",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 322,
+          "quote": "| 14 | 所在地 `location` | 否 | 粗粒度所在地 |"
+        }
+      ],
+      "required_cell_raw": "否"
+    }
+  ],
+  "conditional_fields": [],
+  "type_fields": {},
+  "content_groups": {},
+  "relation_fields": [],
+  "nested_fields": [],
+  "content_sections": [
+    {
+      "section": "描述           中英双语，语义对应",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 329,
+          "quote": "## 描述           中英双语，语义对应"
+        }
+      ]
+    },
+    {
+      "section": "知识主体       单值用散文，多条目用表格",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 330,
+          "quote": "## 知识主体       单值用散文，多条目用表格"
+        }
+      ]
+    },
+    {
+      "section": "来源语境       本来源的语境、条件、例外",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 331,
+          "quote": "## 来源语境       本来源的语境、条件、例外"
+        }
+      ]
+    },
+    {
+      "section": "评价与争议     可选，无则整节省略",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 332,
+          "quote": "## 评价与争议     可选，无则整节省略"
+        }
+      ]
+    },
+    {
+      "section": "关系           按宾语类型分组，链接到对方卡",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 333,
+          "quote": "## 关系           按宾语类型分组，链接到对方卡"
+        }
+      ]
+    }
+  ],
+  "admission_questions": [
+    {
+      "text": "1. **断言问**：来源是否作出了超出「名字」的陈述？",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 274,
+          "quote": "1. **断言问**：来源是否作出了超出「名字」的陈述？"
+        }
+      ]
+    },
+    {
+      "text": "2. **端点问**：是否是某条正式关系不可替代的端点？",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 275,
+          "quote": "2. **端点问**：是否是某条正式关系不可替代的端点？"
+        }
+      ]
+    },
+    {
+      "text": "3. **区分问**：与既有知识元是否可明确区分？",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 276,
+          "quote": "3. **区分问**：与既有知识元是否可明确区分？"
+        }
+      ]
+    },
+    {
+      "text": "4. **角色问**：角色是否属于可建卡角色？（硬闸门）",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 277,
+          "quote": "4. **角色问**：角色是否属于可建卡角色？（硬闸门）"
+        }
+      ]
+    }
+  ],
+  "decision_rules": [
+    {
+      "rule_id": "kds.decision_order",
+      "text": "① 一个词可下定义？              → 术语\n② 多个术语构成的思想整体？        → 观念\n③ 可重复、有角色步骤的操作？      → 工序\n④ 一次性、有起止时间的发生？      → 事件\n⑤ 是集体？\na. 亲缘维系？              → 家族\nb. 章程/职务维系？          → 机构\nc. 行使公共权力？           → 政治主体\nd. 已进入国家阶段的最大单位？→ 文明\ne. 弥散共享的文化形态？      → 文化\n⑥ 地理实体？                    → 地点\n⑦ 不可移动、可进入的建造物？      → 建筑\n⑧ 可移动、可观看的造物？          → 作品\n⑨ 文本？已刊 → 出版物；未刊 → 档案\n⑩ 单个自然人？                  → 人物",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line_start": 233,
+          "line_end": 252,
+          "quote": "### 4.2 判定顺序\n\n```\n① 一个词可下定义？              → 术语\n② 多个术语构成的思想整体？        → 观念\n③ 可重复、有角色步骤的操作？      → 工序\n④ 一次性、有起止时间的发生？      → 事件\n⑤ 是集体？\n     a. 亲缘维系？              → 家族\n     b. 章程/职务维系？          → 机构\n     c. 行使公共权力？           → 政治主体\n     d. 已进入国家阶段的最大单位？→ 文明\n     e. 弥散共享的文化形态？      → 文化\n⑥ 地理实体？                    → 地点\n⑦ 不可移动、可进入的建造物？      → 建筑\n⑧ 可移动、可观看的造物？          → 作品\n⑨ 文本？已刊 → 出版物；未刊 → 档案\n⑩ 单个自然人？                  → 人物\n```"
+        }
+      ]
+    },
+    {
+      "rule_id": "kds.subtype_note",
+      "text": "每类有受控子类，**未列出的值一律非法**。子类决定字段模板。\n例：机构有 `academy / museum / library / archive / university / school / religious-order / confraternity / society / club / publisher / newspaper / firm / bank / research-institute / foundation / salon / other`。",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line_start": 255,
+          "line_end": 260,
+          "quote": "### 4.3 子类（sub_type）\n\n每类有受控子类，**未列出的值一律非法**。子类决定字段模板。\n\n例：机构有 `academy / museum / library / archive / university / school / religious-order / confraternity / society / club / publisher / newspaper / firm / bank / research-institute / foundation / salon / other`。"
+        }
+      ]
+    }
+  ],
+  "type_field_observations": [
+    {
+      "label_zh": "人物",
+      "field_count": "21",
+      "core_fields": "生卒、出生地、国籍、身份标签、履历、主要贡献",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 349,
+          "quote": "| 人物 | 21 | 生卒、出生地、国籍、身份标签、履历、主要贡献 |"
+        }
+      ]
+    },
+    {
+      "label_zh": "机构",
+      "field_count": "12",
+      "core_fields": "机构性质、成立、终止、职能、沿革",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 350,
+          "quote": "| 机构 | 12 | 机构性质、成立、终止、职能、沿革 |"
+        }
+      ]
+    },
+    {
+      "label_zh": "作品",
+      "field_count": "20",
+      "core_fields": "媒介、材质、技法、尺寸、创作时间、存世状态",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 351,
+          "quote": "| 作品 | 20 | 媒介、材质、技法、尺寸、创作时间、存世状态 |"
+        }
+      ]
+    },
+    {
+      "label_zh": "术语",
+      "field_count": "13",
+      "core_fields": "定义、适用范围、释义来源、历史用法、辨析",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 352,
+          "quote": "| 术语 | 13 | 定义、适用范围、释义来源、历史用法、辨析 |"
+        }
+      ]
+    },
+    {
+      "label_zh": "观念",
+      "field_count": "18",
+      "core_fields": "内涵主张、构成术语、语境、演变、影响",
+      "source_refs": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 353,
+          "quote": "| 观念 | 18 | 内涵主张、构成术语、语境、演变、影响 |"
+        }
+      ]
+    }
+  ],
+  "enum_observations": [],
+  "sub_type_enums": [],
+  "extraction_log": [
+    {
+      "id": "kds.types",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "table",
+      "emit": "types",
+      "items": 15,
+      "span": [
+        213,
+        232
+      ]
+    },
+    {
+      "id": "kds.admission_questions",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "numbered_list",
+      "emit": "admission_questions",
+      "items": 4,
+      "span": [
+        272,
+        278
+      ]
+    },
+    {
+      "id": "kds.decision_order",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "fenced",
+      "emit": "decision_rules",
+      "items": 1,
+      "span": [
+        233,
+        252
+      ]
+    },
+    {
+      "id": "kds.subtype_note",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "paragraph",
+      "emit": "decision_rules",
+      "items": 1,
+      "span": [
+        255,
+        260
+      ]
+    },
+    {
+      "id": "kds.common_fields",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "table",
+      "emit": "common_fields",
+      "items": 14,
+      "span": [
+        305,
+        323
+      ]
+    },
+    {
+      "id": "kds.content_sections",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "fenced",
+      "emit": "content_sections",
+      "items": 5,
+      "span": [
+        326,
+        335
+      ]
+    },
+    {
+      "id": "kds.type_field_observations",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "kind": "table",
+      "emit": "type_field_observations",
+      "items": 5,
+      "span": [
+        343,
+        354
+      ]
+    }
+  ],
+  "unresolved": [],
+  "generated_at": "2026-12-07 20:04:18",
+  "generator": "my-agent/01-types/scripts/adapt_types.py",
+  "discipline": {
+    "source_only": true,
+    "no_fabrication": "每条类型/字段均带 source_refs；未观测到的英文 id 保持 null；不补字段、不合并体系",
+    "not_a_knowledge_unit": "本注册表是类型定义，不含任何具体知识元"
+  }
+}

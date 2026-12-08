@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-07 20:31:36",
+  "stage": 3,
+  "status": "OK",
+  "anchors_resolved": 38,
+  "anchor_errors": [],
+  "anchor_warnings": [],
+  "signals": 12,
+  "proposals": 10,
+  "proposals_applied": 0,
+  "proposals_apply_allowed": 0,
+  "mechanical_auto_applied": 1,
+  "workflow_version": "v0.1",
+  "chapter_file_count": 45,
+  "coverage_ledger_rows": 1071,
+  "coverage_status": "READY_FOR_AGENT_READING",
+  "corpus_counts": {
+    "card_files": 18,
+    "relation_records": 621,
+    "controlled_hits": 584,
+    "uncontrolled_candidates": 37,
+    "figure_observations": 140,
+    "zero_relation_cards": 5,
+    "types_observed": {
+      "archive": 2,
+      "event": 2,
+      "family": 2,
+      "institution": 2,
+      "person": 2,
+      "place": 2,
+      "procedure": 2,
+      "term": 2,
+      "work": 2
+    }
+  },
+  "blockers": [],
+  "note": "本步未生成任何《世界设计史》知识元、未改动 01-types / 02-units 的规则与数据。"
+}

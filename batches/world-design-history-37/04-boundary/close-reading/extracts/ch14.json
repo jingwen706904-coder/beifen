@@ -1,0 +1,6434 @@
+{
+  "chapter": "ch14",
+  "label": "第14章 加拿大、澳大利亚和新西兰",
+  "source_path": "../世界设计史/世界设计史I_解析结果/第14章 加拿大、澳大利亚和新西兰/full.md",
+  "source_sha256": "acf58a51ba6c1db17ed16aadc95bd7cfa1dff508955809b31a8f2549026d8960",
+  "read_mode": "逐小节精读：每小节逐段读完，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；空节只记为空，不补原文没有的类型、谓词与图注。",
+  "sections": [
+    {
+      "sid": "ch14-s01",
+      "title": "简介",
+      "heading_line": 3,
+      "span": [
+        3,
+        6
+      ],
+      "read": {
+        "paragraphs_read": 1,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s01-u01",
+          "name": "开拓型殖民地",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文以「这个术语」式区分并定义：移民永久驻留、建立政权统治先住居民。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "有些人会区分开拓型殖民地和占领型殖民地"
+            },
+            {
+              "line": 5,
+              "quote": "在开拓型殖民地，那些移民会永久驻留"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s01-u02",
+          "name": "占领型殖民地",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "与开拓型对举：移民较少、殖民政权建立政治构架以剥削人力和资源。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "而在占领型殖民地，移民的数量较少"
+            },
+            {
+              "line": 5,
+              "quote": "殖民政权建立政治构架"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s01-u03",
+          "name": "加拿大",
+          "type": "地点",
+          "type_id": "place",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的具体陆地，原文与澳大利亚、新西兰并列归入开拓型殖民地。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "加拿大、澳大利亚和新西兰都属于开拓型殖民地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s01-u04",
+          "name": "澳大利亚",
+          "type": "地点",
+          "type_id": "place",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的具体陆地，原文归入开拓型殖民地。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "加拿大、澳大利亚和新西兰都属于开拓型殖民地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s01-u05",
+          "name": "新西兰",
+          "type": "地点",
+          "type_id": "place",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的具体陆地，原文归入开拓型殖民地。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "加拿大、澳大利亚和新西兰都属于开拓型殖民地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s01-u06",
+          "name": "英联邦",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "pending",
+          "type_basis": "由多块已独立陆地组成的政治联合体，机构与政治主体两读皆可；原文只说效忠，不代判。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "尽管他们都效忠英联邦"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s01-r01",
+          "subject_uid": "ch14-s01-u03",
+          "predicate": "instantiates",
+          "object_uid": "ch14-s01-u01",
+          "direction_basis": "原文「都属于开拓型殖民地」，加拿大为该类型的实例。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "加拿大、澳大利亚和新西兰都属于开拓型殖民地"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s01-r02",
+          "subject_uid": "ch14-s01-u04",
+          "predicate": "instantiates",
+          "object_uid": "ch14-s01-u01",
+          "direction_basis": "原文「都属于开拓型殖民地」，澳大利亚为该类型的实例。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "加拿大、澳大利亚和新西兰都属于开拓型殖民地"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "type_boundary",
+          "note": "「英联邦」既是国家组成的机构性联合体又具政治主体色彩，15 类中机构与政治主体两可，原文仅说「效忠英联邦」，故 pending。",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "尽管他们都效忠英联邦"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s02",
+      "title": "加拿大",
+      "heading_line": 7,
+      "span": [
+        7,
+        64
+      ],
+      "read": {
+        "paragraphs_read": 23,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s02-u01",
+          "name": "让·泰龙（Jean Talon）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有姓名、生卒与官职，原文陈述其兴建工厂、鼓励家庭手工业与造船业。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "让·泰龙（Jean Talon, 1625—1694年）"
+            },
+            {
+              "line": 9,
+              "quote": "他兴建工厂，生产可以满足定居者需求的产品"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u02",
+          "name": "福尔日·圣-莫里斯（ForgesSt.-Maurice)",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "有厂名与产品、为定居者和军队生产铁器；是企业还是厂房两可，按生产组织暂判机构。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "这是这片土地上的第一家钢铁厂"
+            },
+            {
+              "line": 9,
+              "quote": "为法国定居者和军队生产铸铁的炉子"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u03",
+          "name": "米克马克人",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "族称 + 工艺专长陈述：麋鹿毛刺绣、豪猪毛装饰桦树皮、编筐。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "米克马克人会用麋鹿毛刺绣"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u04",
+          "name": "奥吉布瓦人",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "族称 + 宗教艺术形式陈述：桦树皮天书及其刻绘方式。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "在奥吉布瓦人中，一个重要的宗教艺术形式是桦树皮天书"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u05",
+          "name": "桦树皮天书",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由数块桦树皮制成、以细线镌刻象征性图像，可制作、可观看。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "上面以细线技巧镌刻象征性图像"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u06",
+          "name": "因纽特人",
+          "type": "文化",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "族称 + 地域、生计、工具、衣装与居所的连续陈述。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "因纽特人自古生活在加拿大的北极和亚北极地区"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u07",
+          "name": "木架蒙皮船",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "用海象或海豹皮覆盖船架制成的大船，图 14.01 有图证。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "被称为木架蒙皮船的大船"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u08",
+          "name": "单人划子",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "因纽特人乘坐其劈波斩浪的可移动器物，图 14.01 有图证。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "因纽特人坐着单人划子劈波斩浪"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u09",
+          "name": "法国印第安人战争(1754—1763年）",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有名称与年代区间，原文陈述其终结英法冲突、使英国独掌北美殖民地。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "法国印第安人战争(1754—1763年）终结了"
+            },
+            {
+              "line": 13,
+              "quote": "这场战争使英国人独掌北美殖民地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u10",
+          "name": "新法兰西",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的殖民地地域，原文说它变成魁北克殖民地。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "被称为新法兰西的土地变成了魁北克殖民地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u11",
+          "name": "加拿大自治领地",
+          "type": "政治主体",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1867 年联邦确立后由各省与殖民地合成的政治实体。",
+          "evidence": [
+            {
+              "line": 18,
+              "quote": "构成了加拿大自治领地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u12",
+          "name": "加拿大太平洋铁路公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有英文简称 CPR，建造铁路、船舶与饭店并开展宣传，组织边界明确。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "加拿大太平洋铁路公司"
+            },
+            {
+              "line": 24,
+              "quote": "开始考察其他赚取收入的方法"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u13",
+          "name": "加拿大国家铁路公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "政府下属铁路公司，由若干小铁路公司并入并形成第二条横贯大陆铁路。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "其中一些并入政府下属的加拿大国家铁路公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u14",
+          "name": "三艘客货两用船",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1883 年由 CPR 决定建造、交由苏格兰造船厂承造的具体器物。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "该铁路公司决定建造三艘客货两用船"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u15",
+          "name": "大西部铁路公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "在汉密尔顿建厂生产机车与车厢，并生产卧铺车厢、餐车。",
+          "evidence": [
+            {
+              "line": 26,
+              "quote": "大西部铁路公司（Great WesternRailway）"
+            },
+            {
+              "line": 26,
+              "quote": "大西部铁路公司生产卧铺车厢"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u16",
+          "name": "机车刹车系统",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由车间主管罗宾逊设计、在大西部铁路公司车间形成的装置。",
+          "evidence": [
+            {
+              "line": 26,
+              "quote": "大西部铁路公司也是机车刹车系统的早期产地"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u17",
+          "name": "W.A. 罗宾逊",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有姓名与车间主管身份，原文明确其为刹车系统设计者。",
+          "evidence": [
+            {
+              "line": 26,
+              "quote": "W.A. 罗宾逊（W. A.Robinson，生卒年不详）设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u18",
+          "name": "杰姆斯·克罗森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，原文陈述其建造货运车厢、利用铸铁厂与木材资源造车轮。",
+          "evidence": [
+            {
+              "line": 28,
+              "quote": "开始建造货运车厢"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u19",
+          "name": "科堡车辆厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "克罗森的新企业，1873 年成为加拿大最大型木质客货车辆生产商。",
+          "evidence": [
+            {
+              "line": 28,
+              "quote": "科堡车辆厂(Cobourg CarWorks）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u20",
+          "name": "亨利·拉坦",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，原文陈述其为火车车厢设计早期空调系统。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "为火车车厢设计了早期的空调系统"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u21",
+          "name": "莱斯利兄弟公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "安大略的制造企业，原文陈述其为 CPR 造出可测试的扶轮雪犁工作模型。",
+          "evidence": [
+            {
+              "line": 32,
+              "quote": "安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u22",
+          "name": "约翰·A.麦克唐纳的保守党政府",
+          "type": "政治主体",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "以首相姓氏指称的执政政府，原文以其为主语引入民族主义发展方案。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "约翰·A.麦克唐纳（John A. MacDonald）的保守党政府"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u23",
+          "name": "发展方案",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "以发展加拿大工业生产替代进口的民族主义方案，并带来运费与产业后果。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "一种民族主义的“发展方案”"
+            },
+            {
+              "line": 34,
+              "quote": "由此施惠于那里的工业生产"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u24",
+          "name": "威尔弗里德·劳雷尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "法裔加拿大首相，有 1896—1911 年执政期与维护加拿大独立的陈述。",
+          "evidence": [
+            {
+              "line": 36,
+              "quote": "威尔弗里德·劳雷尔(Wilfrid Laurier)执政期间"
+            },
+            {
+              "line": 61,
+              "quote": "劳雷尔（Laurier）首相不断反对加拿大自主权的减少"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u25",
+          "name": "梅西公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1847 年建立，后成加拿大最大农用设备生产商，购买美国产品制造权。",
+          "evidence": [
+            {
+              "line": 40,
+              "quote": "梅西是早期公司之一，它最终成为加拿大最大的农用设备生产商"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u26",
+          "name": "梅西-哈里斯公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1891 年由梅西与哈里斯合并建立，掌控大半农用机具产业并连续收购。",
+          "evidence": [
+            {
+              "line": 42,
+              "quote": "梅西公司与其主要竞争对手哈里斯公司合并"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u27",
+          "name": "开放式捆扎机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "哈里斯公司的革新机具，能对任意长度麦秆切割，优于后部闭合式。",
+          "evidence": [
+            {
+              "line": 42,
+              "quote": "开放式捆扎机优于早先的后部闭合式捆扎机"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u28",
+          "name": "帕特森-威斯纳公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1891 年末被梅西-哈里斯收购，专事播种和耕耘机具。",
+          "evidence": [
+            {
+              "line": 44,
+              "quote": "梅西-哈里斯就收购了帕特森-威斯纳公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u29",
+          "name": "加拿大车轮与马达公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "最大自行车生产商，吸纳四家小公司并于 1903 年收购破产汽车厂商。",
+          "evidence": [
+            {
+              "line": 48,
+              "quote": "当时最大的自行车生产商是加拿大车轮与马达公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u30",
+          "name": "罗素汽车公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1904 年由 CCM 开办于多伦多，生产自己的汽车至 1916 年，图 14.02 有图证。",
+          "evidence": [
+            {
+              "line": 48,
+              "quote": "罗素汽车公司（RussellMotor Car Company)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u31",
+          "name": "约翰·福布斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "生卒年不详但有明确发明陈述：1854 年左右发明弹簧溜冰鞋。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "约翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u32",
+          "name": "R.M.万纳",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "1860 年移民汉密尔顿，创制万纳灯、制作缝纫机并获奖。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "R.M.万纳(R.M.Wanzer,约1818—1900年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u33",
+          "name": "万纳灯",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "万纳创制的灯具，火苗旺到可用于烹调和照明。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "名为万纳灯，火苗很旺"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u34",
+          "name": "小万纳缝纫机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "万纳公司自主型号缝纫机，1862 年投产，多次国际展览获奖，图 14.03 有图证。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "名为小万纳，该型缝纫机于1862年投入生产"
+            },
+            {
+              "line": 50,
+              "quote": "他设计的机器在几次国际展览会上获奖"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u35",
+          "name": "多伦多工业展览会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1879 年起每年举办的展览会，由 1878 年多伦多主办的地方博览会固定下来。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "起初的多伦多工业展览会后来成为加拿大国家博览会，每年举办一次"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u36",
+          "name": "加拿大国家博览会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由多伦多工业展览会演变而来，兼作工艺、美术、农产品与工业产品的秀场。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "后来成为加拿大国家博览会，每年举办一次"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u37",
+          "name": "蒙特利尔博览会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1967 年加拿大举办的世界性博览会，原文以此为首次。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "加拿大直到1967年才举办了世界性博览会"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s02-u38",
+          "name": "英联邦（劳雷尔所抵制英帝国贪欲而形成的概念）",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "原文说「英联邦」这一概念的形成，并列举其包含的成员。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "也导致了“英联邦”这一概念的形成"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s02-r01",
+          "subject_uid": "ch14-s02-u09",
+          "predicate": null,
+          "object_uid": "ch14-s02-u10",
+          "direction_basis": "原文「这场战争使英国人独掌北美殖民地。被称为新法兰西的土地变成了魁北克殖民地」，战争与领土归属改变之间无正式谓词。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "这场战争使英国人独掌北美殖民地"
+            },
+            {
+              "line": 13,
+              "quote": "被称为新法兰西的土地变成了魁北克殖民地"
+            }
+          ],
+          "predicate_gap_note": "缺 war_causes_territorial_transfer / transforms_into 类谓词。"
+        },
+        {
+          "rid": "ch14-s02-r02",
+          "subject_uid": "ch14-s02-u12",
+          "predicate": null,
+          "object_uid": "ch14-s02-u13",
+          "direction_basis": "原文「其中一些并入……加拿大国家铁路公司，形成了第二条横贯大陆的铁路，与加拿大太平洋铁路公司形成竞争」，竞争关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "与加拿大太平洋铁路公司形成竞争"
+            }
+          ],
+          "predicate_gap_note": "缺 competes_with 谓词。"
+        },
+        {
+          "rid": "ch14-s02-r03",
+          "subject_uid": "ch14-s02-u15",
+          "predicate": "location_of",
+          "object_uid": "ch14-s02-u16",
+          "direction_basis": "原文「大西部铁路公司也是机车刹车系统的早期产地」，产地为主语、产出物为宾语。",
+          "evidence": [
+            {
+              "line": 26,
+              "quote": "大西部铁路公司也是机车刹车系统的早期产地"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r04",
+          "subject_uid": "ch14-s02-u16",
+          "predicate": "created_by",
+          "object_uid": "ch14-s02-u17",
+          "direction_basis": "原文「该系统由当时车间主管 W.A. 罗宾逊……设计」，被动句中设计者为施事。",
+          "evidence": [
+            {
+              "line": 26,
+              "quote": "该系统由当时车间主管 W.A. 罗宾逊"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r05",
+          "subject_uid": "ch14-s02-u18",
+          "predicate": null,
+          "object_uid": "ch14-s02-u19",
+          "direction_basis": "原文「克罗森的新企业·——科堡车辆厂」，创办／归属关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 28,
+              "quote": "克罗森的新企业·——科堡车辆厂"
+            }
+          ],
+          "predicate_gap_note": "缺 founded / owns 谓词。"
+        },
+        {
+          "rid": "ch14-s02-r06",
+          "subject_uid": "ch14-s02-u25",
+          "predicate": "merged_into",
+          "object_uid": "ch14-s02-u26",
+          "direction_basis": "原文「梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司」，前者为被合并方。",
+          "evidence": [
+            {
+              "line": 42,
+              "quote": "梅西公司与其主要竞争对手哈里斯公司合并"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r07",
+          "subject_uid": "ch14-s02-u26",
+          "predicate": null,
+          "object_uid": "ch14-s02-u28",
+          "direction_basis": "原文「梅西-哈里斯就收购了帕特森-威斯纳公司」，收购关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 44,
+              "quote": "梅西-哈里斯就收购了帕特森-威斯纳公司"
+            }
+          ],
+          "predicate_gap_note": "缺 acquires 谓词。"
+        },
+        {
+          "rid": "ch14-s02-r08",
+          "subject_uid": "ch14-s02-u33",
+          "predicate": "created_by",
+          "object_uid": "ch14-s02-u32",
+          "direction_basis": "原文「他创制了一种灯具，名为万纳灯」，灯具由万纳创制。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "他创制了一种灯具，名为万纳灯"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r09",
+          "subject_uid": "ch14-s02-u34",
+          "predicate": "created_by",
+          "object_uid": "ch14-s02-u32",
+          "direction_basis": "原文「他设计的机器在几次国际展览会上获奖……名为小万纳」，机器由万纳设计。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "他设计的机器在几次国际展览会上获奖"
+            },
+            {
+              "line": 50,
+              "quote": "名为小万纳，该型缝纫机于1862年投入生产"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r10",
+          "subject_uid": "ch14-s02-u35",
+          "predicate": "predecessor_of",
+          "object_uid": "ch14-s02-u36",
+          "direction_basis": "原文「起初的多伦多工业展览会后来成为加拿大国家博览会」，前者在先。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "起初的多伦多工业展览会后来成为加拿大国家博览会"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r11",
+          "subject_uid": "ch14-s02-u38",
+          "predicate": "introduced_by",
+          "object_uid": "ch14-s02-u24",
+          "direction_basis": "原文「他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成」，以劳雷尔的抵制为主语。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "也导致了“英联邦”这一概念的形成"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s02-r12",
+          "subject_uid": "ch14-s02-u23",
+          "predicate": "introduced_by",
+          "object_uid": "ch14-s02-u22",
+          "direction_basis": "原文「约翰·A.麦克唐纳……的保守党政府引入了一种民族主义的“发展方案”」，方案由该政府引入。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "的保守党政府引入了一种民族主义的“发展方案”"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s02-f01",
+          "caption_no": null,
+          "caption_line": null,
+          "caption_quote": null,
+          "image": "images/561b39fc05d45b68f909e6e8a50f44a85b7a267989a79fd47a65950365bd6edc.jpg",
+          "shows": "图 14.01 呈现因纽特木架蒙皮船与单人划子，支撑正文「乘坐被称为木架蒙皮船的大船」的器物描述；工作单未抽出独立图注行。",
+          "linked_uids": [
+            "ch14-s02-u07",
+            "ch14-s02-u08"
+          ]
+        },
+        {
+          "fid": "ch14-s02-f02",
+          "caption_no": "14.02",
+          "caption_line": 53,
+          "caption_quote": "图 14.02： 罗素汽车公司生产的汽车，1910 年左右。",
+          "image": "images/3ef2c2d6869fa86eb858963bd2d41eedab8dd1d24b5d08af0b9afd676afc7eae.jpg",
+          "shows": "罗素汽车公司生产的 1910 年左右汽车实物图，支撑正文该公司 1904—1916 年生产自己汽车的陈述。",
+          "linked_uids": [
+            "ch14-s02-u30"
+          ]
+        },
+        {
+          "fid": "ch14-s02-f03",
+          "caption_no": "14.03",
+          "caption_line": 57,
+          "caption_quote": "图 14.03：万纳缝纫机，1870年左右。版权信息：Getty Images",
+          "image": "images/439839dfcc0d26fb11b3cc3508b34a0fa7f627c60863c3ef1b788ac31b9b54d1.jpg",
+          "shows": "万纳缝纫机（1870 年左右）实物图，支撑小万纳型号于 1862 年投产的陈述。",
+          "linked_uids": [
+            "ch14-s02-u34"
+          ]
+        },
+        {
+          "fid": "ch14-s02-f04",
+          "caption_no": null,
+          "caption_line": null,
+          "caption_quote": null,
+          "image": "images/4359eee0e9ee21f9133f415aafdae7dd5d418da997834ae13b39ec751390f46c.jpg",
+          "shows": "多伦多工业展览会获奖名册封面（1885 年），支撑展览会每年举办并展示工艺与工业产品的陈述；工作单未抽出独立图注行。",
+          "linked_uids": [
+            "ch14-s02-u35",
+            "ch14-s02-u36"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "layout_inconsistency",
+          "note": "图 14.01 与图 14.04 的图注嵌在正文行 L13／L59 中，工作单 caption_line 与 caption_quote 均为 null；本卡照登空值，不把正文当图注。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "图14.01：因纽特木架蒙皮船和单人划子，1877年左右。"
+            }
+          ]
+        },
+        {
+          "kind": "field_gap",
+          "note": "图 14.02 的版权信息单独占 L54，工作单 caption_quote 只含图注首行；本卡逐字照抄工作单，不跨行拼接。",
+          "evidence": [
+            {
+              "line": 54,
+              "quote": "版权信息: Western Development Museum Collect"
+            }
+          ]
+        },
+        {
+          "kind": "type_boundary",
+          "note": "「福尔日·圣-莫里斯」有厂名、产品与生产年代，既是企业组织也可指厂房，机构与建筑两可，暂按生产组织记为机构并标 pending。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "这是这片土地上的第一家钢铁厂"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "「并入／竞争」「克罗森的新企业」「收购」在本节分别出现，受控谓词表无 competes_with／founded／acquires，已以 predicate=null 登记而非硬塞。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "与加拿大太平洋铁路公司形成竞争"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "原文说「据说万纳还制作出加拿大第一台缝纫机」，属传闻式陈述，未据此单独登记为确定结论。",
+          "evidence": [
+            {
+              "line": 50,
+              "quote": "据说万纳还制作出加拿大第一台缝纫机"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s03",
+      "title": "印刷，报纸，杂志，书籍，海报",
+      "heading_line": 65,
+      "span": [
+        65,
+        94
+      ],
+      "read": {
+        "paragraphs_read": 11,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s03-u01",
+          "name": "《哈利法克斯公报》（Halifax Gazette）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有刊名、语言、出版年与广告内容，原文称其为英属北美首批报纸之一。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "即英文的《哈利法克斯公报》（Halifax Gazette）"
+            },
+            {
+              "line": 67,
+              "quote": "这份正规的英国政府出版物于次年开始发行"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u02",
+          "name": "《魁北克公报》（Quebec Gazette/GazettedeQuébec）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1764 年出版的第一份双语报纸。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "魁北克公报》（Quebec Gazette/GazettedeQuébec）出版"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u03",
+          "name": "《克里语音律的赞美诗》(Cree Syllabic HymnBook）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1841 年由埃文斯印刷出版，为传播宗教教义的出版物。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "如《克里语音律的赞美诗》(Cree Syllabic HymnBook）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u04",
+          "name": "詹姆斯·埃文斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "卫理公会派牧师，有生卒年，因无克里语字样而用旧茶叶盒铅衬做单体字块。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "由卫理公会派牧师詹姆斯·埃文斯"
+            },
+            {
+              "line": 67,
+              "quote": "埃文斯就用他在旧茶叶盒子里找到的铅衬做出单体的字块"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u05",
+          "name": "蒙特利尔铸字厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "19 世纪 30 年代创建，加拿大最早的字体生产商之一。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "创建于19世纪30年代"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u06",
+          "name": "多伦多铸字厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1887 年创建，把美国铸模分配到全国分厂，标志印刷中心由蒙特利尔移至多伦多。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "同年，这里创建了多伦多铸字厂，它将美国铸模分配到全国各地的分厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u07",
+          "name": "卡蒂亚字体",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被明确称为加拿大第一种字体，1967 年才设计出来。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "加拿大的第一种字体卡蒂亚字体直到1967年才设计出来"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u08",
+          "name": "平版印刷",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1832 年引进加拿大的复制工艺，为书籍、地图和地图册出版开启新机遇。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "平版印刷于1832年引进加拿大"
+            },
+            {
+              "line": 80,
+              "quote": "为书籍、地图和地图册的出版商开启了新的机遇"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u09",
+          "name": "约翰·阿伦森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，是比尤伊克的学生，1852 年办了两种主要使用木版的画报。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "一位名叫约翰·阿伦森（JohnAllanson，1800—1859年）"
+            },
+            {
+              "line": 71,
+              "quote": "1852年，阿伦森办了两种画报"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u10",
+          "name": "托马斯·比尤伊克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "被明确称为木刻家且为阿伦森的老师，有实质身份陈述。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "是木刻家托马斯·比尤伊克（Thomas Bewick）的学生"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u11",
+          "name": "弗雷德里克·布里格登（Sr.）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，学到白线雕技术，1872 年迁加并于 1877 年建多伦多刻版公司。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "弗雷德里克·布里格登"
+            },
+            {
+              "line": 71,
+              "quote": "学到了白线雕技术"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u12",
+          "name": "W.J. 林登",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "比尤伊克的弟子，原文陈述布里格登在伦敦师从其学习。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "在伦敦师从比尤伊克的弟子 W.J. 林登"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u13",
+          "name": "约翰·拉斯金",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "原文陈述布里格登向其学习素描，且其「艺术工匠而非美术家」观念影响很深。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "布里格登也曾在沃津曼大学向约翰·拉斯金学习素描"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u14",
+          "name": "多伦多刻版公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1877 年建立，雇用当地艺术家供稿并由雕刻师刻成木版或转金属版。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "于1877年在那里建立了多伦多刻版公司"
+            },
+            {
+              "line": 71,
+              "quote": "公司雇用了许多当地艺术家"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u15",
+          "name": "《风景如画的加拿大》（PicturesqueCanada）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1882—1884 年系列发行、后成两卷本，被认为是最雄心勃勃的刊物，图 14.05 有图证。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "木版也是《风景如画的加拿大》（PicturesqueCanada）的主要印刷媒介"
+            },
+            {
+              "line": 73,
+              "quote": "它在1882年至1884年之间成系列发行"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u16",
+          "name": "卢修斯·李察·奥布莱恩",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，为该刊美术编辑、多伦多画家和木刻家，后任皇家美术学院首任校长。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "卢修斯·李察·奥布莱恩"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u17",
+          "name": "加拿大皇家美术学院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "原文陈述奥布莱恩为其首任校长。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "他还成为加拿大皇家美术学院的首任校长"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u18",
+          "name": "安森·麦基姆",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，1889 年创建加拿大第一个广告代理公司，靠在报纸安插广告起家。",
+          "evidence": [
+            {
+              "line": 78,
+              "quote": "创建了加拿大第一个广告代理公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u19",
+          "name": "A. 麦基姆公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "麦基姆在蒙特利尔创办的加拿大第一个广告代理公司之初名。",
+          "evidence": [
+            {
+              "line": 78,
+              "quote": "最早叫作 A. 麦基姆公司（A. McKim andCompany）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u20",
+          "name": "多伦多平版印刷公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "19 世纪 90 年代北美最先进平版印刷企业之一，出版自有版画并生产广告海报。",
+          "evidence": [
+            {
+              "line": 80,
+              "quote": "最大的使用这种技术的公司是多伦多平版印刷公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u21",
+          "name": "W.D.布罗切",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，任该公司首席插画师，战争场面绘画以石版画流传。",
+          "evidence": [
+            {
+              "line": 80,
+              "quote": "首席插画师W.D.布罗切(W.D. Blatchly, 1838—1903 年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u22",
+          "name": "网版技术",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "加拿大人发明，通过不同纯度小点模拟连续色调图像。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "网版技术是加拿大人的发明"
+            },
+            {
+              "line": 82,
+              "quote": "这是一种能够通过使用不同纯度的小点来模拟连续色调图像的新技术"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u23",
+          "name": "乔治·爱德华·德巴拉茨",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，与莱戈合作于 1869 年把网版插图引入自己的杂志。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "乔治·爱德华·德巴拉茨"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u24",
+          "name": "威廉·莱戈",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年的刻版师，与德巴拉茨合作引入网版插图。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "刻版师威廉·莱戈（WilliamLeggo，1830—1915年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u25",
+          "name": "《加拿大新闻画报》(CanadianIllustrated News)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "总部在蒙特利尔，1869 年引入网版插图，是第一个带印刷照片的加拿大出版物，图 14.06 有图证。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "于1869年将网版插图引人他的杂志《加拿大新闻画报》"
+            },
+            {
+              "line": 82,
+              "quote": "但它是第一个带有印刷照片的加拿大出版物"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u26",
+          "name": "《民意》(L'Opinion Publique)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1871 年起出版的《加拿大新闻画报》法国版本。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "《加拿大新闻画报》的法国版本《民意》(L'Opinion Publique)杂志"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u27",
+          "name": "网版插图",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1869 年被引入杂志的具体图像类型，透过丝网拍照转成点状图案再转印版。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "将网版插图引人他的杂志"
+            },
+            {
+              "line": 82,
+              "quote": "图像要透过丝网拍照，以将其转化为点状图案"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u28",
+          "name": "《格里普》（Grip)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1873—1894 年出版的政治讽刺周报，刊载针对麦克唐纳的讽刺画。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "政治讽刺周报《格里普》（Grip)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u29",
+          "name": "约翰·本戈",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "漫画家，《格里普》的创立者，有生卒年。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "由漫画家约翰·本戈（JohnBengough，1851—1923年）创立"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u30",
+          "name": "格里普有限公司(GripLtd）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "90 年代中期由《格里普》孕育的照相凸版印刷所兼商业艺术工作室，承揽广告招贴等。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "《格里普》孕育了格里普有限公司(GripLtd）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u31",
+          "name": "多伦多艺术学生联盟",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1893—1904 年出版年历，成为工艺美术与新艺术运动影响加拿大的端口。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "该联盟在1893年至1904年之间出版的年历"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u32",
+          "name": "多伦多美术联盟",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1898 年由多伦多艺术学生联盟更名而来，主要负责描绘加拿大主题。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "该联盟在1898年更名为多伦多美术联盟"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u33",
+          "name": "《书籍装饰插图》(The Decorative Illustration of Books)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "沃尔特·克兰所著，原文说联盟成员对其驾轻就熟。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "沃尔特·克兰（Walter Crane)的《书籍装饰插图》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s03-u34",
+          "name": "弗雷德里克·斯普劳斯顿·查利纳",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，1896 年展览中以软性色粉描绘半裸女性斜倚湖畔的作品一枝独秀。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "弗雷德里克·斯普劳斯顿·查利纳"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s03-r01",
+          "subject_uid": "ch14-s03-u10",
+          "predicate": null,
+          "object_uid": "ch14-s03-u09",
+          "direction_basis": "原文「是木刻家托马斯·比尤伊克……的学生」，师徒关系在受控表中无正式谓词。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "是木刻家托马斯·比尤伊克（Thomas Bewick）的学生"
+            }
+          ],
+          "predicate_gap_note": "缺 student_of 谓词。"
+        },
+        {
+          "rid": "ch14-s03-r02",
+          "subject_uid": "ch14-s03-u12",
+          "predicate": null,
+          "object_uid": "ch14-s03-u11",
+          "direction_basis": "原文「曾在伦敦师从比尤伊克的弟子 W.J. 林登」，师从关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "在伦敦师从比尤伊克的弟子 W.J. 林登"
+            }
+          ],
+          "predicate_gap_note": "缺 student_of 谓词。"
+        },
+        {
+          "rid": "ch14-s03-r03",
+          "subject_uid": "ch14-s03-u15",
+          "predicate": null,
+          "object_uid": "ch14-s03-u16",
+          "direction_basis": "原文「它的美术编辑是多伦多画家和木刻家卢修斯·李察·奥布莱恩」，编辑任职无正式谓词。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "它的美术编辑是多伦多画家和木刻家卢修斯·李察·奥布莱恩"
+            }
+          ],
+          "predicate_gap_note": "缺 editor_of 谓词。"
+        },
+        {
+          "rid": "ch14-s03-r04",
+          "subject_uid": "ch14-s03-u25",
+          "predicate": "contains",
+          "object_uid": "ch14-s03-u27",
+          "direction_basis": "原文「于1869年将网版插图引人他的杂志《加拿大新闻画报》」，杂志容纳该插图。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "将网版插图引人他的杂志《加拿大新闻画报》"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s03-r05",
+          "subject_uid": "ch14-s03-u26",
+          "predicate": "variant_of",
+          "object_uid": "ch14-s03-u25",
+          "direction_basis": "原文「《加拿大新闻画报》的法国版本《民意》杂志」，法国版本为同一刊物的变体。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "《加拿大新闻画报》的法国版本《民意》(L'Opinion Publique)杂志"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s03-r06",
+          "subject_uid": "ch14-s03-u27",
+          "predicate": "uses_procedure",
+          "object_uid": "ch14-s03-u22",
+          "direction_basis": "原文「在网版印刷中，图像要透过丝网拍照，以将其转化为点状图案」，插图依赖网版技术。",
+          "evidence": [
+            {
+              "line": 82,
+              "quote": "在网版印刷中，图像要透过丝网拍照"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s03-r07",
+          "subject_uid": "ch14-s03-u28",
+          "predicate": "created_by",
+          "object_uid": "ch14-s03-u29",
+          "direction_basis": "原文「由漫画家约翰·本戈……创立」，周报由本戈创立。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "由漫画家约翰·本戈（JohnBengough，1851—1923年）创立"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s03-r08",
+          "subject_uid": "ch14-s03-u30",
+          "predicate": "derived_from",
+          "object_uid": "ch14-s03-u28",
+          "direction_basis": "原文「《格里普》孕育了格里普有限公司」，孕育方向为杂志到公司，derived_from 为近似。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "《格里普》孕育了格里普有限公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s03-r09",
+          "subject_uid": "ch14-s03-u32",
+          "predicate": "renamed_from",
+          "object_uid": "ch14-s03-u31",
+          "direction_basis": "原文「该联盟在1898年更名为多伦多美术联盟」，后者由前者更名而来。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "该联盟在1898年更名为多伦多美术联盟"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s03-f01",
+          "caption_no": "14.05",
+          "caption_line": 76,
+          "caption_quote": "图14.05：《风景如画的加拿大》，封面，1882年左右。版权信息：Library and Archives Canada",
+          "image": "images/a4790b1d0d192c0b32c450c0ed5085f7a7d77c57547e7bc07cbc356bd4998e57.jpg",
+          "shows": "《风景如画的加拿大》封面（1882 年左右），支撑正文称其为木版印刷媒介与雄心勃勃刊物的陈述。",
+          "linked_uids": [
+            "ch14-s03-u15"
+          ]
+        },
+        {
+          "fid": "ch14-s03-f02",
+          "caption_no": "14.06",
+          "caption_line": 85,
+          "caption_quote": "图14.06：《加拿大新闻画报》，封面，1880年。版权信息：Library and Archives Canada",
+          "image": "images/67b1dc58c0f5885ebe1e812af7b627abc3bd775bc7a5aa08019117553cded402.jpg",
+          "shows": "《加拿大新闻画报》封面（1880 年），支撑正文其 1869 年引入网版插图、首带印刷照片的陈述。",
+          "linked_uids": [
+            "ch14-s03-u25",
+            "ch14-s03-u27"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "name_boundary",
+          "note": "L71 的「弗雷德里克·布里格登（Sr.，1841—1917）」与 L78 的「弗雷德里克·布里格登」同名而未标 Sr.／Jr.，是否同一人原文未交代，未据此跨行合并陈述。",
+          "evidence": [
+            {
+              "line": 78,
+              "quote": "弗雷德里克·布里格登(Frederick Brigden)采用了最新的复制技术"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "师徒（阿伦森—比尤伊克、布里格登—林登）与美术编辑任职在本节均有明确陈述，受控谓词表无 student_of／editor_of，故以 predicate=null 登记。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "是木刻家托马斯·比尤伊克（Thomas Bewick）的学生"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "原文说《风景如画的加拿大》「大多数被选中的投稿人仍是美国人……因为人们认为他们在刻版工艺上更为娴熟」，属时人判断，不作为确定因果。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "这是因为人们认为他们在刻版工艺上更为娴熟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s04",
+      "title": "加拿大太平洋铁路公司的早期宣传",
+      "heading_line": 95,
+      "span": [
+        95,
+        108
+      ],
+      "read": {
+        "paragraphs_read": 6,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s04-u01",
+          "name": "加拿大太平洋铁路公司（CPR）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有简称，1885 年竣工前即启动宣传计划并经营铁路、轮船与饭店。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "加拿大太平洋铁路公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u02",
+          "name": "威廉·科尼利厄斯·范·霍恩",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，1882 年任总经理、1888 年任总裁，启动宣传计划并任旅游系统工程核心。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "这个美国人在1882年成为公司的总经理"
+            },
+            {
+              "line": 97,
+              "quote": "范·霍恩很早就将这条铁路预想为发展加拿大旅游业的庞大计划的核心内容"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u03",
+          "name": "旅游系统工程",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "把铁路旅行、海上旅行、饭店与国家公园计划联结在一起的系统计划。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "这是一个系统工程，意在将铁路旅行、海上旅行、饭店以及在该国西部创建国家公园的计划"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u04",
+          "name": "亚伯达号",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1884 年由 CPR 投入使用的苏格兰造船厂所造三艘船之一。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "即亚伯达号、亚拉巴马号和阿萨巴斯卡号"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u05",
+          "name": "亚拉巴马号",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1884 年由 CPR 投入使用的苏格兰造船厂所造三艘船之一。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "即亚伯达号、亚拉巴马号和阿萨巴斯卡号"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u06",
+          "name": "阿萨巴斯卡号",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1884 年由 CPR 投入使用的苏格兰造船厂所造三艘船之一。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "即亚伯达号、亚拉巴马号和阿萨巴斯卡号"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u07",
+          "name": "弗兰特纳克饭店",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "CPR 在国内承接建造的两座大型饭店之一，位于魁北克市、富于历史感。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "位于魁北克市的富于历史感的弗兰特纳克饭店"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u08",
+          "name": "班芙温泉酒店",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "CPR 在西部承接建造的大型饭店，与弗兰特纳克饭店并举。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "以及西部的班芙温泉酒店"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u09",
+          "name": "国家公园系统",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "范·霍恩建议政府建立，以鼓励旅行者游览加拿大风景优美的山区。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "范·霍恩还建议政府建立一个国家公园系统"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u10",
+          "name": "《新公路向东：越过加拿大的高山，草原与河流》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "第一批宣传推广资料中的文章，记述加拿大风光并配黑白插图。",
+          "evidence": [
+            {
+              "line": 101,
+              "quote": "第一批宣传推广资料中有一篇文章，名为《新公路向东"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u11",
+          "name": "威廉·诺特曼父子公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "蒙特利尔摄影公司，受范·霍恩委托拍摄西部草原与铁路建设场面。",
+          "evidence": [
+            {
+              "line": 103,
+              "quote": "威廉·诺特曼父子公司(WilliamNotman and Son)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u12",
+          "name": "戴维·麦克尼克尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "前任旅客代理人，1893 年接手 CPR 宣传工作。",
+          "evidence": [
+            {
+              "line": 105,
+              "quote": "前任旅客代理人戴维·麦克尼克尔（DavidMcNicholl，生卒年不详）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u13",
+          "name": "乔治·汉姆",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "新闻记者，有生卒年，协助麦克尼克尔并建立 CPR 宣传部。",
+          "evidence": [
+            {
+              "line": 105,
+              "quote": "一位名叫乔治·汉姆（George Ham,1847一1926年）的新闻记者"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u14",
+          "name": "CPR宣传部",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "汉姆建立的部门，职能为策划实施促销计划、持续生产广告材料。",
+          "evidence": [
+            {
+              "line": 105,
+              "quote": "汉姆后来建立了CPR的宣传部"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s04-u15",
+          "name": "复杂的宣传计划",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "到 1899 年准备停当，调动加拿大各地的画家、插画家、商业艺术家与摄影师。",
+          "evidence": [
+            {
+              "line": 107,
+              "quote": "加拿大太平洋铁路公司的复杂的宣传计划已经准备停当"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s04-r01",
+          "subject_uid": "ch14-s04-u02",
+          "predicate": "member_of",
+          "object_uid": "ch14-s04-u01",
+          "direction_basis": "原文「范·霍恩……在1882年成为公司的总经理，而后在1888年成为其总裁」，人任职于公司。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "这个美国人在1882年成为公司的总经理"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s04-r02",
+          "subject_uid": "ch14-s04-u03",
+          "predicate": "contains",
+          "object_uid": "ch14-s04-u07",
+          "direction_basis": "原文「铁路旅行、海上旅行、饭店以及……国家公园的计划联结在一起」，饭店为该系统的组成部分。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "饭店以及在该国西部创建国家公园的计划联结在一起"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s04-r03",
+          "subject_uid": "ch14-s04-u03",
+          "predicate": "contains",
+          "object_uid": "ch14-s04-u09",
+          "direction_basis": "原文「以及在该国西部创建国家公园的计划联结在一起」，国家公园计划为系统的一部分。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "以及在该国西部创建国家公园的计划联结在一起"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s04-r04",
+          "subject_uid": "ch14-s04-u14",
+          "predicate": "created_by",
+          "object_uid": "ch14-s04-u13",
+          "direction_basis": "原文「汉姆后来建立了CPR的宣传部」，部门由汉姆建立。",
+          "evidence": [
+            {
+              "line": 105,
+              "quote": "汉姆后来建立了CPR的宣传部"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s04-r05",
+          "subject_uid": "ch14-s04-u11",
+          "predicate": "commissioned_by",
+          "object_uid": "ch14-s04-u02",
+          "direction_basis": "原文「范·霍恩也委托了蒙特利尔的一家摄影公司……去拍摄」，摄影公司受其委托。",
+          "evidence": [
+            {
+              "line": 103,
+              "quote": "范·霍恩也委托了蒙特利尔的一家摄影公司"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "本节 6 段正文细述铁路宣传的船舶、饭店、手册与海报，工作单 figures 为空，无图可登记；不为「彩图」或跨节图片补造图号。",
+          "evidence": [
+            {
+              "line": 101,
+              "quote": "印刷技术往往是凸版印刷和铜版或钢版的结合"
+            }
+          ]
+        },
+        {
+          "kind": "type_ambiguity",
+          "note": "「旅游系统工程」既是方案观念又落实为饭店、轮船与公园等实体，原文只说「这是一个系统工程」，观念与事件两可，按计划文本记观念。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "这是一个系统工程"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s05",
+      "title": "澳大利亚",
+      "heading_line": 109,
+      "span": [
+        109,
+        110
+      ],
+      "read": {
+        "paragraphs_read": 0,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "empty_section",
+          "note": "工作单 text_status=empty，span [109,110] 内只有标题「## ·澳大利亚」，text 数组为空、paragraphs=0；转写无正文，故不建任何知识元与关系。",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s06",
+      "title": "引言",
+      "heading_line": 111,
+      "span": [
+        111,
+        122
+      ],
+      "read": {
+        "paragraphs_read": 5,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s06-u01",
+          "name": "澳大利亚",
+          "type": "地点",
+          "type_id": "place",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的大陆，1817 年正式定名，1827 年英国宣布全境归属。",
+          "evidence": [
+            {
+              "line": 113,
+              "quote": "在1817年，它正式定名为澳大利亚"
+            },
+            {
+              "line": 113,
+              "quote": "到了1827年，英国则宣布整块陆地归其所有"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u02",
+          "name": "澳洲原住民",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "澳大利亚先民之一，原文陈述其数千年居住、丰富生存技巧及被新兴经济排除。",
+          "evidence": [
+            {
+              "line": 113,
+              "quote": "澳大利亚的先民，即澳洲原住民和托雷斯海峡岛民"
+            },
+            {
+              "line": 113,
+              "quote": "澳洲原住民不断被新兴经济排除在外"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u03",
+          "name": "托雷斯海峡岛民",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "与澳洲原住民并列为先民，原文称其已在此居住几千年。",
+          "evidence": [
+            {
+              "line": 113,
+              "quote": "澳大利亚的先民，即澳洲原住民和托雷斯海峡岛民"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u04",
+          "name": "联邦（澳大利亚联邦）",
+          "type": "政治主体",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1901 年由六殖民地成立，成为独立国家并制定废除殖民地关税等政策。",
+          "evidence": [
+            {
+              "line": 115,
+              "quote": "各殖民地决定成立联邦并成为一个独立的国家"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u05",
+          "name": "淘金热",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "始于 19 世纪 50 年代，原文与铜矿发现并列为采矿收入来源。",
+          "evidence": [
+            {
+              "line": 115,
+              "quote": "澳大利亚的淘金热始于19世纪50年代"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u06",
+          "name": "制造业议院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "19 世纪 80 年代起在阿德莱德、维多利亚、新南威尔士等地建立的推动制造机构。",
+          "evidence": [
+            {
+              "line": 117,
+              "quote": "在阿德莱德建立了制造业议院"
+            },
+            {
+              "line": 117,
+              "quote": "塔斯马尼亚和西澳大利亚的制造业议院也纷纷建立起来"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u07",
+          "name": "第一次跨洲制造业议院会议",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1899 年召开的会议，由各地制造业议院推动。",
+          "evidence": [
+            {
+              "line": 117,
+              "quote": "第一次跨洲制造业议院会议是在1899年召开的"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u08",
+          "name": "查尔斯·霍斯金斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "新南威尔士制造业议院主席，1895 年演讲列举缺乏技术、能源、资金与市场等障碍。",
+          "evidence": [
+            {
+              "line": 119,
+              "quote": "新南威尔士制造业议院主席查尔斯·霍斯金斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u09",
+          "name": "悉尼",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1850 年后移民潮推动其人口迅速增长的老牌城市。",
+          "evidence": [
+            {
+              "line": 115,
+              "quote": "例如悉尼和墨尔本，其人口到19世纪末已堪比其他地方的老牌城市了"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s06-u10",
+          "name": "墨尔本",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "与悉尼并列，19 世纪末人口堪比其他地方老牌城市。",
+          "evidence": [
+            {
+              "line": 115,
+              "quote": "例如悉尼和墨尔本，其人口到19世纪末已堪比其他地方的老牌城市了"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s06-r01",
+          "subject_uid": "ch14-s06-u02",
+          "predicate": "located_at",
+          "object_uid": "ch14-s06-u01",
+          "direction_basis": "原文「已经在这块土地上居住了几千年」，先民群体栖息于该大陆。",
+          "evidence": [
+            {
+              "line": 113,
+              "quote": "已经在这块土地上居住了几千年"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s06-r02",
+          "subject_uid": "ch14-s06-u03",
+          "predicate": "located_at",
+          "object_uid": "ch14-s06-u01",
+          "direction_basis": "原文以「澳大利亚的先民，即澳洲原住民和托雷斯海峡岛民」把两者系于该地。",
+          "evidence": [
+            {
+              "line": 113,
+              "quote": "澳大利亚的先民，即澳洲原住民和托雷斯海峡岛民"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s06-r03",
+          "subject_uid": "ch14-s06-u08",
+          "predicate": "member_of",
+          "object_uid": "ch14-s06-u06",
+          "direction_basis": "原文称霍斯金斯为「新南威尔士制造业议院主席」，主席属于该议院。",
+          "evidence": [
+            {
+              "line": 119,
+              "quote": "新南威尔士制造业议院主席查尔斯·霍斯金斯"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "collection_boundary",
+          "note": "原文说澳大利亚被划为「六个独立的殖民地」并在多地建立「制造业议院」，这些同类集合没有专名，未按单个对象拆成六条或五条知识元。",
+          "evidence": [
+            {
+              "line": 115,
+              "quote": "澳大利亚被划定为六个独立的殖民地"
+            }
+          ]
+        },
+        {
+          "kind": "figure_gap",
+          "note": "本节陈述原住民工具、农牧与铁路等实物，工作单 figures 为空；不为鱼饵等实物另造图号。",
+          "evidence": [
+            {
+              "line": 113,
+              "quote": "他们也会欣赏原住民的某些工具，例如鱼饵"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s07",
+      "title": "产品设计",
+      "heading_line": 123,
+      "span": [
+        123,
+        161
+      ],
+      "read": {
+        "paragraphs_read": 12,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s07-u01",
+          "name": "澳大利亚原住民",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被称为澳洲初创者，原文陈述其用火、渔猎工具、回飞镖与全国性交换网络。",
+          "evidence": [
+            {
+              "line": 125,
+              "quote": "澳大利亚原住民实则是澳洲的初创者"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u02",
+          "name": "打火棒",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "原住民用以点火的器物，原文陈述其驱赶小动物并促进植物生长。",
+          "evidence": [
+            {
+              "line": 125,
+              "quote": "他们用打火棒点火"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u03",
+          "name": "回飞镖（boomerang）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "弯曲飞镖，可用于狩猎或战争，被称为原住民最著名的发明，图 14.07 有图证。",
+          "evidence": [
+            {
+              "line": 125,
+              "quote": "回飞镖（boomerang）或许是原住民最著名的发明"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u04",
+          "name": "托马斯·利文斯敦·米歇尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "探险家，有生卒年，原文说其以帆布仿制袋鼠皮水袋。",
+          "evidence": [
+            {
+              "line": 132,
+              "quote": "探险家托马斯·利文斯敦·米歇尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u05",
+          "name": "小麦剥离机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "马拉机器，1843 年首展，把麦穗从麦秆剥离以缩短收割时间。",
+          "evidence": [
+            {
+              "line": 134,
+              "quote": "早先的一个例子是小麦剥离机"
+            },
+            {
+              "line": 136,
+              "quote": "这种马拉的机器首度展示于1843年"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u06",
+          "name": "约翰·拉索尔·布尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，原文列为小麦剥离机的独立构想者之一。",
+          "evidence": [
+            {
+              "line": 134,
+              "quote": "约翰·拉索尔·布尔(John Wrathall Bull, 1804—"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u07",
+          "name": "约翰·里德利",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "小麦剥离机独立构想者之一，其模型获官方认可。",
+          "evidence": [
+            {
+              "line": 136,
+              "quote": "约翰·里德利（John Ridley，18061887年）"
+            },
+            {
+              "line": 136,
+              "quote": "里德利的模型获得了官方的认可"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u08",
+          "name": "库尔加迪保冷食柜",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1892 年首展的木架与纱网冷却装置，图 14.08 有图证。",
+          "evidence": [
+            {
+              "line": 138,
+              "quote": "另外一种早期的澳大利亚产品是用于冷冻肉类的库尔加迪保冷食柜"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u09",
+          "name": "土著肉食柜",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "原文只说「很可能改装自」这种袋鼠皮缝制食柜，作为来源器物类型与因果均存疑。",
+          "evidence": [
+            {
+              "line": 138,
+              "quote": "这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u10",
+          "name": "A.P.麦考密克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "生卒年不详，1892 年在卡尔古利首度展示库尔加迪保冷食柜。",
+          "evidence": [
+            {
+              "line": 138,
+              "quote": "首度展示于1892年"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u11",
+          "name": "詹姆斯·哈里森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，率先发展冷冻技术，使肉类和奶制品远销欧洲。",
+          "evidence": [
+            {
+              "line": 143,
+              "quote": "率先发展了冷冻技术"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u12",
+          "name": "制冰机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "哈里森冷冻实验的产物，后由其卖给西比兄弟公司全球销售。",
+          "evidence": [
+            {
+              "line": 143,
+              "quote": "哈里森早期的冷冻设备实验产生了一种制冰机"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u13",
+          "name": "西比兄弟公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "买下哈里森专利并销售蒸汽驱动制冰机的公司。",
+          "evidence": [
+            {
+              "line": 143,
+              "quote": "他又将其卖给西比兄弟公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u14",
+          "name": "弗里德里克·约克·沃尔斯利",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "爱尔兰移民，有生卒年，与助手发明机械羊毛剪并在澳英两地建厂。",
+          "evidence": [
+            {
+              "line": 145,
+              "quote": "弗里德里克·约克·沃尔斯利"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u15",
+          "name": "机械羊毛剪",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1877 年申请专利的剪切装置，使工人剪得更快、更贴近羊皮。",
+          "evidence": [
+            {
+              "line": 145,
+              "quote": "他们发明了一种机械羊毛剪"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u16",
+          "name": "沃尔斯利剪毛机有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1889 年沃尔斯利迁往英国伯明翰后建立的企业，1893 年全企迁英。",
+          "evidence": [
+            {
+              "line": 145,
+              "quote": "那里建立起沃尔斯利剪毛机有限公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u17",
+          "name": "垦荒犁",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1876 年首次展示并推向市场的犁，有转动受力叶片可越树根，图 14.09 有图证。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "其他一些提高农业效率的发明包括垦荒犁"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u18",
+          "name": "理查德（Richard）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，与克拉伦斯·史密斯共同于 1876 年展示并推广垦荒犁。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "由理查德（Richard，1837—1919年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u19",
+          "name": "克拉伦斯·史密斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，与理查德共同展示并推广垦荒犁。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "克拉伦斯·史密斯（Clarence Smith，1855—1901年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u20",
+          "name": "布雷布鲁克工具公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "生产垦荒犁的企业，在墨尔本设总部，样式推广至澳大利亚和北美。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "由布雷布鲁克工具公司生产"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u21",
+          "name": "休·维克多·麦凯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，1884 年在家人帮助下造出收割机雏形并推向市场。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "休·维克多·麦凯(Hugh Victor McKay, 1865—1926年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u22",
+          "name": "阳光收割机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "麦凯推向市场的收割机，能剥落小麦并将麦粒与谷壳分离。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "场，名为阳光收割机。它能"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u23",
+          "name": "弗菲水车",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "装在木质马车上的钢水箱，容量 180 或 250 加仑，图 14.10 有图证。",
+          "evidence": [
+            {
+              "line": 157,
+              "quote": "弗菲水车是联邦建立之前的那段时期里生产的最为有用的东西之一"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s07-u24",
+          "name": "约翰·弗菲",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年的车匠，19 世纪 80 年代发明弗菲水车。",
+          "evidence": [
+            {
+              "line": 157,
+              "quote": "由经验丰富的车匠约翰·弗菲"
+            },
+            {
+              "line": 157,
+              "quote": "发明于19世纪80年代"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s07-r01",
+          "subject_uid": "ch14-s07-u01",
+          "predicate": "created_by",
+          "object_uid": "ch14-s07-u03",
+          "direction_basis": "原文「回飞镖……原住民最著名的发明」，发明者为该文化群体。",
+          "evidence": [
+            {
+              "line": 125,
+              "quote": "回飞镖（boomerang）或许是原住民最著名的发明"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r02",
+          "subject_uid": "ch14-s07-u08",
+          "predicate": "derived_from",
+          "object_uid": "ch14-s07-u09",
+          "direction_basis": "原文「这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜」，后者为推定的来源器物。",
+          "evidence": [
+            {
+              "line": 138,
+              "quote": "这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r03",
+          "subject_uid": "ch14-s07-u12",
+          "predicate": "created_by",
+          "object_uid": "ch14-s07-u11",
+          "direction_basis": "原文「哈里森早期的冷冻设备实验产生了一种制冰机」，实验者为发明人。",
+          "evidence": [
+            {
+              "line": 143,
+              "quote": "哈里森早期的冷冻设备实验产生了一种制冰机"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r04",
+          "subject_uid": "ch14-s07-u15",
+          "predicate": "created_by",
+          "object_uid": "ch14-s07-u14",
+          "direction_basis": "原文「他们发明了一种机械羊毛剪」，沃尔斯利与助手为发明人。",
+          "evidence": [
+            {
+              "line": 145,
+              "quote": "他们发明了一种机械羊毛剪"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r05",
+          "subject_uid": "ch14-s07-u17",
+          "predicate": "introduced_by",
+          "object_uid": "ch14-s07-u18",
+          "direction_basis": "原文「由理查德……和克拉伦斯·史密斯……于1876年首次向公众展示并引人市场」，展示者为引入方。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "于1876年首次向公众展示并引人市场"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r06",
+          "subject_uid": "ch14-s07-u17",
+          "predicate": "introduced_by",
+          "object_uid": "ch14-s07-u19",
+          "direction_basis": "同上，克拉伦斯·史密斯同为展示与引入者。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "于1876年首次向公众展示并引人市场"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r07",
+          "subject_uid": "ch14-s07-u22",
+          "predicate": "created_by",
+          "object_uid": "ch14-s07-u21",
+          "direction_basis": "原文「在其家人的帮助下，建造出一种收割机的雏形，后来他成功地将其推向市场，名为阳光收割机」。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "建造出一种收割机的雏形，后来他成功地将其推向市场，名为阳光收割机"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s07-r08",
+          "subject_uid": "ch14-s07-u23",
+          "predicate": "created_by",
+          "object_uid": "ch14-s07-u24",
+          "direction_basis": "原文「由经验丰富的车匠约翰·弗菲……发明于19世纪80年代」，水车由弗菲发明。",
+          "evidence": [
+            {
+              "line": 157,
+              "quote": "发明于19世纪80年代"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s07-f01",
+          "caption_no": "14.07",
+          "caption_line": 129,
+          "caption_quote": "图14.07：德国铜版画，描绘手持回飞镖的澳大利亚原住民，1890年左右。",
+          "image": "images/3404002da68a8605b82ea5a67ed7b043592139cadce8e192115ab5a0cbc59ddd.jpg",
+          "shows": "德国铜版画描绘手持回飞镖的澳大利亚原住民，支撑正文「回飞镖……可用于狩猎或战争」的器物与文化陈述。",
+          "linked_uids": [
+            "ch14-s07-u03"
+          ]
+        },
+        {
+          "fid": "ch14-s07-f02",
+          "caption_no": "14.08",
+          "caption_line": 141,
+          "caption_quote": "图 14.08:库尔加迪保冷食柜，1900-1910年左右。版权信息： Collection: Museum of Applied Arts & Sciences,Sydney. Photo:Penelope Clay",
+          "image": "images/4c0f10e1f4bce8b338d78ddf3ac07541b302cdf65a8675e7d013b2e80618a709.jpg",
+          "shows": "库尔加迪保冷食柜实物图（1900—1910 年左右），支撑正文木架、纱网与潮湿材料蒸发的冷却描述。",
+          "linked_uids": [
+            "ch14-s07-u08"
+          ]
+        },
+        {
+          "fid": "ch14-s07-f03",
+          "caption_no": null,
+          "caption_line": null,
+          "caption_quote": null,
+          "image": "images/ee6abcd8da909ecdd445516b814e81062653ec783550a9617ffe0db1a5934207.jpg",
+          "shows": "垦荒犁素描（1876 年），支撑正文其转动受力叶片越过树根的构造陈述；工作单未抽出独立图注行。",
+          "linked_uids": [
+            "ch14-s07-u17"
+          ]
+        },
+        {
+          "fid": "ch14-s07-f04",
+          "caption_no": "14.10",
+          "caption_line": 160,
+          "caption_quote": "图14.10：约翰·弗菲，弗菲水车，1890年左右。版权信息：State Library of Victoria, H35367",
+          "image": "images/e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+          "shows": "约翰·弗菲与弗菲水车（1890 年左右），支撑正文钢水箱装在木马车上的陈述。",
+          "linked_uids": [
+            "ch14-s07-u23",
+            "ch14-s07-u24"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "图 14.07 的图注被拆成 L125 行末孤字「（图」、L129 主图注与 L130 版权行；图 14.09 的图号与题名嵌在 L147 正文行、版权在 L151，工作单 caption_line 对 14.09 为 null，均照原样登记。",
+          "evidence": [
+            {
+              "line": 125,
+              "quote": "可用于狩猎或战争（图"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L134 的里德利生卒年连写为「18061887年」，年代连接号缺失；卡保留工作单原文，不补「—」。",
+          "evidence": [
+            {
+              "line": 136,
+              "quote": "约翰·里德利（John Ridley，18061887年）"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "L155 的「理查德（Richard，1837—1919年）」只给名未给姓，与克拉伦斯·史密斯并列；无法从原文确认是否同姓史密斯，故名中保留原名不补姓。",
+          "evidence": [
+            {
+              "line": 155,
+              "quote": "由理查德（Richard，1837—1919年）"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "库尔加迪保冷食柜源于土著肉食柜一句用「很可能」，原文即为推测；据此建立的关系仍按原文方向登记，但不写成确定结论。",
+          "evidence": [
+            {
+              "line": 138,
+              "quote": "这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s08",
+      "title": "家具和家居用品",
+      "heading_line": 162,
+      "span": [
+        162,
+        177
+      ],
+      "read": {
+        "paragraphs_read": 7,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s08-u01",
+          "name": "英国美学和工艺美术运动",
+          "type": "观念",
+          "type_id": null,
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "其影响传至澳大利亚，在墨尔本、悉尼与阿德莱德反对厚重古典风格。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "英国美学和工艺美术运动的影响也传至澳大利亚"
+            },
+            {
+              "line": 164,
+              "quote": "它反对建筑和家具中的厚重的古典风格"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u02",
+          "name": "瓦拉赫兄弟公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "悉尼家具商行，部分家具自制、部分进口，为 1888 年墨尔本百年展仿制法式城堡。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "悉尼的家具商行瓦拉赫兄弟公司是古典家具卖场"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u03",
+          "name": "1888年墨尔本百年展",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "瓦拉赫兄弟公司为其仿制法式城堡并陈列文艺复兴式家具。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "为参加1888年墨尔本百年展，瓦拉赫兄弟公司仿制了一幢法式城堡"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u04",
+          "name": "卡里左克",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "被列为墨尔本唯美主义室内装饰的店铺之一，原文未说明其法律形式。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "那里有像卡里左克这样的店铺"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u05",
+          "name": "伦敦“自由之家”",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "伦敦店铺，卡里左克所售布匹与物件在同类店铺亦可买到。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "如伦敦的“自由之家”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u06",
+          "name": "考斯梅克有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "悉尼的“自由之屋”展示自由之家与阿什比行会产品，并用当地木材制作简约家具。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "考斯梅克有限公司（Kosmic Co.)的“自由之屋”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u07",
+          "name": "查尔斯·罗伯特·阿什比的手工艺行会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "其产品在悉尼考斯梅克公司的“自由之屋”展示。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "以及查尔斯·罗伯特·阿什比的手工艺行会产品"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u08",
+          "name": "詹姆斯·马歇尔公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "阿德莱德企业，生产出售带唯美主义意蕴的家具，含 1885 年黑木长靠椅。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "生产和出售带有唯美主义意蕴的家具"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u09",
+          "name": "安·加尔巴利",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "对 19 世纪 80 年代墨尔本唯美主义室内装饰状况作出判断的论者。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "安·加尔巴利（Ann Galbally）曾说"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u10",
+          "name": "约翰·拉斯金",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "原文引迈克尔·伯格说其影响是 19 世纪后期澳大利亚艺术与设计之争的核心内容。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "19世纪后期澳大利亚艺术与设计之争的核心内容"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u11",
+          "name": "迈克尔·伯格",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "历史学家，原文以其指出拉斯金影响的核心地位。",
+          "evidence": [
+            {
+              "line": 168,
+              "quote": "正如历史学家迈克尔·伯格（MichaelBogle）所指出的那样"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u12",
+          "name": "《工艺美术》（Arts and Crafts）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1895 年由墨尔本组织创建、持续到 1898 年的期刊，刊登金工、家具、彩色玻璃等主题。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "在1895年，他们创建了一份名为《工艺美术》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u13",
+          "name": "《工艺美术论集》（Arts and CraftsEssays）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "英国 1893 年刊物，为澳大利亚《工艺美术》的蓝本。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "该期刊以英国1893年的刊物《工艺美术论集》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u14",
+          "name": "格雷斯·科克伦",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "历史学家，评价期刊理想在澳大利亚不切实际并归纳其三项改革主张。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "历史学家格雷斯·科克伦(Grace Cochrane)认为"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u15",
+          "name": "伯纳德·霍尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "维多利亚国家美术馆总监，基于讨论把实用美术课程引入美术馆下属学校。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "维多利亚国家美术馆总监伯纳德·霍尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u16",
+          "name": "实用美术课程",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由霍尔引入美术馆各下属学校、由珀切斯教授的课程。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "基于讨论将一种实用美术课程引人国家美术馆各下属学校"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u17",
+          "name": "盖伊恩·珀切斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "建筑师，教授该实用美术课程，其学生制作受中世纪家具影响的靠椅、柜子与箱子。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "该课程由另一成员，建筑师盖伊恩·珀切斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u18",
+          "name": "马什曼兄弟公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "悉尼附近陶瓷业领袖，主人曾在皇家道尔顿学徒，主产管道、接口和烟囱顶管。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "悉尼附近的马什曼兄弟公司是澳大利亚陶瓷界的领袖"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u19",
+          "name": "本迪戈陶瓷厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1857 年建立的陶瓷厂，原文列于其他陶瓷厂之中。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "建于1857年的本迪戈陶瓷厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u20",
+          "name": "阿德莱德陶瓷和排水管工厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "乔治·马克斯 1879 年建立的生产企业。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "建于1879年的阿德莱德陶瓷和排水管工厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u21",
+          "name": "诺思科特陶瓷厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1897 年建立的陶瓷厂，原文列于其他陶瓷厂之中。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "建于1897年的诺思科特陶瓷厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u22",
+          "name": "约瑟夫·罗斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "约 1836—1909 年，1865 年在悉尼恒心玻璃制品厂生产澳大利亚首批玻璃制品。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "于 1865 年生产的"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u23",
+          "name": "恒心玻璃制品厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "罗斯于 1865 年制造玻璃瓶的悉尼工厂，1894 年被拆毁。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "他在悉尼的恒心玻璃制品厂制造玻璃瓶"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u24",
+          "name": "澳大利亚玻璃制品公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1878 年建于悉尼附近的玻璃厂，生产玻璃杯、水瓶、灯罩和糖罐。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "澳大利亚玻璃制品公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s08-u25",
+          "name": "澳大利亚玻璃制造有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1915 年由多家玻璃厂联营成立，是澳洲第一个雇佣工业设计师的企业。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "1915年联营成立了澳大利亚玻璃制造有限公 司"
+            },
+            {
+              "line": 176,
+              "quote": "在澳洲，这家公司是第一个雇佣工业设计师的企业"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s08-r01",
+          "subject_uid": "ch14-s08-u12",
+          "predicate": "derived_from",
+          "object_uid": "ch14-s08-u13",
+          "direction_basis": "原文「该期刊以英国1893年的刊物《工艺美术论集》为蓝本」，后者为蓝本来源。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "该期刊以英国1893年的刊物《工艺美术论集》"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s08-r02",
+          "subject_uid": "ch14-s08-u16",
+          "predicate": "introduced_by",
+          "object_uid": "ch14-s08-u15",
+          "direction_basis": "原文「伯纳德·霍尔……基于讨论将一种实用美术课程引人国家美术馆各下属学校」。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "基于讨论将一种实用美术课程引人国家美术馆各下属学校"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s08-r03",
+          "subject_uid": "ch14-s08-u16",
+          "predicate": "operated_by",
+          "object_uid": "ch14-s08-u17",
+          "direction_basis": "原文「该课程由另一成员，建筑师盖伊恩·珀切斯……教授」，课程由珀切斯承担教学。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "该课程由另一成员，建筑师盖伊恩·珀切斯"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "本节详述长靠椅、彩窗、陶瓷与玻璃器物，工作单 figures 为空，无图可登记；不为这些器物补造图号。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "这张椅子是在远离其文脉的地方生产的"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L168—L170 的句子跨行断开（「约翰·拉斯金的影响是／19世纪后期……」），L202—L204 亦有「引入了一个陶瓷设计和装饰的／杰姆斯·W.R. 林顿……」串行；精读卡按工作单行号取证，不跨行补句。",
+          "evidence": [
+            {
+              "line": 168,
+              "quote": "约翰·拉斯金的影响是"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s09",
+      "title": "马车和铁路",
+      "heading_line": 178,
+      "span": [
+        178,
+        195
+      ],
+      "read": {
+        "paragraphs_read": 8,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s09-u01",
+          "name": "澳大利亚",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的大陆，远离欧洲的地理位置被原文视为马车与铁路车辆业的优势。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "澳大利亚远离欧洲，这种地理位置对于发展马车制造和铁路车辆行业都是一种优势"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u02",
+          "name": "丹尼尔·怀特有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "墨尔本马车制造领先企业，生产工艺优良、装饰精美的车辆。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "墨尔本的丹尼尔·怀特有限公司(Daniel White & Co. Ltd)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u03",
+          "name": "丹尼尔·怀特",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "原文以「丹尼尔·怀特(Daniel White)专门生产马车」叙述，与公司同名，是否同一主体未明。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "丹尼尔·怀特(Daniel White)专门生产马车"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u04",
+          "name": "邓肯和弗雷泽公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "阿德莱德领先马车厂，增造马拉与电驱动有轨车辆并实现本土化生产。",
+          "evidence": [
+            {
+              "line": 182,
+              "quote": "邓肯和弗雷泽公司也制造马车，但增加了有轨车辆的生产"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u05",
+          "name": "柯布有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由四名美国企业家 1853 年建立的首要马车公司之一。",
+          "evidence": [
+            {
+              "line": 184,
+              "quote": "由四名美国企业家在1853年建立的柯布有限公司(Cobb & Co.)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u06",
+          "name": "维多利亚铁路公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1871 年向凤凰铸铁厂发出第一份蒸汽火车机车订单。",
+          "evidence": [
+            {
+              "line": 186,
+              "quote": "它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u07",
+          "name": "凤凰铸铁厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "火车机车主要生产商，1871 年接单、两年后发出首辆机车，1883 年已完成 100 辆。",
+          "evidence": [
+            {
+              "line": 186,
+              "quote": "火车机车的主要生产商是凤凰铸铁厂（PhoenixFoundry）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u08",
+          "name": "纽波特铁路工厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "约 1882 年在墨尔本附近开办，是凤凰铸铁厂最主要的竞争者。",
+          "evidence": [
+            {
+              "line": 186,
+              "quote": "凤凰最主要的竞争者是纽波特铁路工厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u09",
+          "name": "1851年水晶宫博览会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "原文以其为对照：当时澳大利亚分部除塔斯马尼亚家具外缺少成品。",
+          "evidence": [
+            {
+              "line": 188,
+              "quote": "在1851年的水晶宫博览会上"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u10",
+          "name": "工业和技术博物馆",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由首届墨尔本跨殖民地展会催生的筹建计划，1870 年开放，陈列材料样品与机器模型。",
+          "evidence": [
+            {
+              "line": 190,
+              "quote": "筹建工业和技术博物馆的计划"
+            },
+            {
+              "line": 190,
+              "quote": "博物馆于1870年开放"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u11",
+          "name": "彼得·霍芬伯格",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "论者，原文以其指出机器展览在各殖民地流行。",
+          "evidence": [
+            {
+              "line": 190,
+              "quote": "正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u12",
+          "name": "1872年悉尼大都会展览",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "参观者把机器视为工业化了的耕种手段。",
+          "evidence": [
+            {
+              "line": 190,
+              "quote": "1872年悉尼大都会展览的参观者们将机器视为工业化了的耕种手段"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u13",
+          "name": "首届墨尔本跨殖民地展会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1866 年举办，其特殊产物是筹建工业和技术博物馆的计划。",
+          "evidence": [
+            {
+              "line": 190,
+              "quote": "首届墨尔本跨殖民地展会举办于1866年"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s09-u14",
+          "name": "1888年墨尔本百年国际展会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "较为出色的一届，展示家具、玻璃、陶瓷、染织与机械领域的成就。",
+          "evidence": [
+            {
+              "line": 194,
+              "quote": "1888年墨尔本百年国际展会是较为出色的一届"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s09-r01",
+          "subject_uid": "ch14-s09-u07",
+          "predicate": "commissioned_by",
+          "object_uid": "ch14-s09-u06",
+          "direction_basis": "原文「它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单」，铸铁厂为受托生产方。",
+          "evidence": [
+            {
+              "line": 186,
+              "quote": "它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s09-r02",
+          "subject_uid": "ch14-s09-u08",
+          "predicate": null,
+          "object_uid": "ch14-s09-u07",
+          "direction_basis": "原文「凤凰最主要的竞争者是纽波特铁路工厂」，竞争关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 186,
+              "quote": "凤凰最主要的竞争者是纽波特铁路工厂"
+            }
+          ],
+          "predicate_gap_note": "缺 competes_with 谓词。"
+        },
+        {
+          "rid": "ch14-s09-r03",
+          "subject_uid": "ch14-s09-u03",
+          "predicate": null,
+          "object_uid": "ch14-s09-u02",
+          "direction_basis": "原文把「丹尼尔·怀特(Daniel White)专门生产马车」紧接在同名有限公司之后，创办／任职关系未明说。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "丹尼尔·怀特(Daniel White)专门生产马车"
+            }
+          ],
+          "predicate_gap_note": "缺 founded / member_of 明确表述。"
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "本节讨论马车、有轨车辆与机车的生产展览，工作单 figures 为空，无图可登记。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "这些车辆工艺优良，装饰精美"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L180 结尾「维多利」、L186 结尾「开」、L192 结尾「历次」均在词中截断；精读卡只引完整子串，不跨行续写。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "也有更为讲究的带篷四轮小马车和维多利"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s10",
+      "title": "实用美术教育",
+      "heading_line": 196,
+      "span": [
+        196,
+        207
+      ],
+      "read": {
+        "paragraphs_read": 5,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s10-u01",
+          "name": "技工学校",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "实用艺术与设计教育学校的前身，用于成人技术教育，1827 年首设于霍巴特。",
+          "evidence": [
+            {
+              "line": 198,
+              "quote": "这些学校是用于成人教育的，尤其是技术方面的成人教育"
+            },
+            {
+              "line": 198,
+              "quote": "澳大利亚第一所这样的学校是在塔斯马尼亚霍巴特开办的，时间是1827年"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u02",
+          "name": "悉尼机修技术学院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1883 年起在设计学院提供课程。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "悉尼机修技术学院自1883年起开始在其设计学院提供课程"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u03",
+          "name": "悉尼技术学院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1884 年起提供一系列理论和实践课程，其工业艺术系设计瓷砖、壁纸与铁艺。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "第二年，悉尼技术学院开始提供一系列理论和实践课程"
+            },
+            {
+              "line": 200,
+              "quote": "工业艺术系的学生设计的产品有瓷砖、壁纸以及铁艺"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u04",
+          "name": "吕西安·亨利",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年的法国流亡者，以澳大利亚原生动植物装饰柱式，反对希腊罗马传统。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "法国流亡者吕西安·亨利（Lucien Henry,1850—1896年）"
+            },
+            {
+              "line": 200,
+              "quote": "他拒绝采用希腊罗马式传统"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u05",
+          "name": "维欧勒·勒·杜克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "建筑师，原文陈述亨利在法国时师从于他。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "他在法国时曾经师从建筑师维欧勒·勒·杜克（Viollet-le-Duc)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u06",
+          "name": "《澳大利亚艺术》（AustralianArt）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1888 年文章，亨利在其中品鉴本土植物、花卉和灌木以取代希腊罗马范例。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "在作于1888年的文章《澳大利亚艺术》（AustralianArt）中"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u07",
+          "name": "吕西安·迪尚尼约",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有生卒年，受亨利影响，任教朗塞斯顿技术学院并成为霍巴特技术学院校长。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "其中一个是吕西安·迪尚尼约"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u08",
+          "name": "劳动者学院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1887 年依照 1854 年英国范例成立的墨尔本教育机构。",
+          "evidence": [
+            {
+              "line": 202,
+              "quote": "劳动者学院成立于1887年"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u09",
+          "name": "南澳艺术学校",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1861 年位于阿德莱德并已建立设计学院，1882 年由吉尔任院长。",
+          "evidence": [
+            {
+              "line": 202,
+              "quote": "早在1861年，位于阿德莱德的南澳艺术学校就已建立起一个设计学院"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u10",
+          "name": "哈里·吉尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "英国人，1882 年任南澳艺术学校院长，信奉拉斯金思想并引入陶瓷设计课程。",
+          "evidence": [
+            {
+              "line": 202,
+              "quote": "1882年，哈里·吉尔(Harry Gill,1855—1916年)担任院长"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u11",
+          "name": "杰姆斯·W.R. 林顿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "有生卒年，1901 年在珀斯创建林顿艺术学院；原文单数代词「他」紧接画家父亲叙述，指代存疑。",
+          "evidence": [
+            {
+              "line": 204,
+              "quote": "1901年，他在珀斯创建了林顿艺术学院"
+            },
+            {
+              "line": 204,
+              "quote": "杰姆斯·W.R. 林顿"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u12",
+          "name": "林顿艺术学院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1901 年由林顿在珀斯创建，原文陈述其推动实用美术教育。",
+          "evidence": [
+            {
+              "line": 204,
+              "quote": "1901年，他在珀斯创建了林顿艺术学院"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u13",
+          "name": "安妮·格雷",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "对林顿在澳大利亚实用美术与装饰艺术中的影响作出判断的论者。",
+          "evidence": [
+            {
+              "line": 204,
+              "quote": "安妮·格雷（Anne Gray)认为"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u14",
+          "name": "约瑟夫·奥古斯丁·克拉克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，南肯辛顿毕业生，1881 年任布里斯班技术学院院长。",
+          "evidence": [
+            {
+              "line": 206,
+              "quote": "约瑟夫·奥古斯丁·克拉克"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u15",
+          "name": "布里斯班技术学院",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1881 年克拉克任院长的学校，哈维后来在此任教。",
+          "evidence": [
+            {
+              "line": 206,
+              "quote": "在1881年成为布里斯班技术学院的院长"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s10-u16",
+          "name": "刘易斯·贾维斯·哈维",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有生卒年，在布里斯班技术学院任教木刻与陶瓷，家具设计利用木纹与花纹。",
+          "evidence": [
+            {
+              "line": 206,
+              "quote": "刘易斯·贾维斯·哈维"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s10-r01",
+          "subject_uid": "ch14-s10-u06",
+          "predicate": "text_authored_by",
+          "object_uid": "ch14-s10-u04",
+          "direction_basis": "原文「在作于1888年的文章《澳大利亚艺术》中，亨利品鉴了……」，文章由亨利写作。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "在作于1888年的文章《澳大利亚艺术》（AustralianArt）中"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s10-r02",
+          "subject_uid": "ch14-s10-u07",
+          "predicate": "influenced_by",
+          "object_uid": "ch14-s10-u04",
+          "direction_basis": "原文「他的影响通过他的学生们得以扩大……其中一个是吕西安·迪尚尼约」，后者受前者影响。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "他的影响通过他的学生们得以扩大"
+            },
+            {
+              "line": 200,
+              "quote": "其中一个是吕西安·迪尚尼约"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s10-r03",
+          "subject_uid": "ch14-s10-u04",
+          "predicate": null,
+          "object_uid": "ch14-s10-u05",
+          "direction_basis": "原文「他在法国时曾经师从建筑师维欧勒·勒·杜克」，师从关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "他在法国时曾经师从建筑师维欧勒·勒·杜克（Viollet-le-Duc)"
+            }
+          ],
+          "predicate_gap_note": "缺 student_of 谓词。"
+        },
+        {
+          "rid": "ch14-s10-r04",
+          "subject_uid": "ch14-s10-u09",
+          "predicate": "operated_by",
+          "object_uid": "ch14-s10-u10",
+          "direction_basis": "原文「1882年，哈里·吉尔……担任院长」，学校由吉尔主持。",
+          "evidence": [
+            {
+              "line": 202,
+              "quote": "1882年，哈里·吉尔(Harry Gill,1855—1916年)担任院长"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s10-r05",
+          "subject_uid": "ch14-s10-u12",
+          "predicate": "created_by",
+          "object_uid": "ch14-s10-u11",
+          "direction_basis": "原文「1901年，他在珀斯创建了林顿艺术学院」，学院由林顿创建。",
+          "evidence": [
+            {
+              "line": 204,
+              "quote": "1901年，他在珀斯创建了林顿艺术学院"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s10-r06",
+          "subject_uid": "ch14-s10-u15",
+          "predicate": "operated_by",
+          "object_uid": "ch14-s10-u14",
+          "direction_basis": "原文「在1881年成为布里斯班技术学院的院长」，学院由克拉克主持。",
+          "evidence": [
+            {
+              "line": 206,
+              "quote": "在1881年成为布里斯班技术学院的院长"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "本节讨论装饰柱式、瓷砖、壁纸、铁艺与家具等实物，工作单 figures 为空，无图可登记。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "工业艺术系的学生设计的产品有瓷砖、壁纸以及铁艺"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "L204 先说「杰姆斯·W.R. 林顿……的画家父亲曾是拉斯金和莫里斯的朋友」，后说「1901年，他在珀斯创建了林顿艺术学院」；「他」指林顿本人还是父亲，原文未明示，故该人物 pending。",
+          "evidence": [
+            {
+              "line": 204,
+              "quote": "1901年，他在珀斯创建了林顿艺术学院"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "「师从」「担任院长」两类关系在本节有明确陈述但受控谓词表无 student_of／directed_by，院长关系暂以 operated_by 近似并说明方向依据。",
+          "evidence": [
+            {
+              "line": 200,
+              "quote": "他在法国时曾经师从建筑师维欧勒·勒·杜克（Viollet-le-Duc)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s11",
+      "title": "报纸和期刊",
+      "heading_line": 208,
+      "span": [
+        208,
+        235
+      ],
+      "read": {
+        "paragraphs_read": 8,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s11-u01",
+          "name": "《悉尼公报》（SydneyGazette)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "始发于 1803 年，由政府印刷所印刷的首批报纸之一。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "始发于1803年的《悉尼公报》（SydneyGazette)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u02",
+          "name": "《新南威尔士广告报》（New SouthWales Advertiser）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "首批由政府印刷所印刷的报纸之一。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "《新南威尔士广告报》（New SouthWales Advertiser）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u03",
+          "name": "《澳大利亚人》(Australian）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1824 年出现于新南威尔士的早期独立报纸。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "1824年，《澳大利亚人》(Australian）出现在新南威尔士"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u04",
+          "name": "《悉尼先驱报》（Sydney Herald)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1831 年以周报出现，1840 年改为日报。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "以周报形式出现，而后在1840年又变为日报"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u05",
+          "name": "《墨尔本潘趣》(MelbournePunch)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1855 年创刊，澳大利亚第一份通俗画报，是许多插画家的立业之所，图 14.11 有图证。",
+          "evidence": [
+            {
+              "line": 212,
+              "quote": "始发于1855年的《墨尔本潘趣》(MelbournePunch)"
+            },
+            {
+              "line": 216,
+              "quote": "《墨尔本潘趣》是澳大利亚第一份通俗画报"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u06",
+          "name": "《伦敦先驱报》（LondonForerunner）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "pending",
+          "type_basis": "原文说《墨尔本潘趣》几乎是其翻版，但刊名在原文中仅此一见。",
+          "evidence": [
+            {
+              "line": 212,
+              "quote": "它几乎是《伦敦先驱报》（LondonForerunner）的翻版"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u07",
+          "name": "托马斯·卡林顿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，来自欧洲的风景画家，为《澳大利亚新闻画报》画插图。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "其中卡林顿是一个来自欧洲的风景画家"
+            },
+            {
+              "line": 216,
+              "quote": "他也为《澳大利亚新闻画报》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u08",
+          "name": "《澳大利亚新闻画报》(The Illustrated Australian News)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "带插图的刊物，以木版和钢版复制呈现澳大利亚生活，图 14.12 有图证。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "他也为《澳大利亚新闻画报》"
+            },
+            {
+              "line": 222,
+              "quote": "描绘澳大利亚生活的图景，并以木版和钢版复制的艺术形式将其呈现出来"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u09",
+          "name": "《澳大利亚杂志》(Australian Journal,1865—1962 年)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "原含文学、科学与艺术，后强调澳大利亚作家的短篇小说，设定纯艺术封面高标准。",
+          "evidence": [
+            {
+              "line": 218,
+              "quote": "原本包括文学、科学以及艺术"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u10",
+          "name": "《牛蚁》(The Bull-Ant)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "幽默杂志之一，后更名为《蚂蚁》。",
+          "evidence": [
+            {
+              "line": 218,
+              "quote": "，后更名为《蚂蚁》(The Ant,1890—1892年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u11",
+          "name": "《蚂蚁》(The Ant,1890—1892年)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由《牛蚁》更名而来，出版期 1890—1892 年。",
+          "evidence": [
+            {
+              "line": 218,
+              "quote": "后更名为《蚂蚁》(The Ant,1890—1892年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u12",
+          "name": "乔治·兰伯特",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "有生卒年，画过《澳大利亚杂志》红白相间、骑马裸体男子的封面。",
+          "evidence": [
+            {
+              "line": 220,
+              "quote": "曾经画了一幅红白相间的封面"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u13",
+          "name": "鲁比·琳达·内·林赛",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "画家与自由插画家，为《牛虻》《克拉里恩》等画封面，1897 年封面受工艺美术与新艺术运动影响。",
+          "evidence": [
+            {
+              "line": 220,
+              "quote": "嫁给了威尔·戴森的画家和自由插画家鲁比·琳达·内·林赛"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u14",
+          "name": "《墨尔本新闻画报》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "始自 1853 年，以描绘澳大利亚生活图景为旨趣的带插图刊物。",
+          "evidence": [
+            {
+              "line": 222,
+              "quote": "始自1853年的《墨尔本新闻画报》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u15",
+          "name": "《公报》（Bulletin）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1880 年由两名记者在悉尼创建的周刊，具民族主义、种族主义倾向并培养漫画家。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "一种名为《公报》（Bulletin）的周刊"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u16",
+          "name": "J.F. 阿奇博尔德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "新闻记者，《公报》创建者之一，有生卒年。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "他们是 J.F. 阿奇博尔德"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u17",
+          "name": "约翰·海恩斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "新闻记者，《公报》创建者之一，有生卒年。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "和约翰·海恩斯(John Haynes，1850—1917年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u18",
+          "name": "“布须曼人的圣经”",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "原文给出的《公报》绰号，源于其民族主义和内陆生活颂扬。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "这本杂志由此获得了一个绰号：“布须曼人的圣经”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u19",
+          "name": "利文斯顿·“跳”·霍普金斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "美国画家，《公报》首席画家，专画内陆人漫画形象，有生卒年。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "作为《公报》的首席画家"
+            },
+            {
+              "line": 231,
+              "quote": "美国的利文斯顿·“跳”·霍普金斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u20",
+          "name": "《来自曼利的小男孩》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "霍普金斯的漫画作品之一，成为联邦建立后年轻澳大利亚民族的象征，图 14.13 有图证。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "《来自曼利的小男孩》(Little Boy fromManly）是他的作品之一"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u21",
+          "name": "本杰明·爱德华·明斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "水彩画家，其澳大利亚原住民漫画符合《公报》的种族主义政策。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "本杰明·爱德华·明斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u22",
+          "name": "弗兰克·马奥尼",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "《公报》早期漫画作者，结合钢笔素描与水彩画内陆人形象。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "弗兰克·马奥尼(Frank Mahony， 1862—1917 年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s11-u23",
+          "name": "戴维·亨利·苏特",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "《公报》早期漫画作者，专画家庭幽默。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "戴维·亨利·苏特(David HenrySouter,1862—1935年)"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s11-r01",
+          "subject_uid": "ch14-s11-u05",
+          "predicate": "derived_from",
+          "object_uid": "ch14-s11-u06",
+          "direction_basis": "原文「它几乎是《伦敦先驱报》的翻版」，翻版方向为由后者到前者，derived_from 为近似。",
+          "evidence": [
+            {
+              "line": 212,
+              "quote": "它几乎是《伦敦先驱报》（LondonForerunner）的翻版"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s11-r02",
+          "subject_uid": "ch14-s11-u11",
+          "predicate": "renamed_from",
+          "object_uid": "ch14-s11-u10",
+          "direction_basis": "原文「《牛蚁》(The Bull-Ant)，后更名为《蚂蚁》」，后者由前者更名。",
+          "evidence": [
+            {
+              "line": 218,
+              "quote": "，后更名为《蚂蚁》(The Ant,1890—1892年)"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s11-r03",
+          "subject_uid": "ch14-s11-u08",
+          "predicate": "illustrated_by",
+          "object_uid": "ch14-s11-u07",
+          "direction_basis": "原文「卡林顿……也为《澳大利亚新闻画报》……画插图」，刊物由卡林顿供图。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "他也为《澳大利亚新闻画报》"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s11-r04",
+          "subject_uid": "ch14-s11-u15",
+          "predicate": "created_by",
+          "object_uid": "ch14-s11-u16",
+          "direction_basis": "原文「由两名新闻记者在1880年创建，他们是 J.F. 阿奇博尔德……和约翰·海恩斯」，阿奇博尔德为创建者之一。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "他们是 J.F. 阿奇博尔德"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s11-r05",
+          "subject_uid": "ch14-s11-u15",
+          "predicate": "created_by",
+          "object_uid": "ch14-s11-u17",
+          "direction_basis": "同上，约翰·海恩斯为另一创建者。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "和约翰·海恩斯(John Haynes，1850—1917年）"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s11-r06",
+          "subject_uid": "ch14-s11-u20",
+          "predicate": "created_by",
+          "object_uid": "ch14-s11-u19",
+          "direction_basis": "原文「《来自曼利的小男孩》……是他的作品之一」，作品由霍普金斯创作。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "《来自曼利的小男孩》(Little Boy fromManly）是他的作品之一"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s11-r07",
+          "subject_uid": "ch14-s11-u15",
+          "predicate": "illustrated_by",
+          "object_uid": "ch14-s11-u19",
+          "direction_basis": "原文「作为《公报》的首席画家，他专事几种内陆人的漫画形象」，刊物由其供画。",
+          "evidence": [
+            {
+              "line": 231,
+              "quote": "作为《公报》的首席画家"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s11-f01",
+          "caption_no": "14.11",
+          "caption_line": 216,
+          "caption_quote": "图14.11：《墨尔本潘趣》，封面，卷一，1856年。版权信息：Monash UniversityLibrary, Rare Books Collection尼潘趣》(Sydney Punch)和《巴拉腊特潘趣》(Ballarat Punch, 1857)、《塔斯马尼亚潘趣》(Tasmanian Punch, 1866)、《阿德莱德潘趣》(Adelaide Punch, 1868)以及《昆士兰潘趣》(Queensland Punch， 1878)。《墨尔本潘趣》是澳大利亚第一份通俗画报，日后成为许多澳大利亚插画家的立业之所。这些期刊都要有讽刺画，早先的讽刺画家有尼古拉斯·谢瓦利埃(Nicholas Chevalier, 1828—1902年)、托马斯·卡林顿（Thomas Carrington，1843—1918年）和尤金·蒙塔古·斯科特(Eugene Montagu Scott,1835—1909年），其中卡林顿是一个来自欧洲的风景画家，但他也为《澳大利亚新闻画报》(The Illustrated Australian News)画插图。这些早期画家在木版上作画，而后交给刻工处理。其他一些于不同时代在杂志上发表作品的画家包括J. C. 班克斯(J.C. Bancks， 1889—1952 年)、威尔·戴森（Will，1880—1938年)和安布罗斯·戴森（Ambrose Dyson，1876—1913 年)、珀西·利森(Percy Leason， 1889—1959 年)、亚历克·萨斯（Alek Sass， 1877—1922 年）和塞西尔·“大叔”·怀特(Cecil“Unk”White,1900—1986年)。最初的幽默表达的是英国式的价值观，因为受众是中产和商人阶层以及富农阶层，但澳大利亚属性还是开始出现了，并且一直持续到1925年《墨尔本潘趣》停刊，这已经是在其他城市的《潘趣》纷纷倒闭的许多年以后了。",
+          "image": "images/ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+          "shows": "《墨尔本潘趣》封面（卷一，1856 年），支撑正文称其为澳大利亚第一份通俗画报与插画家立业之所的陈述；工作单图注跨行串行。",
+          "linked_uids": [
+            "ch14-s11-u05"
+          ]
+        },
+        {
+          "fid": "ch14-s11-f02",
+          "caption_no": "14.12",
+          "caption_line": 225,
+          "caption_quote": "图14.12：《澳大利亚新闻画报》，封面，1833年。版权信息：Monash University Library， Rare Books Collection",
+          "image": "images/2f8e06cec8f3110dca8bc5e19d371ef6c7f42f6e6b7d0dd272a7f09da3a0859d.jpg",
+          "shows": "《澳大利亚新闻画报》封面（1833 年），支撑正文关于描绘澳大利亚生活、木版与钢版复制的陈述。",
+          "linked_uids": [
+            "ch14-s11-u08"
+          ]
+        },
+        {
+          "fid": "ch14-s11-f03",
+          "caption_no": "14.13",
+          "caption_line": 234,
+          "caption_quote": "图14.13：利文斯顿·“跳”·霍普金斯，《来自曼利的小男孩》，素描，1905年。版权信息：National Library of Australia",
+          "image": "images/b9c069a795458872815a4e17bad65797bdb7d8c96695507db1a12e3527312295.jpg",
+          "shows": "霍普金斯《来自曼利的小男孩》素描（1905 年），支撑正文称其为联邦建立后年轻民族象征的陈述。",
+          "linked_uids": [
+            "ch14-s11-u19",
+            "ch14-s11-u20"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "layout_inconsistency",
+          "note": "图 14.11 的工作单 caption_quote 从图注首句一直串到 L216 正文末尾，版权与《悉尼潘趣》等正文混入图注；卡中逐字照抄该长串，不代工作单截断。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "图14.11：《墨尔本潘趣》，封面，卷一，1856年。"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L220 的英文名转写为「RubyLind neeLindsay」，词间空格缺失；精读卡引文照抄，不自行改名。",
+          "evidence": [
+            {
+              "line": 220,
+              "quote": "RubyLind neeLindsay"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "原文对《公报》的「白人的澳大利亚」声明「是还没有正式成形的白人澳大利亚政策的证供」，这是史证判断而非政策已成立，卡不把它写成既定政策。",
+          "evidence": [
+            {
+              "line": 229,
+              "quote": "这是还没有正式成形的白人澳大利亚政策的证供"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s12",
+      "title": "商业艺术",
+      "heading_line": 236,
+      "span": [
+        236,
+        256
+      ],
+      "read": {
+        "paragraphs_read": 8,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s12-u01",
+          "name": "平版印刷术",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "19 世纪引进后使澳大利亚商业艺术发生剧烈变化，并促成排字到平版的广告转变。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "在19世纪，澳大利亚的商业艺术随着平版印刷术的引进发生了剧烈的变化"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u02",
+          "name": "查尔斯·绰德尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "德国人，1860 年来墨尔本，1863 年创立平版印刷企业。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "最早的平版印刷始自于查尔斯·绰德尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u03",
+          "name": "绰德尔有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1863 年创立，制作演艺与商业海报、广告卡片、信笺、股票、标签与书籍插图。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "1863年，他创立了自己的企业，称为绰德尔有限公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u04",
+          "name": "绰德尔和库珀公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "绰德尔有限公司 1910 年后的更名。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "1910年后更名为绰德尔和库珀公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u05",
+          "name": "悉尼艺术家协会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1897 年举办海报展，意在说明艺术可走出画廊进入商业领域。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "悉尼艺术家协会在1897年举办了展览，当时展出了一些海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u06",
+          "name": "朱尔斯·谢雷",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "法国设计师，作品在 1897 年悉尼海报展中展出。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "朱尔斯·谢雷(Jules Chéret)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u07",
+          "name": "阿尔丰斯·穆夏",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "设计师，作品在 1897 年悉尼海报展中展出。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "阿尔丰斯·穆夏(AlphonseMucha)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u08",
+          "name": "杜德利·哈代",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "设计师，作品在 1897 年悉尼海报展中展出。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "杜德利·哈代(Dudley Hardy）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u09",
+          "name": "J.C. 莱恩德克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "设计师，作品在 1897 年悉尼海报展中展出。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "以及 J.C. 莱恩德克(J. C. Leyendecker)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u10",
+          "name": "布拉迈尔·杨",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "英国人，1893 年赴英与拜格斯塔夫兄弟共事，回澳后以木刻黑色轮廓图像做广告。",
+          "evidence": [
+            {
+              "line": 244,
+              "quote": "他原本是到澳大利亚来教数学的，但在1893年回到英国，与拜格斯塔夫兄弟共事"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u11",
+          "name": "南方自行车代理公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1897—1899 年杨任其广告部经理，杨为其创作宣传自行车骑行的木版画。",
+          "evidence": [
+            {
+              "line": 244,
+              "quote": "从1897年到1899年，杨担任南方自行车代理公司的广告部经理"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u12",
+          "name": "栎树茶公司海报",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "杨第一幅引起关注的海报，描绘上层社会夫妇与倒茶的服务生。",
+          "evidence": [
+            {
+              "line": 244,
+              "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u13",
+          "name": "杨的海报工作室",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1899 年杨在墨尔本成立，成员另有韦斯顿与林赛兄弟，木版和平版并用。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "杨于1899年在墨尔本成立的海报工作室县花一现"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u14",
+          "name": "哈利·韦斯顿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "海报工作室三名艺术家之一，有生卒年。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "哈利·韦斯顿(Harry Weston， 1874—1938年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u15",
+          "name": "诺尔曼·林赛",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "海报工作室成员，与哥哥莱昂内尔共同设计维多利亚警察部队海报。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "诺尔曼·林赛(Norman Lindsay，18791969年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u16",
+          "name": "莱昂内尔·林赛",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "诺尔曼的哥哥，同为海报工作室成员与警察海报设计者。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "他的哥哥莱昂内尔（Lionel,1874—1961年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u17",
+          "name": "“招之即来”",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "维多利亚警察部队海报之一，传统绘画风格配平面背景与黑色轮廓字符。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "其中一张名为“招之即来”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u18",
+          "name": "塞缪尔·托马斯·吉尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "英国人，1839 年赴澳，1852 年移居墨尔本后开展商业艺术，为银行做纸币设计。",
+          "evidence": [
+            {
+              "line": 248,
+              "quote": "塞缪尔·托马斯·吉尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u19",
+          "name": "澳大拉西亚殖民银行",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "委托吉尔做纸币设计，其素描被刻版。",
+          "evidence": [
+            {
+              "line": 248,
+              "quote": "澳大拉西亚殖民银行委托他做纸币设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u20",
+          "name": "流浪汉袋鼠商标",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "比利茶改用带铺盖与铁壶的流浪袋鼠形象替代原宝塔商标，公司广告亦绘流浪汉与袋鼠。",
+          "evidence": [
+            {
+              "line": 250,
+              "quote": "这种商标立即被带着铺盖和铁壶的流浪袋鼠或袋鼠的形象所取代"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u21",
+          "name": "比利壶",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "用来煮茶的壶，原文说明比利茶广告中的铁壶即此物。",
+          "evidence": [
+            {
+              "line": 250,
+              "quote": "那种壶被称为比利壶，是用来煮茶的。"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u22",
+          "name": "杰姆斯英格利斯有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1888 年把比利茶作为品牌引入市场，并更换商标形象。",
+          "evidence": [
+            {
+              "line": 250,
+              "quote": "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u23",
+          "name": "比利茶",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由杰姆斯英格利斯公司在 1888 年引入市场的品牌产品，商标影射流浪汉与袋鼠。",
+          "evidence": [
+            {
+              "line": 250,
+              "quote": "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u24",
+          "name": "“Coo-ee”",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "原本是打招呼的话语，被用作香烟、番茄酱与可乐的品牌名称。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "Coo-ee”原本是用来跟人打招呼的话语"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u25",
+          "name": "“澳洲”(Oceania)女子形象",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "出现在亨利 1888 年设计的悉尼市政厅彩窗上，原文视其为可资广告使用的民族形象。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "那就是被称为“澳洲”(Oceania)的女子形象"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s12-u26",
+          "name": "澳洲原住民商标形象",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "出现在与土著文化无关的产品上，以男子投掷飞镖或投枪的姿态为主。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "土著形象以男子为主，他们常常被描绘成拉开架势，要投掷飞去来去的飞镖或投枪的样子"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s12-r01",
+          "subject_uid": "ch14-s12-u04",
+          "predicate": "renamed_from",
+          "object_uid": "ch14-s12-u03",
+          "direction_basis": "原文「1910年后更名为绰德尔和库珀公司」，后者由前者更名。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "1910年后更名为绰德尔和库珀公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s12-r02",
+          "subject_uid": "ch14-s12-u12",
+          "predicate": "created_by",
+          "object_uid": "ch14-s12-u10",
+          "direction_basis": "原文「他第一幅引起关注的作品是为栎树茶公司所作的海报」，作者为杨。",
+          "evidence": [
+            {
+              "line": 244,
+              "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s12-r03",
+          "subject_uid": "ch14-s12-u13",
+          "predicate": "created_by",
+          "object_uid": "ch14-s12-u10",
+          "direction_basis": "原文「杨于1899年在墨尔本成立的海报工作室」，工作室由杨成立。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "杨于1899年在墨尔本成立的海报工作室县花一现"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s12-r04",
+          "subject_uid": "ch14-s12-u17",
+          "predicate": "created_by",
+          "object_uid": "ch14-s12-u15",
+          "direction_basis": "原文「其中一张名为‘招之即来’……设计者都是诺尔曼·林赛和莱昂内尔·林赛」，诺尔曼为设计者之一。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "其中一张名为“招之即来”"
+            },
+            {
+              "line": 246,
+              "quote": "设计者都是诺尔曼·林赛和莱昂内尔·林赛"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s12-r05",
+          "subject_uid": "ch14-s12-u17",
+          "predicate": "created_by",
+          "object_uid": "ch14-s12-u16",
+          "direction_basis": "同上，莱昂内尔·林赛同为设计者。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "设计者都是诺尔曼·林赛和莱昂内尔·林赛"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s12-r06",
+          "subject_uid": "ch14-s12-u18",
+          "predicate": "commissioned_by",
+          "object_uid": "ch14-s12-u19",
+          "direction_basis": "原文「澳大拉西亚殖民银行委托他做纸币设计」，受委托方为吉尔。",
+          "evidence": [
+            {
+              "line": 248,
+              "quote": "澳大拉西亚殖民银行委托他做纸币设计"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s12-r07",
+          "subject_uid": "ch14-s12-u23",
+          "predicate": "introduced_by",
+          "object_uid": "ch14-s12-u22",
+          "direction_basis": "原文「杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场」。",
+          "evidence": [
+            {
+              "line": 250,
+              "quote": "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s12-f01",
+          "caption_no": "14.14",
+          "caption_line": 253,
+          "caption_quote": "图 14.14：格雷齐尔肉类出口公司，商标，1896 年。版权信息：Courtesy Mimmo Cozzolino",
+          "image": "images/eaaf67eef225b8bad9b796beb79a67f6a578c2147e708f20f810af1210cfa49e.jpg",
+          "shows": "格雷齐尔肉类出口公司商标（1896 年），支撑正文关于原住民形象出现在出口肉类等产品上的陈述。",
+          "linked_uids": [
+            "ch14-s12-u26"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "正文两处指向彩图 50（杨的自行车木版画）与彩图 51（比利茶广告），工作单本节 figures 只有 14.14；不跨章引用或补造彩图编号。",
+          "evidence": [
+            {
+              "line": 244,
+              "quote": "用以宣传自行车骑行（彩图50）"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L246「县花一现」应为成语「昙花一现」、L250「鹂鹋」与他处「鸸鹋」异写，均为转写异文；卡中引文照抄原文，不改写。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "杨于1899年在墨尔本成立的海报工作室县花一现"
+            }
+          ]
+        },
+        {
+          "kind": "claim_boundary",
+          "note": "原文说原住民形象用于无关产品「带有刻意的反讽」，这是作者对 19 世纪广告动机的解释；卡只登记可观察的形象陈述，不把反讽意图定为广告主自述。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "他们的形象出现在与土著文化毫不相干的产品上，带有刻意的反讽"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s13",
+      "title": "新西兰",
+      "heading_line": 257,
+      "span": [
+        257,
+        303
+      ],
+      "read": {
+        "paragraphs_read": 17,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s13-u01",
+          "name": "毛利人",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "波利尼西亚族群，约 1300 年起到达，善于雕刻、织网、设陷与土灶烹饪。",
+          "evidence": [
+            {
+              "line": 259,
+              "quote": "他们是来自南太平洋的波利尼西亚族群"
+            },
+            {
+              "line": 259,
+              "quote": "毛利人非常善于雕刻"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u02",
+          "name": "瓦卡奥拉（waka hourua）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "空心独木舟，需许多桨手划行，图 14.15 有图证。",
+          "evidence": [
+            {
+              "line": 259,
+              "quote": "这种船名为“瓦卡奥拉”(waka hourua)，要靠许多桨手划船行进"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u03",
+          "name": "杭吉／乌姆（hangi / umu）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "毛利人发明的土灶，用烧热石头蒸烤埋在地下的食物。",
+          "evidence": [
+            {
+              "line": 259,
+              "quote": "他们发明了一种土灶，名为“杭吉”(hangi）或“乌姆”（umu）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u04",
+          "name": "毛利枪",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "毛利人自制武器，可以飞出 5 英尺或更远。",
+          "evidence": [
+            {
+              "line": 259,
+              "quote": "如毛利枪，这是一种可以飞出5英尺或更远的长枪"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u05",
+          "name": "詹姆斯·库克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "英国海军军官与探险家中尉，1769—1770 年航行后欧洲人开始登陆新西兰。",
+          "evidence": [
+            {
+              "line": 267,
+              "quote": "英国海军军官和探险家詹姆斯·库克(James Cook)中尉"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u06",
+          "name": "帕奇哈（Pakeha）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "毛利人对欧洲人的称谓，原文明说其含意没有确切口头或书面记录。",
+          "evidence": [
+            {
+              "line": 267,
+              "quote": "，这个称谓的含意没有确切的口头或书面记录"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u07",
+          "name": "《怀唐伊条约》(Treaty of Waitangi)",
+          "type": "档案",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1840 年签署的建国文献，有英毛两种版本且解读分歧持续至今。",
+          "evidence": [
+            {
+              "line": 267,
+              "quote": "英国王室和一些毛利酋长签署了《怀唐伊条约》"
+            },
+            {
+              "line": 267,
+              "quote": "条约有英语和毛利语两种版本，而对于他们所达成的共识的解读也有所不同"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u08",
+          "name": "英国王室",
+          "type": "政治主体",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "与毛利酋长共同签署《怀唐伊条约》的一方，取得名义主权。",
+          "evidence": [
+            {
+              "line": 267,
+              "quote": "英国王室和一些毛利酋长签署了《怀唐伊条约》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u09",
+          "name": "威廉·戴维森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "加拿大人，有生卒年，是冷冻肉远洋运输事业的先驱。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "是这项事业的先驱"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u10",
+          "name": "托马斯·布赖登",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "戴维森的雇员，与其一同把制冷机装上达尼丁号。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "戴维森有一个名叫托马斯·布赖登"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u11",
+          "name": "贝尔科尔曼压缩式制冷机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "已证明可运送美国冻牛肉的机器，被装上达尼丁号。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "安装在一艘名为达尼丁的远洋帆船上"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u12",
+          "name": "达尼丁号",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "远洋帆船，1882 年首次把新西兰冻肉成功运往欧洲。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "这艘船于1882年首次将来自新西兰的一船冻肉成功运往欧洲"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u13",
+          "name": "古斯塔夫·德·拉瓦尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "瑞典发明家与工程师，改进奶油分离机，有生卒年。",
+          "evidence": [
+            {
+              "line": 273,
+              "quote": "由瑞典发明家和工程师古斯塔夫·德·拉瓦尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u14",
+          "name": "离心奶油分离机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "90 年代早期创制，改进了早先分离机，但一战后才广泛上市。",
+          "evidence": [
+            {
+              "line": 273,
+              "quote": "此人在90年代早期创造出一种离心奶油分离机"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u15",
+          "name": "本土工业和生产发展协会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1880 年在克莱斯特彻奇成立，讨论工业化并认识到本地产品出口不成功。",
+          "evidence": [
+            {
+              "line": 279,
+              "quote": "在克莱斯特彻奇成立的本土工业和生产发展协会"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u16",
+          "name": "殖民地工业委员会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由受地产利益左右的政府任命，结论否决对新兴产业资助，偏爱农牧矿业现状。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "殖民地工业委员会所做的类似的努力也不甚成功"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u17",
+          "name": "克里斯托弗·汤姆普森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "解释殖民地工业委员会任命背景与结论的论者。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "按照克里斯托弗·汤姆普森（ChristopherThompson）的解释"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u18",
+          "name": "詹姆斯·赖特",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "英国陶艺师，来自陶瓷业中心斯塔福德郡，有生卒年。",
+          "evidence": [
+            {
+              "line": 283,
+              "quote": "英国人詹姆斯·赖特（JamesWright,1819—1887年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u19",
+          "name": "乔治·博伊德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "爱尔兰人，1861 年开砖厂并建立纽顿陶瓷厂，后生产多种家用陶瓷。",
+          "evidence": [
+            {
+              "line": 283,
+              "quote": "后者是一个爱尔兰人，他在奥克兰建立了纽顿陶瓷厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u20",
+          "name": "纽顿陶瓷厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "博伊德在奥克兰建立的陶瓷厂，兼营砖瓦、花盆与瓶饰。",
+          "evidence": [
+            {
+              "line": 283,
+              "quote": "后者是一个爱尔兰人，他在奥克兰建立了纽顿陶瓷厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u21",
+          "name": "密尔顿陶瓷厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "奥塔哥最大陶瓷厂，1874 年建，1915 年关闭前已超过 12 次易主。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "新西兰最大的陶瓷厂是奥塔哥的密尔顿陶瓷厂，建于1874年"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u22",
+          "name": "新西兰博览会（1865年达尼丁）",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "首次大型展会，1865 年在达尼丁举办，容纳 1,500 多件展品。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "首次大型的展会是1865年在达尼丁举办的新西兰博览会"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u23",
+          "name": "展览建筑",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "威廉·梅森为 1865 年新西兰博览会设计，容纳 1,500 多件展品。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "建筑师威廉·梅森(WilliamMason,1810—1897年）设计了展览建筑"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u24",
+          "name": "威廉·梅森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "建筑师，有生卒年，设计了 1865 年博览会的展览建筑。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "建筑师威廉·梅森(WilliamMason,1810—1897年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u25",
+          "name": "汤森·加利克公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1876 年建于奥克兰，机械批量生产家具并出版细致产品目录。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "其中有奥克兰的汤森·加利克公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u26",
+          "name": "产品目录",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "汤森·加利克公司出版，覆盖住宅、办公室、教堂与公共建筑家具。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "公司出版了细致的产品目录"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u27",
+          "name": "斯库拉和奇瑟姆公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1863 年建于达尼丁的更老牌批量家具生产公司。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "一家更老牌的批量生产家具的公司是斯库拉和奇瑟姆公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u28",
+          "name": "新西兰和南部海域博览会",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1889—1890 年第三次达尼丁博览会，加拿大与英国均有重大贡献，图 14.16 有图证。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "名为新西兰和南部海域博览会（图14.16）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u29",
+          "name": "奥塔哥艺术学校",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1870 年建立，是新西兰艺术设计教育几乎空白状态的转折点。",
+          "evidence": [
+            {
+              "line": 298,
+              "quote": "直到1870年奥塔哥艺术学校的建立"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u30",
+          "name": "皇家教育委员会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1879 年宣称艺术设计学校对制造业发展有很高实用价值。",
+          "evidence": [
+            {
+              "line": 298,
+              "quote": "1879年，一个皇家教育委员会宣称"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u31",
+          "name": "亨利·科尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "19 世纪 30 年代起与他人发展南肯辛顿绘画教学模式。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "这一强调绘画的模式是由亨利·科尔和其他一些人发展起来的"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u32",
+          "name": "戴维·肯·赫顿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "绘画教师，对 1870 年奥塔哥艺术学校建立起很大作用。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "戴维·肯·赫顿（David Con Hutton,1843—1910年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u33",
+          "name": "大卫·布莱尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "1882 年坎特伯雷艺术学院首任校长，后创建旺阿努伊类似院校。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "大卫·布莱尔（David Blair，1850—1925年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u34",
+          "name": "爱德华·威廉·佩顿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "1889 年帮助建立奥克兰埃兰艺术与设计学院。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "爱德华·威廉·佩顿"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u35",
+          "name": "亚瑟·杜赫斯特·赖利",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "伦敦皇家艺术学院早期毕业生，1886 年任惠灵顿技术学校校长，推崇莫里斯并支持南肯辛顿模式。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "亚瑟·杜赫斯特·赖利"
+            },
+            {
+              "line": 302,
+              "quote": "赖利极其推崇威廉·莫里斯的观念，同时也支持南肯辛顿教学模式"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s13-u36",
+          "name": "1900年手工和技术教育法案",
+          "type": "档案",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由赖利筹划的报告观念促成，为职业教育划拨更多资源并拓展技术学校学科。",
+          "evidence": [
+            {
+              "line": 302,
+              "quote": "他的观念促进了1900年手工和技术教育法案的创立"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s13-r01",
+          "subject_uid": "ch14-s13-u03",
+          "predicate": "created_by",
+          "object_uid": "ch14-s13-u01",
+          "direction_basis": "原文「他们发明了一种土灶」，发明者为毛利人。",
+          "evidence": [
+            {
+              "line": 259,
+              "quote": "他们发明了一种土灶，名为“杭吉”(hangi）或“乌姆”（umu）"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s13-r02",
+          "subject_uid": "ch14-s13-u07",
+          "predicate": null,
+          "object_uid": "ch14-s13-u08",
+          "direction_basis": "原文「英国王室和一些毛利酋长签署了《怀唐伊条约》」，签署关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 267,
+              "quote": "英国王室和一些毛利酋长签署了《怀唐伊条约》"
+            }
+          ],
+          "predicate_gap_note": "缺 signed_by 谓词。"
+        },
+        {
+          "rid": "ch14-s13-r03",
+          "subject_uid": "ch14-s13-u09",
+          "predicate": null,
+          "object_uid": "ch14-s13-u10",
+          "direction_basis": "原文「戴维森有一个名叫托马斯·布赖登……的雇员」，雇佣关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "戴维森有一个名叫托马斯·布赖登"
+            }
+          ],
+          "predicate_gap_note": "缺 employs 谓词。"
+        },
+        {
+          "rid": "ch14-s13-r04",
+          "subject_uid": "ch14-s13-u11",
+          "predicate": "located_at",
+          "object_uid": "ch14-s13-u12",
+          "direction_basis": "原文「把一台贝尔科尔曼压缩式制冷机……安装在一艘名为达尼丁的远洋帆船上」，机器位于船上。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "安装在一艘名为达尼丁的远洋帆船上"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s13-r05",
+          "subject_uid": "ch14-s13-u14",
+          "predicate": "created_by",
+          "object_uid": "ch14-s13-u13",
+          "direction_basis": "原文「由瑞典发明家和工程师古斯塔夫·德·拉瓦尔……发明的」，分离机由拉瓦尔发明。",
+          "evidence": [
+            {
+              "line": 273,
+              "quote": "由瑞典发明家和工程师古斯塔夫·德·拉瓦尔"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s13-r06",
+          "subject_uid": "ch14-s13-u20",
+          "predicate": "created_by",
+          "object_uid": "ch14-s13-u19",
+          "direction_basis": "原文「他在奥克兰建立了纽顿陶瓷厂」，陶瓷厂由博伊德建立。",
+          "evidence": [
+            {
+              "line": 283,
+              "quote": "后者是一个爱尔兰人，他在奥克兰建立了纽顿陶瓷厂"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s13-r07",
+          "subject_uid": "ch14-s13-u23",
+          "predicate": "created_by",
+          "object_uid": "ch14-s13-u24",
+          "direction_basis": "原文「建筑师威廉·梅森……设计了展览建筑」，建筑由梅森设计。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "建筑师威廉·梅森(WilliamMason,1810—1897年）设计了展览建筑"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s13-r08",
+          "subject_uid": "ch14-s13-u26",
+          "predicate": "published_by",
+          "object_uid": "ch14-s13-u25",
+          "direction_basis": "原文「公司出版了细致的产品目录」，目录由汤森·加利克公司出版。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "公司出版了细致的产品目录"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s13-r09",
+          "subject_uid": "ch14-s13-u36",
+          "predicate": null,
+          "object_uid": "ch14-s13-u35",
+          "direction_basis": "原文「他的观念促进了1900年手工和技术教育法案的创立」，促进／促成关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 302,
+              "quote": "他的观念促进了1900年手工和技术教育法案的创立"
+            }
+          ],
+          "predicate_gap_note": "缺 led_to / influenced 的实体结果谓词。"
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s13-f01",
+          "caption_no": "14.15",
+          "caption_line": 263,
+          "caption_quote": "图 14.15:毛利人的瓦卡奥拉，1774 年左右。",
+          "image": "images/46534386135eb042e1c1a96329c33df566146077719b4d0f2fa810f0748d6db0.jpg",
+          "shows": "毛利人的瓦卡奥拉（1774 年左右），支撑正文空心独木舟、需多名桨手划行的陈述。",
+          "linked_uids": [
+            "ch14-s13-u02"
+          ]
+        },
+        {
+          "fid": "ch14-s13-f02",
+          "caption_no": "14.16",
+          "caption_line": 296,
+          "caption_quote": "图14.16:詹姆斯·希斯洛普，展览建筑，新西兰和南部海域博览会，达尼丁，1889年。",
+          "image": "images/6611f1773632ccd63dd36c881ab3d6c744e48c9e72449e2453ccc39cae1abfb4.jpg",
+          "shows": "詹姆斯·希斯洛普设计的新西兰和南部海域博览会展览建筑（达尼丁，1889 年），支撑正文关于第三次达尼丁博览会的陈述。",
+          "linked_uids": [
+            "ch14-s13-u28",
+            "ch14-s13-u23"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "evidence_boundary",
+          "note": "原文说毛利人「目前有人认为……1300年左右开始到达」，是带限定语的时间判断；卡照录为推测，不写成确定年代。",
+          "evidence": [
+            {
+              "line": 259,
+              "quote": "目前有人认为他们是在1300年左右开始到达这里的"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "图 14.16 图注把展览建筑归于詹姆斯·希斯洛普（1889 年博览会），正文 L287 的威廉·梅森设计的是 1865 年新西兰博览会建筑；两者对应不同展会，未按同名建筑合并。",
+          "evidence": [
+            {
+              "line": 296,
+              "quote": ".16:詹姆斯·希斯洛普，展览建筑，新西兰和南部海域博览会，达尼丁，1889年。"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L271 布赖登生卒年连写为「18371904年」、L273 拉瓦尔生卒年写作「1845一1913年」且缺连接号，均照工作单原文保留。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "托马斯·布赖登(Thomas Brydone, 18371904年）"
+            }
+          ]
+        },
+        {
+          "kind": "claim_boundary",
+          "note": "原文说殖民地工业委员会「颇似一个皇家委员会」，是类比而非正式定性；未据此把该委员会登记为皇家委员会。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "颇似一个皇家委员会"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch14-s14",
+      "title": "早期的印刷业、出版业和广告业",
+      "heading_line": 304,
+      "span": [
+        304,
+        335
+      ],
+      "read": {
+        "paragraphs_read": 11,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch14-s14-u01",
+          "name": "《新西兰先驱报》(The New Zealand Herald)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1841 年首次出版的最早报纸之一，1876 年与《南十字星日报》合并。",
+          "evidence": [
+            {
+              "line": 306,
+              "quote": "最早的几家包括《新西兰先驱报》(The New Zealand Herald)"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u02",
+          "name": "《奥克兰公报》（Auckland Gazette）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1841 年首次出版的最早报纸之一。",
+          "evidence": [
+            {
+              "line": 306,
+              "quote": "和《奥克兰公报》（Auckland Gazette）"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u03",
+          "name": "《南十字星报》（TheSouthern Cross）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1843 年起在奥克兰发行，支持商业利益，1862 年成为第一份日报并更名。",
+          "evidence": [
+            {
+              "line": 306,
+              "quote": "两年之后，《南十字星报》（TheSouthern Cross）开始在奥克兰发行"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u04",
+          "name": "《新西兰人报》（New Zealander)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1845 年起发行，支持自由思想以及普通定居者和毛利人；刊名跨 L306—L308 断开。",
+          "evidence": [
+            {
+              "line": 306,
+              "quote": "竞争对手《新西兰人报》（New"
+            },
+            {
+              "line": 308,
+              "quote": "Zealander)的自由思想势同水火"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u05",
+          "name": "《南十字星日报》(The Daily Southern Cross)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1862 年由《南十字星报》改名而来，是奥克兰第一份日报。",
+          "evidence": [
+            {
+              "line": 308,
+              "quote": "《南十字星报》成为奥克兰第一份日报"
+            },
+            {
+              "line": 308,
+              "quote": "更名为《南十字星日报》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u06",
+          "name": "《新西兰信报》(Te Karereo Niu Tireni)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1842 年创刊的第一份毛利语报纸，为政府刊物，后有 40 家毛利语报纸。",
+          "evidence": [
+            {
+              "line": 308,
+              "quote": "第一份毛利语报纸是政府刊物，名为《新西兰信报》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u07",
+          "name": "《军舰鸟报》（Te Hokioi)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1859 年起刊，第一家从毛利人视角写文章的刊物。",
+          "evidence": [
+            {
+              "line": 308,
+              "quote": "《军舰鸟报》（Te Hokioi)是第一家从毛利人的视角写文章的刊物"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u08",
+          "name": "《新西兰图景和妇女杂志》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1890 年面世、持续到 1908 年的新西兰最早带插图刊物，雇用画家与摄影师，图 14.17 有图证。",
+          "evidence": [
+            {
+              "line": 310,
+              "quote": "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u09",
+          "name": "罗伯特·库普兰·哈丁",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "19 世纪后期新西兰最杰出排版专家、字体批评家，出版年鉴与《排字工》。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "新西兰在19世纪后期最杰出的排版专家是罗伯特·库普兰·哈丁"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u10",
+          "name": "《哈丁新西兰年鉴》(Harding's New Zealand Almanac)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1880 年起出版，示范印刷艺术并展示边框设计，国内外获得高度评价。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "1880年，他开始出版《哈丁新西兰年鉴》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u11",
+          "name": "“书籍边框”",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "费城约翰逊铸字厂 1879 年生产，被《哈丁新西兰年鉴》展示并在全世界迅速采用。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "包括费城的约翰逊铸字厂于1879年生产的“书籍边框”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u12",
+          "name": "《排字工：月报和文学评论》(Typo)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1887 年开始出版，哈丁撰写大部分文字并融合其字体、版式与装饰品位，图 14.18 有图证。",
+          "evidence": [
+            {
+              "line": 314,
+              "quote": "《排字工：月报和文学评论》"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u13",
+          "name": "印刷商协会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "《排字工》促进其在新西兰各主要城市建立。",
+          "evidence": [
+            {
+              "line": 314,
+              "quote": "他的《排字工》促进了印刷商协会在新西兰各主要城市的建立"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u14",
+          "name": "《内陆印刷商》（Inland Printer）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "芝加哥刊物，因铸字商一再要求而停止发表哈丁的评论。",
+          "evidence": [
+            {
+              "line": 324,
+              "quote": "在铸字商们的一再要求下停止发表这些评论"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u15",
+          "name": "《晚邮报》(EveningPost)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "惠灵顿报纸，哈丁于《排字工》停业后任其记者和编辑。",
+          "evidence": [
+            {
+              "line": 324,
+              "quote": "哈丁做了惠灵顿的《晚邮报》(EveningPost)的记者和编辑"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u16",
+          "name": "卡派制靴厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "名称取自毛利语「kapai」，意为「好」。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u17",
+          "name": "kapai",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "毛利语词汇，意为「好」，为卡派制靴厂名称来源。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u18",
+          "name": "火山牌肥皂公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "旺阿努伊企业，在商标上使用羊齿植物和文身毛利人形象。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象"
+            }
+          ]
+        },
+        {
+          "uid": "ch14-s14-u19",
+          "name": "惠特科姆和图穆兹公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1882 年由书商与印刷商合伙在克莱斯特彻奇成立，是新西兰运营时间最长的出版商。",
+          "evidence": [
+            {
+              "line": 328,
+              "quote": "1882年，一家书商和一家印刷商合伙，在克莱斯特彻奇成立了惠特科姆和图穆兹公司"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch14-s14-r01",
+          "subject_uid": "ch14-s14-u05",
+          "predicate": "renamed_from",
+          "object_uid": "ch14-s14-u03",
+          "direction_basis": "原文「1862年，《南十字星报》……更名为《南十字星日报》」，后者由前者更名。",
+          "evidence": [
+            {
+              "line": 308,
+              "quote": "《南十字星报》成为奥克兰第一份日报"
+            },
+            {
+              "line": 308,
+              "quote": "更名为《南十字星日报》"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s14-r02",
+          "subject_uid": "ch14-s14-u05",
+          "predicate": null,
+          "object_uid": "ch14-s14-u01",
+          "direction_basis": "原文「1876年，《南十字星日报》与《新西兰先驱报》合并」，未指明合并后存续主体与方向。",
+          "evidence": [
+            {
+              "line": 308,
+              "quote": "1876年，《南十字星日报》与《新西兰先驱报》合并"
+            }
+          ],
+          "predicate_gap_note": "缺 merged_with／survivor 信息，不能判定 merged_into 方向。"
+        },
+        {
+          "rid": "ch14-s14-r03",
+          "subject_uid": "ch14-s14-u10",
+          "predicate": "published_by",
+          "object_uid": "ch14-s14-u09",
+          "direction_basis": "原文「1880年，他开始出版《哈丁新西兰年鉴》」，出版者为哈丁。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "1880年，他开始出版《哈丁新西兰年鉴》"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s14-r04",
+          "subject_uid": "ch14-s14-u10",
+          "predicate": "contains",
+          "object_uid": "ch14-s14-u11",
+          "direction_basis": "原文「展示了他的成功的边框设计，包括费城的约翰逊铸字厂……生产的‘书籍边框’」，年鉴包含该设计实例。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "包括费城的约翰逊铸字厂于1879年生产的“书籍边框”"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s14-r05",
+          "subject_uid": "ch14-s14-u12",
+          "predicate": "text_authored_by",
+          "object_uid": "ch14-s14-u09",
+          "direction_basis": "原文「他撰写了大部分文字，并将其与自己在字体、版式和装饰运用方面的高雅品位结合在一起」。",
+          "evidence": [
+            {
+              "line": 314,
+              "quote": "他撰写了大部分文字"
+            }
+          ]
+        },
+        {
+          "rid": "ch14-s14-r06",
+          "subject_uid": "ch14-s14-u12",
+          "predicate": null,
+          "object_uid": "ch14-s14-u13",
+          "direction_basis": "原文「他的《排字工》促进了印刷商协会在新西兰各主要城市的建立」，促进／催生关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 314,
+              "quote": "他的《排字工》促进了印刷商协会在新西兰各主要城市的建立"
+            }
+          ],
+          "predicate_gap_note": "缺 led_to／established_by 谓词。"
+        },
+        {
+          "rid": "ch14-s14-r07",
+          "subject_uid": "ch14-s14-u16",
+          "predicate": null,
+          "object_uid": "ch14-s14-u17",
+          "direction_basis": "原文「卡派制靴厂的名称取自于毛利语词汇‘kapai’」，命名来源关系无正式谓词。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”"
+            }
+          ],
+          "predicate_gap_note": "缺 named_after 谓词。"
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch14-s14-f01",
+          "caption_no": null,
+          "caption_line": null,
+          "caption_quote": null,
+          "image": "images/1b5f9f81abf12ec6c0473af9d3ac80e9ce9f1c8ae1cd50d38b8fd9c5a42546b4.jpg",
+          "shows": "《新西兰图景和妇女杂志》图版，支撑正文其为最早带插图的刊物并雇用画家摄影师的陈述；工作单未抽出独立图注行，封面题名以 OCR 残行散见。",
+          "linked_uids": [
+            "ch14-s14-u08"
+          ]
+        },
+        {
+          "fid": "ch14-s14-f02",
+          "caption_no": "14.18",
+          "caption_line": 332,
+          "caption_quote": "图14.18:《排字错误：月报和文学评论》，卷一，封面，1887年。",
+          "image": "images/33491c324833324c6de04d54b9d2a0031d307ddafda4cb7e7842f73370610892.jpg",
+          "shows": "《排字工》卷一封面（1887 年），支撑正文该刊 1887 年出版、由哈丁撰写大部分文字的陈述。",
+          "linked_uids": [
+            "ch14-s14-u12"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "ocr_heading",
+          "note": "L316—L320 的「A 3 3> - 022」「# Che Pew Zealand Graphir」「And Lradies' Joirnal.」是封面的 OCR 串行残文，工作单 figures 对图 14.17 的 caption_no／caption_line／caption_quote 均为 null；本卡照登空值并把残文记为转写缺陷。",
+          "evidence": [
+            {
+              "line": 318,
+              "quote": "# Che Pew Zealand Graphir"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "图 14.18 图注作《排字错误：月报和文学评论》，正文 L314 作《排字工：月报和文学评论》(Typo)；两者是否同一刊物原文未说明，卡按正文刊名建元、图注逐字照抄。",
+          "evidence": [
+            {
+              "line": 332,
+              "quote": "图14.18:《排字错误：月报和文学评论》，卷一，封面，1887年。"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "《新西兰人报》英文刊名被拆成 L306 行末「《新西兰人报》（New」与 L308 行首「Zealander)的自由思想势同水火」；卡按两段原文取证，不拼成一句引文。",
+          "evidence": [
+            {
+              "line": 306,
+              "quote": "竞争对手《新西兰人报》（New"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "本节「合并」「促进协会建立」「名称取自毛利语」三类关系均无精确谓词，已分别以 predicate=null 与 predicate_gap_note 登记。",
+          "evidence": [
+            {
+              "line": 314,
+              "quote": "他的《排字工》促进了印刷商协会在新西兰各主要城市的建立"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

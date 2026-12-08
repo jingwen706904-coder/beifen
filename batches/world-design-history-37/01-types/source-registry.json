@@ -1,0 +1,79 @@
+{
+  "registry_version": "1.0",
+  "knowledge_base_root": "..",
+  "note": "只登记磁盘上真实存在的文件。路径相对 my-agent/ 目录（.. 即知识库根目录）。字节数与 SHA-256 由 adapt_types.py 运行时读取计算，不手工填写；文件若缺失，适配直接失败而不是猜内容。",
+  "systems": [
+    {
+      "system_id": "kds-15",
+      "label": "KDS 手册 · 15 类",
+      "origin": "《知识蒸馏系统搭建手册(1).md》",
+      "documents": [
+        {
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "role": "rule",
+          "note": "第 4 章十五类与判定顺序、第 5 章元数据 14 项与内容五节、5.5 类型专有字段数、准入四问。"
+        }
+      ]
+    },
+    {
+      "system_id": "info-ku-8",
+      "label": "INFO-KU · 8 类完整写作示范",
+      "origin": "《知识元内容与字段详细说明.md》",
+      "documents": [
+        {
+          "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+          "role": "rule",
+          "note": "第 4 节公共必需/条件字段、第 5 节嵌套字段、第 6 节八类核心内容字段逐项说明。"
+        }
+      ]
+    },
+    {
+      "system_id": "pnp-9",
+      "label": "PNP-KU · 九类写作格式",
+      "origin": "《knowledge-unit-writing-guide.md》",
+      "documents": [
+        {
+          "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+          "role": "rule",
+          "note": "第 2 节共用元数据、第 4 节九类登记数与字段分组、第 6 节关系记录字段。"
+        },
+        {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "role": "corpus",
+          "note": "18 篇真实卡片全文示例。仅登记为语料，不用它生成规则；第二步/第四步可用来反向观察实际出现过的字段。"
+        }
+      ]
+    },
+    {
+      "system_id": "wf-v4.0-8",
+      "label": "workflow 副本 v4.0 · 8 类",
+      "origin": "COPYS(1)/knowledge-distillation-workflow 内的领域规则与字段契约",
+      "documents": [
+        {
+          "path": "COPYS(1)/knowledge-distillation-workflow/01-domain/taxonomy-registry.md",
+          "role": "rule",
+          "note": "类型体系成长注册表 v4.0：8 类 KU、4 类 structure node、废弃类型映射。"
+        },
+        {
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+          "role": "rule",
+          "note": "Knowledge Unit 字段与存储契约 v2.0：机械必需字段、可选字段组、类型专有内容提示。"
+        },
+        {
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/body-template.md",
+          "role": "rule",
+          "note": "正文模板 v4.0：通用六节、八类核心内容粗体字段。"
+        },
+        {
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/taxonomy.md",
+          "role": "rule",
+          "note": "类型总览、八类 YAML 字段示例、命名规范与禁忌、受控 sub_type 枚举。"
+        }
+      ]
+    }
+  ],
+  "not_registered_as_rules": [
+    "世界设计史章节 PDF：用户实际交付在 Desktop/世界设计史（不在知识库目录内）。此前 sources/scan_chapter_sources.py 只扫知识库内部路径，误记为 0 个 PDF；已修正为扫真实路径，登记 45 个章节 PDF（sources/chapter-inventory.json）与 45 个 full.md 解析文本（01-types/book-adaptation/source-manifest.json）。它们是来源原文而非类型规范，不用于改写四套类型注册表。",
+    "COPYS(1)/knowledge-distillation-workflow 的 scripts/、tests/、AGENTS.md：是别人的工作流实现，仅作结构参考，不作为本 my-agent 的类型权威。"
+  ]
+}

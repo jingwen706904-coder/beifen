@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "my-agent step-4 boundary review output contract",
+  "description": "第四步「知识元类型边界审查与发现」的产出结构契约。只描述结构，不预设任何新类型、新字段、新谓词或知识结构节点。",
+  "source_ref": {
+    "type": "object",
+    "required": ["path", "sha256", "line", "quote"],
+    "properties": {
+      "path": { "type": "string", "description": "相对知识库根的真实文件路径" },
+      "sha256": { "type": "string", "description": "该文件当前的 sha256" },
+      "line": { "type": "integer", "minimum": 1, "description": "磁盘上的真实行号" },
+      "quote": { "type": "string", "description": "该行的逐字原文（超长时取该行前缀，仍是磁盘原文的子串）" },
+      "key": { "type": "string", "description": "可选：该行中定位到的字段键" }
+    }
+  },
+  "required_outputs": [
+    "reviews/type-boundary-review.json",
+    "reviews/threshold-audit.json",
+    "pools/BOUNDARY-POOLS.json",
+    "discovery/DISCOVERY-STATE.json",
+    "chapters/CHAPTER-COVERAGE.json",
+    "reports/closure.json",
+    "reports/validation.json"
+  ],
+  "hard_constraints": {
+    "no_fabrication": "每个观测值必须带 source_ref；不得补写文档未给出的英文 type id、字段名、谓词或层级节点。",
+    "no_promotion": "本步默认 promoted = 0；新类型 / 新字段 / 新谓词 / 新结构节点一律不自动产生。",
+    "no_semantic_decision": "脚本不判类型边界、不判准入、不判关系方向、不判 Topic/Theme/Dimension/Domain 归属；相邻类型的『一个判定问题』须由 Agent 依据 P4 裁决，未裁决时值为 null。",
+    "threshold_is_not_approval": "门槛计数达到只表示『可进入再评估』，不等于『转正』或『可实施』；依据手册 L537 与副本 evolve-hierarchy L26。",
+    "pool_lifecycle": "进池、不删除、可复活；superseded 替代而非抹除（手册 L52/L538/L539/L555）。",
+    "honesty": "pending 不等于 admit；机械 PASS 不等于语义成立（手册 L439、副本 state-honesty L23、system-review L73）。",
+    "chapter_gate": "章节未交付时覆盖台账必须为 NO_INPUT、0 行；不得把论文逐段台账冒充章节覆盖台账。",
+    "closure": "只有用户显式裁决且改动类型注册表时，才回到第一步重跑 adapt_types.py + validate_types.py 形成闭环；本步不自动改写注册表。"
+  },
+  "modes": {
+    "run": "读取真实输入，产出审查、门槛核算、缺口池、发现状态、覆盖台账（章节缺失时 NO_INPUT）。",
+    "chapters": "仅刷新章→节→小节覆盖台账；book_root 为空或章节不存在时 NO_INPUT。",
+    "anchors": "只解析规则锚定并打印，供诊断。",
+    "close-loop": "检查是否存在已授权且改动注册表的裁决；无则拒绝执行，不自动改写第一步产物。"
+  }
+}

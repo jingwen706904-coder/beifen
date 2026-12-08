@@ -1,0 +1,30 @@
+{
+  "mode": "selftest",
+  "status": "OK",
+  "generated_at": "2026-12-07 19:43:27",
+  "source": {
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "lines": 5908
+  },
+  "controlled_vocab": {
+    "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml",
+    "sha256": "7b97958c53b2f1ef4c72dcf8d37592816802e3634b73ac3801501037065c3f54",
+    "types": 67,
+    "legacy": 6
+  },
+  "registry_field_counts": {
+    "kds-15": 14,
+    "info-ku-8": 215,
+    "pnp-9": 43,
+    "wf-v4.0-8": 143
+  },
+  "segments": 18,
+  "cards": 18,
+  "source_refs": 6172,
+  "relation_records": 621,
+  "figure_observations": 140,
+  "formal_cards_written": 0,
+  "active_system_id": null
+}

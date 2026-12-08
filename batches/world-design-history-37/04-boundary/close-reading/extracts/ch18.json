@@ -1,0 +1,5835 @@
+{
+  "chapter": "ch18",
+  "label": "第18章 先锋派的艺术与文学",
+  "source_path": "../世界设计史/世界设计史I_解析结果/第18章 先锋派的艺术与文学/full.md",
+  "source_sha256": "1af38e747079f3fd05851c3609c10da960bfd4d1a6da5d2d2744d92436214cab",
+  "read_mode": "逐小节精读：每小节逐段读完 text:[{line,text}]，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；不读 full.md，不收无陈述的名单，不补原文没有的类型、谓词与图注。",
+  "sections": [
+    {
+      "sid": "ch18-s01",
+      "title": "简介",
+      "heading_line": 5,
+      "span": [
+        5,
+        21
+      ],
+      "read": {
+        "paragraphs_read": 6,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s01-u01",
+          "name": "先锋（avant-garde）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文以「这一术语」引出并定义：原指军队在战场上的位置，今也用于艺术。",
+          "evidence": [
+            {
+              "line": 7,
+              "quote": "“先锋”（avant-garde）这一术语最开始是用来描述军队"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u02",
+          "name": "加布里埃尔·德西雷·拉夫丹",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1845年写艺术使命论文的法国人。",
+          "evidence": [
+            {
+              "line": 7,
+              "quote": "加布里埃尔·德西雷·拉夫丹(Gabriel Désiré Laverdant)的法国人"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u03",
+          "name": "居斯塔夫·库尔贝",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：以现实主义乡村社会绘画响应描绘现实生活的号召。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "居斯塔夫·库尔贝(GustaveCourbet"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u04",
+          "name": "爱德华·马奈",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：以早期艺术的当代版本响应描绘现实生活。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "爱德华·马奈（ÉdouardManet"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u05",
+          "name": "查尔斯·波德莱尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其号召被库尔贝、马奈等早期艺术家响应。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "响应查尔斯·波德莱尔（CharlesRaudelaire）的号召去描绘现实生活"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u06",
+          "name": "印象派画家",
+          "type": "文化",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "无成文章程的画家群体，共享描绘周围世界与研究色彩学说的实践。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "虽然印象派画家也描绘他们周围的世界"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u07",
+          "name": "奥古斯特·雷诺阿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：用手势笔触描绘法国中产阶级休闲生活。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "奥古斯特·雷诺阿（AugusteRenoir,1841—1919年）用手势笔触"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u08",
+          "name": "克劳德·莫奈",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：探索干草堆上光线变化的特质。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "克劳德·莫奈（Claude Monet,1840—1926年）探索了光线变化的特质"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u09",
+          "name": "乔治·修拉",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：缜密分析颜色关系，得出画由小点构成。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "乔治·修拉（Georges Seurat,1859"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u10",
+          "name": "保罗·塞尚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：用平色画圣维克多山，改变错觉空间传统。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "而保罗·塞尚（PaulCézanne，1839—1906年）在普罗旺斯艾克斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u11",
+          "name": "亚瑟·兰波",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：象征主义诗人，在诗中寻找元音与颜色的一致性。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "亚瑟·兰波(Arthur Rimbaud，1854—1891年)的诗歌"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u12",
+          "name": "《元音》（Voyelles）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被写作、可阅读的诗歌，原文陈述其五个元音与颜色的对应。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "诗歌“元音”（Voyelles）中，他发现了五个元音与特定颜色之间存在一致性"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u13",
+          "name": "保罗·魏尔伦",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：以自由诗体挑战传统诗歌形式限制。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "而保罗·魏尔伦（PaulVerlaine，1844—1896年)的自由诗体"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u14",
+          "name": "史蒂芬·马拉美",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：把文字拆成固定模式，改变文本排版。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "真正把精力直接转移到页面文字的视觉布局的人是史蒂芬·马拉美"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u15",
+          "name": "《骰子一掷，不会改变偶然》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被写作、可阅读的诗作，有1897年发表与字体版式演变的陈述。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "的诗《骰子一掷，不会改变偶然》(Un coup de désjamais"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u16",
+          "name": "《国际都市》（Cosmopolis）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有名称、有发行地的英国杂志，诗作首次发表于此。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "首次发表在英国杂志《国际都市》（Cosmopolis）的诗"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u17",
+          "name": "象征主义诗人",
+          "type": "文化",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "无正式组织的诗人群体，共同探索唤起感官的文字。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "文学作品中，象征主义诗人探索可以唤起人类视觉、听觉和嗅觉感官的文字"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u18",
+          "name": "保罗·高更",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：反对自然主义，赴塔希提创作绘画与雕塑。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "保罗·高更(Paul Gauguin， 1848—1903 年)与象征派"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u19",
+          "name": "塔希提岛（Tahiti）",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的岛屿；高更在此创作大量作品。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "他离开法国前往塔希提岛（Tahiti），在那里他创作了很多绘画和雕塑作品"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u20",
+          "name": "毕加索（Picasso）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "被点名为塞尚铺路的对象，但本节只给「铺路」这一关系陈述，未展开其作为。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "为像毕加索（Picasso）和乔治·布拉克这样的艺术家铺了路"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s01-u21",
+          "name": "乔治·布拉克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "被点名为塞尚铺路的对象，本节未展开其作为。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "为像毕加索（Picasso）和乔治·布拉克这样的艺术家铺了路"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s01-r01",
+          "subject_uid": "ch18-s01-u11",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s01-u12",
+          "direction_basis": "原文「兰波的诗歌〈元音〉」，作者在前、作品在后。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "亚瑟·兰波(Arthur Rimbaud，1854—1891年)的诗歌"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s01-r02",
+          "subject_uid": "ch18-s01-u14",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s01-u15",
+          "direction_basis": "原文以「他……的诗」指称马拉美与诗作，作者为施动者。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "的诗《骰子一掷，不会改变偶然》(Un coup de désjamais"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s01-r03",
+          "subject_uid": "ch18-s01-u15",
+          "predicate": "published_by",
+          "object_uid": "ch18-s01-u16",
+          "direction_basis": "原文「首次发表在英国杂志《国际都市》」，作品为主语、杂志为载体。",
+          "evidence": [
+            {
+              "line": 11,
+              "quote": "首次发表在英国杂志《国际都市》（Cosmopolis）的诗"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s01-r04",
+          "subject_uid": "ch18-s01-u05",
+          "predicate": "influenced",
+          "object_uid": "ch18-s01-u03",
+          "direction_basis": "原文「响应……号召去描绘现实生活」，受影响者响应，号召者为影响源。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "响应查尔斯·波德莱尔（CharlesRaudelaire）的号召去描绘现实生活"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s01-r05",
+          "subject_uid": "ch18-s01-u18",
+          "predicate": "located_at",
+          "object_uid": "ch18-s01-u19",
+          "direction_basis": "原文「前往塔希提岛，在那里创作」，人物为主语、地点为归处。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "他离开法国前往塔希提岛（Tahiti）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s01-r06",
+          "subject_uid": "ch18-s01-u10",
+          "predicate": "influenced",
+          "object_uid": "ch18-s01-u20",
+          "direction_basis": "原文「为像毕加索……这样的艺术家铺了路」，塞尚为先行影响者。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "为像毕加索（Picasso）和乔治·布拉克这样的艺术家铺了路"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s01-f01",
+          "caption_no": "18.01",
+          "caption_line": 16,
+          "caption_quote": "图18.01：史蒂芬·马拉美，“骰子一，不会改变偶然”，《大都市》，1897年5月。版权信息： Beinecke Rare Book and Manuscript Library, Yale University",
+          "image": "images/54e8b55bcd213a091a8a6fec566787626118c5e1056496c9e7f4b5fb50e4b3ba.jpg",
+          "shows": "马拉美《骰子一掷》的排版页面，文字按固定模式散布，支撑「页面空白不只是背景」的正文陈述。",
+          "linked_uids": [
+            "ch18-s01-u14",
+            "ch18-s01-u15"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "type_gap",
+          "note": "「赞助商」在本节承担关键陈述（购买作品、委托任务、资助出版），但15类无「赞助人／社会角色」类型；人物要求单个自然人，机构要求章程与成员资格，均不贴合。",
+          "evidence": [
+            {
+              "line": 18,
+              "quote": "他们都有赞助商的支持，那些赞助商购买他们的艺术作品"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "波德莱尔的英文括注写作「CharlesRaudelaire」，与通行拼写不符，属原书转写缺陷；精读卡保留逐字原文不改。",
+          "evidence": [
+            {
+              "line": 9,
+              "quote": "查尔斯·波德莱尔（CharlesRaudelaire）"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "同一诗作正文作《骰子一掷，不会改变偶然》，图18.01图注作「骰子一，不会改变偶然」，题名用字不一致，不代为统一。",
+          "evidence": [
+            {
+              "line": 16,
+              "quote": "“骰子一，不会改变偶然”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s02",
+      "title": "表现主义",
+      "heading_line": 22,
+      "span": [
+        22,
+        48
+      ],
+      "read": {
+        "paragraphs_read": 8,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s02-u01",
+          "name": "保罗·高更",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：在塔希提重新认识木版画并据此创作插画。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "高更对木版画有了新的认识"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u02",
+          "name": "木版画",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被刻制、可移动、可观看的图像；原文称其为大规模生产图像的重要方式。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "几个世纪以前大规模生产图像的重要方式就是采用木版画"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u03",
+          "name": "托马斯·比维克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：发明了因不能画优美线条而被弃用的木版雕刻艺术。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "托马斯·比维克（ThomasBewick）发明的木版雕刻艺术"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u04",
+          "name": "平版印刷术",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "可重复的技术过程；其出现使旧式木版画进一步遭遗弃。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "后来又因为平版印刷术的出现，旧式木版画遭受进一步遗弃"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u05",
+          "name": "《香味》（Noa Noa）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被刻制、出版的插画书，诠释高更在塔希提的生活，1896年首次出版。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "他以这种方式粗略地刻了他的插画《香味》（NoaNoa)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u06",
+          "name": "德累斯顿",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；一群年轻艺术家由此而来。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "一群来自德累斯顿（Dresden）的年轻艺术家"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u07",
+          "name": "厄恩斯特·路德维希·柯克纳",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：「桥」派成员，1906年宣言中手绘棱角分明字体。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "厄恩斯特·路德维希·柯克纳(Ernst LudwigKirchner，1880—1938年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u08",
+          "name": "埃里希·黑克尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：「桥」派成员，为王尔德作品设计标题页与插图。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "埃里希·黑克尔(Erich Heckel,1883—1970年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u09",
+          "name": "卡尔·施密特-劳特劳夫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被列为来自德累斯顿的「桥」派年轻艺术家之一。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u10",
+          "name": "「桥」（Die Brücke）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有成员、有宣言的艺术家小组，原文称其「组成了一个小组」并发表1906年宣言。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "他们组成了一个叫“桥”（DieBrücke)(The Bridge）的小组"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u11",
+          "name": "阿尔布雷特·丢勒",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其精湛木版画被视为传统木版画的顶峰。",
+          "evidence": [
+            {
+              "line": 37,
+              "quote": "随着阿尔布雷特·丢勒(Albrecht Dürer)精湛的木版画的出现"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u12",
+          "name": "德累斯顿民族志博物馆",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有馆藏、可被参观的博物馆；其非洲与海洋雕刻启发了「桥」派。",
+          "evidence": [
+            {
+              "line": 37,
+              "quote": "受德累斯顿民族志博物馆(Dresden's Ethnographic Museum)的启发"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u13",
+          "name": "奥斯卡·王尔德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其《雷丁监狱之歌》由黑克尔作插图。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "作家奥斯卡·王尔德的《雷丁监狱之歌》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u14",
+          "name": "《雷丁监狱之歌》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被写作、可阅读的文学作品，黑克尔为其作插图并设计标题页。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "作家奥斯卡·王尔德的《雷丁监狱之歌》(Balladof Reading Gaol)所作的插图"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u15",
+          "name": "阿尔弗德·多布林",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：德国作家，柯克纳为其书创作标题页和内容页。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "德国作家阿尔弗德·多布林（Alfred Doblin）的书"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u16",
+          "name": "史蒂芬·海姆",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：表现主义诗人，柯克纳为其创作标题页和内容页。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "表现主义诗人史蒂芬·海姆(Stephen Heym)创作了相似的标题页和内容页"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u17",
+          "name": "《行动》（Die Aktion）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有名称、有编辑的柏林文化期刊，与表现主义运动有关。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "《行动》（Die Aktion)（Action)，由弗兰茨·菲弗特(Franz Pfemfert)编辑"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u18",
+          "name": "《风暴》(DerSturm)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有名称、有编辑的柏林文化期刊，与表现主义运动有关。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "《风暴》(DerSturm)(The Storm)，由赫瓦尔·瓦尔登(HerwarthWalden）编辑"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u19",
+          "name": "奥斯卡·柯克西卡",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：维也纳艺术家，创作平版海报与木版画诗。",
+          "evidence": [
+            {
+              "line": 41,
+              "quote": "艺术家奥斯卡·柯克西卡(OskarKokoshka,1886—1980年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u20",
+          "name": "埃贡·席勒",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：维也纳艺术家，创作平版印刷海报。",
+          "evidence": [
+            {
+              "line": 43,
+              "quote": "埃贡·席勒（Egon Schiele,1890—1918年）有感而发地创作了平版印刷的海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u21",
+          "name": "鲁道夫·冯·拉里奇",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其刻字理论被推为维也纳海报重黑字体的来源。",
+          "evidence": [
+            {
+              "line": 43,
+              "quote": "这大概是由鲁道夫·冯·拉里奇（Rudolph vonLarisch）的刻字理论中衍生出来的"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u22",
+          "name": "《睡梦中的男孩》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1908年创作的诗，柯克西卡用木版画表现并运用弗洛伊德释梦理论。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "他1908年创作的诗“睡梦中的男孩”(Die TrãumendenKnaben)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u23",
+          "name": "梦的解析理论",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "可下定义的精神分析主张；原文说柯克西卡运用弗洛伊德该理论。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "并运用了弗洛伊德对梦的解析的理论"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u24",
+          "name": "「青骑士社」",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "慕尼黑的艺术家组织，有核心人物与年历出版物。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "“青骑士社”是慕尼黑的一个艺术家组织"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u25",
+          "name": "瓦西里·康定斯基",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：「青骑士社」核心人物，被很多学者认为第一个画纯抽象画。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "来自俄罗斯的瓦西里·康定斯基(Wassily Kandinsky,1866一1944年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u26",
+          "name": "《青骑士年历》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1912年出版的年历，康定斯基用木版画制作其封面。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "他用木版画制成1912年出版的《青骑士年历》(Blaue Reiter Almanach)的封面"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u27",
+          "name": "《和谐》(Klänge)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "康定斯基1913年出版的著作，他为其作木版画插图。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "以及他自己1913年出版的著作《和谐》(Klänge)的插图"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s02-u28",
+          "name": "「适当海报派」（Sachplakat）",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "来自柏林与慕尼黑的艺术取向；原文只说表现主义设计「不可能远离」它，组织边界未明。",
+          "evidence": [
+            {
+              "line": 47,
+              "quote": "来自柏林和慕尼黑的“适当海报派”（Sachplakat）艺术家的图形"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s02-r01",
+          "subject_uid": "ch18-s02-u01",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s02-u05",
+          "direction_basis": "原文「高更……刻了他的插画」，刻制者为主语。",
+          "evidence": [
+            {
+              "line": 24,
+              "quote": "他以这种方式粗略地刻了他的插画《香味》（NoaNoa)"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s02-r02",
+          "subject_uid": "ch18-s02-u07",
+          "predicate": "member_of",
+          "object_uid": "ch18-s02-u10",
+          "direction_basis": "原文「组成了一个叫『桥』的小组」，三位艺术家为成员。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "他们组成了一个叫“桥”（DieBrücke)(The Bridge）的小组"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s02-r03",
+          "subject_uid": "ch18-s02-u10",
+          "predicate": "influenced_by",
+          "object_uid": "ch18-s02-u12",
+          "direction_basis": "原文「受德累斯顿民族志博物馆的启发」，博物馆为影响源。",
+          "evidence": [
+            {
+              "line": 37,
+              "quote": "受德累斯顿民族志博物馆(Dresden's Ethnographic Museum)的启发"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s02-r04",
+          "subject_uid": "ch18-s02-u14",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s02-u08",
+          "direction_basis": "原文「为……所作的插图」，插图作品在前、制作者在后。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "作家奥斯卡·王尔德的《雷丁监狱之歌》(Balladof Reading Gaol)所作的插图"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s02-r05",
+          "subject_uid": "ch18-s02-u19",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s02-u22",
+          "direction_basis": "原文「柯克西卡曾经用木版画去表现他……的诗」，作者为施动者。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "柯克西卡曾经用木版画去表现他1908年创作的诗"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s02-r06",
+          "subject_uid": "ch18-s02-u25",
+          "predicate": "member_of",
+          "object_uid": "ch18-s02-u24",
+          "direction_basis": "原文「社里的核心人物是……康定斯基」，人物隶属组织。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "社里的核心人物是来自俄罗斯的瓦西里·康定斯基"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s02-r07",
+          "subject_uid": "ch18-s02-u19",
+          "predicate": "influenced_by",
+          "object_uid": "ch18-s02-u21",
+          "direction_basis": "原文「大概是由……刻字理论中衍生出来的」，理论为来源，方向由「衍生自」定。",
+          "evidence": [
+            {
+              "line": 43,
+              "quote": "这大概是由鲁道夫·冯·拉里奇（Rudolph vonLarisch）的刻字理论中衍生出来的"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s02-f01",
+          "caption_no": "18.02",
+          "caption_line": 27,
+          "caption_quote": "图18.02：保罗·高更，“令人愉悦的地方”(Nave NaveFenua)，香味，1893—1894年。",
+          "image": "images/cb60153b576bc2a1e76d20222cdfbbb627e89db179977539549a01d8e2f027cb.jpg",
+          "shows": "高更木版插画「令人愉悦的地方」，用于说明木版画是表达强烈情感的最佳载体。",
+          "linked_uids": [
+            "ch18-s02-u01",
+            "ch18-s02-u05"
+          ]
+        },
+        {
+          "fid": "ch18-s02-f02",
+          "caption_no": "18.03",
+          "caption_line": 34,
+          "caption_quote": "图18.03：恩斯特·路德维希·基尔希纳，“‘桥’派宣言”，木版画，1906年。",
+          "image": "images/6073a0c2da000af76683f0d368d17d60a35df68b93f5983d3c4559bf2bf805fc.jpg",
+          "shows": "柯克纳手绘棱角字体的「桥」派宣言木版画，对应「重点介绍了他手绘的棱角分明的字体」。",
+          "linked_uids": [
+            "ch18-s02-u07",
+            "ch18-s02-u10"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "evidence_boundary",
+          "note": "原文先说「学者通常并不认为高更是德国表现派画家的先驱」，随即又说他的痴迷使他成为一群年轻艺术家「心中的前辈」；两说并存，不代为裁决。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "学者通常并不认为高更是德国表现派画家的先驱"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "原文作「1995年，他们组成了一个叫『桥』……的小组」，与下文1906年宣言的年代不合，显系转写错误；精读卡保留原文不改成1905。",
+          "evidence": [
+            {
+              "line": 30,
+              "quote": "1995年，他们组成了一个叫“桥”（DieBrücke)"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "同一人物正文译作「柯克纳」，图18.03图注译作「基尔希纳」；不代判是否同一人，只并列记录。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "图18.03：恩斯特·路德维希·基尔希纳"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s03",
+      "title": "立体主义和俄耳甫斯主义",
+      "heading_line": 49,
+      "span": [
+        49,
+        163
+      ],
+      "read": {
+        "paragraphs_read": 53,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s03-u01",
+          "name": "立体主义",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "兴起于法国的艺术运动，无统一国籍限制，原文称其对商业艺术和图形设计影响最大。",
+          "evidence": [
+            {
+              "line": 51,
+              "quote": "立体主义对商业艺术和图形设计的影响最大"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u02",
+          "name": "纪尧姆·阿波利奈尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：诗人、立体主义领军支持者，1913年出版论文集。",
+          "evidence": [
+            {
+              "line": 51,
+              "quote": "诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u03",
+          "name": "《立体主义画家》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1913年出版的论文集，阿波利奈尔在其中提出「针对的不是艺术模仿，而是艺术创新」。",
+          "evidence": [
+            {
+              "line": 51,
+              "quote": "1913年出版的论文集《立体主义画家》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u04",
+          "name": "保罗·塞尚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其领导下抽象派艺术得以推进。",
+          "evidence": [
+            {
+              "line": 53,
+              "quote": "在保罗·塞尚的领导下，抽象派艺术得以推进"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u05",
+          "name": "巴勃罗·毕加索",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：分析性立体主义时期最杰出的画家之一。",
+          "evidence": [
+            {
+              "line": 53,
+              "quote": "巴勃罗·毕加索(Pablo Picasso， 1881—1973年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u06",
+          "name": "乔治·布拉克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：分析性立体主义时期最杰出的画家之一，在埃斯塔克画房子。",
+          "evidence": [
+            {
+              "line": 53,
+              "quote": "乔治·布拉克（Georges Braque，18821963年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u07",
+          "name": "分析性立体主义",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1909—1912年的立体主义阶段，特征是分析、拆分又重组对象。",
+          "evidence": [
+            {
+              "line": 53,
+              "quote": "在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u08",
+          "name": "《亚维农的少女》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1906年的绘画作品，用多切面描绘五个妓女并混合非洲面具。",
+          "evidence": [
+            {
+              "line": 55,
+              "quote": "毕加索1906年创作的绘画作品《亚维农的少女》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u09",
+          "name": "非洲面具",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看的面具，被毕加索混合进画中，其中一张为正面图。",
+          "evidence": [
+            {
+              "line": 55,
+              "quote": "他同时在画中混合了几张抽象的非洲面具"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u10",
+          "name": "埃斯塔克（Estaque）",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的法国地点；布拉克在此画了一组房子。",
+          "evidence": [
+            {
+              "line": 57,
+              "quote": "乔治·布拉克在法国的埃斯塔克(Estaque）画了一组画"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u11",
+          "name": "路易斯·瓦克塞尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：批评家，发现布拉克把一切精简为立方体。",
+          "evidence": [
+            {
+              "line": 57,
+              "quote": "批评家路易斯·瓦克塞尔（Louis Vauxcelles）发现乔治·布拉克"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u12",
+          "name": "《葡萄牙人》（LaPortugaise）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "布拉克1911年创作的绘画，隐藏人物形象而用线条平面区分。",
+          "evidence": [
+            {
+              "line": 57,
+              "quote": "布拉克1911年创作的作品《葡萄牙人》（LaPortugaise）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u13",
+          "name": "《有藤椅的静物》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "毕加索1912年作品，结合报纸、玻璃、柠檬片、椅子碎片与真实油布。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "1912年的作品《有藤椅的静物》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u14",
+          "name": "拼贴画（collage）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文下定义：把一块物体粘贴到油画布上的形式。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u15",
+          "name": "粘贴画（papier colle）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文点明为布拉克创作的首幅作品所用技法，与拼贴画并列。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "布拉克创作了他首幅“粘贴画”（papier colle）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u16",
+          "name": "《水果盘和玻璃盘》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "布拉克把两张墙纸贴到油画布上并命名的作品，画中只留实物一部分。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "并把作品命名为《水果盘和玻璃盘》(Fruit Dish and Glass)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u17",
+          "name": "《单簧管》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "布拉克作品，结合报纸碎片、粘贴材料与绘图，图18.04有图证。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "他还创作了其他的作品，如《单簧管》（Still Life withTenora)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u18",
+          "name": "综合立体画派",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "立体主义的下一个阶段，始于1912年，持续到20世纪20年代。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "立体主义画派的下一个阶段是综合立体画派，始于1912年"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u19",
+          "name": "胡安·格里斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：综合立体阶段艺术家，把物体片段嵌入线性构图。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "胡安·格里斯(JuanGris，1887—1927年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u20",
+          "name": "费尔南德·莱热",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：综合立体阶段艺术家，偏好描绘当代生活并融合现实主义技艺。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "费尔南德·莱热(Fernand Leger, 1881—1955 年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u21",
+          "name": "罗伯特·德劳内",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：综合立体阶段艺术家，后成为俄耳甫斯主义领军者。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "罗伯特·德劳内（Robert Delaunay，1885—1941 年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u22",
+          "name": "《城市》（The City）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "莱热1919年的画作，有电线杆、电网、公寓楼与两个行人等构图陈述。",
+          "evidence": [
+            {
+              "line": 72,
+              "quote": "莱热1919年的画作《城市》（The City）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u23",
+          "name": "布莱斯·桑德拉尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：诗人，1918年起与莱热合作写诗并配插图。",
+          "evidence": [
+            {
+              "line": 74,
+              "quote": "诗人布莱斯·桑德拉尔(Blaise Cendrars， 1897—1961年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u24",
+          "name": "《我是凶手》(J'ai tué)",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "桑德拉尔的诗，莱热为其画插图，构图虚实结合。",
+          "evidence": [
+            {
+              "line": 74,
+              "quote": "为布莱斯·桑德拉尔的诗《我是凶手》(J'ai tué)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u25",
+          "name": "彩色印刷术",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "可重复的复制过程；《世界末日》采用它进行复制。",
+          "evidence": [
+            {
+              "line": 74,
+              "quote": "《世界末日》(La fin du monde)采用彩色印刷术进行了复制"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u26",
+          "name": "《苏士酒的酒瓶》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "毕加索1912年作品，几乎全由报纸专栏、墙纸条、标签与彩纸等碎片组成。",
+          "evidence": [
+            {
+              "line": 76,
+              "quote": "1912年《苏士酒的酒瓶》(Bottle of Suze)几乎都是由物体碎片组成"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u27",
+          "name": "《游行》（Parade）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1917年俄罗斯芭蕾舞团的芭蕾舞，毕加索为其设计布景和服装。",
+          "evidence": [
+            {
+              "line": 76,
+              "quote": "芭蕾舞《游行》（Parade）设计的布景和服装"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u28",
+          "name": "《三个音乐家》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "毕加索1921年绘画作品，色彩布局安排得恰到好处。",
+          "evidence": [
+            {
+              "line": 76,
+              "quote": "1921年他的绘画作品《三个音乐家》（Three Musicians）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u29",
+          "name": "俄耳甫斯主义（Orphism）",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "阿波利奈尔勾画的四种立体主义之一，画家从自己创作的元素中作画。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u30",
+          "name": "索尼娅·德拉奈-特克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：德劳内妻子，把俄耳甫斯主义颜色理论引入衣服与纺织品设计。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "索尼娅·德拉奈-特克(SoniaDelaunay-Terk"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u31",
+          "name": "《跨西伯利亚和法国小珍妮的散文》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1913年出版的诗书，桑德拉尔的文本与妻子的画展开，用色与文本搭配。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "《跨西伯利亚和法国小珍妮的散文》(La prose du Transsibérien"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u32",
+          "name": "视觉诗（calligramme）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文下定义：由成像文本组成、图像与诗歌主题相吻合的诗文形式。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "构思一种他自己的诗文形式，叫“视觉诗”（calligramme）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u33",
+          "name": "《文字海洋》（Lettre-Océan）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "阿波利奈尔1914年写成的诗，文本布局复杂，主题为跨大西洋互访。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u34",
+          "name": "约翰纳·德拉克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被引述称《文字海洋》是一种拼贴画。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "正如约翰纳·德拉克（JohannaDrucker）所说"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u35",
+          "name": "《视觉诗》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "阿波利奈尔1916年的书，收录包括《文字海洋》《雨》在内的众多诗篇。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "他1916年的书《视觉诗》里众多诗集中的一篇"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u36",
+          "name": "《雨》（IlPleut）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "《视觉诗》中最出名的诗篇，文字排布像一大片雨水。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "最出名的也许是《雨》（IlPleut），里面文字的排布就像一大片雨水"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u37",
+          "name": "皮埃尔·阿尔伯特-比罗特",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1916—1919年SIC杂志出版人和编辑，推广视觉诗。",
+          "evidence": [
+            {
+              "line": 98,
+              "quote": "皮埃尔·阿尔伯特-比罗特(PierreAlbert-Birot"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u38",
+          "name": "SIC",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1916至1919年期间的先锋派杂志，由阿尔伯特-比罗特出版编辑。",
+          "evidence": [
+            {
+              "line": 98,
+              "quote": "1916 至 1919年期间先锋派杂志SIC的出版人和编辑"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u39",
+          "name": "《诗歌海报》与《诗歌招贴》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "阿尔伯特-比罗特发明的视觉诗形式，采用潦草的广告字体。",
+          "evidence": [
+            {
+              "line": 98,
+              "quote": "《诗歌海报》(poème-affiche)和《诗歌招贴》（poème-pancarte）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u40",
+          "name": "梅森立体主义（Maison Cubiste）",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "雷蒙德·杜尚-维伦的作品；本节只以「见第十七章」方式提及，无展开陈述。",
+          "evidence": [
+            {
+              "line": 100,
+              "quote": "梅森立体主义（Maison Cubiste）（见第十七章）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u41",
+          "name": "布拉格",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；一小部分捷克建筑设计师在此工作。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "在布拉格，有一小部分捷克建筑设计师"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u42",
+          "name": "帕维尔·贾尼亚克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：捷克建筑设计师，1912年撰文主张家具兼具实用与艺术性。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "帕维尔·贾尼亚克(Pavel Janak， 1882—1956年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u43",
+          "name": "《家具和其他物品》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1912年关于家具的文章，贾尼亚克在其中提出家具「在其他更高的精神生活状态上是艺术品」。",
+          "evidence": [
+            {
+              "line": 142,
+              "quote": "1912年一篇关于家具的文章《家具和其他物品》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u44",
+          "name": "布拉格艺术协会（PUD）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "贾尼亚克、古卡尔和乔乔升建立的协会，旨在复兴布拉格装饰艺术工业。",
+          "evidence": [
+            {
+              "line": 142,
+              "quote": "建立了布拉格艺术协会（PragueArtisticWorkshops）（PUD）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u45",
+          "name": "弗雷夫雨果·布鲁内尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "梅尼协会会员，在多个平面项目与酒吧海报中采用切面；译名显有转写混乱。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "弗雷夫雨果·布鲁内尔(Vratislav Hugo Brunner"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u46",
+          "name": "梅尼协会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "雕塑艺术家协会，布鲁内尔为其展览目录页采用切面。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "雕塑艺术家梅尼协会(Mánes Association of PlasticArtists）的会员"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u47",
+          "name": "菲利波·托马索·马里内蒂",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1909年2月在《费加罗报》发表未来主义宣言。",
+          "evidence": [
+            {
+              "line": 146,
+              "quote": "菲利波·托马索·马里内蒂(Filippo TommasoMarinetti"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u48",
+          "name": "未来主义运动",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1909年由马里内蒂在法国发表宣言的运动，旨在获得比意大利更广的受众。",
+          "evidence": [
+            {
+              "line": 146,
+              "quote": "发表了未来主义运动（Futurist movement）宣言"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u49",
+          "name": "《费加罗报》（Le Figaro）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "法国报纸，1909年2月刊登未来主义宣言，受众比意大利更广。",
+          "evidence": [
+            {
+              "line": 146,
+              "quote": "在法国《费加罗报》（Le Figaro)发表了未来主义运动"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u50",
+          "name": "《诗歌号》（Poesia）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "马里内蒂1905年创立的文学杂志，在米兰出版至1909年。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "在1905年他创立了一个文学杂志《诗歌号》（Poesia）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s03-u51",
+          "name": "阿尔贝托·马提尼",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：意大利艺术家和插画家，为《诗歌号》作封面插图。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "插画家阿尔贝托·马提尼（Alberto Martin"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s03-r01",
+          "subject_uid": "ch18-s03-u02",
+          "predicate": "author_of",
+          "object_uid": "ch18-s03-u03",
+          "direction_basis": "原文「阿波利奈尔……在他1913年出版的论文集《立体主义画家》写道」，作者在前。",
+          "evidence": [
+            {
+              "line": 51,
+              "quote": "1913年出版的论文集《立体主义画家》"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r02",
+          "subject_uid": "ch18-s03-u02",
+          "predicate": "name_authority_for",
+          "object_uid": "ch18-s03-u29",
+          "direction_basis": "原文「其中一种他称之为俄耳甫斯立体主义或俄耳甫斯主义」，阿波利奈尔为命名者。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r03",
+          "subject_uid": "ch18-s03-u05",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s03-u08",
+          "direction_basis": "原文「毕加索1906年创作的绘画作品《亚维农的少女》」，作者为主语。",
+          "evidence": [
+            {
+              "line": 55,
+              "quote": "毕加索1906年创作的绘画作品《亚维农的少女》"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r04",
+          "subject_uid": "ch18-s03-u08",
+          "predicate": "contains",
+          "object_uid": "ch18-s03-u09",
+          "direction_basis": "原文「他同时在画中混合了几张抽象的非洲面具」，画为整体、面具为其中成分。",
+          "evidence": [
+            {
+              "line": 55,
+              "quote": "他同时在画中混合了几张抽象的非洲面具"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r05",
+          "subject_uid": "ch18-s03-u13",
+          "predicate": "instantiates",
+          "object_uid": "ch18-s03-u14",
+          "direction_basis": "原文「这种把一块物体粘贴到油画布上的形式叫作『拼贴画』」，作品为该形式的具体实例。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r06",
+          "subject_uid": "ch18-s03-u06",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s03-u17",
+          "direction_basis": "原文「他还创作了其他的作品，如《单簧管》」，创作者为主语。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "他还创作了其他的作品，如《单簧管》（Still Life withTenora)"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r07",
+          "subject_uid": "ch18-s03-u18",
+          "predicate": "successor_of",
+          "object_uid": "ch18-s03-u07",
+          "direction_basis": "原文「立体主义画派的下一个阶段是综合立体画派」，后者在先。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "立体主义画派的下一个阶段是综合立体画派，始于1912年"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r08",
+          "subject_uid": "ch18-s03-u20",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s03-u22",
+          "direction_basis": "原文「莱热1919年的画作《城市》」，作者在前。",
+          "evidence": [
+            {
+              "line": 72,
+              "quote": "莱热1919年的画作《城市》（The City）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r09",
+          "subject_uid": "ch18-s03-u23",
+          "predicate": "text_author_of",
+          "object_uid": "ch18-s03-u24",
+          "direction_basis": "原文「布莱斯·桑德拉尔的诗《我是凶手》」，诗的作者为桑德拉尔。",
+          "evidence": [
+            {
+              "line": 74,
+              "quote": "为布莱斯·桑德拉尔的诗《我是凶手》(J'ai tué)"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r10",
+          "subject_uid": "ch18-s03-u24",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s03-u20",
+          "direction_basis": "原文「费尔南德·莱热为布莱斯·桑德拉尔的诗……画插图」，诗在前、绘者在后。",
+          "evidence": [
+            {
+              "line": 74,
+              "quote": "起初，费尔南德·莱热为布莱斯·桑德拉尔的诗《我是凶手》"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r11",
+          "subject_uid": "ch18-s03-u05",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s03-u26",
+          "direction_basis": "原文「1912年《苏士酒的酒瓶》……」，紧接「毕加索并没有进入插画界」一节，作者为毕加索。",
+          "evidence": [
+            {
+              "line": 76,
+              "quote": "1912年《苏士酒的酒瓶》(Bottle of Suze)几乎都是由物体碎片组成"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r12",
+          "subject_uid": "ch18-s03-u30",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s03-u31",
+          "direction_basis": "原文「她还为诗集设计抽象的装订……《跨西伯利亚和法国小珍妮的散文》」，设计者为主语。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "她是第一个将俄甫耳斯主义的一些颜色理论运用到衣服和纺织品设计的"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r13",
+          "subject_uid": "ch18-s03-u02",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s03-u32",
+          "direction_basis": "原文「构思一种他自己的诗文形式，叫『视觉诗』」，构思者为主语。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "构思一种他自己的诗文形式，叫“视觉诗”（calligramme）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r14",
+          "subject_uid": "ch18-s03-u33",
+          "predicate": "instantiates",
+          "object_uid": "ch18-s03-u32",
+          "direction_basis": "原文「他其中一篇写自1914年名为『文字海洋』的诗」，该诗为视觉诗的具体一篇。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r15",
+          "subject_uid": "ch18-s03-u35",
+          "predicate": "includes_unit",
+          "object_uid": "ch18-s03-u36",
+          "direction_basis": "原文「『文字海洋』是……纳入他1916年的书《视觉诗》里众多诗集中的一篇」，书为整体。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "他1916年的书《视觉诗》里众多诗集中的一篇"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r16",
+          "subject_uid": "ch18-s03-u37",
+          "predicate": "publisher_of",
+          "object_uid": "ch18-s03-u38",
+          "direction_basis": "原文称阿尔伯特-比罗特是「先锋派杂志SIC的出版人和编辑」。",
+          "evidence": [
+            {
+              "line": 98,
+              "quote": "1916 至 1919年期间先锋派杂志SIC的出版人和编辑"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r17",
+          "subject_uid": "ch18-s03-u42",
+          "predicate": "member_of",
+          "object_uid": "ch18-s03-u44",
+          "direction_basis": "原文「贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会」，创始人属于该协会。",
+          "evidence": [
+            {
+              "line": 142,
+              "quote": "建立了布拉格艺术协会（PragueArtisticWorkshops）（PUD）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r18",
+          "subject_uid": "ch18-s03-u48",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s03-u47",
+          "direction_basis": "原文「马里内蒂……发表了未来主义运动宣言」，运动由马里内蒂引入。",
+          "evidence": [
+            {
+              "line": 146,
+              "quote": "发表了未来主义运动（Futurist movement）宣言"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r19",
+          "subject_uid": "ch18-s03-u48",
+          "predicate": "published_by",
+          "object_uid": "ch18-s03-u49",
+          "direction_basis": "原文「在法国《费加罗报》发表了未来主义运动宣言」，宣言为主语、报纸为出版载体。",
+          "evidence": [
+            {
+              "line": 146,
+              "quote": "在法国《费加罗报》（Le Figaro)发表了未来主义运动"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s03-r20",
+          "subject_uid": "ch18-s03-u50",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s03-u51",
+          "direction_basis": "原文「封面插图是由……阿尔贝托·马提尼所作」，杂志在前、插图作者在后。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s03-f01",
+          "caption_no": "18.04",
+          "caption_line": 68,
+          "caption_quote": "图18.04：乔治·布拉克，《单簧管》，1913年。",
+          "image": "images/6fdf4d2a7e003cee735331515b4c32f78a87f46f747e46c34ff13135a60fc1ba.jpg",
+          "shows": "布拉克《单簧管》拼贴画，结合报纸碎片与粘贴材料，支撑综合立体阶段「更易理解」的陈述。",
+          "linked_uids": [
+            "ch18-s03-u17"
+          ]
+        },
+        {
+          "fid": "ch18-s03-f02",
+          "caption_no": "18.05",
+          "caption_line": 79,
+          "caption_quote": "图18.05：巴布罗·毕加索，《苏士酒的酒瓶》，1912年。版权信息：© SuperStock/SuperStock.© Succession Picasso/DACS, London 2014",
+          "image": "images/178affd17990829b068c1cf4a2069811b9f629e51331427e0e5aabf2cec18fd7.jpg",
+          "shows": "毕加索《苏士酒的酒瓶》剪贴画，报纸、墙纸与酒瓶标签碎片可辨，对应「装饰性趋势」。",
+          "linked_uids": [
+            "ch18-s03-u26"
+          ]
+        },
+        {
+          "fid": "ch18-s03-f03",
+          "caption_no": "18.06",
+          "caption_line": 85,
+          "caption_quote": "图18.06：索尼娅·德拉奈-特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913年。版权信息：The Wolfsonian - Florida International University,Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,87.799.2.1, Photo: David Almeida",
+          "image": "images/75f0ecc999eb26318f2fd4373a31d7ad5dfdc2cd80194d094d00014048b3cc2f.jpg",
+          "shows": "索尼娅·德拉奈-特克与桑德拉尔《跨西伯利亚和法国小珍妮的散文》书内页，展示水彩、地图与多变字体。",
+          "linked_uids": [
+            "ch18-s03-u30",
+            "ch18-s03-u31"
+          ]
+        },
+        {
+          "fid": "ch18-s03-f04",
+          "caption_no": "18.07",
+          "caption_line": 94,
+          "caption_quote": "图18.07：纪尧姆·阿波利奈尔，“雨”，《视觉诗》，1916年。版权信息：Beinecke Rare Book and Manuscript Library, YaleUniversity",
+          "image": "images/c7ccad008d5ca4d945d86185350ab9c11c72434399e34622ff491bd08b005aa6.jpg",
+          "shows": "阿波利奈尔《雨》的视觉诗页面，文字排布如雨水，对应《视觉诗》「更世俗化和多变」。",
+          "linked_uids": [
+            "ch18-s03-u35",
+            "ch18-s03-u36"
+          ]
+        },
+        {
+          "fid": "ch18-s03-f05",
+          "caption_no": "18.08",
+          "caption_line": 136,
+          "caption_quote": "图18.08：皮埃尔·阿尔伯特·比罗特，海报诗，《月亮诗集》，1924年。",
+          "image": null,
+          "shows": "阿尔伯特-比罗特的海报诗《月亮诗集》，采用潦草广告字体，对应其对实验性排版的贡献。",
+          "linked_uids": [
+            "ch18-s03-u37",
+            "ch18-s03-u38"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "L102—L134 为法文诗行转写，多处严重失真（如「Le pote au n'est pastrès droit」「ZSZSZS」），无法逐字复原为可读诗文；精读卡不据此建知识元。",
+          "evidence": [
+            {
+              "line": 104,
+              "quote": "Le pote au n'est pastrès droit"
+            }
+          ]
+        },
+        {
+          "kind": "figure_asset_gap",
+          "note": "图18.08只有图注行（L136）与诗行残片，工作单 image 为 null、asset_exists 为 false，本地无图片资产；仍按工作单登记该图。",
+          "evidence": [
+            {
+              "line": 136,
+              "quote": "图18.08：皮埃尔·阿尔伯特·比罗特，海报诗"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "人名「弗雷夫雨果·布鲁内尔(Vratislav Hugo Brunner)」中文译写疑有串行，括注才是可识别姓名；按原文保留，decision 记 pending。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "弗雷夫雨果·布鲁内尔(Vratislav Hugo Brunner"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "原文说瓦克塞尔「可能不经意间提供了这一术语」，是对「立体主义」命名来源的推测，不作确定结论。",
+          "evidence": [
+            {
+              "line": 57,
+              "quote": "可能不经意间提供了这一术语"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "原文称「马拉美的《骰子一掷》很显然是这本书的先例」，但《骰子一掷》已登记在 ch18-s01，跨小节不建边；受控谓词亦无「先例」可跨节承载。",
+          "evidence": [
+            {
+              "line": 87,
+              "quote": "马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "同一诗作正文作《骰子一掷，不会改变偶然》，此处又简称《骰子一掷》；同一对象在本节出现两种称名，不合并为独立知识元。",
+          "evidence": [
+            {
+              "line": 87,
+              "quote": "马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s04",
+      "title": "SOMMAIRE",
+      "heading_line": 164,
+      "span": [
+        164,
+        165
+      ],
+      "read": {
+        "paragraphs_read": 0,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "empty_section",
+          "note": "该节工作单 text_status=empty、paragraphs=0、figures=0，转写中只有标题「SOMMAIRE」（目录页），没有正文可供逐字精读，故不建任何知识元与关系。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "SOMMAIRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s05",
+      "title": "PAOLE L 2 \\$T 8",
+      "heading_line": 166,
+      "span": [
+        166,
+        169
+      ],
+      "read": {
+        "paragraphs_read": 1,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "该节仅一行法文残片，含「Le trs e'cock du \" Figare \"」等失真词，疑为《费加罗报》图注或目录串入正文；无可指认且有实质陈述的对象，故不建知识元。",
+          "evidence": [
+            {
+              "line": 168,
+              "quote": "Le trs e'cock du \" Figare \""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s06",
+      "title": "PAOCS 4, 5 8T 8",
+      "heading_line": 170,
+      "span": [
+        170,
+        175
+      ],
+      "read": {
+        "paragraphs_read": 2,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "两行均为法文目录式条目，人名与刊名（如「Jucm Da Saaas」）严重失真且无谓词陈述，无法可靠指认对象；不据残片建知识元。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "Lo monds rekgiecs : Ls disaotusiom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s07",
+      "title": "Le Futurisme",
+      "heading_line": 176,
+      "span": [
+        176,
+        179
+      ],
+      "read": {
+        "paragraphs_read": 1,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s07-u01",
+          "name": "马里内蒂（M. Marineti）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "残片中可辨出「M. Marineti」这一人名，但整句法文失真，仅有宣言式 Opening 陈述。",
+          "evidence": [
+            {
+              "line": 178,
+              "quote": "M. Marineti le joupe isalica"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "该节正文为严重失真的法文宣言残片（「le joupe isalica es antétieérs oo eontanos」等无法复原），仅人名可辨，故该人物记 pending 而非 admit。",
+          "evidence": [
+            {
+              "line": 178,
+              "quote": "M. Marineti le joupe isalica es antétieérs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s08",
+      "title": "Manifesto du Futuriams",
+      "heading_line": 180,
+      "span": [
+        180,
+        225
+      ],
+      "read": {
+        "paragraphs_read": 22,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s08-u01",
+          "name": "未来主义宣言（Manifesto）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "有标题并有编号条目（1.—10.）；但标题拼写失真、法文正文难以逐字复原。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "Manifesto du Futuriams"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s08-u02",
+          "name": "速度（vitesse）",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject_matter",
+          "decision": "pending",
+          "type_basis": "原文作「vilosse omnipréseate」，可辨为「无处不在的速度」，但拼写失真。",
+          "evidence": [
+            {
+              "line": 196,
+              "quote": "vilosse omnipréseate"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s08-u03",
+          "name": "战争（guerre）",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "原文作「gloriher la puerre」，可辨为「歌颂战争」，事件属性与拼写均待核。",
+          "evidence": [
+            {
+              "line": 198,
+              "quote": "Noas vslous gloriher la puerre"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s08-r01",
+          "subject_uid": "ch18-s08-u01",
+          "predicate": "has_subject",
+          "object_uid": "ch18-s08-u02",
+          "direction_basis": "宣言以编号条目陈述「我们生活在对速度的…赞美中」，宣言为主体、速度为其主题。",
+          "evidence": [
+            {
+              "line": 196,
+              "quote": "vilosse omnipréseate"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "整段法文宣言严重失真（如「Nous venlons chanter Tamsour du danger」「Tzavoanie flévrruse」），无法逐字复原，故仅登记可辨对象并记 pending。",
+          "evidence": [
+            {
+              "line": 182,
+              "quote": "Nous venlons chanter Tamsour du danger"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "标题拼作「Manifesto du Futuriams」，与本章其他处「Futurisme／Futurismo」不一致，属转写或排印差异，不代为改正。",
+          "evidence": [
+            {
+              "line": 180,
+              "quote": "Manifesto du Futuriams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s09",
+      "title": "Les Courses",
+      "heading_line": 226,
+      "span": [
+        226,
+        231
+      ],
+      "read": {
+        "paragraphs_read": 2,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "该节仅两行赛马结果与报纸名残片（「Courses à Vinceunts」「Gagnants du Figaro」），无实质陈述的对象，故不建知识元与关系。",
+          "evidence": [
+            {
+              "line": 228,
+              "quote": "Gagnants du Figaro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s10",
+      "title": "À Travers Paris",
+      "heading_line": 232,
+      "span": [
+        232,
+        243
+      ],
+      "read": {
+        "paragraphs_read": 5,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s10-u01",
+          "name": "保加利亚国王",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "残片中「Le ri des Bulgares」可辨为保加利亚国王，其委托行为有陈述但拼写失真。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "Le ri des Bulgares a chargé M. Stancios"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s10-u02",
+          "name": "M. Stancios",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "可指认为保加利亚驻巴黎的使节，受托献花圈并致哀；译名与拼写失真。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "M. Stancios, maanisre de Bulgarie à Paris"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s10-u03",
+          "name": "巴黎",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "pending",
+          "type_basis": "「à Paris」可辨为地点，但整句法文失真，仅作语境登记。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "maanisre de Bulgarie à Paris"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s10-u04",
+          "name": "让·里什潘（M. Jean Richepina）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "残片称其周四在穹顶下入场，姓名拼写失真。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "M.Jean Richepina faitjeudi son eniréa"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s10-u05",
+          "name": "拿破仑",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "原文以「Depais Napoléon」作时间参照，称此后门厅长期有某种惯例。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "Depais Napoléon , il ya inajours"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s10-u06",
+          "name": "艾蒂安·拉米（M. Elienne Lamy）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "残片提及此人三年前来访的场景，姓名拼写失真。",
+          "evidence": [
+            {
+              "line": 240,
+              "quote": "quand M. Elienne Lamy viut prendre sasco"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s10-u07",
+          "name": "学院（l'Institut）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "残片提到其秘书向战争部交涉以避免类似事件，机构边界与译名待核。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "Le rtérétaire de Tlnslitut"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s10-r01",
+          "subject_uid": "ch18-s10-u02",
+          "predicate": "commissioned_by",
+          "object_uid": "ch18-s10-u01",
+          "direction_basis": "原文「国王委托M. Stancios」，受委托者在前作主语、委托者在后，故用 commissioned_by。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "Le ri des Bulgares a chargé M. Stancios"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s10-r02",
+          "subject_uid": "ch18-s10-u05",
+          "predicate": null,
+          "object_uid": "ch18-s10-u04",
+          "direction_basis": "原文「自拿破仑以来……一直有」，是时间先后加惯例沿袭；受控67谓词无对应条目，不挪用 related_to。",
+          "evidence": [
+            {
+              "line": 238,
+              "quote": "Depais Napoléon , il ya inajours"
+            }
+          ],
+          "predicate_gap_note": "缺「以历史人物为惯例起点／先例」谓词；predecessor_of 只表前后相继，不表惯例延续，故留空。"
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "整节法文报纸专栏严重失真（「maanisre」「Tlnslitut」「minialère do la girre」等），人名只能按残片近似指认，全部记 pending，不据以作确定陈述。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "M. Stancios, maanisre de Bulgarie à Paris"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s11",
+      "title": "8. DB VILLEMRASANT Poadal ear",
+      "heading_line": 244,
+      "span": [
+        244,
+        331
+      ],
+      "read": {
+        "paragraphs_read": 27,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s11-u01",
+          "name": "菲利波·托马索·马里内蒂",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：策划推广未来主义，写《未来主义文学的技术宣言》并加入法西斯党。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "马里内蒂呼吁破坏语法，独家采用不定式"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u02",
+          "name": "翁贝托·薄邱尼",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被马里内蒂招募的意大利艺术家，创作抽象雕塑「拳头」。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "他招募了一群意大利艺术家，包括翁贝托·薄邱尼"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u03",
+          "name": "卡洛·卡拉",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被招募的意大利艺术家，被鼓励创作油画、雕塑、音乐。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "卡洛·卡拉（CarloCarrà,1881—1966年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u04",
+          "name": "路易吉·卢梭罗",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被招募的意大利艺术家。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "路易吉·卢梭罗（LuigiRussolo,1885—1947年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u05",
+          "name": "贾科莫·巴拉",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被招募的艺术家，后专注服装与装饰艺术。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "贾科莫·巴拉(GiacomoBalla,，1895—1911年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u06",
+          "name": "基诺·塞维里尼",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被招募的意大利艺术家。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "基诺·塞维里尼（GinoSeverini，1883—1966年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u07",
+          "name": "《运动的皮带》(Leash in Motion)",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "巴拉1912年创作的作品，原文接着说他随后专注服装与装饰艺术。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "巴拉在1912 创作的《运动的皮带》(Leash in Motion)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u08",
+          "name": "安东尼奥·圣埃利亚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：有远见架构的核心，由马里内蒂带入未来主义领域。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "安东尼奥·圣埃利亚(Antonio Sant’Elia，1888—1916年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u09",
+          "name": "《未来派建筑的宣言》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "圣埃利亚的宣言，由马里内蒂大量剪辑，呼吁建筑源自最先进的技术与科学。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "安东尼奥的“未来派建筑的宣言”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u10",
+          "name": "马里奥·奇通",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其图纸补充了圣埃利亚的城市愿景。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "马里奥·奇通（MarioChiattone，1891—1957年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u11",
+          "name": "弗吉尔奥·马奇",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：圣埃利亚死后短暂延续其城市愿景。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "弗吉尔奥·马奇(Virgilio Marchi,1895—1960年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u12",
+          "name": "《未来主义文学的技术宣言》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "马里内蒂1912年写的技术宣言，呼吁破坏语法、废除副词形容词。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "写于1912年的《未来主义文学的技术宣言》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u13",
+          "name": "自由词（parole in libertà）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文引入的概念，又称「words in liberty」，是对马里内蒂实验的描述。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "词位假释（parole in libertà）或称为“自由词”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u14",
+          "name": "同时性",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "源自立体派和俄耳甫斯流派，马里内蒂用它指当代体验多种感觉的状态。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "马里内蒂宣称未来主义代表了速度和同时性的新感性"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u15",
+          "name": "Zang Tumb Tumb",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "马里内蒂的著作，1912年开始、1914年最终发布，展示其新排版技术。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "马里内蒂首次在他的著作 Zang Tumb Tumb中展示他的新排版技术"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u16",
+          "name": "巴尔干战争",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "一次性历史事件；Zang Tumb Tumb 讲述其间保加利亚人围攻阿德里亚诺波利斯。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "内容是巴尔干战争期间保加利亚人围攻土耳其阿德里亚诺波利斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u17",
+          "name": "《在晚上，躺在床上，她阅读着来自前方她的炮兵的信》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1919年的诗，马里内蒂在其中扩展「嘈杂」文本并打碎传统排版页面。",
+          "evidence": [
+            {
+              "line": 302,
+              "quote": "在1919年题为“在晚上，躺在床上，她阅读着来自前方她的炮兵的信”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u18",
+          "name": "《未来主义自由之言》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "截至1919年出版的视觉诗诗集，表明未来主义距离传统印刷内容有多远。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "《未来主义自由之言》(Les mots en libertéfuturistes)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u19",
+          "name": "乔凡尼·帕皮尼",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1913年初与索菲奇共同开创《拉谢巴》报纸。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "乔凡尼·帕皮尼（Giovanni Papini,1881—1956年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u20",
+          "name": "阿尔登格·索菲奇",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：与帕皮尼创办《拉谢巴》，创作视觉诗与无文字照片。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "阿尔登格·索菲奇（Ardengo"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u21",
+          "name": "《拉谢巴》(Lacerba)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "文化和政治报纸，1913年创刊、持续到1915年，刊发未来主义宣言。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "开创了一份文化和政治报纸《拉谢巴》(Lacerba）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u22",
+          "name": "弗朗切斯科·坎吉洛",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：「自由词图像」的创作者，为《拉谢巴》供稿。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "弗朗切斯科·坎吉洛（FrancescoCangiullo，1884—1976 年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u23",
+          "name": "《合唱女郎》(Chorus Girls)",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1915年的一组无文字照片，坎吉洛用字母组合成跳舞人物轮廓。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "在“合唱女郎”（Chorus Girls）中，一组 1915年的无文字照片"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u24",
+          "name": "《咖啡协奏曲：惊喜字母表》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "坎吉洛1919年出版的书，其中创作了更多动画的自由文字式图片。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "《咖啡协奏曲：惊喜字母表》（Caffe"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u25",
+          "name": "《BIF & ZF + 18: 同时性和抒情化学》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "索菲奇1915年出版的著作，转载了「在车站的自助餐」。",
+          "evidence": [
+            {
+              "line": 320,
+              "quote": "他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u26",
+          "name": "《在车站的自助餐》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "索菲奇的视觉诗，含咖啡杯、燃烧香烟与报纸，多种字体印刷「黎明」消息。",
+          "evidence": [
+            {
+              "line": 320,
+              "quote": "他的视觉诗“在车站的自助餐”(Al Buffet della Stazione)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u27",
+          "name": "「拳头」（TheFist）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "薄邱尼的抽象雕塑，马里内蒂将其修改为向前伸出的紧握拳头用于文具设计。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "基于薄邱尼抽象雕塑“拳头”（TheFist）的动态版本"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u28",
+          "name": "法西斯党派",
+          "type": "政治主体",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有明确政治纲领的党派；未来主义第二阶段中马里内蒂加入该党。",
+          "evidence": [
+            {
+              "line": 330,
+              "quote": "马里内蒂加入了法西斯党派"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s11-u29",
+          "name": "未来主义的第二阶段",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "一战结束后的阶段，有起止背景与马里内蒂的政治转向陈述。",
+          "evidence": [
+            {
+              "line": 330,
+              "quote": "在被称为未来主义的第二阶段"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s11-r01",
+          "subject_uid": "ch18-s11-u08",
+          "predicate": "author_of",
+          "object_uid": "ch18-s11-u09",
+          "direction_basis": "原文「由马里内蒂大量剪辑的安东尼奥的『未来派建筑的宣言』」，安东尼奥为作者。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "安东尼奥的“未来派建筑的宣言”"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r02",
+          "subject_uid": "ch18-s11-u08",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s11-u01",
+          "direction_basis": "原文「他是由马里内蒂带入未来主义领域的人」，带入者为主语来源。",
+          "evidence": [
+            {
+              "line": 285,
+              "quote": "他是由马里内蒂带入未来主义领域的人"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r03",
+          "subject_uid": "ch18-s11-u01",
+          "predicate": "author_of",
+          "object_uid": "ch18-s11-u12",
+          "direction_basis": "原文「在他写于1912年的《未来主义文学的技术宣言》中，马里内蒂呼吁……」。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "写于1912年的《未来主义文学的技术宣言》"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r04",
+          "subject_uid": "ch18-s11-u13",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s11-u01",
+          "direction_basis": "原文「随后，他介绍了……的概念」，介绍者为马里内蒂。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "随后，他介绍了词位假释（parole in libertà）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r05",
+          "subject_uid": "ch18-s11-u01",
+          "predicate": "author_of",
+          "object_uid": "ch18-s11-u15",
+          "direction_basis": "原文「马里内蒂首次在他的著作 Zang Tumb Tumb 中展示」，作者在前。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "马里内蒂首次在他的著作 Zang Tumb Tumb中展示他的新排版技术"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r06",
+          "subject_uid": "ch18-s11-u15",
+          "predicate": "has_subject",
+          "object_uid": "ch18-s11-u16",
+          "direction_basis": "原文「这本书讲述了一个故事，内容是巴尔干战争期间……」，书为主体、战争为主题。",
+          "evidence": [
+            {
+              "line": 300,
+              "quote": "内容是巴尔干战争期间保加利亚人围攻土耳其阿德里亚诺波利斯"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r07",
+          "subject_uid": "ch18-s11-u01",
+          "predicate": "author_of",
+          "object_uid": "ch18-s11-u17",
+          "direction_basis": "原文「在1919年题为……的诗歌中」，紧接着以「他扩展了他创作『嘈杂』文本的渴望」指代马里内蒂。",
+          "evidence": [
+            {
+              "line": 302,
+              "quote": "在1919年题为“在晚上，躺在床上，她阅读着来自前方她的炮兵的信”"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r08",
+          "subject_uid": "ch18-s11-u21",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s11-u19",
+          "direction_basis": "原文「乔凡尼·帕皮尼和……索菲奇开创了一份文化和政治报纸《拉谢巴》」。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "乔凡尼·帕皮尼（Giovanni Papini,1881—1956年）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r09",
+          "subject_uid": "ch18-s11-u22",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s11-u23",
+          "direction_basis": "原文「在『合唱女郎』……坎吉洛用字母组合成跳舞的人物轮廓」，创作者为主语。",
+          "evidence": [
+            {
+              "line": 312,
+              "quote": "坎吉洛用字母组合成跳舞的人物轮廓"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r10",
+          "subject_uid": "ch18-s11-u20",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s11-u26",
+          "direction_basis": "原文「他的视觉诗『在车站的自助餐』」，索菲奇为作者。",
+          "evidence": [
+            {
+              "line": 320,
+              "quote": "他的视觉诗“在车站的自助餐”(Al Buffet della Stazione)"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r11",
+          "subject_uid": "ch18-s11-u02",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s11-u27",
+          "direction_basis": "原文「基于薄邱尼抽象雕塑『拳头』的动态版本」，雕塑作者为薄邱尼。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "基于薄邱尼抽象雕塑“拳头”（TheFist）的动态版本"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s11-r12",
+          "subject_uid": "ch18-s11-u01",
+          "predicate": null,
+          "object_uid": "ch18-s11-u02",
+          "direction_basis": "原文「他招募了一群意大利艺术家，包括翁贝托·薄邱尼」，马里内蒂为施动者。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "他招募了一群意大利艺术家，包括翁贝托·薄邱尼"
+            }
+          ],
+          "predicate_gap_note": "缺「人物招募人物成为团体成员」谓词；member_of 只能记已成立关系，不能记招募动作。"
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s11-f01",
+          "caption_no": "18.09",
+          "caption_line": 270,
+          "caption_quote": "图18.09：菲利波·托马索·马里内蒂，《费加罗报》上的“未来主义宣言”，1909年2月20日。",
+          "image": null,
+          "shows": "《费加罗报》上的未来主义宣言版面，对应1909年2月20日发表宣言的正文陈述。",
+          "linked_uids": [
+            "ch18-s11-u01"
+          ]
+        },
+        {
+          "fid": "ch18-s11-f02",
+          "caption_no": "18.10",
+          "caption_line": 275,
+          "caption_quote": "图18.10：阿尔贝托·马提尼，诗歌号，第4期，封面，1905年。",
+          "image": "images/549627de4bfcdaffc50dd8ad7baf4f0f1d354a0812f7dadb9c2b2178786d0235.jpg",
+          "shows": "马提尼为《诗歌号》第4期所作封面，描绘裸体女人杀死雌雄同体怪物，对应「新诗歌战胜旧文化」。",
+          "linked_uids": []
+        },
+        {
+          "fid": "ch18-s11-f03",
+          "caption_no": "18.11",
+          "caption_line": 288,
+          "caption_quote": "图18.11：安东尼奥·圣埃利亚，飞机和带有电梯的火车站，约 1914 年",
+          "image": "images/853770596c85ee7f7f37ce6101dcd97e1a5b93474bb6d4b0b741579cc59c778b.jpg",
+          "shows": "圣埃利亚的飞机和带电梯的火车站图，用于说明其适应汽车与飞机的城市愿景。",
+          "linked_uids": [
+            "ch18-s11-u08"
+          ]
+        },
+        {
+          "fid": "ch18-s11-f04",
+          "caption_no": "18.12",
+          "caption_line": 294,
+          "caption_quote": "图 18.12：菲利波·托马索·马里内蒂，Zang Tumb Tumb，封面，1914年。",
+          "image": "images/a066e0b65bcb77eddf6836f8483797d50a4413d717145db34f9c25256bae1e24.jpg",
+          "shows": "Zang Tumb Tumb 封面，对应1914年出版与「混合字体和字号」的排版技术。",
+          "linked_uids": [
+            "ch18-s11-u15"
+          ]
+        },
+        {
+          "fid": "ch18-s11-f05",
+          "caption_no": "18.13",
+          "caption_line": 305,
+          "caption_quote": "图18.13：菲利波·托马索·马里内蒂，“在晚上，躺在床上，她阅读着来自前方的她的炮兵的信”1919年。版权信息： Beinecke Rare Book and Manuscript Library, YaleUniversity. © DACS 2014",
+          "image": "images/480be9b0b583383d417d39904e864445210c694c66319502c49851aa700fa118.jpg",
+          "shows": "马里内蒂1919年诗「在晚上……」的页面，融合语言、声音与混乱形状，接近立体派拼贴。",
+          "linked_uids": [
+            "ch18-s11-u17"
+          ]
+        },
+        {
+          "fid": "ch18-s11-f06",
+          "caption_no": "18.14",
+          "caption_line": 310,
+          "caption_quote": "图18.14：乔凡尼帕皮尼和索菲奇，《拉谢巴》，封面，1914年。版权信息： Beinecke Rare Book and Manuscript Library, YaleUniversity",
+          "image": "images/c586b0b673f6a249d8766153f63ba09b1898466c749beb428cfb9b8e6729e94c.jpg",
+          "shows": "帕皮尼与索菲奇《拉谢巴》封面，对应1913年创刊并刊发未来主义宣言。",
+          "linked_uids": [
+            "ch18-s11-u21",
+            "ch18-s11-u19",
+            "ch18-s11-u20"
+          ]
+        },
+        {
+          "fid": "ch18-s11-f07",
+          "caption_no": "18.15",
+          "caption_line": 315,
+          "caption_quote": "图18.15：弗朗切斯科·坎吉洛，《咖啡协奏曲：惊喜字母表》，第 1919页。",
+          "image": "images/894fd2223f05cdae59af5295d6d1ac172c092a4c7b2e331b911ba908ea9d5a38.jpg",
+          "shows": "坎吉洛《咖啡协奏曲：惊喜字母表》书页，对应其动画式自由文字图片。",
+          "linked_uids": [
+            "ch18-s11-u24"
+          ]
+        },
+        {
+          "fid": "ch18-s11-f08",
+          "caption_no": "18.16",
+          "caption_line": 323,
+          "caption_quote": "图18.16：阿尔登格·索菲奇，在车站的自助餐，拉谢巴，1914年。",
+          "image": "images/a0988fd908a888527e35b252d8cc1d9c4e4ad6c60e8e45607602c4c4d33a0703.jpg",
+          "shows": "索菲奇「在车站的自助餐」，含咖啡杯与多种字体，对应其与立体派拼贴最接近的陈述。",
+          "linked_uids": [
+            "ch18-s11-u26",
+            "ch18-s11-u20"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "L246—L268 为法文报纸专栏残片（「Guyon, surésident de Sabre」「Uno admirablo six-cyiindres Lorraine Detric」），与随后中文正文混杂，不据此建知识元。",
+          "evidence": [
+            {
+              "line": 252,
+              "quote": "Guyon, surésident de Sabre"
+            }
+          ]
+        },
+        {
+          "kind": "figure_asset_gap",
+          "note": "图18.09只有图注行（L270），工作单 image 为 null、asset_exists 为 false，本地无图片资产；仍按工作单登记该图。",
+          "evidence": [
+            {
+              "line": 270,
+              "quote": "图18.09：菲利波·托马索·马里内蒂"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "贾科莫·巴拉的括注生卒年写作「1895—1911年」，与其1912年作品及后文活动矛盾，显系转写错误；保留原文不代改。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "贾科莫·巴拉(GiacomoBalla,，1895—1911年）"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "原文说马里内蒂「把这场运动视作一个活跃的艺术家连贯组织，尽管并非如此」；作者自述与叙述者的判断并列，不合并为事实。",
+          "evidence": [
+            {
+              "line": 326,
+              "quote": "他把这场运动视作一个活跃的艺术家连贯组织，尽管并非如此"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s12",
+      "title": "俄国的未来主义",
+      "heading_line": 332,
+      "span": [
+        332,
+        362
+      ],
+      "read": {
+        "paragraphs_read": 13,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s12-u01",
+          "name": "俄国象征主义",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "19世纪末20世纪初影响俄国诗歌与艺术的运动，有诗人与画家代表。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "俄国象征主义诗人如瓦列里·布赖森"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u02",
+          "name": "瓦列里·布赖森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：俄国象征主义诗人，对神秘主义感兴趣。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "瓦列里·布赖森（Valery Bryusov)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u03",
+          "name": "安德烈·别雷",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：俄国象征主义诗人，对神秘主义感兴趣。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "安德烈·别雷(Andrey Bely)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u04",
+          "name": "亚历山大·勃洛克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：俄国象征主义诗人，对神秘主义感兴趣。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "亚历山大·勃洛克（AlexandrBlok）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u05",
+          "name": "帕维尔·库兹涅佐夫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：画家，其作品影响俄国象征主义诗人。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "画家帕维尔·库兹涅佐夫(Pavel Kuznetsov,1878—1968年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u06",
+          "name": "尼古拉·米尔托",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：画家，其作品影响俄国象征主义诗人。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "尼古拉·米尔托（NikolaiMilioti,1875—1943年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u07",
+          "name": "艺术世界集团（Mir Iskusstva）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有领军人物与经理的艺术家集团，关注并回应欧洲新潮流。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "米尔·伊斯库斯瓦（Mir Iskusstva）或艺术世界集团"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u08",
+          "name": "亚历山大·伯尼斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：艺术世界集团的领军人物艺术家。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "领军人物艺术家亚历山大·伯尼斯（AlexanderBenois，1870—1960年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u09",
+          "name": "谢尔盖·列夫（Sergei Diaghilev）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "pending",
+          "type_basis": "原文以「经理谢尔盖·列夫(Sergei Diaghilev)」指称，中文译名与括注不符，指称待核。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "经理谢尔盖·列夫(Sergei Diaghilev)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u10",
+          "name": "谢尔盖·希丘金",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：最早购买马蒂斯野兽派与毕加索早期立体派作品的收藏家。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "俄罗斯的谢尔盖·希丘金(Sergei Shchukin)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u11",
+          "name": "伊万·莫罗索夫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：最早购买野兽派与立体派作品的收藏家。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "伊万·莫罗索夫（Ivan Morosov）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u12",
+          "name": "纳塔莉亚·贡查诺娃",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：画家，回归俄国民间艺术主题，发起辐射主义。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "画家纳塔莉亚·贡查诺娃（NataliaGoncharova，1881—1962年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u13",
+          "name": "米哈伊尔·拉里奥诺夫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：画家，与贡查诺娃共同发起辐射主义。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "米哈伊尔·拉里奥诺夫（Mikhail Larionov, 1881—1964年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u14",
+          "name": "卡齐米尔·马勒维奇",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：三人中采用立体主义技法最多，越来越抽象地画农民工作。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "卡齐米尔·马勒维奇(Kazimir Malevich， 1878—1935 年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u15",
+          "name": "辐射主义（Luchizm）",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "贡查诺娃与拉里奥诺夫1913年发起的运动，用「辐射」描述对象与形式射出的光线。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "发起了一场被称为辐射主义（Luchizm）的运动"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u16",
+          "name": "《拴着皮带的狗》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "巴拉的作品，在此仅作为贡查诺娃画骑车人的参照被提及，无独立展开。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "用她自己的版本诠释了巴拉的《拴着皮带的狗》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u17",
+          "name": "海琳斯（Hylaeans）",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "先锋派诗人与画家的主要团体，以与黑海附近希腊人祖先的关系自名。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "自称为“海琳斯”（Hylaeans）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u18",
+          "name": "苏珊·康普顿",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：被引述解释「海琳斯」想联结原始根源。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "正如苏珊·康普顿（Susan Compton）指出"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u19",
+          "name": "大卫·波里克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：海琳斯成员、画家与评论家，后去日本与美国。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "画家、评论家大卫·波里克（David Burliuk，1882—1967 年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u20",
+          "name": "弗拉基米尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认为大卫·波里克之兄弟、艺术家，生卒年有陈述。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "他的兄弟，艺术家弗拉基米尔（Vladimir,1886—1917年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u21",
+          "name": "弗拉基米尔·马雅可夫斯基",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：海琳斯成员，20世纪20年代成为革命的诗意代言人。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "弗拉基米尔·马雅可夫斯基(VladimirMayakovsky"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u22",
+          "name": "韦利米尔·赫列勃尼科夫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：海琳斯成员，对俄语语言结构感兴趣并发明 zaum。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "韦利米尔·赫列勃尼科夫（Velimir Khlebnikov"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u23",
+          "name": "阿列克谢·克鲁乔内赫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：海琳斯成员，发明 zaum 并与艺术家合作限量版书。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "阿列克谢·克鲁乔内赫(AlexeiKruchenykh，1886—1970年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u24",
+          "name": "zaum（跨国语言）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文可下定义：赫列勃尼科夫和克鲁乔内赫发明的、没有任何意义的语言。",
+          "evidence": [
+            {
+              "line": 340,
+              "quote": "发明了一种跨国性的语言，“zaum”，这一语言没有任何意义"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u25",
+          "name": "《单词的新方法》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1913年的一份宣言，克鲁乔内赫在其中引用不寻常的计、押韵、字体等元素。",
+          "evidence": [
+            {
+              "line": 340,
+              "quote": "1913年的一份宣言称，“单词的新方法”(NewWays ofthe Word）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u26",
+          "name": "《一个公众品位的耳光》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "海琳斯1912年第一次公开发表的宣言，驳斥普希金、陀思妥耶夫斯基及托尔斯泰。",
+          "evidence": [
+            {
+              "line": 342,
+              "quote": "第一次公开发表宣言，《一个公众品位的耳光》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u27",
+          "name": "《老式的爱》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "克鲁乔内赫与贡查诺娃、拉里奥诺夫合著的小书，贡查诺娃画插图。",
+          "evidence": [
+            {
+              "line": 342,
+              "quote": "《老式的爱》（Old-Fashioned Love)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u28",
+          "name": "《地狱游戏》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "克鲁乔内赫与贡查诺娃、拉里奥诺夫1912年合著的小书。",
+          "evidence": [
+            {
+              "line": 342,
+              "quote": "《地狱游戏》(A Game inHell）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u29",
+          "name": "石版印刷",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "可重复的印刷过程；多数俄罗斯未来主义书籍用它印刷，有时用锌板。",
+          "evidence": [
+            {
+              "line": 342,
+              "quote": "大多数俄罗斯未来主义的书籍是用石版印刷"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u30",
+          "name": "《世界各地》(Worldbackwards)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1912年出版的诗集，插图来自不同艺术家，封面由贡查诺娃设计。",
+          "evidence": [
+            {
+              "line": 344,
+              "quote": "1912年出版的诗集《世界各地》（Worldbackwards）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u31",
+          "name": "《仔猪》(Piglets)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "马勒维奇为其创作平版印刷立体派风格农妇头像的诗集。",
+          "evidence": [
+            {
+              "line": 346,
+              "quote": "为一本诗集《仔猪》（Piglets）创作了一个平版印刷"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u32",
+          "name": "《这样的话》(The Word as Such)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "克鲁乔内赫的宣言，马勒维奇为其创作更抽象的立体派平版印刷作品。",
+          "evidence": [
+            {
+              "line": 346,
+              "quote": "克鲁乔内赫的宣言《这样的话》(The Word as Such)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u33",
+          "name": "《让我们抱怨吧》(Let's Grumble)",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "克鲁乔内赫的诗歌，马勒维奇为其创作抽象立体派平版印刷作品。",
+          "evidence": [
+            {
+              "line": 346,
+              "quote": "诗歌《让我们抱怨吧》(Let's Grumble)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u34",
+          "name": "奥尔加·罗赞诺伐",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1913年起与克鲁乔内赫合作并结婚的艺术家。",
+          "evidence": [
+            {
+              "line": 348,
+              "quote": "艺术家奥尔加·罗赞诺伐（Olga Rozanova，1886—1918年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u35",
+          "name": "《他们知道你》(Telili)",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "克鲁乔内赫用跨国语言写成的诗，罗赞诺伐用手写文字与无序装饰配合。",
+          "evidence": [
+            {
+              "line": 348,
+              "quote": "诗《他们知道你》(Telili）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u36",
+          "name": "《宇宙战争》(Universal War)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1916年制作的小书，由十二篇跨国语言诗组成，不提倡也不批评战争。",
+          "evidence": [
+            {
+              "line": 348,
+              "quote": "他们称之为《宇宙战争》(Universal War)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u37",
+          "name": "拼贴插图（跨国绘画）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "深蓝背景上用彩色纸拼贴成型的插图，克鲁乔内赫称其为跨国绘画。",
+          "evidence": [
+            {
+              "line": 355,
+              "quote": "这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u38",
+          "name": "瓦西里·卡门斯基",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：提出「钢筋混凝土的诗」的诗人。",
+          "evidence": [
+            {
+              "line": 357,
+              "quote": "诗人瓦西里·卡门斯基（Vasily Kamensky,1884—1961年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u39",
+          "name": "「钢筋混凝土的诗」",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "卡门斯基命名，因其在箱形框架内组织文本、类似浇注混凝土模具。",
+          "evidence": [
+            {
+              "line": 357,
+              "quote": "创作了他称之为的“钢筋混凝土的诗”（ferroconcrete poems）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u40",
+          "name": "《1914与牛跳探戈》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "卡门斯基的签名书，印在华丽壁纸上并切断右角以破坏页面方形。",
+          "evidence": [
+            {
+              "line": 357,
+              "quote": "《1914与牛跳探戈》(Tango with Cowsof1914）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u41",
+          "name": "《希丘金的豪宅》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "卡门斯基的诗，以希丘金收藏中的绘画名为特色，按房间分布页面。",
+          "evidence": [
+            {
+              "line": 357,
+              "quote": "他的诗“希丘金的豪宅”(The Mansion of S.IShchukin）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u42",
+          "name": "俄国革命",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1917年的一次性历史事件，改变了俄国政治气氛。",
+          "evidence": [
+            {
+              "line": 361,
+              "quote": "1917年的俄国革命"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s12-u43",
+          "name": "巴黎",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；贡查诺娃和拉里奥诺夫离俄后去了这里。",
+          "evidence": [
+            {
+              "line": 361,
+              "quote": "其中贡查诺娃和拉里奥诺夫去了巴黎"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s12-r01",
+          "subject_uid": "ch18-s12-u15",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s12-u12",
+          "direction_basis": "原文「贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义的运动」。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "发起了一场被称为辐射主义（Luchizm）的运动"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r02",
+          "subject_uid": "ch18-s12-u23",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s12-u24",
+          "direction_basis": "原文「赫列勃尼科夫和克鲁乔内赫……发明了一种跨国性的语言，『zaum』」。",
+          "evidence": [
+            {
+              "line": 340,
+              "quote": "发明了一种跨国性的语言，“zaum”，这一语言没有任何意义"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r03",
+          "subject_uid": "ch18-s12-u17",
+          "predicate": "includes_unit",
+          "object_uid": "ch18-s12-u21",
+          "direction_basis": "原文「团体成员包括画家、评论家大卫·波里克……诗人……马雅可夫斯基……」。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "团体成员包括画家、评论家大卫·波里克"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r04",
+          "subject_uid": "ch18-s12-u27",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s12-u12",
+          "direction_basis": "原文「贡查诺娃画了《老式的爱》的插图」，作品在前、绘者在后。",
+          "evidence": [
+            {
+              "line": 342,
+              "quote": "贡查诺娃画了《老式的爱》的插图"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r05",
+          "subject_uid": "ch18-s12-u23",
+          "predicate": "author_of",
+          "object_uid": "ch18-s12-u27",
+          "direction_basis": "原文「克鲁乔内赫与贡查诺娃和拉里奥诺夫合著了两本小书：《老式的爱》和《地狱游戏》」。",
+          "evidence": [
+            {
+              "line": 342,
+              "quote": "合著了两本小书：《老式的爱》（Old-Fashioned Love)和《地狱游戏》"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r06",
+          "subject_uid": "ch18-s12-u31",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s12-u14",
+          "direction_basis": "原文「马勒维奇为一本诗集《仔猪》创作了一个平版印刷的立体派风格的农妇头像」。",
+          "evidence": [
+            {
+              "line": 346,
+              "quote": "为一本诗集《仔猪》（Piglets）创作了一个平版印刷"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r07",
+          "subject_uid": "ch18-s12-u37",
+          "predicate": null,
+          "object_uid": "ch18-s12-u34",
+          "direction_basis": "原文「拼贴画……极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与」；归属未定。",
+          "evidence": [
+            {
+              "line": 355,
+              "quote": "极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与"
+            }
+          ],
+          "predicate_gap_note": "缺「推测性创作者／归属存疑」谓词；creator_of 断言作者身份，会抹去原文的不确定性。"
+        },
+        {
+          "rid": "ch18-s12-r08",
+          "subject_uid": "ch18-s12-u38",
+          "predicate": "author_of",
+          "object_uid": "ch18-s12-u40",
+          "direction_basis": "原文「卡门斯基的签名书《1914与牛跳探戈》」，作者在前。",
+          "evidence": [
+            {
+              "line": 357,
+              "quote": "卡门斯基的签名书《1914与牛跳探戈》"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r09",
+          "subject_uid": "ch18-s12-u38",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s12-u41",
+          "direction_basis": "原文「他的诗『希丘金的豪宅』……以希丘金艺术收藏品中的许多绘画作品的名字为特色」。",
+          "evidence": [
+            {
+              "line": 357,
+              "quote": "他的诗“希丘金的豪宅”(The Mansion of S.IShchukin）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s12-r10",
+          "subject_uid": "ch18-s12-u12",
+          "predicate": "located_at",
+          "object_uid": "ch18-s12-u43",
+          "direction_basis": "原文「贡查诺娃和拉里奥诺夫去了巴黎」，人物为主语、巴黎为目的地。",
+          "evidence": [
+            {
+              "line": 361,
+              "quote": "其中贡查诺娃和拉里奥诺夫去了巴黎"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s12-f01",
+          "caption_no": "18.17",
+          "caption_line": 351,
+          "caption_quote": "图18.17：纳塔莉亚·贡查诺娃和阿列克谢·克鲁乔内赫，《世界各地》，封面，1912。",
+          "image": "images/59a474f1e5b80eee119a720e601ac1770f1c63a3877d55897a42d547bc7e27d9.jpg",
+          "shows": "贡查诺娃与克鲁乔内赫《世界各地》封面，黑色、绿色叶形图案与手写字母上方的金纸，对应手工破坏书籍惯例的陈述。",
+          "linked_uids": [
+            "ch18-s12-u30"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "原文「经理谢尔盖·列夫(Sergei Diaghilev)」中文译名与括注对应的通行译名不符，指称存疑，人物记 pending 而非代改。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "经理谢尔盖·列夫(Sergei Diaghilev)"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "原文作「克鲁乔内赫1994年用跨国语言写成的诗《他们知道你》」，与1913年起合作的语境不合，1994显系1914之误；保留原文不代改。",
+          "evidence": [
+            {
+              "line": 348,
+              "quote": "克鲁乔内赫1994年用跨国语言写成的诗《他们知道你》"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "《宇宙战争》拼贴画作者是「极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与」，学界未定，不写成确定结论。",
+          "evidence": [
+            {
+              "line": 355,
+              "quote": "极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "「极有可能由某人创作」在67条谓词中无对应；creator_of 会变成确定断言，故 r06 记 predicate=null 并保留缺口。",
+          "evidence": [
+            {
+              "line": 355,
+              "quote": "极有可能是罗赞诺伐创作的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s13",
+      "title": "旋涡主义画派",
+      "heading_line": 363,
+      "span": [
+        363,
+        383
+      ],
+      "read": {
+        "paragraphs_read": 6,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s13-u01",
+          "name": "菲利波·托马索·马里内蒂",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1910年在伦敦朗诵未来主义宣言，影响英国先锋派。",
+          "evidence": [
+            {
+              "line": 365,
+              "quote": "他第一次向伦敦的观众朗诵他的“未来主义宣言”是在1910年"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u02",
+          "name": "伦敦",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；萨克维尔画廊展览与《诗歌和戏剧》均在此。",
+          "evidence": [
+            {
+              "line": 365,
+              "quote": "他第一次向伦敦的观众朗诵"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u03",
+          "name": "萨克维尔画廊",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的展览场所；1912年在此举行意大利未来主义画家大型展览。",
+          "evidence": [
+            {
+              "line": 365,
+              "quote": "在该市的萨克维尔画廊（Sackville Gallery）举行"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u04",
+          "name": "《诗歌和戏剧》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1913年将整个焦点集中于未来主义的文学杂志，翻译了马里内蒂宣言。",
+          "evidence": [
+            {
+              "line": 365,
+              "quote": "一个重要的文学杂志《诗歌和戏剧》（Poetry and Drama）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u05",
+          "name": "C.R.W. 内文森",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：唯一被马里内蒂影响转为未来主义者的英国画家。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "C.R.W. 内 文 森(C. R. W. Nevinson"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u06",
+          "name": "埃兹拉·庞德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：美国外籍诗人，借用未来主义想法形成自己的运动。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "美国外籍诗人埃兹拉·庞德（EzraPound）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u07",
+          "name": "旋涡主义画派（Vorticism）",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "庞德命名的运动，从「漩涡」衍生出能量集中的含义。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "庞德将其命名为旋涡主义画派（Vorticism）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u08",
+          "name": "珀西·温德姆·刘易斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：英国集团核心人物，策划《爆炸》并设计封面。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "画家珀西·温德姆·刘易斯(Percy Wyndham Lewis,1882—1957年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u09",
+          "name": "英国集团（British group）",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "以刘易斯为核心人物的艺术家圈子，原文未给章程与成员资格，文化／机构两可。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "英国集团（British group）的核心人物是画家珀西·温德姆·刘易斯"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u10",
+          "name": "《爆炸》(Blast)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "刘易斯等人筹划的杂志，仅出两期（1914、1915），封面用深褐色与紫红色。",
+          "evidence": [
+            {
+              "line": 369,
+              "quote": "内文森建议了这个名字“爆炸”(Blast)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u11",
+          "name": "《拉谢巴》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "佛罗伦萨报纸，欢迎未来主义宣言与无文字照片，其标题格式为《爆炸》所采用。",
+          "evidence": [
+            {
+              "line": 369,
+              "quote": "杂志的出版很大程度上要归功于《拉谢巴》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u12",
+          "name": "罗杰·弗莱",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：欧米茄工坊主持者，其后印象主义美学被刘易斯嫌过于谨慎。",
+          "evidence": [
+            {
+              "line": 371,
+              "quote": "他也不喜欢罗杰·弗莱的欧米茄工坊"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u13",
+          "name": "欧米茄工坊",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "刘易斯曾加入又离开的工坊，有美学取向与成员变动的陈述。",
+          "evidence": [
+            {
+              "line": 371,
+              "quote": "罗杰·弗莱的欧米茄工坊"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u14",
+          "name": "工艺美术运动",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "英国传统艺术取向；刘易斯虽未明显攻击其遗迹，但不认同其适应目标的哲学。",
+          "evidence": [
+            {
+              "line": 371,
+              "quote": "刘易斯没有明显地攻击工艺美术运动的遗迹"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u15",
+          "name": "第一次世界大战",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "改变先锋派活动形势的历史事件，与《爆炸》第二期封面直接相关。",
+          "evidence": [
+            {
+              "line": 378,
+              "quote": "战争改变了先锋派活动的形势"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s13-u16",
+          "name": "英国",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的国家；战后失去为数不多的艺术声音。",
+          "evidence": [
+            {
+              "line": 378,
+              "quote": "英国失去了为数不多的艺术声音"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s13-r01",
+          "subject_uid": "ch18-s13-u06",
+          "predicate": "name_authority_for",
+          "object_uid": "ch18-s13-u07",
+          "direction_basis": "原文「庞德将其命名为旋涡主义画派」，庞德为命名者。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "庞德将其命名为旋涡主义画派（Vorticism）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s13-r02",
+          "subject_uid": "ch18-s13-u05",
+          "predicate": "name_authority_for",
+          "object_uid": "ch18-s13-u10",
+          "direction_basis": "原文「马里内蒂的弟子内文森建议了这个名字『爆炸』」，建议者即命名来源。",
+          "evidence": [
+            {
+              "line": 369,
+              "quote": "内文森建议了这个名字“爆炸”(Blast)"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s13-r03",
+          "subject_uid": "ch18-s13-u10",
+          "predicate": "derived_from",
+          "object_uid": "ch18-s13-u11",
+          "direction_basis": "原文「刘易斯采用了《拉谢巴》的标题格式」，后者为形式来源。",
+          "evidence": [
+            {
+              "line": 369,
+              "quote": "刘易斯采用了《拉谢巴》的标题格式"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s13-r04",
+          "subject_uid": "ch18-s13-u10",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s13-u08",
+          "direction_basis": "原文「刘易斯和他圈子中的其他的人开始筹划一本杂志」，刘易斯为筹划者。",
+          "evidence": [
+            {
+              "line": 369,
+              "quote": "刘易斯和他圈子中的其他的人开始筹划一本杂志"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s13-r05",
+          "subject_uid": "ch18-s13-u15",
+          "predicate": "influenced",
+          "object_uid": "ch18-s13-u07",
+          "direction_basis": "原文「战争改变了先锋派活动的形势」，战争为影响源、旋涡主义画派属受影响者。",
+          "evidence": [
+            {
+              "line": 378,
+              "quote": "战争改变了先锋派活动的形势"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s13-f01",
+          "caption_no": "18.18",
+          "caption_line": 374,
+          "caption_quote": "图18.18：珀西·温德姆·刘易斯，《爆炸》的页面，1915年。版权信息：Private Collection/© The Wyndham Lewis MemorialTrust/The Bridgeman Art Library",
+          "image": "images/dbc609b64bed08e30524f3f2283bd5cd9966099721b55b30c6cbdd02ede37180.jpg",
+          "shows": "刘易斯《爆炸》页面，单一字体配各种大小与大小写交替，对应「为了修辞强调设置各种大小字体」。",
+          "linked_uids": [
+            "ch18-s13-u08"
+          ]
+        },
+        {
+          "fid": "ch18-s13-f02",
+          "caption_no": "18.19",
+          "caption_line": 381,
+          "caption_quote": "图18.19：珀西·温德姆·刘易斯，《爆炸》，第2期，封面，1915年。",
+          "image": "images/ff1fb2dfebee2a3b130eecde3ce8b31e8bdc0c942ea2dd96658ba3dd02f50c70.jpg",
+          "shows": "《爆炸》第2期封面以士兵与尖步枪的角度绘图，暗指杂志支持英国参战。",
+          "linked_uids": [
+            "ch18-s13-u08",
+            "ch18-s13-u15"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "杂志名「语法的破坏—无线想象力一言论自由」中的破折号与连接号串行失真，与前文「无线想象力—言论自由」写法不一；不代为统一。",
+          "evidence": [
+            {
+              "line": 365,
+              "quote": "语法的破坏—无线想象力一言论自由"
+            }
+          ]
+        },
+        {
+          "kind": "type_ambiguity",
+          "note": "「英国集团（British group）」有核心人物但原文未给章程与成员资格，落文化（画家圈子）还是机构两可，故 pending。",
+          "evidence": [
+            {
+              "line": 367,
+              "quote": "英国集团（British group）的核心人物是画家珀西·温德姆·刘易斯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s14",
+      "title": "达达主义",
+      "heading_line": 384,
+      "span": [
+        384,
+        385
+      ],
+      "read": {
+        "paragraphs_read": 0,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "empty_section",
+          "note": "该节工作单 text_status=empty、paragraphs=0、figures=0，转写中只有标题「·达达主义」，正文从下一节「起源于苏黎世」开始，故本节不建知识元与关系。",
+          "evidence": [
+            {
+              "line": 384,
+              "quote": "达达主义"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s15",
+      "title": "起源于苏黎世",
+      "heading_line": 386,
+      "span": [
+        386,
+        410
+      ],
+      "read": {
+        "paragraphs_read": 8,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s15-u01",
+          "name": "瑞士",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的中立国家，成为反战艺术家与作家的避难所。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "瑞士是一个中立的国家，因而成为反对这场战争的欧洲各地的艺术家和作家的避难所"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u02",
+          "name": "雨果·鲍尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：创作语音诗，并描述歌舞表演是对社会秩序的抵制。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "雨果·鲍尔(HugoBall,1886—1927年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u03",
+          "name": "艾美·亨宁",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：鲍尔的搭档，1916年创立伏尔泰酒馆。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "他的搭档艾美·亨宁（Emmy Hennings，1885—1948年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u04",
+          "name": "伏尔泰酒馆",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1916年创立的歌舞表演场所，有舞者、音乐家与诗人参与。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u05",
+          "name": "语音诗（phonetic poem）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文可下定义：由无意义音节组成的诗，鲍尔有时在纸板服装中朗诵。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "鲍尔创作了语音诗（phonetic poem），由无意义音节组成"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u06",
+          "name": "达达运动",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1916—1919年活跃于苏黎世的运动，发起人多人且发展方向分歧。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "这些都是达达运动的主要发起人"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u07",
+          "name": "特里斯坦·扎拉",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：达达主要发起人，后接管《达达》编辑并成为主要发言人。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "特里斯坦·扎拉（Tristan Tzara, 1896—1963 年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u08",
+          "name": "马塞尔·简科",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：来自罗马尼亚的达达发起人，制作木刻与封面。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "来自罗马尼亚的马塞尔·简科（MarcelJanco,1895—1985年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u09",
+          "name": "理查德·胡森贝克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：达达发起人，参与「同时诗」并后来回柏林。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "理查德·胡森贝克（RichardHuelsenbeck，1892—1974年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u10",
+          "name": "汉斯·里希特",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：来自德国的达达主要发起人。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "来自德国的汉斯·里希特(Hans Richter)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u11",
+          "name": "汉斯·(简)·爱坡",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：来自法国的达达发起人，为出版物制作木刻。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "汉斯·(简)·爱坡（Hans（Jean)Arp，1887—1966年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u12",
+          "name": "「达达」术语",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文给出词源：法语儿童对「木马」的称谓，随机从词典抽取。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "“达达”（dada)这一术语，在法国是儿童对“木马”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u13",
+          "name": "《伏尔泰酒馆》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "团体的第一份出版物，仅发行一期，红色封面配金箔小木刻。",
+          "evidence": [
+            {
+              "line": 392,
+              "quote": "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u14",
+          "name": "同时诗（poème simultanée）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文提及的诗体，排版描绘三位诗人独立声音并回忆乐谱。",
+          "evidence": [
+            {
+              "line": 392,
+              "quote": "的“同时诗”（poèmesimultanée）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u15",
+          "name": "《海军上将寻找出租的房子》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "题为「海军上将寻找出租的房子」的同时诗，布局描绘三人独立声音。",
+          "evidence": [
+            {
+              "line": 392,
+              "quote": "题为“海军上将寻找出租的房子”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u16",
+          "name": "《达达》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "团体第二份期刊，1917年首发、至1919年共7期，第三期起格式更戏剧化。",
+          "evidence": [
+            {
+              "line": 394,
+              "quote": "这个团体的第二份期刊，直接命名为《达达》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u17",
+          "name": "达达宣言",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "扎拉的宣言，1918年发表于《达达》第三期，表达对现状的否定。",
+          "evidence": [
+            {
+              "line": 394,
+              "quote": "他的“达达宣言”于1918年发表在第三期"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u18",
+          "name": "笛卡尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：法国理性主义哲学家，其引语被并列于《达达》封面。",
+          "evidence": [
+            {
+              "line": 407,
+              "quote": "法国理性主义哲学家笛卡尔的引语"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u19",
+          "name": "《安替比林先生的第一次天体冒险》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1916年扎拉的小说，简科设计全大写字母封面并从插图切出木材。",
+          "evidence": [
+            {
+              "line": 409,
+              "quote": "《安替比林先生的第一次天体冒险》"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s15-u20",
+          "name": "克里美术馆",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的展馆；1917年首次达达展览在此举办。",
+          "evidence": [
+            {
+              "line": 409,
+              "quote": "1917年在克里美术馆（GalerieCorray）举办的首次达达展览"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s15-r01",
+          "subject_uid": "ch18-s15-u04",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s15-u03",
+          "direction_basis": "原文「亨宁在1916年创立了伏尔泰酒馆」，创立者为主语来源。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s15-r02",
+          "subject_uid": "ch18-s15-u02",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s15-u05",
+          "direction_basis": "原文「鲍尔创作了语音诗」，作者在前、作品在后。",
+          "evidence": [
+            {
+              "line": 388,
+              "quote": "鲍尔创作了语音诗（phonetic poem），由无意义音节组成"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s15-r03",
+          "subject_uid": "ch18-s15-u07",
+          "predicate": "author_of",
+          "object_uid": "ch18-s15-u17",
+          "direction_basis": "原文「他的『达达宣言』于1918年发表在第三期」，「他」承前指扎拉。",
+          "evidence": [
+            {
+              "line": 394,
+              "quote": "他的“达达宣言”于1918年发表在第三期"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s15-r04",
+          "subject_uid": "ch18-s15-u19",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s15-u08",
+          "direction_basis": "原文「简科从小说的插图中切出木材」设计封面，封面作品在前、设计者在后。",
+          "evidence": [
+            {
+              "line": 409,
+              "quote": "简科从小说的插图中切出木材"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s15-r05",
+          "subject_uid": "ch18-s15-u07",
+          "predicate": "author_of",
+          "object_uid": "ch18-s15-u19",
+          "direction_basis": "原文「1916年的扎拉的小说《安替比林先生的第一次天体冒险》」。",
+          "evidence": [
+            {
+              "line": 409,
+              "quote": "1916年的扎拉的小说"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s15-r06",
+          "subject_uid": "ch18-s15-u06",
+          "predicate": "located_at",
+          "object_uid": "ch18-s15-u01",
+          "direction_basis": "原文「活跃在苏黎世」，运动为 active 主体、苏黎世为发生地。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "这场运动从1916年到1919年活跃在苏黎世"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s15-f01",
+          "caption_no": "18.20",
+          "caption_line": 399,
+          "caption_quote": "图18.20：特里斯坦·扎拉，《达达》，第3期，封面，1918年。版权信息：Charles Deering McCormickLibrary of Special Collections,Northwestern University",
+          "image": "images/f06c192b74bd7c2d0e66c8aaa08f32634c00f7b716c1055ea4c8374563103bd0.jpg",
+          "shows": "扎拉《达达》第3期封面，红色大型哥特粗体字与笛卡尔引语对角重叠，对应其重新设计达达的陈述。",
+          "linked_uids": [
+            "ch18-s15-u07"
+          ]
+        },
+        {
+          "fid": "ch18-s15-f02",
+          "caption_no": "18.21",
+          "caption_line": 403,
+          "caption_quote": "图18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面，《安替比林先生的第一次天体冒险》，1916年。",
+          "image": null,
+          "shows": "简科为扎拉《安替比林先生的第一次天体冒险》设计的封面，全大写字母前后倾斜，对应「不稳定地平衡」。",
+          "linked_uids": [
+            "ch18-s15-u08",
+            "ch18-s15-u19"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "L396「《伏尔泰酒馆》出版的几个未来主义诗歌，」为未完句，接着插入图版与图注，转写在此断裂；不据此补写谓语。",
+          "evidence": [
+            {
+              "line": 396,
+              "quote": "《伏尔泰酒馆》出版的几个未来主义诗歌"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "「『达达』这一术语……从词典中随机抽取的，虽然现在还不确定谁发现了它」明确说发现者未定，不写成确定归属。",
+          "evidence": [
+            {
+              "line": 390,
+              "quote": "虽然现在还不确定谁发现了它"
+            }
+          ]
+        },
+        {
+          "kind": "figure_asset_gap",
+          "note": "图18.21只有图注行（L403），工作单 image 为 null、asset_exists 为 false，本地无图片资产；仍按工作单登记该图。",
+          "evidence": [
+            {
+              "line": 403,
+              "quote": "图18.21：马塞尔·简科"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s16",
+      "title": "纽约的杜尚与皮卡比亚",
+      "heading_line": 411,
+      "span": [
+        411,
+        428
+      ],
+      "read": {
+        "paragraphs_read": 5,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s16-u01",
+          "name": "军械库展览（国际现代艺术展览会）",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1913年在纽约开幕的一次性展览，杜尚作品在此引起哗然。",
+          "evidence": [
+            {
+              "line": 413,
+              "quote": "又称军械库展览，于1913年在纽约开幕"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u02",
+          "name": "马塞尔·杜尚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：以《下楼梯的裸女》挑战艺术定义，并发明现成品。",
+          "evidence": [
+            {
+              "line": 413,
+              "quote": "法国艺术家马塞尔·杜尚（Marcel Duchamp，1887—1968 年）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u03",
+          "name": "《下楼梯的裸女》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "描绘不同运动阶段机械人物走下楼梯的绘画，打破以往对画作的理解。",
+          "evidence": [
+            {
+              "line": 413,
+              "quote": "绘画作品《下楼梯的裸女》（Nude Descending aStaircase）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u04",
+          "name": "现成品（readymades）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文可下定义：日常生活的对象，杜尚宣布其为艺术因为它被放在展览上。",
+          "evidence": [
+            {
+              "line": 413,
+              "quote": "杜尚建造了他的第一个“现成品”（readymades）"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u05",
+          "name": "瓷质小便池",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "杜尚提交给纽约独立艺术家协会却被拒绝的日常物品，署名「杂种狗」。",
+          "evidence": [
+            {
+              "line": 415,
+              "quote": "提交了一个瓷质小便池，将这一说法推到极限"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u06",
+          "name": "纽约独立艺术家协会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "组织展览的协会，拒绝了杜尚提交的小便池。",
+          "evidence": [
+            {
+              "line": 415,
+              "quote": "纽约独立艺术家协会(New York's Society"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u07",
+          "name": "《盲人》(The Blind Man)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "记录小便池事件的杂志，杜尚在其中留下事件记录。",
+          "evidence": [
+            {
+              "line": 415,
+              "quote": "一本名为《盲人》(The Blind Man）的杂志上记录了整个事件"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u08",
+          "name": "阿波利奈尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：在巴黎收到杜尚文件并写支持性文章。",
+          "evidence": [
+            {
+              "line": 415,
+              "quote": "在巴黎，阿波利奈尔收到了杜尚的文件"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u09",
+          "name": "《Apolinère Enameled》",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "杜尚改动法国广告标志而成的作品，把 Sapolin 改为 Apolinère。",
+          "evidence": [
+            {
+              "line": 417,
+              "quote": "将“Sapolin”改为“Apolinère”，将“Enamel”改为“Enameled”"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u10",
+          "name": "《蒙娜丽莎》明信片",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "达·芬奇作品的明信片，杜尚在其上画山羊胡子并写下 L.H.O.O.Q.。",
+          "evidence": [
+            {
+              "line": 422,
+              "quote": "重新加工达·芬奇的《蒙娜丽莎》的明信片"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u11",
+          "name": "L.H.O.O.Q.",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1919年重加工的视觉「现成品」，图18.22有图证。",
+          "evidence": [
+            {
+              "line": 422,
+              "quote": "并将“L.H.O.O.Q.”写在明信片的边缘下方"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u12",
+          "name": "后达达主义与超现实主义者",
+          "type": "文化",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "以拼贴画和照片组织复合结构的艺术家群体，体现杜尚的观念方法。",
+          "evidence": [
+            {
+              "line": 422,
+              "quote": "后达达主义（later Dadaists）和超现实主义者"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u13",
+          "name": "弗朗西斯·皮比亚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：为《291》创作「机械化」肖像画。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "弗朗西斯·皮比亚(Francis Picabia，1879—1953 年)"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u14",
+          "name": "《291》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1915年起出版的艺术杂志，命名源自现代艺术画廊地址。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "开始出版一本名为《291》的艺术杂志"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u15",
+          "name": "阿尔弗雷德·斯蒂格利茨",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：美国摄影师，1915年开始出版《291》。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u16",
+          "name": "马里乌斯·代·萨亚斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：墨西哥艺术家，与斯蒂格利茨合作并介绍新视觉诗。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "马里乌斯·代·萨亚斯(Marius de Zayas"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u17",
+          "name": "阿格奈什·埃恩斯特·迈尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：诗人，与代·萨亚斯合作一首「同时诗」。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "阿格奈什·埃恩斯特·迈尔(Agnes Ernst Meyer"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u18",
+          "name": "「机械化」肖像画",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "皮比亚为《291》创作的一组肖像，人的替代物且常带性暗示。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s16-u19",
+          "name": "纽约",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；杜尚1915年来此工作至1919年回巴黎。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "杜尚在1915年第一次来到纽约"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s16-r01",
+          "subject_uid": "ch18-s16-u02",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s16-u03",
+          "direction_basis": "原文「法国艺术家马塞尔·杜尚的绘画作品《下楼梯的裸女》」，作者在前。",
+          "evidence": [
+            {
+              "line": 413,
+              "quote": "绘画作品《下楼梯的裸女》（Nude Descending aStaircase）"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s16-r02",
+          "subject_uid": "ch18-s16-u11",
+          "predicate": "derived_from",
+          "object_uid": "ch18-s16-u10",
+          "direction_basis": "原文「杜尚……重新加工达·芬奇的《蒙娜丽莎》的明信片」，后者为底本。",
+          "evidence": [
+            {
+              "line": 422,
+              "quote": "重新加工达·芬奇的《蒙娜丽莎》的明信片"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s16-r03",
+          "subject_uid": "ch18-s16-u15",
+          "predicate": "publisher_of",
+          "object_uid": "ch18-s16-u14",
+          "direction_basis": "原文「斯蒂格利茨……开始出版一本名为《291》的艺术杂志」，出版者在前。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "开始出版一本名为《291》的艺术杂志"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s16-r04",
+          "subject_uid": "ch18-s16-u14",
+          "predicate": "illustrated_by",
+          "object_uid": "ch18-s16-u13",
+          "direction_basis": "图18.23图注「弗朗西斯·皮比亚，《291》，第一期，封面」，封面作者为皮比亚。",
+          "evidence": [
+            {
+              "line": 425,
+              "quote": "图18.23：弗朗西斯·皮比亚，《291》，第一期，封面"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s16-r05",
+          "subject_uid": "ch18-s16-u13",
+          "predicate": "creator_of",
+          "object_uid": "ch18-s16-u18",
+          "direction_basis": "原文「皮比亚为《291》创作了一组他称之为『机械化』的肖像画」。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s16-r06",
+          "subject_uid": "ch18-s16-u18",
+          "predicate": "visualizes",
+          "object_uid": "ch18-s16-u15",
+          "direction_basis": "原文「皮比亚自己代表斯蒂格利茨作为一个破碎的波纹管相机」，肖像画描绘斯蒂格利茨。",
+          "evidence": [
+            {
+              "line": 427,
+              "quote": "皮比亚自己代表斯蒂格利茨作为一个破碎的波纹管相机"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s16-r07",
+          "subject_uid": "ch18-s16-u04",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s16-u02",
+          "direction_basis": "原文「杜尚建造了他的第一个『现成品』」，概念由杜尚引入。",
+          "evidence": [
+            {
+              "line": 413,
+              "quote": "杜尚建造了他的第一个“现成品”（readymades）"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch18-s16-f01",
+          "caption_no": "18.22",
+          "caption_line": 420,
+          "caption_quote": "图 18.22：马塞尔·杜尚，L.H.O.O.Q.18.22，1919年。版权信息:akg-images. ©Succession Marcel Duchamp/ADAGP,Paris and DACS, London 2014",
+          "image": "images/05cae3fe9ddc3fc14cf5e3788381a84b6a79616b228f2d5e02f60f966b195b12.jpg",
+          "shows": "杜尚 L.H.O.O.Q. 明信片，蒙娜丽莎脸上加了山羊胡子并写下双关文字，对应「用法语快速阅读」的陈述。",
+          "linked_uids": [
+            "ch18-s16-u11",
+            "ch18-s16-u10"
+          ]
+        },
+        {
+          "fid": "ch18-s16-f02",
+          "caption_no": "18.23",
+          "caption_line": 425,
+          "caption_quote": "图18.23：弗朗西斯·皮比亚，《291》，第一期，封面，1915年。版权信息：Charles Deering McCormick Lihrary of SpecialCollections, Northwestern University. © ADAGP, Paris andDACS, London 2014",
+          "image": "images/3776aec200ac9ccf53924dec61f706e801b7e20b975d3b98391fe4d143b1e534.jpg",
+          "shows": "皮比亚《291》第一期封面，对应其「机械化」肖像与性暗示的陈述。",
+          "linked_uids": [
+            "ch18-s16-u13",
+            "ch18-s16-u14"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "图18.22图注写作「L.H.O.O.Q.18.22，1919年」，图号误并入作品名；照抄工作单不改。",
+          "evidence": [
+            {
+              "line": 420,
+              "quote": "L.H.O.O.Q.18.22，1919年"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "原文说广告标志「最有可能是给 Sapolin搪瓷做广告」，对底本的判定是推测，不写成确定结论。",
+          "evidence": [
+            {
+              "line": 417,
+              "quote": "这个标志最有可能是给 Sapolin搪瓷（Sapolin Enamel）做广告"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "图18.23图注作「弗朗西斯·皮比亚」，正文同一人亦作「皮比亚」，与本章标题用字「皮卡比亚」不一致，不代统一。",
+          "evidence": [
+            {
+              "line": 425,
+              "quote": "图18.23：弗朗西斯·皮比亚"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch18-s17",
+      "title": "苏黎世达达主义的衰落",
+      "heading_line": 429,
+      "span": [
+        429,
+        434
+      ],
+      "read": {
+        "paragraphs_read": 2,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch18-s17-u01",
+          "name": "弗朗西斯·皮比亚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1917年在巴塞罗那创办《391》，1918年抵达苏黎世。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u02",
+          "name": "《391》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "皮比亚创办的文学报，以此向斯蒂格利茨致敬，合作者包括杜尚与曼·雷。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "他将之称为《391》，以此向斯蒂格利茨致敬"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u03",
+          "name": "巴塞罗那",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；皮比亚1917年在此办报。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "皮比亚在巴塞罗那开始创办"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u04",
+          "name": "马塞尔·杜尚",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：《391》的合作者，与皮比亚共享图像概念关系。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "他的合作者包括马塞尔·杜尚和曼.雷"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u05",
+          "name": "曼·雷（Man Ray）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：美国摄影师，《391》合作者，后参与巴黎达达与超现实主义。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "曼·雷是位美国摄影师"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u06",
+          "name": "苏黎世",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；达达主义在此于1919年开始消散。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "皮比亚于1918年抵达苏黎世"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u07",
+          "name": "特里斯坦·扎拉",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其编辑的《达达》第4-5期刊登皮比亚机器图纸。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "也为扎拉做编辑的《达达》第4-5期创作了机器图纸"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u08",
+          "name": "「纽约达达主义」",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject_matter",
+          "decision": "admit",
+          "type_basis": "原文引入并评判的称谓，认为用来命名杜尚与皮比亚同在纽约的时期并不恰当。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "以“纽约达达主义”这一术语对两人同在纽约的那段时期进行命名并不恰当"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u09",
+          "name": "达达主义",
+          "type": "文化",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1919年随一战结束在苏黎世开始消散的运动。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "达达主义在苏黎世开始消散"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u10",
+          "name": "马塞尔·简科",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：在苏黎世受表现主义特别是康定斯基影响。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "在苏黎世，简科和爱坡都受到了表现主义者特别是康定斯基的影响"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u11",
+          "name": "汉斯·爱坡",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：在苏黎世受表现主义特别是康定斯基影响。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "简科和爱坡都受到了表现主义者特别是康定斯基的影响"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u12",
+          "name": "瓦西里·康定斯基",
+          "type": "人物",
+          "type_id": "person",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：作为表现主义者影响了简科与爱坡。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "特别是康定斯基的影响"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u13",
+          "name": "超现实主义者",
+          "type": "文化",
+          "type_id": null,
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "受杜尚与皮比亚共享的图像概念关系最终影响的群体。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "并最终影响超现实主义者"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u14",
+          "name": "理查德·胡森贝克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1918年回到柏林。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "前一年，胡森贝克回到柏林"
+            }
+          ]
+        },
+        {
+          "uid": "ch18-s17-u15",
+          "name": "柏林",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」的城市；胡森贝克前一年回到这里。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "胡森贝克回到柏林"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch18-s17-r01",
+          "subject_uid": "ch18-s17-u02",
+          "predicate": "introduced_by",
+          "object_uid": "ch18-s17-u01",
+          "direction_basis": "原文「皮比亚在巴塞罗那开始创办……他将之称为《391》」，创办者为主语来源。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "他将之称为《391》，以此向斯蒂格利茨致敬"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s17-r02",
+          "subject_uid": "ch18-s17-u10",
+          "predicate": "influenced_by",
+          "object_uid": "ch18-s17-u12",
+          "direction_basis": "原文「简科和爱坡都受到了表现主义者特别是康定斯基的影响」。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "在苏黎世，简科和爱坡都受到了表现主义者特别是康定斯基的影响"
+            }
+          ]
+        },
+        {
+          "rid": "ch18-s17-r03",
+          "subject_uid": "ch18-s17-u01",
+          "predicate": "influenced",
+          "object_uid": "ch18-s17-u07",
+          "direction_basis": "原文「苏黎世皮比亚的存在，对扎拉产生了重要影响」，皮比亚为影响源。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "苏黎世皮比亚的存在，对扎拉产生了重要影响"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "「曼.雷(Man Ray,18901976 年)」的生卒年丢失连接号，属转写残缺；照抄原文不补「—」。",
+          "evidence": [
+            {
+              "line": 431,
+              "quote": "曼.雷(Man Ray,18901976 年)"
+            }
+          ]
+        },
+        {
+          "kind": "claim_boundary",
+          "note": "原文明确表示「以『纽约达达主义』这一术语……进行命名并不恰当」，这是对本节所用术语的自我限定，不将该称谓当作既定分类。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "以“纽约达达主义”这一术语对两人同在纽约的那段时期进行命名并不恰当"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "本节末句「在那里他」未完即止，转写在此截断；不据以补写胡森贝克在柏林的活动。",
+          "evidence": [
+            {
+              "line": 433,
+              "quote": "在那里他"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

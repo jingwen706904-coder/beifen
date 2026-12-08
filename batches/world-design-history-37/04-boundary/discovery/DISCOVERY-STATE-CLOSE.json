@@ -1,0 +1,10 @@
+{
+ "nodes_typed": 12537,
+ "edges_with_predicate": 4251,
+ "edges_without_predicate": 290,
+ "topic_membership": 0,
+ "theme_dimension_domain": 0,
+ "readiness": "LIMITED_KU_RELATION_GRAPH",
+ "reason": "有类型化节点与带谓词的边，但没有 Topic membership 与层级节点；按副本 knowledge-graph 规定，缺层级的 KU 只能显示「待组织」，不得为布局推断归属。",
+ "can_export": false
+}

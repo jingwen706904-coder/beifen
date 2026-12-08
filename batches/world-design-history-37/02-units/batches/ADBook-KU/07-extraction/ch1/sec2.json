@@ -1,0 +1,318 @@
+{
+  "section": "二、古埃及的灵光",
+  "range": "ADB04:62-154",
+  "units": [
+    {
+      "slug": "egypt-architecture-three-periods",
+      "type": "观念",
+      "title": "古埃及建筑三阶段",
+      "name_en": "Three Periods of Ancient Egyptian Architecture",
+      "desc_zh": "古埃及建筑风格史被大致分为三个时期：上古王国时期以金字塔为主要建筑成果，中古王国时期以石窟陵墓为代表并较多采用梁柱结构，近古王国时期以神庙为代表。三个时期的建筑都具有壮观、耐久及实用性强的特点，且这种实用性往往超越人的限度而同时适合神的需要。",
+      "desc_en": "The history of ancient Egyptian architectural style is divided into three periods: the Old Kingdom, whose chief achievement was the pyramid; the Middle Kingdom, represented by rock-cut tombs and marked by wider use of post-and-lintel structure; and the New Kingdom, represented by temples. Buildings of all three periods share grandeur, durability and a practicality that exceeds human needs and suits the gods as well.",
+      "desc_cite": [
+        {"line": 68, "contains": "古埃及的建筑风格史大致可以分为三个时期"},
+        {"line": 68, "contains": "首先是上古王国时期，建筑成果主要是后来举世闻名的金字塔"},
+        {"line": 88, "contains": "这一时期的建筑主要以石窟陵墓为代表"},
+        {"line": 88, "contains": "此后的近古王国时期为古埃及风格史的第三个时期"},
+        {"line": 103, "contains": "都具有壮观、耐久及实用性强的特点"}
+      ],
+      "body": [
+        {"field": "分期", "text": "建筑风格史大致分为上古王国、中古王国、近古王国三个时期。", "cites": [{"line": 68, "contains": "古埃及的建筑风格史大致可以分为三个时期"}]},
+        {"field": "第一时期", "text": "上古王国时期，建筑成果主要是后来举世闻名的金字塔；其造型与效果另见「金字塔」条目。", "cites": [{"line": 68, "contains": "建筑成果主要是后来举世闻名的金字塔"}]},
+        {"field": "第二时期", "text": "中古王国时期，建筑主要以石窟陵墓为代表，已较多地采用梁柱结构，为建造比较宽敞的内部空间提供了框架性基础。", "cites": [{"line": 88, "contains": "已较多地开始采用梁柱结构"}, {"line": 88, "contains": "这为建造比较宽敞的内部空间提供了框架性基础"}]},
+        {"field": "第三时期", "text": "近古王国时期，建筑主要以神庙为代表；其具体形制另见「古埃及神庙」条目。", "cites": [{"line": 88, "contains": "建筑主要以神庙为代表"}]},
+        {"field": "材料与柱式", "text": "建筑和居室多以岩石为主要材料，多用立柱结构，柱身挺拔巍峨，中间常有线式凹槽、象形文字、浮雕等，下面则有柱础盘。", "cites": [{"line": 103, "contains": "古埃及建筑和居室多以岩石为主要材料"}, {"line": 103, "contains": "柱身挺拔巍峨，中间常有线式凹槽、象形文字、浮雕等"}]},
+        {"field": "共同特点", "text": "壮观、耐久、实用性强；这种实用性往往是超越了人的限度而同时适合于神的需要。", "cites": [{"line": 103, "contains": "这种实用性往往是超越了人的限度而同时适合于神的需要"}]},
+        {"field": "历史地位", "text": "金字塔、神庙、陵墓的巍峨壮丽之雄姿，几乎没有其他任何一个古典文明可以企及。", "cites": [{"line": 103, "contains": "几乎没有任何一个其他古典文明可以企及"}]}
+      ]
+    },
+    {
+      "slug": "egyptian-pyramid",
+      "type": "建筑",
+      "title": "金字塔",
+      "name_en": "the Pyramids",
+      "desc_zh": "古埃及上古王国时期的主要建筑成果，举世闻名。以庞大的形体、简洁沉稳的造型与纵深的空间布局，造就雄伟、庄严的神秘效果，是古埃及经典建筑成就之一，其后成为被欧美装饰设计挪用的标志性事物。",
+      "desc_en": "The chief architectural achievement of Egypt's Old Kingdom and world-famous: by means of massive volume, simple and sedate forms and deep spatial layout it produces an effect of grandeur and solemn mystery. It is one of the classic Egyptian achievements and later became one of the emblematic motifs taken up in European and American decorative design.",
+      "desc_cite": [
+        {"line": 68, "contains": "建筑成果主要是后来举世闻名的金字塔"},
+        {"line": 88, "contains": "造就了金字塔建筑之雄伟、庄严的神秘效果"},
+        {"line": 144, "contains": "木乃伊、狮身人面像、金字塔等标志性事物"}
+      ],
+      "body": [
+        {"field": "所属时期", "text": "上古王国时期，是当时的主要建筑成果。", "cites": [{"line": 68, "contains": "首先是上古王国时期，建筑成果主要是后来举世闻名的金字塔"}]},
+        {"field": "造型手法", "text": "在法老与神的感召下，用庞大的形体、简洁沉稳的造型以及纵深的空间布局建成。", "cites": [{"line": 88, "contains": "用庞大的形体、简洁沉稳的造型以及纵深的空间布局"}]},
+        {"field": "视觉效果", "text": "造就雄伟、庄严的神秘效果。", "cites": [{"line": 88, "contains": "造就了金字塔建筑之雄伟、庄严的神秘效果"}]},
+        {"field": "材料", "text": "古埃及建筑多以岩石为主要材料。", "cites": [{"line": 103, "contains": "古埃及建筑和居室多以岩石为主要材料"}]},
+        {"field": "后世流播", "text": "图坦卡蒙墓发掘后，金字塔与木乃伊、狮身人面像等标志性事物常被应用于欧洲乃至美洲的装饰设计中。", "cites": [{"line": 144, "contains": "木乃伊、狮身人面像、金字塔等标志性事物"}]}
+      ]
+    },
+    {
+      "slug": "egyptian-temple",
+      "type": "建筑",
+      "title": "古埃及神庙",
+      "name_en": "Ancient Egyptian Temple",
+      "desc_zh": "古埃及近古王国时期的主要建筑类型，形式一般包括围有柱廊的庭院、柱式大厅以及只允许法老和僧侣出入的内部厅堂，多用立柱结构。20 世纪装饰艺术运动时期的欧美建筑与工艺品常取用其纹样与柱式。",
+      "desc_en": "The leading building type of Egypt's New Kingdom: typically a colonnaded courtyard, a columned hall and inner halls open only to the pharaoh and priests, with extensive use of columns. European and American buildings and objects of the Art Deco era often borrowed its ornament and columns.",
+      "desc_cite": [
+        {"line": 88, "contains": "建筑主要以神庙为代表"},
+        {"line": 103, "contains": "庭院、柱式大厅以及只允许法老和僧侣出入的内部厅堂等"},
+        {"line": 109, "contains": "建筑外观的装饰有埃及神庙中的纹样"}
+      ],
+      "body": [
+        {"field": "所属时期", "text": "近古王国时期为古埃及风格史的第三个时期，建筑主要以神庙为代表。", "cites": [{"line": 88, "contains": "此后的近古王国时期为古埃及风格史的第三个时期"}, {"line": 88, "contains": "建筑主要以神庙为代表"}]},
+        {"field": "形制", "text": "建筑形式一般包括围有柱廊的庭院、柱式大厅以及只允许法老和僧侣出入的内部厅堂等。", "cites": [{"line": 88, "contains": "其建筑形式一般包括围有柱廊的"}, {"line": 103, "contains": "庭院、柱式大厅以及只允许法老和僧侣出入的内部厅堂等"}]},
+        {"field": "被装饰艺术取用", "text": "卡尔顿电影院的外观装饰有埃及神庙中的纹样，柱体也模仿神庙中高大支柱的样貌。", "cites": [{"line": 109, "contains": "建筑外观的装饰有埃及神庙中的纹样"}, {"line": 109, "contains": "柱体也模仿神庙中高大支柱的样貌"}]}
+      ]
+    },
+    {
+      "slug": "egyptian-canon-rules",
+      "type": "术语",
+      "title": "程式法则",
+      "name_en": "Canon Rules of Egyptian Architectural Decoration",
+      "desc_zh": "论者用以概括古埃及建筑装饰共同特征的术语，指大部分建筑装饰都共同遵循的某些近似的表现手段、相似题材以及近似性的姿态和造型。共三条：法老至上、强调王权的神化、死亡崇拜；此外造型艺术具有严谨的描摹方式与基于数学和几何计算的严格比例。",
+      "desc_en": "A term used by some writers for the shared features of ancient Egyptian architectural decoration: similar expressive means, subjects and postures followed by most decoration. Its three rules are the supremacy of the pharaoh, the divinisation of royal power, and the cult of death; Egyptian art also follows a strict modelling method and proportions grounded in mathematics and geometry.",
+      "desc_cite": [
+        {"line": 105, "contains": "有论者将这些共同特征归结为某些“程式法则”"},
+        {"line": 105, "contains": "某些近似的表现手段、相似题材以及近似性的姿态和造型等"},
+        {"line": 105, "contains": "一是法老至上"},
+        {"line": 105, "contains": "二是强调王权的神化"},
+        {"line": 121, "contains": "三是死亡崇拜"}
+      ],
+      "body": [
+        {"field": "定义", "text": "有论者把古埃及建筑装饰的共同特征归结为某些“程式法则”，即大部分建筑装饰都共同遵循的某些近似的表现手段、相似题材以及近似性的姿态和造型等。", "cites": [{"line": 105, "contains": "有论者将这些共同特征归结为某些“程式法则”"}, {"line": 105, "contains": "某些近似的表现手段、相似题材以及近似性的姿态和造型等"}]},
+        {"field": "第一条：法老至上", "text": "在古埃及人心目中，法老始终具有至高无上的权威，这权威既有世俗的成分，也有神圣的元素。", "cites": [{"line": 105, "contains": "一是法老至上"}, {"line": 105, "contains": "法老始终具有至高无上的权威"}]},
+        {"field": "第二条：王权神化", "text": "古埃及人相信法老就是神的儿子，是世俗人间的主宰和主管；人虽然最终必有一死，但法老却可以永生。", "cites": [{"line": 105, "contains": "二是强调王权的神化"}, {"line": 105, "contains": "古埃及人相信法老就是神的儿子"}]},
+        {"field": "第三条：死亡崇拜", "text": "古埃及人相信在世之人在死后是到了另外一个世界，仍具有死后的生活，因而不惧怕死亡，反而崇拜死亡的神秘威力，为死后作周密的准备；这是埃及之所以具有那么多巍峨的墓葬建筑的根本原因。", "cites": [{"line": 121, "contains": "三是死亡崇拜"}, {"line": 121, "contains": "这是埃及之所以具有那么多巍峨的墓葬建筑的根本原因"}]},
+        {"field": "描摹方式与比例", "text": "从装饰技法角度，古埃及造型艺术都具有比较严谨的描摹方式，神、人或其他自然之物往往具有奠基于数学和几何计算之上的严格比例。", "cites": [{"line": 121, "contains": "古埃及造型艺术都具有比较严谨的描摹方式"}, {"line": 121, "contains": "奠基于数学和几何计算之上的严格的比例"}]},
+        {"field": "人物造型", "text": "在同一个人物造型中，常常同时描摹了脸的侧面、眼的正面，或肩的正面以及臀、腿的侧面；这并非系统性的立体主义美学，毋宁说是对居于人与神之间的第三类生命形态的想象与瞻望。", "cites": [{"line": 121, "contains": "常常是同时描摹了脸的侧面、眼的正面"}, {"line": 121, "contains": "毋宁说是对居于人与神之间的第三类生命形态的想象与瞻望"}]}
+      ]
+    },
+    {
+      "slug": "egyptian-light-cult",
+      "type": "观念",
+      "title": "万物有灵与“光”“美”同一",
+      "name_en": "Animism and the Identity of Light and Beauty",
+      "desc_zh": "古埃及原始宗教以“万物有灵”为基本观念，认为世间万物皆具灵性与灵魂；并特别赋予“光”无限的灵性，认为“光”与“美”是相互映现对方本质的同一事物，神的本质也常被归结为如光一般的照耀，因此崇拜太阳神。这类对光的想象在 20 世纪 20 年代美国许多装饰风格的新建筑中有所体现。",
+      "desc_en": "Ancient Egyptian religion held that all things possess spirit and soul, and endowed light with boundless spirituality: light and beauty were held to be the same thing, each revealing the other's essence, and the divine was conceived as illumination. Hence the worship of the sun god. Such ideas about light reappear in many new decorative-style buildings in the United States in the 1920s.",
+      "desc_cite": [
+        {"line": 123, "contains": "古代埃及原始宗教的基本观念是“万物有灵”论"},
+        {"line": 123, "contains": "特别对“光”赋予了无限的灵性"},
+        {"line": 123, "contains": "认为“光”与“美”是相互映现对方本质的同一事物"},
+        {"line": 123, "contains": "因此古埃及人非常崇拜“太阳神”"}
+      ],
+      "body": [
+        {"field": "宗教作为原动力", "text": "原始宗教是古埃及艺术与审美之发生发展的原动力。", "cites": [{"line": 123, "contains": "原始宗教是古埃及艺术与审美之发生发展的原动力"}]},
+        {"field": "万物有灵", "text": "古代埃及原始宗教的基本观念是“万物有灵”论，即认为世间万物——从太阳、月亮、土地、海洋、矿物到植物、动物以及人的生命——都是具有灵性和灵魂的存在物。", "cites": [{"line": 123, "contains": "古代埃及原始宗教的基本观念是“万物有灵”论"}]},
+        {"field": "光与美", "text": "古埃及人特别对“光”赋予了无限的灵性，认为“光”与“美”是相互映现对方本质的同一事物；所谓神的本质也往往被归结为像“光”一般的照耀。", "cites": [{"line": 123, "contains": "特别对“光”赋予了无限的灵性"}, {"line": 123, "contains": "认为“光”与“美”是相互映现对方本质的同一事物"}]},
+        {"field": "太阳神与审美价值", "text": "古埃及人非常崇拜“太阳神”，凡是与太阳和光相联系的东西都被认为具有神秘莫测的审美价值，如闪闪发光的星星、表面光泽的金属以及宝石等，甚至人的眼睛也因明亮闪烁而被看成美之本质的映现。", "cites": [{"line": 123, "contains": "因此古埃及人非常崇拜“太阳神”"}, {"line": 123, "contains": "都被认为具有神秘莫测的审美价值"}]},
+        {"field": "对 20 世纪建筑的影响", "text": "这些对于“光”的想象，在 20 世纪 20 年代美国的很多装饰风格的新建筑中都有所体现。", "cites": [{"line": 123, "contains": "在20世纪20年代美国的很多装饰风格的新建筑中都有所体现"}]}
+      ]
+    },
+    {
+      "slug": "howard-carter",
+      "type": "人物",
+      "title": "霍华德·卡特",
+      "name_en": "Howard Carter",
+      "desc_zh": "英国考古学家（1874—1939），1922 年发现三千多年前的古埃及帝王图坦卡蒙之墓。",
+      "desc_en": "British archaeologist (1874-1939) who in 1922 discovered the tomb of the Egyptian pharaoh Tutankhamen, more than three thousand years old.",
+      "desc_cite": [
+        {"line": 129, "contains": "英国考古学家霍华德·卡特"},
+        {"line": 129, "contains": "1874—1939"},
+        {"line": 129, "contains": "发现了一个三千多年前的埃及古代帝王墓图坦卡蒙"}
+      ],
+      "body": [
+        {"field": "身份", "text": "英国考古学家。", "cites": [{"line": 129, "contains": "英国考古学家霍华德·卡特"}]},
+        {"field": "生卒年", "text": "1874—1939 年。", "cites": [{"line": 129, "contains": "（Howard Carter，1874—1939）"}]},
+        {"field": "主要发现", "text": "1922 年发现了一个三千多年前的埃及古代帝王墓图坦卡蒙墓。", "cites": [{"line": 129, "contains": "发现了一个三千多年前的埃及古代帝王墓图坦卡蒙"}]}
+      ]
+    },
+    {
+      "slug": "tutankhamun-tomb",
+      "type": "建筑",
+      "title": "图坦卡蒙墓",
+      "name_en": "Tomb of Tutankhamen",
+      "desc_zh": "三千多年前的古埃及帝王墓，1922 年由卡特发现。墓穴中有多达五千多件豪华陪葬品，包括黄金铸造的棺椁、戴黄金面具的木乃伊、约 350 升珍贵油品、大批衣物与围巾、一百多双鞋以及三十多种酒；木乃伊由三个人形棺与三个外廓层层保护。",
+      "desc_en": "The tomb of an Egyptian pharaoh of more than three thousand years ago, discovered by Carter in 1922. It held over five thousand sumptuous grave goods, including a gold coffin, a mummy wearing a gold mask, some 350 litres of precious oils, quantities of clothing and a scarf, over a hundred pairs of shoes and more than thirty kinds of wine; the mummy was protected by three anthropoid coffins nested in three shrines.",
+      "desc_cite": [
+        {"line": 129, "contains": "发现了一个三千多年前的埃及古代帝王墓图坦卡蒙"},
+        {"line": 129, "contains": "墓穴中共有多达五千多件豪华陪葬品"},
+        {"line": 129, "contains": "木乃伊由三个人形棺与三个外廓层层保护"},
+        {"line": 140, "contains": "墓中还有大约一百多双鞋"}
+      ],
+      "body": [
+        {"field": "墓主", "text": "埃及法老图坦卡蒙，约前 1333—前 1323 年在位，其墓为三千多年前的古代帝王墓。", "cites": [{"line": 129, "contains": "约前 1333—前 1323 年在位"}, {"line": 129, "contains": "三千多年前的埃及古代帝王墓"}]},
+        {"field": "发现", "text": "1922 年由英国考古学家霍华德·卡特发现。", "cites": [{"line": 129, "contains": "1922 年，英国考古学家霍华德·卡特"}]},
+        {"field": "陪葬品规模", "text": "墓穴中共有多达五千多件豪华陪葬品。", "cites": [{"line": 129, "contains": "墓穴中共有多达五千多件豪华陪葬品"}]},
+        {"field": "棺椁与木乃伊", "text": "包括一具由黄金铸造的棺椁和一具戴着黄金面具的木乃伊；木乃伊由三个人形棺与三个外廓层层保护，每一个的大小恰好卡进另一个，工艺相当精细，最内一层的人形棺由 22K 黄金铸造。", "cites": [{"line": 129, "contains": "由黄金铸造的棺椁"}, {"line": 129, "contains": "一具戴着黄金面具的图坦卡蒙木乃伊"}, {"line": 129, "contains": "每一个的大小恰好卡进另一个"}, {"line": 129, "contains": "最内一层的人形棺"}]},
+        {"field": "油品", "text": "据估算，墓中大约有 350 升珍贵油品，大多存放在一些石头瓶里。", "cites": [{"line": 129, "contains": "珍贵油品，大多存放在一些"}, {"line": 140, "contains": "石头瓶里"}]},
+        {"field": "衣物与围巾", "text": "墓中还发现大批衣物，以及图坦卡蒙洗礼时所用的围巾，质料和手工俱佳；据现代纺织专家估计，这条手工制成的围巾按工匠每天工作十一个小时计算，大概需要连续九个月才能完成。", "cites": [{"line": 140, "contains": "在墓中还发现了大批衣物，以及图坦卡蒙洗礼时所用的围巾"}, {"line": 140, "contains": "大概需要连续九个月才能完成"}]},
+        {"field": "鞋与酒", "text": "墓中还有大约一百多双鞋，有用皮料、木料制作的，甚至还有用黄金制作的；还有大约三十多种酒，其中有一种是上面标有酿制年份的葡萄酒。", "cites": [{"line": 140, "contains": "其中有用皮料制作的，也有木料制作的"}, {"line": 140, "contains": "还有大约三十多种酒"}]},
+        {"field": "反响", "text": "这些发现一夜之间震惊了世界，受到最大震动的无疑是欧美设计艺术界。", "cites": [{"line": 140, "contains": "这些发现一夜之间震惊了世界"}, {"line": 142, "contains": "受到最大震动的无疑是欧美设计艺术界"}]},
+        {"field": "对设计的影响", "text": "古墓中有反映埃及古典建筑特征的居室装饰图案、立柱结构等，很多是从大自然中抽象出来的、造型简单但特色鲜明的几何图案，这些都给当时的设计师们以很大启示。", "cites": [{"line": 142, "contains": "古墓中还有反映埃及古典建筑特征的居室装饰图案、立柱结构等"}, {"line": 142, "contains": "很多都是从大自然中抽象出来的、造型简单但是特色鲜明的几何图案"}]}
+      ]
+    },
+    {
+      "slug": "tutankhamun-gold-mask",
+      "type": "作品",
+      "title": "图坦卡蒙黄金面具",
+      "name_en": "Gold Mask of Tutankhamen",
+      "desc_zh": "覆盖图坦卡蒙木乃伊的黄金面具，重 10 公斤，由简单的几何图形、原始金属和简单的黑白色彩构成，具有精美的装饰效果，给当时的设计师以很大启示。",
+      "desc_en": "The gold mask on Tutankhamen's mummy, weighing 10 kilograms, built up from simple geometric forms, raw metal and simple black-and-white colour, yet of exquisite decorative effect; it gave designers of the day much inspiration.",
+      "desc_cite": [
+        {"line": 129, "contains": "一具戴着黄金面具的图坦卡蒙木乃伊"},
+        {"line": 129, "contains": "单单这个黄金面具"},
+        {"line": 142, "contains": "它虽然只由简单的几何图形、原始金属和简单的黑白色彩构成"}
+      ],
+      "body": [
+        {"field": "位置", "text": "戴在图坦卡蒙木乃伊上。", "cites": [{"line": 129, "contains": "一具戴着黄金面具的图坦卡蒙木乃伊"}]},
+        {"field": "重量", "text": "单单这个黄金面具就有 10 公斤之重。", "cites": [{"line": 129, "contains": "单单这个黄金面具"}]},
+        {"field": "构成与效果", "text": "虽然只由简单的几何图形、原始金属和简单的黑白色彩构成，但却具有精美的装饰效果。", "cites": [{"line": 142, "contains": "它虽然只由简单的几何图形、原始金属和简单的黑白色彩构成"}]},
+        {"field": "对设计界的作用", "text": "属于墓中最先震动欧美设计艺术界的对象，其装饰效果与墓中几何图案一同给当时的设计师们以很大启示。", "cites": [{"line": 142, "contains": "首先是那具金质面具"}, {"line": 142, "contains": "这些都给当时的设计师们以很大启示"}]}
+      ]
+    },
+    {
+      "slug": "jean-dunand",
+      "type": "人物",
+      "title": "杜南",
+      "name_en": "Jean Dunand",
+      "desc_zh": "瑞士漆匠、雕塑家和室内设计师（1877—1942），被称作装饰艺术运动最伟大的漆器艺术家。生于日内瓦附近的乡村，1891 年入日内瓦工业艺术学校学习雕塑，1896 年毕业后获雕塑师资格证书，1905 年入选国家古典装饰艺术协会，后赴法国随日本旅法漆器工艺师靖三菅原学习失传的古典漆器装饰技术。",
+      "desc_en": "Swiss lacquer craftsman, sculptor and interior designer (1877-1942), called the greatest lacquer artist of the Art Deco movement. Born in a village near Geneva, he studied sculpture at the Geneva school of industrial art from 1891, qualified as a sculptor in 1896, was admitted to the national association of classical decorative arts in 1905, and later went to France to learn the lost classical lacquer technique from the Japanese lacquerer Seizo Sugawara.",
+      "desc_cite": [
+        {"line": 98, "contains": "瑞士漆匠、雕塑家和室内设计师"},
+        {"line": 98, "contains": "被称作装饰艺术运动最伟大的漆器艺术家"},
+        {"line": 98, "contains": "1891年入日内瓦工业艺术学校学习雕塑"},
+        {"line": 98, "contains": "1905年入选国家古典装饰艺术协会"},
+        {"line": 101, "contains": "随日本旅法漆器工艺师靖三菅原"}
+      ],
+      "body": [
+        {"field": "身份与评价", "text": "瑞士漆匠、雕塑家和室内设计师，被称作装饰艺术运动最伟大的漆器艺术家。", "cites": [{"line": 98, "contains": "瑞士漆匠、雕塑家和室内设计师"}, {"line": 98, "contains": "被称作装饰艺术运动最伟大的漆器艺术家"}]},
+        {"field": "出生地", "text": "生于日内瓦附近的乡村。", "cites": [{"line": 98, "contains": "生于日内瓦附近的乡村"}]},
+        {"field": "学习经历", "text": "1891 年入日内瓦工业艺术学校学习雕塑，曾获得许多奖项；1896 年毕业后获得雕塑师资格证书；因成功为一位伯爵夫人设计装饰了一套居所，1905 年入选国家古典装饰艺术协会。", "cites": [{"line": 98, "contains": "1891年入日内瓦工业艺术学校学习雕塑"}, {"line": 98, "contains": "获得雕塑师资格证书"}, {"line": 98, "contains": "1905年入选国家古典装饰艺术协会"}]},
+        {"field": "师承", "text": "后去法国发展，随日本旅法漆器工艺师靖三菅原（Seizo Sugawara）学习失传的古典漆器装饰技术。", "cites": [{"line": 98, "contains": "后去法"}, {"line": 101, "contains": "随日本旅法漆器工艺师靖三菅原（Seizo Sugawara）学习失传的古典漆器装饰技术"}]},
+        {"field": "风格与收藏", "text": "其作品富有装饰艺术风格的特征，并被世界诸多大美术馆和博物馆收藏。", "cites": [{"line": 101, "contains": "其作品富有装饰艺术风格的特征"}, {"line": 101, "contains": "被世界诸多大美术馆和博物馆的收藏"}]}
+      ]
+    },
+    {
+      "slug": "dunand-normandie-panel",
+      "type": "作品",
+      "title": "镶板（局部）",
+      "name_en": "Lacquer Panel for the Smoking Room of the Normandie (detail)",
+      "desc_zh": "瑞士艺术家、设计师杜南 1935 年为法国横渡大西洋的游船“诺曼底”号的吸烟室所作天花板装饰，描绘尼罗河上的渔民手握鱼叉捕鱼的情景，上漆和镀金，现由私人收藏。",
+      "desc_en": "A ceiling decoration made in 1935 by the Swiss artist and designer Jean Dunand for the smoking room of the French transatlantic liner Normandie, showing fishermen on the Nile spearing fish; lacquered and gilded, now in a private collection.",
+      "desc_cite": [
+        {"line": 83, "contains": "瑞士艺术家、设计师杜南1935年"},
+        {"line": 83, "contains": "描绘的是尼罗河上的渔民手握鱼叉捕鱼的情景"},
+        {"line": 83, "contains": "上漆和镀金。现由私人收藏"}
+      ],
+      "body": [
+        {"field": "作者与年代", "text": "瑞士艺术家、设计师杜南 1935 年作。", "cites": [{"line": 83, "contains": "瑞士艺术家、设计师杜南1935年"}]},
+        {"field": "委托与位置", "text": "为法国横渡大西洋的游船“诺曼底”号（Normandie）的吸烟室所作的天花板装饰。", "cites": [{"line": 83, "contains": "为法国横渡大西洋的游船“诺曼底”号（Normandie）的吸烟室所作的天花板装饰"}]},
+        {"field": "题材", "text": "描绘尼罗河上的渔民手握鱼叉捕鱼的情景。", "cites": [{"line": 83, "contains": "描绘的是尼罗河上的渔民手握鱼叉捕鱼的情景"}]},
+        {"field": "工艺", "text": "上漆和镀金。", "cites": [{"line": 83, "contains": "上漆和镀金"}]},
+        {"field": "收藏", "text": "现由私人收藏。", "cites": [{"line": 83, "contains": "现由私人收藏"}]}
+      ]
+    },
+    {
+      "slug": "cartier-egyptian-clock-1927",
+      "type": "作品",
+      "title": "埃及神庙门钟",
+      "name_en": "Egyptian Temple Clock, Cartier, 1927",
+      "desc_zh": "法国卡地亚公司 1927 年出品的一款家居饰品，采用金、银、珍珠母、珊瑚、珐琅、天青石、红玉髓和绿宝石等材料，外观模仿埃及古典神庙的样式，现藏于瑞士日内瓦卡地亚藏品部。",
+      "desc_en": "A household ornament produced by the French firm Cartier in 1927 in gold, silver, mother-of-pearl, coral, enamel, lapis lazuli, carnelian and emerald, its appearance imitating a classical Egyptian temple; now in the Cartier collection in Geneva, Switzerland.",
+      "desc_cite": [
+        {"line": 74, "contains": "埃及神庙门钟"},
+        {"line": 78, "contains": "法国卡地亚公司1927年出品的一款家居饰品"},
+        {"line": 78, "contains": "外观模仿了埃及古典神庙的样式"},
+        {"line": 78, "contains": "现藏于瑞士日内瓦卡地亚藏品部"}
+      ],
+      "body": [
+        {"field": "名称", "text": "图注称“埃及神庙门钟”。", "cites": [{"line": 74, "contains": "埃及神庙门钟"}]},
+        {"field": "出品", "text": "法国卡地亚公司 1927 年出品的一款家居饰品。", "cites": [{"line": 78, "contains": "法国卡地亚公司1927年出品的一款家居饰品"}]},
+        {"field": "材料", "text": "金、银、珍珠母、珊瑚、珐琅、天青石、红玉髓和绿宝石等。", "cites": [{"line": 78, "contains": "采用金、银、珍珠母、珊瑚、珐琅、天青石、红玉髓和绿宝石等材料"}]},
+        {"field": "形制来源", "text": "外观模仿了埃及古典神庙的样式。", "cites": [{"line": 78, "contains": "外观模仿了埃及古典神庙的样式"}]},
+        {"field": "收藏", "text": "现藏于瑞士日内瓦卡地亚藏品部。", "cites": [{"line": 78, "contains": "现藏于瑞士日内瓦卡地亚藏品部"}]}
+      ]
+    },
+    {
+      "slug": "carlton-cinema",
+      "type": "建筑",
+      "title": "卡尔顿电影院",
+      "name_en": "Carlton Cinema, London",
+      "desc_zh": "英国设计师乔治·科尔 1930 年设计的电影院，位于伦敦埃塞克斯路。建筑外观的装饰有埃及神庙中的纹样，柱体也模仿神庙中高大支柱的样貌，体现了古埃及文化对装饰艺术运动时期欧美建筑的影响。",
+      "desc_en": "A cinema designed in 1930 by the British designer George Cole and situated on Essex Road, London. Its facade carries ornament from Egyptian temples and its columns imitate the tall temple supports, showing the influence of ancient Egyptian culture on European and American architecture of the Art Deco period.",
+      "desc_cite": [
+        {"line": 109, "contains": "英国设计师乔治·科尔（George Cole）1930年设计的卡尔顿（Carlton）电影院"},
+        {"line": 109, "contains": "位于伦敦埃塞克斯路"},
+        {"line": 109, "contains": "体现了古埃及文化对装饰艺术运动时期欧美建筑的影响"}
+      ],
+      "body": [
+        {"field": "设计者与年代", "text": "英国设计师乔治·科尔（George Cole）1930 年设计。", "cites": [{"line": 109, "contains": "英国设计师乔治·科尔（George Cole）1930年设计的卡尔顿（Carlton）电影院"}]},
+        {"field": "地点", "text": "位于伦敦埃塞克斯路。", "cites": [{"line": 109, "contains": "位于伦敦埃塞克斯路"}]},
+        {"field": "外观装饰", "text": "外观的装饰有埃及神庙中的纹样，柱体也模仿神庙中高大支柱的样貌。", "cites": [{"line": 109, "contains": "建筑外观的装饰有埃及神庙中的纹样"}, {"line": 109, "contains": "柱体也模仿神庙中高大支柱的样貌"}]},
+        {"field": "意义", "text": "体现了古埃及文化对装饰艺术运动时期欧美建筑的影响。", "cites": [{"line": 109, "contains": "体现了古埃及文化对装饰艺术运动时期欧美建筑的影响"}]}
+      ]
+    },
+    {
+      "slug": "short-tunic-egyptian-embroidery",
+      "type": "作品",
+      "title": "短襟上衣",
+      "name_en": "Short Tunic with Egyptian-style Embroidery",
+      "desc_zh": "领子被处理为弧形开口并与下部敞口区域连成一线的上衣，最大特点是刺绣有极其繁复精致的纹案，涉及人、植物和动物等多种题材，具有鲜明的古埃及装饰风格。",
+      "desc_en": "A tunic whose collar is cut as an arched opening continuous with the open area below; its chief feature is extremely elaborate and refined embroidery with human, plant and animal subjects, in a distinctively Egyptian decorative style.",
+      "desc_cite": [
+        {"line": 119, "contains": "这件作品领子被处理为弧形开口"},
+        {"line": 119, "contains": "刺绣有极其繁复精致的纹案"},
+        {"line": 119, "contains": "具有鲜明的古埃及装饰风格"}
+      ],
+      "body": [
+        {"field": "领部处理", "text": "领子被处理为弧形开口，与下部敞口区域连成一线。", "cites": [{"line": 119, "contains": "这件作品领子被处理为弧形开口"}, {"line": 119, "contains": "与下部敞口区域连成一线"}]},
+        {"field": "刺绣", "text": "最大特点是刺绣有极其繁复精致的纹案。", "cites": [{"line": 119, "contains": "刺绣有极其繁复精致的纹案"}]},
+        {"field": "题材", "text": "涉及到人、植物和动物等多种题材。", "cites": [{"line": 119, "contains": "涉及到人、植物和动物等多种题材"}]},
+        {"field": "风格", "text": "具有鲜明的古埃及装饰风格。", "cites": [{"line": 119, "contains": "具有鲜明的古埃及装饰风格"}]}
+      ]
+    },
+    {
+      "slug": "egyptian-revival-1920s",
+      "type": "文化",
+      "title": "埃及风格的复兴",
+      "name_en": "Egyptian Revival of the 1920s",
+      "desc_zh": "图坦卡蒙墓发掘之后，20 世纪 20 年代很多建筑风格都吸收了埃及古典建筑的设计特征；埃及所独有的木乃伊、狮身人面像、金字塔等标志性事物常被应用于欧洲乃至美洲的装饰设计，神秘的北非古典传统艺术为越来越多的欧洲人所青睐。",
+      "desc_en": "After the excavation of Tutankhamen's tomb, many building styles of the 1920s absorbed design features of classical Egyptian architecture; emblematic Egyptian things such as mummies, sphinxes and pyramids were applied in European and even American decorative design, and the mysterious North African classical tradition was increasingly favoured by Europeans.",
+      "desc_cite": [
+        {"line": 144, "contains": "图坦卡蒙墓发掘以后，20世纪20年代的很多建筑风格都吸收了埃及古典建筑的设计特征"},
+        {"line": 144, "contains": "也常 常被应用于欧洲乃至美洲的装饰设计中"},
+        {"line": 144, "contains": "在风靡一时的埃及风格的复兴中"}
+      ],
+      "body": [
+        {"field": "建筑上的吸收", "text": "图坦卡蒙墓发掘以后，20 世纪 20 年代的很多建筑风格都吸收了埃及古典建筑的设计特征。", "cites": [{"line": 144, "contains": "20世纪20年代的很多建筑风格都吸收了埃及古典建筑的设计特征"}]},
+        {"field": "标志性母题", "text": "埃及所独有的木乃伊、狮身人面像、金字塔等标志性事物，常常被应用于欧洲乃至美洲的装饰设计中。", "cites": [{"line": 144, "contains": "木乃伊、狮身人面像、金字塔等标志性事物"}]},
+        {"field": "接受面", "text": "在风靡一时的埃及风格的复兴中，神秘的北非古典传统艺术为越来越多的欧洲人所青睐。", "cites": [{"line": 144, "contains": "在风靡一时的埃及风格的复兴中"}, {"line": 144, "contains": "为越来越多的欧洲人所青睐"}]},
+        {"field": "来源判断", "text": "古埃及艺术对于装饰艺术的贡献非常大，其大部分来源都与考古发现有关。", "cites": [{"line": 150, "contains": "其大部分来源都与考古发现有关"}]}
+      ]
+    }
+  ],
+  "relations": [
+    {"subject": "egypt-architecture-three-periods", "predicate": "分期对应", "object": "金字塔、石窟陵墓、神庙", "evidence": {"line": 68, "contains": "建筑成果主要是后来举世闻名的金字塔"}, "note": "上古王国—金字塔，中古王国—石窟陵墓，近古王国—神庙；后两者见第 88 行"},
+    {"subject": "egyptian-canon-rules", "predicate": "归纳自", "object": "古埃及建筑装饰的共同特征", "evidence": {"line": 105, "contains": "有论者将这些共同特征归结为某些“程式法则”"}, "note": "原文以转述语气提出，故按术语处理并注明“有论者”"},
+    {"subject": "howard-carter", "predicate": "发现", "object": "tutankhamun-tomb", "evidence": {"line": 129, "contains": "发现了一个三千多年前的埃及古代帝王墓图坦卡蒙"}, "note": "1922 年发现"},
+    {"subject": "tutankhamun-tomb", "predicate": "促成", "object": "egyptian-revival-1920s", "evidence": {"line": 144, "contains": "图坦卡蒙墓发掘以后，20世纪20年代的很多建筑风格都吸收了埃及古典建筑的设计特征"}, "note": "发掘后埃及母题在欧美装饰设计中流行"},
+    {"subject": "carlton-cinema", "predicate": "取用纹样与柱式于", "object": "egyptian-temple", "evidence": {"line": 109, "contains": "建筑外观的装饰有埃及神庙中的纹样"}, "note": "柱体亦模仿神庙高大支柱"},
+    {"subject": "cartier-egyptian-clock-1927", "predicate": "外观模仿", "object": "埃及古典神庙", "evidence": {"line": 78, "contains": "外观模仿了埃及古典神庙的样式"}, "note": "对象为建筑类型，不另立单卡"},
+    {"subject": "dunand-normandie-panel", "predicate": "作者为", "object": "jean-dunand", "evidence": {"line": 83, "contains": "瑞士艺术家、设计师杜南1935年"}, "note": "为“诺曼底”号吸烟室所作"},
+    {"subject": "egyptian-light-cult", "predicate": "体现于", "object": "20 世纪 20 年代美国装饰风格的新建筑", "evidence": {"line": 123, "contains": "在20世纪20年代美国的很多装饰风格的新建筑中都有所体现"}, "note": "对象为建筑集合，未单独立卡"}
+  ],
+  "figures": [
+    {"caption_line": 81, "title": "镶板（局部）", "object": "杜南为“诺曼底”号吸烟室所作天花板装饰（局部）", "shows": "尼罗河上的渔民手握鱼叉捕鱼的情景；上漆和镀金（依 83 行图注）", "card_slug": "dunand-normandie-panel", "note": "图注在 83 行，图片位于 85 行；83 行「上漆和镀金。现由私人收藏」"},
+    {"caption_line": 107, "title": "建筑外观", "object": "卡尔顿（Carlton）电影院", "shows": "带埃及神庙纹样的立面装饰与模仿神庙高大支柱的柱体（依 109 行图注）", "card_slug": "carlton-cinema", "note": "图注在 109 行，图片位于 111 行；109 行「位于伦敦埃塞克斯路」"},
+    {"caption_line": 117, "title": "短襟上衣", "object": "绣有古埃及风格纹案的短襟上衣", "shows": "弧形开口领与下部敞口连成一线的剪裁，以及人、植物、动物题材的繁复刺绣（依 119 行图注）", "card_slug": "short-tunic-egyptian-embroidery", "note": "图注在 119 行，图片位于 114 行"},
+    {"caption_line": 138, "title": "墓室", "object": "图坦卡蒙墓墓室及随葬品现场", "shows": "墓中宝藏，含黄金棺椁、戴黄金面具的木乃伊等（依 135 行图注）", "card_slug": "tutankhamun-tomb", "note": "135 行图注：「埃及法老图坦卡蒙墓中的宝藏（局部），现场拍摄，时为1926年10月」，该相片现藏于纽约大都会艺术博物馆；图片位于 131 行"}
+  ],
+  "boundary_cases": [
+    {"object": "图坦卡蒙墓", "problem": "既是被建造、不可移动、可进入的墓葬建筑，又是 1922 年一次性发掘事件的场所与对象，建筑与事件两项准入测试都能通过。", "suggest": "主单元按「建筑」立卡，发掘事件暂由「霍华德·卡特」与关系承载，不单列事件单元；若要事件卡宜另起「图坦卡蒙墓发掘（1922）」并以参与者和起止时间界定。", "evidence": {"line": 129, "contains": "发现了一个三千多年前的埃及古代帝王墓图坦卡蒙"}},
+    {"object": "古埃及建筑三阶段（上古／中古／近古王国）", "problem": "作为分期方案既可视为可下定义的「术语」，也可视为需金字塔、石窟陵墓、神庙等多个术语才能说清的「观念」。", "suggest": "按「观念」处理；若知识库以术语粒度切分，可降为「术语」并保留同一 slug。", "evidence": {"line": 68, "contains": "古埃及的建筑风格史大致可以分为三个时期"}},
+    {"object": "程式法则", "problem": "既是可下定义的术语（有明确三条），又接近统摄多个术语的观念；原文还以「有论者」转述，作者归属不明确。", "suggest": "按「术语」立卡，三条原则与其后的人物造型特征写入 body，避免与「万物有灵与光美同一」重复。", "evidence": {"line": 105, "contains": "有论者将这些共同特征归结为某些“程式法则”"}},
+    {"object": "古埃及服饰审美（第 125 行）", "problem": "服饰是弥散共享的着装与头面美容实践（文化），但该段的命题是「服饰为身份地位与社会等级的表征」（观念），且未给出可指认的单件实物，易与「短襟上衣」重复。", "suggest": "本节不单独立卡，以免与「短襟上衣」重复；若他节需要，建议按「文化」立卡，把等级表征作为其核心陈述。", "evidence": {"line": 125, "contains": "服饰本身往往不仅具有审美意趣，同时还是身份地位和社会等级的表征"}},
+    {"object": "卡地亚 1925 年饰品（第 150 行）", "problem": "与 1927 年「埃及神庙门钟」同属卡地亚埃及风格饰品，材料、馆藏与来源判断的叙述高度同构，容易被误并为同一件作品。", "suggest": "应作为独立「作品」另立单元（金、铝、钻石、骨、玛瑙、甲壳；现藏瑞士日内瓦卡地亚藏品部）；本节受单元数量与任务范围限制只列 1927 年门钟。", "evidence": {"line": 150, "contains": "法国卡地亚公司1925年出品的饰品"}},
+    {"object": "图坦卡蒙墓宝藏现场照片（第 135 行）", "problem": "相片是被制作、可观看的可移动影像（作品），又带「现场拍摄、时为 1926 年 10 月」的一次性事件属性，并有纽约大都会艺术博物馆馆藏信息。", "suggest": "按「作品」（摄影）处理；因与「墓室」图注同源，本节并入 figure 说明而不单列单元。", "evidence": {"line": 135, "contains": "现场拍摄，时为1926年10月"}}
+  ]
+}

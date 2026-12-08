@@ -1,0 +1,1319 @@
+{
+  "generated_at": "2026-12-07 20:31:41",
+  "scope": "第四步类型边界审查；只观察与陈列，不裁决、不晋升、不修改既有卡或注册表。",
+  "global_active_system_id": null,
+  "global_baseline_ref": {
+    "path": "my-agent/01-types/registry/active-types.json",
+    "sha256": "6c994b24faadd2d763426ed08213721542337c61d9c702e355d86bcdffe17bf0",
+    "line": 2,
+    "quote": "\"active_system_id\": null,",
+    "key": "active_system_id",
+    "value": null,
+    "match_count": 1
+  },
+  "batch_system_id": "kds-15",
+  "batch_baseline_ref": {
+    "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+    "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+    "line": 2,
+    "quote": "\"system_id\": \"kds-15\",",
+    "key": "system_id",
+    "value": "kds-15",
+    "match_count": 1
+  },
+  "baseline_status_note": "真实批次自带独立的 kds-15 配置；全局 active-types.json 仍为 null。本步不替用户把全局基线改成批次的取值。",
+  "batch_decisions_baseline_ref": {
+    "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+    "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+    "line": 3,
+    "quote": "\"baseline\": \"kds-15\",",
+    "key": "baseline",
+    "value": "kds-15",
+    "match_count": 1
+  },
+  "registered_type_count": 15,
+  "used_type_count": 11,
+  "unused_types": [
+    "家族",
+    "政治主体",
+    "文明",
+    "档案"
+  ],
+  "unused_note": "未使用只表示本批 20 篇文献未出现可明确识别且有实质陈述的该类对象；不等于应删除或应合并（P8 进池不删除）。",
+  "null_id_types_used_in_batch": [
+    "文化",
+    "建筑",
+    "观念",
+    "工序"
+  ],
+  "null_id_note": "第一步注册表里这些类型没有文档写出的英文 id，保持 null；真实批次用中文类型名建卡。本步不按常识补 id。",
+  "registered_types": [
+    {
+      "label_zh": "人物",
+      "id": "person",
+      "registry_question": "X 是谁，做了什么？",
+      "registry_admission_test": "可指认到单个自然人，且来源有实质陈述",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 19,
+        "quote": "\"label_zh\": \"人物\",",
+        "key": "label_zh",
+        "value": "人物",
+        "match_count": 2
+      }
+    },
+    {
+      "label_zh": "家族",
+      "id": "family",
+      "registry_question": "这个亲缘群体是谁？",
+      "registry_admission_test": "成员资格由血缘／婚姻／收养决定",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 34,
+        "quote": "\"label_zh\": \"家族\",",
+        "key": "label_zh",
+        "value": "家族",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "机构",
+      "id": "institution",
+      "registry_question": "这个组织是什么？",
+      "registry_admission_test": "成员资格由章程／职务／加入程序决定，不行使公共权力",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 49,
+        "quote": "\"label_zh\": \"机构\",",
+        "key": "label_zh",
+        "value": "机构",
+        "match_count": 2
+      }
+    },
+    {
+      "label_zh": "政治主体",
+      "id": null,
+      "registry_question": "这个统治实体如何统治？",
+      "registry_admission_test": "可立法／征税／司法／外交／行政强制",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 64,
+        "quote": "\"label_zh\": \"政治主体\",",
+        "key": "label_zh",
+        "value": "政治主体",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "文明",
+      "id": null,
+      "registry_question": "这个文明综合体是什么？",
+      "registry_admission_test": "已进入国家阶段的最大社会文化单位",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 79,
+        "quote": "\"label_zh\": \"文明\",",
+        "key": "label_zh",
+        "value": "文明",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "文化",
+      "id": null,
+      "registry_question": "这种文化形态是什么？",
+      "registry_admission_test": "弥散共享的实践／形态／传统／运动，无固定组织边界",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 94,
+        "quote": "\"label_zh\": \"文化\",",
+        "key": "label_zh",
+        "value": "文化",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "地点",
+      "id": "place",
+      "registry_question": "这个地理实体在哪？",
+      "registry_admission_test": "可说「在……之内」",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 109,
+        "quote": "\"label_zh\": \"地点\",",
+        "key": "label_zh",
+        "value": "地点",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "建筑",
+      "id": null,
+      "registry_question": "这栋建筑是什么？",
+      "registry_admission_test": "被建造、不可移动、可进入",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 124,
+        "quote": "\"label_zh\": \"建筑\",",
+        "key": "label_zh",
+        "value": "建筑",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "作品",
+      "id": "work",
+      "registry_question": "这件东西是什么？",
+      "registry_admission_test": "被制作、可移动、可观看／触摸",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 139,
+        "quote": "\"label_zh\": \"作品\",",
+        "key": "label_zh",
+        "value": "作品",
+        "match_count": 2
+      }
+    },
+    {
+      "label_zh": "出版物",
+      "id": "publication",
+      "registry_question": "这部出版物是什么？",
+      "registry_admission_test": "经刊行、具书目身份",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 154,
+        "quote": "\"label_zh\": \"出版物\",",
+        "key": "label_zh",
+        "value": "出版物",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "档案",
+      "id": null,
+      "registry_question": "这份文献是什么？",
+      "registry_admission_test": "未刊、文献形态",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 169,
+        "quote": "\"label_zh\": \"档案\",",
+        "key": "label_zh",
+        "value": "档案",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "术语",
+      "id": "term",
+      "registry_question": "这个词是什么意思？",
+      "registry_admission_test": "可下定义，指向一个具体词",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 184,
+        "quote": "\"label_zh\": \"术语\",",
+        "key": "label_zh",
+        "value": "术语",
+        "match_count": 2
+      }
+    },
+    {
+      "label_zh": "观念",
+      "id": null,
+      "registry_question": "这个观念主张什么？",
+      "registry_admission_test": "需一个以上术语才能说清的思想整体",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 199,
+        "quote": "\"label_zh\": \"观念\",",
+        "key": "label_zh",
+        "value": "观念",
+        "match_count": 2
+      }
+    },
+    {
+      "label_zh": "事件",
+      "id": "event",
+      "registry_question": "发生了什么？",
+      "registry_admission_test": "一次性、有起止时间与参与者",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 214,
+        "quote": "\"label_zh\": \"事件\",",
+        "key": "label_zh",
+        "value": "事件",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "工序",
+      "id": null,
+      "registry_question": "一般怎么做？",
+      "registry_admission_test": "可重复、有角色与步骤",
+      "source_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 229,
+        "quote": "\"label_zh\": \"工序\",",
+        "key": "label_zh",
+        "value": "工序",
+        "match_count": 1
+      }
+    }
+  ],
+  "used_types": [
+    {
+      "label_zh": "人物",
+      "folder": "persons",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 4,
+        "quote": "\"人物\": \"persons\",",
+        "key": "人物",
+        "value": "persons",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "地点",
+      "folder": "places",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 5,
+        "quote": "\"地点\": \"places\",",
+        "key": "地点",
+        "value": "places",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "建筑",
+      "folder": "buildings",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 6,
+        "quote": "\"建筑\": \"buildings\",",
+        "key": "建筑",
+        "value": "buildings",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "作品",
+      "folder": "works",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 7,
+        "quote": "\"作品\": \"works\",",
+        "key": "作品",
+        "value": "works",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "出版物",
+      "folder": "publications",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 8,
+        "quote": "\"出版物\": \"publications\",",
+        "key": "出版物",
+        "value": "publications",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "事件",
+      "folder": "events",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 9,
+        "quote": "\"事件\": \"events\",",
+        "key": "事件",
+        "value": "events",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "术语",
+      "folder": "terms",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 10,
+        "quote": "\"术语\": \"terms\",",
+        "key": "术语",
+        "value": "terms",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "文化",
+      "folder": "cultures",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 11,
+        "quote": "\"文化\": \"cultures\",",
+        "key": "文化",
+        "value": "cultures",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "机构",
+      "folder": "institutions",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 12,
+        "quote": "\"机构\": \"institutions\",",
+        "key": "机构",
+        "value": "institutions",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "观念",
+      "folder": "concepts",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 13,
+        "quote": "\"观念\": \"concepts\",",
+        "key": "观念",
+        "value": "concepts",
+        "match_count": 1
+      }
+    },
+    {
+      "label_zh": "工序",
+      "folder": "procedures",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/01-rules/batch.json",
+        "sha256": "764e9ff4af3de198710a2c475562a866b01a5e87438c78caa935d27c5f8b5d29",
+        "line": 14,
+        "quote": "\"工序\": \"procedures\"",
+        "key": "工序",
+        "value": "procedures",
+        "match_count": 1
+      }
+    }
+  ],
+  "unit_index_type_counts": {
+    "人物": 10,
+    "事件": 4,
+    "建筑": 10,
+    "术语": 11,
+    "地点": 2,
+    "机构": 2,
+    "作品": 12,
+    "文化": 2,
+    "出版物": 1,
+    "观念": 1,
+    "工序": 1
+  },
+  "unit_index_ref": {
+    "path": "my-agent/02-units/batches/ArtDeco-KU/03-knowledge/units/_index.json",
+    "sha256": "5c9034d10b7f905c547f5f50596776ad3485985a8386d2200a72acf933789ebe",
+    "line": 3,
+    "quote": "\"ku_id\": \"units/persons/liu-jipiao\",",
+    "key": "ku_id",
+    "value": "units/persons/liu-jipiao",
+    "match_count": 1
+  },
+  "catalog_admit_type_counts": {
+    "人物": 10,
+    "事件": 4,
+    "建筑": 10,
+    "术语": 11,
+    "地点": 2,
+    "机构": 2,
+    "作品": 12,
+    "文化": 2,
+    "出版物": 1,
+    "观念": 1,
+    "工序": 1
+  },
+  "catalog_ref": {
+    "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+    "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+    "line": 1,
+    "quote": "{\"name\": \"刘既漂\", \"type\": \"人物\", \"role\": \"actor\", \"decision\": \"admit\", \"ku_id\": \"units/persons/liu-jipiao\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"论文记载，刘既漂于1918至1927年间在法国求学。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 71, \"quote\": \"From 1918 to 1927, he studied in France, where he graduated from the Université",
+    "key": "decision",
+    "value": "admit"
+  },
+  "p4_decision_questions_observed": [
+    {
+      "label_zh": "作品",
+      "decision_question_verbatim": "被制作、可移动、可观看／触摸",
+      "registry_question": "这件东西是什么？",
+      "registry_admission_test": "被制作、可移动、可观看／触摸",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 139,
+        "quote": "\"label_zh\": \"作品\",",
+        "key": "label_zh",
+        "value": "作品",
+        "match_count": 2
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 12,
+      "sample_refs": [
+        {
+          "object_name": "《Ideology》（1932年漫画）",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 22,
+            "quote": "{\"name\": \"《Ideology》（1932年漫画）\", \"type\": \"作品\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/works/ideology-1932\", \"sources\": [\"AD07\"], \"basis\": \"该漫画于1932年发表。\", \"ref\": {\"doc_id\": \"AD07\", \"line\": 88, \"quote\": \"In 1932, Zhang Guangyu published Ideology (1932) in Time, Volume 2, Issue 10 (Figu",
+            "key": "type_test",
+            "value": "被制作、可移动、可观看／触摸"
+          }
+        },
+        {
+          "object_name": "《骑车》（Masmundari 绘画）",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 26,
+            "quote": "{\"name\": \"《骑车》（Masmundari 绘画）\", \"type\": \"作品\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/works/cycling\", \"sources\": [\"AD09\"], \"basis\": \"论文描述此画把叙事场景分成三个部分，其中一组为女性骑车。\", \"ref\": {\"doc_id\": \"AD09\", \"line\": 157, \"quote\": \"in the painting Cycling, Masmundari divides the painting into three par",
+            "key": "type_test",
+            "value": "被制作、可移动、可观看／触摸"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "术语",
+      "decision_question_verbatim": "可下定义，指向一个具体词",
+      "registry_question": "这个词是什么意思？",
+      "registry_admission_test": "可下定义，指向一个具体词",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 184,
+        "quote": "\"label_zh\": \"术语\",",
+        "key": "label_zh",
+        "value": "术语",
+        "match_count": 2
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 11,
+      "sample_refs": [
+        {
+          "object_name": "装饰艺术（词名）",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 4,
+            "quote": "{\"name\": \"装饰艺术（词名）\", \"type\": \"术语\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/terms/art-deco-term\", \"sources\": [\"AD01\", \"AD18\", \"AD12\"], \"basis\": \"该文将 Art Déco 解释为法语 Arts Décoratifs 的缩略语。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 147, \"quote\": \"The term “Art Déco” derives from French and is o",
+            "key": "type_test",
+            "value": "可下定义，指向一个具体词"
+          }
+        },
+        {
+          "object_name": "义肢式怀旧",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 5,
+            "quote": "{\"name\": \"义肢式怀旧\", \"type\": \"术语\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/terms/prosthetic-nostalgia\", \"sources\": [\"AD02\"], \"basis\": \"Moon 用这个词指人对自己未曾参与、也没有直接联系的年代或地方产生的怀旧。\", \"ref\": {\"doc_id\": \"AD02\", \"line\": 21, \"quote\": \"this article introduces the notion of “prosthetic nostalgia,” w",
+            "key": "type_test",
+            "value": "可下定义，指向一个具体词"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "人物",
+      "decision_question_verbatim": "可指认到单个自然人，且来源有实质陈述",
+      "registry_question": "X 是谁，做了什么？",
+      "registry_admission_test": "可指认到单个自然人，且来源有实质陈述",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 19,
+        "quote": "\"label_zh\": \"人物\",",
+        "key": "label_zh",
+        "value": "人物",
+        "match_count": 2
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 10,
+      "sample_refs": [
+        {
+          "object_name": "刘既漂",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 1,
+            "quote": "{\"name\": \"刘既漂\", \"type\": \"人物\", \"role\": \"actor\", \"decision\": \"admit\", \"ku_id\": \"units/persons/liu-jipiao\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"论文记载，刘既漂于1918至1927年间在法国求学。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 71, \"quote\": \"From 1918 to 1927, he studied in France, where he graduated from the Université",
+            "key": "type_test",
+            "value": "可指认到单个自然人，且来源有实质陈述"
+          }
+        },
+        {
+          "object_name": "董大酉",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 11,
+            "quote": "{\"name\": \"董大酉\", \"type\": \"人物\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/persons/dong-dayou\", \"sources\": [\"AD04\"], \"basis\": \"论文所载生卒年为1899至1973年。\", \"ref\": {\"doc_id\": \"AD04\", \"line\": 92, \"quote\": \"Dong Dayou (董大酉, 1899 – 1973)\"}, \"source_match\": \"批内区分\", \"type_test\": \"可指认到单个自然人，且来源有实质陈述\"}",
+            "key": "type_test",
+            "value": "可指认到单个自然人，且来源有实质陈述"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "建筑",
+      "decision_question_verbatim": "被建造、不可移动、可进入",
+      "registry_question": "这栋建筑是什么？",
+      "registry_admission_test": "被建造、不可移动、可进入",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 124,
+        "quote": "\"label_zh\": \"建筑\",",
+        "key": "label_zh",
+        "value": "建筑",
+        "match_count": 1
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 10,
+      "sample_refs": [
+        {
+          "object_name": "1925年巴黎博览会中国馆",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 3,
+            "quote": "{\"name\": \"1925年巴黎博览会中国馆\", \"type\": \"建筑\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/buildings/china-pavilion-1925\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"作者将中国馆描述为西式建筑结构配以中式装饰。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 73, \"quote\": \"The overall structure of the pavilion was a Western-style bu",
+            "key": "type_test",
+            "value": "被建造、不可移动、可进入"
+          }
+        },
+        {
+          "object_name": "纳皮尔州立剧院",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 8,
+            "quote": "{\"name\": \"纳皮尔州立剧院\", \"type\": \"建筑\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/buildings/state-theatre-napier\", \"sources\": [\"AD02\"], \"basis\": \"图6将该剧院的建造年份记为1933年。\", \"ref\": {\"doc_id\": \"AD02\", \"line\": 100, \"quote\": \"State Theatre, built 1933\"}, \"source_match\": \"批内区分\", \"type_test\": \"被建造、不可移动",
+            "key": "type_test",
+            "value": "被建造、不可移动、可进入"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "事件",
+      "decision_question_verbatim": "一次性、有起止时间与参与者",
+      "registry_question": "发生了什么？",
+      "registry_admission_test": "一次性、有起止时间与参与者",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 214,
+        "quote": "\"label_zh\": \"事件\",",
+        "key": "label_zh",
+        "value": "事件",
+        "match_count": 1
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 4,
+      "sample_refs": [
+        {
+          "object_name": "1929年杭州西湖博览会",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 2,
+            "quote": "{\"name\": \"1929年杭州西湖博览会\", \"type\": \"事件\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/events/west-lake-1929\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"1929年西湖博览会在杭州举行。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 125, \"quote\": \"The West Lake Exposition (西湖博覽會) held in Hangzhou in 1929 was a notable ev",
+            "key": "type_test",
+            "value": "一次性、有起止时间与参与者"
+          }
+        },
+        {
+          "object_name": "1931年纳皮尔地震",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 6,
+            "quote": "{\"name\": \"1931年纳皮尔地震\", \"type\": \"事件\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/events/napier-earthquake\", \"sources\": [\"AD02\"], \"basis\": \"该文记载地震发生于1931年2月3日。\", \"ref\": {\"doc_id\": \"AD02\", \"line\": 25, \"quote\": \"Although the Napier earthquake was named after the location where the most dama",
+            "key": "type_test",
+            "value": "一次性、有起止时间与参与者"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "地点",
+      "decision_question_verbatim": "可说「在……之内」",
+      "registry_question": "这个地理实体在哪？",
+      "registry_admission_test": "可说「在……之内」",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 109,
+        "quote": "\"label_zh\": \"地点\",",
+        "key": "label_zh",
+        "value": "地点",
+        "match_count": 1
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 2,
+      "sample_refs": [
+        {
+          "object_name": "纳皮尔",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 7,
+            "quote": "{\"name\": \"纳皮尔\", \"type\": \"地点\", \"role\": \"context\", \"decision\": \"admit\", \"ku_id\": \"units/places/napier\", \"sources\": [\"AD02\"], \"basis\": \"纳皮尔位于新西兰北岛东海岸。\", \"ref\": {\"doc_id\": \"AD02\", \"line\": 31, \"quote\": \"Napier, on the east coast of New Zealand’s North Island.\"}, \"source_match\": \"批内区分\", \"type_test\": \"可说「在",
+            "key": "type_test",
+            "value": "可说「在……之内」"
+          }
+        },
+        {
+          "object_name": "卡拉奇",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 10,
+            "quote": "{\"name\": \"卡拉奇\", \"type\": \"地点\", \"role\": \"context\", \"decision\": \"admit\", \"ku_id\": \"units/places/karachi\", \"sources\": [\"AD03\"], \"basis\": \"作者在讨论20世纪五六十年代的地方住宅时，以 North Nazimabad、P.E.C.H.S. 和 Bahadurabad 为例。\", \"ref\": {\"doc_id\": \"AD03\", \"line\": 22, \"quote\": \"Domestic spaces of such a typology are nostalgic",
+            "key": "type_test",
+            "value": "可说「在……之内」"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "机构",
+      "decision_question_verbatim": "成员资格由章程／职务／加入程序决定，不行使公共权力",
+      "registry_question": "这个组织是什么？",
+      "registry_admission_test": "成员资格由章程／职务／加入程序决定，不行使公共权力",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 49,
+        "quote": "\"label_zh\": \"机构\",",
+        "key": "label_zh",
+        "value": "机构",
+        "match_count": 2
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 2,
+      "sample_refs": [
+        {
+          "object_name": "杭州国立艺术院",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 13,
+            "quote": "{\"name\": \"杭州国立艺术院\", \"type\": \"机构\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/institutions/hangzhou-academy\", \"sources\": [\"AD04\"], \"basis\": \"该文将其创立时间记为1928年。\", \"ref\": {\"doc_id\": \"AD04\", \"line\": 116, \"quote\": \"In 1928, Lin Fengmian, together with Liu Jipiao, founded the Hangzhou National ",
+            "key": "type_test",
+            "value": "成员资格由章程／职务／加入程序决定，不行使公共权力"
+          }
+        },
+        {
+          "object_name": "万隆第15职业学校",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 38,
+            "quote": "{\"name\": \"万隆第15职业学校\", \"type\": \"机构\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/institutions/smkn-15\", \"sources\": [\"AD15\"], \"basis\": \"论文称学校使用荷兰殖民时期留下的建筑。\", \"ref\": {\"doc_id\": \"AD15\", \"line\": 39, \"quote\": \"SMKN 15 Bandung merupakan salah satu sekolah di Bandung yang lokasinya menempati ban",
+            "key": "type_test",
+            "value": "成员资格由章程／职务／加入程序决定，不行使公共权力"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "文化",
+      "decision_question_verbatim": "弥散共享的实践／形态／传统／运动，无固定组织边界",
+      "registry_question": "这种文化形态是什么？",
+      "registry_admission_test": "弥散共享的实践／形态／传统／运动，无固定组织边界",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 94,
+        "quote": "\"label_zh\": \"文化\",",
+        "key": "label_zh",
+        "value": "文化",
+        "match_count": 1
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 2,
+      "sample_refs": [
+        {
+          "object_name": "格雷西克 Damar Kurung 图像传统",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 27,
+            "quote": "{\"name\": \"格雷西克 Damar Kurung 图像传统\", \"type\": \"文化\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/cultures/damar-kurung\", \"sources\": [\"AD09\"], \"basis\": \"论文追踪这一传统从多面绘图的灯笼演变为分区的平面绘画。\", \"ref\": {\"doc_id\": \"AD09\", \"line\": 157, \"quote\": \"The shift in the function of Damar Kurung which was originall",
+            "key": "type_test",
+            "value": "弥散共享的实践／形态／传统／运动，无固定组织边界"
+          }
+        },
+        {
+          "object_name": "装饰艺术运动",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 48,
+            "quote": "{\"name\": \"装饰艺术运动\", \"type\": \"文化\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/cultures/art-deco-movement\", \"sources\": [\"AD19\", \"AD01\", \"AD12\"], \"basis\": \"Ebert 将装饰艺术描述为在1920至1930年代盛行于欧洲和美国的设计运动。\", \"ref\": {\"doc_id\": \"AD19\", \"line\": 14, \"quote\": \"the design movement that predominated in Eur",
+            "key": "type_test",
+            "value": "弥散共享的实践／形态／传统／运动，无固定组织边界"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "出版物",
+      "decision_question_verbatim": "经刊行、具书目身份",
+      "registry_question": "这部出版物是什么？",
+      "registry_admission_test": "经刊行、具书目身份",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 154,
+        "quote": "\"label_zh\": \"出版物\",",
+        "key": "label_zh",
+        "value": "出版物",
+        "match_count": 1
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 1,
+      "sample_refs": [
+        {
+          "object_name": "《新家》杂志",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 29,
+            "quote": "{\"name\": \"《新家》杂志\", \"type\": \"出版物\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/publications/nova-khata\", \"sources\": [\"AD11\", \"AD16\"], \"basis\": \"作者指出，该刊封面几乎都有人物形象，其中女性最常见。\", \"ref\": {\"doc_id\": \"AD11\", \"line\": 94, \"quote\": \"Майже кожна обкладинка журналу «Нова хата» оформлена з використанням",
+            "key": "type_test",
+            "value": "经刊行、具书目身份"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "观念",
+      "decision_question_verbatim": "需一个以上术语才能说清的思想整体",
+      "registry_question": "这个观念主张什么？",
+      "registry_admission_test": "需一个以上术语才能说清的思想整体",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 199,
+        "quote": "\"label_zh\": \"观念\",",
+        "key": "label_zh",
+        "value": "观念",
+        "match_count": 2
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 1,
+      "sample_refs": [
+        {
+          "object_name": "美术建筑",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 55,
+            "quote": "{\"name\": \"美术建筑\", \"type\": \"观念\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/concepts/architecture-as-fine-art\", \"sources\": [\"AD04\"], \"basis\": \"据文中转引，刘既漂将美术建筑定义为科学与艺术的结合，要求同时理解工程等科学和美术。\", \"ref\": {\"doc_id\": \"AD04\", \"line\": 136, \"quote\": \"Architecture as fine arts is a combination of science",
+            "key": "type_test",
+            "value": "需一个以上术语才能说清的思想整体"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    },
+    {
+      "label_zh": "工序",
+      "decision_question_verbatim": "可重复、有角色与步骤",
+      "registry_question": "一般怎么做？",
+      "registry_admission_test": "可重复、有角色与步骤",
+      "matches_registry_admission_test": true,
+      "registry_ref": {
+        "path": "my-agent/01-types/registry/kds-15.json",
+        "sha256": "2dfd3ab0a77092ac0a72b14078ab989e1b773a4ed464bd9403994f36ae4b0e29",
+        "line": 229,
+        "quote": "\"label_zh\": \"工序\",",
+        "key": "label_zh",
+        "value": "工序",
+        "match_count": 1
+      },
+      "distinct_question_count": 1,
+      "admitted_objects": 1,
+      "sample_refs": [
+        {
+          "object_name": "遗产调查的现场初筛",
+          "source_ref": {
+            "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+            "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+            "line": 56,
+            "quote": "{\"name\": \"遗产调查的现场初筛\", \"type\": \"工序\", \"role\": \"subject\", \"decision\": \"admit\", \"ku_id\": \"units/procedures/heritage-field-screening\", \"sources\": [\"AD06\"], \"basis\": \"初筛向评估团队提供安排后续现场采集所需的信息。\", \"ref\": {\"doc_id\": \"AD06\", \"line\": 35, \"quote\": \"a brief survey of the study area that can provide the assessment ",
+            "key": "type_test",
+            "value": "可重复、有角色与步骤"
+          }
+        }
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "note": "判定问逐字摘自批次分类账 type_test；与第一步注册表 admission_test 逐字比对，不改写、不新增、不裁决。"
+    }
+  ],
+  "adjacent_type_pairs": [
+    {
+      "pair": [
+        "建筑",
+        "作品"
+      ],
+      "observation": "同为人工制品，判定问分别落在「不可移动／可进入」与「可移动／可观看」",
+      "question_a_verbatim": "被建造、不可移动、可进入",
+      "question_b_verbatim": "被制作、可移动、可观看／触摸",
+      "real_objects_a": [
+        "1925年巴黎博览会中国馆",
+        "纳皮尔州立剧院"
+      ],
+      "real_objects_b": [
+        "《Ideology》（1932年漫画）",
+        "《骑车》（Masmundari 绘画）"
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "needs_agent_decision": true,
+      "single_discriminating_question": null,
+      "decision": "pending_agent_review",
+      "note": "相邻关系与判定问的合并均须 Agent 按 P4 语义裁决；脚本只陈列真实对象与源批次已写出的判定问，不写新判定问、不改既有卡。"
+    },
+    {
+      "pair": [
+        "术语",
+        "观念"
+      ],
+      "observation": "同为抽象对象，判定问分别落在「一个具体词」与「需一个以上术语的思想整体」",
+      "question_a_verbatim": "可下定义，指向一个具体词",
+      "question_b_verbatim": "需一个以上术语才能说清的思想整体",
+      "real_objects_a": [
+        "装饰艺术（词名）",
+        "义肢式怀旧"
+      ],
+      "real_objects_b": [
+        "美术建筑"
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "needs_agent_decision": true,
+      "single_discriminating_question": null,
+      "decision": "pending_agent_review",
+      "note": "相邻关系与判定问的合并均须 Agent 按 P4 语义裁决；脚本只陈列真实对象与源批次已写出的判定问，不写新判定问、不改既有卡。"
+    },
+    {
+      "pair": [
+        "文化",
+        "事件"
+      ],
+      "observation": "同为群体现象，判定问分别落在「无固定组织边界」与「有起止时间与参与者」",
+      "question_a_verbatim": "弥散共享的实践／形态／传统／运动，无固定组织边界",
+      "question_b_verbatim": "一次性、有起止时间与参与者",
+      "real_objects_a": [
+        "格雷西克 Damar Kurung 图像传统",
+        "装饰艺术运动"
+      ],
+      "real_objects_b": [
+        "1929年杭州西湖博览会",
+        "1931年纳皮尔地震"
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "needs_agent_decision": true,
+      "single_discriminating_question": null,
+      "decision": "pending_agent_review",
+      "note": "相邻关系与判定问的合并均须 Agent 按 P4 语义裁决；脚本只陈列真实对象与源批次已写出的判定问，不写新判定问、不改既有卡。"
+    },
+    {
+      "pair": [
+        "出版物",
+        "作品"
+      ],
+      "observation": "同一《新家》期刊与它的封面分别归档，判定问分别落在「书目身份」与「可观看」",
+      "question_a_verbatim": "经刊行、具书目身份",
+      "question_b_verbatim": "被制作、可移动、可观看／触摸",
+      "real_objects_a": [
+        "《新家》杂志"
+      ],
+      "real_objects_b": [
+        "《Ideology》（1932年漫画）",
+        "《骑车》（Masmundari 绘画）"
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "needs_agent_decision": true,
+      "single_discriminating_question": null,
+      "decision": "pending_agent_review",
+      "note": "相邻关系与判定问的合并均须 Agent 按 P4 语义裁决；脚本只陈列真实对象与源批次已写出的判定问，不写新判定问、不改既有卡。"
+    },
+    {
+      "pair": [
+        "地点",
+        "建筑"
+      ],
+      "observation": "同一纳皮尔城市与州立剧院分别归档，判定问分别落在「在……之内」与「被建造」",
+      "question_a_verbatim": "可说「在……之内」",
+      "question_b_verbatim": "被建造、不可移动、可进入",
+      "real_objects_a": [
+        "纳皮尔",
+        "卡拉奇"
+      ],
+      "real_objects_b": [
+        "1925年巴黎博览会中国馆",
+        "纳皮尔州立剧院"
+      ],
+      "p4_anchor": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 48,
+        "quote": "| P4 | 相邻类型用一个判定问题区分 | 见分类表 |"
+      },
+      "needs_agent_decision": true,
+      "single_discriminating_question": null,
+      "decision": "pending_agent_review",
+      "note": "相邻关系与判定问的合并均须 Agent 按 P4 语义裁决；脚本只陈列真实对象与源批次已写出的判定问，不写新判定问、不改既有卡。"
+    }
+  ],
+  "adjacent_pair_count": 5,
+  "other_pool_from_catalog": [
+    {
+      "name": "格雷西克国家大楼的法定遗产认定",
+      "decision": "pending",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 57,
+        "quote": "{\"name\": \"格雷西克国家大楼的法定遗产认定\", \"decision\": \"pending\", \"role\": \"context\", \"reason\": \"论文转述2016年裁决，同一段也记录了反对意见。保留法律身份待核，建筑本身另有卡。\", \"ref\": {\"doc_id\": \"AD09\", \"line\": 35, \"quote\": \"With the trial, it was decided GNI as a Cultural Conservation building based on Law no. 11 of 2010 concerning Cultural Conserva",
+        "key": "decision",
+        "value": "pending"
+      }
+    },
+    {
+      "name": "万隆“全球装饰艺术建筑最多”称号",
+      "decision": "pending",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 58,
+        "quote": "{\"name\": \"万隆“全球装饰艺术建筑最多”称号\", \"decision\": \"pending\", \"role\": \"context\", \"reason\": \"原文将称号归于 UNESCO，所给段落没有对应认定文书。\", \"ref\": {\"doc_id\": \"AD10\", \"line\": 23, \"quote\": \"Bandung has been designated by UNESCO as the city with the greatest wealth of Art Deco architecture in the world\"}}",
+        "key": "decision",
+        "value": "pending"
+      }
+    },
+    {
+      "name": "Van Drop／Van Dorp",
+      "decision": "pending",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 59,
+        "quote": "{\"name\": \"Van Drop／Van Dorp\", \"decision\": \"pending\", \"role\": \"subject\", \"reason\": \"同段两种拼写指向建筑及其旧书店名称，尚待消歧。\", \"ref\": {\"doc_id\": \"AD10\", \"line\": 109, \"quote\": \"Gedung Van Drop (lihat Gambar 5) dibangun pada tahun 1922 berdasarkan desain arsitek Ir. C.P. Wolff Schoemaker. Gedung yang sebelumnya merupak",
+        "key": "decision",
+        "value": "pending"
+      }
+    },
+    {
+      "name": "林森等肖像人物",
+      "decision": "reject",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 60,
+        "quote": "{\"name\": \"林森等肖像人物\", \"decision\": \"reject\", \"role\": \"subject_matter\", \"reason\": \"三人仅在此条以张光宇漫画的描绘对象出现。\", \"ref\": {\"doc_id\": \"AD07\", \"line\": 94, \"quote\": \"Portraits of Lin Sen, Sun Ke and Chen Youren\"}}",
+        "key": "decision",
+        "value": "reject"
+      }
+    },
+    {
+      "name": "M. Peil（此段）",
+      "decision": "reject",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 61,
+        "quote": "{\"name\": \"M. Peil（此段）\", \"decision\": \"reject\", \"role\": \"apparatus\", \"reason\": \"该段以作者和年份引述研究，未对研究者作实质性陈述。\", \"ref\": {\"doc_id\": \"AD13\", \"line\": 112, \"quote\": \"According to M. Peil (1989)\"}}",
+        "key": "decision",
+        "value": "reject"
+      }
+    },
+    {
+      "name": "Calori 与 Vanden-Eynden（此条）",
+      "decision": "reject",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 62,
+        "quote": "{\"name\": \"Calori 与 Vanden-Eynden（此条）\", \"decision\": \"reject\", \"role\": \"apparatus\", \"reason\": \"出现于文末书目作者栏，未据此建立人物卡。\", \"ref\": {\"doc_id\": \"AD15\", \"line\": 89, \"quote\": \"Calori, C., & Vanden-Eynden, D. (2015)\"}}",
+        "key": "decision",
+        "value": "reject"
+      }
+    },
+    {
+      "name": "斯胡马克的出生地表述",
+      "decision": "pending",
+      "type_in_source": null,
+      "basis": null,
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+        "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+        "line": 63,
+        "quote": "{\"name\": \"斯胡马克的出生地表述\", \"decision\": \"pending\", \"role\": \"subject\", \"reason\": \"同一句使用 Dutch-born 又指定爪哇出生地点；保留身份卡，出生地点待查。\", \"ref\": {\"doc_id\": \"AD05\", \"line\": 45, \"quote\": \"C.P. Wolff Schoemaker (1882–1949) was a Dutch-born architect born in Banyubiru, Ambarawa, Central Java.\"}, \"about\": \"schoemaker\"}",
+        "key": "decision",
+        "value": "pending"
+      }
+    }
+  ],
+  "other_pool_from_decisions": [
+    {
+      "name": "格雷西克国家大楼的法定遗产认定",
+      "decision": "pending",
+      "reason": "论文转述2016年裁决，同一段也记录了反对意见。保留法律身份待核，建筑本身另有卡。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2011,
+        "quote": "\"name\": \"格雷西克国家大楼的法定遗产认定\",",
+        "key": "name",
+        "value": "格雷西克国家大楼的法定遗产认定",
+        "match_count": 1
+      }
+    },
+    {
+      "name": "万隆“全球装饰艺术建筑最多”称号",
+      "decision": "pending",
+      "reason": "原文将称号归于 UNESCO，所给段落没有对应认定文书。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2023,
+        "quote": "\"name\": \"万隆“全球装饰艺术建筑最多”称号\",",
+        "key": "name",
+        "value": "万隆“全球装饰艺术建筑最多”称号",
+        "match_count": 1
+      }
+    },
+    {
+      "name": "Van Drop／Van Dorp",
+      "decision": "pending",
+      "reason": "同段两种拼写指向建筑及其旧书店名称，尚待消歧。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2034,
+        "quote": "\"name\": \"Van Drop／Van Dorp\",",
+        "key": "name",
+        "value": "Van Drop／Van Dorp",
+        "match_count": 1
+      }
+    },
+    {
+      "name": "林森等肖像人物",
+      "decision": "reject",
+      "reason": "三人仅在此条以张光宇漫画的描绘对象出现。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2045,
+        "quote": "\"name\": \"林森等肖像人物\",",
+        "key": "name",
+        "value": "林森等肖像人物",
+        "match_count": 1
+      }
+    },
+    {
+      "name": "M. Peil（此段）",
+      "decision": "reject",
+      "reason": "该段以作者和年份引述研究，未对研究者作实质性陈述。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2056,
+        "quote": "\"name\": \"M. Peil（此段）\",",
+        "key": "name",
+        "value": "M. Peil（此段）",
+        "match_count": 1
+      }
+    },
+    {
+      "name": "Calori 与 Vanden-Eynden（此条）",
+      "decision": "reject",
+      "reason": "出现于文末书目作者栏，未据此建立人物卡。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2067,
+        "quote": "\"name\": \"Calori 与 Vanden-Eynden（此条）\",",
+        "key": "name",
+        "value": "Calori 与 Vanden-Eynden（此条）",
+        "match_count": 1
+      }
+    },
+    {
+      "name": "斯胡马克的出生地表述",
+      "decision": "pending",
+      "reason": "同一句使用 Dutch-born 又指定爪哇出生地点；保留身份卡，出生地点待查。",
+      "source_ref": {
+        "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/decisions.json",
+        "sha256": "309e3d26548826bc772986a613aa56d912ae99b836130d756badeb8e9764c56a",
+        "line": 2078,
+        "quote": "\"name\": \"斯胡马克的出生地表述\",",
+        "key": "name",
+        "value": "斯胡马克的出生地表述",
+        "match_count": 1
+      }
+    }
+  ],
+  "other_pool_note": "pending / reject 对象进池不删除；reject 记 mention（手册 L619 / P8）。它们不是新类型候选。",
+  "promoted_count": 0,
+  "new_types_created": [],
+  "anchors_used": [
+    "R01",
+    "R03",
+    "R22",
+    "R23",
+    "R24"
+  ]
+}

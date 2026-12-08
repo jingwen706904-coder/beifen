@@ -1,0 +1,14 @@
+{
+  "mode": "ingest",
+  "generated_at": "2026-12-07 20:27:08",
+  "active_system_id": null,
+  "requested_system": null,
+  "chapter_file_count": 45,
+  "requested_source": null,
+  "status": "NO_INPUT",
+  "blockers": [
+    "active-types.json.active_system_id = null 且未传 --system；不得启动正式建卡（type-spec.schema.json hard rule）。"
+  ],
+  "cards_written": 0,
+  "note": "本模式不生成任何具体知识元；没有已登记来源就不切分、不建卡、不补造内容。"
+}

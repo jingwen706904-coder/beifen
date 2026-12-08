@@ -1,0 +1,2742 @@
+{
+  "unit_id": "ex-02-institution-L1490-1638",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 1490,
+    "line_end": 1638,
+    "heading": "科雷尔博物馆（Museo Correr）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 1480,
+      "quote": "### 示例2：科雷尔博物馆（Museo Correr）"
+    },
+    "example_no": 2,
+    "corpus_type": "institution",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "科雷尔博物馆（Museo Correr）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1492,
+            "quote": "title: 科雷尔博物馆（Museo Correr）"
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "Museo Correr",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1493,
+            "quote": "name_en: Museo Correr"
+          }
+        },
+        {
+          "name": "type",
+          "value": "institution",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1494,
+            "quote": "type: institution"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1495,
+            "quote": "evidence_status: source_backed"
+          }
+        },
+        {
+          "name": "created",
+          "value": "'2026-09-14'",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1533,
+            "quote": "created: '2026-09-14'"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "'2026-09-15'",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1534,
+            "quote": "updated: '2026-09-15'"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "institution",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "kds-15",
+          "info-ku-8",
+          "pnp-9",
+          "wf-v4.0-8"
+        ],
+        "unmapped_systems": []
+      },
+      "corpus_type_observation": {
+        "value": "institution",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1251,
+          "quote": "## 机构与政治实体 `institution`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1562,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1564,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 威尼斯博物馆，1830年因泰奥多罗·科雷尔遗赠而成立；馆内设有研究威尼斯艺术与历史的图书馆。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1566,
+                "quote": "**中文：** 威尼斯博物馆，1830年因泰奥多罗·科雷尔遗赠而成立；馆内设有研究威尼斯艺术与历史的图书馆。"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** A museum in Venice established through Teodoro Correr’s bequest in 1830, incorporating a library for the study of Venetian art and history.",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1568,
+                "quote": "**English:** A museum in Venice established through Teodoro Correr’s bequest in 1830, incorporating a library for the study of Venetian art and history."
+              }
+            }
+          ]
+        },
+        {
+          "heading": "名称",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1570,
+            "quote": "### 名称"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1572,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "原文名称",
+                "Museo Correr",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1574,
+                "quote": "| 原文名称 | Museo Correr | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "中文名性质",
+                "项目工作译名",
+                "项目命名"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1575,
+                "quote": "| 中文名性质 | 项目工作译名 | 项目命名 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "来源所载信息",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1577,
+            "quote": "### 来源所载信息"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1579,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版48b角色",
+                "书中收藏／保管者",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1581,
+                "quote": "| 图版48b角色 | 书中收藏／保管者 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版48b相关对象",
+                "[扎卡里亚·萨格雷多肖像](../works/gian-antonio-faldoni-zaccaria-sagredo.md)；书中收藏／保管者",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1582,
+                "quote": "| 图版48b相关对象 | [扎卡里亚·萨格雷多肖像](../works/gian-antonio-faldoni-zaccaria-sagredo.md)；书中收藏／保管者 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版48c角色",
+                "书中收藏／保管者",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1583,
+                "quote": "| 图版48c角色 | 书中收藏／保管者 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版48c相关对象",
+                "[卡洛·洛多利肖像](../works/alessandro-longhi-carlo-lodoli.md)；书中收藏／保管者",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1584,
+                "quote": "| 图版48c相关对象 | [卡洛·洛多利肖像](../works/alessandro-longhi-carlo-lodoli.md)；书中收藏／保管者 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版48d角色",
+                "书中收藏／保管者",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1585,
+                "quote": "| 图版48d角色 | 书中收藏／保管者 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版48d相关对象",
+                "[弗朗切斯科·阿尔加罗蒂肖像](../works/francesco-algarotti.md)；书中收藏／保管者",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1586,
+                "quote": "| 图版48d相关对象 | [弗朗切斯科·阿尔加罗蒂肖像](../works/francesco-algarotti.md)；书中收藏／保管者 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版58a角色",
+                "书中收藏／保管者",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1587,
+                "quote": "| 图版58a角色 | 书中收藏／保管者 | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版58a相关对象",
+                "[老扎内蒂与杰里尼侯爵](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md)；书中收藏／保管者",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1588,
+                "quote": "| 图版58a相关对象 | [老扎内蒂与杰里尼侯爵](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md)；书中收藏／保管者 | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版58b角色",
+                "书中收藏／保管者",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1589,
+                "quote": "| 图版58b角色 | 书中收藏／保管者 | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版58b相关对象",
+                "[乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md)；书中收藏／保管者",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1590,
+                "quote": "| 图版58b相关对象 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md)；书中收藏／保管者 | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版59a角色",
+                "书中收藏／保管者",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1591,
+                "quote": "| 图版59a角色 | 书中收藏／保管者 | S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版59a相关对象",
+                "[阿马德奥·斯瓦耶尔肖像](../works/canova-amadeo-swajer.md)；书中收藏／保管者",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1592,
+                "quote": "| 图版59a相关对象 | [阿马德奥·斯瓦耶尔肖像](../works/canova-amadeo-swajer.md)；书中收藏／保管者 | S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版59b角色",
+                "书中收藏／保管者",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1593,
+                "quote": "| 图版59b角色 | 书中收藏／保管者 | S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版59b相关对象",
+                "[泰奥多罗·科雷尔肖像](../works/bernardino-castelli-teodoro-correr.md)；书中收藏／保管者",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1594,
+                "quote": "| 图版59b相关对象 | [泰奥多罗·科雷尔肖像](../works/bernardino-castelli-teodoro-correr.md)；书中收藏／保管者 | S3 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "萨索肖像目录对应",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1596,
+            "quote": "### 萨索肖像目录对应"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1598,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "作品",
+                "[乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md)",
+                "S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1600,
+                "quote": "| 作品 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md) | S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图录所列馆藏号",
+                "I.760",
+                "S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1601,
+                "quote": "| 图录所列馆藏号 | I.760 | S4 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "机构与创立",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1603,
+            "quote": "### 机构与创立"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1605,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "所在地",
+                "[威尼斯](../places/venice.md)",
+                "S1–S3、S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1607,
+                "quote": "| 所在地 | [威尼斯](../places/venice.md) | S1–S3、S5 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "成立年",
+                "1830",
+                "S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1608,
+                "quote": "| 成立年 | 1830 | S5 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "创立遗赠者",
+                "[泰奥多罗·科雷尔](../persons/teodoro-correr.md)",
+                "S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1609,
+                "quote": "| 创立遗赠者 | [泰奥多罗·科雷尔](../persons/teodoro-correr.md) | S5 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "所属图书馆",
+                "[科雷尔图书馆](correr-library.md)",
+                "S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1610,
+                "quote": "| 所属图书馆 | [科雷尔图书馆](correr-library.md) | S5 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1612,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        },
+        {
+          "heading": "身份与外部链接",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1614,
+            "quote": "### 身份与外部链接"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "[博物馆所属图书馆与创立史](https://correr.visitmuve.it/en/library/)（S5）。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1616,
+                "quote": "[博物馆所属图书馆与创立史](https://correr.visitmuve.it/en/library/)（S5）。"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "[Popoviciu论文图35](https://sas-space.sas.ac.uk/6353/2/Popoviciu%2C%20L%20%20thesis%20vol%20II%20%203%20Sept%202014.pdf)（S4，馆藏对应）。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1618,
+                "quote": "[Popoviciu论文图35](https://sas-space.sas.ac.uk/6353/2/Popoviciu%2C%20L%20%20thesis%20vol%20II%20%203%20Sept%202014.pdf)（S4，馆藏对应）。"
+              }
+            }
+          ]
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1572,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "原文名称",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1574,
+            "quote": "| 原文名称 | Museo Correr | S1 |"
+          }
+        },
+        {
+          "label": "中文名性质",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1575,
+            "quote": "| 中文名性质 | 项目工作译名 | 项目命名 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1579,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "图版48b角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1581,
+            "quote": "| 图版48b角色 | 书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "label": "图版48b相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1582,
+            "quote": "| 图版48b相关对象 | [扎卡里亚·萨格雷多肖像](../works/gian-antonio-faldoni-zaccaria-sagredo.md)；书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "label": "图版48c角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1583,
+            "quote": "| 图版48c角色 | 书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "label": "图版48c相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1584,
+            "quote": "| 图版48c相关对象 | [卡洛·洛多利肖像](../works/alessandro-longhi-carlo-lodoli.md)；书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "label": "图版48d角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1585,
+            "quote": "| 图版48d角色 | 书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "label": "图版48d相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1586,
+            "quote": "| 图版48d相关对象 | [弗朗切斯科·阿尔加罗蒂肖像](../works/francesco-algarotti.md)；书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "label": "图版58a角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1587,
+            "quote": "| 图版58a角色 | 书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "label": "图版58a相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1588,
+            "quote": "| 图版58a相关对象 | [老扎内蒂与杰里尼侯爵](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md)；书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "label": "图版58b角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1589,
+            "quote": "| 图版58b角色 | 书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "label": "图版58b相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1590,
+            "quote": "| 图版58b相关对象 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md)；书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "label": "图版59a角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1591,
+            "quote": "| 图版59a角色 | 书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "label": "图版59a相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1592,
+            "quote": "| 图版59a相关对象 | [阿马德奥·斯瓦耶尔肖像](../works/canova-amadeo-swajer.md)；书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "label": "图版59b角色",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1593,
+            "quote": "| 图版59b角色 | 书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "label": "图版59b相关对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1594,
+            "quote": "| 图版59b相关对象 | [泰奥多罗·科雷尔肖像](../works/bernardino-castelli-teodoro-correr.md)；书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1598,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "作品",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1600,
+            "quote": "| 作品 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md) | S4 |"
+          }
+        },
+        {
+          "label": "图录所列馆藏号",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1601,
+            "quote": "| 图录所列馆藏号 | I.760 | S4 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1605,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "所在地",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1607,
+            "quote": "| 所在地 | [威尼斯](../places/venice.md) | S1–S3、S5 |"
+          }
+        },
+        {
+          "label": "成立年",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1608,
+            "quote": "| 成立年 | 1830 | S5 |"
+          }
+        },
+        {
+          "label": "创立遗赠者",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1609,
+            "quote": "| 创立遗赠者 | [泰奥多罗·科雷尔](../persons/teodoro-correr.md) | S5 |"
+          }
+        },
+        {
+          "label": "所属图书馆",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1610,
+            "quote": "| 所属图书馆 | [科雷尔图书馆](correr-library.md) | S5 |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[科雷尔图书馆（Correr Library）](correr-library.md)",
+          "target_links": [
+            {
+              "text": "科雷尔图书馆（Correr Library）",
+              "path_raw": "correr-library.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "角色：所属图书馆；范围：博物馆包含其威尼斯艺术与历史图书馆；原断言与证据见发出端卡片“科雷尔图书馆（Correr Library）”：[来源](https://correr.visitmuve.it/en/library/)；src-a96f36b75b4b162a；The Library：The Correr Museum incorporates the Library",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1623,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [科雷尔图书馆（Correr Library）](correr-library.md) | 角色：所属图书馆；范围：博物馆包含其威尼斯艺术与历史图书馆；原断言与证据见发出端卡片“科雷尔图书馆（Correr Library）”：[来源](https://correr.visitmuve.it/en/library/)；src-a96f36b75b4b162a；The Library：The Correr Museum incorporates the Library |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[威尼斯（Venice）](../places/venice.md)",
+          "target_links": [
+            {
+              "text": "威尼斯（Venice）",
+              "path_raw": "../places/venice.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "范围：图版48b–48d所列科雷尔博物馆城市；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1624,
+            "quote": "| → 位于（`located_at`） | [威尼斯（Venice）](../places/venice.md) | 范围：图版48b–48d所列科雷尔博物馆城市；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ supported_by（`supported_by`）",
+          "target_text": "[泰奥多罗·科雷尔（Teodoro Correr）](../persons/teodoro-correr.md)",
+          "target_links": [
+            {
+              "text": "泰奥多罗·科雷尔（Teodoro Correr）",
+              "path_raw": "../persons/teodoro-correr.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1830；角色：创立遗赠者；范围：遗赠促成博物馆1830年创立；不补造遗赠法律生效日期；证据：[来源](https://correr.visitmuve.it/en/library/)；src-a96f36b75b4b162a；The Library首句：museum and library founded through bequest",
+          "predicate_candidates": [
+            "supported_by"
+          ],
+          "controlled_vocab_hit": [
+            "supported_by"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1625,
+            "quote": "| → supported_by（`supported_by`） | [泰奥多罗·科雷尔（Teodoro Correr）](../persons/teodoro-correr.md) | 时间：1830；角色：创立遗赠者；范围：遗赠促成博物馆1830年创立；不补造遗赠法律生效日期；证据：[来源](https://correr.visitmuve.it/en/library/)；src-a96f36b75b4b162a；The Library首句：museum and library founded through bequest |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[卡洛·洛多利肖像（Portrait of Carlo Lodoli）](../works/alessandro-longhi-carlo-lodoli.md)",
+          "target_links": [
+            {
+              "text": "卡洛·洛多利肖像（Portrait of Carlo Lodoli）",
+              "path_raw": "../works/alessandro-longhi-carlo-lodoli.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“卡洛·洛多利肖像（Portrait of Carlo Lodoli）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1626,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [卡洛·洛多利肖像（Portrait of Carlo Lodoli）](../works/alessandro-longhi-carlo-lodoli.md) | 时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“卡洛·洛多利肖像（Portrait of Carlo Lodoli）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）](../works/alessandro-longhi-g-m-sasso.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）",
+              "path_raw": "../works/alessandro-longhi-g-m-sasso.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管机构；范围：图版58b；S2图35将同一肖像对应I.760，仅图录身份页已读；原断言与证据见发出端卡片“乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 136–136; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1627,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）](../works/alessandro-longhi-g-m-sasso.md) | 时间：本书所述时点；角色：书中保管机构；范围：图版58b；S2图35将同一肖像对应I.760，仅图录身份页已读；原断言与证据见发出端卡片“乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 136–136; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）](../works/bernardino-castelli-teodoro-correr.md)",
+          "target_links": [
+            {
+              "text": "泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）",
+              "path_raw": "../works/bernardino-castelli-teodoro-correr.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 137–137; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1628,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）](../works/bernardino-castelli-teodoro-correr.md) | 时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 137–137; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）](../works/canova-amadeo-swajer.md)",
+          "target_links": [
+            {
+              "text": "阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）",
+              "path_raw": "../works/canova-amadeo-swajer.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 137–137; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1629,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）](../works/canova-amadeo-swajer.md) | 时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 137–137; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）](../works/francesco-algarotti.md)",
+          "target_links": [
+            {
+              "text": "弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）",
+              "path_raw": "../works/francesco-algarotti.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管机构；范围：图版48d；作者原书明确Anonymous；原断言与证据见发出端卡片“弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1630,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）](../works/francesco-algarotti.md) | 时间：本书所述时点；角色：书中保管机构；范围：图版48d；作者原书明确Anonymous；原断言与证据见发出端卡片“弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）](../works/gian-antonio-faldoni-zaccaria-sagredo.md)",
+          "target_links": [
+            {
+              "text": "扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）",
+              "path_raw": "../works/gian-antonio-faldoni-zaccaria-sagredo.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管者；范围：原书图版目录所记收藏／保管，不宣称2026年现藏状态；原断言与证据见发出端卡片“扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1631,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）](../works/gian-antonio-faldoni-zaccaria-sagredo.md) | 时间：本书所述时点；角色：书中保管者；范围：原书图版目录所记收藏／保管，不宣称2026年现藏状态；原断言与证据见发出端卡片“扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 保管对象（`holder_of`，反向投影）",
+          "target_text": "[老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md)",
+          "target_links": [
+            {
+              "text": "老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）",
+              "path_raw": "../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中保管机构；范围：图版58a原书记录；不以当前建筑位置抹去原书馆藏署名；原断言与证据见发出端卡片“老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 136–136; 章前：图版目录；印刷页xv",
+          "predicate_candidates": [
+            "holder_of"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "holder_of"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1632,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md) | 时间：本书所述时点；角色：书中保管机构；范围：图版58a原书记录；不以当前建筑位置抹去原书馆藏署名；原断言与证据见发出端卡片“老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 136–136; 章前：图版目录；印刷页xv |"
+          }
+        }
+      ],
+      "count": 10,
+      "section_notes": [
+        {
+          "text": "[章前原文关系候选与端点映射](../../../03-processing/patrons-and-painters-front-matter/process/knowledge.md#候选登记映射)",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1636,
+            "quote": "[章前原文关系候选与端点映射](../../../03-processing/patrons-and-painters-front-matter/process/knowledge.md#候选登记映射)"
+          }
+        }
+      ],
+      "frontmatter_relation_keys": [
+        {
+          "name": "relations",
+          "value": null,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1536,
+            "quote": "relations:"
+          }
+        }
+      ],
+      "frontmatter_relation_observations": [
+        {
+          "raw_key": "target",
+          "value": "places/venice.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1538,
+            "quote": "  target: places/venice.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1539,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1540,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1541,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 126–126; 章前：图版目录；印刷页xv",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1542,
+            "quote": "    source_span: lines 126–126; 章前：图版目录；印刷页xv"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1543,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1544,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1545,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "图版48b–48d所列科雷尔博物馆城市",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1546,
+            "quote": "  scope: 图版48b–48d所列科雷尔博物馆城市"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "persons/teodoro-correr.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1548,
+            "quote": "  target: persons/teodoro-correr.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1549,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "institutions-museo-correr",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1550,
+            "quote": "    doc_id: institutions-museo-correr"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://correr.visitmuve.it/en/library/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1551,
+            "quote": "    source_file: https://correr.visitmuve.it/en/library/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "The Library首句：museum and library founded through bequest",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1552,
+            "quote": "    source_span: The Library首句：museum and library founded through bequest"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1553,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1554,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1555,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "遗赠促成博物馆1830年创立；不补造遗赠法律生效日期",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1556,
+            "quote": "  scope: 遗赠促成博物馆1830年创立；不补造遗赠法律生效日期"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "创立遗赠者",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1557,
+            "quote": "  role: 创立遗赠者"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "'1830'",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1558,
+            "quote": "  time: '1830'"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "章前：图版目录；印刷页xv；OCR L126–126",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1498,
+            "quote": "  location: 章前：图版目录；印刷页xv；OCR L126–126"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "图版48b目录将其记为书中收藏／保管者。 图版48c目录将其记为书中收藏／保管者。 图版48d目录将其记为书中收藏／保管者。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1499,
+            "quote": "  sentence_summary: 图版48b目录将其记为书中收藏／保管者。 图版48c目录将其记为书中收藏／保管者。 图版48d目录将其记为书中收藏／保管者。"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1500,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 126–126",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1501,
+            "quote": "  - source_span: lines 126–126"
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "'48 a Marco Pitteri: Flaminio Corner (from Giuseppe Angeli) b Gian Antonio Faldoni: Zaccaria Sagredo (from B. Nazari) (Museo Correr, Venice) c Alessandro Longhi: Carlo Lodoli (Museo Correr, Venice) d Anonymous: Francesco Algarotti (Museo Correr, Venice)'",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1502,
+            "quote": "    text: '48 a Marco Pitteri: Flaminio Corner (from Giuseppe Angeli) b Gian Antonio Faldoni: Zaccaria Sagredo (from B. Nazari) (Museo Correr, Venice) c Alessandro Longhi: Carlo Lodoli (Museo Correr, Venice) d Anonymous: Francesco Algarotti (Museo Correr, Venice)'"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1503,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1504,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1505,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 126–126; 章前：图版目录；印刷页xv",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1506,
+            "quote": "    source_span: lines 126–126; 章前：图版目录；印刷页xv"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "章前：图版目录；印刷页xv；OCR L136–136",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1508,
+            "quote": "  location: 章前：图版目录；印刷页xv；OCR L136–136"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "图版58a目录将其记为书中收藏／保管者。 图版58b目录将其记为书中收藏／保管者。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1509,
+            "quote": "  sentence_summary: 图版58a目录将其记为书中收藏／保管者。 图版58b目录将其记为书中收藏／保管者。"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1510,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 136–136",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1511,
+            "quote": "  - source_span: lines 136–136"
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "'58 a Giuseppe Zocchi: A. M. Zanetti the Elder with Marchese Gerini (Museo Correr, Venice) b Alessandro Longhi: G. M. Sasso (Museo Correr, Venice)'",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1512,
+            "quote": "    text: '58 a Giuseppe Zocchi: A. M. Zanetti the Elder with Marchese Gerini (Museo Correr, Venice) b Alessandro Longhi: G. M. Sasso (Museo Correr, Venice)'"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1513,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1514,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1515,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 136–136; 章前：图版目录；印刷页xv",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1516,
+            "quote": "    source_span: lines 136–136; 章前：图版目录；印刷页xv"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "章前：图版目录；印刷页xv；OCR L137–137",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1518,
+            "quote": "  location: 章前：图版目录；印刷页xv；OCR L137–137"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "图版59a目录将其记为书中收藏／保管者。 图版59b目录将其记为书中收藏／保管者。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1519,
+            "quote": "  sentence_summary: 图版59a目录将其记为书中收藏／保管者。 图版59b目录将其记为书中收藏／保管者。"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1520,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 137–137",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1521,
+            "quote": "  - source_span: lines 137–137"
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "'59 a Canova: Amadeo Swajer (Museo Correr, Venice) b Bernardino Castelli: Teodoro Correr (Museo Correr, Venice)'",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1522,
+            "quote": "    text: '59 a Canova: Amadeo Swajer (Museo Correr, Venice) b Bernardino Castelli: Teodoro Correr (Museo Correr, Venice)'"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1523,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1524,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1525,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 137–137; 章前：图版目录；印刷页xv",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1526,
+            "quote": "    source_span: lines 137–137; 章前：图版目录；印刷页xv"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "印刷p.280图35目录（PDF58）；p.311图35题注（PDF89）；另核仓储6353书目",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1528,
+            "quote": "  location: 印刷p.280图35目录（PDF58）；p.311图35题注（PDF89）；另核仓储6353书目"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "Alessandro Longhi绘Giovanni Maria Sasso肖像，Venice Museo Correr，Inv. I.760。仅用图版身份信息，不表示整篇论文已读。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1529,
+            "quote": "  sentence_summary: Alessandro Longhi绘Giovanni Maria Sasso肖像，Venice Museo Correr，Inv. I.760。仅用图版身份信息，不表示整篇论文已读。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "The Library正文及Services；未读所链接目录、馆藏原件",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1531,
+            "quote": "  location: The Library正文及Services；未读所链接目录、馆藏原件"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "科雷尔博物馆及图书馆于1830年因威尼斯贵族Teodoro Correr遗赠而成立；馆内图书馆保存手稿、档案和印本文献，服务威尼斯艺术与历史研究。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1532,
+            "quote": "  sentence_summary: 科雷尔博物馆及图书馆于1830年因威尼斯贵族Teodoro Correr遗赠而成立；馆内图书馆保存手稿、档案和印本文献，服务威尼斯艺术与历史研究。"
+          }
+        }
+      ],
+      "source_record_count": 31,
+      "continuation_lines": [],
+      "figure_observations": [
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1581,
+            "quote": "| 图版48b角色 | 书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1582,
+            "quote": "| 图版48b相关对象 | [扎卡里亚·萨格雷多肖像](../works/gian-antonio-faldoni-zaccaria-sagredo.md)；书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1583,
+            "quote": "| 图版48c角色 | 书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1584,
+            "quote": "| 图版48c相关对象 | [卡洛·洛多利肖像](../works/alessandro-longhi-carlo-lodoli.md)；书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1585,
+            "quote": "| 图版48d角色 | 书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1586,
+            "quote": "| 图版48d相关对象 | [弗朗切斯科·阿尔加罗蒂肖像](../works/francesco-algarotti.md)；书中收藏／保管者 | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1587,
+            "quote": "| 图版58a角色 | 书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1588,
+            "quote": "| 图版58a相关对象 | [老扎内蒂与杰里尼侯爵](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md)；书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1589,
+            "quote": "| 图版58b角色 | 书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1590,
+            "quote": "| 图版58b相关对象 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md)；书中收藏／保管者 | S2 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1591,
+            "quote": "| 图版59a角色 | 书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1592,
+            "quote": "| 图版59a相关对象 | [阿马德奥·斯瓦耶尔肖像](../works/canova-amadeo-swajer.md)；书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1593,
+            "quote": "| 图版59b角色 | 书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1594,
+            "quote": "| 图版59b相关对象 | [泰奥多罗·科雷尔肖像](../works/bernardino-castelli-teodoro-correr.md)；书中收藏／保管者 | S3 |"
+          }
+        },
+        {
+          "matched_token": "图35",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1618,
+            "quote": "[Popoviciu论文图35](https://sas-space.sas.ac.uk/6353/2/Popoviciu%2C%20L%20%20thesis%20vol%20II%20%203%20Sept%202014.pdf)（S4，馆藏对应）。"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1624,
+            "quote": "| → 位于（`located_at`） | [威尼斯（Venice）](../places/venice.md) | 范围：图版48b–48d所列科雷尔博物馆城市；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1626,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [卡洛·洛多利肖像（Portrait of Carlo Lodoli）](../works/alessandro-longhi-carlo-lodoli.md) | 时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“卡洛·洛多利肖像（Portrait of Carlo Lodoli）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1627,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）](../works/alessandro-longhi-g-m-sasso.md) | 时间：本书所述时点；角色：书中保管机构；范围：图版58b；S2图35将同一肖像对应I.760，仅图录身份页已读；原断言与证据见发出端卡片“乔万尼·马里亚·萨索肖像（Portrait of Giovanni Maria Sasso）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 136–136; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1628,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）](../works/bernardino-castelli-teodoro-correr.md) | 时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“泰奥多罗·科雷尔肖像（Portrait of Teodoro Correr）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 137–137; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1629,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）](../works/canova-amadeo-swajer.md) | 时间：本书所述时点；角色：书中保管者；范围：书中图版目录记载，不以此声称已核2026年现藏；原断言与证据见发出端卡片“阿马德奥·斯瓦耶尔肖像（Portrait of Amadeo Swajer）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 137–137; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1630,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）](../works/francesco-algarotti.md) | 时间：本书所述时点；角色：书中保管机构；范围：图版48d；作者原书明确Anonymous；原断言与证据见发出端卡片“弗朗切斯科·阿尔加罗蒂肖像（Portrait of Francesco Algarotti）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1631,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）](../works/gian-antonio-faldoni-zaccaria-sagredo.md) | 时间：本书所述时点；角色：书中保管者；范围：原书图版目录所记收藏／保管，不宣称2026年现藏状态；原断言与证据见发出端卡片“扎卡里亚·萨格雷多肖像（Portrait of Zaccaria Sagredo）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 126–126; 章前：图版目录；印刷页xv |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1632,
+            "quote": "| ← 保管对象（`holder_of`，反向投影） | [老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md) | 时间：本书所述时点；角色：书中保管机构；范围：图版58a原书记录；不以当前建筑位置抹去原书馆藏署名；原断言与证据见发出端卡片“老扎内蒂与杰里尼侯爵（A. M. Zanetti the Elder with Marchese Gerini）”：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 136–136; 章前：图版目录；印刷页xv |"
+          }
+        }
+      ],
+      "figure_observation_count": 23,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 1488,
+        "quote": "原文件 SHA-256：`d0faf61834fd27334c94c431bf38df0ff0eba22ed8ee3bc1a04d99b0985a7446`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1572,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "原文名称",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1574,
+          "quote": "| 原文名称 | Museo Correr | S1 |"
+        }
+      },
+      {
+        "label": "中文名性质",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1575,
+          "quote": "| 中文名性质 | 项目工作译名 | 项目命名 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1579,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "图版48b角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1581,
+          "quote": "| 图版48b角色 | 书中收藏／保管者 | S1 |"
+        }
+      },
+      {
+        "label": "图版48b相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1582,
+          "quote": "| 图版48b相关对象 | [扎卡里亚·萨格雷多肖像](../works/gian-antonio-faldoni-zaccaria-sagredo.md)；书中收藏／保管者 | S1 |"
+        }
+      },
+      {
+        "label": "图版48c角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1583,
+          "quote": "| 图版48c角色 | 书中收藏／保管者 | S1 |"
+        }
+      },
+      {
+        "label": "图版48c相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1584,
+          "quote": "| 图版48c相关对象 | [卡洛·洛多利肖像](../works/alessandro-longhi-carlo-lodoli.md)；书中收藏／保管者 | S1 |"
+        }
+      },
+      {
+        "label": "图版48d角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1585,
+          "quote": "| 图版48d角色 | 书中收藏／保管者 | S1 |"
+        }
+      },
+      {
+        "label": "图版48d相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1586,
+          "quote": "| 图版48d相关对象 | [弗朗切斯科·阿尔加罗蒂肖像](../works/francesco-algarotti.md)；书中收藏／保管者 | S1 |"
+        }
+      },
+      {
+        "label": "图版58a角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1587,
+          "quote": "| 图版58a角色 | 书中收藏／保管者 | S2 |"
+        }
+      },
+      {
+        "label": "图版58a相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1588,
+          "quote": "| 图版58a相关对象 | [老扎内蒂与杰里尼侯爵](../works/giuseppe-zocchi-a-m-zanetti-the-elder-with-marchese-gerini.md)；书中收藏／保管者 | S2 |"
+        }
+      },
+      {
+        "label": "图版58b角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1589,
+          "quote": "| 图版58b角色 | 书中收藏／保管者 | S2 |"
+        }
+      },
+      {
+        "label": "图版58b相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1590,
+          "quote": "| 图版58b相关对象 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md)；书中收藏／保管者 | S2 |"
+        }
+      },
+      {
+        "label": "图版59a角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1591,
+          "quote": "| 图版59a角色 | 书中收藏／保管者 | S3 |"
+        }
+      },
+      {
+        "label": "图版59a相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1592,
+          "quote": "| 图版59a相关对象 | [阿马德奥·斯瓦耶尔肖像](../works/canova-amadeo-swajer.md)；书中收藏／保管者 | S3 |"
+        }
+      },
+      {
+        "label": "图版59b角色",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1593,
+          "quote": "| 图版59b角色 | 书中收藏／保管者 | S3 |"
+        }
+      },
+      {
+        "label": "图版59b相关对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1594,
+          "quote": "| 图版59b相关对象 | [泰奥多罗·科雷尔肖像](../works/bernardino-castelli-teodoro-correr.md)；书中收藏／保管者 | S3 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1598,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "作品",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1600,
+          "quote": "| 作品 | [乔万尼·马里亚·萨索肖像](../works/alessandro-longhi-g-m-sasso.md) | S4 |"
+        }
+      },
+      {
+        "label": "图录所列馆藏号",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1601,
+          "quote": "| 图录所列馆藏号 | I.760 | S4 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1605,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "所在地",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1607,
+          "quote": "| 所在地 | [威尼斯](../places/venice.md) | S1–S3、S5 |"
+        }
+      },
+      {
+        "label": "成立年",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1608,
+          "quote": "| 成立年 | 1830 | S5 |"
+        }
+      },
+      {
+        "label": "创立遗赠者",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1609,
+          "quote": "| 创立遗赠者 | [泰奥多罗·科雷尔](../persons/teodoro-correr.md) | S5 |"
+        }
+      },
+      {
+        "label": "所属图书馆",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1610,
+          "quote": "| 所属图书馆 | [科雷尔图书馆](correr-library.md) | S5 |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "bidirectional_required",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "relations[].bidirectional_required"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1545,
+              "quote": "  bidirectional_required: false"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1555,
+              "quote": "  bidirectional_required: false"
+            }
+          ]
+        },
+        {
+          "raw_key": "doc_id",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1504,
+              "quote": "    doc_id: patrons-and-painters"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1514,
+              "quote": "    doc_id: patrons-and-painters"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1503,
+              "quote": "  evidence_ref:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1513,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1498,
+              "quote": "  location: 章前：图版目录；印刷页xv；OCR L126–126"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1508,
+              "quote": "  location: 章前：图版目录；印刷页xv；OCR L136–136"
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 3,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1500,
+              "quote": "  original_quotes:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1510,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "relation_source",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "relations[].relation_source"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1544,
+              "quote": "  relation_source: explicit"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1554,
+              "quote": "  relation_source: explicit"
+            }
+          ]
+        },
+        {
+          "raw_key": "review_status",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "relations[].review_status"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1543,
+              "quote": "  review_status: evidence_backed_relation"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1553,
+              "quote": "  review_status: evidence_backed_relation"
+            }
+          ]
+        },
+        {
+          "raw_key": "role",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "role"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1557,
+              "quote": "  role: 创立遗赠者"
+            }
+          ]
+        },
+        {
+          "raw_key": "scope",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "scope"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1546,
+              "quote": "  scope: 图版48b–48d所列科雷尔博物馆城市"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1556,
+              "quote": "  scope: 遗赠促成博物馆1830年创立；不补造遗赠法律生效日期"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1499,
+              "quote": "  sentence_summary: 图版48b目录将其记为书中收藏／保管者。 图版48c目录将其记为书中收藏／保管者。 图版48d目录将其记为书中收藏／保管者。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1509,
+              "quote": "  sentence_summary: 图版58a目录将其记为书中收藏／保管者。 图版58b目录将其记为书中收藏／保管者。"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1505,
+              "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1515,
+              "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 8,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1501,
+              "quote": "  - source_span: lines 126–126"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1506,
+              "quote": "    source_span: lines 126–126; 章前：图版目录；印刷页xv"
+            }
+          ]
+        },
+        {
+          "raw_key": "target",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "relations[].target",
+            "weak_associations[].target"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1538,
+              "quote": "  target: places/venice.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1548,
+              "quote": "  target: persons/teodoro-correr.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 3,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1502,
+              "quote": "    text: '48 a Marco Pitteri: Flaminio Corner (from Giuseppe Angeli) b Gian Antonio Faldoni: Zaccaria Sagredo (from B. Nazari) (Museo Correr, Venice) c Alessandro Longhi: Carlo Lodoli (Museo Correr, Venice) d Anonymous: Francesco Algarotti (Museo Correr, Venice)'"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1512,
+              "quote": "    text: '58 a Giuseppe Zocchi: A. M. Zanetti the Elder with Marchese Gerini (Museo Correr, Venice) b Alessandro Longhi: G. M. Sasso (Museo Correr, Venice)'"
+            }
+          ]
+        },
+        {
+          "raw_key": "time",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "time"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1558,
+              "quote": "  time: '1830'"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-02-institution-L1490-1638",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1495,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 214
+}

@@ -1,0 +1,206 @@
+{
+  "section": "一、东方元素",
+  "range": "ADB04:20-61",
+  "units": [
+    {
+      "slug": "asian-art-influence-europe",
+      "type": "文化",
+      "title": "亚洲艺术对欧洲的影响",
+      "name_en": "Influence of Asian Art on Europe",
+      "desc_zh": "亚洲艺术对欧洲艺术的影响可追溯至 16 世纪早期，欧洲商人、传教士往来于中国、日本与欧洲之间，艺术交流主要呈欧洲单向吸收借鉴亚洲艺术的态势。进入 20 世纪后交通网络拓展，报刊开辟版面介绍亚洲艺术，日本公司亦赴伦敦、巴黎设立机构经营亚洲工艺品。",
+      "desc_en": "Asian art's influence on European art dates back to the early 16th century, when European merchants and missionaries travelled between China, Japan and Europe; exchange ran largely one way, with Europe absorbing Asian art. After 1900, expanded transport links, magazines devoting space to Asian art, and Japanese firms opening branches in London and Paris widened European knowledge of it.",
+      "desc_cite": [
+        {"line": 22, "contains": "可以追溯到16世纪早期"},
+        {"line": 24, "contains": "很多杂志报刊逐渐开辟版面专门介绍亚洲艺术"},
+        {"line": 24, "contains": "一些日本的公司也开始到伦敦和巴黎等地开设机构"}
+      ],
+      "body": [
+        {"field": "时间起点", "text": "16 世纪早期，欧洲的商人与传教士开始往来于中国、日本与欧洲各国之间，东西方的艺术交流由此展开。", "cites": [{"line": 22, "contains": "当欧洲的商人和传教士们开始往来于中国、日本与欧洲各国之间"}]},
+        {"field": "交流方向", "text": "因东亚各国相对封闭、对欧洲文化少有输入，交流主要是在欧洲吸收借鉴亚洲艺术的单一方向上进行。", "cites": [{"line": 22, "contains": "对于欧洲文化和艺术少有输入"}, {"line": 22, "contains": "欧洲吸收借鉴亚洲艺术这么一个单一方向"}]},
+        {"field": "亚洲艺术特征", "text": "技法上强调画面空间的透视、构图对称、线条简洁与色彩对比，内容上注重发掘自然事物的艺术内涵，这些为欧美传统工艺美术所缺乏。", "cites": [{"line": 24, "contains": "在内容上注重发掘自然事物的艺术内涵"}, {"line": 24, "contains": "这些都是欧美传统工艺美术中所缺乏的"}]},
+        {"field": "传播渠道", "text": "进入 20 世纪，亚欧交通网络拓展，很多杂志报刊开辟版面专门介绍亚洲艺术；一些日本公司到伦敦、巴黎等地开设机构，从事为欧洲个人和收藏机构提供亚洲工艺品的生意。", "cites": [{"line": 24, "contains": "很多杂志报刊逐渐开辟版面专门介绍亚洲艺术"}, {"line": 24, "contains": "一些日本的公司也开始到伦敦和巴黎等地开设机构"}]},
+        {"field": "地位变化", "text": "约 1910 年起，中国艺术在欧洲艺术家眼中的地位有所上升，有评论认为中国艺术更加高雅并富有感染力，将在不久的将来逐渐取代日本艺术的位置。", "cites": [{"line": 33, "contains": "中国艺术在欧洲艺术家眼中的地位开始有所上升"}, {"line": 33, "contains": "将在不久的将来会逐渐取代日本艺术在欧洲人心中的地位"}]}
+      ]
+    },
+    {
+      "slug": "alexander-lacovleff",
+      "type": "人物",
+      "title": "亚历山大·拉克夫里夫",
+      "name_en": "Alexander Lacovleff",
+      "desc_zh": "俄国艺术家，20 世纪 20 年代享誉巴黎，擅长东亚风格的彩绘与素描，尤精于中国京剧题材的图画作品，对中国艺术在欧美的传播起到推动作用。",
+      "desc_en": "A Russian artist renowned in Paris in the 1920s, skilled in East Asian-style painting and drawing and especially in pictures on Chinese Peking-opera themes; he helped spread Chinese art in Europe and America.",
+      "desc_cite": [
+        {"line": 37, "contains": "俄国艺术家亚历山大·拉克夫里夫"},
+        {"line": 37, "contains": "他在20世纪20年代享誉巴黎"},
+        {"line": 37, "contains": "尤其精于中国京剧题材的图画作品"}
+      ],
+      "body": [
+        {"field": "身份与活跃地", "text": "俄国艺术家，20 世纪 20 年代在巴黎享有盛名。", "cites": [{"line": 37, "contains": "俄国艺术家亚历山大·拉克夫里夫"}, {"line": 37, "contains": "他在20世纪20年代享誉巴黎"}]},
+        {"field": "创作领域", "text": "擅长东亚风格的彩绘和素描，尤其精于中国京剧题材的图画作品。", "cites": [{"line": 37, "contains": "擅长东亚风格的彩绘和素描"}]},
+        {"field": "作用", "text": "对中国艺术在欧美的传播起到推动作用。", "cites": [{"line": 37, "contains": "对中国艺术在欧美的传播起到推动作用"}]}
+      ]
+    },
+    {
+      "slug": "london-chinese-art-exhibition-1935",
+      "type": "事件",
+      "title": "1935 年伦敦中国艺术国际展览会",
+      "name_en": "International Exhibition of Chinese Art, London, 1935",
+      "desc_zh": "1935 年在伦敦举行的中国艺术国际展览会，展出三千多件展品，涵盖新石器时代至 18 世纪的重要艺术品，将中国艺术在欧洲人心目中的价值发挥到淋漓尽致。",
+      "desc_en": "The International Exhibition of Chinese Art held in London in 1935 showed more than 3,000 exhibits spanning the Neolithic period to the 18th century, and brought the value of Chinese art in European eyes to its fullest expression.",
+      "desc_cite": [
+        {"line": 35, "contains": "在伦敦举行的中国艺术国际展览会"},
+        {"line": 35, "contains": "展出了三千多件展品"},
+        {"line": 35, "contains": "从新石器时代至18世纪跨度极大的重要艺术品"}
+      ],
+      "body": [
+        {"field": "时间与地点", "text": "1935 年，在伦敦举行。", "cites": [{"line": 35, "contains": "到1935年时，在伦敦举行的中国艺术国际展览会"}]},
+        {"field": "展品规模", "text": "展出三千多件展品，时间跨度从新石器时代至 18 世纪。", "cites": [{"line": 35, "contains": "展出了三千多件展品"}, {"line": 35, "contains": "从新石器时代至18世纪"}]},
+        {"field": "意义", "text": "被视为将中国艺术在欧洲人心目中的价值发挥到淋漓尽致的展览。", "cites": [{"line": 35, "contains": "将中国艺术在欧洲人心目中的价值发挥到淋漓尽致"}]},
+        {"field": "背景", "text": "第一次世界大战后的几年间，欧洲关于中国艺术的文章和撰著数量超过对日本艺术的介绍，此前已有一些以中国艺术为主题的重要展览先后在欧洲及美洲举办。", "cites": [{"line": 35, "contains": "关于中国艺术的文章和撰著的数量超过了"}, {"line": 35, "contains": "一些重要的以中国艺术为主题的展览先后在欧洲及美洲举办"}]}
+      ]
+    },
+    {
+      "slug": "book-binding-balthasar",
+      "type": "作品",
+      "title": "《巴瑟萨》装帧",
+      "name_en": "Binding of Balthasar",
+      "desc_zh": "1926 年出品于法国巴黎的书籍《巴瑟萨》，以深红色牛皮装帧，采用轧凹工艺，局部烫金，并具有多样化的尼日尔传统风格色调。",
+      "desc_en": "The 1926 Paris edition of Balthasar, bound in deep-red leather with blind-tooled (embossed) work, partial gilding and varied tones of traditional Niger style.",
+      "desc_cite": [
+        {"line": 28, "contains": "1926年出品于法国巴黎的书籍"},
+        {"line": 28, "contains": "深红色牛皮，轧凹工艺"},
+        {"line": 28, "contains": "风格色调，局部烫金"}
+      ],
+      "body": [
+        {"field": "出版信息", "text": "1926 年出品于法国巴黎，书名为《巴瑟萨》，西文名 Balthasar。", "cites": [{"line": 28, "contains": "1926年出品于法国巴黎的书籍"}]},
+        {"field": "材料与工艺", "text": "深红色牛皮，采用轧凹工艺，局部烫金。", "cites": [{"line": 28, "contains": "深红色牛皮，轧凹工艺"}, {"line": 28, "contains": "风格色调，局部烫金"}]},
+        {"field": "装饰特征", "text": "具有多样化的尼日尔传统风格色调。", "cites": [{"line": 28, "contains": "并有多样化的尼日尔传统风格色调"}]}
+      ]
+    },
+    {
+      "slug": "shrine-panel-japan",
+      "type": "作品",
+      "title": "日本神龛壁板（局部）",
+      "name_en": "Japanese Shrine Panel (detail)",
+      "desc_zh": "日本神龛中的一处细节，约 19 世纪的作品，木质，涂黑色及金色漆彩，现藏于英国维多利亚和阿尔伯特博物馆。",
+      "desc_en": "A detail from a Japanese shrine, a work of about the 19th century, in wood painted with black and gold lacquer, now in the Victoria and Albert Museum, London.",
+      "desc_cite": [
+        {"line": 50, "contains": "日本神龛中的一处细节"},
+        {"line": 50, "contains": "约19世纪的作品"},
+        {"line": 50, "contains": "木质，涂黑色及金色漆彩"}
+      ],
+      "body": [
+        {"field": "形制与来源", "text": "日本神龛中的一处细节，约为 19 世纪的作品。", "cites": [{"line": 50, "contains": "日本神龛中的一处细节"}, {"line": 50, "contains": "约19世纪的作品"}]},
+        {"field": "材质与装饰", "text": "木质，涂黑色及金色漆彩。", "cites": [{"line": 50, "contains": "木质，涂黑色及金色漆彩"}]},
+        {"field": "收藏", "text": "现藏于英国维多利亚和阿尔伯特博物馆（V&A）。", "cites": [{"line": 50, "contains": "现藏于英国维多利亚和阿尔伯特博物馆"}]}
+      ]
+    },
+    {
+      "slug": "tea-set-gray",
+      "type": "作品",
+      "title": "格雷公司陶瓷茶具",
+      "name_en": "Ceramic Tea Set by A. E. Gray & Co.",
+      "desc_zh": "出自英国设计师之手的陶瓷茶具，由格雷公司约于 1931—1935 年间出品，现藏于维多利亚和阿尔伯特博物馆。",
+      "desc_en": "A ceramic tea set by a British designer, produced by A. E. Gray & Co. Ltd. around 1931-1935, now in the Victoria and Albert Museum.",
+      "desc_cite": [
+        {"line": 57, "contains": "出自英国设计师之手"},
+        {"line": 57, "contains": "由格雷公司（A. E. Gray & Co. Ltd.）"},
+        {"line": 57, "contains": "约出品于1931"}
+      ],
+      "body": [
+        {"field": "设计者", "text": "出自英国设计师之手，原文未记其姓名。", "cites": [{"line": 57, "contains": "出自英国设计师之手"}]},
+        {"field": "出品方与年代", "text": "由格雷公司（A. E. Gray & Co. Ltd.）约出品于 1931—1935 年间。", "cites": [{"line": 57, "contains": "由格雷公司（A. E. Gray & Co. Ltd.）"}, {"line": 57, "contains": "约出品于1931"}]},
+        {"field": "材质与收藏", "text": "陶瓷，现藏于维多利亚和阿尔伯特博物馆（V&A）。", "cites": [{"line": 57, "contains": "陶瓷。现藏于维多利亚和阿尔伯特博物馆"}]}
+      ]
+    },
+    {
+      "slug": "a-e-gray-co",
+      "type": "机构",
+      "title": "格雷公司",
+      "name_en": "A. E. Gray & Co. Ltd.",
+      "desc_zh": "出品本节所收陶瓷茶具的公司，英文牌号写作 A. E. Gray & Co. Ltd.，该茶具约出品于 1931—1935 年间。",
+      "desc_en": "The firm that produced the ceramic tea set catalogued here, written as A. E. Gray & Co. Ltd.; the set was made around 1931-1935.",
+      "desc_cite": [
+        {"line": 57, "contains": "由格雷公司（A. E. Gray & Co. Ltd.）"}
+      ],
+      "body": [
+        {"field": "名称与牌号", "text": "格雷公司，英文写作 A. E. Gray & Co. Ltd.。", "cites": [{"line": 57, "contains": "由格雷公司（A. E. Gray & Co. Ltd.）"}]},
+        {"field": "出品记录", "text": "约 1931—1935 年间出品本节所收的陶瓷茶具。", "cites": [{"line": 57, "contains": "约出品于1931"}]}
+      ]
+    },
+    {
+      "slug": "jade-green-term",
+      "type": "术语",
+      "title": "翡翠绿",
+      "name_en": "Jade Green",
+      "desc_zh": "得名于中国翡翠色泽的色彩名词，在装饰艺术运动中成为时髦用语；原文称翡翠的光华色泽象征慈善，坚硬质地象征人的坚贞品格。",
+      "desc_en": "A colour term derived from the hues of Chinese jade that became a fashionable word in the Art Deco movement; the source says jade's lustre symbolises benevolence and its hardness constancy.",
+      "desc_cite": [
+        {"line": 39, "contains": "也成了装饰艺术运动中的一个时髦名词"},
+        {"line": 39, "contains": "翡翠的光华色泽象征着慈善"}
+      ],
+      "body": [
+        {"field": "词义", "text": "装饰艺术运动中一个时髦的名词，由翡翠的色泽而来。", "cites": [{"line": 39, "contains": "也成了装饰艺术运动中的一个时髦名词"}]},
+        {"field": "色彩来源", "text": "翡翠颜色多为白色或青绿色，为欧美地区的石材中所难找到。", "cites": [{"line": 39, "contains": "一般翡翠的颜色多为白色或青绿色"}, {"line": 39, "contains": "这些都是欧美地区的石材中难以找到的"}]},
+        {"field": "观念关联", "text": "翡翠在中国文化中被赋予深厚的精神内涵：光华色泽象征慈善，坚硬的质地象征人的坚贞品格。", "cites": [{"line": 39, "contains": "翡翠在中国文化中被赋予深厚的精神内涵"}, {"line": 39, "contains": "其坚硬的质地则象征人的坚贞品格"}]}
+      ]
+    },
+    {
+      "slug": "dragon-totem",
+      "type": "术语",
+      "title": "龙图腾",
+      "name_en": "Dragon Totem",
+      "desc_zh": "中国文化中特有的龙图腾，出现于欧洲的服饰设计中；古代皇帝服饰的许多细节也引起西方人的极大兴趣。",
+      "desc_en": "The dragon totem peculiar to Chinese culture, which appeared in European dress design; details of imperial Chinese costume also greatly interested Westerners.",
+      "desc_cite": [
+        {"line": 39, "contains": "中国文化中特有的龙图腾也出现在欧洲的服饰设计中"},
+        {"line": 39, "contains": "古代皇帝服饰的很多细节"}
+      ],
+      "body": [
+        {"field": "含义", "text": "中国文化中特有的图腾符号。", "cites": [{"line": 39, "contains": "中国文化中特有的龙图腾"}]},
+        {"field": "在欧美的运用", "text": "出现于欧洲的服饰设计中；同期欧洲设计师将传统的简短样式与东亚特有的修长相结合，使东西结合式服饰流行开来。", "cites": [{"line": 39, "contains": "也出现在欧洲的服饰设计中"}, {"line": 39, "contains": "与东亚特有的修长相结合"}]},
+        {"field": "相关母题", "text": "古代皇帝服饰的很多细节引起西方人的极大兴趣。", "cites": [{"line": 39, "contains": "古代皇帝服饰的很多细节"}]}
+      ]
+    },
+    {
+      "slug": "bronze-vessel-western-zhou",
+      "type": "作品",
+      "title": "西周青铜盛酒器",
+      "name_en": "Bronze Wine Vessel, Western Zhou",
+      "desc_zh": "中国西周的盛酒器皿，约公元前 11 至公元前 10 世纪，青铜制，造型敦厚、纹饰精致，是西方设计师的灵感来源，现藏于英国维多利亚和阿尔伯特博物馆。",
+      "desc_en": "A Chinese Western Zhou wine vessel of about the 11th to 10th century BCE, in bronze, with a solid form and refined ornament, a source of inspiration for Western designers, now in the Victoria and Albert Museum.",
+      "desc_cite": [
+        {"line": 45, "contains": "中国西周的盛酒器皿"},
+        {"line": 45, "contains": "其时代大约在公元前11至公元前10世纪之间"},
+        {"line": 45, "contains": "现藏于英国维多利亚和阿尔伯特博物馆"}
+      ],
+      "body": [
+        {"field": "名称说明", "text": "原文未给出器名，仅称其为「中国西周的盛酒器皿」，本条目按此命名。", "cites": [{"line": 45, "contains": "中国西周的盛酒器皿"}]},
+        {"field": "年代", "text": "约为公元前 11 至公元前 10 世纪之间。", "cites": [{"line": 45, "contains": "其时代大约在公元前11至公元前10世纪之间"}]},
+        {"field": "材质与造型", "text": "青铜，造型敦厚，纹饰精致。", "cites": [{"line": 45, "contains": "青铜。其敦厚的造型搭配精致的纹饰"}]},
+        {"field": "影响", "text": "被视作西方设计师灵感的来源。", "cites": [{"line": 45, "contains": "是西方设计师灵感的来源"}]},
+        {"field": "收藏", "text": "现藏于英国维多利亚和阿尔伯特博物馆（V&A）。", "cites": [{"line": 45, "contains": "现藏于英国维多利亚和阿尔伯特博物馆"}]}
+      ]
+    }
+  ],
+  "relations": [
+    {"subject": "alexander-lacovleff", "predicate": "推动传播", "object": "asian-art-influence-europe", "evidence": {"line": 37, "contains": "对中国艺术在欧美的传播起到推动作用"}, "note": "原文直述其对传播的推动作用"},
+    {"subject": "london-chinese-art-exhibition-1935", "predicate": "展出", "object": "三千多件中国艺术品（新石器时代至18世纪）", "evidence": {"line": 35, "contains": "展出了三千多件展品"}, "note": "对象为展品集合，未单独立卡"},
+    {"subject": "a-e-gray-co", "predicate": "出品", "object": "tea-set-gray", "evidence": {"line": 57, "contains": "由格雷公司（A. E. Gray & Co. Ltd.）"}, "note": "约 1931—1935 年间出品"},
+    {"subject": "tea-set-gray", "predicate": "收藏于", "object": "英国维多利亚和阿尔伯特博物馆（V&A）", "evidence": {"line": 57, "contains": "现藏于维多利亚和阿尔伯特博物馆"}, "note": "原文直述收藏地"},
+    {"subject": "shrine-panel-japan", "predicate": "收藏于", "object": "英国维多利亚和阿尔伯特博物馆（V&A）", "evidence": {"line": 50, "contains": "现藏于英国维多利亚和阿尔伯特博物馆"}, "note": "原文直述收藏地"},
+    {"subject": "dragon-totem", "predicate": "出现于", "object": "欧洲服饰设计", "evidence": {"line": 39, "contains": "也出现在欧洲的服饰设计中"}, "note": "东、西结合式服饰随之流行"}
+  ],
+  "figures": [
+    {"caption_line": 26, "title": "书籍装帧", "object": "《巴瑟萨》装帧", "shows": "书籍封面，深红牛皮轧凹并局部烫金（依 28 行图注）", "card_slug": "book-binding-balthasar", "note": "图注在 28 行，图片位于 30 行"},
+    {"caption_line": 48, "title": "壁板（局部）", "object": "日本神龛壁板局部", "shows": "木质、涂黑色及金色漆彩的神龛细节（依 50 行图注）", "card_slug": "shrine-panel-japan", "note": "图注在 50 行，图片位于 52 行"},
+    {"caption_line": 55, "title": "茶具", "object": "格雷公司陶瓷茶具", "shows": "英国设计师设计、格雷公司约 1931—1935 年出品的陶瓷茶具（依 57 行图注）", "card_slug": "tea-set-gray", "note": "图注在 57 行，图片位于 59 行"}
+  ],
+  "boundary_cases": [
+    {"object": "龙袍（服饰图样）", "problem": "图注在第 17 行，超出本节 20–61 行允许引用范围；本节正文只概括提及皇帝服饰细节。", "suggest": "不单独立卡；其影响归入「龙图腾」条目说明，材料为云锦、藏于 V&A 等事实待以第一节范围外材料另行处理", "evidence": {"line": 39, "contains": "古代皇帝服饰的很多细节"}},
+    {"object": "翡翠", "problem": "是材质、收藏品还是一个术语？原文只作材质、色泽与文化象征的描述。", "suggest": "不单独立卡；材质与象征写入「翡翠绿」条目，具体器物不具名故不立作品卡", "evidence": {"line": 39, "contains": "当时在欧美最受追捧的莫过于中国的高档翡翠"}},
+    {"object": "壁板（局部）", "problem": "原为日本神龛构件，属建筑还是作品？", "suggest": "已入藏博物馆、可移动可观，按作品立卡，神龛构件属性写入说明", "evidence": {"line": 50, "contains": "日本神龛中的一处细节"}},
+    {"object": "亚洲艺术对欧洲的影响", "problem": "是文化形态还是一次性事件？", "suggest": "跨数百年、无固定组织边界，按文化立卡；1935 年展览另立事件卡", "evidence": {"line": 22, "contains": "可以追溯到16世纪早期"}},
+    {"object": "在伦敦、巴黎设点的日本公司", "problem": "原文未具名，能否作为机构立卡？", "suggest": "未单独立卡，仅作为「亚洲艺术对欧洲的影响」的传播渠道陈述保留", "evidence": {"line": 24, "contains": "一些日本的公司也开始到伦敦和巴黎等地开设机构"}}
+  ]
+}

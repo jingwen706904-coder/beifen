@@ -1,0 +1,2090 @@
+{
+  "date": "2026-12-07",
+  "baseline": "kds-15",
+  "units": [
+    {
+      "slug": "liu-jipiao",
+      "type_label": "人物",
+      "title": "刘既漂",
+      "name": "Liu Jipiao",
+      "claims": [
+        {
+          "field": "履历",
+          "scope": "basic_fact",
+          "zh": "论文记载，刘既漂于1918至1927年间在法国求学。",
+          "en": "The paper places Liu’s studies in France between 1918 and 1927.",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 71,
+            "quote": "From 1918 to 1927, he studied in France, where he graduated from the Université de Paris (University of Paris) and L’École Nationale des Beaux-Arts (National School of Fine Arts)."
+          },
+          "review_note": "原文直接陈述「论文记载，刘既漂于1918至1927年间在法国求学。」。",
+          "evidence_id": "evd-liu-jipiao-001"
+        },
+        {
+          "field": "身份标签",
+          "scope": "basic_fact",
+          "zh": "论文称刘既漂兼具艺术家与建筑师身份。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 118,
+            "quote": "Artist and architect Liu Jipiao"
+          },
+          "review_note": "原文直接陈述「论文称刘既漂兼具艺术家与建筑师身份。」。",
+          "evidence_id": "evd-liu-jipiao-002"
+        },
+        {
+          "field": "履历",
+          "scope": "basic_fact",
+          "zh": "论文记载他于1926年获得巴黎美术学院文凭。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 118,
+            "quote": "As with Lin Fengmian, he attended the L’Ecole Nationale des Beaux-Arts in Paris, receiving a diploma in 1926."
+          },
+          "review_note": "原文直接陈述「论文记载他于1926年获得巴黎美术学院文凭。」。",
+          "evidence_id": "evd-liu-jipiao-003"
+        }
+      ]
+    },
+    {
+      "slug": "west-lake-1929",
+      "type_label": "事件",
+      "title": "1929年杭州西湖博览会",
+      "name": "West Lake Exposition",
+      "claims": [
+        {
+          "field": "地点",
+          "scope": "basic_fact",
+          "zh": "1929年西湖博览会在杭州举行。",
+          "en": "The 1929 West Lake Exposition was held in Hangzhou.",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 125,
+            "quote": "The West Lake Exposition (西湖博覽會) held in Hangzhou in 1929 was a notable event."
+          },
+          "review_note": "原文直接陈述「1929年西湖博览会在杭州举行。」。",
+          "evidence_id": "evd-west-lake-1929-001"
+        },
+        {
+          "field": "开幕",
+          "scope": "basic_fact",
+          "zh": "6月6日开幕。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 127,
+            "quote": "The West Lake Exposition opened on June 6, 1929"
+          },
+          "review_note": "原文直接陈述「6月6日开幕。」。",
+          "evidence_id": "evd-west-lake-1929-002"
+        },
+        {
+          "field": "会期",
+          "scope": "basic_fact",
+          "zh": "会期为137天。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 127,
+            "quote": "opened on June 6, 1929, and lasted 137 days"
+          },
+          "review_note": "原文直接陈述「会期为137天。」。",
+          "evidence_id": "evd-west-lake-1929-003"
+        },
+        {
+          "field": "展览设计",
+          "scope": "source_claim",
+          "zh": "论文以流线形体和带抽象中式装饰的浮雕或退台处理描述展览建筑。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 120,
+            "quote": "The architecture of the West Lake Exhibition is characterized by streamlined forms and the use of relief or stepped-back techniques with abstract Chinese decorations (Figure 5)."
+          },
+          "review_note": "按作者表述的范围转述「论文以流线形体和带抽象中式装饰的浮雕或退台处理描述展览建筑。」。",
+          "evidence_id": "evd-west-lake-1929-004"
+        }
+      ]
+    },
+    {
+      "slug": "china-pavilion-1925",
+      "type_label": "建筑",
+      "title": "1925年巴黎博览会中国馆",
+      "name": "China Pavilion",
+      "claims": [
+        {
+          "field": "建筑形式",
+          "scope": "source_claim",
+          "zh": "作者将中国馆描述为西式建筑结构配以中式装饰。",
+          "en": "The author describes a Western-style structure with Chinese-style decoration.",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 73,
+            "quote": "The overall structure of the pavilion was a Western-style building, but its decoration followed a Chinese style."
+          },
+          "review_note": "按作者表述的范围转述「作者将中国馆描述为西式建筑结构配以中式装饰。」。",
+          "evidence_id": "evd-china-pavilion-1925-001"
+        },
+        {
+          "field": "细部",
+          "scope": "basic_fact",
+          "zh": "馆门使用龙凤纹样，门框有镂空纹饰。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 73,
+            "quote": "the prominent dragon and phoenix motifs on the pavilion gate, the fretwork patterns on the door frames"
+          },
+          "review_note": "原文直接陈述「馆门使用龙凤纹样，门框有镂空纹饰。」。",
+          "evidence_id": "evd-china-pavilion-1925-002"
+        },
+        {
+          "field": "室内装饰",
+          "scope": "source_claim",
+          "zh": "另一研究也指出馆内采用了中国传统装饰元素。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 120,
+            "quote": "For the design of the Chinese pavilion at the 1925 Paris Exposition, Liu Jipiao demonstrated his knowledge of Chinese art by weaving traditional elements into the interior decorations."
+          },
+          "review_note": "按作者表述的范围转述「另一研究也指出馆内采用了中国传统装饰元素。」。",
+          "evidence_id": "evd-china-pavilion-1925-003"
+        }
+      ]
+    },
+    {
+      "slug": "art-deco-term",
+      "type_label": "术语",
+      "title": "装饰艺术（词名）",
+      "name": "Art Déco",
+      "claims": [
+        {
+          "field": "词源",
+          "scope": "basic_fact",
+          "zh": "该文将 Art Déco 解释为法语 Arts Décoratifs 的缩略语。",
+          "en": "The paper identifies Art Déco as an abbreviation of the French Arts Décoratifs.",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 147,
+            "quote": "The term “Art Déco” derives from French and is often written as “Art Deco” in English. The term is an abbreviation of the French phrase “Arts Décoratifs” (decorative arts), which had been used long before."
+          },
+          "review_note": "原文直接陈述「该文将 Art Déco 解释为法语 Arts Décoratifs 的缩略语。」。保留作者对词源或风格命名的具体叙述，不推断全世界首次使用时间。",
+          "evidence_id": "evd-art-deco-term-001"
+        },
+        {
+          "field": "历史用法",
+          "scope": "source_claim",
+          "zh": "Prosen 将1966年巴黎展览列为该词作为风格名称出现的节点。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD18",
+            "line": 15,
+            "quote": "As a stylistic definition, the term 'Art Deco' appeared in 1966, in the exhibition Les Années 25: Art Déco/ Bauhaus/Stijl/Esprit Nouveau, dedicated to the art of the year 1925 [33, p. 10]."
+          },
+          "review_note": "按作者表述的范围转述「Prosen 将1966年巴黎展览列为该词作为风格名称出现的节点。」。保留作者对词源或风格命名的具体叙述，不推断全世界首次使用时间。",
+          "evidence_id": "evd-art-deco-term-002"
+        },
+        {
+          "field": "历史用法",
+          "scope": "source_claim",
+          "zh": "He 将柯布西耶使用的 ARTS. DÉCO 理解为缩写，并将其与系统的风格命名区分。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 149,
+            "quote": "However, it is worth noting that the “ARTS. DÉCO” employed by Le Corbusier at the time was just a shortened form of “Arts Décoratifs,” rather than a systematic exposition of the Art Déco style."
+          },
+          "review_note": "保留原作者或转引者的陈述范围。",
+          "evidence_id": "evd-art-deco-term-003"
+        },
+        {
+          "field": "用语普及",
+          "scope": "source_claim",
+          "zh": "该综述把名词的出现系于1925年巴黎展览，把更广泛的使用系于1966年展览之后。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD12",
+            "line": 60,
+            "quote": "Nama Art Deco muncul saat pelaksanaan Exposition Internasionale des Arts Decoratifs et Industriels Moderenes tahun 1925 di Paris (Kotb, 2014). Namun lebih umum dan banyak digunakan pada tahun 1966 tepatnya setelah pameran Les Annēes 25 di Paris, Prancis (Zaman, 2002)."
+          },
+          "review_note": "保留原作者或转引者的陈述范围。",
+          "evidence_id": "evd-art-deco-term-004"
+        }
+      ]
+    },
+    {
+      "slug": "prosthetic-nostalgia",
+      "type_label": "术语",
+      "title": "义肢式怀旧",
+      "name": "prosthetic nostalgia",
+      "claims": [
+        {
+          "field": "定义",
+          "scope": "source_claim",
+          "zh": "Moon 用这个词指人对自己未曾参与、也没有直接联系的年代或地方产生的怀旧。",
+          "en": "Moon uses the term for longing for a period or place to which a person has no direct connection.",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 21,
+            "quote": "this article introduces the notion of “prosthetic nostalgia,” which is defined as a nostalgic longing for a period or place that the person experiencing the nostalgia has had no involvement with or direct connection to."
+          },
+          "review_note": "按作者表述的范围转述「Moon 用这个词指人对自己未曾参与、也没有直接联系的年代或地方产生的怀旧。」。",
+          "evidence_id": "evd-prosthetic-nostalgia-001"
+        },
+        {
+          "field": "适用范围",
+          "scope": "source_claim",
+          "zh": "他以纳皮尔装饰艺术周末的参加者为例。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 21,
+            "quote": "Napier’s art deco weekends are when examples of prosthetic nostalgia are particularly pronounced, with attendees in various ways claiming a nostalgic attachment to the “spirit” of the city in the 1930s, despite in most cases having been born after that decade."
+          },
+          "review_note": "按作者表述的范围转述「他以纳皮尔装饰艺术周末的参加者为例。」。",
+          "evidence_id": "evd-prosthetic-nostalgia-002"
+        }
+      ]
+    },
+    {
+      "slug": "napier-earthquake",
+      "type_label": "事件",
+      "title": "1931年纳皮尔地震",
+      "name": "Napier earthquake",
+      "claims": [
+        {
+          "field": "发生时间",
+          "scope": "basic_fact",
+          "zh": "该文记载地震发生于1931年2月3日。",
+          "en": "The paper dates the earthquake to 3 February 1931.",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 25,
+            "quote": "Although the Napier earthquake was named after the location where the most damage was caused, its effects were felt throughout the Hawkes Bay region. It took place on 3 February 1931, and measured 7.8 on the Richter scale."
+          },
+          "review_note": "原文直接陈述「该文记载地震发生于1931年2月3日。」。",
+          "evidence_id": "evd-napier-earthquake-001"
+        },
+        {
+          "field": "影响范围",
+          "scope": "basic_fact",
+          "zh": "影响波及霍克斯湾地区。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 25,
+            "quote": "Although the Napier earthquake was named after the location where the most damage was caused, its effects were felt throughout the Hawkes Bay region."
+          },
+          "review_note": "原文直接陈述「影响波及霍克斯湾地区。」。",
+          "evidence_id": "evd-napier-earthquake-002"
+        },
+        {
+          "field": "伤亡记录",
+          "scope": "source_claim",
+          "zh": "Moon 引述的死亡总数为256人，其中纳皮尔161人、黑斯廷斯93人、怀罗阿2人。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 25,
+            "quote": "In addition to the widespread destruction of buildings brought about by the earthquake and subsequent fires, 256 lives were lost (161 in Napier, 93 in Hastings, 2 in Wairoa), and thousands of people were injured."
+          },
+          "review_note": "保留原作者或转引者的陈述范围。",
+          "evidence_id": "evd-napier-earthquake-003"
+        }
+      ]
+    },
+    {
+      "slug": "napier",
+      "type_label": "地点",
+      "title": "纳皮尔",
+      "name": "Napier",
+      "claims": [
+        {
+          "field": "地理位置",
+          "scope": "basic_fact",
+          "zh": "纳皮尔位于新西兰北岛东海岸。",
+          "en": "Napier is on the east coast of New Zealand’s North Island.",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 31,
+            "quote": "Napier, on the east coast of New Zealand’s North Island."
+          },
+          "review_note": "原文直接陈述「纳皮尔位于新西兰北岛东海岸。」。",
+          "evidence_id": "evd-napier-001"
+        },
+        {
+          "field": "遗产旅游",
+          "scope": "source_claim",
+          "zh": "论文将纳皮尔描述为吸引装饰艺术建筑与1930年代文化爱好者的国际目的地。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 7,
+            "quote": "The New Zealand city of Napier is a major international destination for visitors interested in art deco architecture and the 1930s era."
+          },
+          "review_note": "按作者表述的范围转述「论文将纳皮尔描述为吸引装饰艺术建筑与1930年代文化爱好者的国际目的地。」。",
+          "evidence_id": "evd-napier-002"
+        }
+      ]
+    },
+    {
+      "slug": "state-theatre-napier",
+      "type_label": "建筑",
+      "title": "纳皮尔州立剧院",
+      "name": "State Theatre",
+      "claims": [
+        {
+          "field": "建造年份",
+          "scope": "basic_fact",
+          "zh": "图6将该剧院的建造年份记为1933年。",
+          "en": "Figure 6 dates the State Theatre to 1933.",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 100,
+            "quote": "State Theatre, built 1933"
+          },
+          "review_note": "原文直接陈述「图6将该剧院的建造年份记为1933年。」。",
+          "evidence_id": "evd-state-theatre-napier-001"
+        },
+        {
+          "field": "地址",
+          "scope": "basic_fact",
+          "zh": "图注所载地址为纳皮尔迪肯斯街110号。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD02",
+            "line": 100,
+            "quote": "110 Dickens St, Napier"
+          },
+          "review_note": "原文直接陈述「图注所载地址为纳皮尔迪肯斯街110号。」。",
+          "evidence_id": "evd-state-theatre-napier-002"
+        }
+      ]
+    },
+    {
+      "slug": "sehen",
+      "type_label": "术语",
+      "title": "庭院过渡空间（作者用语）",
+      "name": "sehen",
+      "claims": [
+        {
+          "field": "适用范围",
+          "scope": "source_claim",
+          "zh": "在作者回忆的住宅中，sehen 连接庭院和卧室，兼作公共与私密空间之间的过渡。",
+          "en": "In the author’s childhood home, the sehen linked the courtyard and bedrooms and served as a semi-public threshold.",
+          "ref": {
+            "doc_id": "AD03",
+            "line": 48,
+            "quote": "The earliest memory of my childhood home is of a sehen. This space connected the courtyard and the bedrooms and served as a threshold between the public and private spaces, functioning as a semi-public space."
+          },
+          "review_note": "按作者表述的范围转述「在作者回忆的住宅中，sehen 连接庭院和卧室，兼作公共与私密空间之间的过渡。」。",
+          "evidence_id": "evd-sehen-001"
+        },
+        {
+          "field": "日常使用",
+          "scope": "source_claim",
+          "zh": "作者回忆，夏天冲洗地面时，水可经连续的混凝土地面流向 sehen 的排水口。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD03",
+            "line": 20,
+            "quote": "Every summer the whole house was hosed down with water. Because of a seamless floor that connected all the rooms to the lounge and the lounge to the sehen, water could easily flow outside into a drain in the sehen."
+          },
+          "review_note": "按作者表述的范围转述「作者回忆，夏天冲洗地面时，水可经连续的混凝土地面流向 sehen 的排水口。」。",
+          "evidence_id": "evd-sehen-002"
+        }
+      ]
+    },
+    {
+      "slug": "karachi",
+      "type_label": "地点",
+      "title": "卡拉奇",
+      "name": "Karachi",
+      "claims": [
+        {
+          "field": "住宅分布",
+          "scope": "source_claim",
+          "zh": "作者在讨论20世纪五六十年代的地方住宅时，以 North Nazimabad、P.E.C.H.S. 和 Bahadurabad 为例。",
+          "en": "The author cites North Nazimabad, P.E.C.H.S. and Bahadurabad when discussing Karachi’s regional domestic architecture of the 1950s and 1960s.",
+          "ref": {
+            "doc_id": "AD03",
+            "line": 22,
+            "quote": "Domestic spaces of such a typology are nostalgic and a part of a collective memory of houses and apartments from the 50s and 60s. Many houses in Karachi within areas like North Nazimabad, P.E.C.H.S., and Bahadurabad are examples of a regional language that developed in these two decades."
+          },
+          "review_note": "按作者表述的范围转述「作者在讨论20世纪五六十年代的地方住宅时，以 North Nazimabad、P.E.C.H.S. 和 Bahadurabad 为例。」。",
+          "evidence_id": "evd-karachi-001"
+        },
+        {
+          "field": "研究材料",
+          "scope": "source_claim",
+          "zh": "该研究通过口述史和现场调查观察当地装饰艺术住宅。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD03",
+            "line": 30,
+            "quote": "To study Art Deco within the region of Karachi, most of the data found was in the form of primary data including oral histories, and on-site investigations."
+          },
+          "review_note": "按作者表述的范围转述「该研究通过口述史和现场调查观察当地装饰艺术住宅。」。",
+          "evidence_id": "evd-karachi-002"
+        }
+      ]
+    },
+    {
+      "slug": "dong-dayou",
+      "type_label": "人物",
+      "title": "董大酉",
+      "name": "Dong Dayou",
+      "claims": [
+        {
+          "field": "生卒",
+          "scope": "basic_fact",
+          "zh": "论文所载生卒年为1899至1973年。",
+          "en": "The paper gives Dong Dayou’s dates as 1899–1973.",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 92,
+            "quote": "Dong Dayou (董大酉, 1899 – 1973)"
+          },
+          "review_note": "原文直接陈述「论文所载生卒年为1899至1973年。」。",
+          "evidence_id": "evd-dong-dayou-001"
+        },
+        {
+          "field": "履历",
+          "scope": "basic_fact",
+          "zh": "他先在明尼苏达大学接受建筑训练，后赴哥伦比亚大学深造。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 92,
+            "quote": "received his architectural training at the University of Minnesota, before further studies at Columbia University"
+          },
+          "review_note": "原文直接陈述「他先在明尼苏达大学接受建筑训练，后赴哥伦比亚大学深造。」。",
+          "evidence_id": "evd-dong-dayou-002"
+        }
+      ]
+    },
+    {
+      "slug": "lin-fengmian",
+      "type_label": "人物",
+      "title": "林风眠",
+      "name": "Lin Fengmian",
+      "claims": [
+        {
+          "field": "身份标签",
+          "scope": "basic_fact",
+          "zh": "论文称林风眠为中国现代画家和教育家。",
+          "en": "The paper identifies Lin Fengmian as a modern Chinese painter and educator.",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 114,
+            "quote": "Modern Chinese painter and educator Lin Fengmian"
+          },
+          "review_note": "原文直接陈述「论文称林风眠为中国现代画家和教育家。」。",
+          "evidence_id": "evd-lin-fengmian-001"
+        },
+        {
+          "field": "生卒",
+          "scope": "basic_fact",
+          "zh": "论文所载生卒年为1900至1991年。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 114,
+            "quote": "林风眠, 1900 – 1991"
+          },
+          "review_note": "原文直接陈述「论文所载生卒年为1900至1991年。」。",
+          "evidence_id": "evd-lin-fengmian-002"
+        }
+      ]
+    },
+    {
+      "slug": "hangzhou-academy",
+      "type_label": "机构",
+      "title": "杭州国立艺术院",
+      "name": "Hangzhou National Academy of Art",
+      "claims": [
+        {
+          "field": "成立",
+          "scope": "basic_fact",
+          "zh": "该文将其创立时间记为1928年。",
+          "en": "The paper dates the academy’s foundation to 1928.",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 116,
+            "quote": "In 1928, Lin Fengmian, together with Liu Jipiao, founded the Hangzhou National Academy of Art (now China Academy of Art)"
+          },
+          "review_note": "原文直接陈述「该文将其创立时间记为1928年。」。",
+          "evidence_id": "evd-hangzhou-academy-001"
+        },
+        {
+          "field": "宗旨",
+          "scope": "source_claim",
+          "zh": "论文引述其宗旨，包括引进西洋艺术、整理中国艺术与融合中西艺术。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 116,
+            "quote": "Their declared aims for the Academy were: “To introduce Western art; reorganize Chinese art, combine Chinese and Western art, and create an art for this epoch”"
+          },
+          "review_note": "按作者表述的范围转述「论文引述其宗旨，包括引进西洋艺术、整理中国艺术与融合中西艺术。」。",
+          "evidence_id": "evd-hangzhou-academy-002"
+        }
+      ]
+    },
+    {
+      "slug": "schoemaker",
+      "type_label": "人物",
+      "title": "斯胡马克",
+      "name": "C.P. Wolff Schoemaker",
+      "claims": [
+        {
+          "field": "生卒",
+          "scope": "basic_fact",
+          "zh": "论文所载生卒年为1882至1949年。",
+          "en": "The paper gives Schoemaker’s dates as 1882–1949.",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 45,
+            "quote": "C.P. Wolff Schoemaker (1882–1949)"
+          },
+          "review_note": "原文直接陈述「论文所载生卒年为1882至1949年。」。仅采纳原文相符的履历，未采纳出生地点措辞中的矛盾。",
+          "evidence_id": "evd-schoemaker-001"
+        },
+        {
+          "field": "履历",
+          "scope": "basic_fact",
+          "zh": "1918至1940年间在万隆从事建筑设计。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 45,
+            "quote": "From 1918 to 1940, he worked as an architect in Bandung."
+          },
+          "review_note": "原文直接陈述「1918至1940年间在万隆从事建筑设计。」。仅采纳原文相符的履历，未采纳出生地点措辞中的矛盾。",
+          "evidence_id": "evd-schoemaker-002"
+        }
+      ]
+    },
+    {
+      "slug": "aalbers",
+      "type_label": "人物",
+      "title": "阿尔伯斯",
+      "name": "A. F. Aalbers",
+      "claims": [
+        {
+          "field": "生卒",
+          "scope": "basic_fact",
+          "zh": "论文所载生卒年为1897至1961年。",
+          "en": "The paper gives Aalbers’s dates as 1897–1961.",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 123,
+            "quote": "A. F. Aalbers (1897-1961)"
+          },
+          "review_note": "原文直接陈述「论文所载生卒年为1897至1961年。」。",
+          "evidence_id": "evd-aalbers-001"
+        },
+        {
+          "field": "履历",
+          "scope": "basic_fact",
+          "zh": "他在鹿特丹视觉艺术与技术学院完成建筑教育。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 123,
+            "quote": "completed his architectural education at the Rotterdam Academy of Visual Arts and Techniques."
+          },
+          "review_note": "原文直接陈述「他在鹿特丹视觉艺术与技术学院完成建筑教育。」。",
+          "evidence_id": "evd-aalbers-002"
+        }
+      ]
+    },
+    {
+      "slug": "de-majestic",
+      "type_label": "建筑",
+      "title": "万隆迈杰斯蒂克电影院",
+      "name": "De Majestic",
+      "claims": [
+        {
+          "field": "平面",
+          "scope": "basic_fact",
+          "zh": "论文描述其平面基本呈方形、左右对称，正面带有曲线。",
+          "en": "The paper describes a basically square, symmetrical plan with curved features at the front.",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 53,
+            "quote": "Figure 1 displays a basic square, symmetrical plan of De Majestic with curved features at the front."
+          },
+          "review_note": "原文直接陈述「论文描述其平面基本呈方形、左右对称，正面带有曲线。」。几何特征取自平面分析，未据此判断热工性能。",
+          "evidence_id": "evd-de-majestic-001"
+        },
+        {
+          "field": "立面",
+          "scope": "source_claim",
+          "zh": "另一文描述其立面饰有 Batara Kala 面部形象。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD10",
+            "line": 72,
+            "quote": "Pada fasad bangunan, terlihat hiasan wajah Batara Kala, dikelilingi dinding-dinding bergaya menonjol khas Art Deco."
+          },
+          "review_note": "按作者表述的范围转述「另一文描述其立面饰有 Batara Kala 面部形象。」。几何特征取自平面分析，未据此判断热工性能。",
+          "evidence_id": "evd-de-majestic-002"
+        }
+      ]
+    },
+    {
+      "slug": "denis",
+      "type_label": "建筑",
+      "title": "万隆 DENIS 大楼",
+      "name": "De Eerste Nederlandsch-Indische Spaarkas",
+      "claims": [
+        {
+          "field": "竣工年份",
+          "scope": "basic_fact",
+          "zh": "论文记载该楼于1936年竣工。",
+          "en": "The paper dates the completion of the DENIS Building to 1936.",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 129,
+            "quote": "De Eerste Nederlandsch-Indische Spaarkas (DENIS) Building, completed in 1936"
+          },
+          "review_note": "原文直接陈述「论文记载该楼于1936年竣工。」。",
+          "evidence_id": "evd-denis-001"
+        },
+        {
+          "field": "形体",
+          "scope": "basic_fact",
+          "zh": "体块以矩形为主，转角采用曲面。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD05",
+            "line": 129,
+            "quote": "rectangular building masses with curved corners"
+          },
+          "review_note": "原文直接陈述「体块以矩形为主，转角采用曲面。」。",
+          "evidence_id": "evd-denis-002"
+        }
+      ]
+    },
+    {
+      "slug": "bulacan-capitol",
+      "type_label": "建筑",
+      "title": "布拉干省议会大厦",
+      "name": "Bulacan Capitol Building",
+      "claims": [
+        {
+          "field": "建造年份",
+          "scope": "basic_fact",
+          "zh": "论文记载大厦于1930年建于马洛洛斯。",
+          "en": "The study dates the building in Malolos to 1930.",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 19,
+            "quote": "The Capitol building of the Province of Bulacan in the town of Malolos was erected in 1930."
+          },
+          "review_note": "原文直接陈述「论文记载大厦于1930年建于马洛洛斯。」。",
+          "evidence_id": "evd-bulacan-capitol-001"
+        },
+        {
+          "field": "门廊",
+          "scope": "basic_fact",
+          "zh": "入口门廊采用八角混凝土柱，并饰有混凝土火炬。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 27,
+            "quote": "The entrance of the building has Portico with Octagonal Concrete Columns with decorative concrete torch."
+          },
+          "review_note": "原文直接陈述「入口门廊采用八角混凝土柱，并饰有混凝土火炬。」。",
+          "evidence_id": "evd-bulacan-capitol-002"
+        },
+        {
+          "field": "尺寸",
+          "scope": "basic_fact",
+          "zh": "论文记录宽80米、长108米。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 48,
+            "quote": "Building width: 80 meters 3.) Building Length 108 meters"
+          },
+          "review_note": "原文直接陈述「论文记录宽80米、长108米。」。",
+          "evidence_id": "evd-bulacan-capitol-003"
+        }
+      ]
+    },
+    {
+      "slug": "arellano",
+      "type_label": "人物",
+      "title": "胡安·马科斯·阿雷利亚诺",
+      "name": "Juan Marcos Arellano",
+      "claims": [
+        {
+          "field": "生卒",
+          "scope": "basic_fact",
+          "zh": "论文记载其生于1888年4月25日，卒于1960年12月5日。",
+          "en": "The paper gives Arellano’s dates as 25 April 1888 to 5 December 1960.",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 27,
+            "quote": "Juan Marcos Arellano y de Guzmán was born on April 25, 1888 and died December 5, 1960"
+          },
+          "review_note": "原文直接陈述「论文记载其生于1888年4月25日，卒于1960年12月5日。」。",
+          "evidence_id": "evd-arellano-001"
+        },
+        {
+          "field": "出生地",
+          "scope": "basic_fact",
+          "zh": "出生地为马尼拉通多。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 19,
+            "quote": "JUAN MARCOS ARELLANO (y de Guzman), one of the Philippines' founding fathers of architecture, was born in Tondo, Manila."
+          },
+          "review_note": "原文直接陈述「出生地为马尼拉通多。」。",
+          "evidence_id": "evd-arellano-002"
+        }
+      ]
+    },
+    {
+      "slug": "reconnaissance-survey",
+      "type_label": "术语",
+      "title": "踏勘调查",
+      "name": "Reconnaissance Survey",
+      "claims": [
+        {
+          "field": "定义",
+          "scope": "source_claim",
+          "zh": "作者用踏勘调查初筛整片区域，排除不可行对象并识别值得进一步研究的建筑或场地要素。",
+          "en": "The author uses reconnaissance survey to screen an area and identify promising buildings or site elements.",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 19,
+            "quote": "The researcher utilized Reconnaissance Survey Methodology, an extensive study of an entire area that might be used for analysis. Its purpose is to eliminate those buildings or site elements which are impractical or unfeasible and to identify the more promising buildings or site elements."
+          },
+          "review_note": "按作者表述的范围转述「作者用踏勘调查初筛整片区域，排除不可行对象并识别值得进一步研究的建筑或场地要素。」。",
+          "evidence_id": "evd-reconnaissance-survey-001"
+        }
+      ]
+    },
+    {
+      "slug": "zhang-guangyu",
+      "type_label": "人物",
+      "title": "张光宇",
+      "name": "Zhang Guangyu",
+      "claims": [
+        {
+          "field": "身份标签",
+          "scope": "basic_fact",
+          "zh": "论文记载张光宇长期从事讽刺漫画创作。",
+          "en": "The paper describes Zhang Guangyu as a long-standing practitioner of satirical comics.",
+          "ref": {
+            "doc_id": "AD07",
+            "line": 88,
+            "quote": "Zhang Guangyu occupied a pivotal position in the history of Chinese comics, having been active in satirical comics for a long time."
+          },
+          "review_note": "原文直接陈述「论文记载张光宇长期从事讽刺漫画创作。」。",
+          "evidence_id": "evd-zhang-guangyu-001"
+        },
+        {
+          "field": "创作特点",
+          "scope": "source_claim",
+          "zh": "作者认为张光宇融合多种风格技法，以加强画面的装饰效果。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD07",
+            "line": 129,
+            "quote": "It can be seen that his comic creation did not simply adopt the Art Deco style but integrated a variety of stylistic techniques to enhance the decorative effect of the picture."
+          },
+          "review_note": "按作者表述的范围转述「作者认为张光宇融合多种风格技法，以加强画面的装饰效果。」。",
+          "evidence_id": "evd-zhang-guangyu-002"
+        }
+      ]
+    },
+    {
+      "slug": "ideology-1932",
+      "type_label": "作品",
+      "title": "《Ideology》（1932年漫画）",
+      "name": "Ideology",
+      "claims": [
+        {
+          "field": "发表时间",
+          "scope": "basic_fact",
+          "zh": "该漫画于1932年发表。",
+          "en": "The paper dates the publication of Ideology to 1932.",
+          "ref": {
+            "doc_id": "AD07",
+            "line": 88,
+            "quote": "In 1932, Zhang Guangyu published Ideology (1932) in Time, Volume 2, Issue 10 (Figure 6, Figure 7)"
+          },
+          "review_note": "原文直接陈述「该漫画于1932年发表。」。",
+          "evidence_id": "evd-ideology-1932-001"
+        },
+        {
+          "field": "构图",
+          "scope": "source_claim",
+          "zh": "作者指出阶梯式金字塔构图形成强烈的视觉节奏。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD07",
+            "line": 88,
+            "quote": "the pyramid-shaped step composition forming a strong visual impact and unique sense of rhythm."
+          },
+          "review_note": "按作者表述的范围转述「作者指出阶梯式金字塔构图形成强烈的视觉节奏。」。",
+          "evidence_id": "evd-ideology-1932-002"
+        }
+      ]
+    },
+    {
+      "slug": "maison-teraskita",
+      "type_label": "建筑",
+      "title": "万隆 Maison Teraskita 酒店",
+      "name": "Maison Teraskita",
+      "claims": [
+        {
+          "field": "建筑组成",
+          "scope": "basic_fact",
+          "zh": "论文描述酒店由新旧两部分建筑组合而成。",
+          "en": "The paper describes the hotel as combining an old building and a new one.",
+          "ref": {
+            "doc_id": "AD08",
+            "line": 17,
+            "quote": "The hotel architecture is a combination of two buildings with different genres, old and new."
+          },
+          "review_note": "原文直接陈述「论文描述酒店由新旧两部分建筑组合而成。」。",
+          "evidence_id": "evd-maison-teraskita-001"
+        },
+        {
+          "field": "地址",
+          "scope": "basic_fact",
+          "zh": "地址为万隆 Asia Afrika 街55号。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD08",
+            "line": 37,
+            "quote": "Maison Teraskita, hotel yang berada di jalan Asia Afrika No. 55, Bandung."
+          },
+          "review_note": "原文直接陈述「地址为万隆 Asia Afrika 街55号。」。",
+          "evidence_id": "evd-maison-teraskita-002"
+        },
+        {
+          "field": "室内陈设",
+          "scope": "basic_fact",
+          "zh": "大堂采用旧木家具与编藤家具。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD08",
+            "line": 93,
+            "quote": "Pada ruangan lobi menggunakan mebel lama bermaterial kayu dan anyaman rotan berlanggam Art Deco."
+          },
+          "review_note": "原文直接陈述「大堂采用旧木家具与编藤家具。」。",
+          "evidence_id": "evd-maison-teraskita-003"
+        }
+      ]
+    },
+    {
+      "slug": "adaptive-reuse",
+      "type_label": "术语",
+      "title": "适应性再利用",
+      "name": "adaptive reuse",
+      "claims": [
+        {
+          "field": "定义",
+          "scope": "source_claim",
+          "zh": "该文用此词指为遗产建筑引入适应当代及未来需求的新用途。",
+          "en": "The study uses adaptive reuse for activating a new function suited to present and future needs in a heritage building.",
+          "ref": {
+            "doc_id": "AD08",
+            "line": 37,
+            "quote": "Pada pelaksanaan pembangunan hotelnya dengan menerapkan strategi adaptive reuse. Strategi pelestarian bangunan cagar budaya dengan mengaktifasi fungsi baru yang lebih sesuai dengan kebutuhan masa kini dan masa depan."
+          },
+          "review_note": "按作者表述的范围转述「该文用此词指为遗产建筑引入适应当代及未来需求的新用途。」。只陈述作者在该酒店案例中使用的概念。",
+          "evidence_id": "evd-adaptive-reuse-001"
+        }
+      ]
+    },
+    {
+      "slug": "gni",
+      "type_label": "建筑",
+      "title": "格雷西克印度尼西亚国家大楼",
+      "name": "Indonesian National Building",
+      "claims": [
+        {
+          "field": "用途沿革",
+          "scope": "source_claim",
+          "zh": "据该文，大楼起初用于演出，后来用于会议、毕业送别和婚宴等活动。",
+          "en": "The paper describes a shift from performances to meetings, school farewells and wedding receptions.",
+          "ref": {
+            "doc_id": "AD09",
+            "line": 35,
+            "quote": "At first, the building functioned as a show building. But over time the initial function of the building slowly turned into a hall which is usually used for formal meetings, school farewells, and wedding receptions."
+          },
+          "review_note": "按作者表述的范围转述「据该文，大楼起初用于演出，后来用于会议、毕业送别和婚宴等活动。」。改造设施是论文列出的方案内容。",
+          "evidence_id": "evd-gni-001"
+        },
+        {
+          "field": "方案内容",
+          "scope": "source_claim",
+          "zh": "论文提出增设或改善后台更衣、舞台等演出设施。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD09",
+            "line": 37,
+            "quote": "Several room facilities will also be added and improved following the requirements to build a performance hall, such as a lobby, canteen, a more appropriate management office, dressing room, talent transit room, stage, auditorium, and service area."
+          },
+          "review_note": "按作者表述的范围转述「论文提出增设或改善后台更衣、舞台等演出设施。」。改造设施是论文列出的方案内容。",
+          "evidence_id": "evd-gni-002"
+        }
+      ]
+    },
+    {
+      "slug": "cycling",
+      "type_label": "作品",
+      "title": "《骑车》（Masmundari 绘画）",
+      "name": "Cycling",
+      "claims": [
+        {
+          "field": "构图",
+          "scope": "source_claim",
+          "zh": "论文描述此画把叙事场景分成三个部分，其中一组为女性骑车。",
+          "en": "The paper describes Cycling as a three-part painting that includes women cycling.",
+          "ref": {
+            "doc_id": "AD09",
+            "line": 157,
+            "quote": "in the painting Cycling, Masmundari divides the painting into three parts, Masmundari sees cycling activities carried out by several women"
+          },
+          "review_note": "按作者表述的范围转述「论文描述此画把叙事场景分成三个部分，其中一组为女性骑车。」。",
+          "evidence_id": "evd-cycling-001"
+        }
+      ]
+    },
+    {
+      "slug": "damar-kurung",
+      "type_label": "文化",
+      "title": "格雷西克 Damar Kurung 图像传统",
+      "name": "Damar Kurung",
+      "claims": [
+        {
+          "field": "形态变化",
+          "scope": "source_claim",
+          "zh": "论文追踪这一传统从多面绘图的灯笼演变为分区的平面绘画。",
+          "en": "The paper traces a shift from pictures on lantern sides to partitioned, two-dimensional paintings.",
+          "ref": {
+            "doc_id": "AD09",
+            "line": 157,
+            "quote": "The shift in the function of Damar Kurung which was originally in the form of a lantern with the division of images on each side consisting of two parts and more simply developed into a twodimensional painting by dividing three to four parts in one painting using a dividing partition."
+          },
+          "review_note": "按作者表述的范围转述「论文追踪这一传统从多面绘图的灯笼演变为分区的平面绘画。」。",
+          "evidence_id": "evd-damar-kurung-001"
+        }
+      ]
+    },
+    {
+      "slug": "villa-isola",
+      "type_label": "建筑",
+      "title": "伊索拉别墅",
+      "name": "Vila Isola",
+      "claims": [
+        {
+          "field": "形体与选址",
+          "scope": "source_claim",
+          "zh": "文献将其描述为位于山丘上的船形住宅。",
+          "en": "The paper describes a ship-like house situated on a hill.",
+          "ref": {
+            "doc_id": "AD10",
+            "line": 83,
+            "quote": "Vila Isola adalah sebuah rumah tinggal mewah yang dirancang oleh CP Wolff Schoemaker pada tahun 1933. Bangunan ini menampilkan perpaduan harmonis antara gaya arsitektur Barat dan Timur, mencerminkan semangat modernisme dengan sentuhan Art Deco. Vila (lihat Gambar 3) ini dibangun oleh Berretty, seorang pengusaha Belanda keturunan Italia, dan berlokasi di Jl. Dr. Setiabudi, Bandung. Desain bangunannya yang menyerupai kapal serta letaknya di atas bukit memungkinkan penghuni menikmati pemandangan indah Gunung Tangkuban Perahu di utara dan Kota Bandung di selatan"
+          },
+          "review_note": "按作者表述的范围转述「文献将其描述为位于山丘上的船形住宅。」。",
+          "evidence_id": "evd-villa-isola-001"
+        }
+      ]
+    },
+    {
+      "slug": "nova-khata",
+      "type_label": "出版物",
+      "title": "《新家》杂志",
+      "name": "Nova Khata",
+      "claims": [
+        {
+          "field": "封面题材",
+          "scope": "source_claim",
+          "zh": "作者指出，该刊封面几乎都有人物形象，其中女性最常见。",
+          "en": "The author observes that almost every cover features a person, most often a woman.",
+          "ref": {
+            "doc_id": "AD11",
+            "line": 94,
+            "quote": "Майже кожна обкладинка журналу «Нова хата» оформлена з використанням образу людини, а найчастіше жіночого образу."
+          },
+          "review_note": "按作者表述的范围转述「作者指出，该刊封面几乎都有人物形象，其中女性最常见。」。",
+          "evidence_id": "evd-nova-khata-001"
+        },
+        {
+          "field": "图像实例",
+          "scope": "basic_fact",
+          "zh": "1929年第1期封面出现鸟形纹样与植物纹样。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD16",
+            "line": 57,
+            "quote": "alongside masterfully stylized floromorphic forms, a zoomorphic motif – a bird – appears on the cover of Nova Khata (1929, no. 1)."
+          },
+          "review_note": "原文直接陈述「1929年第1期封面出现鸟形纹样与植物纹样。」。",
+          "evidence_id": "evd-nova-khata-002"
+        }
+      ]
+    },
+    {
+      "slug": "nova-khata-1929",
+      "type_label": "作品",
+      "title": "《新家》1929年第1期封面",
+      "name": "Nova Khata cover (1929, no. 1)",
+      "claims": [
+        {
+          "field": "构图",
+          "scope": "source_claim",
+          "zh": "作者辨认出这期封面以线与点构成鸟形，并配以植物纹样。",
+          "en": "The author describes a bird formed by lines and dots alongside floral motifs on this cover.",
+          "ref": {
+            "doc_id": "AD16",
+            "line": 57,
+            "quote": "Such explorations are also evident in the graphic solutions of Mykola Butovych, where, alongside masterfully stylized floromorphic forms, a zoomorphic motif – a bird – appears on the cover of Nova Khata (1929, no. 1). The laconic, geometricized graphics of the cover are at the same time imbued with decorativeness and the richness of linear and dot elements that form the image of the bird."
+          },
+          "review_note": "按作者表述的范围转述「作者辨认出这期封面以线与点构成鸟形，并配以植物纹样。」。",
+          "evidence_id": "evd-nova-khata-1929-001"
+        }
+      ]
+    },
+    {
+      "slug": "anthropomorphism",
+      "type_label": "术语",
+      "title": "拟人化",
+      "name": "anthropomorphism",
+      "claims": [
+        {
+          "field": "适用范围",
+          "scope": "source_claim",
+          "zh": "在论文分析的期刊广告中，拟人化包括让动物呈现人的表情、衣着或习惯。",
+          "en": "In the advertisements studied, animals display human expressions, clothing or habits.",
+          "ref": {
+            "doc_id": "AD16",
+            "line": 64,
+            "quote": "In the advertising graphics of periodicals, animals were often likened to humans through the expression of emotions (laughter, sadness, fear, pleasure) or by being depicted in a bipedal stance and in clothing - following the principle of anthropomorphism - as well as through the attribution of human habits (for example, smoking) as metaphorical images."
+          },
+          "review_note": "按作者表述的范围转述「在论文分析的期刊广告中，拟人化包括让动物呈现人的表情、衣着或习惯。」。",
+          "evidence_id": "evd-anthropomorphism-001"
+        }
+      ]
+    },
+    {
+      "slug": "poiret",
+      "type_label": "人物",
+      "title": "保罗·波烈",
+      "name": "Paul Poiret",
+      "claims": [
+        {
+          "field": "履历",
+          "scope": "source_claim",
+          "zh": "该文将1915至1925年列为波烈在时装发展中发挥重要作用的时期。",
+          "en": "The paper identifies 1915–1925 as a period of Poiret’s importance to fashion.",
+          "ref": {
+            "doc_id": "AD12",
+            "line": 29,
+            "quote": "Salah satu Tokoh yang memiliki peranan penting dalam perkembangan Mode saat itu adalah Paul Poiret, tepatnya pada tahun 1915-1925."
+          },
+          "review_note": "按作者表述的范围转述「该文将1915至1925年列为波烈在时装发展中发挥重要作用的时期。」。",
+          "evidence_id": "evd-poiret-001"
+        },
+        {
+          "field": "主要贡献",
+          "scope": "source_claim",
+          "zh": "Goto 将20世纪初法国和服式外套的早期制作归于波烈。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD14",
+            "line": 38,
+            "quote": "Western design also adopted the shape of a kimono in the 'kimono coat' often seen in the early twentieth century, which was first produced in the early 1900s by the French couturier, Paul Poiret."
+          },
+          "review_note": "按作者表述的范围转述「Goto 将20世纪初法国和服式外套的早期制作归于波烈。」。",
+          "evidence_id": "evd-poiret-002"
+        }
+      ]
+    },
+    {
+      "slug": "trotteur",
+      "type_label": "术语",
+      "title": "露踝裙（文中用语）",
+      "name": "trotteur",
+      "claims": [
+        {
+          "field": "释义",
+          "scope": "source_claim",
+          "zh": "该文在服装特征清单中用此词标注露出脚踝的裙装。",
+          "en": "In the article’s list of dress features, trotteur labels skirts that show the ankle.",
+          "ref": {
+            "doc_id": "AD12",
+            "line": 102,
+            "quote": "Rok-rok memperlihatkan mata kaki (trotteur)"
+          },
+          "review_note": "按作者表述的范围转述「该文在服装特征清单中用此词标注露出脚踝的裙装。」。",
+          "evidence_id": "evd-trotteur-001"
+        }
+      ]
+    },
+    {
+      "slug": "near-opera",
+      "type_label": "作品",
+      "title": "《歌剧院附近》",
+      "name": "Near the Opera",
+      "claims": [
+        {
+          "field": "媒介",
+          "scope": "basic_fact",
+          "zh": "论文将此画记为水彩画。",
+          "en": "The study identifies Near the Opera as a watercolour.",
+          "ref": {
+            "doc_id": "AD13",
+            "line": 55,
+            "quote": "It is an aquarelle of Aleksandrs Apsītis (1880–1942) called Near the Opera."
+          },
+          "review_note": "原文直接陈述「论文将此画记为水彩画。」。",
+          "evidence_id": "evd-near-opera-001"
+        },
+        {
+          "field": "画面",
+          "scope": "source_claim",
+          "zh": "画中女子牵狗走在歌剧院前的秋日公园里。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD13",
+            "line": 55,
+            "quote": "The beautiful and gracious lady is pictured walking a dog in an autumnal park in front of an opera theatre."
+          },
+          "review_note": "按作者表述的范围转述「画中女子牵狗走在歌剧院前的秋日公园里。」。",
+          "evidence_id": "evd-near-opera-002"
+        }
+      ]
+    },
+    {
+      "slug": "apsitis",
+      "type_label": "人物",
+      "title": "亚历山德尔斯·阿普西蒂斯",
+      "name": "Aleksandrs Apsītis",
+      "claims": [
+        {
+          "field": "生卒",
+          "scope": "basic_fact",
+          "zh": "论文所载生卒年为1880至1942年。",
+          "en": "The study gives Apsītis’s dates as 1880–1942.",
+          "ref": {
+            "doc_id": "AD13",
+            "line": 55,
+            "quote": "Aleksandrs Apsītis (1880–1942)"
+          },
+          "review_note": "原文直接陈述「论文所载生卒年为1880至1942年。」。",
+          "evidence_id": "evd-apsitis-001"
+        },
+        {
+          "field": "履历",
+          "scope": "source_claim",
+          "zh": "作者记述他定期在多种期刊发表绘画。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD13",
+            "line": 55,
+            "quote": "He regularly published his drawings in journals Jauna Nedēļa (Young Week), Atpūhta (Vacation)"
+          },
+          "review_note": "按作者表述的范围转述「作者记述他定期在多种期刊发表绘画。」。",
+          "evidence_id": "evd-apsitis-002"
+        }
+      ]
+    },
+    {
+      "slug": "proto-totalitarianism",
+      "type_label": "术语",
+      "title": "原极权主义",
+      "name": "proto-totalitarianism",
+      "claims": [
+        {
+          "field": "适用范围",
+          "scope": "source_claim",
+          "zh": "Talvik 用这个词解释1930年代后半期部分平面设计期刊作品中的政治倾向。",
+          "en": "Talvik applies the term to selected works in graphic design journals in the second half of the 1930s.",
+          "ref": {
+            "doc_id": "AD13",
+            "line": 112,
+            "quote": "Thus the author believes the use of the term proto-totalitarianism is justified in the case of some works of the graphic design journals in the second half of the 1930s."
+          },
+          "review_note": "按作者表述的范围转述「Talvik 用这个词解释1930年代后半期部分平面设计期刊作品中的政治倾向。」。限定在作者讨论的部分期刊作品。",
+          "evidence_id": "evd-proto-totalitarianism-001"
+        }
+      ]
+    },
+    {
+      "slug": "japan-british-1910",
+      "type_label": "事件",
+      "title": "1910年日英博览会",
+      "name": "Japan-British Exhibition",
+      "claims": [
+        {
+          "field": "时间与地点",
+          "scope": "basic_fact",
+          "zh": "论文记载展览于1910年在伦敦白城举行。",
+          "en": "The paper places the 1910 exhibition at White City in London.",
+          "ref": {
+            "doc_id": "AD14",
+            "line": 28,
+            "quote": "In 1910, the Ja- pan-British Exhibition was held at White City in London"
+          },
+          "review_note": "原文直接陈述「论文记载展览于1910年在伦敦白城举行。」。",
+          "evidence_id": "evd-japan-british-1910-001"
+        },
+        {
+          "field": "展品",
+          "scope": "basic_fact",
+          "zh": "展品包括使用日本丝绸制作的和服和伞。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD14",
+            "line": 30,
+            "quote": "Kimonos and umbrellas using Japanese silk fabrics were exhibited"
+          },
+          "review_note": "原文直接陈述「展品包括使用日本丝绸制作的和服和伞。」。",
+          "evidence_id": "evd-japan-british-1910-002"
+        }
+      ]
+    },
+    {
+      "slug": "smkn-15",
+      "type_label": "机构",
+      "title": "万隆第15职业学校",
+      "name": "SMKN 15 Bandung",
+      "claims": [
+        {
+          "field": "校址特征",
+          "scope": "source_claim",
+          "zh": "论文称学校使用荷兰殖民时期留下的建筑。",
+          "en": "The authors describe the school as occupying a building from the Dutch colonial period.",
+          "ref": {
+            "doc_id": "AD15",
+            "line": 39,
+            "quote": "SMKN 15 Bandung merupakan salah satu sekolah di Bandung yang lokasinya menempati bangunan bekas zaman Belanda."
+          },
+          "review_note": "原句说学校使用荷兰时期的建筑，未由校址推定学校当时的隶属关系。",
+          "evidence_id": "evd-smkn-15-001"
+        },
+        {
+          "field": "校园导视",
+          "scope": "basic_fact",
+          "zh": "作者在校内多个地点记录了标识与寻路设施。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD15",
+            "line": 39,
+            "quote": "Enviromental graphic design (EGD) sudah tersedia di beberapa titik di sekolah, berupa signage dan wayfinding."
+          },
+          "review_note": "原文直接陈述「作者在校内多个地点记录了标识与寻路设施。」。",
+          "evidence_id": "evd-smkn-15-002"
+        }
+      ]
+    },
+    {
+      "slug": "ruhlmann-cabinet",
+      "type_label": "作品",
+      "title": "鲁尔曼柜（图5.1.1）",
+      "name": "Cabinet (1926), fig. 5.1.1",
+      "claims": [
+        {
+          "field": "材质",
+          "scope": "basic_fact",
+          "zh": "图5.1.1将这件1926年的柜子标注为乌木与象牙材质。",
+          "en": "Figure 5.1.1 identifies the 1926 cabinet as ebony and ivory.",
+          "ref": {
+            "doc_id": "AD17",
+            "line": 1875,
+            "quote": "Emile-Jacques Ruhlmann, Kabin (1926), Abanoz ve fildişi Malzeme"
+          },
+          "review_note": "以 PDF 物理第89页（印刷页78）图5.1.1逐字核对了作品年份、材质与尺寸。",
+          "evidence_id": "evd-ruhlmann-cabinet-001"
+        },
+        {
+          "field": "尺寸",
+          "scope": "basic_fact",
+          "zh": "图注所载尺寸为127.6 × 84.5 × 35.6厘米，按原顺序。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD17",
+            "line": 1876,
+            "quote": "127.6 X 84.5 X 35.6cm"
+          },
+          "review_note": "以 PDF 物理第89页（印刷页78）图5.1.1逐字核对了作品年份、材质与尺寸。",
+          "evidence_id": "evd-ruhlmann-cabinet-002"
+        }
+      ]
+    },
+    {
+      "slug": "frank-chair",
+      "type_label": "作品",
+      "title": "J. M. Frank 座椅（图5.2.1.17）",
+      "name": "Chair (1935), fig. 5.2.1.17",
+      "claims": [
+        {
+          "field": "创作时间",
+          "scope": "basic_fact",
+          "zh": "图注将这件座椅标为1935年。",
+          "en": "The caption dates this chair to 1935.",
+          "ref": {
+            "doc_id": "AD17",
+            "line": 2114,
+            "quote": "J.M. Frank Koltuk, 1935"
+          },
+          "review_note": "原文直接陈述「图注将这件座椅标为1935年。」。",
+          "evidence_id": "evd-frank-chair-001"
+        },
+        {
+          "field": "尺寸",
+          "scope": "basic_fact",
+          "zh": "图注所载尺寸为83 × 90 × 80厘米。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD17",
+            "line": 2114,
+            "quote": "83 X 90 X 80cm"
+          },
+          "review_note": "原文直接陈述「图注所载尺寸为83 × 90 × 80厘米。」。",
+          "evidence_id": "evd-frank-chair-002"
+        }
+      ]
+    },
+    {
+      "slug": "lukacelovic",
+      "type_label": "建筑",
+      "title": "卢卡·切洛维奇基金会大楼",
+      "name": "Luka Čelović Foundation building",
+      "claims": [
+        {
+          "field": "建造时间",
+          "scope": "basic_fact",
+          "zh": "文献将这座贝尔格莱德建筑的建造时间记为1938至1939年。",
+          "en": "The article dates the Belgrade foundation building to 1938–1939.",
+          "ref": {
+            "doc_id": "AD18",
+            "line": 55,
+            "quote": "In the building of Luka Čelović Foundation, erected in 1938-1939 at the corner of Andrićev Venac and Kneza Miloša streets in Belgrade"
+          },
+          "review_note": "原文直接陈述「文献将这座贝尔格莱德建筑的建造时间记为1938至1939年。」。",
+          "evidence_id": "evd-lukacelovic-001"
+        },
+        {
+          "field": "立面",
+          "scope": "basic_fact",
+          "zh": "外墙以浅色石材贴面，四层高度有水平雕刻饰带。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD18",
+            "line": 55,
+            "quote": "The façade cladding is done in stone of pastel shades, discreetly ornamented with a horizontal carved border on the level of the fourth floor."
+          },
+          "review_note": "原文直接陈述「外墙以浅色石材贴面，四层高度有水平雕刻饰带。」。",
+          "evidence_id": "evd-lukacelovic-002"
+        }
+      ]
+    },
+    {
+      "slug": "cinema-belgrade",
+      "type_label": "建筑",
+      "title": "贝尔格莱德电影院",
+      "name": "Cinema Belgrade",
+      "claims": [
+        {
+          "field": "开放时间",
+          "scope": "basic_fact",
+          "zh": "文献记载其于1940年10月24日正式开放。",
+          "en": "The article dates the cinema’s official opening to 24 October 1940.",
+          "ref": {
+            "doc_id": "AD18",
+            "line": 56,
+            "quote": "Cinema Belgrade, which was officially opened on Oc- tober 24, 1940, in the centre of the Yugoslav capital"
+          },
+          "review_note": "原文直接陈述「文献记载其于1940年10月24日正式开放。」。",
+          "evidence_id": "evd-cinema-belgrade-001"
+        }
+      ]
+    },
+    {
+      "slug": "sautoir",
+      "type_label": "术语",
+      "title": "多股长项链",
+      "name": "sautoir",
+      "claims": [
+        {
+          "field": "定义",
+          "scope": "source_claim",
+          "zh": "该文所述 sautoir 是由多股珍珠或彩珠组成、末端饰一至两个流苏的长项链。",
+          "en": "The article describes a long necklace of multiple pearl or coloured-bead strands ending in one or two tassels.",
+          "ref": {
+            "doc_id": "AD19",
+            "line": 84,
+            "quote": "The sautoir, a long necklace made up of numerous strands of pearls or colored beads, and ending with one or two tassels"
+          },
+          "review_note": "按作者表述的范围转述「该文所述 sautoir 是由多股珍珠或彩珠组成、末端饰一至两个流苏的长项链。」。",
+          "evidence_id": "evd-sautoir-001"
+        }
+      ]
+    },
+    {
+      "slug": "jabot-cartier",
+      "type_label": "作品",
+      "title": "卡地亚金字塔纹领饰针（图3）",
+      "name": "Cartier jabot pin, fig. 3",
+      "claims": [
+        {
+          "field": "创作时间",
+          "scope": "basic_fact",
+          "zh": "图注明确将年代标为约1920年。",
+          "en": "The caption dates this Cartier pin to approximately 1920.",
+          "ref": {
+            "doc_id": "AD19",
+            "line": 45,
+            "quote": "The pyramid design on this jabot pin by Cartier (c. 1920)"
+          },
+          "review_note": "原文直接陈述「图注明确将年代标为约1920年。」。",
+          "evidence_id": "evd-jabot-cartier-001"
+        },
+        {
+          "field": "尺寸",
+          "scope": "basic_fact",
+          "zh": "图注所载尺寸为10.2 × 2.3厘米。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD19",
+            "line": 45,
+            "quote": "The pin measures 10.2 × 2.3 cm."
+          },
+          "review_note": "原文直接陈述「图注所载尺寸为10.2 × 2.3厘米。」。",
+          "evidence_id": "evd-jabot-cartier-002"
+        },
+        {
+          "field": "材质",
+          "scope": "basic_fact",
+          "zh": "图注列出蓝宝石、黑玛瑙、钻石、珊瑚及铂金。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD19",
+            "line": 45,
+            "quote": "The sapphire, black onyx, diamond, coral, and platinum used serve to illustrate the bold color combinations of the period."
+          },
+          "review_note": "引文中的具体表述支持此项。",
+          "evidence_id": "evd-jabot-cartier-003"
+        }
+      ]
+    },
+    {
+      "slug": "scarab-1924",
+      "type_label": "作品",
+      "title": "卡地亚圣甲虫胸针（1924年）",
+      "name": "Scarab (1924, CL32A24)",
+      "claims": [
+        {
+          "field": "造型",
+          "scope": "source_claim",
+          "zh": "作者将这件1924年胸针的造型与古埃及心形圣甲虫护符联系起来。",
+          "en": "The author relates the 1924 brooch to the Egyptian heart-scarab amulet.",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 47,
+            "quote": "the brooch named Scarab¹. It was created in 1924, when the world was going through an apogee of 'Tutankhamen-mania'. The jewel imitates a well-known type of Egyptian amulet known as the heart scarab."
+          },
+          "review_note": "按作者表述的范围转述「作者将这件1924年胸针的造型与古埃及心形圣甲虫护符联系起来。」。与同页1925年另款按藏品号分别记录。",
+          "evidence_id": "evd-scarab-1924-001"
+        },
+        {
+          "field": "尺寸",
+          "scope": "basic_fact",
+          "zh": "藏品条目记载尺寸为13 × 5 × 2厘米。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 67,
+            "quote": "13 × 5 × 2 cm"
+          },
+          "review_note": "原文直接陈述「藏品条目记载尺寸为13 × 5 × 2厘米。」。与同页1925年另款按藏品号分别记录。",
+          "evidence_id": "evd-scarab-1924-002"
+        },
+        {
+          "field": "馆藏编号",
+          "scope": "basic_fact",
+          "zh": "该条目给出的卡地亚藏品号为 CL32A24。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 67,
+            "quote": "Collection of Cartier, Inv. Nr. CL32A24."
+          },
+          "review_note": "引文中的具体表述支持此项。",
+          "evidence_id": "evd-scarab-1924-003"
+        }
+      ]
+    },
+    {
+      "slug": "scarab-1925",
+      "type_label": "作品",
+      "title": "卡地亚圣甲虫胸针（1925年）",
+      "name": "Scarab (1925, CL264A25)",
+      "claims": [
+        {
+          "field": "创作时间",
+          "scope": "basic_fact",
+          "zh": "资料另列一件1925年伦敦款，编号 CL264A25。",
+          "en": "The article lists a separate London example dated 1925, inventory CL264A25.",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 69,
+            "quote": "Brooch Scarab, 1925, Cartier, London; gold, platinum, Egyptian faience (dated from about the first millennium B.C.), diamonds, emerald, ruby, citrine, onyx; 12.4×5.5×1.9 cm; Collection of Cartier, Inv. Nr. CL264A25."
+          },
+          "review_note": "原文直接陈述「资料另列一件1925年伦敦款，编号 CL264A25。」。与同页1924年另款按藏品号分别记录。",
+          "evidence_id": "evd-scarab-1925-001"
+        },
+        {
+          "field": "尺寸",
+          "scope": "basic_fact",
+          "zh": "条目所载尺寸为12.4 × 5.5 × 1.9厘米。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 69,
+            "quote": "12.4×5.5×1.9 cm"
+          },
+          "review_note": "原文直接陈述「条目所载尺寸为12.4 × 5.5 × 1.9厘米。」。与同页1924年另款按藏品号分别记录。",
+          "evidence_id": "evd-scarab-1925-002"
+        }
+      ]
+    },
+    {
+      "slug": "pylon",
+      "type_label": "作品",
+      "title": "卡地亚《塔门》胸针",
+      "name": "Pylon",
+      "claims": [
+        {
+          "field": "造型",
+          "scope": "source_claim",
+          "zh": "作者将此件描述为一座两旁有方尖碑和棕榈树的埃及式神庙。",
+          "en": "The author describes a temple form flanked by an obelisk and a palm tree.",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 50,
+            "quote": "It looks like a traditional Egyptian temple flanked with an obelisk and a palm tree."
+          },
+          "review_note": "按作者表述的范围转述「作者将此件描述为一座两旁有方尖碑和棕榈树的埃及式神庙。」。",
+          "evidence_id": "evd-pylon-001"
+        },
+        {
+          "field": "材质",
+          "scope": "basic_fact",
+          "zh": "条目所列材料为铂金与钻石。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD20",
+            "line": 66,
+            "quote": "Brooch Pylon, 1927, Cartier, Paris; platinum, diamonds"
+          },
+          "review_note": "原文直接陈述「条目所列材料为铂金与钻石。」。",
+          "evidence_id": "evd-pylon-002"
+        }
+      ]
+    },
+    {
+      "slug": "art-deco-movement",
+      "type_label": "文化",
+      "title": "装饰艺术运动",
+      "name": "Art Deco",
+      "claims": [
+        {
+          "field": "历史范围",
+          "scope": "source_claim",
+          "zh": "Ebert 将装饰艺术描述为在1920至1930年代盛行于欧洲和美国的设计运动。",
+          "en": "Ebert describes Art Deco as a design movement prevalent in Europe and the United States in the 1920s and 1930s.",
+          "ref": {
+            "doc_id": "AD19",
+            "line": 14,
+            "quote": "the design movement that predominated in Europe and the United States in the 1920s and 1930s until the beginning of World War II."
+          },
+          "review_note": "按作者表述的范围转述「Ebert 将装饰艺术描述为在1920至1930年代盛行于欧洲和美国的设计运动。」。",
+          "evidence_id": "evd-art-deco-movement-001"
+        },
+        {
+          "field": "中国语境",
+          "scope": "source_claim",
+          "zh": "He 认为，装饰艺术在中国的传播伴随对本土文化特征的强调。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD01",
+            "line": 125,
+            "quote": "Under the guidance of Chinese artists and designers, the dissemination of Art Déco in China was not a mere imitation of existing European and American models. Instead, it integrated and accentuated the indigenous character of Chinese culture and the national artistic consciousness."
+          },
+          "review_note": "按作者表述的范围转述「He 认为，装饰艺术在中国的传播伴随对本土文化特征的强调。」。",
+          "evidence_id": "evd-art-deco-movement-002"
+        },
+        {
+          "field": "时装语境",
+          "scope": "source_claim",
+          "zh": "这篇综述把装饰艺术放在两次世界大战之间讨论。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD12",
+            "line": 19,
+            "quote": "Art Deco, which is a style that emerged between World War I and World War II, namely in the 1920s and 1930s."
+          },
+          "review_note": "按作者表述的范围转述「这篇综述把装饰艺术放在两次世界大战之间讨论。」。",
+          "evidence_id": "evd-art-deco-movement-003"
+        }
+      ]
+    },
+    {
+      "slug": "paris-1925",
+      "type_label": "事件",
+      "title": "1925年巴黎装饰艺术与现代工业博览会",
+      "name": "International Exhibition of Modern Decorative and Industrial Arts",
+      "claims": [
+        {
+          "field": "举办时间",
+          "scope": "basic_fact",
+          "zh": "论文记述这次巴黎展览在原订1915年的基础上因一战推迟十年。",
+          "en": "The study says the Paris exhibition was postponed for a decade from its planned 1915 date because of the First World War.",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 118,
+            "quote": "the 1925 Exposition Internationale des Arts Décoratifs et Industriels Modernes (International Exhibition of Modern Decorative and Industrial Arts) in Paris. Originally scheduled for 1915 but postponed a decade due to the First World War"
+          },
+          "review_note": "原文直接陈述「论文记述这次巴黎展览在原订1915年的基础上因一战推迟十年。」。",
+          "evidence_id": "evd-paris-1925-001"
+        },
+        {
+          "field": "日本展品",
+          "scope": "source_claim",
+          "zh": "Goto 记载日本展品包括友禅和服与日本伞。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD14",
+            "line": 31,
+            "quote": "by focusing on exhibiting kimonos and Japanese umbrellas, such as the Yuzen kimono by Takashimaya Gofukuten (kimono shop)"
+          },
+          "review_note": "按作者表述的范围转述「Goto 记载日本展品包括友禅和服与日本伞。」。",
+          "evidence_id": "evd-paris-1925-002"
+        }
+      ]
+    },
+    {
+      "slug": "ruhlmann",
+      "type_label": "人物",
+      "title": "埃米尔-雅克·鲁尔曼",
+      "name": "Emile-Jacques Ruhlmann",
+      "claims": [
+        {
+          "field": "履历",
+          "scope": "source_claim",
+          "zh": "Erdem 将鲁尔曼国际声誉的形成与1925年国际博览会相联系。",
+          "en": "Erdem links Ruhlmann’s international reputation to the 1925 international exhibition.",
+          "ref": {
+            "doc_id": "AD17",
+            "line": 1902,
+            "quote": "1925 yılındaki uluslararası sergi, Ruhlmann’ın uluslararası şöhretini yapmasını sağladı."
+          },
+          "review_note": "按作者表述的范围转述「Erdem 将鲁尔曼国际声誉的形成与1925年国际博览会相联系。」。",
+          "evidence_id": "evd-ruhlmann-001"
+        }
+      ]
+    },
+    {
+      "slug": "kimono-sleeve",
+      "type_label": "术语",
+      "title": "和服袖",
+      "name": "kimono sleeve",
+      "claims": [
+        {
+          "field": "历史用法",
+          "scope": "source_claim",
+          "zh": "Goto 在1920年代初的英国女性杂志中辨认出对和服袖及和服肩线的借用。",
+          "en": "Goto identifies kimono sleeves and shoulder lines in early-1920s British women’s magazines.",
+          "ref": {
+            "doc_id": "AD14",
+            "line": 38,
+            "quote": "Especially in British women's magazines in the early 1920s, clothes using 'kimono sleeve' and 'kimono shoulder line' designs were frequently observed."
+          },
+          "review_note": "按作者表述的范围转述「Goto 在1920年代初的英国女性杂志中辨认出对和服袖及和服肩线的借用。」。",
+          "evidence_id": "evd-kimono-sleeve-001"
+        }
+      ]
+    },
+    {
+      "slug": "double-clip",
+      "type_label": "术语",
+      "title": "双夹式胸针",
+      "name": "double-clip brooch",
+      "claims": [
+        {
+          "field": "定义",
+          "scope": "source_claim",
+          "zh": "文中所述双夹式胸针由两个相同的夹件构成，可组合佩戴，也可分开使用。",
+          "en": "The article describes two identical clips that can be joined as a brooch or worn separately.",
+          "ref": {
+            "doc_id": "AD19",
+            "line": 85,
+            "quote": "the double-clip brooch (figure 8). The two identical clips could be attached to- gether and worn as a single brooch, but more fre- quently they were worn separately as decorative clips"
+          },
+          "review_note": "按作者表述的范围转述「文中所述双夹式胸针由两个相同的夹件构成，可组合佩戴，也可分开使用。」。",
+          "evidence_id": "evd-double-clip-001"
+        }
+      ]
+    },
+    {
+      "slug": "smkn-15-signage",
+      "type_label": "作品",
+      "title": "万隆第15职业学校标识数字设计（图2）",
+      "name": "Digital signage design for SMKN 15 Bandung",
+      "claims": [
+        {
+          "field": "媒介",
+          "scope": "basic_fact",
+          "zh": "论文图2收录了该校标识的数字设计稿。",
+          "en": "Figure 2 presents a digital signage design for SMKN 15 Bandung.",
+          "ref": {
+            "doc_id": "AD15",
+            "line": 55,
+            "quote": "Gambar 2. Desain Digital Signage SMKN 15 Bandung"
+          },
+          "review_note": "原文直接陈述「论文图2收录了该校标识的数字设计稿。」。",
+          "evidence_id": "evd-smkn-15-signage-001"
+        }
+      ]
+    },
+    {
+      "slug": "novakhata-1934",
+      "type_label": "作品",
+      "title": "《新家》1934年封面（图1）",
+      "name": "Nova Khata cover (1934), fig. 1",
+      "claims": [
+        {
+          "field": "创作时间",
+          "scope": "basic_fact",
+          "zh": "图注明确将这幅利沃夫期刊封面标为1934年。",
+          "en": "The caption dates the Lviv magazine cover to 1934.",
+          "ref": {
+            "doc_id": "AD11",
+            "line": 91,
+            "quote": "Обкладинка літературно-мистецького ілюстрованого журналу для жінок «Нова хата». Автор Галина Мазепа. Львів. 1934."
+          },
+          "review_note": "原文直接陈述「图注明确将这幅利沃夫期刊封面标为1934年。」。",
+          "evidence_id": "evd-novakhata-1934-001"
+        },
+        {
+          "field": "构图",
+          "scope": "source_claim",
+          "zh": "作者把张开的眼睛、舞蹈姿态和节庆服饰作为分析这幅封面的线索。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD11",
+            "line": 94,
+            "quote": "Цікавою для дослі- дження є обкладинка авторства Галини Мазепи 1934 року (рис. 1). Зображальні елементи графіки цієї обкладинки такі як широко розкриті очі, поза що вказує на танець, спрямовують до розкриття ідеї жіночої краси та енергійності, творчості, через призму національної української традиції, ідею якої передано великою кількістю орнаментів та елементами святкового національного вбрання."
+          },
+          "review_note": "按作者表述的范围转述「作者把张开的眼睛、舞蹈姿态和节庆服饰作为分析这幅封面的线索。」。",
+          "evidence_id": "evd-novakhata-1934-002"
+        }
+      ]
+    },
+    {
+      "slug": "architecture-as-fine-art",
+      "type_label": "观念",
+      "title": "美术建筑",
+      "name": "Architecture as Fine Art",
+      "claims": [
+        {
+          "field": "内涵主张",
+          "scope": "source_claim",
+          "zh": "据文中转引，刘既漂将美术建筑定义为科学与艺术的结合，要求同时理解工程等科学和美术。",
+          "en": "As quoted in the paper, Liu treats architecture as fine art as a combination of science and art requiring knowledge of both.",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 136,
+            "quote": "Architecture as fine arts is a combination of science and arts; one not only needs to understand engineering and other sciences but also understand fine arts"
+          },
+          "review_note": "保留原作者或转引者的陈述范围。",
+          "evidence_id": "evd-architecture-as-fine-art-001"
+        },
+        {
+          "field": "案例阐释",
+          "scope": "source_claim",
+          "zh": "两位作者以刘既漂的西湖博览会设计说明他将建筑视为美术的追求。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 120,
+            "quote": "However, it was Liu’s designs for the Hangzhou West Lake Exhibition in 1929 that seemed to fully express his aspirations for “architecture as fine art.”"
+          },
+          "review_note": "按作者表述的范围转述「两位作者以刘既漂的西湖博览会设计说明他将建筑视为美术的追求。」。此处记录两位作者对设计意图的解释。",
+          "evidence_id": "evd-architecture-as-fine-art-002"
+        },
+        {
+          "field": "形式语境",
+          "scope": "source_claim",
+          "zh": "在该案例中，作者特别指出流线形体与经过抽象处理的中式装饰。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD04",
+            "line": 120,
+            "quote": "The architecture of the West Lake Exhibition is characterized by streamlined forms and the use of relief or stepped-back techniques with abstract Chinese decorations (Figure 5)."
+          },
+          "review_note": "按作者表述的范围转述「在该案例中，作者特别指出流线形体与经过抽象处理的中式装饰。」。此处记录两位作者对设计意图的解释。",
+          "evidence_id": "evd-architecture-as-fine-art-003"
+        }
+      ]
+    },
+    {
+      "slug": "heritage-field-screening",
+      "type_label": "工序",
+      "title": "遗产调查的现场初筛",
+      "name": "Reconnaissance Survey Methodology",
+      "claims": [
+        {
+          "field": "目的",
+          "scope": "source_claim",
+          "zh": "初筛向评估团队提供安排后续现场采集所需的信息。",
+          "en": "The initial survey helps the assessment team plan field data collection.",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 35,
+            "quote": "a brief survey of the study area that can provide the assessment team with valuable information to help plan the field data collection."
+          },
+          "review_note": "按作者表述的范围转述「初筛向评估团队提供安排后续现场采集所需的信息。」。",
+          "evidence_id": "evd-heritage-field-screening-001"
+        },
+        {
+          "field": "操作",
+          "scope": "source_claim",
+          "zh": "观察并记录自然条件、社会经济特征、威胁与机会，以及文献或访谈遗漏的问题。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 35,
+            "quote": "Undertake observation and documentation of: a.) Bio-physical characteristics b.) Socio-economic features c.) Issues, problems, threats and opportunities d.) Concerns not mentioned in literature or interviews."
+          },
+          "review_note": "按作者表述的范围转述「观察并记录自然条件、社会经济特征、威胁与机会，以及文献或访谈遗漏的问题。」。",
+          "evidence_id": "evd-heritage-field-screening-002"
+        },
+        {
+          "field": "筛选",
+          "scope": "source_claim",
+          "zh": "据此排除不可行的建筑或场地要素，识别值得继续评估的对象。",
+          "en": "",
+          "ref": {
+            "doc_id": "AD06",
+            "line": 35,
+            "quote": "Its purpose is to eliminate those buildings or site elements which are impractical or unfeasible and to identify the more promising buildings or site elements."
+          },
+          "review_note": "按作者表述的范围转述「据此排除不可行的建筑或场地要素，识别值得继续评估的对象。」。",
+          "evidence_id": "evd-heritage-field-screening-003"
+        }
+      ]
+    }
+  ],
+  "relation_candidates": [
+    {
+      "subject": "liu-jipiao",
+      "object": "china-pavilion-1925",
+      "reading": "任建筑师兼总监",
+      "ref": {
+        "doc_id": "AD04",
+        "line": 118,
+        "quote": "served as the architect and general director of the Chinese pavilion at the 1925 Exposition Internationale des Arts Décoratifs et Industriels Modernes (International Exhibition of Modern Decorative and Industrial Arts) in Paris."
+      }
+    },
+    {
+      "subject": "liu-jipiao",
+      "object": "west-lake-1929",
+      "reading": "任总设计师",
+      "ref": {
+        "doc_id": "AD01",
+        "line": 129,
+        "quote": "As the chief designer, Liu Jipiao not only collaborated with Li Zongkan (李宗侃) on the design of the exposition’s entrance gate"
+      }
+    },
+    {
+      "subject": "lin-fengmian",
+      "object": "hangzhou-academy",
+      "reading": "共同创办",
+      "ref": {
+        "doc_id": "AD04",
+        "line": 116,
+        "quote": "In 1928, Lin Fengmian, together with Liu Jipiao, founded the Hangzhou National Academy of Art (now China Academy of Art)"
+      }
+    },
+    {
+      "subject": "liu-jipiao",
+      "object": "hangzhou-academy",
+      "reading": "共同创办",
+      "ref": {
+        "doc_id": "AD04",
+        "line": 116,
+        "quote": "In 1928, Lin Fengmian, together with Liu Jipiao, founded the Hangzhou National Academy of Art (now China Academy of Art)"
+      }
+    },
+    {
+      "subject": "schoemaker",
+      "object": "de-majestic",
+      "reading": "设计",
+      "ref": {
+        "doc_id": "AD05",
+        "line": 53,
+        "quote": "De Majestic was designed by C.P. Wolff Schoemaker in 1925."
+      }
+    },
+    {
+      "subject": "schoemaker",
+      "object": "villa-isola",
+      "reading": "设计",
+      "ref": {
+        "doc_id": "AD10",
+        "line": 83,
+        "quote": "Vila Isola adalah sebuah rumah tinggal mewah yang dirancang oleh CP Wolff Schoemaker pada tahun 1933."
+      }
+    },
+    {
+      "subject": "arellano",
+      "object": "bulacan-capitol",
+      "reading": "设计",
+      "ref": {
+        "doc_id": "AD06",
+        "line": 27,
+        "quote": "Bulacan Capitol Building is a Art Deco Style Architecture designed by Architect Juan Marcos Arellano."
+      }
+    },
+    {
+      "subject": "apsitis",
+      "object": "near-opera",
+      "reading": "创作",
+      "ref": {
+        "doc_id": "AD13",
+        "line": 55,
+        "quote": "It is an aquarelle of Aleksandrs Apsītis (1880–1942) called Near the Opera."
+      }
+    },
+    {
+      "subject": "ruhlmann",
+      "object": "ruhlmann-cabinet",
+      "reading": "创作（图注署名）",
+      "ref": {
+        "doc_id": "AD17",
+        "line": 1875,
+        "quote": "Emile-Jacques Ruhlmann, Kabin (1926)"
+      }
+    },
+    {
+      "subject": "nova-khata-1929",
+      "object": "nova-khata",
+      "reading": "用作该期封面",
+      "ref": {
+        "doc_id": "AD16",
+        "line": 57,
+        "quote": "on the cover of Nova Khata (1929, no. 1)"
+      }
+    },
+    {
+      "subject": "novakhata-1934",
+      "object": "nova-khata",
+      "reading": "用作该刊封面",
+      "ref": {
+        "doc_id": "AD11",
+        "line": 91,
+        "quote": "Обкладинка літературно-мистецького ілюстрованого журналу для жінок «Нова хата». Автор Галина Мазепа. Львів. 1934."
+      }
+    }
+  ],
+  "other": [
+    {
+      "name": "格雷西克国家大楼的法定遗产认定",
+      "decision": "pending",
+      "role": "context",
+      "reason": "论文转述2016年裁决，同一段也记录了反对意见。保留法律身份待核，建筑本身另有卡。",
+      "ref": {
+        "doc_id": "AD09",
+        "line": 35,
+        "quote": "With the trial, it was decided GNI as a Cultural Conservation building based on Law no. 11 of 2010 concerning Cultural Conservation."
+      },
+      "about": "gni"
+    },
+    {
+      "name": "万隆“全球装饰艺术建筑最多”称号",
+      "decision": "pending",
+      "role": "context",
+      "reason": "原文将称号归于 UNESCO，所给段落没有对应认定文书。",
+      "ref": {
+        "doc_id": "AD10",
+        "line": 23,
+        "quote": "Bandung has been designated by UNESCO as the city with the greatest wealth of Art Deco architecture in the world"
+      }
+    },
+    {
+      "name": "Van Drop／Van Dorp",
+      "decision": "pending",
+      "role": "subject",
+      "reason": "同段两种拼写指向建筑及其旧书店名称，尚待消歧。",
+      "ref": {
+        "doc_id": "AD10",
+        "line": 109,
+        "quote": "Gedung Van Drop (lihat Gambar 5) dibangun pada tahun 1922 berdasarkan desain arsitek Ir. C.P. Wolff Schoemaker. Gedung yang sebelumnya merupakan Toko Buku bernama Van Dorp"
+      }
+    },
+    {
+      "name": "林森等肖像人物",
+      "decision": "reject",
+      "role": "subject_matter",
+      "reason": "三人仅在此条以张光宇漫画的描绘对象出现。",
+      "ref": {
+        "doc_id": "AD07",
+        "line": 94,
+        "quote": "Portraits of Lin Sen, Sun Ke and Chen Youren"
+      }
+    },
+    {
+      "name": "M. Peil（此段）",
+      "decision": "reject",
+      "role": "apparatus",
+      "reason": "该段以作者和年份引述研究，未对研究者作实质性陈述。",
+      "ref": {
+        "doc_id": "AD13",
+        "line": 112,
+        "quote": "According to M. Peil (1989)"
+      }
+    },
+    {
+      "name": "Calori 与 Vanden-Eynden（此条）",
+      "decision": "reject",
+      "role": "apparatus",
+      "reason": "出现于文末书目作者栏，未据此建立人物卡。",
+      "ref": {
+        "doc_id": "AD15",
+        "line": 89,
+        "quote": "Calori, C., & Vanden-Eynden, D. (2015)"
+      }
+    },
+    {
+      "name": "斯胡马克的出生地表述",
+      "decision": "pending",
+      "role": "subject",
+      "reason": "同一句使用 Dutch-born 又指定爪哇出生地点；保留身份卡，出生地点待查。",
+      "ref": {
+        "doc_id": "AD05",
+        "line": 45,
+        "quote": "C.P. Wolff Schoemaker (1882–1949) was a Dutch-born architect born in Banyubiru, Ambarawa, Central Java."
+      },
+      "about": "schoemaker"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-07 20:31:41",
+  "stage": "4-of-4",
+  "mode": "run",
+  "anchors_resolved": 42,
+  "observed_inputs": 25,
+  "registered_types": 15,
+  "used_types": 11,
+  "unused_types": 4,
+  "p4_questions_observed": 11,
+  "adjacent_pairs_pending": 5,
+  "pool_entries": 34,
+  "promoted_count": 0,
+  "discovery_triggered": false,
+  "structure_nodes_created": 0,
+  "chapter_coverage_status": "STRUCTURE_ONLY_ADBOOK",
+  "chapter_rows": 85,
+  "real_batch": {
+    "documents": 20,
+    "segments": 339,
+    "units": 56,
+    "catalog_rows": 63,
+    "relation_candidates": 11,
+    "figure_rows": 527
+  },
+  "closure_required": false,
+  "note": "本步是真实批次观测与机械核算，不是语义裁决；未改动任何源文件、前三步注册表或既有知识卡。"
+}

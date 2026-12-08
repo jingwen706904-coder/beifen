@@ -1,0 +1,352 @@
+{
+ "source": "04-boundary/close-reading/extracts/*.json（仅计逐章校验 PASS 的章）",
+ "chapters_pending_validation": [],
+ "chapters_read": 37,
+ "sections_read": 729,
+ "per_chapter": [
+  {
+   "chapter": "ch01",
+   "label": "5第1章史前时代",
+   "sections": 5,
+   "units": 67,
+   "relations": 25,
+   "figures": 5,
+   "boundary_notes": 25
+  },
+  {
+   "chapter": "ch02",
+   "label": "6第2章早期文明",
+   "sections": 8,
+   "units": 104,
+   "relations": 33,
+   "figures": 11,
+   "boundary_notes": 29
+  },
+  {
+   "chapter": "ch03",
+   "label": "第3章 古典时期和早期拜占庭",
+   "sections": 7,
+   "units": 86,
+   "relations": 26,
+   "figures": 7,
+   "boundary_notes": 33
+  },
+  {
+   "chapter": "ch04",
+   "label": "第4章 中世纪欧洲和伊斯兰世界",
+   "sections": 10,
+   "units": 146,
+   "relations": 53,
+   "figures": 8,
+   "boundary_notes": 37
+  },
+  {
+   "chapter": "ch05",
+   "label": "第5章亚洲、非洲和美洲",
+   "sections": 10,
+   "units": 138,
+   "relations": 49,
+   "figures": 11,
+   "boundary_notes": 47
+  },
+  {
+   "chapter": "ch06",
+   "label": "第6章 欧洲文艺复兴与奥斯曼帝国",
+   "sections": 18,
+   "units": 345,
+   "relations": 135,
+   "figures": 38,
+   "boundary_notes": 100
+  },
+  {
+   "chapter": "ch07",
+   "label": "第7章文化的交汇",
+   "sections": 17,
+   "units": 220,
+   "relations": 67,
+   "figures": 20,
+   "boundary_notes": 84
+  },
+  {
+   "chapter": "ch08",
+   "label": "第8章 欧洲与美国的工业革命",
+   "sections": 54,
+   "units": 281,
+   "relations": 123,
+   "figures": 24,
+   "boundary_notes": 106
+  },
+  {
+   "chapter": "ch09",
+   "label": "第9章博览会时代：英国",
+   "sections": 14,
+   "units": 170,
+   "relations": 69,
+   "figures": 12,
+   "boundary_notes": 62
+  },
+  {
+   "chapter": "ch10",
+   "label": "第10章手工艺理想与艺术运动：英国及其他地区",
+   "sections": 10,
+   "units": 199,
+   "relations": 81,
+   "figures": 16,
+   "boundary_notes": 44
+  },
+  {
+   "chapter": "ch11",
+   "label": "第11章 博览会时代：英国之外的欧洲",
+   "sections": 14,
+   "units": 256,
+   "relations": 106,
+   "figures": 18,
+   "boundary_notes": 46
+  },
+  {
+   "chapter": "ch12",
+   "label": "第12章 新艺术和装饰的冲动",
+   "sections": 24,
+   "units": 531,
+   "relations": 212,
+   "figures": 37,
+   "boundary_notes": 85
+  },
+  {
+   "chapter": "ch13",
+   "label": "第13章美国",
+   "sections": 25,
+   "units": 455,
+   "relations": 168,
+   "figures": 41,
+   "boundary_notes": 115
+  },
+  {
+   "chapter": "ch14",
+   "label": "第14章 加拿大、澳大利亚和新西兰",
+   "sections": 14,
+   "units": 286,
+   "relations": 81,
+   "figures": 18,
+   "boundary_notes": 39
+  },
+  {
+   "chapter": "ch15",
+   "label": "第15章其他各个地区的初步工业化",
+   "sections": 17,
+   "units": 347,
+   "relations": 122,
+   "figures": 18,
+   "boundary_notes": 78
+  },
+  {
+   "chapter": "ch16",
+   "label": "第16章亚非地区及前工业化国家",
+   "sections": 13,
+   "units": 202,
+   "relations": 83,
+   "figures": 14,
+   "boundary_notes": 54
+  },
+  {
+   "chapter": "ch17",
+   "label": "第17章 欧美现代设计",
+   "sections": 28,
+   "units": 525,
+   "relations": 198,
+   "figures": 31,
+   "boundary_notes": 79
+  },
+  {
+   "chapter": "ch18",
+   "label": "第18章 先锋派的艺术与文学",
+   "sections": 17,
+   "units": 253,
+   "relations": 79,
+   "figures": 23,
+   "boundary_notes": 40
+  },
+  {
+   "chapter": "ch19",
+   "label": "第19章第一次世界大战",
+   "sections": 5,
+   "units": 83,
+   "relations": 29,
+   "figures": 6,
+   "boundary_notes": 18
+  },
+  {
+   "chapter": "ch20",
+   "label": "第20章苏联",
+   "sections": 11,
+   "units": 183,
+   "relations": 67,
+   "figures": 18,
+   "boundary_notes": 41
+  },
+  {
+   "chapter": "ch21",
+   "label": "第21章魏玛德国",
+   "sections": 18,
+   "units": 328,
+   "relations": 122,
+   "figures": 29,
+   "boundary_notes": 63
+  },
+  {
+   "chapter": "ch22",
+   "label": "第22章法国",
+   "sections": 15,
+   "units": 294,
+   "relations": 110,
+   "figures": 19,
+   "boundary_notes": 39
+  },
+  {
+   "chapter": "ch23",
+   "label": "第23章英国",
+   "sections": 13,
+   "units": 245,
+   "relations": 87,
+   "figures": 21,
+   "boundary_notes": 36
+  },
+  {
+   "chapter": "ch24",
+   "label": "第24章西欧与南欧",
+   "sections": 30,
+   "units": 556,
+   "relations": 172,
+   "figures": 35,
+   "boundary_notes": 88
+  },
+  {
+   "chapter": "ch25",
+   "label": "第25章中欧和东欧",
+   "sections": 37,
+   "units": 555,
+   "relations": 206,
+   "figures": 27,
+   "boundary_notes": 93
+  },
+  {
+   "chapter": "ch26",
+   "label": "第26章 斯堪的纳维亚",
+   "sections": 11,
+   "units": 233,
+   "relations": 88,
+   "figures": 20,
+   "boundary_notes": 34
+  },
+  {
+   "chapter": "ch27",
+   "label": "第27章意大利、德国、苏联和葡萄牙",
+   "sections": 25,
+   "units": 553,
+   "relations": 198,
+   "figures": 43,
+   "boundary_notes": 72
+  },
+  {
+   "chapter": "ch28",
+   "label": "第28章美国",
+   "sections": 31,
+   "units": 614,
+   "relations": 234,
+   "figures": 31,
+   "boundary_notes": 98
+  },
+  {
+   "chapter": "ch29",
+   "label": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+   "sections": 31,
+   "units": 605,
+   "relations": 194,
+   "figures": 18,
+   "boundary_notes": 88
+  },
+  {
+   "chapter": "ch30",
+   "label": "第30章 拉丁美洲：智利、阿根廷",
+   "sections": 39,
+   "units": 469,
+   "relations": 174,
+   "figures": 7,
+   "boundary_notes": 102
+  },
+  {
+   "chapter": "ch31",
+   "label": "第31章英联邦国家：加拿大、澳大利亚和新西兰",
+   "sections": 29,
+   "units": 548,
+   "relations": 204,
+   "figures": 14,
+   "boundary_notes": 57
+  },
+  {
+   "chapter": "ch32",
+   "label": "第32章 近东及中东地区",
+   "sections": 41,
+   "units": 700,
+   "relations": 277,
+   "figures": 49,
+   "boundary_notes": 118
+  },
+  {
+   "chapter": "ch33",
+   "label": "第33章非洲",
+   "sections": 13,
+   "units": 406,
+   "relations": 128,
+   "figures": 11,
+   "boundary_notes": 53
+  },
+  {
+   "chapter": "ch34",
+   "label": "第34章 亚洲：印度、缅甸及其他地区",
+   "sections": 14,
+   "units": 229,
+   "relations": 78,
+   "figures": 9,
+   "boundary_notes": 40
+  },
+  {
+   "chapter": "ch35",
+   "label": "第35章亚洲：中国和暹罗",
+   "sections": 16,
+   "units": 318,
+   "relations": 125,
+   "figures": 12,
+   "boundary_notes": 48
+  },
+  {
+   "chapter": "ch36",
+   "label": "第36章亚洲：日本",
+   "sections": 14,
+   "units": 377,
+   "relations": 123,
+   "figures": 14,
+   "boundary_notes": 69
+  },
+  {
+   "chapter": "ch37",
+   "label": "第37章二战时期",
+   "sections": 31,
+   "units": 630,
+   "relations": 215,
+   "figures": 33,
+   "boundary_notes": 137
+  }
+ ],
+ "totals": {
+  "units": 12537,
+  "admit": 12099,
+  "pending": 421,
+  "reject": 17,
+  "relations": 4541,
+  "relations_with_predicate": 4251,
+  "relations_predicate_gap": 290,
+  "figures": 768,
+  "boundary_notes": 2397
+ }
+}

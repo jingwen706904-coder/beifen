@@ -1,0 +1,7997 @@
+{
+ "chapter": "ch08",
+ "label": "第8章 欧洲与美国的工业革命",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+ "source_sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+ "read_mode": "逐小节精读：仅据工作单 text 逐段读完，收有名字且有实质陈述的对象，收原文明确陈述的关系，逐图登记图注；OCR乱码样本节只留边界疑点，不补原文没有的对象。",
+ "sections": [
+  {
+   "sid": "ch08-s01",
+   "title": "起源于英国",
+   "heading_line": 3,
+   "span": [
+    3,
+    100
+   ],
+   "read": {
+    "paragraphs_read": 37,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s01-u01",
+     "name": "工业革命",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性历史过程，有起止年代（1760—约1830）与发源地、推动因素。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "工业革命对于大规模生产体系的建成发挥了重要作用"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u02",
+     "name": "阿诺尔德·汤因比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，术语广泛应用的出处。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "历史学家阿诺尔德·汤因比"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u03",
+     "name": "亚布拉罕·达比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在高炉中用焦炭炼铁的铁匠。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "亚布拉罕·达比（AbrahamDarby）首次在高炉中使用焦炭"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u04",
+     "name": "托马斯·纽克曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：铁匠和五金商，发明原始抽水机。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "作为一名铁匠和五金商，托马斯·纽克曼"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u05",
+     "name": "詹姆斯·瓦特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：改良蒸汽机并与博尔顿合作推广。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u06",
+     "name": "马修·博尔顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：企业家，与瓦特合作将机器推向市场。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "在与企业家马修·博尔顿（Mathew Boulton,1728—1809年）合作下"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u07",
+     "name": "珍妮纺纱机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的机器；一人可完成数人工作，图8.01有图证。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "1764年发明的珍妮纺纱机"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u08",
+     "name": "水力纺纱机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、依靠水力驱动的机器，有比珍妮机更高效的陈述。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "发明的依靠水力驱动的水力纺纱机更为高效"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u09",
+     "name": "亚当·斯密",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：政治经济学著作的作者。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "1776年，亚当·斯密（Adam Smith）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u10",
+     "name": "《国富论》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有作者、出版陈述与书名的政治经济学著作。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "政治经济学著作《国富论》（TheWealth of Nations）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u11",
+     "name": "工厂体系",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的生产组织形式：扩大规模、细化工作、结合人力与机械动力。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "工厂体系并不完全是工业革命的首创"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u12",
+     "name": "威廉·布莱克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：诗人，在《新耶路撒冷》中批评蒸汽动力。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "诗人威廉·布莱克(William Blake）对于新式蒸汽动力"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u13",
+     "name": "理查德·特里维西克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建造第一台铁路蒸汽机车头。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "理查德·特里维西克（RichardTrevithick，1771—1833年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u14",
+     "name": "煤溪谷蒸汽火车头",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的机车，1803年试行，图8.02有图证。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "建造了世界上第一台铁路蒸汽机车头"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u15",
+     "name": "乔治·史蒂芬孙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：首席机械师，制造实验机车并参与铁路建设。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "乔治·史蒂芬孙缺乏机械和工程学的正式训练"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u16",
+     "name": "“火箭号”机车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的可移动机车，有竞速速度与制造者陈述。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "推出了新式机车“火箭号”（Rocket）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u17",
+     "name": "英国艺术协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有成立年份、组织者、六个委员会与奖励活动的组织。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "组织成立了英国艺术协会（theSociety of Arts）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u18",
+     "name": "伦敦机械学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有成立年份、宗旨与讲座、图书馆、模型活动的组织。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "伦敦机械学院(London Mechanics Institute)成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u19",
+     "name": "伊桑巴德·金德姆·布鲁内尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：铁路工程师，设计大西方号等船只。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "伊桑巴德·金德姆·布鲁内尔(Isambard Kingdom Brunel, 1806—1859 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u20",
+     "name": "“大西方号”蒸汽船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、可移动、可观看的木质桨座船，图8.03有图证。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "1837年布鲁内尔设计建成的“大西方号”（the GreatWestern，图8.03）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u21",
+     "name": "新古典主义风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "弥散共享的形式语言：罗马考古、法国饰品与意大利文艺复兴装饰的综合。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "其中最为流行的一种是新古典主义风格（Neo-Classicism）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u22",
+     "name": "罗伯特·亚当",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师，创建更清新的新古典主义风格。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "建筑师罗伯特·亚当（RobertAdam，1728—1792年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u23",
+     "name": "中国风",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "共享的装饰趣味：将中国生活、建筑元素与龙图像移到英式家具上。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "也就是为人们所熟知的“中国风”(Chinoiserie)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u24",
+     "name": "托马斯·齐本德尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：家具制造商，发行产品目录册推广风格。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "托马斯·齐本德尔（1718—1779年）原先的风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u25",
+     "name": "约书亚·威治伍德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：陶器企业家，改进生产技术与营销系统。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "18世纪中的另一位英国重要企业家是约书亚·威治伍德"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u26",
+     "name": "伊特鲁里亚工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创建者、地点与产品范围的陶瓷生产组织。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂(Etruria）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u27",
+     "name": "约翰·弗拉克斯曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：新古典风格画师与镌刻家，为威治伍德制作模型。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "新古典风格领军画师和镌刻家约翰·弗拉克斯曼"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s01-u28",
+     "name": "《舞蹈时刻》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的粗陶浮雕作品，图8.06有图证，正文说明其图像来源。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "如在其《舞蹈时刻》（Dancing Hours，图 8.06）中所展示的"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s01-r01",
+     "subject_uid": "ch08-s01-u04",
+     "predicate": null,
+     "object_uid": "ch08-s01-u05",
+     "direction_basis": "原文以纽克曼的机器被瓦特改良表述，方向明确；受控表没有「改良者—被改良对象」谓词。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器"
+      }
+     ],
+     "predicate_gap_note": "「A改良B」在67条正式谓词里无对应；derived_from会把人物误当作品来源，故保留谓词缺口。"
+    },
+    {
+     "rid": "ch08-s01-r02",
+     "subject_uid": "ch08-s01-u09",
+     "predicate": "text_author_of",
+     "object_uid": "ch08-s01-u10",
+     "direction_basis": "原文以亚当·斯密「在其著作《国富论》中」表述，人是文本作者。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r03",
+     "subject_uid": "ch08-s01-u14",
+     "predicate": "created_by",
+     "object_uid": "ch08-s01-u13",
+     "direction_basis": "原文「特里维西克……建造了」，器物为被建造对象。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "建造了世界上第一台铁路蒸汽机车头"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r04",
+     "subject_uid": "ch08-s01-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s01-u15",
+     "direction_basis": "原文「他和儿子罗伯特一起推出了新式机车」，史蒂芬孙为推出者。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket）"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r05",
+     "subject_uid": "ch08-s01-u20",
+     "predicate": "created_by",
+     "object_uid": "ch08-s01-u19",
+     "direction_basis": "原文「布鲁内尔设计建成的『大西方号』」，船为被设计建造对象。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "1837年布鲁内尔设计建成的“大西方号”"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r06",
+     "subject_uid": "ch08-s01-u21",
+     "predicate": "created_by",
+     "object_uid": "ch08-s01-u22",
+     "direction_basis": "原文「他……创建了新古典主义风格」，风格为被创建对象。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "创建了新古典主义风格"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r07",
+     "subject_uid": "ch08-s01-u27",
+     "predicate": "associated_person",
+     "object_uid": "ch08-s01-u25",
+     "direction_basis": "原文「弗拉克斯曼于1775年开始为威治伍德和班特雷工作」，设计师关联雇主。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "弗拉克斯曼于1775年开始为威治伍德和班特雷工作"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r08",
+     "subject_uid": "ch08-s01-u26",
+     "predicate": "created_by",
+     "object_uid": "ch08-s01-u25",
+     "direction_basis": "原文「威治伍德在斯塔福德郡建立伊特鲁里亚工厂」，工厂为被建立对象。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r09",
+     "subject_uid": "ch08-s01-u19",
+     "predicate": null,
+     "object_uid": "ch08-s01-u15",
+     "direction_basis": "原文「宽轨铁道，与史蒂芬孙的窄轨铁道直接展开竞争」，方向是对等竞争而非先后。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "与史蒂芬孙的窄轨铁道直接展开竞争"
+      }
+     ],
+     "predicate_gap_note": "「竞争对手」是无向关系，受控表无 competes_with；不用 challenged_by 强加方向。"
+    },
+    {
+     "rid": "ch08-s01-r10",
+     "subject_uid": "ch08-s01-u06",
+     "predicate": "associated_person",
+     "object_uid": "ch08-s01-u05",
+     "direction_basis": "原文「他和詹姆斯·瓦特在1775年成为合作伙伴」，两人并列为伙伴。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "他和詹姆斯·瓦特在1775年成为合作伙伴"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s01-r11",
+     "subject_uid": "ch08-s01-u07",
+     "predicate": null,
+     "object_uid": "ch08-s01-u08",
+     "direction_basis": "原文只说水力纺纱机「更为高效」，是比较而非明确承继或替代。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "发明的依靠水力驱动的水力纺纱机更为高效"
+      }
+     ],
+     "predicate_gap_note": "缺「效率优于」谓词；successor_of 会补出原文没有的替代关系。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s01-f01",
+     "caption_no": "8.01",
+     "caption_line": 10,
+     "caption_quote": "图 8.01：珍妮纺纱机，1764 年。",
+     "image": "images/c4009a57757af279d8db1b44d0acff6c832bbbc9f6e3790b928b95ab159b02be.jpg",
+     "shows": "珍妮纺纱机图，说明「在转轮上添加几根纺锤」的单人操作机器。",
+     "linked_uids": [
+      "ch08-s01-u07"
+     ]
+    },
+    {
+     "fid": "ch08-s01-f02",
+     "caption_no": "8.02",
+     "caption_line": 28,
+     "caption_quote": "图 8.02：理查德·特里维西克，煤溪谷蒸汽火车头，1803年。版权信息：GL Archive/Alamy",
+     "image": "images/21f4f97d8326ed3f3975c4f85ce064856e7d71d5b1054d353af6cd01b9aae10b.jpg",
+     "shows": "煤溪谷蒸汽火车头，说明特里维西克建造的第一台铁路蒸汽机车头。",
+     "linked_uids": [
+      "ch08-s01-u14"
+     ]
+    },
+    {
+     "fid": "ch08-s01-f03",
+     "caption_no": "8.03",
+     "caption_line": 47,
+     "caption_quote": "图 8.03：伊桑巴德·金德姆·布鲁内尔，“大西方号”，1838年。版权信息：Hilary Morgan/Alamy",
+     "image": "images/1213198e5caab4755275d4e496e05399cc1f680f217cb1f54151a85e9c6e8ee4.jpg",
+     "shows": "大西方号蒸汽船，说明布鲁内尔设计建造的横渡大西洋船只。",
+     "linked_uids": [
+      "ch08-s01-u20"
+     ]
+    },
+    {
+     "fid": "ch08-s01-f04",
+     "caption_no": "8.04",
+     "caption_line": 64,
+     "caption_quote": "图 8.04：托马斯·齐本德尔(Thomas Chippendale)，中国风橱柜，1768—1778年。",
+     "image": "images/a551a6ef50ea0e9d9f3666e036902807c9cede259191c45fa574f36bffd6aa71.jpg",
+     "shows": "中国风橱柜，说明英式家具上简化呈现中国元素与龙图像。",
+     "linked_uids": [
+      "ch08-s01-u23"
+     ]
+    },
+    {
+     "fid": "ch08-s01-f05",
+     "caption_no": "8.05",
+     "caption_line": 78,
+     "caption_quote": "图8.05：马修·博尔顿与约翰·福瑟吉尔，萤石镀金广口水壶，约1772 年。",
+     "image": "images/5b5b08dd160b1062a062b64dfb29e9c0b2ffc7617ec8f843d9802d37fde6b8c1.jpg",
+     "shows": "萤石镀金广口水壶，说明博尔顿公司扩展产品线与古风品位。",
+     "linked_uids": [
+      "ch08-s01-u06"
+     ]
+    },
+    {
+     "fid": "ch08-s01-f06",
+     "caption_no": "8.06",
+     "caption_line": 96,
+     "caption_quote": "图8.06：约翰·弗拉克斯曼，《舞蹈时刻》，粗陶器，约书亚·威治伍德与其子，英国，约17761778年。",
+     "image": "images/61db0f19cd318c03b4d46ebde4a7fa1f2a7af965ef79ac3184a316b1b26a2be1.jpg",
+     "shows": "《舞蹈时刻》粗陶浮雕，说明弗拉克斯曼为威治伍德提供的浮雕模型。",
+     "linked_uids": [
+      "ch08-s01-u28",
+      "ch08-s01-u25"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "发明家、训练有素的工程师、技工、建筑师和艺术家是本节反复出现的设计主体角色，15类无「职业／社会角色」类型；人物要求单个自然人，工序是过程，故无法登记这些角色。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "至少有五种类型：发明家、训练有素的工程师、技工、建筑师和艺术家"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "阿克莱特是否为纺织机械发明人原文用「据推测」「很可能不是」表述，不能写成确定作者，故只按应用推广者陈述登记。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "据推测，阿克莱特很可能不是纺织机械的发明人"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L75在「其瓶身由德比郡」处断行，跨过图8.05后才在L81接「(Derbyshire)一种叫作萤石」，图注与正文被版面切开，精读卡不补字。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "其瓶身由德比郡"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图8.03图注写「1838年」，正文写布鲁内尔于1837年设计建成「大西方号」，两处年份不一致；图注逐字保留，不代判。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "1837年布鲁内尔设计建成的“大西方号”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s02",
+   "title": "排版、印刷与广告",
+   "heading_line": 101,
+   "span": [
+    101,
+    120
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s02-u01",
+     "name": "威廉·卡斯隆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：字体设计师，接受第一份字体设计任务。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "卡斯隆的精力主要放在了字体设计上"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u02",
+     "name": "约翰·巴斯克维尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：关注整个印刷过程并开设出版社。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "巴斯克维尔的兴趣则在于整个印刷的过程"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u03",
+     "name": "古体字（OldStyle）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的字体类别：与早期书法和正体字母类似、笔画粗细区分不明显。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "卡斯隆的字体应归类于“古体字”（OldStyle）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u04",
+     "name": "英阿字体（EnglishArabic font）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的字体，有委托年份、用途与出版机构陈述。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "创造出了“英阿字体”（EnglishArabic font）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u05",
+     "name": "基督教知识宣传协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、发行范围与出版用途的组织。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "基督教知识宣传协会将其用在了赞美诗集"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u06",
+     "name": "卡斯隆第一份样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1734年出版的样张，十四种字号展示罗马正体和斜体字。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u07",
+     "name": "维吉尔田园诗集",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有出版者、年份与具体篇名的书籍。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "1757年出版的罗马田园诗诗人维吉尔(Virgil)的《牧歌》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u08",
+     "name": "剑桥大学版《圣经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1763年刊印、约50册对开本的代表作。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "1763年为剑桥大学刊印的大约50册对开本《圣经》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u09",
+     "name": "约翰·贝尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：出版商和印刷商，1788年作宣传。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "出版商和印刷商约翰·贝尔（JohnBell1745—1831年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u10",
+     "name": "托马斯·比威克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：制版工和插画师，重新发扬木刻雕版术。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "制版工和插画师托马斯·比威克（Thomas Bewick，1753—1828年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s02-u11",
+     "name": "木刻雕版术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印刷过程：经凸起表面一次印刷。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "重新将木刻雕版术发扬光大"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s02-r01",
+     "subject_uid": "ch08-s02-u04",
+     "predicate": "created_by",
+     "object_uid": "ch08-s02-u01",
+     "direction_basis": "原文「卡斯隆……创造出了『英阿字体』」，字体为被设计对象。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "创造出了“英阿字体”（EnglishArabic font）"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s02-r02",
+     "subject_uid": "ch08-s02-u06",
+     "predicate": "created_by",
+     "object_uid": "ch08-s02-u01",
+     "direction_basis": "原文「卡斯隆的第一份样张」，样张归于卡斯隆。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "卡斯隆的第一份样张用十四种字号"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s02-r03",
+     "subject_uid": "ch08-s02-u07",
+     "predicate": "published_by",
+     "object_uid": "ch08-s02-u02",
+     "direction_basis": "原文「巴斯克维尔……第一本出版物……维吉尔」，出版者为巴斯克维尔。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "在他第一本出版物的扉页就有体现"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s02-r04",
+     "subject_uid": "ch08-s02-u08",
+     "predicate": "published_by",
+     "object_uid": "ch08-s02-u02",
+     "direction_basis": "原文「巴斯克维尔在1763年……刊印」，刊印者为巴斯克维尔。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "巴斯克维尔在1763年为剑桥大学刊印"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s02-r05",
+     "subject_uid": "ch08-s02-u11",
+     "predicate": "popularized_by",
+     "object_uid": "ch08-s02-u10",
+     "direction_basis": "原文「比威克……重新将木刻雕版术发扬光大」，技艺被推广。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "重新将木刻雕版术发扬光大"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "正文两次提到图8.07与图8.08，但工作单本节0图；卡斯隆与巴斯克维尔的字体形态只能靠文字陈述登记。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "则通常以粗弧线连接这些笔画（图8.07）"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L103以「英国人在印刷艺术上投入的」断句，L107以「在随后的」断句，L113以「而」断句，均为页面跨节切断；不补写缺失部分。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "英国人在印刷艺术上投入的"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「古体字」和「现代字体之间的过渡形态」同属字体类别，但正文没有给过渡形态单独命名，故只登记可命名的古体字，不为过渡形态造对象。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "被认为是“古体字”和现代字体之间的过渡形态"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s03",
+   "title": "French Casunan. Quoufque tandem abutere, Catilina, pati-",
+   "heading_line": 121,
+   "span": [
+    121,
+    124
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s03-u01",
+     "name": "French Casunan. Quoufque tandem abutere, Catilina, pati-字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "Quoufque tandem avutere, Catilina."
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s03-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "Quoufque tandem avutere, Catilina."
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s03-r01",
+     "subject_uid": "ch08-s03-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s03-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "Quoufque tandem avutere, Catilina."
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "Quoufque tandem avutere, Catilina. patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s04",
+   "title": "Two Lines Creat Prisner.",
+   "heading_line": 125,
+   "span": [
+    125,
+    130
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s04-u01",
+     "name": "Two Lines Creat Prisner.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 127,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s04-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 127,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s04-r01",
+     "subject_uid": "ch08-s04-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s04-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 127,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 127,
+       "quote": "Quoufque tandem abutere, Catilina, patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s05",
+   "title": "Two Lines Engulh",
+   "heading_line": 131,
+   "span": [
+    131,
+    134
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s05-u01",
+     "name": "Two Lines Engulh字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s05-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s05-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Quousque tandem abutere, Carilina"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s05-r01",
+     "subject_uid": "ch08-s05-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s05-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s05-r02",
+     "subject_uid": "ch08-s05-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s05-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Quousque tandem abutere, Carilina"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Quoufque tandem abutere, Catilina, patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s06",
+   "title": "DOUBLEPICAROMAN.",
+   "heading_line": 135,
+   "span": [
+    135,
+    138
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s06-u01",
+     "name": "DOUBLEPICAROMAN.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s06-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s06-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "ÀBCDEFGHJIKLMNOP"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s06-r01",
+     "subject_uid": "ch08-s06-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s06-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "Quoufque tandem abutere, Catilina"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s06-r02",
+     "subject_uid": "ch08-s06-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s06-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "ÀBCDEFGHJIKLMNOP"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "Quoufque tandem abutere, Catilina, patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s07",
+   "title": "GREAT PRIMER ROMAN.",
+   "heading_line": 139,
+   "span": [
+    139,
+    142
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s07-u01",
+     "name": "GREAT PRIMER ROMAN.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "Quoulque tandem abutére, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s07-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "Quoulque tandem abutére, Catilina"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s07-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "ABČDEFGHIJKLMNOPQRS"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s07-r01",
+     "subject_uid": "ch08-s07-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s07-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "Quoulque tandem abutére, Catilina"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s07-r02",
+     "subject_uid": "ch08-s07-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s07-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "ABČDEFGHIJKLMNOPQRS"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "Quoulque tandem abutére, Catilina, patic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s08",
+   "title": "ENGLTSU ROMAN.",
+   "heading_line": 143,
+   "span": [
+    143,
+    146
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s08-u01",
+     "name": "ENGLTSU ROMAN.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "Quouique undem abutcre, Catalim"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s08-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "Quouique undem abutcre, Catalim"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s08-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "ABCDEFGHIJKLMNOPQRSTVUW"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s08-r01",
+     "subject_uid": "ch08-s08-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s08-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "Quouique undem abutcre, Catalim"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s08-r02",
+     "subject_uid": "ch08-s08-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s08-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "ABCDEFGHIJKLMNOPQRSTVUW"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "Quouique undem abutcre, Catalim, patenti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s09",
+   "title": "PICA MOAX.",
+   "heading_line": 147,
+   "span": [
+    147,
+    150
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s09-u01",
+     "name": "PICA MOAX.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "Melium, mov rbu dudr1, aanu f1z cci"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s09-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "Melium, mov rbu dudr1, aanu f1z cci"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s09-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "ANCDEFGHISKIMNOPORSTVUWX"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s09-r01",
+     "subject_uid": "ch08-s09-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s09-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "Melium, mov rbu dudr1, aanu f1z cci"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s09-r02",
+     "subject_uid": "ch08-s09-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s09-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "ANCDEFGHISKIMNOPORSTVUWX"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "Melium, mov rbu dudr1, aanu f1z cci. Foi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s10",
+   "title": "SMALLPICAROMA»NDi.",
+   "heading_line": 151,
+   "span": [
+    151,
+    152
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s11",
+   "title": "BHASK PACA RoMAM, Mex",
+   "heading_line": 153,
+   "span": [
+    153,
+    154
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s12",
+   "title": "Lone Paiman Roman Hos.",
+   "heading_line": 155,
+   "span": [
+    155,
+    172
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s12-u01",
+     "name": "Lone Paiman Roman Hos.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "Ver o hoe guod jampeien dn effe eporit"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s12-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "Ver o hoe guod jampeien dn effe eporit"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s12-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "ABCDEFGHIIKLMNOPQRSTVUWXYZA"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s12-r01",
+     "subject_uid": "ch08-s12-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s12-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "Ver o hoe guod jampeien dn effe eporit"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s12-r02",
+     "subject_uid": "ch08-s12-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s12-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "ABCDEFGHIIKLMNOPQRSTVUWXYZA"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "a"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "样句被「##」「一」「M」等版面符号反复隔断，标题行也未进入 text，样本顺序不可靠。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s13",
+   "title": "hthos",
+   "heading_line": 173,
+   "span": [
+    173,
+    174
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s14",
+   "title": "Double Pica Italick.",
+   "heading_line": 175,
+   "span": [
+    175,
+    178
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s14-u01",
+     "name": "Double Pica Italick.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "Quoufque tandem abutere, Catilino"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s14-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "Quoufque tandem abutere, Catilino"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s14-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "ABCDEFGH7IKLMNO"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s14-r01",
+     "subject_uid": "ch08-s14-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s14-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "Quoufque tandem abutere, Catilino"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s14-r02",
+     "subject_uid": "ch08-s14-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s14-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "ABCDEFGH7IKLMNO"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "Quoufque tandem abutere, Catilino, patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s15",
+   "title": "Greal Primer Italick.",
+   "heading_line": 179,
+   "span": [
+    179,
+    182
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s15-u01",
+     "name": "Greal Primer Italick.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "Qusasqus tandem obutire, Casilina, patiensia noftra"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s15-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "Qusasqus tandem obutire, Casilina, patiensia noftra"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s15-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "ABČDEFGHIJKLMNOP&R"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s15-r01",
+     "subject_uid": "ch08-s15-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s15-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "Qusasqus tandem obutire, Casilina, patiensia noftra"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s15-r02",
+     "subject_uid": "ch08-s15-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s15-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "ABČDEFGHIJKLMNOP&R"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "Qusasqus tandem obutire, Casilina, patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s16",
+   "title": "Erglißb Italick.",
+   "heading_line": 183,
+   "span": [
+    183,
+    186
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s16-u01",
+     "name": "Erglißb Italick.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "yorfour taustem abusere, Catilins"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s16-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "yorfour taustem abusere, Catilins"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s16-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "ABCDRFGHI7KLMNOPORSTVU"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s16-r01",
+     "subject_uid": "ch08-s16-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s16-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "yorfour taustem abusere, Catilins"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s16-r02",
+     "subject_uid": "ch08-s16-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s16-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "ABCDRFGHI7KLMNOPORSTVU"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "yorfour taustem abusere, Catilins, patie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s17",
+   "title": "Pue Draduk.,",
+   "heading_line": 187,
+   "span": [
+    187,
+    190
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s17-u01",
+     "name": "Pue Draduk.,字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "Mesem, acvs rou fudrciem, mas fus aildis Fuiu"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s17-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "Mesem, acvs rou fudrciem, mas fus aildis Fuiu"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s17-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "ABCNEICHRRLNNOP:RSTVUWXYE"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s17-r01",
+     "subject_uid": "ch08-s17-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s17-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "Mesem, acvs rou fudrciem, mas fus aildis Fuiu"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s17-r02",
+     "subject_uid": "ch08-s17-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s17-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "ABCNEICHRRLNNOP:RSTVUWXYE"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "Mesem, acvs rou fudrciem, mas fus aildis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s18",
+   "title": "ima'l Pis drahil. No t.",
+   "heading_line": 191,
+   "span": [
+    191,
+    192
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s19",
+   "title": "\"Smell Pie dialirt. Ma s.",
+   "heading_line": 193,
+   "span": [
+    193,
+    194
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s20",
+   "title": "Log Prime Sualid. N01.",
+   "heading_line": 195,
+   "span": [
+    195,
+    198
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s20-u01",
+     "name": "Log Prime Sualid. N01.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "Ferens qgo lacs gaad jaupriden faltaoe efe oportsit"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s20-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "Ferens qgo lacs gaad jaupriden faltaoe efe oportsit"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s20-r01",
+     "subject_uid": "ch08-s20-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s20-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "Ferens qgo lacs gaad jaupriden faltaoe efe oportsit"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "Ferens qgo lacs gaad jaupriden faltaoe e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s21",
+   "title": "bra Mind sulid. No 2.",
+   "heading_line": 199,
+   "span": [
+    199,
+    208
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s21-u01",
+     "name": "bra Mind sulid. No 2.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "gusd jonzriden fallam fo sportai"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s21-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "gusd jonzriden fallam fo sportai"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s21-r01",
+     "subject_uid": "ch08-s21-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s21-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "gusd jonzriden fallam fo sportai"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "Perun  ba, gusd jonzriden fallam fo spor"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "样句之后连续出现「##」「一」「##」，说明原页有横向分隔或表格串行，转写未能保留版式。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "Perun  ba, gusd jonzriden fallam fo spor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s22",
+   "title": "Long Prisey Sexoe.",
+   "heading_line": 209,
+   "span": [
+    209,
+    214
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节转写只剩孤立字符或版面符号，无法判定有名字且有实质陈述的对象，故不建知识元；保留为字体样本残迹。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "##"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s23",
+   "title": "Pica Blach.",
+   "heading_line": 215,
+   "span": [
+    215,
+    218
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s23-u01",
+     "name": "Pica Blach.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "Ena be it futher cated bp te Bothl alajeikid"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s23-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "Ena be it futher cated bp te Bothl alajeikid"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s23-u03",
+     "name": "罗马字母序列（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来的字母序列样本，可移动可观看；因转写讹误保留 pending。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "ABCDEFODIRLORDpDRGE"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s23-r01",
+     "subject_uid": "ch08-s23-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s23-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "Ena be it futher cated bp te Bothl alajeikid"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s23-r02",
+     "subject_uid": "ch08-s23-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s23-u01",
+     "direction_basis": "字母序列与样句同列于样张页，是整体中的样本部分。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "ABCDEFODIRLORDpDRGE"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "Ena be it futher cated bp te Bothl alaje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s24",
+   "title": "Boma Blade",
+   "heading_line": 219,
+   "span": [
+    219,
+    220
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s25",
+   "title": "Pia Godad",
+   "heading_line": 221,
+   "span": [
+    221,
+    224
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s25-u01",
+     "name": "Pia Godad字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "vhnANAM N LMAIINDASSTS"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s25-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "vhnANAM N LMAIINDASSTS"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s25-r01",
+     "subject_uid": "ch08-s25-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s25-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "vhnANAM N LMAIINDASSTS"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "Aλ nSA n YN hNA vhnANAM N LMAIINDASSTS I"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s26",
+   "title": "Trioa Copic",
+   "heading_line": 225,
+   "span": [
+    225,
+    228
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s26-u01",
+     "name": "Trioa Copic字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "j oPOn Lt L ATe nce"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s26-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "j oPOn Lt L ATe nce"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s26-r01",
+     "subject_uid": "ch08-s26-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s26-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "j oPOn Lt L ATe nce"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "j oPOn Lt L ATe nce - es e ne otso pq ne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s27",
+   "title": "Pia Arzmin.",
+   "heading_line": 229,
+   "span": [
+    229,
+    232
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节转写只剩孤立字符或版面符号，无法判定有名字且有实质陈述的对象，故不建知识元；保留为字体样本残迹。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "Ap Uodg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s28",
+   "title": "Engidh Sysink.",
+   "heading_line": 233,
+   "span": [
+    233,
+    236
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s28-u01",
+     "name": "Engidh Sysink.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "Jeou 0 o, W Lw"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s28-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "Jeou 0 o, W Lw"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s28-r01",
+     "subject_uid": "ch08-s28-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s28-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "Jeou 0 o, W Lw"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "Jeou 0 o, W Lw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s29",
+   "title": "Fia Samuiss",
+   "heading_line": 237,
+   "span": [
+    237,
+    240
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节转写只剩孤立字符或版面符号，无法判定有名字且有实质陈述的对象，故不建知识元；保留为字体样本残迹。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s30",
+   "title": "Eagies Aabs",
+   "heading_line": 241,
+   "span": [
+    241,
+    246
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节转写只剩孤立字符或版面符号，无法判定有名字且有实质陈述的对象，故不建知识元；保留为字体样本残迹。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "##"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s31",
+   "title": "Hebrre wiehaon Poiag.",
+   "heading_line": 247,
+   "span": [
+    247,
+    250
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s31-u01",
+     "name": "Hebrre wiehaon Poiag.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "em s1 t D p por o o"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s31-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "em s1 t D p por o o"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s31-r01",
+     "subject_uid": "ch08-s31-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s31-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "em s1 t D p por o o"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "0nw n o   em s1 t D p por o o"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s32",
+   "title": "Beie Hidee.",
+   "heading_line": 251,
+   "span": [
+    251,
+    252
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s33",
+   "title": "Englith Grek.",
+   "heading_line": 253,
+   "span": [
+    253,
+    254
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s34",
+   "title": "Pics Gooek.",
+   "heading_line": 255,
+   "span": [
+    255,
+    258
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s34-u01",
+     "name": "Pics Gooek.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "Haandia, ivi in waks dz"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s34-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "Haandia, ivi in waks dz"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s34-r01",
+     "subject_uid": "ch08-s34-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s34-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "Haandia, ivi in waks dz"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "Haandia, ivi in waks dz  gure, (is  a sn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s35",
+   "title": "Loeg Priner Grok.",
+   "heading_line": 259,
+   "span": [
+    259,
+    260
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s36",
+   "title": "Beviee Greek.",
+   "heading_line": 261,
+   "span": [
+    261,
+    264
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s36-u01",
+     "name": "Beviee Greek.字体样张",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "以字体名为标题并附排印样句，属字体样张单页；转写残缺且无出版说明，故 pending。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "PEWSTARR"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s36-u02",
+     "name": "拉丁文样句（转写残文）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "排印出来、可移动可观看的样句字形；因讹误严重不能确定其正文陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "PEWSTARR"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s36-r01",
+     "subject_uid": "ch08-s36-u02",
+     "predicate": "part_of",
+     "object_uid": "ch08-s36-u01",
+     "direction_basis": "样句是字体样张页面上的可见组成部分，整体为样张页。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "PEWSTARR"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节标题与样句均为字体样本转写残文，字母讹误、断词与串行严重；只能登记可见的排印样本，不能据残文还原正文陈述。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "PEWSTARR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s37",
+   "title": "262. First Broudside Specimen issued by Willoun Caslon, 1734 (redued)",
+   "heading_line": 265,
+   "span": [
+    265,
+    351
+   ],
+   "read": {
+    "paragraphs_read": 34,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s37-u01",
+     "name": "木刻雕版",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的凸版印刷过程：经凸起表面一次印刷图片。",
+     "evidence": [
+      {
+       "line": 267,
+       "quote": "木刻雕版成为凸版印刷中印制图片的主要手段"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u02",
+     "name": "錾刀",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可握持使用的锋利雕刻工具，用于处理木纹。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u03",
+     "name": "白线技艺",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：以微型插图为代表、能呈现更精细暗色调的雕刻技艺。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "创造了以微型插图为代表的“白线”（white-line）技艺"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u04",
+     "name": "托马斯·比威克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：版画家、观鸟爱好者，发明并出版多部自然史书籍。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "比威克使用土耳其黄杨木制作雕版"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u05",
+     "name": "《四足动物通史》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有作者、出版年份与书名的巨著。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "在1790年出版发行了自己的巨著《四足动物通史》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u06",
+     "name": "《英国鸟类史》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "两卷本、有出版年份的书籍，图8.09摘自该书。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "出版了两卷《英国鸟类史》(History of British Birds)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u07",
+     "name": "广告",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的社会经济观念：工业生产与销售过程不可或缺的一环。",
+     "evidence": [
+      {
+       "line": 289,
+       "quote": "广告是工业革命的必然产物"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u08",
+     "name": "《每日新闻》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创刊年份的英国第一份日报。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "英国第一份日报是1702年创刊的《每日新闻》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u09",
+     "name": "《泰晤士报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创刊年份与长期发行陈述的报纸。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "《泰晤士报》（London Times）则直到1785年才创刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u10",
+     "name": "约翰·霍顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：药剂师、宣传员，报纸期刊广告创新者。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "约翰·霍顿（John Houghton，生卒年不详）是报纸和期刊广告发展的创新者"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u11",
+     "name": "视觉广告标记",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可列举的排版手段：首字母下沉、首词大写、手指型标志、三星号段落标记。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "首字母下沉一行、首词大写、手指型指向标志和三星号段落标记"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u12",
+     "name": "沃伦公司鞋油广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的广告作品，有图片与打油诗组成陈述。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "沃伦公司的鞋油广告称为第一个“观点呈现型”"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u13",
+     "name": "乔治·克鲁克山",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：插画师，绘制了沃伦鞋油广告。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "插画师乔治·克鲁克山（George Cruikshank，1792一1878年）绘制了这则广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u14",
+     "name": "商店传单",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "薄页印刷的广告载体，有纸张大小与发行陈述。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "商店广告单是非常流行的一种广告载体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u15",
+     "name": "威廉·荷加斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：版画家，为商店传单提供版画插图。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "英国版画家威廉·荷加斯(William Hogarth,1697—1764年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u16",
+     "name": "展示字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的字体类别：区别于书籍小字号、用于鼓噪宣传的新字体。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "展示字体是一种新型字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u17",
+     "name": "约瑟夫·杰克逊",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：卡斯隆旧学徒，首批尝试新字体设计者。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "约瑟夫·杰克逊（Joseph Jackson，1733—1792年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u18",
+     "name": "托马斯·科特罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：卡斯隆旧学徒，找到沙模铸造大号金属字母方法。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "托马斯·科特罗(Thomas Cotterell，出生年不详1785年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u19",
+     "name": "粗黑体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "可下定义的字体类别；发明归属原文用「一般观点认为」，故 pending。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "粗黑体是一种夸张地放大粗细线条对比的罗马风格字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u20",
+     "name": "罗伯特·索恩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "可指认到单个自然人；但「一般观点认为」表明发明归属并非定论。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "一般观点认为，罗伯特·索恩（RobertThrone，出生年不详—1820年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u21",
+     "name": "埃及体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的字体类别：厚实衬线、线条较粗且上下出头短。",
+     "evidence": [
+      {
+       "line": 330,
+       "quote": "第二类印刷字体是粗体拉丁体或埃及体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s37-u22",
+     "name": "文森特·费金斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：杰克逊学徒，1815年样本书首次出现埃及体。",
+     "evidence": [
+      {
+       "line": 330,
+       "quote": "文森特·费金斯（VincentFiggins，1766—1844年）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s37-r01",
+     "subject_uid": "ch08-s37-u03",
+     "predicate": "created_by",
+     "object_uid": "ch08-s37-u04",
+     "direction_basis": "原文「比威克……创造了以微型插图为代表的『白线』技艺」。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "创造了以微型插图为代表的“白线”（white-line）技艺"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r02",
+     "subject_uid": "ch08-s37-u05",
+     "predicate": "published_by",
+     "object_uid": "ch08-s37-u04",
+     "direction_basis": "原文「比威克……出版发行了自己的巨著」，书为被出版对象。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "在1790年出版发行了自己的巨著《四足动物通史》"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r03",
+     "subject_uid": "ch08-s37-u06",
+     "predicate": "published_by",
+     "object_uid": "ch08-s37-u04",
+     "direction_basis": "原文「并分别在1797年和1804年出版了两卷」，比威克为出版者。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "出版了两卷《英国鸟类史》(History of British Birds)"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r04",
+     "subject_uid": "ch08-s37-u11",
+     "predicate": "popularized_by",
+     "object_uid": "ch08-s37-u10",
+     "direction_basis": "原文「霍顿采用了一些具有视觉冲击效果的表现形式」。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "霍顿采用了一些具有视觉冲击效果的表现形式"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r05",
+     "subject_uid": "ch08-s37-u12",
+     "predicate": "illustrated_by",
+     "object_uid": "ch08-s37-u13",
+     "direction_basis": "原文「克鲁克山……绘制了这则广告」，广告为被绘制对象。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "绘制了这则广告"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r06",
+     "subject_uid": "ch08-s37-u14",
+     "predicate": "illustrated_by",
+     "object_uid": "ch08-s37-u15",
+     "direction_basis": "原文「他们为商店传单提供版画插图」，荷加斯为其中佼佼者。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "为商店传单提供版画插图"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r07",
+     "subject_uid": "ch08-s37-u19",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s37-u20",
+     "direction_basis": "原文以「一般观点认为……索恩……在1803年发明」归属粗黑体，方向为发明者到字体。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "一般观点认为，罗伯特·索恩（RobertThrone，出生年不详—1820年）"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s37-r08",
+     "subject_uid": "ch08-s37-u21",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s37-u22",
+     "direction_basis": "原文「埃及体……在文森特·费金斯……1815年的样本书中首次出现」。",
+     "evidence": [
+      {
+       "line": 330,
+       "quote": "在索恩的竞争对手文森特·费金斯"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s37-f01",
+     "caption_no": "8.08",
+     "caption_line": 285,
+     "caption_quote": "图8.08：约翰·巴斯克维尔，维吉尔田园诗集(《牧歌》《农事诗集》和《埃涅阿斯纪》)，维吉尔，扉页，1757年。",
+     "image": null,
+     "shows": "图注为巴斯克维尔维吉尔田园诗集的扉页，对应正文所引1757年第一本出版物。",
+     "linked_uids": [
+      "ch08-s37-u05"
+     ]
+    },
+    {
+     "fid": "ch08-s37-f02",
+     "caption_no": "8.09",
+     "caption_line": 304,
+     "caption_quote": "图 8.09：托马斯·比威克，“麻鹬”(The Curlew)，摘自《英国乌类史》，1794—1804年。",
+     "image": "images/4ff638d986b20d6fc400f726d93f2a44bdaa819453773481127d9d0b9ad7f47d.jpg",
+     "shows": "麻鹬插图，摘自《英国鸟类史》，对应比威克自然史插图的陈述。",
+     "linked_uids": [
+      "ch08-s37-u06",
+      "ch08-s37-u04"
+     ]
+    },
+    {
+     "fid": "ch08-s37-f03",
+     "caption_no": "8.10",
+     "caption_line": 318,
+     "caption_quote": "图8.10：罗伯特·索恩，粗黑体。",
+     "image": "images/60e01c41ea116aaf4d7292865779755b83b37bdcec31fbbe05247cb5eb41de83.jpg",
+     "shows": "粗黑体字样，对应索恩发明、索罗古德购得版权并公开使用的字体史。",
+     "linked_uids": [
+      "ch08-s37-u19"
+     ]
+    },
+    {
+     "fid": "ch08-s37-f04",
+     "caption_no": "8.11",
+     "caption_line": 326,
+     "caption_quote": "图8.11：文森特·费金斯，四行十二点字体古埃及语。版权信息：Courtesy Newberry Library， Chicago， case\\_wingz\\_40545\\_873\\_02",
+     "image": null,
+     "shows": "费金斯四行十二点埃及体样本，对应埃及体厚实衬线与粗线条陈述。",
+     "linked_uids": [
+      "ch08-s37-u21",
+      "ch08-s37-u22"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "图8.08与图8.11的工作单记录 image=null、asset_exists=false，只有图注文字；正文据文字陈述登记，不声称看见图像。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "图8.08：约翰·巴斯克维尔"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L287把图8.08版权信息与正文「本人是一名观鸟爱好者」接在同一行，L304把「ruggles\\_24\\_01」与「尔斯·狄更斯」接在一起，图注与正文串行。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "本人是一名观鸟爱好者"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "粗黑体的发明归属写作「一般观点认为」，且版权由索罗古德购得、1821年才公开使用；发明者与首次公开使用者不可混写。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "一般观点认为"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s38",
+   "title": "2nd. GRAND SCENE.",
+   "heading_line": 352,
+   "span": [
+    352,
+    357
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s38-u01",
+     "name": "月球与日月食场景",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被排印成海报文字的场景条目，可观看；转写为英文片段，故 pending。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "The Phenomena of the Moon and Eclipses"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s38-u02",
+     "name": "太阳系场景",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被排印成场景条目的展示内容，含行星与卫星运动陈述。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "The whole Solar System. Every Planet and Satellite in Motion"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s38-u03",
+     "name": "彗星出现场景",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "场景条目中明确列出彗星的外观呈现。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "The appearance of Comets"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s38-r01",
+     "subject_uid": "ch08-s38-u02",
+     "predicate": null,
+     "object_uid": "ch08-s38-u01",
+     "direction_basis": "三个场景在同一段传单文字中并列列举，原文没有整体与部分或先后关系。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "The appearance of Comets"
+      }
+     ],
+     "predicate_gap_note": "「场景并列」在受控表无对应谓词；part_of 会补出原文没有的层级。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L354把「3rd. GRAND SCENE.」接在月球场景句末，场景序号被并入正文；英文转写亦有 infantine 等可疑词形。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "familiarised even to infantine Capacity. 3rd. GRAND SCENE."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s39",
+   "title": "4th GRAND SCENE.",
+   "heading_line": 358,
+   "span": [
+    358,
+    369
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s39-u01",
+     "name": "万有引力讲解场景",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "场景条目说明用通俗方式讲解万有引力及潮汐成因。",
+     "evidence": [
+      {
+       "line": 360,
+       "quote": "familiarly explaining the universal Law of Gravitation"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s39-u02",
+     "name": "第五场景：南北天穹",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "以「THE 5th SCENE」引出、描述南北天穹壮丽景象的场景条目。",
+     "evidence": [
+      {
+       "line": 362,
+       "quote": "THE 5th SCENE,"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s39-u03",
+     "name": "赫歇尔宇宙构造",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "场景条目点名 Dr. Herschell 的宇宙构造，转写拼写存疑故 pending。",
+     "evidence": [
+      {
+       "line": 368,
+       "quote": "Dr. Herschell's Construction of the Universe"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s39-r01",
+     "subject_uid": "ch08-s39-u02",
+     "predicate": null,
+     "object_uid": "ch08-s39-u01",
+     "direction_basis": "原文只把第四、第五场景顺序列出，未陈述因果或包含。",
+     "evidence": [
+      {
+       "line": 362,
+       "quote": "THE 5th SCENE,"
+      }
+     ],
+     "predicate_gap_note": "「相邻场景」无正式谓词；successor_of 会误把印刷顺序当作历史继承。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "转写中「The Lectares」「Dr. Herschell's」等拼写异常，且「TO CLOSE WITH」跨行断开，按原文保留不校改。",
+     "evidence": [
+      {
+       "line": 368,
+       "quote": "The Lectares will likewise receive wonderful assistance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s40",
+   "title": "ALL THE SPLENDID SCENERY,",
+   "heading_line": 370,
+   "span": [
+    370,
+    387
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s40-u01",
+     "name": "米诺尔剧院天文学演讲传单",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份、地点与用途的印刷传单，图8.12有图注。",
+     "evidence": [
+      {
+       "line": 376,
+       "quote": "1821年宣传在伦敦米诺尔剧院"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u02",
+     "name": "无衬线字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：仅由无衬线字母构成的字体类别。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "19世纪早期的无衬线字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u03",
+     "name": "1816年卡斯隆样本书",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份、出版者与展示对象的样本书。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "在1816年威廉·卡斯隆的样本书中"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u04",
+     "name": "费金斯1815年埃及体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "作为来源被点名的字体，对无衬线字体产生影响。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "费金斯1815年埃及体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u05",
+     "name": "畸形字体（grotesques）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：索罗古德对无衬线字体的称谓。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "索罗古德称自己的无衬线字体为“畸形字体”"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u06",
+     "name": "空心字",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：字母仅用线条勾勒轮廓的新奇字体。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "字母仅用线条勾勒出轮廓的空心字"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u07",
+     "name": "托斯卡纳体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：衬线在中央处断裂的字体，有出现年份与目录陈述。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "衬线于中央处断裂的托斯卡纳体（Tuscan）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u08",
+     "name": "乡村风格字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：字母看起来像树枝的新奇字体。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "字母看起来像是树枝"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u09",
+     "name": "早期海报排版",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的排版方式：不同字体线条堆叠、垂直轴线串联、字号按重要性决定。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "早期海报的排版特点主要是不同字体的线堆叠"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s40-u10",
+     "name": "木刻雕版",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印图过程；19世纪40年代使用频率增加并改变排版需求。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "随着木刻雕版使用频率的增加"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s40-r01",
+     "subject_uid": "ch08-s40-u02",
+     "predicate": "influenced_by",
+     "object_uid": "ch08-s40-u04",
+     "direction_basis": "原文「表明了该字体受到了费金斯1815年埃及体的影响」。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "表明了该字体受到了费金斯1815年埃及体的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s40-r02",
+     "subject_uid": "ch08-s40-u07",
+     "predicate": null,
+     "object_uid": "ch08-s40-u06",
+     "direction_basis": "空心字、乡村风格字体与托斯卡纳体在同一段中新奇字体清单里并列，原文未说谁源于谁。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体"
+      }
+     ],
+     "predicate_gap_note": "「新奇字体并列」无正式谓词；variant_of 会补出原文没有的派生关系。"
+    },
+    {
+     "rid": "ch08-s40-r03",
+     "subject_uid": "ch08-s40-u03",
+     "predicate": "exemplified_by",
+     "object_uid": "ch08-s40-u02",
+     "direction_basis": "1816年样本书以无衬线字体作为展示实例，样本书承载该字体。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "它以英式埃及体的名义出现在1816年威廉·卡斯隆的样本书中"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s40-r04",
+     "subject_uid": "ch08-s40-u09",
+     "predicate": "uses_procedure",
+     "object_uid": "ch08-s40-u10",
+     "direction_basis": "原文「随着木刻雕版使用频率的增加，排版的需求更受重视」。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "随着木刻雕版使用频率的增加"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s40-f01",
+     "caption_no": "8.12",
+     "caption_line": 376,
+     "caption_quote": "图 8.12:1821年宣传在伦敦米诺尔剧院(Minor Theatre) 举行的天文学演讲传单。",
+     "image": null,
+     "shows": "传单图注说明1821年伦敦米诺尔剧院的天文学演讲宣传，对应不同字号字体堆叠的排版陈述。",
+     "linked_uids": [
+      "ch08-s40-u01",
+      "ch08-s40-u09"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "图8.12只有图注、image=null；传单实样未随工作单提供，shows只描述图注所述内容。",
+     "evidence": [
+      {
+       "line": 376,
+       "quote": "图 8.12:1821年宣传在伦敦米诺尔剧院"
+      }
+     ]
+    },
+    {
+     "kind": "section_kind",
+     "note": "本节开头L372—L378是1821年传单的英文转写，与后面中文论述混排，属传单插页而非纯叙述正文。",
+     "evidence": [
+      {
+       "line": 374,
+       "quote": "BOXES 4a. PIT 3s GAL, 2s."
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "英文传单转写有「Tlekèt」「Loetereià」「plstes」等讹误，不能据此还原原始拼写。",
+     "evidence": [
+      {
+       "line": 374,
+       "quote": "Tlekèt ay be had at the Box Ofice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s41",
+   "title": "威廉·普莱费尔的统计图表",
+   "heading_line": 388,
+   "span": [
+    388,
+    398
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s41-u01",
+     "name": "约瑟夫·普利斯特里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：科学家和神学家，1765年发布第一幅时间线图。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "约瑟夫·普利斯特里(JosephPriestley，1733—1804年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u02",
+     "name": "时间线图",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的图表，按栏目呈现约两千位历史人物生平。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "发布了第一幅时间线图"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u03",
+     "name": "威廉·普莱费尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：曾为瓦特绘图，后成为数据统计图表重要人物。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "威廉·普莱费尔(William Playfair,1759—1823年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u04",
+     "name": "《商业与政治图解》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1786年出版的里程碑式作品，有具体应用场景。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "1786年出版的里程碑式作品《商业与政治图解》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u05",
+     "name": "线性算法",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文明确称之为柱形统计图所用的方法。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "称之为“线性算法”(lineal arithmetic）的柱形统计图"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u06",
+     "name": "柱形统计图",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制、可观看的图形量化方法，有34个柱形的实例陈述。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "柱形图是第一种图形量化方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u07",
+     "name": "詹姆斯·R.贝尼格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，指出时间线对普莱费尔的影响。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "历史学家詹姆斯·R.贝尼格"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u08",
+     "name": "多罗西·L. 罗宾",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，与贝尼格共同指出影响关系。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "多罗西·L. 罗宾(Dorothy L.Robyn）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u09",
+     "name": "《统计学摘要》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1801年出版、用于展示饼状图的作品。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "1801年的《统计学摘要》（StatisticalBreviary）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u10",
+     "name": "饼状图",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制、可观看的图表，用于呈现领土比例。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "饼状图，他在1801年的《统计学摘要》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s41-u11",
+     "name": "扇形图",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "普莱费尔发明的另一种数据呈现图表，被明确列出。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "另外还有扇形图"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s41-r01",
+     "subject_uid": "ch08-s41-u02",
+     "predicate": "influenced",
+     "object_uid": "ch08-s41-u03",
+     "direction_basis": "原文「时间线方法深刻地影响了威廉·普莱费尔」。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "时间线方法深刻地影响了威廉·普莱费尔"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s41-r02",
+     "subject_uid": "ch08-s41-u04",
+     "predicate": "contains",
+     "object_uid": "ch08-s41-u06",
+     "direction_basis": "原文「在……《商业与政治图解》中应用了……柱形统计图」。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "中应用了称之为“线性算法”"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s41-r03",
+     "subject_uid": "ch08-s41-u06",
+     "predicate": "created_by",
+     "object_uid": "ch08-s41-u03",
+     "direction_basis": "原文「普莱费尔保留了创建柱形统计图的原始数据」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "普莱费尔保留了创建柱形统计图的原始数据"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s41-r04",
+     "subject_uid": "ch08-s41-u10",
+     "predicate": "contains",
+     "object_uid": "ch08-s41-u10",
+     "direction_basis": "原文「他在1801年的《统计学摘要》中将其应用于展现……领土比例」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "将其应用于展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s41-r05",
+     "subject_uid": "ch08-s41-u10",
+     "predicate": "created_by",
+     "object_uid": "ch08-s41-u03",
+     "direction_basis": "原文「普莱费尔还发明了另外几种……方法：饼状图」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "普莱费尔还发明了另外几种呈现数据的图表统计方法"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s41-f01",
+     "caption_no": "8.13",
+     "caption_line": 395,
+     "caption_quote": "图 8.13：威廉·普莱费尔，数据统计图表，选自《关于我国农业困境的信》(A letter on our agricultural distresses)，1821年。版权信息: Beinecke Rare Book and Manuscript Library, Yale University",
+     "image": "images/43dd9ac8bf2d6eb682febc9f7460d125a56f517b3b6877f96fa43901b0c4f760.jpg",
+     "shows": "数据统计图表，对应普莱费尔用34个柱形呈现苏格兰与17个贸易伙伴互动的陈述。",
+     "linked_uids": [
+      "ch08-s41-u06",
+      "ch08-s41-u03"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "图8.13图注写图表选自《关于我国农业困境的信》，正文则把柱形图归于1786年《商业与政治图解》；两处出处并置，精读卡不代判。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "图 8.13：威廉·普莱费尔，数据统计图表"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "正文说柱形图「不能用于查找时间和空间数据」，但没有给出图表类型字段来记录这种适用边界，只能写入描述。",
+     "evidence": [
+      {
+       "line": 392,
+       "quote": "不能用于查找时间和空间数据"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s42",
+   "title": "印刷技术",
+   "heading_line": 399,
+   "span": [
+    399,
+    416
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s42-u01",
+     "name": "查尔斯·斯坦霍普勋爵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1799年对印刷机设计作出重大改良。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "查尔斯·斯坦霍普勋爵（Lord CharlesStanhope，1753—1816年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u02",
+     "name": "斯坦霍普印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的铸铁印刷设备，可印双倍纸、单人拉杆操作。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "斯坦霍普（Stanhope）印刷机可以印刷双倍大小的纸张"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u03",
+     "name": "哥伦比亚印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为19世纪60年代前英国标准设备被列出的机器。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "哥伦比亚（Columbian）印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u04",
+     "name": "阿尔比恩印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为标准设备被列出的印刷机器。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "阿尔比恩（Albion）印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u05",
+     "name": "弗雷德里希·康尼格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国印刷匠，发明蒸汽滚筒印刷机。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "德国印刷匠弗雷德里希·康尼格(FriedrichKoenig,1774—1833年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u06",
+     "name": "蒸汽滚筒印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可运行的印刷机器，有每小时一千份的速度陈述。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "康尼格印刷机的印制速度是每小时一千份"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u07",
+     "name": "《泰晤士报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有资助行为与发行量扩张陈述的报纸。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u08",
+     "name": "威廉·柯珀",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：用纸胶模具制作曲面金属铅版。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "威廉·柯珀（William Cowper，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u09",
+     "name": "纸胶模具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、用于制造曲面金属铅版的模具。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "用纸胶模具（papier-màché mold）制作的曲面金属铅版"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u10",
+     "name": "曲面金属铅版",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "包裹圆筒上墨的金属印版，可大幅提高印刷数量。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "制造出金属铅版"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u11",
+     "name": "阿罗斯·塞尼菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：约1796年发明平版印刷技术。",
+     "evidence": [
+      {
+       "line": 409,
+       "quote": "德国演员、剧作家阿罗斯·塞尼菲尔德（Alois Senefelder，1771—1834 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u12",
+     "name": "平版印刷术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印刷过程：在平石板上利用油水相斥压印。",
+     "evidence": [
+      {
+       "line": 411,
+       "quote": "在水平表面进行印刷的技术，即后世所称的平版印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u13",
+     "name": "石版套色印刷术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的多色叠印过程：纸张在不同石板多次印刷。",
+     "evidence": [
+      {
+       "line": 409,
+       "quote": "发明了石版套色印刷术"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u14",
+     "name": "凹版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印刷过程：蚀刻或雕刻凹槽后接触压印。",
+     "evidence": [
+      {
+       "line": 411,
+       "quote": "凹版印刷进行对比"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u15",
+     "name": "约翰·拉斯金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：评论家，1857年发表反对平版印刷的劝词。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "评论家约翰·拉斯金公开发表了一份蕴含偏见的劝词"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s42-u16",
+     "name": "整行铸造排字机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的机器，其发明终结了手工排字阶段。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "排字过程在19世纪末整行铸造排字机发明之前仍靠手工程序解决"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s42-r01",
+     "subject_uid": "ch08-s42-u02",
+     "predicate": "created_by",
+     "object_uid": "ch08-s42-u01",
+     "direction_basis": "原文「查尔斯·斯坦霍普勋爵……对印刷机设计做出重大改良」。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "才对印刷机设计做出重大改良"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s42-r02",
+     "subject_uid": "ch08-s42-u06",
+     "predicate": "created_by",
+     "object_uid": "ch08-s42-u05",
+     "direction_basis": "原文「康尼格……发明的蒸汽滚筒印刷机」。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "发明的蒸汽滚筒印刷机在印刷速度上取得了重大突破"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s42-r03",
+     "subject_uid": "ch08-s42-u06",
+     "predicate": "supported_by",
+     "object_uid": "ch08-s42-u07",
+     "direction_basis": "原文「《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持」。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s42-r04",
+     "subject_uid": "ch08-s42-u10",
+     "predicate": "created_by",
+     "object_uid": "ch08-s42-u08",
+     "direction_basis": "原文「威廉·柯珀用纸胶模具……制作……金属铅版」。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "用纸胶模具（papier-màché mold）制作的曲面金属铅版"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s42-r05",
+     "subject_uid": "ch08-s42-u12",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s42-u11",
+     "direction_basis": "原文「塞尼菲尔德……大约在1796年发明了这项技术」。",
+     "evidence": [
+      {
+       "line": 409,
+       "quote": "大约在1796年发明了这项技术"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s42-r06",
+     "subject_uid": "ch08-s42-u13",
+     "predicate": "derived_from",
+     "object_uid": "ch08-s42-u12",
+     "direction_basis": "原文「其他人在此基础上发明了石版套色印刷术」。",
+     "evidence": [
+      {
+       "line": 409,
+       "quote": "其他人在此基础上发明了石版套色印刷术"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s42-r07",
+     "subject_uid": "ch08-s42-u12",
+     "predicate": "commentary_by",
+     "object_uid": "ch08-s42-u15",
+     "direction_basis": "原文「拉斯金公开发表了一份蕴含偏见的劝词」，评论对象是平版印刷。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "莫让平版印刷品进入你的家门"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单无图，斯坦霍普印刷机、康尼格印刷机、平版与凹版流程均只有文字陈述，无图证。",
+     "evidence": [
+      {
+       "line": 403,
+       "quote": "斯坦霍普（Stanhope）印刷机可以印刷双倍大小的纸张"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L405末「只有其四分之一c」多出孤立字母c，疑为OCR残留；按工作单逐字保留，不改写为句点。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "只有其四分之一c"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「平版印刷」既可指技术过程（工序）又可指印刷物类别，原文在L411明确定义为「在水平表面进行印刷的技术」，故按工序登记。",
+     "evidence": [
+      {
+       "line": 411,
+       "quote": "在水平表面进行印刷的技术"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s43",
+   "title": "欧洲大陆",
+   "heading_line": 417,
+   "span": [
+    417,
+    418
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单标为 empty：本节只有「欧洲大陆」标题，span 内没有任何正文行与图，无可精读陈述，故不建知识元或关系。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s44",
+   "title": "法国",
+   "heading_line": 419,
+   "span": [
+    419,
+    443
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s44-u01",
+     "name": "塞佛尔陶瓷工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有所在地、收归年份、产品与赞助人的制造组织。",
+     "evidence": [
+      {
+       "line": 421,
+       "quote": "距凡尔赛不远的塞佛尔（Sèvres）陶瓷工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u02",
+     "name": "路易十五",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：收归塞佛尔工厂并任命赞助人。",
+     "evidence": [
+      {
+       "line": 421,
+       "quote": "1753年，路易十五将其收为己有"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u03",
+     "name": "麦森工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有成立年份与市场地位的外国工厂。",
+     "evidence": [
+      {
+       "line": 421,
+       "quote": "1710年成立的德国麦森(Meissen）工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u04",
+     "name": "蓬巴杜侯爵夫人",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：路易十五情人、塞佛尔赞助人。",
+     "evidence": [
+      {
+       "line": 423,
+       "quote": "路易十五的情人蓬巴杜侯爵夫人(Mme. de Pompadour)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u05",
+     "name": "弗朗索瓦·布歇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：洛可可派画师，受邀加入塞佛尔工厂。",
+     "evidence": [
+      {
+       "line": 423,
+       "quote": "洛可可派画师弗朗索瓦·布歇"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u06",
+     "name": "艾蒂安-莫里斯·法尔科内",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1757—1766年任雕塑指导师。",
+     "evidence": [
+      {
+       "line": 423,
+       "quote": "雕塑指导师艾蒂安-莫里斯·法尔科内"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u07",
+     "name": "洛可可风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "共享的装饰趣味：华丽材料、异域图案与皇族主顾。",
+     "evidence": [
+      {
+       "line": 425,
+       "quote": "路易十五时期的家具是法国洛可可风格的典型"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u08",
+     "name": "新古典主义风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "取代洛可可的风格，有考古发掘与启蒙思想影响的陈述。",
+     "evidence": [
+      {
+       "line": 427,
+       "quote": "洛可可风格逐渐被新古典主义风格所取代"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u09",
+     "name": "赫库兰尼姆与庞贝古城发掘",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性考古事件，被列为风格转变的部分原因。",
+     "evidence": [
+      {
+       "line": 427,
+       "quote": "受赫库兰尼姆（Herculaneum）和庞贝（Pompeii）古城发掘的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u10",
+     "name": "伏尔泰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：启蒙哲学家，提倡理性和淳朴思想。",
+     "evidence": [
+      {
+       "line": 427,
+       "quote": "伏尔泰（Voltaire)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u11",
+     "name": "德尼·狄德罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：启蒙哲学家，与伏尔泰并列。",
+     "evidence": [
+      {
+       "line": 427,
+       "quote": "德尼·狄德罗（Denis Diderot）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u12",
+     "name": "家具工人（Ebenistes）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的工种：使用框架并以饰面材料或涂漆完成工序。",
+     "evidence": [
+      {
+       "line": 433,
+       "quote": "家具工人（Ebenistes）有时也使用其他供应商提供的框架"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u13",
+     "name": "细木工（Menuisiers）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的工种：制作椅子、镜框、桌脚等雕工物件。",
+     "evidence": [
+      {
+       "line": 433,
+       "quote": "细木工（Menuisiers）属于另一类行会"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u14",
+     "name": "亚当·维斯维勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：路易十六时期知名细木工匠。",
+     "evidence": [
+      {
+       "line": 433,
+       "quote": "亚当·维斯维勒(Adam Weisweiler，1744—1820年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u15",
+     "name": "1798年官方工业博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性事件，有年份、评审团奖项与后续典范陈述。",
+     "evidence": [
+      {
+       "line": 435,
+       "quote": "1798年举办了第一届官方工业博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u16",
+     "name": "工业圣殿",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为博览会设计建造的专有建筑，有名称。",
+     "evidence": [
+      {
+       "line": 435,
+       "quote": "还为此设计建造了一座“工业圣殿”（Temple of Industry）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u17",
+     "name": "尼古拉斯·约瑟夫·古诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法国军事工程师，制造蒸汽三轮车。",
+     "evidence": [
+      {
+       "line": 437,
+       "quote": "尼古拉斯·约瑟夫·古诺(Nicolas-Joseph Cugnot, 1725—1804 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u18",
+     "name": "蒸汽三轮车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的车辆，有双缸蒸汽机与转向轮结构陈述。",
+     "evidence": [
+      {
+       "line": 437,
+       "quote": "制造了被认为是第一辆真正机动车的蒸汽三轮车"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u19",
+     "name": "马克·赛甘",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：悬索桥发明者、锅炉设计者。",
+     "evidence": [
+      {
+       "line": 439,
+       "quote": "马克·赛甘（Marc Séguin Sr.，1786—1875 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u20",
+     "name": "高效率锅炉",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的蒸汽锅炉，有比英国机车锅炉效率更高的陈述。",
+     "evidence": [
+      {
+       "line": 439,
+       "quote": "设计了—种比英国人用在火车头上效率更高的锅炉"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s44-u21",
+     "name": "法国第一条铁路",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的线路，有起讫城市与年份。",
+     "evidence": [
+      {
+       "line": 439,
+       "quote": "从圣埃蒂安（Saint-Ètienne）到里昂（Lyon）的法国第一条铁路"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s44-r01",
+     "subject_uid": "ch08-s44-u04",
+     "predicate": "associated_institution",
+     "object_uid": "ch08-s44-u01",
+     "direction_basis": "原文「她是这家工厂的赞助人」。",
+     "evidence": [
+      {
+       "line": 423,
+       "quote": "她是这家工厂的赞助人"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r02",
+     "subject_uid": "ch08-s44-u05",
+     "predicate": "associated_institution",
+     "object_uid": "ch08-s44-u01",
+     "direction_basis": "原文「都曾受邀加人这家企业」，画家加入工厂。",
+     "evidence": [
+      {
+       "line": 423,
+       "quote": "都曾受邀加人这家企业"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r03",
+     "subject_uid": "ch08-s44-u06",
+     "predicate": "associated_institution",
+     "object_uid": "ch08-s44-u01",
+     "direction_basis": "原文把雕塑指导师与画家并列为受邀加入者。",
+     "evidence": [
+      {
+       "line": 423,
+       "quote": "都曾受邀加人这家企业"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r04",
+     "subject_uid": "ch08-s44-u08",
+     "predicate": "successor_of",
+     "object_uid": "ch08-s44-u07",
+     "direction_basis": "原文「洛可可风格逐渐被新古典主义风格所取代」。",
+     "evidence": [
+      {
+       "line": 427,
+       "quote": "洛可可风格逐渐被新古典主义风格所取代"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r05",
+     "subject_uid": "ch08-s44-u09",
+     "predicate": "influenced",
+     "object_uid": "ch08-s44-u08",
+     "direction_basis": "原文「其原因一部分是受……古城发掘的影响」。",
+     "evidence": [
+      {
+       "line": 427,
+       "quote": "其原因一部分是受赫库兰尼姆"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r06",
+     "subject_uid": "ch08-s44-u18",
+     "predicate": "created_by",
+     "object_uid": "ch08-s44-u17",
+     "direction_basis": "原文「古诺……制造了……蒸汽三轮车」。",
+     "evidence": [
+      {
+       "line": 437,
+       "quote": "制造了被认为是第一辆真正机动车的蒸汽三轮车"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r07",
+     "subject_uid": "ch08-s44-u20",
+     "predicate": "created_by",
+     "object_uid": "ch08-s44-u19",
+     "direction_basis": "原文「马克·赛甘……设计了——种……锅炉」。",
+     "evidence": [
+      {
+       "line": 439,
+       "quote": "设计了—种比英国人用在火车头上效率更高的锅炉"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s44-r08",
+     "subject_uid": "ch08-s44-u21",
+     "predicate": "created_by",
+     "object_uid": "ch08-s44-u19",
+     "direction_basis": "原文「赛甘和其兄弟卡米尔……共同负责建造了……法国第一条铁路」。",
+     "evidence": [
+      {
+       "line": 439,
+       "quote": "共同负责建造了从圣埃蒂安"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s44-f01",
+     "caption_no": "8.14",
+     "caption_line": 430,
+     "caption_quote": "图 8.14：查尔斯·克里桑(Charles Cressent)，松木和橡木饰面的洗脸台，约 1745—1749 年。",
+     "image": "images/7ac24a22195fac454f2856981d5c78e1f25da0ff97c60ca8763828b137cc03d4.jpg",
+     "shows": "松木与橡木饰面洗脸台，对应路易十五时期法国家具的华丽镶嵌技艺陈述。",
+     "linked_uids": [
+      "ch08-s44-u07"
+     ]
+    },
+    {
+     "fid": "ch08-s44-f02",
+     "caption_no": "8.15",
+     "caption_line": 442,
+     "caption_quote": "图 8.15：尼可拉斯·约瑟夫·古诺，第一辆蒸汽机车，1770年。版权信息：Liszt Collection/Alamy",
+     "image": "images/c2f60ccc786028bc9d6d0a17d1ad49abf3c791fd0eecf7ff0ad23576d97160ab.jpg",
+     "shows": "古诺蒸汽车图，对应正文所述用于牵引火炮的蒸汽三轮车。",
+     "linked_uids": [
+      "ch08-s44-u18",
+      "ch08-s44-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "图8.15图注称「第一辆蒸汽机车」，正文称古诺制造的是「蒸汽三轮车」；同一对象的图注命名与正文命名不一致，不代判。",
+     "evidence": [
+      {
+       "line": 437,
+       "quote": "制造了被认为是第一辆真正机动车的蒸汽三轮车"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "家具工人、细木工、装潢工等工种在正文反复出现，但15类无「职业／行会身份」类型；只能作为术语登记工种名称。",
+     "evidence": [
+      {
+       "line": 433,
+       "quote": "还有装潢工（ormemanistes）专门进行私人定制家具的装饰设计"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「皇家收购工厂」「博览会催生建筑」缺少正式谓词，原文分别说「收为己有」与「为此设计建造」，不挪用 commissioned_by。",
+     "evidence": [
+      {
+       "line": 421,
+       "quote": "1753年，路易十五将其收为己有"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s45",
+   "title": "排版与书籍设计",
+   "heading_line": 444,
+   "span": [
+    444,
+    470
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s45-u01",
+     "name": "路易斯·勒内·吕斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：皇家凸模雕刻工，设计诗歌体并出版论著。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "路易斯·勒内·吕斯（LouisRené Luce,1695—1774年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u02",
+     "name": "格朗让皇家罗马体铅字",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为比较基准被命名的铅字，皇室印刷局收购吕斯所有该类铅字。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "菲利普·格朗让的皇家罗马体铅字"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u03",
+     "name": "诗歌体（Types Poétiques）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：吕斯设计、字形修长有张力并流行于诗歌排版的字体。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "在法国得名“诗歌体”（Types Poétiques）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u04",
+     "name": "《论新式排版》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1771年成册、献给路易十五的字体与装饰设计记录。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "命名为《论新式排版》（Essai d'un Nouvelle"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u05",
+     "name": "皮埃尔·西蒙·富尼尔·勒·热纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：排版设计师，发明洛可可装饰字体并统一字号。",
+     "evidence": [
+      {
+       "line": 454,
+       "quote": "皮埃尔·西蒙·富尼尔·勒·热纳(PierreSimon Fournier le Jeune, 1712—1768 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u06",
+     "name": "《排版指南》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1764年出版的巅峰代表作，图8.16有图证。",
+     "evidence": [
+      {
+       "line": 454,
+       "quote": "1764年出版的《排版指南》(Manuel Typographique，图 8.16)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u07",
+     "name": "点制系统",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：用点测量确认字体的标准，后由安布鲁瓦兹改良。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "点制系统（point system)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u08",
+     "name": "迪多家族",
+     "type": "家族",
+     "type_id": "family",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创始人与继承人的印刷出版家族，持续影响法国排版。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "迪多家族的字体和书籍设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u09",
+     "name": "弗朗西斯·迪多",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1713年建立巴黎印刷和图书销售生意。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "弗朗西斯·迪多（François Didot,1689—1757 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u10",
+     "name": "弗朗西斯·安布鲁瓦兹",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：引入光滑纸张并改良点制系统。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "其子弗朗西斯·安布鲁瓦兹(François-Ambroise，1730—1804年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u11",
+     "name": "皮埃尔·莱内",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：安布鲁瓦兹之子，排版优雅。",
+     "evidence": [
+      {
+       "line": 462,
+       "quote": "一个儿子皮埃尔·莱内"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u12",
+     "name": "费明",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：接管父业、设计早期铅版并被任命为监事。",
+     "evidence": [
+      {
+       "line": 467,
+       "quote": "接管其父铸字厂的费明"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u13",
+     "name": "布莱叶文字系统",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：63个字符、每字符一至六个点的盲人文字体系。",
+     "evidence": [
+      {
+       "line": 469,
+       "quote": "一套被普遍采用的盲人文字系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u14",
+     "name": "路易斯·布莱叶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1824年就读盲童学校时发明该系统。",
+     "evidence": [
+      {
+       "line": 469,
+       "quote": "路易斯·布莱叶（Louis Braille，18091852年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s45-u15",
+     "name": "国立盲童学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称与年份的学习机构，布莱叶在此完成发明。",
+     "evidence": [
+      {
+       "line": 469,
+       "quote": "在1824年就读于国立盲童学校时发明了这套体系"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s45-r01",
+     "subject_uid": "ch08-s45-u04",
+     "predicate": "text_author_of",
+     "object_uid": "ch08-s45-u01",
+     "direction_basis": "原文「他将这些资料……记录成册，命名为《论新式排版》」。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "他将这些资料作为字体和装饰设计师的成就记录成册"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s45-r02",
+     "subject_uid": "ch08-s45-u06",
+     "predicate": "text_author_of",
+     "object_uid": "ch08-s45-u05",
+     "direction_basis": "原文「其巅峰代表作是1764年出版的《排版指南》」。",
+     "evidence": [
+      {
+       "line": 454,
+       "quote": "其巅峰代表作是1764年出版的《排版指南》"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s45-r03",
+     "subject_uid": "ch08-s45-u07",
+     "predicate": "derived_from",
+     "object_uid": "ch08-s45-u05",
+     "direction_basis": "原文「他还改良了富尼尔·勒·热纳的版式测量系统和点制系统」。",
+     "evidence": [
+      {
+       "line": 460,
+       "quote": "他还改良了富尼尔·勒·热纳的版式测量系统和点制系统"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s45-r04",
+     "subject_uid": "ch08-s45-u11",
+     "predicate": "member_of",
+     "object_uid": "ch08-s45-u08",
+     "direction_basis": "原文「弗朗西斯·安布罗西有两个儿子。一个儿子皮埃尔·莱内」。",
+     "evidence": [
+      {
+       "line": 462,
+       "quote": "弗朗西斯·安布罗西有两个儿子"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s45-r05",
+     "subject_uid": "ch08-s45-u12",
+     "predicate": "member_of",
+     "object_uid": "ch08-s45-u08",
+     "direction_basis": "原文「接管其父铸字厂的费明」，费明为家族成员。",
+     "evidence": [
+      {
+       "line": 467,
+       "quote": "接管其父铸字厂的费明"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s45-r06",
+     "subject_uid": "ch08-s45-u13",
+     "predicate": "created_by",
+     "object_uid": "ch08-s45-u14",
+     "direction_basis": "原文「路易斯·布莱叶……发明了这套体系」。",
+     "evidence": [
+      {
+       "line": 469,
+       "quote": "在1824年就读于国立盲童学校时发明了这套体系"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s45-r07",
+     "subject_uid": "ch08-s45-u03",
+     "predicate": "derived_from",
+     "object_uid": "ch08-s45-u02",
+     "direction_basis": "原文「他的字体设计相比格朗让的皇家罗马字体更为细长」，方向由比较基准到新字体。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "他的字体设计相比格朗让的皇家罗马字体更为细长"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s45-f01",
+     "caption_no": "8.16",
+     "caption_line": 457,
+     "caption_quote": "图8.16：皮埃尔·西蒙·富尼尔·勒·热纳，《排版指南》，1764年。",
+     "image": "images/f1ba174d82b9e7ca188769f9ea1727b77125ae298b1a5d4897f631d7804cf7b0.jpg",
+     "shows": "《排版指南》书影，对应富尼尔1764年出版的巅峰代表作。",
+     "linked_uids": [
+      "ch08-s45-u06"
+     ]
+    },
+    {
+     "fid": "ch08-s45-f02",
+     "caption_no": "8.17",
+     "caption_line": 465,
+     "caption_quote": "图 8.17：盲文字板，年代不详。版权信息：Stuart Forster/Alamy",
+     "image": "images/014f0e2f1e8e2a0ab12789a5eaf96218a9f0a47e715d19ca68b22d4869d03d33.jpg",
+     "shows": "盲文字板，对应正文所述凸起点供手指滑动阅读的布莱叶体系。",
+     "linked_uids": [
+      "ch08-s45-u13",
+      "ch08-s45-u14"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L448书名在「Essai d'un Nouvelle」处断行，L450才接「Typographie）」；L462在「一个儿子皮埃尔·莱内」后被图8.17插入打断。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "命名为《论新式排版》（Essai d'un Nouvelle"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "吕斯引入法国第一种长体罗马铅字原文写作「据说」，不是确定结论；字体本体仍按有陈述登记，归属保留疑点。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "据说他引入了法国第一种长体罗马铅字"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s46",
+   "title": "德国与奥地利",
+   "heading_line": 471,
+   "span": [
+    471,
+    474
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s46-u01",
+     "name": "英国工业化",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有起点与部门（矿业、纺织、工厂制度）的一次性历史过程。",
+     "evidence": [
+      {
+       "line": 473,
+       "quote": "英国的工业化进程，特别是矿业和纺织生产业的进步"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s46-u02",
+     "name": "工厂制度体系",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的生产组织制度，与矿业、纺织并列为英国工业化内容。",
+     "evidence": [
+      {
+       "line": 473,
+       "quote": "工厂制度体系的建立"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s46-u03",
+     "name": "新的中产阶级",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "无固定组织边界的社会群体，原文说由多种职业者孕育；15类无阶层类型，故 pending。",
+     "evidence": [
+      {
+       "line": 473,
+       "quote": "磨坊主、铁匠、铁路经理、金融从业者和其他职业者孕育出新的中产阶级"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s46-r01",
+     "subject_uid": "ch08-s46-u01",
+     "predicate": "influenced",
+     "object_uid": "ch08-s46-u03",
+     "direction_basis": "原文「对于欧洲大陆上的几乎所有国家都有或多或少的影响」，德国中产阶级出现在影响之下。",
+     "evidence": [
+      {
+       "line": 473,
+       "quote": "对于欧洲大陆上的几乎所有国家都有或多或少的影响"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单没有图，正文所述对象仅能依据文字陈述登记，无图证可核。"
+    },
+    {
+     "kind": "type_gap",
+     "note": "磨坊主、铁匠、铁路经理、金融从业者等职业身份反复出现，15类无「职业／社会角色」类型；「新的中产阶级」也只能以文化类 pending 近似。",
+     "evidence": [
+      {
+       "line": 473,
+       "quote": "磨坊主、铁匠、铁路经理、金融从业者"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s47",
+   "title": "家具",
+   "heading_line": 475,
+   "span": [
+    475,
+    480
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s47-u01",
+     "name": "比德迈厄风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "弥散共享的家具风格，有年代分期、命名来源与民族品格陈述。",
+     "evidence": [
+      {
+       "line": 477,
+       "quote": "有一种比德迈厄风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u02",
+     "name": "帝国风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为影响来源被点名的法国风格，与拿破仑统治期相连。",
+     "evidence": [
+      {
+       "line": 477,
+       "quote": "受到了法国大革命后帝国风格的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u03",
+     "name": "拿破仑一世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1804—1815年皇权统治者。",
+     "evidence": [
+      {
+       "line": 477,
+       "quote": "这与1804年至1815年间拿破仑一世的皇权统治不无关系"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u04",
+     "name": "维也纳",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：奥地利首都，比德迈厄家具制造中心。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "奥地利的首都维也纳"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u05",
+     "name": "丹豪瑟家具厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有厂主、产地、设计图稿与产品线的制造组织。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u06",
+     "name": "约瑟夫·丹豪瑟",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：雕塑家、家具工匠与厂主。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "约瑟夫·丹豪瑟(Joseph Danhauser,1780—1829年）是厂主"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u07",
+     "name": "2500余张设计图稿",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "现存成批图稿，用于说明产品多样性。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "其非凡的多样性体现于现存的2500余张设计图稿中"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s47-u08",
+     "name": "托马斯·齐本德尔工坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称的英国家具工坊，被用作比较对象。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "与英国托马斯·齐本德尔工坊"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s47-r01",
+     "subject_uid": "ch08-s47-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch08-s47-u02",
+     "direction_basis": "原文「其发展一定程度上受到了法国大革命后帝国风格的影响」。",
+     "evidence": [
+      {
+       "line": 477,
+       "quote": "受到了法国大革命后帝国风格的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s47-r02",
+     "subject_uid": "ch08-s47-u05",
+     "predicate": "located_at",
+     "object_uid": "ch08-s47-u04",
+     "direction_basis": "原文「这片区域的家具制造中心是奥地利的首都维也纳」，工厂为当地产量最高者。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "维也纳产量最高的比德迈厄家具制造商"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s47-r03",
+     "subject_uid": "ch08-s47-u06",
+     "predicate": "operates",
+     "object_uid": "ch08-s47-u05",
+     "direction_basis": "原文「约瑟夫·丹豪瑟……是厂主」。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "约瑟夫·丹豪瑟(Joseph Danhauser,1780—1829年）是厂主"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s47-r04",
+     "subject_uid": "ch08-s47-u05",
+     "predicate": null,
+     "object_uid": "ch08-s47-u08",
+     "direction_basis": "原文只说两家工坊「有相似之处，但是有一点突出区别」，是对比而非承继。",
+     "evidence": [
+      {
+       "line": 479,
+       "quote": "与英国托马斯·齐本德尔工坊及其他家具制造商有相似之处"
+      }
+     ],
+     "predicate_gap_note": "「相似而有区别」在受控表无谓词；successor_of 会补出原文没有的先后。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单无图，正文提到的比德迈厄家具与彩图23均不可用，风格判断只能据文字。",
+     "evidence": [
+      {
+       "line": 477,
+       "quote": "它体现了日耳曼民族节制克己的品格"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s48",
+   "title": "排版",
+   "heading_line": 481,
+   "span": [
+    481,
+    484
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s48-u01",
+     "name": "瓦尔鲍姆字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的字体，有两种版本并可能为主流字体。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "略早的瓦尔鲍姆（Walbaum）字体设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s48-u02",
+     "name": "贾斯特斯·埃里希·瓦尔鲍姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：铸字工、字体设计者。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "铸字工贾斯特斯·埃里希·瓦尔鲍姆(Justus Erich Walbaum，1768—1837年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s48-u03",
+     "name": "瓦尔鲍姆罗马体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的字体版本：庄重、粗细笔画差异分明、曲线转笔平缓。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "瓦尔鲍姆罗马体是一种庄重的字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s48-u04",
+     "name": "德文尖角体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1828年前投产的字体版本，有浪漫主义情怀陈述。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "二是1828年前投产的德文尖角体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s48-u05",
+     "name": "比德迈厄风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为比较对象被点名的风格，同样借鉴古典主义。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "瓦尔鲍姆（Walbaum）字体设计跟比德迈厄风格一样都借鉴了古典主义"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s48-u06",
+     "name": "德国浪漫主义情怀",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文引「一位学者所述」作为解释，非确定结论，故 pending。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "它体现出德国的浪漫主义情怀"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s48-r01",
+     "subject_uid": "ch08-s48-u01",
+     "predicate": "created_by",
+     "object_uid": "ch08-s48-u02",
+     "direction_basis": "原文「它是铸字工贾斯特斯·埃里希·瓦尔鲍姆设计的」。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "它是铸字工贾斯特斯·埃里希·瓦尔鲍姆"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s48-r02",
+     "subject_uid": "ch08-s48-u03",
+     "predicate": "part_of",
+     "object_uid": "ch08-s48-u01",
+     "direction_basis": "原文「该字体有两种版本：一是……罗马体」。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "该字体有两种版本"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s48-r03",
+     "subject_uid": "ch08-s48-u04",
+     "predicate": "part_of",
+     "object_uid": "ch08-s48-u01",
+     "direction_basis": "原文「二是1828年前投产的德文尖角体」。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "二是1828年前投产的德文尖角体"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单无图，瓦尔鲍姆罗马体与德文尖角体的字形只能靠描述登记。",
+     "evidence": [
+      {
+       "line": 483,
+       "quote": "瓦尔鲍姆罗马体是一种庄重的字体"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s49",
+   "title": "意大利",
+   "heading_line": 485,
+   "span": [
+    485,
+    486
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单标为 empty：本节只有「意大利」标题，span 内没有正文行，无法建立知识元或关系；后续排版小节另计。"
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s50",
+   "title": "排版",
+   "heading_line": 487,
+   "span": [
+    487,
+    495
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s50-u01",
+     "name": "意大利工业化",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有一次性的进程陈述并与德国比较。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "意大利的工业化进程比德国还要缓慢"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u02",
+     "name": "阿尔都斯·马努蒂乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：16世纪印刷出版传统的引领者。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "16世纪阿尔都斯·马努蒂乌斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u03",
+     "name": "传道议会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有出版计划与宗教传播宗旨的组织。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "传道议会发行了一系列宗教书籍"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u04",
+     "name": "帕尔玛公爵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到可指名的贵族身份，成立私人印刷厂并雇佣博多尼。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "意大利贵族帕尔玛（Parma）公爵成立的私人印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u05",
+     "name": "贾巴蒂斯塔·博多尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印刷匠，设计约300种字体。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "18世纪意大利最著名的印刷匠贾巴蒂斯塔·博多尼"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u06",
+     "name": "帕尔玛公爵皇家出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有管理年份、职责与委托对象的出版机构。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "1768年时，他接手管理帕尔玛公爵皇家出版社直至退休"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u07",
+     "name": "博多尼字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的字体，有粗细反差与上下行拉伸的结构陈述。",
+     "evidence": [
+      {
+       "line": 491,
+       "quote": "1790年左右以其名字命名的罗马字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u08",
+     "name": "《排版指南》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1818年遗作两卷本，图8.18有图证。",
+     "evidence": [
+      {
+       "line": 491,
+       "quote": "命名为《排版指南》（图8.18）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s50-u09",
+     "name": "约翰·巴斯克维尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "作为版面设计影响来源被点名的英国印刷匠。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "他对约翰·巴斯克维尔的留白页面设计很是着迷"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s50-r01",
+     "subject_uid": "ch08-s50-u05",
+     "predicate": "associated_institution",
+     "object_uid": "ch08-s50-u03",
+     "direction_basis": "原文「作为一名年轻人，他曾在传道议会的出版社当学徒」。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "他曾在传道议会的出版社当学徒"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s50-r02",
+     "subject_uid": "ch08-s50-u05",
+     "predicate": "operates",
+     "object_uid": "ch08-s50-u06",
+     "direction_basis": "原文「他接手管理帕尔玛公爵皇家出版社直至退休」。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "他接手管理帕尔玛公爵皇家出版社直至退休"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s50-r03",
+     "subject_uid": "ch08-s50-u07",
+     "predicate": "created_by",
+     "object_uid": "ch08-s50-u05",
+     "direction_basis": "原文「博多尼设计了约300种字体，其中最出名的是……罗马字体」。",
+     "evidence": [
+      {
+       "line": 491,
+       "quote": "博多尼设计了约300种字体"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s50-r04",
+     "subject_uid": "ch08-s50-u07",
+     "predicate": "influenced_by",
+     "object_uid": "ch08-s50-u09",
+     "direction_basis": "原文「跟随巴斯克维尔的脚步，他也在字体中采用了极为明显的粗细笔画反差设计」。",
+     "evidence": [
+      {
+       "line": 491,
+       "quote": "跟随巴斯克维尔的脚步"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s50-r05",
+     "subject_uid": "ch08-s50-u08",
+     "predicate": null,
+     "object_uid": "ch08-s50-u05",
+     "direction_basis": "样本书由遗孀和员工在博多尼去世后出版，作者与出版者不同；原文未把出版者建成可登记单位。",
+     "evidence": [
+      {
+       "line": 491,
+       "quote": "博多尼的遗孀和员工在其去世后于1818年将其遗作"
+      }
+     ],
+     "predicate_gap_note": "「遗作—整理出版者」无正式谓词；published_by 会把作者误写为出版者。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s50-f01",
+     "caption_no": "8.18",
+     "caption_line": 494,
+     "caption_quote": "图8.18：贾巴蒂斯塔·博多尼，《排版指南》，1818年。版权信息：Octavo Corp and the Bridwell Library, SouthernMethodist University",
+     "image": "images/c378e18c8bd2f952dcce079bbcdf166e17ff11afc9f08d4f61ab70f34bb026e8.jpg",
+     "shows": "《排版指南》书影，对应博多尼遗作1818年两卷本出版的陈述。",
+     "linked_uids": [
+      "ch08-s50-u08"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "正文说博多尼的《排版指南》「和之前法国富尼尔·勒·热纳的出版物同名以表敬意」；两书同名，本节对象须靠作者与1818年区分。",
+     "evidence": [
+      {
+       "line": 491,
+       "quote": "和之前法国富尼尔·勒·热纳的出版物同名以表敬意"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L489生卒年写作「17401813年」，缺少连接号；按工作单逐字保留，不补「—」。",
+     "evidence": [
+      {
+       "line": 489,
+       "quote": "Giambattista Bodoni，17401813年"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s51",
+   "title": "俄罗斯",
+   "heading_line": 496,
+   "span": [
+    496,
+    512
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s51-u01",
+     "name": "彼得大帝",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1689年起统治俄罗斯，推动军事工业化。",
+     "evidence": [
+      {
+       "line": 498,
+       "quote": "1689 年彼得大帝(Peter the Great, 16721725年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u02",
+     "name": "波罗的海舰队",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "有舰船来源构成的军事组织；是否具备章程与成员资格未明说。",
+     "evidence": [
+      {
+       "line": 498,
+       "quote": "他们为强大的波罗的海舰队贡献了一半以上的船只"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u03",
+     "name": "冶金工业",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的工业部门，18世纪中期俄罗斯在该领域超越欧洲。",
+     "evidence": [
+      {
+       "line": 500,
+       "quote": "他集中力量发展冶金工业"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u04",
+     "name": "军工厂",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为供应军备而建立的生产场所，有招募工人的陈述。",
+     "evidence": [
+      {
+       "line": 500,
+       "quote": "彼得大帝建立了各式军工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u05",
+     "name": "帝国瓷器工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1749年建成，有首席设计师与产品范围的制造组织。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "才成功建成了帝国瓷器工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u06",
+     "name": "德米特里·维诺格拉多夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄罗斯科学家，建成帝国瓷器工厂。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "俄罗斯科学家德米特里·维诺格拉多夫(Dmitri Vinogradov, 1720—1758年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u07",
+     "name": "雅科夫·拉斯赫特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：受命任工厂首席设计师。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "雅科夫·拉斯赫特（Yakov Rashett,1744—1809 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u08",
+     "name": "约翰·戈特利布·格奥尔基",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德裔大学教授，其民族学研究提供灵感。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "约翰·戈特利布·格奥尔基(Johann Gottlieb Georgi, 17291802年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u09",
+     "name": "尼古拉·皮姆诺夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：皇家瓷器工厂铸模车间主管。",
+     "evidence": [
+      {
+       "line": 504,
+       "quote": "尼古拉·皮姆诺夫(Nikolai Pimenov， 1784—1833 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u10",
+     "name": "古里耶夫西餐具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的成套餐具，有4500件与命名陈述。",
+     "evidence": [
+      {
+       "line": 504,
+       "quote": "正式将其命名为古里耶夫西餐具（Gurievservice)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u11",
+     "name": "黄铜俄式茶壶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的金属器具，有传热结构陈述。",
+     "evidence": [
+      {
+       "line": 506,
+       "quote": "黄铜俄式茶壶是一件进入大众市场的产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u12",
+     "name": "图拉泛京工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "图8.19图注点名的生产企业，有地点与年代。",
+     "evidence": [
+      {
+       "line": 509,
+       "quote": "图 8.19：黄铜俄式水壶，图拉(Tula)泛京（Vankin)工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u13",
+     "name": "伊万·费奥多罗维奇·利西岑",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：早期俄式茶壶制造商。",
+     "evidence": [
+      {
+       "line": 511,
+       "quote": "伊万·费奥多罗维奇·利西岑(Ivan FyodorovichLisitsyn，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s51-u14",
+     "name": "纳扎尔·费奥多罗维奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：利西岑之兄，同为制造商。",
+     "evidence": [
+      {
+       "line": 511,
+       "quote": "和他的兄弟纳扎尔·费奥多罗维奇(Nazar Fyodorovich，生卒年不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s51-r01",
+     "subject_uid": "ch08-s51-u05",
+     "predicate": "created_by",
+     "object_uid": "ch08-s51-u06",
+     "direction_basis": "原文「维诺格拉多夫……才成功建成了帝国瓷器工厂」。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "才成功建成了帝国瓷器工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s51-r02",
+     "subject_uid": "ch08-s51-u07",
+     "predicate": "associated_institution",
+     "object_uid": "ch08-s51-u05",
+     "direction_basis": "原文「受命任职该厂首席设计师」。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "受命任职该厂首席设计师"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s51-r03",
+     "subject_uid": "ch08-s51-u10",
+     "predicate": "created_by",
+     "object_uid": "ch08-s51-u09",
+     "direction_basis": "原文「皮姆诺夫创造了一整套十分正式的西餐具」。",
+     "evidence": [
+      {
+       "line": 504,
+       "quote": "皮姆诺夫创造了一整套十分正式的西餐具"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s51-r04",
+     "subject_uid": "ch08-s51-u08",
+     "predicate": "influenced",
+     "object_uid": "ch08-s51-u10",
+     "direction_basis": "原文「而该教授对俄罗斯民族的人种学研究是他们的灵感来源」。",
+     "evidence": [
+      {
+       "line": 502,
+       "quote": "而该教授对俄罗斯民族的人种学研究是他们的灵感来源"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s51-f01",
+     "caption_no": "8.19",
+     "caption_line": 509,
+     "caption_quote": "图 8.19：黄铜俄式水壶，图拉(Tula)泛京（Vankin)工厂，19 世纪下半叶。",
+     "image": "images/90f2f58ed2b80529a2605559386d47abca69b2792425a67dedfe523cc2dd8127.jpg",
+     "shows": "黄铜俄式水壶图，对应带水龙头与炭火金属管加热的茶壶结构陈述。",
+     "linked_uids": [
+      "ch08-s51-u11",
+      "ch08-s51-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "图8.19图注称「黄铜俄式水壶」，正文称「黄铜俄式茶壶」；同一器物的名称不一致，图注原样保留。",
+     "evidence": [
+      {
+       "line": 506,
+       "quote": "黄铜俄式茶壶是一件进入大众市场的产品"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L506在结构说明前插入「版权信息：RIA Novosti/Alamy」，L511接「底部有水龙头」，图注与正文被版面切开。",
+     "evidence": [
+      {
+       "line": 506,
+       "quote": "版权信息：RIA Novosti/Alamy"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "正文明说利西岑兄弟「并不是这一器物的发明者」；只按已知最早制造商登记，不写成发明人。",
+     "evidence": [
+      {
+       "line": 511,
+       "quote": "而他们并不是这一器物的发明者"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s52",
+   "title": "排版、印刷与出版",
+   "heading_line": 513,
+   "span": [
+    513,
+    520
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s52-u01",
+     "name": "彼得大帝",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：引入国民字母表并创建俄文报纸。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "直到1725年去世时彼得大帝也没能建成瓷器厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u02",
+     "name": "第一本斯拉夫文活字印刷图书",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1491年在克拉科夫印制的图书，有印刷商与字模来源。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "1491年，第一本斯拉夫文活字印刷的图书在克拉科夫"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u03",
+     "name": "第一本斯拉夫文字《圣经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1517—1519年间在布拉格交付印刷的书籍。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "1517年至1519年间，第一本斯拉夫文字的《圣经》在布拉格"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u04",
+     "name": "《使徒行传》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1564年在莫斯科交付印刷的第一本斯拉夫文书籍。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "1564年，第一本斯拉夫文书籍《使徒行传》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u05",
+     "name": "国民字母表",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：1700年引入的简化字母体系，替代古教会斯拉夫语文字。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "引入一种简化的“国民字母表”"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u06",
+     "name": "《新闻》（Vedomosti）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1703年创建的第一份不配插图俄文报纸。",
+     "evidence": [
+      {
+       "line": 517,
+       "quote": "1703年创建并编辑了第一份不配插图的俄文报纸《新闻》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u07",
+     "name": "国立莫斯科印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1533年成立、印制出版《新闻》并出版上百本图书的组织。",
+     "evidence": [
+      {
+       "line": 517,
+       "quote": "1533年成立的国立莫斯科印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s52-u08",
+     "name": "东正教最高教务委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1721年接管印刷厂的最高教务机构。",
+     "evidence": [
+      {
+       "line": 517,
+       "quote": "1721年东正教最高教务委员会（Most Holy Synod）接管"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s52-r01",
+     "subject_uid": "ch08-s52-u05",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s52-u01",
+     "direction_basis": "原文「彼得大帝引入一种简化的『国民字母表』」。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "引入一种简化的“国民字母表”"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s52-r02",
+     "subject_uid": "ch08-s52-u06",
+     "predicate": "created_by",
+     "object_uid": "ch08-s52-u01",
+     "direction_basis": "原文「彼得大帝在1703年创建并编辑了第一份……《新闻》」。",
+     "evidence": [
+      {
+       "line": 517,
+       "quote": "1703年创建并编辑了第一份不配插图的俄文报纸"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s52-r03",
+     "subject_uid": "ch08-s52-u06",
+     "predicate": "published_by",
+     "object_uid": "ch08-s52-u07",
+     "direction_basis": "原文「这份报纸由……国立莫斯科印刷厂印制出版」。",
+     "evidence": [
+      {
+       "line": 517,
+       "quote": "这份报纸由1533年成立的国立莫斯科印刷厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s52-r04",
+     "subject_uid": "ch08-s52-u08",
+     "predicate": null,
+     "object_uid": "ch08-s52-u07",
+     "direction_basis": "原文只说东正教最高教务委员会「接管」，受控表无接管／隶属谓词。",
+     "evidence": [
+      {
+       "line": 517,
+       "quote": "1721年东正教最高教务委员会（Most Holy Synod）接管"
+      }
+     ],
+     "predicate_gap_note": "「机构接管机构」在67条正式谓词里无对应；member_of 会改变原文所述关系。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节工作单无图，活字图书、国民字母表与《新闻》报纸均只有文字陈述。",
+     "evidence": [
+      {
+       "line": 515,
+       "quote": "第一本斯拉夫文活字印刷的图书在克拉科夫"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s53",
+   "title": "北美殖民地和美国",
+   "heading_line": 521,
+   "span": [
+    521,
+    575
+   ],
+   "read": {
+    "paragraphs_read": 20,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s53-u01",
+     "name": "北美殖民地",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：18世纪早期与英国保持政治文化联系的地区。",
+     "evidence": [
+      {
+       "line": 523,
+       "quote": "18世纪早期的北美殖民地仍与英国保持着政治和文化上千丝万缕的联系"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u02",
+     "name": "《独立宣言》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有发表机构与年份的政治文献。",
+     "evidence": [
+      {
+       "line": 531,
+       "quote": "第二届大陆会议发表了《独立宣言》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u03",
+     "name": "《美英巴黎条约》",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "签署于1783年、承认美国独立的条约文书。",
+     "evidence": [
+      {
+       "line": 531,
+       "quote": "签署《美英巴黎条约》（Treaty of Paris)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u04",
+     "name": "美国第一部专利法",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1790年颁布、以保护发明者及其设计为目标的法令。",
+     "evidence": [
+      {
+       "line": 533,
+       "quote": "1790年美国第一部专利法的颁布"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u05",
+     "name": "伊莱·惠特尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：发明轧棉机并改良步枪生产系统。",
+     "evidence": [
+      {
+       "line": 533,
+       "quote": "伊莱·惠特尼(Eli Whitney,1765—1825年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u06",
+     "name": "惠特尼轧棉机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可观看的机器，有旋转圆筒与窄槽金属板结构，图8.20有图证。",
+     "evidence": [
+      {
+       "line": 535,
+       "quote": "惠特尼轧棉机发明于1793年"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u07",
+     "name": "美国制造系统",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：用通用零部件制造、集中资本建设完整产业的方法。",
+     "evidence": [
+      {
+       "line": 544,
+       "quote": "后来被称为“美国制造系统”(American system of manufacture)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u08",
+     "name": "伊莱·特里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：成立合伙企业并用可更换部件生产座钟。",
+     "evidence": [
+      {
+       "line": 546,
+       "quote": "伊莱·特里(Eli Terry，1772—1852年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u09",
+     "name": "木质座钟",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的产品，有年产量陈述。",
+     "evidence": [
+      {
+       "line": 546,
+       "quote": "通过利用可更换部件和机械化技术完善了木质座钟的生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u10",
+     "name": "萨缪尔·柯尔特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：改良通用零部件生产系统的武器制造商。",
+     "evidence": [
+      {
+       "line": 548,
+       "quote": "萨缪尔·柯尔特(Samuel Colt, 1814—1862 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u11",
+     "name": "左轮手枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动、可观看的武器，有弹药转轮自动旋转结构，图8.21有图证。",
+     "evidence": [
+      {
+       "line": 548,
+       "quote": "他的产品是一种左轮手枪"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u12",
+     "name": "杰斯罗·伍德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为铸铁犁申请专利。",
+     "evidence": [
+      {
+       "line": 550,
+       "quote": "杰斯罗·伍德（Jethro Wood"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u13",
+     "name": "铸铁犁",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的农具，使用标准化通用部件。",
+     "evidence": [
+      {
+       "line": 552,
+       "quote": "为一种使用标准化通用部件制造的铸铁犁申请了专利"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u14",
+     "name": "奥贝德·赫西",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1833年独立生产收割机。",
+     "evidence": [
+      {
+       "line": 552,
+       "quote": "奥贝德·赫西（ObedHussey，1792—1860年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u15",
+     "name": "赛勒斯·麦克尔米克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1834年申请收割机型号专利并开设工厂。",
+     "evidence": [
+      {
+       "line": 552,
+       "quote": "赛勒斯·麦克尔米克(Cyrus McCormicj，18091884 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u16",
+     "name": "谷物收割机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的农业机械，有节省劳动力与扩大种植面积陈述，图8.22有图证。",
+     "evidence": [
+      {
+       "line": 552,
+       "quote": "谷物收割机是一种更为节省劳动力的机器"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u17",
+     "name": "“约翰公牛号”机车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1831年引进的机车，有排障器本土化改良陈述。",
+     "evidence": [
+      {
+       "line": 561,
+       "quote": "1831年引进的著名“约翰公牛号”（John Bull）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u18",
+     "name": "马蒂亚斯·威廉·鲍德温",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：创办成功机车制造企业。",
+     "evidence": [
+      {
+       "line": 561,
+       "quote": "马蒂亚斯·威廉·鲍德温（MatthiasWilliam Baldwin， 1795—1866 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u19",
+     "name": "罗伯特·富尔顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术家和发明家，设计第一艘商用蒸汽轮船。",
+     "evidence": [
+      {
+       "line": 565,
+       "quote": "罗伯特·富尔顿（Robert Fulton，1765—1815年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u20",
+     "name": "“克莱蒙特号”蒸汽轮船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、可移动的船，有纽约至奥尔巴尼航行时间陈述，图8.23有图证。",
+     "evidence": [
+      {
+       "line": 565,
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）从纽约出发"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u21",
+     "name": "美国制造商协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1816年成立、促进制造商等群体合作的组织。",
+     "evidence": [
+      {
+       "line": 572,
+       "quote": "美国制造商协会（AmericanSociety of Domestic Manufacture)在纽约成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u22",
+     "name": "美国纽约城市学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1830年设立、办展览并拥有图书馆和模型收藏的机构。",
+     "evidence": [
+      {
+       "line": 572,
+       "quote": "设立于1830年的美国纽约城市学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u23",
+     "name": "新英格兰制造与机械艺术促进会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1826年成立、办展览并授奖的组织。",
+     "evidence": [
+      {
+       "line": 572,
+       "quote": "1826年，新英格兰制造与机械艺术促进会"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u24",
+     "name": "《美国设计艺术的起源与发展史》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1834年出版、有作者与设计定义引文的书籍。",
+     "evidence": [
+      {
+       "line": 574,
+       "quote": "1834年出版的《美国设计艺术的起源与发展史》"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u25",
+     "name": "威廉·邓拉普",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：该书作者，引文中说明机械艺术与艺术设计关系。",
+     "evidence": [
+      {
+       "line": 574,
+       "quote": "威廉·邓拉普（Willian Dunlap）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s53-u26",
+     "name": "亨利·克莱",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：创造「美国制造系统」一词的政治家。",
+     "evidence": [
+      {
+       "line": 544,
+       "quote": "而创造该名词的政治家亨利·克莱"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s53-r01",
+     "subject_uid": "ch08-s53-u06",
+     "predicate": "created_by",
+     "object_uid": "ch08-s53-u05",
+     "direction_basis": "原文「惠特尼轧棉机发明于1793年」。",
+     "evidence": [
+      {
+       "line": 535,
+       "quote": "惠特尼轧棉机发明于1793年"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s53-r02",
+     "subject_uid": "ch08-s53-u07",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s53-u26",
+     "direction_basis": "原文「创造该名词的政治家亨利·克莱」。",
+     "evidence": [
+      {
+       "line": 544,
+       "quote": "而创造该名词的政治家亨利·克莱"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s53-r03",
+     "subject_uid": "ch08-s53-u11",
+     "predicate": "created_by",
+     "object_uid": "ch08-s53-u10",
+     "direction_basis": "原文「他的产品是一种左轮手枪」「柯尔特系统应用了……大规模生产方式」。",
+     "evidence": [
+      {
+       "line": 548,
+       "quote": "他的产品是一种左轮手枪"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s53-r04",
+     "subject_uid": "ch08-s53-u16",
+     "predicate": "created_by",
+     "object_uid": "ch08-s53-u15",
+     "direction_basis": "原文「麦克尔米克于次年为自己的收割机型号申请了专利」。",
+     "evidence": [
+      {
+       "line": 552,
+       "quote": "麦克尔米克于次年为自己的收割机型号申请了专利"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s53-r05",
+     "subject_uid": "ch08-s53-u20",
+     "predicate": "created_by",
+     "object_uid": "ch08-s53-u19",
+     "direction_basis": "原文「富尔顿……成功设计出第一艘商用蒸汽轮船」及「富尔顿的『克莱蒙特号』」。",
+     "evidence": [
+      {
+       "line": 565,
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）从纽约出发"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s53-r06",
+     "subject_uid": "ch08-s53-u24",
+     "predicate": "text_author_of",
+     "object_uid": "ch08-s53-u25",
+     "direction_basis": "原文「正如威廉·邓拉普……在其1834年出版的……一书中所宣称的」。",
+     "evidence": [
+      {
+       "line": 574,
+       "quote": "威廉·邓拉普（Willian Dunlap）"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s53-r07",
+     "subject_uid": "ch08-s53-u21",
+     "predicate": null,
+     "object_uid": "ch08-s53-u23",
+     "direction_basis": "三个民间组织在同一段中并列成立与活动，原文未说隶属或先后承继。",
+     "evidence": [
+      {
+       "line": 572,
+       "quote": "1826年，新英格兰制造与机械艺术促进会"
+      }
+     ],
+     "predicate_gap_note": "「同类组织并列」无正式谓词；predecessor_of 会补出原文没有的继承。"
+    },
+    {
+     "rid": "ch08-s53-r08",
+     "subject_uid": "ch08-s53-u06",
+     "predicate": "influenced",
+     "object_uid": "ch08-s53-u16",
+     "direction_basis": "原文「收割机节省了大量劳动力，这与惠特尼轧棉机提高了生产力的效果类似」。",
+     "evidence": [
+      {
+       "line": 554,
+       "quote": "这与惠特尼轧棉机提高了生产力的效果类似"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s53-f01",
+     "caption_no": "8.20",
+     "caption_line": 529,
+     "caption_quote": "图 8.20：伊莱·惠特尼，轧棉机，1793年。版权信息：Mary Evans Picture Library/Alamy隶主进行黑奴贩卖的基础。",
+     "image": "images/cc4e06ef9e5bbd97beb64fbbe8728212de1e87fd469883a352a847986ca97b04.jpg",
+     "shows": "轧棉机图，对应旋转圆筒金属丝弯钩与窄槽金属板的结构陈述。",
+     "linked_uids": [
+      "ch08-s53-u06",
+      "ch08-s53-u05"
+     ]
+    },
+    {
+     "fid": "ch08-s53-f02",
+     "caption_no": "8.21",
+     "caption_line": 540,
+     "caption_quote": "图8.21：萨缪尔·柯尔特，左轮手枪，1840年。版权信息：The Print Collector/Alamy",
+     "image": "images/5ce53fa6169ce89989fbd038cc7839e0279f2b2db0d5e54ef4795e5033f36f90.jpg",
+     "shows": "柯尔特左轮手枪图，对应弹药转轮击发后自动旋转的产品陈述。",
+     "linked_uids": [
+      "ch08-s53-u11",
+      "ch08-s53-u10"
+     ]
+    },
+    {
+     "fid": "ch08-s53-f03",
+     "caption_no": "8.22",
+     "caption_line": 559,
+     "caption_quote": "图8.22：赛勒斯·麦克尔米克，谷物收割机，1831年。版权信息：The Print Collector/Alamy",
+     "image": "images/8b1f413ceaa6755714ca8c63ca7ae9c2d84540aea50bd371eec7debcf8f4867a.jpg",
+     "shows": "麦克尔米克谷物收割机图，对应其1834年申请型号专利后的产品陈述。",
+     "linked_uids": [
+      "ch08-s53-u16",
+      "ch08-s53-u15"
+     ]
+    },
+    {
+     "fid": "ch08-s53-f04",
+     "caption_no": "8.23",
+     "caption_line": 568,
+     "caption_quote": "图 8.23：罗伯特·富尔顿，“克莱蒙特号”，蒸汽轮船，约1807年。版权信息：liszt Collection/Alamy",
+     "image": "images/776911ccf10b4a93a418eff97588c27ca797789981595c6e327ccbe18ab33b71.jpg",
+     "shows": "「克莱蒙特号」蒸汽轮船图，对应纽约至奥尔巴尼32小时航行的陈述。",
+     "linked_uids": [
+      "ch08-s53-u20",
+      "ch08-s53-u19"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "南方种植园工匠多为奴隶，原文说「大部分工匠的身份是奴隶」；15类无「身份／法律地位」类型，人物类型也不适合登记群体身份。",
+     "evidence": [
+      {
+       "line": 523,
+       "quote": "在南方，大部分工匠的身份是奴隶"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "图8.20图注末尾混入正文「隶主进行黑奴贩卖的基础。」；L550—L552的「杰斯罗·伍德／1774—1834年）」被页面切断，不补字。",
+     "evidence": [
+      {
+       "line": 529,
+       "quote": "图 8.20：伊莱·惠特尼，轧棉机，1793年"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "古诺式表述在外章有「被认为是」限定；本节对轧棉机专利侵犯、收割机竞争胜出均用事实陈述，但生产系统名称的生成者明确为亨利·克莱。",
+     "evidence": [
+      {
+       "line": 544,
+       "quote": "而创造该名词的政治家亨利·克莱"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch08-s54",
+   "title": "传单、海报与木制活字",
+   "heading_line": 576,
+   "span": [
+    576,
+    605
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch08-s54-u01",
+     "name": "传单",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "薄页印刷广告载体，有插图、排版与流通陈述。",
+     "evidence": [
+      {
+       "line": 578,
+       "quote": "大部分传单用木刻雕版印刷插图"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u02",
+     "name": "特粗体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：19世纪早期传单倾向使用的粗重字体。",
+     "evidence": [
+      {
+       "line": 578,
+       "quote": "这些传单倾向于使用特粗体"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u03",
+     "name": "展示型字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "作为来源被点名的字体类别，与费金斯、索罗古德相连。",
+     "evidence": [
+      {
+       "line": 578,
+       "quote": "早期展示型字体结合起来使用"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u04",
+     "name": "《冲向堪萨斯》传单",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "图8.24图注点名的单面广告传单，有作者与年份。",
+     "evidence": [
+      {
+       "line": 591,
+       "quote": "图 8.24：本杰明·辛格尔顿(Benjamin Singleton)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u05",
+     "name": "本杰明·辛格尔顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：传单作者。",
+     "evidence": [
+      {
+       "line": 591,
+       "quote": "本杰明·辛格尔顿(Benjamin Singleton)"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u06",
+     "name": "木制活字",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可排列使用的活字，几乎可制作任何字号。",
+     "evidence": [
+      {
+       "line": 593,
+       "quote": "世纪早期木刻活字的发展则是排版领域的一项重大进步"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u07",
+     "name": "P.T. 巴纳姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：马戏团商业大亨，扩大海报图片尺寸。",
+     "evidence": [
+      {
+       "line": 593,
+       "quote": "马戏团商业大亨P.T. 巴纳姆（P.TBarnum）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u08",
+     "name": "达利斯·威尔斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：纽约活字雕刻师，出版第一份木刻活字目录。",
+     "evidence": [
+      {
+       "line": 595,
+       "quote": "纽约的达利斯·威尔斯（Darius"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u09",
+     "name": "侧边刳铣机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被发明的机器，可高速切割字模。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "当他发明的侧边刳铣机"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u10",
+     "name": "威廉·莱文沃斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1834年引入比例画图仪。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "威廉·莱文沃斯（William Leavenworth,1799—1860年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u11",
+     "name": "比例画图仪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1834年引入的器械，与侧边刳铣机配合生产规格统一活字。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "1834年引入的比例画图仪"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u12",
+     "name": "汉密尔顿制造公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "图8.25图注点名的活字样本制造商。",
+     "evidence": [
+      {
+       "line": 598,
+       "quote": "图 8.25：木刻字体样本，汉密尔顿制造公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u13",
+     "name": "威廉·佩吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印刷商、制造商和字体设计师。",
+     "evidence": [
+      {
+       "line": 604,
+       "quote": "威廉·佩吉（William Page，1829—1906年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch08-s54-u14",
+     "name": "第一份木刻活字目录",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1828年出版，列举木刻活字优点的目录。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "于1828年出版了历史上已知的第一份木刻活字目录"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch08-s54-r01",
+     "subject_uid": "ch08-s54-u04",
+     "predicate": "created_by",
+     "object_uid": "ch08-s54-u05",
+     "direction_basis": "图8.24图注把《冲向堪萨斯》归于本杰明·辛格尔顿。",
+     "evidence": [
+      {
+       "line": 591,
+       "quote": "图 8.24：本杰明·辛格尔顿(Benjamin Singleton)"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s54-r02",
+     "subject_uid": "ch08-s54-u09",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s54-u08",
+     "direction_basis": "原文「当他发明的侧边刳铣机……相结合后」。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "当他发明的侧边刳铣机"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s54-r03",
+     "subject_uid": "ch08-s54-u11",
+     "predicate": "introduced_by",
+     "object_uid": "ch08-s54-u10",
+     "direction_basis": "原文「威廉·莱文沃斯……1834年引入的比例画图仪」。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "1834年引入的比例画图仪"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s54-r04",
+     "subject_uid": "ch08-s54-u14",
+     "predicate": "text_author_of",
+     "object_uid": "ch08-s54-u08",
+     "direction_basis": "原文「威尔斯……于1828年出版了……木刻活字目录」。",
+     "evidence": [
+      {
+       "line": 600,
+       "quote": "于1828年出版了历史上已知的第一份木刻活字目录"
+      }
+     ]
+    },
+    {
+     "rid": "ch08-s54-r05",
+     "subject_uid": "ch08-s54-u14",
+     "predicate": "associated_institution",
+     "object_uid": "ch08-s54-u12",
+     "direction_basis": "原文「在威尔斯、J.爱德华多·汉密尔顿和其他制造商推出的早期活字目录中」。",
+     "evidence": [
+      {
+       "line": 602,
+       "quote": "J.爱德华多·汉密尔顿（J.Edward Hamilton）和其他制造商"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch08-s54-f01",
+     "caption_no": "8.24",
+     "caption_line": 591,
+     "caption_quote": "图 8.24：本杰明·辛格尔顿(Benjamin Singleton)，《冲向堪萨斯》(Ho for Kansas)，单面广告传单，1878 年。版权信息：Everett Collection Historical/Alamy",
+     "image": null,
+     "shows": "《冲向堪萨斯》单面广告传单，对应1878年本杰明·辛格尔顿的作品陈述。",
+     "linked_uids": [
+      "ch08-s54-u04",
+      "ch08-s54-u05"
+     ]
+    },
+    {
+     "fid": "ch08-s54-f02",
+     "caption_no": "8.25",
+     "caption_line": 598,
+     "caption_quote": "图 8.25：木刻字体样本，汉密尔顿制造公司，1899—1900 年。版权信息：Unicorn Graphics",
+     "image": "images/3320f47f94f47aa8cfe816fb5fe91c59fb7b85efb0d1cec78170ebbab6ced3c0.jpg",
+     "shows": "汉密尔顿制造公司的木刻字体样本，对应阔体与长体创新形态的陈述。",
+     "linked_uids": [
+      "ch08-s54-u06",
+      "ch08-s54-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "图8.24只有图注、image=null；广告传单实样不可用，shows只写图注所述内容。",
+     "evidence": [
+      {
+       "line": 591,
+       "quote": "图 8.24：本杰明·辛格尔顿"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L580以「但19」断行、L593接「世纪早期」，L595以「达利斯·威尔斯（Darius」断行、L600接「Wells,1800—1875年）」；不补字、不跨行建证据。",
+     "evidence": [
+      {
+       "line": 580,
+       "quote": "尽管18世纪美国的印刷业波澜不惊，但19"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "标题写「木制活字」，正文写「木刻活字」，图8.25写「木刻字体样本」；三种叫法并存，按各自原文保留。",
+     "evidence": [
+      {
+       "line": 593,
+       "quote": "世纪早期木刻活字的发展则是排版领域的一项重大进步"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

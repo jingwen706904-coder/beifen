@@ -1,0 +1,408 @@
+{
+ "type_candidates": [
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "鸟眼枫木",
+    "problem": "图注即材料名（571—573行），但材料不在允许类型表内；若强行归为“作品”会与“枫木饰面家具”重复，归为“术语”又与既有术语（如玻璃画）粒度不一。",
+    "suggest": "不建议单列 unit：作“术语·材料”候选取值登记，或在具体家具作品中作为 material 字段值；若第四步建材料词表，则并入缺口池统一处理。",
+    "evidence": {
+     "line": 573,
+     "contains": "鸟眼枫木是其中一种"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  },
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "檀木",
+    "problem": "591行整条图注以木材品种立题，正文实为“以檀木天然纹理作饰面”的手法描述；材料与工序混于同一图注。",
+    "suggest": "材料（檀木）作材质字段或缺口池；“以檀木天然纹理作装饰薄木板”的饰面手法可考虑并入“镶嵌/饰面”工序族，不另立作品元。",
+    "evidence": {
+     "line": 591,
+     "contains": "以檀木的天然纹理作为家具装饰的手段"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  },
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "胶合板",
+    "problem": "626行标题为新材料名，配图却是“桌面细节”，既非可命名的作品，也不是纯工艺，材料属性最突出。",
+    "suggest": "按“材料”处理：进第四步缺口池（与鸟眼枫木、檀木同池），在相关家具条目中作材质字段；“人造合成、便利性”的评断可引为材料观念的证据。",
+    "evidence": {
+     "line": 626,
+     "contains": "胶合板作为新式材料之一，受到设计师的青睐"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  },
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "装饰玻璃（蚀刻玻璃）",
+    "problem": "596—598行的图注讲碗橱门上的蚀刻玻璃，兼具材料（玻璃）与工艺（蚀刻）双重身份，与540、610行的“玻璃画”易混。",
+    "suggest": "不入独立类型：作碗橱门类作品的材质字段；若要立目，归入“玻璃装饰工艺”术语族并注明与 verre-eglomise 的区别（蚀刻/隐私功能 vs 背面绘画）。",
+    "evidence": {
+     "line": 598,
+     "contains": "这是一款装饰在碗橱门上的蚀刻玻璃"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  },
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "胶木（Bakelite）",
+    "problem": "503行以“替代物”身份出现（替代硬质橡胶、紫胶，乃至在拉手中替代黑檀木），是材料而非作品；其历史意义在于替代关系。",
+    "suggest": "不单列：作为“塑料”材料条目的子项/别名处理，或在相关器物（如抽屉拉手）中作材质字段；替代关系宜用 relations 表达。",
+    "evidence": {
+     "line": 503,
+     "contains": "胶木最初是被作为硬质橡胶和紫胶（Shellac）的替代物使用的"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  },
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "塑料",
+    "problem": "516行围绕塑料展开的是价值判断（诚实性、美的真实性、廉价便利），材料本身无类型可归；若按材料建元，会把观念史内容降格为材质条目。",
+    "suggest": "材料本体不入类型；已把其论争提炼为观念元 plastic-authenticity-debate，把“萧条之子”提炼为术语元。塑料作为材质字段与缺口池条目保留。",
+    "evidence": {
+     "line": 516,
+     "contains": "各种塑料被用来作为木材和金属材料在装饰方面的替代品"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  },
+  {
+   "kind": "type_candidate",
+   "name": "材料（material）",
+   "case": {
+    "object": "象牙",
+    "problem": "564—566行标题为“象牙镶嵌”，正文讲木桌边缘的象牙装饰；象牙是材料，镶嵌是工艺，两者共用一条图注。",
+    "suggest": "材料（象牙）作材质字段/缺口池；“象牙镶嵌”若立目应按“工序”，并注意与胶木替代黑檀木一类“替代关系”形成对照。",
+    "evidence": {
+     "line": 566,
+     "contains": "镶嵌有几何形象牙装饰"
+    }
+   },
+   "threshold": "L535",
+   "note": "本书材料条目多（鸟眼枫木、檀木、胶合板、装饰玻璃、塑料/胶木等），同类已攒够；但新增类型须用户裁决，第一步注册表不动。"
+  }
+ ],
+ "field_candidates": [
+  {
+   "kind": "field_candidate",
+   "case": {
+    "object": "卡地亚 1925 年饰品（第 150 行）",
+    "problem": "与 1927 年「埃及神庙门钟」同属卡地亚埃及风格饰品，材料、馆藏与来源判断的叙述高度同构，容易被误并为同一件作品。",
+    "suggest": "应作为独立「作品」另立单元（金、铝、钻石、骨、玛瑙、甲壳；现藏瑞士日内瓦卡地亚藏品部）；本节受单元数量与任务范围限制只列 1927 年门钟。",
+    "evidence": {
+     "line": 150,
+     "contains": "法国卡地亚公司1925年出品的饰品"
+    }
+   },
+   "threshold": "L536"
+  },
+  {
+   "kind": "field_candidate",
+   "case": {
+    "object": "图坦卡蒙墓宝藏现场照片（第 135 行）",
+    "problem": "相片是被制作、可观看的可移动影像（作品），又带「现场拍摄、时为 1926 年 10 月」的一次性事件属性，并有纽约大都会艺术博物馆馆藏信息。",
+    "suggest": "按「作品」（摄影）处理；因与「墓室」图注同源，本节并入 figure 说明而不单列单元。",
+    "evidence": {
+     "line": 135,
+     "contains": "现场拍摄，时为1926年10月"
+    }
+   },
+   "threshold": "L536"
+  }
+ ],
+ "predicate_gaps": [
+  {
+   "kind": "predicate_gap",
+   "predicate": "出现于",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "分期对应",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "归纳自",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "发现",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "取用纹样与柱式于",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "外观模仿",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "代表人物（表现具体形态的思路）",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "代表人物（抽象构造的思路）",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "师从",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "发轫于",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "催生名称",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "提供形式养料",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "被称",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "突破",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "用于",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "反对理论总结（“严禁与驾驶员闲谈”）",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "以……为依据",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "采用",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "戏称",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "构成背景",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  },
+  {
+   "kind": "predicate_gap",
+   "predicate": "部分实现",
+   "count": 1,
+   "threshold": "L537",
+   "note": "未映射到受控谓词表；需 Agent 语义复核后再定，不自动造词。"
+  }
+ ],
+ "figure_rules": [
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "龙袍（服饰图样）",
+    "problem": "图注在第 17 行，超出本节 20–61 行允许引用范围；本节正文只概括提及皇帝服饰细节。",
+    "suggest": "不单独立卡；其影响归入「龙图腾」条目说明，材料为云锦、藏于 V&A 等事实待以第一节范围外材料另行处理",
+    "evidence": {
+     "line": 39,
+     "contains": "古代皇帝服饰的很多细节"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "壁饰（局部）",
+    "problem": "图注题名为「壁饰（局部）」，实际指玛雅剧院的外墙装饰，难以判定应作为独立「作品」还是建筑装饰构件。",
+    "suggest": "不单列为作品单元，归入「玛雅剧院」建筑的外墙装饰说明；图注标题保留为图名。",
+    "evidence": {
+     "line": 196,
+     "contains": "玛雅剧院之外墙"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "亨利·摩尔的代表作品（《国王与王后》《斜倚像一》等）",
+    "problem": "原文列举多件作品的材质与收藏／放置地点，但均为一句话带过，未展开形制与图像信息。",
+    "suggest": "不逐件单列作品单元，作品清单保留在「亨利·摩尔」条目正文；引用时严格照录原文给出的材质与地点。",
+    "evidence": {
+     "line": 219,
+     "contains": "主要作品有《国王与王后》"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "金字塔（图注题名）",
+    "problem": "图注题名作「金字塔」，正文却称「古代神庙遗址」，二者指同一处遗存，题名与对象类型不一致。",
+    "suggest": "按「建筑」收录为奇钦伊察古代神庙遗址，图注题名保留为图名，不另立「金字塔」条目。",
+    "evidence": {
+     "line": 166,
+     "contains": "古代神庙遗址"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "波丘尼第288行图注所示青铜雕塑",
+    "problem": "图注仅描述\"人体在空中飞越或滑翔\"的形态、1913年浇铸与泰特收藏，未标标题；第297行另称其雕塑以《空间中连续不断的独特形态》最为著名，二者是否同一件原文未明言。",
+    "suggest": "不作同一性断言：图注按\"波丘尼青铜雕塑（未标名）\"记录；若须作品条目，另据权威资料核实后再合并。",
+    "evidence": {
+     "line": 288,
+     "contains": "波丘尼 1912 年创作的未来主义青铜雕塑"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "《陶器工场》与基塞拉羊毛挂毯（第250—254行）",
+    "problem": "图注标题为《陶器工场》（Pottery），紧接的描述却是捷克设计师基塞拉1925年的羊毛挂毯、藏布拉格装饰艺术博物馆，标题与描述不对应，疑为版式/OCR错位；且内容与本节\"未来\"情结无关。",
+    "suggest": "不纳入本节知识元；若需入库，须核实作品名与作者，并归入装饰艺术（挂毯/捷克设计）相关章节。",
+    "evidence": {
+     "line": 254,
+     "contains": "捷克设计师基塞拉（František Kysela，1881—1941）的羊毛挂毯"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "织毯",
+    "problem": "图注标题为“织毯”，正文却称其为“丝织品”，且“20世纪早期发掘”与“古代/古典”的时间定位存在张力；作为“作品”时缺作者、缺专名。",
+    "suggest": "按“作品”收录，标题沿用图注“织毯”，描述严格照抄“丝织品”与“20世纪早期在非洲刚果地区发掘”，不补作者与专名。",
+    "evidence": {
+     "line": 356,
+     "contains": "丝织品"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "面具",
+    "problem": "图注称“古代仿生面具”，332行正文又称“木雕面具等原始艺术作品”来自加蓬、刚果、尼日利亚，而图注说出土于“非洲西海岸地区”，地域口径不完全一致；类型上也可归“文化”器物。",
+    "suggest": "按“作品”收录，地域表述分引两处原文（图注西海岸／正文加蓬、刚果、尼日利亚），不做统一改写。",
+    "evidence": {
+     "line": 370,
+     "contains": "古代仿生面具"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "招贴画（德梅耶摄“伊丽莎白·雅顿”广告人像）",
+    "problem": "图注标题作“招贴画”，但正文说明是银盐感光照片的广告人像摄影，且内容属装饰艺术摄影，与本小节“立体”思维无文本关联，疑为跨节插页。",
+    "suggest": "仅作 figures 收录（card_slug 留空），不单立知识元；如需著录，应转交装饰艺术摄影/招贴相关章节，类型取“作品”而非“出版物”。",
+    "evidence": {
+     "line": 382,
+     "contains": "银盐感光照片"
+    }
+   }
+  },
+  {
+   "kind": "figure_rule",
+   "case": {
+    "object": "《阳光》(Sunray) 花瓶",
+    "problem": "图注位于本节行范围内（419—420行），但对象是英国陶艺师克里夫（Clarice Cliff, 1899—1972）设计、藏于V&A的陶瓷花瓶，与本节抽象点线面主题无关，疑为跨节插页。",
+    "suggest": "不计入本节 figures/units，交由上节或装饰艺术相关章节处理；若父级要求全量收图，再补录。",
+    "evidence": {
+     "line": 420,
+     "contains": "英国陶艺师克里夫（Clarice Cliff，1899—1972）设计的花瓶"
+    }
+   }
+  }
+ ]
+}

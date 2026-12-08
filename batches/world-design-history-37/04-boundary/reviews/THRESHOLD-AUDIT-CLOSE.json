@@ -1,0 +1,40 @@
+{
+ "new_type": {
+  "candidates": 220,
+  "distinct_notes": 220,
+  "rule": "新类型先入 Other 池，攒够同类再涌现，不得为单个案例新增",
+  "gate_20": true,
+  "status": "reassessment_only",
+  "promoted": 0
+ },
+ "new_field": {
+  "candidates": 57,
+  "distinct_notes": 57,
+  "rule": "字段缺口攒够 ≥5 个对象再转正",
+  "gate_5": true,
+  "status": "reassessment_only",
+  "promoted": 0
+ },
+ "new_predicate": {
+  "candidates": 290,
+  "distinct_notes": 287,
+  "rule": "谓词缺口攒够 ≥5 条或跨 3 来源再评估",
+  "gate_5": true,
+  "distinct_chapters": 34,
+  "gate_3_sources": true,
+  "status": "reassessment_only",
+  "promoted": 0
+ },
+ "ku_20_batch": {
+  "ku_total": 12537,
+  "rule": "新增/修改 KU 攒够 20 个，Agent 触发一次增量发现",
+  "triggered": false,
+  "reason": "数量已远超 20，但手册 P7 / 副本 evolve-hierarchy 要求纯语义推理、禁止数量阈值自动晋升；本步不因计数自动生成 Topic/Theme/Dimension/Domain。"
+ },
+ "figure_asset": {
+  "figures": 768,
+  "with_image": 733,
+  "rule": "示例图是资产问题，不是类型问题",
+  "status": "partially_missing"
+ }
+}

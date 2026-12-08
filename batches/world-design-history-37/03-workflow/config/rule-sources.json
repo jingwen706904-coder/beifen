@@ -1,0 +1,84 @@
+{
+  "note": "第三步的规则权威清单。anchor 不是手写的行号：引擎在运行时到磁盘真实文件中查找 needle，把命中的行号 + 逐字原文 + sha256 解析成 SourceRef；找不到即报错，不静默跳过、不沿用历史行号。",
+  "path_root": "知识库根目录（C:/Users/TJW/Desktop/知识库）",
+  "sources": [
+    {
+      "source_id": "kds-manual",
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "role": "primary_workflow_authority",
+      "note": "第八章「工作流」、8.5「工作流如何调整」、第九章门槛、第十一章执行步骤、P1-P8 总原则。"
+    },
+    {
+      "source_id": "wf-router",
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/pipeline.md",
+      "role": "automation_risk_reference",
+      "note": "仅作自动化风险分级与事件路由的结构参考；不是 my-agent 的规则权威（见 01-types/source-registry.json 的 not_registered_as_rules）。"
+    },
+    {
+      "source_id": "guard-apply",
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/apply-gates.md",
+      "role": "automation_risk_reference"
+    },
+    {
+      "source_id": "guard-state",
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/state-honesty.md",
+      "role": "automation_risk_reference"
+    },
+    {
+      "source_id": "guard-risk",
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/automation-risk-policy.md",
+      "role": "automation_risk_reference"
+    },
+    {
+      "source_id": "skill-system-review",
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/08-inspection/system-review/SKILL.md",
+      "role": "automation_risk_reference"
+    },
+    {
+      "source_id": "skill-retrospect",
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/07-output/retrospect/SKILL.md",
+      "role": "automation_risk_reference"
+    }
+  ],
+  "anchors": [
+    { "anchor_id": "A01", "source_id": "kds-manual", "needle": "任务按需触发，不强制走全流程", "label": "工作流按需触发，不是强制全流程" },
+    { "anchor_id": "A02", "source_id": "kds-manual", "needle": "工作流依赖前三者", "label": "工作流依赖分类/字段/证据" },
+    { "anchor_id": "A03", "source_id": "kds-manual", "needle": "| **阅读提炼** |", "label": "五个语义任务之阅读提炼及其触发" },
+    { "anchor_id": "A04", "source_id": "kds-manual", "needle": "切分（书籍结构）→ 逐段读 → 发现对象", "label": "8.2 阅读提炼连续过程" },
+    { "anchor_id": "A05", "source_id": "kds-manual", "needle": "1. 登记来源", "label": "8.3 一次完整流程第 1 步" },
+    { "anchor_id": "A06", "source_id": "kds-manual", "needle": "### 8.4 修改后必做", "label": "规则/代码变更后必须重建与回归" },
+    { "anchor_id": "A07", "source_id": "kds-manual", "needle": "### 8.5 工作流如何调整", "label": "工作流调整章标题" },
+    { "anchor_id": "A08", "source_id": "kds-manual", "needle": "| 规则变化 |", "label": "8.5 规则变化 → 同步文档与证据规则" },
+    { "anchor_id": "A09", "source_id": "kds-manual", "needle": "| 类型/子类新增 |", "label": "8.5 类型新增须攒够同类，不得为单个案例新增" },
+    { "anchor_id": "A10", "source_id": "kds-manual", "needle": "| 字段缺口 |", "label": "8.5 字段缺口攒够 ≥5 个对象再转正" },
+    { "anchor_id": "A11", "source_id": "kds-manual", "needle": "| 谓词缺口 |", "label": "8.5 谓词缺口攒够 ≥5 条或跨 3 来源再评估" },
+    { "anchor_id": "A12", "source_id": "kds-manual", "needle": "攒够 20 个，Agent 触发一次增量发现", "label": "增量发现攒批门槛 20 KU" },
+    { "anchor_id": "A13", "source_id": "kds-manual", "needle": "保留行号与修订依据", "label": "转写检查保留行号与修订依据" },
+    { "anchor_id": "A14", "source_id": "kds-manual", "needle": "以行号为定位单位", "label": "按章节切分，以行号为定位单位" },
+    { "anchor_id": "A15", "source_id": "kds-manual", "needle": "发现「有名字且有陈述」的对象", "label": "逐段读发现对象（提示词 1）" },
+    { "anchor_id": "A16", "source_id": "kds-manual", "needle": "记录 admit / pending / reject", "label": "分类账三态与 reject 记 mention" },
+    { "anchor_id": "A17", "source_id": "kds-manual", "needle": "python 05-scripts/status.py            # 先报告，不回写", "label": "状态派生先报告，不回写" },
+    { "anchor_id": "A18", "source_id": "kds-manual", "needle": "python 05-scripts/status.py --fix", "label": "用户授权后才回写" },
+    { "anchor_id": "A19", "source_id": "kds-manual", "needle": "## 十二、关键提示词模板", "label": "提示词模板章" },
+    { "anchor_id": "A20", "source_id": "kds-manual", "needle": "审阅完成 ≠ 支持成立", "label": "审阅完成不等于支持成立" },
+    { "anchor_id": "A21", "source_id": "kds-manual", "needle": "同一著作不同章节共用", "label": "source_id 唯一 / work_id 与独立性组" },
+    { "anchor_id": "A22", "source_id": "kds-manual", "needle": "不要把「模板跑通」当成「语义正确」", "label": "模板跑通不等于语义正确" },
+    { "anchor_id": "A23", "source_id": "kds-manual", "needle": "| `status.py --fix` | 加", "label": "质量检查表：--fix 回写派生状态" },
+    { "anchor_id": "A24", "source_id": "kds-manual", "needle": "**放行顺序**：来源 → 准入与建卡", "label": "放行顺序：来源→准入→证据→状态→关系结构→回归" },
+
+    { "anchor_id": "B01", "source_id": "wf-router", "needle": "本文件不是线性状态机", "label": "流程不是线性状态机" },
+    { "anchor_id": "B02", "source_id": "wf-router", "needle": "路由由当前对象状态触发", "label": "事件路由由对象状态触发" },
+    { "anchor_id": "B03", "source_id": "wf-router", "needle": "不得建立自动决定语义的通用 writer", "label": "禁止自动决定语义的通用写回器" },
+    { "anchor_id": "B04", "source_id": "wf-router", "needle": "L0 机械检查/索引：允许全量自动化", "label": "L0 机械工作允许全量自动化" },
+    { "anchor_id": "B05", "source_id": "wf-router", "needle": "L1 已批准的低风险现有对象写回", "label": "L1 已批准低风险写回" },
+    { "anchor_id": "B06", "source_id": "wf-router", "needle": "L2 语义审查：自动收集和整理，Agent 决策", "label": "L2 语义审查由 Agent 决策" },
+    { "anchor_id": "B07", "source_id": "wf-router", "needle": "L3 冲突、建模和结构变化：专项审查，不自动 apply", "label": "L3 结构/建模变化不自动 apply" },
+    { "anchor_id": "B08", "source_id": "guard-state", "needle": "禁止把“脚本检查通过”解释为知识成立", "label": "机械通过不等于知识成立" },
+    { "anchor_id": "B09", "source_id": "guard-state", "needle": "`plan.json` = 执行计划，不是知识裁决", "label": "计划/候选不是知识裁决" },
+    { "anchor_id": "B10", "source_id": "guard-apply", "needle": "机械覆盖检查不能替代该判断", "label": "覆盖检查不能替代 Agent 语义裁决" },
+    { "anchor_id": "B11", "source_id": "guard-risk", "needle": "| `L3` |", "label": "L3 进入 defer queue，不自动 apply" },
+    { "anchor_id": "B12", "source_id": "skill-system-review", "needle": "用户确认采纳后才路由", "label": "用户确认采纳后才升级规则" },
+    { "anchor_id": "B13", "source_id": "skill-system-review", "needle": "未经确认不得把建议记为 implemented", "label": "未确认的建议不得记为已实施" },
+    { "anchor_id": "B14", "source_id": "skill-retrospect", "needle": "不把零候选输出标为", "label": "零候选不得标为 applied" }
+  ]
+}

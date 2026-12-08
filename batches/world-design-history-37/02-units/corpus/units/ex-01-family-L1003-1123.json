@@ -1,0 +1,1841 @@
+{
+  "unit_id": "ex-01-family-L1003-1123",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 1003,
+    "line_end": 1123,
+    "heading": "阿尔多布兰迪尼家族（Aldobrandini Family）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 993,
+      "quote": "### 示例1：阿尔多布兰迪尼家族（Aldobrandini Family）"
+    },
+    "example_no": 1,
+    "corpus_type": "family",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "阿尔多布兰迪尼家族（Aldobrandini Family）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1005,
+            "quote": "title: 阿尔多布兰迪尼家族（Aldobrandini Family）"
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "Aldobrandini Family",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1006,
+            "quote": "name_en: Aldobrandini Family"
+          }
+        },
+        {
+          "name": "type",
+          "value": "family",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1007,
+            "quote": "type: family"
+          }
+        },
+        {
+          "name": "created",
+          "value": "2026-09-09",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1008,
+            "quote": "created: 2026-09-09"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "2026-09-14",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1009,
+            "quote": "updated: 2026-09-14"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1010,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "family",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": false,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": false,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "kds-15",
+          "pnp-9"
+        ],
+        "unmapped_systems": [
+          "info-ku-8",
+          "wf-v4.0-8"
+        ]
+      },
+      "corpus_type_observation": {
+        "value": "family",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 989,
+          "quote": "## 家族 `family`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1053,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1055,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 阿尔多布兰迪尼是起源于佛罗伦萨、在罗马教皇赞助环境中显赫的家族。本章将其城乡宅邸作为博洛尼亚画家早期作品的容纳空间；补足资料说明，联姻与继承使部分艺术品和档案进入其他家族的收藏体系。这里区分历史家族、个人委托与后来沿用其名称的支系。[S1、S4、S6、S8]",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1057,
+                "quote": "**中文：** 阿尔多布兰迪尼是起源于佛罗伦萨、在罗马教皇赞助环境中显赫的家族。本章将其城乡宅邸作为博洛尼亚画家早期作品的容纳空间；补足资料说明，联姻与继承使部分艺术品和档案进入其他家族的收藏体系。这里区分历史家族、个人委托与后来沿用其名称的支系。[S1、S4、S6、S8]"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** The Aldobrandini originated in Florence and became prominent in papal Rome. The chapter identifies their urban and country residences as settings for early works by Bolognese painters. Supplementary sources show that marriage and inheritance transferred parts of their art and archives into other family collections. The historical family, individual commissions and later branches bearing its name remain distinct. [S1, S4, S6, S8]",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1059,
+                "quote": "**English:** The Aldobrandini originated in Florence and became prominent in papal Rome. The chapter identifies their urban and country residences as settings for early works by Bolognese painters. Supplementary sources show that marriage and inheritance transferred parts of their art and archives into other family collections. The historical family, individual commissions and later branches bearing its name remain distinct. [S1, S4, S6, S8]"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "名称",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1061,
+            "quote": "### 名称"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1063,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "中文名",
+                "阿尔多布兰迪尼家族（项目采用译名）",
+                "S1；S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1065,
+                "quote": "| 中文名 | 阿尔多布兰迪尼家族（项目采用译名） | S1；S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "原语名称",
+                "Aldobrandini",
+                "S4–S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1066,
+                "quote": "| 原语名称 | Aldobrandini | S4–S5 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "英文名",
+                "Aldobrandini family",
+                "S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1067,
+                "quote": "| 英文名 | Aldobrandini family | S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "英文别称",
+                "House of Aldobrandini",
+                "S4–S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1068,
+                "quote": "| 英文别称 | House of Aldobrandini | S4–S5 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "基本信息",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1070,
+            "quote": "### 基本信息"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1072,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "类型",
+                "贵族家族（Noble family）",
+                "S4；S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1074,
+                "quote": "| 类型 | 贵族家族（Noble family） | S4；S5 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "起源地",
+                "佛罗伦萨（Florence）",
+                "S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1075,
+                "quote": "| 起源地 | 佛罗伦萨（Florence） | S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "主要活动地（本章语境）",
+                "[罗马（Rome）](../places/rome.md)",
+                "S1；S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1076,
+                "quote": "| 主要活动地（本章语境） | [罗马（Rome）](../places/rome.md) | S1；S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "政治归属年表",
+                "尚未核定",
+                "不能从若干政体值拼接连续归属"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1077,
+                "quote": "| 政治归属年表 | 尚未核定 | 不能从若干政体值拼接连续归属 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "完整支系与成员谱系",
+                "尚未核定",
+                "下表是已识别线索，不是完整家谱"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1078,
+                "quote": "| 完整支系与成员谱系 | 尚未核定 | 下表是已识别线索，不是完整家谱 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "成员与联姻",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1080,
+            "quote": "### 成员与联姻"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "类别",
+                "人物",
+                "信息与限定",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1082,
+                "quote": "| 类别 | 人物 | 信息与限定 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "成员",
+                "[伊波利托·阿尔多布兰迪尼／克勉八世（Clement VIII）](../persons/clement-viii.md)",
+                "本名与教宗名分开；家族成员关系已正式登记",
+                "S4；S5"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1084,
+                "quote": "| 成员 | [伊波利托·阿尔多布兰迪尼／克勉八世（Clement VIII）](../persons/clement-viii.md) | 本名与教宗名分开；家族成员关系已正式登记 | S4；S5 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "成员",
+                "[奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）](../persons/olimpia-aldobrandini.md)",
+                "两次婚姻分项记录如下；家族成员关系已正式登记",
+                "S6–S8及人物卡"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1085,
+                "quote": "| 成员 | [奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）](../persons/olimpia-aldobrandini.md) | 两次婚姻分项记录如下；家族成员关系已正式登记 | S6–S8及人物卡 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "婚姻",
+                "[Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [Paolo Borghese](../persons/paolo-borghese.md)",
+                "1638年结婚，1646年丧偶；正式配偶边由Olimpia卡发出",
+                "人物卡S1–S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1086,
+                "quote": "| 婚姻 | [Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [Paolo Borghese](../persons/paolo-borghese.md) | 1638年结婚，1646年丧偶；正式配偶边由Olimpia卡发出 | 人物卡S1–S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "婚姻",
+                "[Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [卡米洛·潘菲利（Camillo Pamphili）](../persons/camillo-pamfili.md)",
+                "采用1647-02-10；婚期异文[异文记录](../../../03-processing/patrons-and-painters-chp-1/process/knowledge.md#rev-072-families-aldobrandini-family)",
+                "S8；S6及人物卡"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1087,
+                "quote": "| 婚姻 | [Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [卡米洛·潘菲利（Camillo Pamphili）](../persons/camillo-pamfili.md) | 采用1647-02-10；婚期异文[异文记录](../../../03-processing/patrons-and-painters-chp-1/process/knowledge.md#rev-072-families-aldobrandini-family) | S8；S6及人物卡 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "沿革、财产与收藏",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1089,
+            "quote": "### 沿革、财产与收藏"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "时间",
+                "事项",
+                "对象／范围",
+                "信息与限定",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1091,
+                "quote": "| 时间 | 事项 | 对象／范围 | 信息与限定 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "本章所述时期",
+                "宅邸容纳绘画与壁画",
+                "家族城乡宅邸",
+                "博洛尼亚画家的早期作品；本段未给具体作品清单",
+                "S1，p. 5，L111–116"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1093,
+                "quote": "| 本章所述时期 | 宅邸容纳绘画与壁画 | 家族城乡宅邸 | 博洛尼亚画家的早期作品；本段未给具体作品清单 | S1，p. 5，L111–116 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "17 世纪中叶",
+                "联姻及继承相关的收藏转入",
+                "Corso 住所与部分文艺复兴绘画",
+                "Aldobrandini 遗产进入 Camillo 收藏，不代表全部家族财产转移",
+                "S8"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1094,
+                "quote": "| 17 世纪中叶 | 联姻及继承相关的收藏转入 | Corso 住所与部分文艺复兴绘画 | Aldobrandini 遗产进入 Camillo 收藏，不代表全部家族财产转移 | S8 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1651",
+                "设置继承约束",
+                "Camillo 的艺术收藏",
+                "不扩展为 Aldobrandini 全部财产的统一约束",
+                "S8"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1095,
+                "quote": "| 1651 | 设置继承约束 | Camillo 的艺术收藏 | 不扩展为 Aldobrandini 全部财产的统一约束 | S8 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "较晚时期，完整链条待核",
+                "支系沿用名称",
+                "Borghese 后裔的 Aldobrandini 名称",
+                "仅作分期线索，不把本章家族等同于十九世纪支系",
+                "S4 History 末段"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1096,
+                "quote": "| 较晚时期，完整链条待核 | 支系沿用名称 | Borghese 后裔的 Aldobrandini 名称 | 仅作分期线索，不把本章家族等同于十九世纪支系 | S4 History 末段 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "档案与研究文献",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1098,
+            "quote": "### 档案与研究文献"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "文献／档案",
+                "责任者／机构",
+                "出版或保管信息",
+                "阅读范围／状态"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1100,
+                "quote": "| 文献／档案 | 责任者／机构 | 出版或保管信息 | 阅读范围／状态 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "多利亚·潘菲利家族档案中的 Aldobrandini 材料",
+                "Doria Pamphilj 档案机构",
+                "婚姻与继承汇入的材料",
+                "S6–S7 机构说明已读；具体婚约、遗嘱、清册未读"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1102,
+                "quote": "| 多利亚·潘菲利家族档案中的 Aldobrandini 材料 | Doria Pamphilj 档案机构 | 婚姻与继承汇入的材料 | S6–S7 机构说明已读；具体婚约、遗嘱、清册未读 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "*Il patrimonio romano degli Aldobrandini nel Seicento*",
+                "R. Lefevre",
+                "*Archivio della Società romana di storia patria* 82（1959）：1–24",
+                "S8 书目线索；论文未读"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1103,
+                "quote": "| *Il patrimonio romano degli Aldobrandini nel Seicento* | R. Lefevre | *Archivio della Società romana di storia patria* 82（1959）：1–24 | S8 书目线索；论文未读 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "*Almanach de Gotha*",
+                "责任者待核",
+                "1922 年版本线索",
+                "S4 引注；原件未读，不据此确认完整支系或头衔"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1104,
+                "quote": "| *Almanach de Gotha* | 责任者待核 | 1922 年版本线索 | S4 引注；原件未读，不据此确认完整支系或头衔 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "本章相关内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1106,
+            "quote": "### 本章相关内容"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "S1 将家族城乡宅邸作为博洛尼亚画家早期作品的容纳空间。后续联姻和继承资料能解释部分收藏与档案的转移渠道，但个人委托、宅邸权属、家族成员及名称延续须分别核实，不能把多个家族因婚姻合为一个实体。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1108,
+                "quote": "S1 将家族城乡宅邸作为博洛尼亚画家早期作品的容纳空间。后续联姻和继承资料能解释部分收藏与档案的转移渠道，但个人委托、宅邸权属、家族成员及名称延续须分别核实，不能把多个家族因婚姻合为一个实体。"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1110,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        },
+        {
+          "heading": "身份与外部链接",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1118,
+            "quote": "### 身份与外部链接"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "- [Wikipedia / Aldobrandini family](https://en.wikipedia.org/wiki/Aldobrandini_family)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1120,
+                "quote": "- [Wikipedia / Aldobrandini family](https://en.wikipedia.org/wiki/Aldobrandini_family)"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "- [Wikidata Q961820](https://www.wikidata.org/wiki/Q961820)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 1121,
+                "quote": "- [Wikidata Q961820](https://www.wikidata.org/wiki/Q961820)"
+              }
+            }
+          ]
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1063,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "中文名",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1065,
+            "quote": "| 中文名 | 阿尔多布兰迪尼家族（项目采用译名） | S1；S4 |"
+          }
+        },
+        {
+          "label": "原语名称",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1066,
+            "quote": "| 原语名称 | Aldobrandini | S4–S5 |"
+          }
+        },
+        {
+          "label": "英文名",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1067,
+            "quote": "| 英文名 | Aldobrandini family | S4 |"
+          }
+        },
+        {
+          "label": "英文别称",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1068,
+            "quote": "| 英文别称 | House of Aldobrandini | S4–S5 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1072,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "类型",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1074,
+            "quote": "| 类型 | 贵族家族（Noble family） | S4；S5 |"
+          }
+        },
+        {
+          "label": "起源地",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1075,
+            "quote": "| 起源地 | 佛罗伦萨（Florence） | S4 |"
+          }
+        },
+        {
+          "label": "主要活动地（本章语境）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1076,
+            "quote": "| 主要活动地（本章语境） | [罗马（Rome）](../places/rome.md) | S1；S4 |"
+          }
+        },
+        {
+          "label": "政治归属年表",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1077,
+            "quote": "| 政治归属年表 | 尚未核定 | 不能从若干政体值拼接连续归属 |"
+          }
+        },
+        {
+          "label": "完整支系与成员谱系",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1078,
+            "quote": "| 完整支系与成员谱系 | 尚未核定 | 下表是已识别线索，不是完整家谱 |"
+          }
+        },
+        {
+          "label": "类别",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1082,
+            "quote": "| 类别 | 人物 | 信息与限定 | 证据 |"
+          }
+        },
+        {
+          "label": "成员",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1084,
+            "quote": "| 成员 | [伊波利托·阿尔多布兰迪尼／克勉八世（Clement VIII）](../persons/clement-viii.md) | 本名与教宗名分开；家族成员关系已正式登记 | S4；S5 |"
+          }
+        },
+        {
+          "label": "成员",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1085,
+            "quote": "| 成员 | [奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）](../persons/olimpia-aldobrandini.md) | 两次婚姻分项记录如下；家族成员关系已正式登记 | S6–S8及人物卡 |"
+          }
+        },
+        {
+          "label": "婚姻",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1086,
+            "quote": "| 婚姻 | [Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [Paolo Borghese](../persons/paolo-borghese.md) | 1638年结婚，1646年丧偶；正式配偶边由Olimpia卡发出 | 人物卡S1–S3 |"
+          }
+        },
+        {
+          "label": "婚姻",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1087,
+            "quote": "| 婚姻 | [Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [卡米洛·潘菲利（Camillo Pamphili）](../persons/camillo-pamfili.md) | 采用1647-02-10；婚期异文[异文记录](../../../03-processing/patrons-and-painters-chp-1/process/knowledge.md#rev-072-families-aldobrandini-family) | S8；S6及人物卡 |"
+          }
+        },
+        {
+          "label": "时间",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1091,
+            "quote": "| 时间 | 事项 | 对象／范围 | 信息与限定 | 证据 |"
+          }
+        },
+        {
+          "label": "本章所述时期",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1093,
+            "quote": "| 本章所述时期 | 宅邸容纳绘画与壁画 | 家族城乡宅邸 | 博洛尼亚画家的早期作品；本段未给具体作品清单 | S1，p. 5，L111–116 |"
+          }
+        },
+        {
+          "label": "17 世纪中叶",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1094,
+            "quote": "| 17 世纪中叶 | 联姻及继承相关的收藏转入 | Corso 住所与部分文艺复兴绘画 | Aldobrandini 遗产进入 Camillo 收藏，不代表全部家族财产转移 | S8 |"
+          }
+        },
+        {
+          "label": "1651",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1095,
+            "quote": "| 1651 | 设置继承约束 | Camillo 的艺术收藏 | 不扩展为 Aldobrandini 全部财产的统一约束 | S8 |"
+          }
+        },
+        {
+          "label": "较晚时期，完整链条待核",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1096,
+            "quote": "| 较晚时期，完整链条待核 | 支系沿用名称 | Borghese 后裔的 Aldobrandini 名称 | 仅作分期线索，不把本章家族等同于十九世纪支系 | S4 History 末段 |"
+          }
+        },
+        {
+          "label": "文献／档案",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1100,
+            "quote": "| 文献／档案 | 责任者／机构 | 出版或保管信息 | 阅读范围／状态 |"
+          }
+        },
+        {
+          "label": "多利亚·潘菲利家族档案中的 Aldobrandini 材料",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1102,
+            "quote": "| 多利亚·潘菲利家族档案中的 Aldobrandini 材料 | Doria Pamphilj 档案机构 | 婚姻与继承汇入的材料 | S6–S7 机构说明已读；具体婚约、遗嘱、清册未读 |"
+          }
+        },
+        {
+          "label": "*Almanach de Gotha*",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1104,
+            "quote": "| *Almanach de Gotha* | 责任者待核 | 1922 年版本线索 | S4 引注；原件未读，不据此确认完整支系或头衔 |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[克勉八世（Clement VIII）](../persons/clement-viii.md)",
+          "target_links": [
+            {
+              "text": "克勉八世（Clement VIII）",
+              "path_raw": "../persons/clement-viii.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "克勉八世本名Ippolito Aldobrandini；家族页和Wikidata家族项均把他列为阿尔多布兰迪尼成员；时间：1536–1605；角色：出生于阿尔多布兰迪尼家族的成员；范围：只表示家族归属，不把教皇任期或个人行为归给整个家族；原断言与证据见发出端卡片“克勉八世（Clement VIII）”：[来源](https://www.wikidata.org/wiki/Q961820)；P527；与英文Wikipedia Aldobrandini family成员说明合读",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1115,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [克勉八世（Clement VIII）](../persons/clement-viii.md) | 克勉八世本名Ippolito Aldobrandini；家族页和Wikidata家族项均把他列为阿尔多布兰迪尼成员；时间：1536–1605；角色：出生于阿尔多布兰迪尼家族的成员；范围：只表示家族归属，不把教皇任期或个人行为归给整个家族；原断言与证据见发出端卡片“克勉八世（Clement VIII）”：[来源](https://www.wikidata.org/wiki/Q961820)；P527；与英文Wikipedia Aldobrandini family成员说明合读 |"
+          }
+        },
+        {
+          "direction_marker_observed": "←",
+          "relation_text": "← 包含成员（`contains`，反向投影）",
+          "target_text": "[奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）](../persons/olimpia-aldobrandini.md)",
+          "target_links": [
+            {
+              "text": "奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）",
+              "path_raw": "../persons/olimpia-aldobrandini.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "奥林皮娅出生于阿尔多布兰迪尼家族，并是该支系的重要继承人；时间：1623–1681；角色：出生家族成员与主要继承人；范围：只表示个人家族归属和继承身份，不把全部家族财产自动归为个人所有；原断言与证据见发出端卡片“奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）”：[来源](https://en.wikipedia.org/wiki/Olimpia_Aldobrandini)；src-938a5e3d582d0cb8；导言与Early life and ancestry",
+          "predicate_candidates": [
+            "contains"
+          ],
+          "controlled_vocab_hit": [
+            "contains"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1116,
+            "quote": "| ← 包含成员（`contains`，反向投影） | [奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）](../persons/olimpia-aldobrandini.md) | 奥林皮娅出生于阿尔多布兰迪尼家族，并是该支系的重要继承人；时间：1623–1681；角色：出生家族成员与主要继承人；范围：只表示个人家族归属和继承身份，不把全部家族财产自动归为个人所有；原断言与证据见发出端卡片“奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）”：[来源](https://en.wikipedia.org/wiki/Olimpia_Aldobrandini)；src-938a5e3d582d0cb8；导言与Early life and ancestry |"
+          }
+        }
+      ],
+      "count": 2,
+      "section_notes": [],
+      "frontmatter_relation_keys": [],
+      "frontmatter_relation_observations": []
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 5；OCR L111–116",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1013,
+            "quote": "  location: 第一章；印刷页 5；OCR L111–116"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "本章列举其城乡宅邸收藏博洛尼亚画家的早期绘画/壁画。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1014,
+            "quote": "  sentence_summary: 本章列举其城乡宅邸收藏博洛尼亚画家的早期绘画/壁画。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1015,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1016,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1017,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 111–116; print pp. 5",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1018,
+            "quote": "    source_span: lines 111–116; print pp. 5"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1019,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 111–116\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1020,
+            "quote": "  - source_span: \"lines 111–116\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1021,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "导言身份段；REV-034 初步对齐，非全文补足",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1029,
+            "quote": "  location: 导言身份段；REV-034 初步对齐，非全文补足"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "来自佛罗伦萨、在罗马活动的贵族家族；不是单个家族成员。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1030,
+            "quote": "  sentence_summary: 来自佛罗伦萨、在罗马活动的贵族家族；不是单个家族成员。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "labels／descriptions／P31／适用身份字段及 enwiki sitelink；判断范围见正文",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1032,
+            "quote": "  location: labels／descriptions／P31／适用身份字段及 enwiki sitelink；判断范围见正文"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "来自佛罗伦萨、在罗马活动的贵族家族；不是单个家族成员。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1033,
+            "quote": "  sentence_summary: 来自佛罗伦萨、在罗马活动的贵族家族；不是单个家族成员。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "完整阅读信息框、导言、History、成员列表、Sources、See also、References 及图注；外链文献未读",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1035,
+            "quote": "  location: 完整阅读信息框、导言、History、成员列表、Sources、See also、References 及图注；外链文献未读"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "佛罗伦萨起源、教皇家族背景及名称延续；历史家族与后来的 Borghese-Aldobrandini 支系分时期记录，晚近成员和无证年代不批量接收。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1036,
+            "quote": "  sentence_summary: 佛罗伦萨起源、教皇家族背景及名称延续；历史家族与后来的 Borghese-Aldobrandini 支系分时期记录，晚近成员和无证年代不批量接收。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "labels／aliases；P31、P527、P1889、P227、P214；检查全部 claims 的 rank、限定词、引用",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1038,
+            "quote": "  location: labels／aliases；P31、P527、P1889、P227、P214；检查全部 claims 的 rank、限定词、引用"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "P31 为 noble family，P527 列 Clement VIII，P1889 指另一同名项；GND 及两项 VIAF 仅作 Wikidata 所列外部标识，尚未逐项核其原站。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1039,
+            "quote": "  sentence_summary: P31 为 noble family，P527 列 Clement VIII，P1889 指另一同名项；GND 及两项 VIAF 仅作 Wikidata 所列外部标识，尚未逐项核其原站。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "L’Archivio 正文，Camillo 与 Olimpia 联姻段、档案汇合段",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1041,
+            "quote": "  location: L’Archivio 正文，Camillo 与 Olimpia 联姻段、档案汇合段"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "意大利文将联姻记为 1647 年，说明婚姻和继承带来财产、艺术品及档案汇合；不等于每件作品的完整流传记录。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1042,
+            "quote": "  sentence_summary: 意大利文将联姻记为 1647 年，说明婚姻和继承带来财产、艺术品及档案汇合；不等于每件作品的完整流传记录。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "The Archives 正文，Camillo 与 Olimpia 联姻段",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1044,
+            "quote": "  location: The Archives 正文，Camillo 与 Olimpia 联姻段"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "英文同机构页面记为 1646 年，与意大利文页面不同；本项保存来源差异，不采用该年。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1045,
+            "quote": "  sentence_summary: 英文同机构页面记为 1646 年，与意大利文页面不同；本项保存来源差异，不采用该年。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "辞任与婚姻、Corso 住所及 quadreria／1651 年 fidecommesso 段；Fonti e Bibl.",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1048,
+            "quote": "  location: 辞任与婚姻、Corso 住所及 quadreria／1651 年 fidecommesso 段；Fonti e Bibl."
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "记载 Camillo 于 1647 年 2 月 10 日与 Paolo Borghese 遗孀 Olimpia 成婚；部分绘画来自 Aldobrandini 遗产，艺术品在 1651 年继承安排中受约束。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1049,
+            "quote": "  sentence_summary: 记载 Camillo 于 1647 年 2 月 10 日与 Paolo Borghese 遗孀 Olimpia 成婚；部分绘画来自 Aldobrandini 遗产，艺术品在 1651 年继承安排中受约束。"
+          }
+        }
+      ],
+      "source_record_count": 23,
+      "continuation_lines": [
+        {
+          "line": 1022,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1022,
+            "quote": "      This essentia] pattern, which will have to be expanded and modified in later pages,"
+          }
+        },
+        {
+          "line": 1023,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1023,
+            "quote": "      determined the sites of the more significant works of modern art in Rome. There were,"
+          }
+        },
+        {
+          "line": 1024,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1024,
+            "quote": "      first, the great town and country houses, all of which—Aldôbrandini, Peretti, Borghese"
+          }
+        },
+        {
+          "line": 1025,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1025,
+            "quote": "      and so on—contained early pictures and frescoes by the Bolognese painters. Secondly,"
+          }
+        },
+        {
+          "line": 1026,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1026,
+            "quote": "      there were the churches. The most important was naturally St Peter’s, whose decoration"
+          }
+        },
+        {
+          "line": 1027,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1027,
+            "quote": "      was under the direct supervision of the Pope, but there were many others which were"
+          }
+        },
+        {
+          "line": 1047,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1047,
+            "quote": "    Accessed 2026-09-10."
+          }
+        }
+      ],
+      "figure_observations": [],
+      "figure_observation_count": 0,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 1001,
+        "quote": "原文件 SHA-256：`13f21ff450732197327e92d4ab4372af719b1261c599fdc356b24b6cb1f7b97f`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1063,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "中文名",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1065,
+          "quote": "| 中文名 | 阿尔多布兰迪尼家族（项目采用译名） | S1；S4 |"
+        }
+      },
+      {
+        "label": "原语名称",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1066,
+          "quote": "| 原语名称 | Aldobrandini | S4–S5 |"
+        }
+      },
+      {
+        "label": "英文名",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1067,
+          "quote": "| 英文名 | Aldobrandini family | S4 |"
+        }
+      },
+      {
+        "label": "英文别称",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1068,
+          "quote": "| 英文别称 | House of Aldobrandini | S4–S5 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1072,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "类型",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1074,
+          "quote": "| 类型 | 贵族家族（Noble family） | S4；S5 |"
+        }
+      },
+      {
+        "label": "起源地",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1075,
+          "quote": "| 起源地 | 佛罗伦萨（Florence） | S4 |"
+        }
+      },
+      {
+        "label": "主要活动地（本章语境）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1076,
+          "quote": "| 主要活动地（本章语境） | [罗马（Rome）](../places/rome.md) | S1；S4 |"
+        }
+      },
+      {
+        "label": "政治归属年表",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1077,
+          "quote": "| 政治归属年表 | 尚未核定 | 不能从若干政体值拼接连续归属 |"
+        }
+      },
+      {
+        "label": "完整支系与成员谱系",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1078,
+          "quote": "| 完整支系与成员谱系 | 尚未核定 | 下表是已识别线索，不是完整家谱 |"
+        }
+      },
+      {
+        "label": "类别",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1082,
+          "quote": "| 类别 | 人物 | 信息与限定 | 证据 |"
+        }
+      },
+      {
+        "label": "成员",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1084,
+          "quote": "| 成员 | [伊波利托·阿尔多布兰迪尼／克勉八世（Clement VIII）](../persons/clement-viii.md) | 本名与教宗名分开；家族成员关系已正式登记 | S4；S5 |"
+        }
+      },
+      {
+        "label": "成员",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1085,
+          "quote": "| 成员 | [奥林皮娅·阿尔多布兰迪尼（Olimpia Aldobrandini）](../persons/olimpia-aldobrandini.md) | 两次婚姻分项记录如下；家族成员关系已正式登记 | S6–S8及人物卡 |"
+        }
+      },
+      {
+        "label": "婚姻",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1086,
+          "quote": "| 婚姻 | [Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [Paolo Borghese](../persons/paolo-borghese.md) | 1638年结婚，1646年丧偶；正式配偶边由Olimpia卡发出 | 人物卡S1–S3 |"
+        }
+      },
+      {
+        "label": "婚姻",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1087,
+          "quote": "| 婚姻 | [Olimpia Aldobrandini](../persons/olimpia-aldobrandini.md) — [卡米洛·潘菲利（Camillo Pamphili）](../persons/camillo-pamfili.md) | 采用1647-02-10；婚期异文[异文记录](../../../03-processing/patrons-and-painters-chp-1/process/knowledge.md#rev-072-families-aldobrandini-family) | S8；S6及人物卡 |"
+        }
+      },
+      {
+        "label": "时间",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1091,
+          "quote": "| 时间 | 事项 | 对象／范围 | 信息与限定 | 证据 |"
+        }
+      },
+      {
+        "label": "本章所述时期",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1093,
+          "quote": "| 本章所述时期 | 宅邸容纳绘画与壁画 | 家族城乡宅邸 | 博洛尼亚画家的早期作品；本段未给具体作品清单 | S1，p. 5，L111–116 |"
+        }
+      },
+      {
+        "label": "17 世纪中叶",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1094,
+          "quote": "| 17 世纪中叶 | 联姻及继承相关的收藏转入 | Corso 住所与部分文艺复兴绘画 | Aldobrandini 遗产进入 Camillo 收藏，不代表全部家族财产转移 | S8 |"
+        }
+      },
+      {
+        "label": "1651",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1095,
+          "quote": "| 1651 | 设置继承约束 | Camillo 的艺术收藏 | 不扩展为 Aldobrandini 全部财产的统一约束 | S8 |"
+        }
+      },
+      {
+        "label": "较晚时期，完整链条待核",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1096,
+          "quote": "| 较晚时期，完整链条待核 | 支系沿用名称 | Borghese 后裔的 Aldobrandini 名称 | 仅作分期线索，不把本章家族等同于十九世纪支系 | S4 History 末段 |"
+        }
+      },
+      {
+        "label": "文献／档案",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1100,
+          "quote": "| 文献／档案 | 责任者／机构 | 出版或保管信息 | 阅读范围／状态 |"
+        }
+      },
+      {
+        "label": "多利亚·潘菲利家族档案中的 Aldobrandini 材料",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1102,
+          "quote": "| 多利亚·潘菲利家族档案中的 Aldobrandini 材料 | Doria Pamphilj 档案机构 | 婚姻与继承汇入的材料 | S6–S7 机构说明已读；具体婚约、遗嘱、清册未读 |"
+        }
+      },
+      {
+        "label": "*Almanach de Gotha*",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1104,
+          "quote": "| *Almanach de Gotha* | 责任者待核 | 1922 年版本线索 | S4 引注；原件未读，不据此确认完整支系或头衔 |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "doc_id",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1016,
+              "quote": "    doc_id: patrons-and-painters"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1015,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 8,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1013,
+              "quote": "  location: 第一章；印刷页 5；OCR L111–116"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1029,
+              "quote": "  location: 导言身份段；REV-034 初步对齐，非全文补足"
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1019,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 8,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1014,
+              "quote": "  sentence_summary: 本章列举其城乡宅邸收藏博洛尼亚画家的早期绘画/壁画。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1030,
+              "quote": "  sentence_summary: 来自佛罗伦萨、在罗马活动的贵族家族；不是单个家族成员。"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1017,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1018,
+              "quote": "    source_span: lines 111–116; print pp. 5"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1020,
+              "quote": "  - source_span: \"lines 111–116\""
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 1021,
+              "quote": "    text: |2-"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-01-family-L1003-1123",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 1010,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 141
+}

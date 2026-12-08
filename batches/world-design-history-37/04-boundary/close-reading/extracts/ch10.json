@@ -1,0 +1,5087 @@
+{
+ "chapter": "ch10",
+ "label": "第10章手工艺理想与艺术运动：英国及其他地区",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第10章手工艺理想与艺术运动：英国及其他地区/full.md",
+ "source_sha256": "63bcf05bb2f96c764276375df4704e41c124bdbf11343460e5eaf3edffa3ed3d",
+ "read_mode": "逐小节精读：每小节逐段读完，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；无图注的插图照抄工作单的 null 图注字段，不编图号、不补图注。",
+ "sections": [
+  {
+   "sid": "ch10-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    30
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s01-u01",
+     "name": "亨利·科尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国设计改革推动者，主持建立设计院校联盟并扩充博物馆收藏。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "亨利·科尔（HenryCole）加强了对作为英国工业文化核心因素设计的推动"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u02",
+     "name": "水晶宫博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有年份（1851）、地点与后续影响：科尔以此作为设计改革的起点。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "在1851年的“水晶宫博览会”"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u03",
+     "name": "南肯辛顿博物馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有馆藏与扩充行为，是可指认的收藏机构。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "扩充了南肯辛顿博物馆（SouthKensington Museum）收藏的手工艺品"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u04",
+     "name": "公立设计院校联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "由科尔主持建立、分布广泛、有统一课程（以复制过去典例为基础）。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "他还主持建立了一个分布广泛的公立设计院校联盟"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u05",
+     "name": "艺术与手工艺运动",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "弥散共享的实践与信念（对质量的关注、制作美好物品），但原文亦称其为一场「运动」，是否按事件登记存疑，故 pending。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "尤其是那些与即将为人所知的“艺术与手工艺运动”相关联的理论家和设计师们"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u06",
+     "name": "托马斯·卡莱尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：历史学者、散文家，其工业化批评影响了拉斯金。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "英国历史学者、散文家托马斯·卡莱尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u07",
+     "name": "《时代的标志》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：卡莱尔论文，提出「机械时代」的命名。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "在他的《时代的标志》(Signs of the Times)—文中哀叹现代生活中道德和精神内容的缺失"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u08",
+     "name": "“机械时代”",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：卡莱尔对当下的命名，指工业化最大程度改变生活方式的时代。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "将当下这一刻命名为“机械时代”（Mechanical Age）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u09",
+     "name": "约翰·拉斯金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：艺术批评家，转向建筑、设计，再转向政治经济学。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "他的朋友约翰·拉斯金（John Ruskin，1819—1900年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u10",
+     "name": "《建筑的七盏灯》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1849 年出版，提出手工艺道德、材料诚实、设计简洁等准则。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在他的《建筑的七盏灯》(TheSeven Lamps of Architecture, 1849 年) 一书中"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u11",
+     "name": "《威尼斯之石》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1853 年出版，含「哥特的天性」一章。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "1853年，他出版了《威尼斯之石》(The Stones of Venice)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u12",
+     "name": "普金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人：建筑师，先于拉斯金论哥特艺术。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "此书延续了普金（A. W.N. Pugin）几年前关于哥特艺术的论断"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u13",
+     "name": "“哥特的天性”",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "是有标题的文本单元（书中一章）；但 15 类无「篇章」类型，暂按出版物登记，类型存疑故 pending。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在他的著名章节“哥特的天性”（The Nature ofGothic）中"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u14",
+     "name": "拉斐尔前派兄弟会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有自称、成员与共同主张（反对皇家学院的生硬绘画）。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "他支持一群自称为“拉斐尔前派兄弟会”（Pre-RaphaeliteBrotherhood）的画家"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u15",
+     "name": "伦敦工人学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1854 年由莫里斯创立，有课程（制图、历史、科学、艺术）与教员。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "“伦敦工人学院”(Working Men's College)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u16",
+     "name": "阿瑟·赫吉特·马克穆多",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：工人学院行政人员，后创办世纪行会。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "阿瑟·赫吉特·马克穆多(ArthurHeygate Mackmurdo"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u17",
+     "name": "世纪行会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成立者与成立时间，是艺术与手工艺运动中的工作室。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "数年之后成立了“世纪行会”(Century Guild)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u18",
+     "name": "《给未来者言》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1862 年以书名出版的政治经济学文章。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "这些文章以《给未来者言》（UntoThisLast）为名出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u19",
+     "name": "威廉·莫里斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：设计师，后成为运动核心并主张政治参与。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "如威廉·莫里斯和阿瑟·赫吉特·马克穆多"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u20",
+     "name": "《康希尔》杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：新杂志，连载拉斯金政治经济学文章。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "发表于新的《康希尔》（Cornhill）杂志上的一系列政治经济学方面的文章"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s01-u21",
+     "name": "拉斯金的三条规则（产品价值与劳动）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有编号的三条准则，是可陈述、可引用的观念体。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "拉斯金对创造富有价值的产品和提高劳动力所描述的三条规则"
+      },
+      {
+       "line": 19,
+       "quote": "永远不要鼓励制作没有任何必要性的任何物品"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s01-r01",
+     "subject_uid": "ch10-s01-u06",
+     "predicate": "influenced",
+     "object_uid": "ch10-s01-u09",
+     "direction_basis": "原文「卡莱尔的批评强烈影响了后来成为艺术与手工艺运动设计师的约翰·拉斯金」，施动者为卡莱尔。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "关于工业化的批评强烈影响了后来成为艺术与手工艺运动设计师的约翰·拉斯金"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r02",
+     "subject_uid": "ch10-s01-u01",
+     "predicate": "associated_institution",
+     "object_uid": "ch10-s01-u04",
+     "direction_basis": "科尔主持建立该联盟，人物→机构。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "他还主持建立了一个分布广泛的公立设计院校联盟"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r03",
+     "subject_uid": "ch10-s01-u09",
+     "predicate": "author_of",
+     "object_uid": "ch10-s01-u10",
+     "direction_basis": "原文「在他的《建筑的七盏灯》一书中，拉斯金提出了许多」，作者为拉斯金。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "一书中，拉斯金提出了许多"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r04",
+     "subject_uid": "ch10-s01-u09",
+     "predicate": "author_of",
+     "object_uid": "ch10-s01-u11",
+     "direction_basis": "原文「他出版了《威尼斯之石》」，拉斯金为作者。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "他出版了《威尼斯之石》"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r05",
+     "subject_uid": "ch10-s01-u14",
+     "predicate": "supported_by",
+     "object_uid": "ch10-s01-u09",
+     "direction_basis": "原文「他支持一群自称为『拉斐尔前派兄弟会』的画家」，被支持者→支持者。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "他支持一群自称为“拉斐尔前派兄弟会”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r06",
+     "subject_uid": "ch10-s01-u16",
+     "predicate": "member_of",
+     "object_uid": "ch10-s01-u15",
+     "direction_basis": "原文称其为学院的「行政人员」，人物→机构。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "学院的另一位行政人员阿瑟·赫吉特·马克穆多"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r07",
+     "subject_uid": "ch10-s01-u17",
+     "predicate": "created_by",
+     "object_uid": "ch10-s01-u16",
+     "direction_basis": "原文「数年之后成立了『世纪行会』」，创办者为马克穆多。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "数年之后成立了“世纪行会”(Century Guild)"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s01-r08",
+     "subject_uid": "ch10-s01-u18",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s01-u09",
+     "direction_basis": "原文「这些文章以《给未来者言》为名出版」，作者为拉斯金。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "这些文章以《给未来者言》（UntoThisLast）为名出版"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节无任何插图（本章第一张图 10.01 始自下一节「英国艺术与手工艺运动」）。正文提到的红屋、彩绘玻璃等亦无本节图证可挂，故 figures 为空，不跨节挪用 s02 的图。",
+     "evidence": []
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一人（卡莱尔 Carlyle）在本节先作「托马斯·卡莱尔」，第 11、13、15 行又作「克莱尔」，疑为译名／OCR 不一致；因两处指称对象可由上下文确认，正文未改写，仅记指称边界。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "克莱尔关于道德缺失的担忧"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "原文称「三条规则」并用编号列出，但转写只保留第 1 条（第 19 行），第 2、3 条缺失，属正文残缺；不补写。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "拉斯金对创造富有价值的产品和提高劳动力所描述的三条规则"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「艺术与手工艺运动」既有共享信念与实践（文化），又被原文称「一场运动」并有起点（1887 年术语、展览协会），也可读作事件；不代判，unit 记 pending。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "尤其是那些与即将为人所知的“艺术与手工艺运动”相关联的理论家和设计师们"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s02",
+   "title": "英国艺术与手工艺运动",
+   "heading_line": 31,
+   "span": [
+    31,
+    108
+   ],
+   "read": {
+    "paragraphs_read": 31,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s02-u01",
+     "name": "“艺术与手工艺”",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：1887 年起被用于描述莫里斯所领导的设计师群体的名称。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "“艺术与手工艺”这一术语才开始被使用"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u02",
+     "name": "科布登-桑德森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：装订商，提议把该术语用于新社团名。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "装订商科布登-桑德森（T.JCobden-Sanderson）提议将这个词汇吸收到新社团的名字"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u03",
+     "name": "艺术与手工艺展览协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与目的（向公众展示手工艺人和装饰艺术家的作品）。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "“艺术与手工艺展览协会”（The Artsand Crafts Exhibition Society)中"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u04",
+     "name": "威廉·莫里斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：运动领导者，经营商行并写作、讲演。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "一群由威廉·莫里斯所领导的英国设计师的特征"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u05",
+     "name": "红屋",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的私人住所，1859 年建于伦敦南部，图 10.01 有图证。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "在伦敦南部为莫里斯设计了第一处私人住所“红屋”(图10.01）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u06",
+     "name": "菲利普·韦伯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：建筑师，设计红屋并参与商行家具与彩绘玻璃。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "他认识了菲利普·韦伯(Philip Webb，1831—1915年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u07",
+     "name": "莫里斯-马歇尔-福克纳公司（商行）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成员名单、招股说明与经营范围（装饰、壁画、家具等）。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "“莫里斯-马歇尔-福克纳公司”（Morris,Marshall, Faulkner and Co.)的成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u08",
+     "name": "彩绘玻璃",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "被制作、可安装观看的窗玻璃；但原文亦把它叙述为商行的「业务」与协作工艺，作品／工序两读，故 pending。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "商行头几年的许多业务是私人委托的彩绘玻璃、家具和室内设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u09",
+     "name": "威廉·德·摩根",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：最初为商行做彩绘玻璃，后为主要瓷砖供应商。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "有一个叫作威廉·德·摩根(William de Morgan， 1839—1917 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u10",
+     "name": "乔治亚娜·伯恩-琼斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：爱德华之妻，专门从事绘画瓷砖。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "爱德华的妻子乔治亚娜·伯恩-琼斯（Georgiana Burne-Jones，1840—1920年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u11",
+     "name": "凯特·福克纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：设计大量图案瓷砖，图 10.02 图注署名。",
+     "evidence": [
+      {
+       "line": 56,
+       "quote": "而凯特·福克纳则设计了大量图案瓷砖"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u12",
+     "name": "牡丹图案（手绘）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制、可重复观看的图案，有花茎与花朵的形态陈述，图 10.02 有图证。",
+     "evidence": [
+      {
+       "line": 56,
+       "quote": "这些图案中有一种牡丹图案，它有着弯曲的茎和轻淡描绘的花朵"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u13",
+     "name": "绿色餐厅（威廉·莫里斯之屋）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被装饰的室内空间，位于南肯辛顿博物馆，图 10.03 有图证。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "为南肯辛顿博物馆“绿色餐厅”（Green Dining Room）进行装饰"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u14",
+     "name": "沃灵顿·泰勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：被任命为商会经理，改善商业行为。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "莫里斯任命沃灵顿·泰勒（WarringtonTaylor，生卒年不详）为商会经理"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u15",
+     "name": "莫里斯公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1875 年更名后的公司，有产品线与多样化市场策略。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "于是商会被更名为“莫里斯公司”(Morris &"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u16",
+     "name": "“格子”（Trellis）壁纸",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可印制观看的壁纸图案，有构图描述（开花植物与木格子缠绕）。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "他的第一件壁纸图案格子(Trellis）描绘的是一株开花的植物与蓝色背景上的一个木格子缠绕在一起"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u17",
+     "name": "“茛苕”（Acanthus）壁纸",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1875 年设计，有构图描述（缠绕茂密的叶子、不留空白）。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "莫里斯后期的设计，如“茛苕”（Acanthus，1875年），描绘的是缠绕的茂密叶子"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u18",
+     "name": "杰弗里公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "承接雕版与壁纸印制的外包公司，有经营规模陈述。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "外包给了杰弗里公司（Jeffrey and Co.)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u19",
+     "name": "托马斯·瓦德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：商业纺织印刷商，与莫里斯长期合作。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "商业纺织印刷商托马斯·瓦德（Tomas Wardle， 1831—1909 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u20",
+     "name": "莫顿修道院",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：萨里郡近旺德尔河的老纺织厂，1881 年商行迁入。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "商行搬到了莫顿修道院(MertonAbbey）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u21",
+     "name": "埃文洛德（Evenlode）印花棉布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1883 年设计，有图案描述（旋转的花朵与缠绕的叶子）。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "设计于1883年的埃文洛德(Evenlode）印花棉布"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u22",
+     "name": "圣杯挂毯（圆桌骑士受召唤）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "受委托制作、可悬挂观看的六件套挂毯之一，彩图 31 有图证。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "这套挂毯的第一件是“圆桌骑士受奇异女的召唤寻找圣杯”"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u23",
+     "name": "威廉·达西",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：富有的主顾，委托六件圣杯挂毯。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "这套挂毯是受一个富有的主顾威廉·达西（William D'Arcy）所委托"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u24",
+     "name": "约翰·亨利·戴勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：负责挂毯前景花卉与背景图案。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "约翰·亨利·戴勒（JohnHenry Dearle,1860—1932年）负责前景花卉和背景图案"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u25",
+     "name": "刺绣工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有负责人（梅）与产品（垫套、床罩），是公司内设工作室。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "公司还有一个刺绣工作室，生产了一连串的垫子套、床罩"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u26",
+     "name": "梅·莫里斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：莫里斯之女，负责刺绣工作室并成首席专家。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "这项工作由莫里斯的女儿梅(May,1862—1938年)负责"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u27",
+     "name": "莫里斯椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "约 1866 年韦伯设计的软垫扶手椅，有可调节靠背的形态陈述。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "有时被称作“莫里斯椅”，由菲利普·韦伯约1866年设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u28",
+     "name": "萨塞克斯椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有系列形式（无扶手直背、带扶手、三人椅）与图 10.04 图证。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "被称作“萨塞克斯椅”(Sussex chairs）的就包括了从没有扶手的直背椅到宽一些带扶手的椅子"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u29",
+     "name": "“次要艺术”演讲",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "1877 年的一次讲演，有标题与主张（打破美术与装饰艺术的等级）。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "他1877年在题为“次要艺术”(The Lesser Arts)的演讲中所声称的美术与装饰艺术之间的等级"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u30",
+     "name": "索耐特椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "维也纳批量生产的椅子，用作与萨塞克斯椅比较的对象。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "生产于维也纳的索耐特椅（Thonet）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u31",
+     "name": "《乌有乡消息》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "1893 年出版的乌托邦小说，最全面描述其乌托邦场景。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "他出版于1893年的乌托邦小说《乌有乡消息》(Newsfrom Nowhere)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u32",
+     "name": "维也纳工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "霍夫曼与穆萨成立的工作室，以商行为先例。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "成立的“维也纳工作室”"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s02-u33",
+     "name": "约瑟夫·霍夫曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人：维也纳工作室创办者之一。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "约瑟夫·霍夫曼(Josef Hofmann)和卡洛·穆萨(KoloMoser)"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s02-r01",
+     "subject_uid": "ch10-s02-u03",
+     "predicate": "associated_person",
+     "object_uid": "ch10-s02-u02",
+     "direction_basis": "原文「科布登-桑德森提议将这个词汇吸收到新社团的名字」，机构→人物。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "提议将这个词汇吸收到新社团的名字"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r02",
+     "subject_uid": "ch10-s02-u05",
+     "predicate": "created_by",
+     "object_uid": "ch10-s02-u06",
+     "direction_basis": "原文「为莫里斯设计了第一处私人住所『红屋』」，被设计者→设计者。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "为莫里斯设计了第一处私人住所“红屋”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r03",
+     "subject_uid": "ch10-s02-u05",
+     "predicate": "influenced",
+     "object_uid": "ch10-s02-u07",
+     "direction_basis": "原文「这次经历促使两年后…公司的成立」，红屋为起因、公司为结果。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "这次经历促使两年后“莫里斯-马歇尔-福克纳公司”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r04",
+     "subject_uid": "ch10-s02-u15",
+     "predicate": "renamed_from",
+     "object_uid": "ch10-s02-u07",
+     "direction_basis": "原文「商会被更名为『莫里斯公司』」，新名 renamed_from 旧名。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "于是商会被更名为“莫里斯公司”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r05",
+     "subject_uid": "ch10-s02-u11",
+     "predicate": "creator_of",
+     "object_uid": "ch10-s02-u12",
+     "direction_basis": "原文「凯特·福克纳则设计了大量图案瓷砖」，设计者→图案。",
+     "evidence": [
+      {
+       "line": 56,
+       "quote": "而凯特·福克纳则设计了大量图案瓷砖"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r06",
+     "subject_uid": "ch10-s02-u07",
+     "predicate": "operated_by",
+     "object_uid": "ch10-s02-u14",
+     "direction_basis": "原文「莫里斯任命沃灵顿·泰勒为商会经理」，机构由人经营。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "莫里斯任命沃灵顿·泰勒（WarringtonTaylor，生卒年不详）为商会经理"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r07",
+     "subject_uid": "ch10-s02-u16",
+     "predicate": "created_by",
+     "object_uid": "ch10-s02-u04",
+     "direction_basis": "原文「他的第一件壁纸图案格子」，莫里斯为创作者。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "他的第一件壁纸图案格子(Trellis）"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r08",
+     "subject_uid": "ch10-s02-u22",
+     "predicate": "commissioned_by",
+     "object_uid": "ch10-s02-u23",
+     "direction_basis": "原文「受一个富有的主顾威廉·达西所委托」，被委托物→委托者。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "这套挂毯是受一个富有的主顾威廉·达西（William D'Arcy）所委托"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r09",
+     "subject_uid": "ch10-s02-u22",
+     "predicate": "contributed_by",
+     "object_uid": "ch10-s02-u24",
+     "direction_basis": "原文「戴勒负责前景花卉和背景图案」，作品→贡献者。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "负责前景花卉和背景图案"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r10",
+     "subject_uid": "ch10-s02-u25",
+     "predicate": "operated_by",
+     "object_uid": "ch10-s02-u26",
+     "direction_basis": "原文「这项工作由莫里斯的女儿梅负责」，机构由人负责。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "这项工作由莫里斯的女儿梅(May,1862—1938年)负责"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r11",
+     "subject_uid": "ch10-s02-u27",
+     "predicate": "created_by",
+     "object_uid": "ch10-s02-u06",
+     "direction_basis": "原文「由菲利普·韦伯约1866年设计」，被设计者→设计者。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "由菲利普·韦伯约1866年设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r12",
+     "subject_uid": "ch10-s02-u28",
+     "predicate": "derived_from",
+     "object_uid": "ch10-s02-u27",
+     "direction_basis": "原文「商行在这个原型基础上发展出一系列产品」，系列→原型。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "商行在这个原型基础上发展出一系列产品"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r13",
+     "subject_uid": "ch10-s02-u32",
+     "predicate": "derived_from",
+     "object_uid": "ch10-s02-u07",
+     "direction_basis": "原文称商行为「其他工作室和车间的先例」，后来者→先例。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "理所当然地成为其他工作室和车间的先例"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r14",
+     "subject_uid": "ch10-s02-u31",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s02-u04",
+     "direction_basis": "原文「他出版于1893年的乌托邦小说《乌有乡消息》」，作者为莫里斯。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "他出版于1893年的乌托邦小说《乌有乡消息》"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s02-r15",
+     "subject_uid": "ch10-s02-u07",
+     "predicate": null,
+     "object_uid": "ch10-s02-u18",
+     "direction_basis": "原文「将雕版从图纸中分割出来外包给了杰弗里公司」，属外包代工关系；受控 67 条谓词无 manufacture／outsource／subcontract 一类，故记谓词缺口。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "外包给了杰弗里公司（Jeffrey and Co.)"
+      }
+     ],
+     "predicate_gap_note": "缺「外包／代工生产」谓词：主语为委托方（商行），宾语为承制方（杰弗里公司），受控表中最接近的 produced_by 方向相反且不存在。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s02-f01",
+     "caption_no": "10.01",
+     "caption_line": 50,
+     "caption_quote": "图 10.01：菲利普·韦伯，红屋，贝克斯利希斯，1859年。版权信息：David Ball/Alamy",
+     "image": "images/b9a3f4c6bfd7adf6a8eaf139505a42d18a7860b7dbccdd9c4c59a6be43f00ed5.jpg",
+     "shows": "红砖建造的住宅外观：朴素红砖墙、大砖砌烟囱与陡坡屋顶，对应正文「采用朴素的红砖进行建造，避免了过度装饰」。",
+     "linked_uids": [
+      "ch10-s02-u05"
+     ]
+    },
+    {
+     "fid": "ch10-s02-f02",
+     "caption_no": "10.02",
+     "caption_line": 61,
+     "caption_quote": "图10.02：凯特·福克纳，手绘牡丹图案，1880年。",
+     "image": "images/98de72c1d2f28da8e9e2f8b77e954a1b8ecc30a33925de942de9bfcc5dc1ebcc.jpg",
+     "shows": "手绘牡丹图案：弯曲的茎、轻淡描绘的花朵，对应正文「它有着弯曲的茎和轻淡描绘的花朵」。",
+     "linked_uids": [
+      "ch10-s02-u11",
+      "ch10-s02-u12"
+     ]
+    },
+    {
+     "fid": "ch10-s02-f03",
+     "caption_no": "10.03",
+     "caption_line": 66,
+     "caption_quote": "图10.03：威廉·莫里斯房间，维多利亚与阿尔伯特博物馆，伦敦。版权信息：Angelo Hornak/Alamy",
+     "image": "images/c900c0e2b2b55a454b53178b97d15d45af5819847efb01b9b1d506c46209217a.jpg",
+     "shows": "博物馆内的「威廉·莫里斯房间」：蓝色与绿色木作、檐口饰带与嵌板墙面，对应正文对绿色餐厅墙面与彩绘玻璃的描述。",
+     "linked_uids": [
+      "ch10-s02-u13"
+     ]
+    },
+    {
+     "fid": "ch10-s02-f04",
+     "caption_no": "10.04",
+     "caption_line": 95,
+     "caption_quote": "图10.04：莫里斯公司，萨塞克斯椅，目录页，19世纪。版权信息：Private Collection/The Stapleton Collection/TheBridgeman Art Library",
+     "image": "images/43fac502fd28f10428aa62063bc7b93fc3f1605a877bc6da1b6745ac267b48a5.jpg",
+     "shows": "莫里斯公司目录页上的萨塞克斯椅：直背、藤编座面、简洁框架，对应正文对萨塞克斯椅系列的描述。",
+     "linked_uids": [
+      "ch10-s02-u28"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 10.02 的图片（60 行）与图注（61 行）之后，62—64 行才补「版权信息」，而图 10.03 的图片（65 行）已插入其间；同时正文在 58 行被图版截断、68 行续写。图注／图片／正文三者顺序交错，属版面转写错位。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "版权信息： Victoria and Albert Museum， London"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 58 行句末作「这既表现在佣金的价格机」，第 68 行续「制方面又表现在人力资源管理方面」，中间被图版切开，且「价格机制」缺字。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "这既表现在佣金的价格机"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "图 10.03 图注称「威廉·莫里斯房间」，正文称「绿色餐厅」，第 70 行又称「威廉·莫里斯之屋」，三个名称指同一室内；图注与正文名称不一致，未统一改写。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "它后来被称作“威廉·莫里斯之屋”"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "委托主体本身存疑：原文「尚不清楚亨利·科尔是不是那个批准该委托的人」，属未定结论，故未建 绿色餐厅—科尔 的关系。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "尚不清楚亨利·科尔是不是那个批准该委托的人"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「萨塞克斯椅」名字源于萨塞克斯的乡村椅子，但原文同时说「它的设计其实是基于摄政风格原型」，名与实不符；且「据说由罗塞蒂构思」为传闻语气，故未把罗塞蒂建为创作者。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "它的设计其实是基于摄政风格原型"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s03",
+   "title": "世纪行会",
+   "heading_line": 109,
+   "span": [
+    109,
+    129
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s03-u01",
+     "name": "阿瑟·赫吉特·马克穆多",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：世纪行会创办人，后写社会改革著作。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "如阿瑟·赫吉特·马克穆多(Arthur Heygate Mackmurdo, 1851—1942年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u02",
+     "name": "希文·伊米奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：与马克穆多共同创办世纪行会；图 10.11 图注作「塞尔文·伊米奇」。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "马克穆多和希文·伊米奇（Selwyn Image，1849—1930年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u03",
+     "name": "世纪行会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1882 年成立，有目的（把普通物品生产提升到艺术领域）与成员。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "在1882年成立了“世纪行会”(Century Guild)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u04",
+     "name": "“次要艺术”",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "指莫里斯所主张的美术与装饰艺术不分离；原文以「呼吁」称之，是演讲标题亦是概念，两读故 pending。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "遵循着莫里斯对“次要艺术”(The Lesser Arts)的呼吁以消除美术与装饰艺术的分离"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u05",
+     "name": "《福斯·克拉维基亚》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "拉斯金的月刊，1871 年起发行，附译者注解释刊名。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "他热切地追随着拉斯金的月刊《福斯·克拉维基亚》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u06",
+     "name": "圣乔治公会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1871 年成立，有目标（中世纪理想的艺术与技工社区）与有限成果。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "拉斯金宣布了圣乔治公会（Guild of St. George)的成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u07",
+     "name": "《人民宪章》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "1933 年出版，关于社会改革。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "比如《人民宪章》（APeople's Charter, 1933 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u08",
+     "name": "杰弗里公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "承制世纪行会壁纸的制造商。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "比如壁纸是杰弗里公司（Jeffrey andCo.）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u09",
+     "name": "辛普森-古德里公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "承制世纪行会纺织品的制造商。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "纺织品是辛普森-古德里公司（Simpson& Godlee)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u10",
+     "name": "柯林斯-洛克公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "承制世纪行会家具的制造商。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "家具是柯林斯-洛克公司（Collins&Lock）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u11",
+     "name": "克里斯托弗·德莱赛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人：以日本空间感作设计，与马克穆多并置比较。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "像克里斯托弗·德莱赛(Christopher Dresser)一样"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u12",
+     "name": "《雷恩市教堂》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "1883 年出版，扉页由马克穆多设计，图 10.05 有图证。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "在他1883年设计的《雷恩市教堂》(Wren's City Churches)(图10.05）一书的扉页上彰显无遗"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u13",
+     "name": "尼古拉斯·佩夫斯纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：历史学家，提出该扉页为新艺术早期例子的论断。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "很多学者赞成历史学家尼古拉斯·佩夫斯纳(Nikolaus Pevsner)的论断"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u14",
+     "name": "约翰·拉斯金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：马克穆多的主要影响者，圣乔治公会创办人。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "拉斯金比莫里斯对马克穆多有着更大的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u15",
+     "name": "马克穆多雕花椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1883 年设计，花型剪影重复扉页的旋转线条。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "马克穆多在其1883年的雕花椅的花型剪影上重复了他在《雷恩市教堂》中所用的旋转线条"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s03-u16",
+     "name": "“克罗莫的鸟”印花棉布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有图案描述（清淡花卉背景上印花卉与鸟的花纹）。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "在“克罗莫的鸟”（Cromer Bird）印花棉布设计中，在清淡的花卉背景上印有花卉和鸟的花纹"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s03-r01",
+     "subject_uid": "ch10-s03-u03",
+     "predicate": "created_by",
+     "object_uid": "ch10-s03-u01",
+     "direction_basis": "原文「马克穆多和伊米奇…成立了『世纪行会』」，创办者为人。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "在1882年成立了“世纪行会”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s03-r02",
+     "subject_uid": "ch10-s03-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch10-s03-u14",
+     "direction_basis": "原文「拉斯金比莫里斯对马克穆多有着更大的影响」，被影响者→影响者。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "拉斯金比莫里斯对马克穆多有着更大的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s03-r03",
+     "subject_uid": "ch10-s03-u06",
+     "predicate": "created_by",
+     "object_uid": "ch10-s03-u14",
+     "direction_basis": "原文「他在1871年成立该公会」，创办者为拉斯金。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "他在1871年成立该公会的目的是"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s03-r04",
+     "subject_uid": "ch10-s03-u13",
+     "predicate": "commentator_on",
+     "object_uid": "ch10-s03-u12",
+     "direction_basis": "原文「佩夫斯纳的论断：马克穆多扉页上弯曲的线…」，评述者→被评述的书。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "马克穆多扉页上弯曲的线是新艺术的早期例子"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s03-r05",
+     "subject_uid": "ch10-s03-u15",
+     "predicate": "created_by",
+     "object_uid": "ch10-s03-u01",
+     "direction_basis": "原文「马克穆多在其1883年的雕花椅」，设计者→作品。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "马克穆多在其1883年的雕花椅的花型剪影"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s03-r06",
+     "subject_uid": "ch10-s03-u16",
+     "predicate": "created_by",
+     "object_uid": "ch10-s03-u01",
+     "direction_basis": "原文「在『克罗莫的鸟』印花棉布设计中」，马克穆多为设计者。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "在“克罗莫的鸟”（Cromer Bird）印花棉布设计中"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s03-r07",
+     "subject_uid": "ch10-s03-u03",
+     "predicate": null,
+     "object_uid": "ch10-s03-u08",
+     "direction_basis": "原文「壁纸是杰弗里公司」，世纪行会的壁纸由制造商生产；受控表无 manufacture／subcontract 类谓词，记缺口。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "比如壁纸是杰弗里公司（Jeffrey andCo.）"
+      }
+     ],
+     "predicate_gap_note": "缺「委托制造／代工」谓词：中心语是设计方（世纪行会），宾语是承制商（杰弗里公司），67 条中无对应。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s03-f01",
+     "caption_no": "10.05",
+     "caption_line": 122,
+     "caption_quote": "图10.05：阿瑟·赫吉特·马克穆多，《雷恩市教堂》扉页，1883年。版权信息：The Art Gallery Collection/Alamy",
+     "image": "images/2d0226a59e99eca39f6907d77a3ce1124c241e29baf3ecd54f3355462718a19e.jpg",
+     "shows": "《雷恩市教堂》扉页：以弯曲旋转的线条构成装饰性版面与书名，对应正文「扉页上彰显无遗」与「弯曲的线」的论断。",
+     "linked_uids": [
+      "ch10-s03-u12",
+      "ch10-s03-u13",
+      "ch10-s03-u15"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "同一人译名两出：正文第 111 行作「希文·伊米奇」，图 10.11 图注作「塞尔文·伊米奇」，英文均为 Selwyn Image；未统一改写。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "马克穆多和希文·伊米奇（Selwyn Image，1849—1930年）"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「马克穆多扉页是新艺术早期例子」属学界论断，原文自己指出「这个看法仅仅只是建立在形式类比之上的，并不受历史环境所支持」，故只作为佩夫斯纳的评述登记，不写成定论。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "但是这个看法仅仅只是建立在形式类比之上的"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "世纪行会把壁纸、纺织品、家具交给既有制造商生产，是「设计—代工」关系；受控 67 条谓词没有 manufacture／subcontract／produced_by，硬塞 contributed_by 会反转方向，故建 null 边并记缺口。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "比如壁纸是杰弗里公司（Jeffrey andCo.）"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「圣乔治公会」既是以成员与章程为特征的机构，又被描述为「以中世纪理想生活为基础的艺术家和技工社区」，机构与地点边界重叠；按有成员、有成立行为判为机构。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "通过建立一个以中世纪理想生活为基础的艺术家和技工社区"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s04",
+   "title": "艺术运动",
+   "heading_line": 130,
+   "span": [
+    130,
+    154
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s04-u01",
+     "name": "艺术运动",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "19 世纪 60—70 年代流行的风格群体，有共享形式趣味（厌弃笨重维多利亚家具），原文亦称「唯美主义」；是否事件存疑，故 pending。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "他们的作品轻易地就被认为属于“艺术运动”或“唯美主义”"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u02",
+     "name": "伦敦国际博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1862 年举行，由科尔策划，设日本庭院展区。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "第一次正式在英格兰露面是在1862年的“伦敦国际博览会”(London's International Exhibition)上"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u03",
+     "name": "阿礼国爵士",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：英国首任驻日公使，收藏日本手工艺品。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "英国首任驻日公使阿礼国爵士（Sir RutherfordAlcock）收藏的手工艺品"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u04",
+     "name": "查尔斯·安尼斯雷·沃塞",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：受马克穆多影响的设计师。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "查尔斯·安尼斯雷·沃塞(CharlesAnnesley Voysey，1857—1941年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u05",
+     "name": "E.W. 戈德温",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：建筑师／设计师，最欣赏日本美学。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "戈德温(E. W. Godwin， 18331886年）是最为欣赏日本美学的人"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u06",
+     "name": "红木（乌木）餐柜（自助餐桌）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1867 年设计、可移动可观看的家具，图 10.06 有图证。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "戈德温1867年的自助餐桌最早是设计出来给他自己用的"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u07",
+     "name": "盎格鲁-日本客厅系列家具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为瓦特设计的家具系列，有风格特征（实与虚的平衡）陈述。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "塑造出了戈德温为瓦特所设计的盎格鲁-日本（Anglo-Japanese）客厅系列家具的风格特征"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u08",
+     "name": "威廉·瓦特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：家具制造商，把餐柜投入批量生产。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "后来由英国家具制造商威廉·瓦特（William Watt）投入批量化生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u09",
+     "name": "麦克尼尔·惠斯勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：画家，主张为艺术而艺术并改造孔雀屋。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "画家麦克尼尔·惠斯勒（McNeill Whistler1834—1903年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u10",
+     "name": "白屋",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1878 年戈德温为惠斯勒设计的住所。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "戈德温1878年给他设计了一处被称为“白屋”（White House)的住所"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u11",
+     "name": "孔雀屋",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "利兰的餐厅，经惠斯勒改绘墙面与孔雀，彩图 32 有图证。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "这间餐厅又被称作“孔雀屋”（The PeacockRoom）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u12",
+     "name": "弗里德里克·利兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：利物浦商人，委托餐厅并收藏中国青花瓷器。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "他为一位富有的利物浦商人弗里德里克·利兰（FrederickLeyland）所设计的餐厅之中"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u13",
+     "name": "托马斯·吉基尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：原为利兰设计陈列室的设计师，其设计被毁。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "他的这一做法毁掉了另一位设计师托马斯·吉基尔（TomasJekyll）的设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u14",
+     "name": "“为艺术而艺术”",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可陈述的主张：艺术传达氛围而非具体意义或道德宣言。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "为艺术而艺术的信念将人们的关注带向了艺术运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u15",
+     "name": "布鲁斯·塔伯特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：设计纺织品、壁纸与家具，并著书。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "其他的艺术运动设计师包括布鲁斯·塔伯特(Bruce Talbert， 1838—1881 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u16",
+     "name": "路易斯·戴依",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：多产设计师与图案教材作者。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "作为一名设计师，戴依（Lewis F. Day）成功地招揽到了业务"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u17",
+     "name": "《应用于家具、金属加工和家庭装饰的哥特形式》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "1868 年出版，提升塔伯特作为家具设计师的声望。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "他1868年的一本书而得到提升，该书名为《应用于家具、金属加工和家庭装饰的哥特形式》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u18",
+     "name": "《图案解析》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "1887 年出版，图案教材，提供新美学视觉范例。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "这包括《图案解析》(The Anatomy of Pattern, 1887 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u19",
+     "name": "查尔斯·伊斯特列克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：《家居品位指导》作者，自绘插图。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "查尔斯·伊斯特列克（Charles Eastlake，1836—1906年)所写的《家居品位指导》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u20",
+     "name": "《家居品位指导》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "1867 年出版，70—80 年代最具影响力的家居布置手册。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "是19世纪70至80年代对布置中产阶级家庭最具影响力的参考手册"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u21",
+     "name": "奥斯卡·王尔德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：诗人、剧作家，宣讲装饰艺术与服装革新。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "艺术运动的美学重要性被诗人、剧作家及散文家奥斯卡·王尔德（Oscar Wilde）最大程度地提升了"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s04-u22",
+     "name": "日本美学",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可陈述的美学取向：抽象运用的空间与比例、非对称、简洁。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "暗含着日本美学的马克穆多作品第一次正式在英格兰露面"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s04-r01",
+     "subject_uid": "ch10-s04-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch10-s04-u22",
+     "direction_basis": "原文「日本美学使艺术运动中的设计师们厌恶笨重的维多利亚风格家具」，受影响者→影响源。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "日本美学使艺术运动中的设计师们厌恶笨重的维多利亚风格家具"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r02",
+     "subject_uid": "ch10-s04-u06",
+     "predicate": "created_by",
+     "object_uid": "ch10-s04-u05",
+     "direction_basis": "原文「戈德温1867年的自助餐桌」，设计者→作品。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "戈德温1867年的自助餐桌最早是设计出来给他自己用的"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r03",
+     "subject_uid": "ch10-s04-u10",
+     "predicate": "created_by",
+     "object_uid": "ch10-s04-u05",
+     "direction_basis": "原文「戈德温1878年给他设计了一处…『白屋』」，设计者→建筑。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "戈德温1878年给他设计了一处被称为“白屋”（White House)的住所"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r04",
+     "subject_uid": "ch10-s04-u11",
+     "predicate": "commissioned_by",
+     "object_uid": "ch10-s04-u12",
+     "direction_basis": "原文「他为一位富有的利物浦商人弗里德里克·利兰所设计的餐厅」，被设计物→委托者。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "他为一位富有的利物浦商人弗里德里克·利兰（FrederickLeyland）所设计的餐厅之中"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r05",
+     "subject_uid": "ch10-s04-u17",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s04-u15",
+     "direction_basis": "原文「他1868年的一本书…该书名为…」，作者为塔伯特。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "该书名为《应用于家具、金属加工和家庭装饰的哥特形式》"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r06",
+     "subject_uid": "ch10-s04-u20",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s04-u19",
+     "direction_basis": "原文「伊斯特列克…所写的《家居品位指导》」，作者为伊斯特列克。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "查尔斯·伊斯特列克（Charles Eastlake，1836—1906年)所写的《家居品位指导》"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r07",
+     "subject_uid": "ch10-s04-u21",
+     "predicate": "popularizer_of",
+     "object_uid": "ch10-s04-u14",
+     "direction_basis": "原文「成为惠斯勒的『为艺术而艺术』哲学的热心代言人」，宣传者→观念。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "成为惠斯勒的“为艺术而艺术”哲学的热心代言人"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s04-r08",
+     "subject_uid": "ch10-s04-u06",
+     "predicate": null,
+     "object_uid": "ch10-s04-u08",
+     "direction_basis": "原文「后来由英国家具制造商威廉·瓦特投入批量化生产」，属投产／制造关系；受控表无 manufacture／mass-produce 类谓词，记缺口。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "后来由英国家具制造商威廉·瓦特（William Watt）投入批量化生产"
+      }
+     ],
+     "predicate_gap_note": "缺「投产／批量制造」谓词：主语为设计原作，宾语为制造商，67 条中最接近的 operationalized_by 语义不符。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s04-f01",
+     "caption_no": "10.06",
+     "caption_line": 141,
+     "caption_quote": "图10.06：爱德华·威廉·戈德温，红木(乌木)餐柜，1867年。版权信息：Victoria and Albert Museum, London",
+     "image": "images/8c271191bf62188a03d291591b16d7ab15194595e5055ec90036e56e54b23069.jpg",
+     "shows": "乌木餐柜：宽桌面下设抽屉，上部直线框架托两个以蓝白瓷片分隔的长方形柜子，对应正文「实与虚的平衡赋予了餐桌以一种轻灵」。",
+     "linked_uids": [
+      "ch10-s04-u05",
+      "ch10-s04-u06",
+      "ch10-s04-u08"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「艺术运动」是风格／趣味共同体（文化），又被原文作为有流行年代的设计潮流叙述（近事件）；且与「唯美主义」并称，是同一所指的两个名称，故 unit 记 pending 不代判。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "这一风格在19世纪60至70年代很流行"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「利兰收藏的中国青花瓷器」是一个收藏集合，15 类没有「收藏／藏品组」类型：作品要求单个可移动物，机构要求章程成员；只作为背景证据，不单独立 unit。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "托马斯已经为展示利兰收藏的中国青花瓷器设计了这间房子"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「戈德温设计、瓦特批量生产」是典型的设计—投产关系，受控 67 条谓词没有 manufacture／mass-produce／license，已建 null 边。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "投入批量化生产"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "戈德温生卒年转写为「18331886年」，缺连接号；图注（141 行）则只写设计年份 1867 年。原文逐字保留，不补「—」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "戈德温(E. W. Godwin， 18331886年）"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 136 行以「为个人客户委托和批量化产品的设计。」起句，缺主语与上文，属换页／转写残缺；本节据上下文理解为艺术运动设计师的工作方式，未补写。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "为个人客户委托和批量化产品的设计"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "正文称该件为「自助餐桌」，图 10.06 图注称「红木(乌木)餐柜」，正文又说「乌木材质的桌子」；餐桌／餐柜之名不一致，未统一。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "戈德温1867年的自助餐桌"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s05",
+   "title": "新的美学与书籍插图",
+   "heading_line": 155,
+   "span": [
+    155,
+    173
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s05-u01",
+     "name": "“玩具书”",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "指低龄读者图画书这一门类；也是被生产、可购买的出版物，术语与出版物两读，故 pending。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "尤其是被称作“玩具书”（Toy-Books）的低龄读者图画书"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u02",
+     "name": "艾德蒙·伊文斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：彩色印刷商，生产玩具书。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "其中最好的例子是由彩色印刷商艾德蒙·伊文斯（Edmund Evans）生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u03",
+     "name": "瓦尔特·克兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：插图家，为伊文斯绘制大量玩具书。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "瓦尔特·克兰（Walter Crane， 1845—1915 年)为之绘制插图的玩具书"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u04",
+     "name": "威廉·吉姆斯·林顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人：木刻家，克兰少年时的师傅。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "克兰就在著名木刻家威廉·吉姆斯·林顿（W.J. Linton）那里做学徒"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u05",
+     "name": "《仙船》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1869 年出版，有不对称构图与大胆用色，彩图 33 有图证。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "《仙船》(The Fairy Ship, 1869 年)以强烈的不对称构图和大胆的用色显示出其与日本版画的密切关系"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u06",
+     "name": "《吉原的麻雀》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "国芳的风俗画，作为《仙船》的日本版画参照。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "如国芳（Kuniyoshi)的《吉原的麻雀》(Yoshiwara Sparrows)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u07",
+     "name": "凯特·格林纳威",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：儿童书籍插图家。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "如凯特·格林纳威(Kate Greenaway, 1846—1901 年)和伦道夫·凯迪克"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u08",
+     "name": "伦道夫·凯迪克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：儿童书籍插图家。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "和伦道夫·凯迪克(Randolph Caldecott，1846—1886年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u09",
+     "name": "《凯特·格林纳威的生日书》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有插图内容（人物组织方式、长礼服、樱花），彩图 34 有图证。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "但在《凯特·格林纳威的生日书》(KateGreenaway's Birthday Book)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u10",
+     "name": "奥博利·比亚兹莱",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：插图家，画书籍、期刊与明信片。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "另一位英国插图家奥博利·比亚兹莱（AubreyBeardsley，1872—1898年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u11",
+     "name": "“紫色的十年”",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可定义：19 世纪 70 年代新色情时期的称谓。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "这个时期有时被称作“紫色的十年”(the purple decade)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u12",
+     "name": "《雷丁监狱之歌》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "王尔德出狱后所作的诗，有影响力。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "他写了一首很有影响力的诗《雷丁监狱之歌》(The Ballad ofReading Gaol)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u13",
+     "name": "丹特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：出版商，1893 年委托比亚兹莱。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "来自于出版商丹特（J.M.Dent）"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u14",
+     "name": "《亚瑟王之死》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "马洛礼的中世纪传说，比亚兹莱作插图。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "《亚瑟王之死》(Le Morte d'Arthur)所绘制的插图中"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u15",
+     "name": "《莎乐美》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "王尔德的剧作，比亚兹莱插图，图 10.07 有图证。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "比亚兹莱在一个更为成功的项目奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》(Salome)中与人合作"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u16",
+     "name": "《黄书》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "发行时间短暂的杂志，有强烈黄色封面。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "《黄书》(The Yellow Book)，一份大胆"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u17",
+     "name": "《夺发记》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "蒲柏诗作，1896 年插图本，展现 18 世纪装饰知识。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "从亚历山大·蒲柏的《夺发记》(AlexanderPope's The Rape of the Lock, 1896 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s05-u18",
+     "name": "奥斯卡·王尔德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：剧作家，《莎乐美》作者，挑战维多利亚道德。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "诸如奥斯卡·王尔德这样人物的挑战"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s05-r01",
+     "subject_uid": "ch10-s05-u05",
+     "predicate": "published_by",
+     "object_uid": "ch10-s05-u02",
+     "direction_basis": "原文「由彩色印刷商艾德蒙·伊文斯生产」，被印制者→生产者（出版方）。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "是由彩色印刷商艾德蒙·伊文斯（Edmund Evans）生产"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r02",
+     "subject_uid": "ch10-s05-u05",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s05-u03",
+     "direction_basis": "原文「瓦尔特·克兰…为之绘制插图的玩具书」，被插图者→插图者。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "为之绘制插图的玩具书"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r03",
+     "subject_uid": "ch10-s05-u15",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s05-u10",
+     "direction_basis": "原文「他负责绘制插图」，指《莎乐美》项目，插图者比亚兹莱。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "他负责绘制插图"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r04",
+     "subject_uid": "ch10-s05-u15",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s05-u18",
+     "direction_basis": "原文「奥斯卡·王尔德的剧作《莎乐美》」，作者为王尔德。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》(Salome)"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r05",
+     "subject_uid": "ch10-s05-u14",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s05-u10",
+     "direction_basis": "原文「比亚兹莱在为…《亚瑟王之死》所绘制的插图中」。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "所绘制的插图中"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r06",
+     "subject_uid": "ch10-s05-u10",
+     "predicate": "commissioned_by",
+     "object_uid": "ch10-s05-u13",
+     "direction_basis": "原文「比亚兹莱的第一个重要委托…来自于出版商丹特」，受托者→委托者。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "来自于出版商丹特（J.M.Dent）"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r07",
+     "subject_uid": "ch10-s05-u16",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s05-u10",
+     "direction_basis": "原文「创造出了色彩强烈的黄色封面」，封面设计者为比亚兹莱。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "创造出了色彩强烈的黄色封面"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r08",
+     "subject_uid": "ch10-s05-u09",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s05-u07",
+     "direction_basis": "原文「《凯特·格林纳威的生日书》」，以作者命名的书。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "《凯特·格林纳威的生日书》(KateGreenaway's Birthday Book)"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s05-r09",
+     "subject_uid": "ch10-s05-u12",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s05-u18",
+     "direction_basis": "原文「他写了一首很有影响力的诗《雷丁监狱之歌》」，他指王尔德。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "他写了一首很有影响力的诗《雷丁监狱之歌》"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s05-f01",
+     "caption_no": "10.07",
+     "caption_line": 170,
+     "caption_quote": "图10.07：奥博利·比亚兹莱，“莎乐美与施洗者约翰的头颅”，奥斯卡·王尔德，《莎乐美》，1894年。",
+     "image": "images/00c14aeb6cd43df1e6fa9b3ace8718bcb7a5e29ab821e13b5d5110a73dc2e73a.jpg",
+     "shows": "黑白线描插图：莎乐美手持施洗者约翰的头颅，长线条与黑色块对比强烈，对应正文「他还作了一次情色展示」。",
+     "linked_uids": [
+      "ch10-s05-u10",
+      "ch10-s05-u15"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 10.07 的图片在 169 行、图注在 170 行，而「版权信息」到 172 行才出现，并把正文「一份大胆…的出版物」从中间切开；正文被图版与版权行隔断，属版面转写错位。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "《黄书》(The Yellow Book)，一份大胆"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 172 行以「版权信息：…Yale University的出版物，据说比亚兹莱已经为它设想好了标题」接续第 167 行，版权行与正文黏连，句法断裂。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "Yale University的出版物，据说比亚兹莱已经为它设想好了标题"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「玩具书」既是可购买、可阅读的出版物（作品／出版物），又作为一类书业门类被定义（术语）；本条按术语登记为 pending，图证则挂在《仙船》等具体出版物上。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "被称作“玩具书”（Toy-Books）的低龄读者图画书"
+      }
+     ]
+    },
+    {
+     "kind": "figure_asset_gap",
+     "note": "正文两处引「彩图33」「彩图 34」（第 157、159 行），属书中彩色插页，但工作单本节只登记了图 10.07，彩图 33／34 无对应资产与图注，故不建 figure，只记资产缺口。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "（彩图33）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s06",
+   "title": "其他行会和工作室",
+   "heading_line": 174,
+   "span": [
+    174,
+    219
+   ],
+   "read": {
+    "paragraphs_read": 19,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s06-u01",
+     "name": "艺术工作者协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成立年份（1884）、发起群体与明确目的（促进艺术家、建筑师、手工艺人合作），是可指认的社团。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "决定成立“艺术工作者协会”（Art Workers’Guild）"
+      },
+      {
+       "line": 176,
+       "quote": "以促进艺术家、建筑师、手工艺人之间的合作"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u02",
+     "name": "诺曼·肖设计事务所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有名称与所属人员（一群年轻设计师和工作于此处的设计助理），是协会发源地。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "工作于诺曼·肖（Norman Shaw）设计事务所"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u03",
+     "name": "“第十五”",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "由艺术家组成、有组织者（路易斯·戴依）与讨论主题；但只是「加入该协会」的小群体，机构／非正式沙龙两读，故 pending。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "一群被称作“第十五”(TheFifteen)的艺术家加入该协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u04",
+     "name": "路易斯·戴依",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：组织「第十五」讨论艺术与设计对日常生活的关系。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "他们由路易斯·戴依组织起来讨论"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u05",
+     "name": "艺术与手工艺展览协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1886 年从艺术工作者协会分裂而成，举办公共展览与讲座，并有第一任主席。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "1886年从“艺术工作者协会”中分裂出来的人所组织的“艺术与手工艺展览协会”"
+      },
+      {
+       "line": 180,
+       "quote": "这些展览均把与艺术家并行的手工艺人看作是合法设计师"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u06",
+     "name": "瓦尔特·克兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：展览协会首任主席，兼插图家、纺织品与壁纸设计者。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "该协会第一任主席是瓦尔特·克兰"
+      },
+      {
+       "line": 178,
+       "quote": "还设计了纺织品、壁纸和其他装饰艺术品"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u07",
+     "name": "家庭艺术与工业协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1884 年由中产阶级女性成立，以慈善方式向乡村和小城镇传授手工艺知识。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "一群基本为中产阶级的女性成立了“家庭艺术与工业协会”"
+      },
+      {
+       "line": 182,
+       "quote": "其目的是将手工艺方面的知识"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u08",
+     "name": "手工艺的号角协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1902 年成立，办工作室、设地方小组与展览，1905 年每届展品逾千件。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "“手工艺的号角”(Clarion Guild of Handicraft）"
+      },
+      {
+       "line": 184,
+       "quote": "协会在英格兰许多地方成立了小组"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u09",
+     "name": "朱丽叶·道森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：以化名成立「手工艺的号角」协会的女性。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "由一位化名为朱丽叶·道森"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u10",
+     "name": "威廉·理查德·莱斯比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：建筑师，肯顿公司转让后转向教育，是手工艺复兴运动重要成员。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这些人包括建筑师威廉·理查德·莱斯比"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u11",
+     "name": "查尔斯·安尼斯莱·沃塞",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：在纺织品和壁纸设计中受马克穆多指导，以简洁乡村别墅闻名。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "在纺织品和壁纸设计中受马克穆多指导的建筑师查尔斯·安尼斯莱·沃塞"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u12",
+     "name": "佩里克罗夫特屋",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的乡村别墅，作为沃塞简洁风格的实例被点名。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "如“佩里克罗夫特屋”(Perrycroft House)"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u13",
+     "name": "查尔斯·雷尼·麦金托什",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人：格拉斯哥建筑师，受沃塞风格强烈影响。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这种风格强烈影响了格拉斯哥的建筑师查尔斯·雷尼·麦金托什"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u14",
+     "name": "查尔斯·罗伯特·阿什比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：创办手工艺行会与学校，批评学徒制与呆板课程，晚年著书。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "其他手工艺复兴运动中有影响力的成员还包括查尔斯·罗伯特·阿什比"
+      },
+      {
+       "line": 188,
+       "quote": "他坚信技工的个性"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u15",
+     "name": "汤恩比大厦",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：阿什比居住的先锋生活场所，他在其中组织学习小组。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "他住在汤恩比大厦（ToynbeeHall）"
+      },
+      {
+       "line": 188,
+       "quote": "这是一所在英格兰很有先锋意义的生活场所"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u16",
+     "name": "手工艺行会与学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1888 年阿什比创办，指导组织家庭与教会用品生产，图 10.08 有图证。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "这些年轻人成为他1888年创办的“手工艺行会与学校”"
+      },
+      {
+       "line": 190,
+       "quote": "行会指导并组织生产家庭及教会使用的物品"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u17",
+     "name": "黑塞大公爵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1897 年派特使参观行会作品并委托重新装饰公爵府。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "德国达姆施塔特市黑塞大公爵"
+      },
+      {
+       "line": 194,
+       "quote": "大公爵委托建筑师巴里·司各特"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u18",
+     "name": "巴里·司各特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：受托重新装饰并布置公爵府的休息室和餐厅。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "建筑师巴里·司各特（M. H. Baillie Scott"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u19",
+     "name": "奇平·坎普登（科茨沃尔德）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：英格兰西部中心区域，阿什比把 50 名行会成员迁入此地建工作室。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "被称作科茨沃尔德（Cotswolds）的奇平·坎普登"
+      },
+      {
+       "line": 196,
+       "quote": "在那里，他建立起了工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u20",
+     "name": "恩斯特·吉姆森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：科茨沃尔德手工艺人，善于在橱柜上做木材与珍珠母镶嵌。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "尤其是对恩斯特·吉姆森"
+      },
+      {
+       "line": 208,
+       "quote": "吉姆森培养出一种能力，可以在橱柜上进行镶嵌"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u21",
+     "name": "悉尼·巴恩斯利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：与吉姆森同以朴素约曼风格设计家具，后迁居科茨沃尔德。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "悉尼·巴恩斯利(SydneyBarnsley,1865—1926年)"
+      },
+      {
+       "line": 208,
+       "quote": "吉姆森和悉尼·巴恩斯利还以一种朴素的约曼"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u22",
+     "name": "肯顿公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1890 年成立的伦敦家具商行，世纪行会之后第一家受莫里斯公司影响的家具商行。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "之前已经是肯顿公司(Kendon and Company)合伙人"
+      },
+      {
+       "line": 203,
+       "quote": "这是一家成立于1890年，由家具设计师和制造商组成的伦敦商行"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u23",
+     "name": "“适宜性”美学观念",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可陈述的美学主张：由约曼风格确立，主导英国设计直到「二战」结束。",
+     "evidence": [
+      {
+       "line": 208,
+       "quote": "这对于确立“适宜性”（references）美学观念的开创性地位非常有影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u24",
+     "name": "安布罗斯·希尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：家具设计师，进入家族商行，向中产阶级推销机器生产的便宜家具。",
+     "evidence": [
+      {
+       "line": 210,
+       "quote": "一种更为平民化的方式被安布罗斯·希尔"
+      },
+      {
+       "line": 212,
+       "quote": "第一批向中产阶级推销并售出借助于机器生产出来的便宜家具"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u25",
+     "name": "希尔及其后代公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "家族经营多年的家具商行，生产栎木乡村家具，增设刺绣及装饰工作室，图 10.09 有广告图证。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "1896年他进入了家族多年经营的“希尔及其后代”"
+      },
+      {
+       "line": 212,
+       "quote": "商行在伦敦的商店增设了一个刺绣及装饰工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u26",
+     "name": "《工艺》小册子",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：希尔以此揭示机器降低价格、解放工匠的主张。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "在一个标题为“工艺”（Workmanship）的小册子里"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u27",
+     "name": "本森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1880 年成立工作室，关注机器生产金属灯具，生产数百种无装饰灯具。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "在他成立于1880年的工作室中"
+      },
+      {
+       "line": 214,
+       "quote": "本森把电看作是一种现代动力来源"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u28",
+     "name": "艾塞克斯府印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "阿什比的印刷厂，1908 年出版其《竞争性行业中的工艺》。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "阿什比的艾塞克斯府印刷厂（Essex House"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u29",
+     "name": "《竞争性行业中的工艺》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1908 年出版，推动艺术与手工艺运动中道德价值观的统一。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "出版了他的《竞争性行业中的工艺》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s06-u30",
+     "name": "《我们应该停止教艺术吗？》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：阿什比 1911 年写作，承认新式艺术教育不得不顾及机器。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "在他写作《我们应该停止教艺术吗？》"
+      },
+      {
+       "line": 218,
+       "quote": "他承认任何新式艺术教育体系都不得不顾及它"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s06-r01",
+     "subject_uid": "ch10-s06-u01",
+     "predicate": "predecessor_of",
+     "object_uid": "ch10-s06-u05",
+     "direction_basis": "原文「1886年从『艺术工作者协会』中分裂出来的人所组织的『艺术与手工艺展览协会』」，前者在先、后者由分裂者组织。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "1886年从“艺术工作者协会”中分裂出来的人所组织的“艺术与手工艺展览协会”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r02",
+     "subject_uid": "ch10-s06-u05",
+     "predicate": "associated_person",
+     "object_uid": "ch10-s06-u06",
+     "direction_basis": "原文「该协会第一任主席是瓦尔特·克兰」，展览协会→主席。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "该协会第一任主席是瓦尔特·克兰"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r03",
+     "subject_uid": "ch10-s06-u03",
+     "predicate": "associated_person",
+     "object_uid": "ch10-s06-u04",
+     "direction_basis": "原文「他们由路易斯·戴依组织起来讨论」，被组织的小群体→组织者。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "他们由路易斯·戴依组织起来讨论"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r04",
+     "subject_uid": "ch10-s06-u08",
+     "predicate": "created_by",
+     "object_uid": "ch10-s06-u09",
+     "direction_basis": "原文「该协会由一位化名为朱丽叶·道森的女性于1902年成立」，被成立者→成立者。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "由一位化名为朱丽叶·道森"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r05",
+     "subject_uid": "ch10-s06-u13",
+     "predicate": "influenced_by",
+     "object_uid": "ch10-s06-u11",
+     "direction_basis": "原文「这种风格强烈影响了格拉斯哥的建筑师查尔斯·雷尼·麦金托什」，受影响者→影响源。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这种风格强烈影响了格拉斯哥的建筑师查尔斯·雷尼·麦金托什"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r06",
+     "subject_uid": "ch10-s06-u16",
+     "predicate": "created_by",
+     "object_uid": "ch10-s06-u14",
+     "direction_basis": "原文「他1888年创办的『手工艺行会与学校』」，被创办的机构→创办者。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "这些年轻人成为他1888年创办的“手工艺行会与学校”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r07",
+     "subject_uid": "ch10-s06-u18",
+     "predicate": "commissioned_by",
+     "object_uid": "ch10-s06-u17",
+     "direction_basis": "原文「大公爵委托建筑师巴里·司各特」，受托者→委托者。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "大公爵委托建筑师巴里·司各特"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r08",
+     "subject_uid": "ch10-s06-u16",
+     "predicate": "located_at",
+     "object_uid": "ch10-s06-u19",
+     "direction_basis": "原文「在那里，他建立起了工作室」，行会工作室→所在地奇平·坎普登。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "在那里，他建立起了工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r09",
+     "subject_uid": "ch10-s06-u20",
+     "predicate": "member_of",
+     "object_uid": "ch10-s06-u22",
+     "direction_basis": "原文「之前已经是肯顿公司合伙人的设计师」，合伙人→商行。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "之前已经是肯顿公司(Kendon and Company)合伙人"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r10",
+     "subject_uid": "ch10-s06-u24",
+     "predicate": "member_of",
+     "object_uid": "ch10-s06-u05",
+     "direction_basis": "原文「作为一名『艺术与手工艺展览协会』的成员」，成员→协会。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "作为一名“艺术与手工艺展览协会”的成员"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r11",
+     "subject_uid": "ch10-s06-u29",
+     "predicate": "published_by",
+     "object_uid": "ch10-s06-u28",
+     "direction_basis": "原文「阿什比的艾塞克斯府印刷厂出版了他的《竞争性行业中的工艺》」，书→出版方。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "出版了他的《竞争性行业中的工艺》"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s06-r12",
+     "subject_uid": "ch10-s06-u30",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s06-u14",
+     "direction_basis": "原文「在他写作《我们应该停止教艺术吗？》时」，写作对象为阿什比。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "在他写作《我们应该停止教艺术吗？》"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s06-f01",
+     "caption_no": "10.08",
+     "caption_line": 199,
+     "caption_quote": "图10.08：查尔斯·罗伯特·阿什比，银碗和带玛瑙石头的黄油刀，1901。版权信息：INTERFOTO/Alamy",
+     "image": "images/d95a25bf474f337827d7afe995bc626aa6031a5c145e986294e9434fce8e8a8a.jpg",
+     "shows": "银碗与带玛瑙石头的黄油刀：金属器皿表面有浮雕式装饰，对应正文「行会最为人所知的产品是它的碗、杯子、刀具和银首饰」。",
+     "linked_uids": [
+      "ch10-s06-u14",
+      "ch10-s06-u16"
+     ]
+    },
+    {
+     "fid": "ch10-s06-f02",
+     "caption_no": "10.09",
+     "caption_line": 206,
+     "caption_quote": "图10.09：希尔及其后代公司，卧室家具广告。版权信息：Illustrated London News Ltd/Mary Evans",
+     "image": "images/91fe762c822f7376025324793822fee8d0e14be994092fe0d3322a135a7e6d55.jpg",
+     "shows": "希尔及其后代公司的卧室家具广告：成套栎木乡村家具，对应正文「生产了一系列栎木做的简易乡村家具」及增设室内装饰工作室。",
+     "linked_uids": [
+      "ch10-s06-u24",
+      "ch10-s06-u25"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 190 行以「刀具和银首饰（图」收尾，图号「10.08）」落到第 192 行开头，正文被图版切开；两处引文均按原行保留，不合并。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "刀具和银首饰（图"
+      },
+      {
+       "line": 192,
+       "quote": "10.08）。许多行会产品"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "安布罗斯·希尔的姓名被第 210、212 行拆成两截：前一行止于中文名，后一行才接续英文名与「采用了」，属转写断行，未补写。",
+     "evidence": [
+      {
+       "line": 210,
+       "quote": "一种更为平民化的方式被安布罗斯·希尔"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一个行会第 188 行作「手工艺行会与学校」（Guild and School of Handicraft），第 216 行作「手工艺协会与学校」，译名不一致；按文意视为同一机构，未统一改写。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "在“手工艺协会与学校”转让后"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「汤恩比大厦」既是可说「在……之内」的居住场所（地点），又有先锋社区的性质（近机构）；按可定位的居所判为地点，别读不代判。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "这是一所在英格兰很有先锋意义的生活场所"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "1911 年承认艺术教育须顾及机器之后，原文只说阿什比后来「推翻了这一看法」，未说明新立场内容，故不据此建任何观念或关系。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "他推翻了这一看法"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s07",
+   "title": "利伯提公司",
+   "heading_line": 220,
+   "span": [
+    220,
+    240
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s07-u01",
+     "name": "亚瑟·莱森比·利伯提",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1875 年开店的企业家，从进口亚洲商品转向自产服装与家居装饰品。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "最为成功地推动了“艺术运动”和“手工艺理想”新风格销售的企业家"
+      },
+      {
+       "line": 222,
+       "quote": "但他很快从进口转向了自己生产服装、家具和其他家用装饰品"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u02",
+     "name": "古德温",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1884 年受聘指导利伯提公司的服装部门。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "1884年，利伯提成立了一个由古德温（E.W. Godwin）指导的服装部门"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u03",
+     "name": "利伯提家具和装饰工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1884 年前后创办、由韦伯德领衔的工作室，形成乡村小屋面貌的产品线。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "为首的“利伯提家具和装饰工作室”"
+      },
+      {
+       "line": 226,
+       "quote": "然而，它是批量化生产的"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u04",
+     "name": "李奥纳多·韦伯德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：领衔家具和装饰工作室，多年负责利伯提大部分家具设计。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "韦伯德很多年负责了利伯提大部分家具设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u05",
+     "name": "西沃工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1880 年创办、后由创办人之子继续经营的纺织供应商，有著名孔雀羽毛图案设计。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "于1880年创办的西沃工作室"
+      },
+      {
+       "line": 230,
+       "quote": "该工作室最著名的设计是一款有着重复性孔雀羽毛图案的乡村风格棉布"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u06",
+     "name": "亚瑟·西沃",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1880 年创办利伯提公司的主要纺织品供应商。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "由亚瑟·西沃（Arthur Silver"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u07",
+     "name": "莱克斯·西沃",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：亚瑟·西沃之子，父亲去世后继续经营工作室。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "该工作室后由他的儿子莱克斯（Rex，生卒年不详）在其父去世后继续经营"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u08",
+     "name": "重复性孔雀羽毛图案棉布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可观看的棉布图案，有明确的母题描述（重复性孔雀羽毛）。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "一款有着重复性孔雀羽毛图案的乡村风格棉布"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u09",
+     "name": "Cymric系列",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "金银系列器物（茶具、葡萄酒壶、烛台等），最初为手工制造。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "“Cymric”和“Tudric”系列产品"
+      },
+      {
+       "line": 234,
+       "quote": "最初的金银Cymric 系列产品是手工制造的"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u10",
+     "name": "Tudric系列",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "白镴器物系列，瞄准更便宜的市场、由机器生产，图 10.10 有图证。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "Tudric 白镴器物所瞄准的是一个更便宜的市场，是由机器生产的"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u11",
+     "name": "阿奇博·克诺斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：来自马恩岛，有凯尔特装饰专业知识，是凯尔特系列产品的背后动力。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "来自马恩岛(Isle of Man)的阿奇博·克诺斯"
+      },
+      {
+       "line": 234,
+       "quote": "他在那里获得了关于凯尔特装饰的专业知识"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u12",
+     "name": "杰弗里公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "壁纸来源公司，利伯提经营其壁纸，许多艺术与手工艺设计师为其工作。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他经营着来自杰弗里公司的壁纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u13",
+     "name": "理查德·雷米施密特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人：慕尼黑工作室成员，利伯提在英国之外的合作设计师，在欧洲大陆开店与特许经营。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "利伯提在英国之外的合作设计师包括慕尼黑工作室的理查德·雷米施密特"
+      },
+      {
+       "line": 236,
+       "quote": "他在欧洲大陆创立的店铺和特许经营展示了一种世界主义"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u14",
+     "name": "日本美学",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可陈述的美学判断：利伯提视其为英国设计中新式而正面的力量。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "利伯提把日本美学看作是英国设计中的一种新式而正面的力量"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s07-u15",
+     "name": "凯尔特复兴风格",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "是共享的风格趣味与文化真实性话语，但原文同时说产品「与该风格没有关系」；文化／营销标签两读，故 pending。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "这些产品具有同时期凯尔特复兴风格的文化真实性但又与该风格没有关系"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s07-r01",
+     "subject_uid": "ch10-s07-u03",
+     "predicate": "created_by",
+     "object_uid": "ch10-s07-u01",
+     "direction_basis": "原文「他创办了以李奥纳多·韦伯德为首的『利伯提家具和装饰工作室』」，创办者利伯提。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "他创办了以李奥纳多·韦伯德"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s07-r02",
+     "subject_uid": "ch10-s07-u03",
+     "predicate": "operated_by",
+     "object_uid": "ch10-s07-u04",
+     "direction_basis": "原文「韦伯德很多年负责了利伯提大部分家具设计」，工作室→负责人。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "韦伯德很多年负责了利伯提大部分家具设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s07-r03",
+     "subject_uid": "ch10-s07-u05",
+     "predicate": "created_by",
+     "object_uid": "ch10-s07-u06",
+     "direction_basis": "原文「由亚瑟·西沃于1880年创办的西沃工作室」，被创办者→创办者。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "于1880年创办的西沃工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s07-r04",
+     "subject_uid": "ch10-s07-u05",
+     "predicate": "operated_by",
+     "object_uid": "ch10-s07-u07",
+     "direction_basis": "原文「该工作室后由他的儿子莱克斯在其父去世后继续经营」，工作室→经营者。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "该工作室后由他的儿子莱克斯（Rex，生卒年不详）在其父去世后继续经营"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s07-r05",
+     "subject_uid": "ch10-s07-u09",
+     "predicate": "contributed_by",
+     "object_uid": "ch10-s07-u11",
+     "direction_basis": "原文「推动凯尔特系列产品的背后动力是……阿奇博·克诺斯」，产品系列→推动者。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "推动凯尔特系列产品的背后动力"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s07-r06",
+     "subject_uid": "ch10-s07-u01",
+     "predicate": null,
+     "object_uid": "ch10-s07-u12",
+     "direction_basis": "原文「他经营着来自杰弗里公司的壁纸」，是商人／公司与供货公司的经销关系；受控 67 条谓词无经销／代销类，故记缺口。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他经营着来自杰弗里公司的壁纸"
+      }
+     ],
+     "predicate_gap_note": "缺「经销／代销」谓词：主语为经营者（利伯提），宾语为其经营壁纸的来源公司（杰弗里公司），67 条中无对应。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s07-f01",
+     "caption_no": "10.10",
+     "caption_line": 239,
+     "caption_quote": "图 10.10：阿奇博·克诺斯，Tudric 托盘与茶具(白镴)，19031904 年，版权信息：Victoria and Albert Museum， London",
+     "image": "images/44cb9264a52de57e427ca8520c45cd4628ecab588b36554e48dd1b1193691705.jpg",
+     "shows": "Tudric 白镴托盘与茶具：金属器皿表面有凯尔特式浮雕纹样，对应正文「Tudric 白镴器物……是由机器生产的」。",
+     "linked_uids": [
+      "ch10-s07-u10",
+      "ch10-s07-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "公司名在第 234 行一处写「黎波提的宣传中」，与本节其余各处的「利伯提」不一致，疑为译名／排印差异；未改写原文。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "这些物品在黎波提的宣传中"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "图 10.10 图注的年份连写成「19031904 年」，缺连接号；照抄工作单图注，不补「—」。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "19031904 年"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 224 行人名括注作「Leonard Wyburd(1865—1958年)」，缺右括号；原文逐字保留，不补标点。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "Leonard Wyburd(1865—1958年)"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "孔雀羽毛图案的来源只作「或许来源于惠斯勒……孔雀」的推测语气，未写成确定结论，也未据此跨节建边。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "这种图案或许来源于惠斯勒"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「凯尔特复兴风格」既像共享的风格趣味（文化），又被原文说成「与该风格没有关系」的营销标签；两读不代判，unit 记 pending。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "这些产品具有同时期凯尔特复兴风格的文化真实性但又与该风格没有关系"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s08",
+   "title": "木马行会，凯尔姆斯哥特印刷厂以及私人出版运动",
+   "heading_line": 241,
+   "span": [
+    241,
+    305
+   ],
+   "read": {
+    "paragraphs_read": 24,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s08-u01",
+     "name": "《木马》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可阅读季刊：1884 年由世纪行会发行，英国 19 世纪后期第一本自觉设计的小杂志，图 10.11 有图证。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "世纪行会于1884年开始发行文学与艺术季刊《木马》"
+      },
+      {
+       "line": 245,
+       "quote": "《木马》是英国19世纪后期自觉设计的第一本小杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u02",
+     "name": "赫伯特·霍恩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：与马克穆多共同编辑《木马》，1864—1916 年。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "该杂志的编辑是马克穆多和赫伯特·霍恩"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u03",
+     "name": "艾莫瑞·沃克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：奇西威克印刷厂字体排印大师，《木马》顾问、莫里斯印刷厂成立的推动者、丹弗印刷厂创办人之一。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "马克穆多在设计和字体排印方面的顾问是艾莫瑞·沃克"
+      },
+      {
+       "line": 254,
+       "quote": "这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u04",
+     "name": "奇西威克印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有印刷与字体排印大师的印刷厂，印有卡斯龙体、巴塞尔体与大批装饰纹样。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "奇西威克印刷厂(Chiswick Press)的印刷和字体排印大师"
+      },
+      {
+       "line": 252,
+       "quote": "这些字体是1854年明确为奇西威克印刷厂所刻的"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u05",
+     "name": "希文·伊米奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：为《木马》设计木版插图与骑士书脊，图 10.11 图注作「塞尔文·伊米奇」。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "希文·伊米奇为文章设计木版插图、首字母和相关配饰"
+      },
+      {
+       "line": 247,
+       "quote": "伊米奇做出了颇为耗费的黑白线书脊"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u06",
+     "name": "凯尔姆斯哥特印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "莫里斯成立的私人印刷企业，出版 53 种书刊，图 10.12 有版本页图证。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业凯尔姆斯哥特印刷厂"
+      },
+      {
+       "line": 267,
+       "quote": "出版了53种不同的书刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u07",
+     "name": "“金色”字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可在印本中观看的第一款字体，得名于拟印的《金色传说》。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "作为莫里斯第一种字体的典范，他称其为“金色”（GOLDEN）"
+      },
+      {
+       "line": 259,
+       "quote": "他想用它印制《贾科布·德·沃罗根的金色传说》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u08",
+     "name": "“特洛伊”字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "附属字体，因用于再版卡克斯顿翻译的《特洛伊史》得名，亦称哥特体。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "前者的命名是因为他将这种字体用于再版的威廉·卡克斯顿"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u09",
+     "name": "“乔叟”字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "特洛伊体的简化版，用于《杰弗雷·乔叟作品集》，因字长需双栏版式。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "他创造的第三种字体“乔叟”，是特洛伊体的简化版"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u10",
+     "name": "《杰弗雷·乔叟作品集》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "556 页、四年完成的印刷厂至高作品，有伯恩-琼斯的 87 套木刻插图，图 10.14 有图证。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的《杰弗雷·乔叟作品集》"
+      },
+      {
+       "line": 269,
+       "quote": "这本556页的书花了四年时间才完成，有87套由伯恩-琼斯绘画的木刻插图"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u11",
+     "name": "《闪亮平原的故事》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1894 年神话小说，用以说明跨页幅面中文本与插图的平衡，工作单有两张无图注书页图。",
+     "evidence": [
+      {
+       "line": 265,
+       "quote": "这是一部名为《闪亮平原的故事》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u12",
+     "name": "爱德华·伯恩-琼斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：拉斐尔前派艺术家，为《杰弗雷·乔叟作品集》绘制 87 套木刻插图。",
+     "evidence": [
+      {
+       "line": 265,
+       "quote": "拉斐尔前派艺术家爱德华·伯恩-琼斯"
+      },
+      {
+       "line": 269,
+       "quote": "有87套由伯恩-琼斯绘画的木刻插图"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u13",
+     "name": "艾什德尼印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "与凯尔姆斯哥特质量最可比对的私人印刷厂，1895 年印出第一本小书。",
+     "evidence": [
+      {
+       "line": 273,
+       "quote": "那些在产品质量上最能够与凯尔姆斯哥特印刷厂相比的印刷厂是艾什德尼印刷厂"
+      },
+      {
+       "line": 273,
+       "quote": "他1895年在这里印制了自己的第本小书"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u14",
+     "name": "丹弗印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1900 年由科布登-桑德森与沃克创办，出版约 50 部书，追求经典纯洁的书页。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "该印刷厂由书籍装订商库布顿·桑德森"
+      },
+      {
+       "line": 292,
+       "quote": "丹弗印刷厂所印制书的书页有一种经典的纯洁"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u15",
+     "name": "科布登-桑德森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：书籍装订商、丹弗印刷厂创办人，其装帧为印刷厂书籍增色。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "该印刷厂由书籍装订商库布顿·桑德森"
+      },
+      {
+       "line": 294,
+       "quote": "因美因库伯登-桑德森（Cobden-Sanderson）的华美的装帧而增色不少"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u16",
+     "name": "《丹弗圣经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "五卷本，1903—1905 年发行，以严格布局与字体依赖指明通向现代字体排印风格的道路。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "其最大成果是五卷本《丹弗圣经》"
+      },
+      {
+       "line": 294,
+       "quote": "《丹弗圣经》指明了通向现代字体排印风格的道路"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u17",
+     "name": "爱德华·约翰斯顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：书法家，曾随莱斯比在中心学校学习，为《丹弗圣经》设计首字母。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "爱德华·约翰斯顿（Edward Johnston）所设计的首字母为该书增色很多"
+      },
+      {
+       "line": 294,
+       "quote": "曾在莱斯比指导下学习和工作"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u18",
+     "name": "艾塞克斯府印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "阿什比在成立行会两年后于伦敦创办，购入莫里斯用过的阿尔宾印刷机并雇用其团队成员。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "在伦敦创办了艾塞克斯府印刷厂"
+      },
+      {
+       "line": 296,
+       "quote": "他购买的两台莫里斯曾经在凯尔姆斯哥特用过的阿尔宾印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s08-u19",
+     "name": "《圣诗集》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1902 年印刷的主要作品，以 16 世纪白话英语写成，有罗马数字与木刻首字母。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "用16世纪白话英语写作的《圣诗集》"
+      },
+      {
+       "line": 298,
+       "quote": "阿什比为每一首赞美诗都设计了一种板面格式"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s08-r01",
+     "subject_uid": "ch10-s08-u01",
+     "predicate": "associated_person",
+     "object_uid": "ch10-s08-u03",
+     "direction_basis": "原文「马克穆多在设计和字体排印方面的顾问是艾莫瑞·沃克」，杂志→其设计顾问。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "马克穆多在设计和字体排印方面的顾问是艾莫瑞·沃克"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s08-r02",
+     "subject_uid": "ch10-s08-u01",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s08-u05",
+     "direction_basis": "原文「希文·伊米奇为文章设计木版插图、首字母和相关配饰」，杂志→插图设计者。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "希文·伊米奇为文章设计木版插图、首字母和相关配饰"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s08-r03",
+     "subject_uid": "ch10-s08-u06",
+     "predicate": "influenced_by",
+     "object_uid": "ch10-s08-u03",
+     "direction_basis": "原文「这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业」，成立结果→影响者。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s08-r04",
+     "subject_uid": "ch10-s08-u10",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s08-u12",
+     "direction_basis": "原文「有87套由伯恩-琼斯绘画的木刻插图」，被插图的书→插图者。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "有87套由伯恩-琼斯绘画的木刻插图"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s08-r05",
+     "subject_uid": "ch10-s08-u14",
+     "predicate": "created_by",
+     "object_uid": "ch10-s08-u15",
+     "direction_basis": "原文「该印刷厂由书籍装订商库布顿·桑德森……创办」，被创办的印刷厂→创办者。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "该印刷厂由书籍装订商库布顿·桑德森"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s08-r06",
+     "subject_uid": "ch10-s08-u16",
+     "predicate": "published_by",
+     "object_uid": "ch10-s08-u14",
+     "direction_basis": "原文「其最大成果是五卷本《丹弗圣经》」，该书→出版它的印刷厂。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "其最大成果是五卷本《丹弗圣经》"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s08-r07",
+     "subject_uid": "ch10-s08-u19",
+     "predicate": "published_by",
+     "object_uid": "ch10-s08-u18",
+     "direction_basis": "原文「艾塞克斯大厦印刷厂所出的主要作品是1902年印刷的……《圣诗集》」，作品→出版方。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "艾塞克斯大厦印刷厂所出的主要作品是1902年印刷的"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s08-f01",
+     "caption_no": "10.11",
+     "caption_line": 249,
+     "caption_quote": "图10.11：塞尔文·伊米奇，木马行会，世纪行会，1884年，",
+     "image": "images/6e7e5a8cb8a0830dbb523e07dee4692d1dc829b2d9d7effd7d21b7febcab5a59.jpg",
+     "shows": "世纪行会 1884 年的木马行会图：骑士骑在马背上的黑白线书脊，对应正文「伊米奇做出了颇为耗费的黑白线书脊」。",
+     "linked_uids": [
+      "ch10-s08-u01",
+      "ch10-s08-u05"
+     ]
+    },
+    {
+     "fid": "ch10-s08-f02",
+     "caption_no": "10.12",
+     "caption_line": 257,
+     "caption_quote": "图10.12：威廉·莫里斯，凯尔姆斯哥特印刷厂，版本页，1892年。版权信息：TopFoto/Fotomas",
+     "image": "images/0cbcdef0312644acd8a122ddd5cc3a3f0e6a36eb33c2ded86ff70bdf2e430150.jpg",
+     "shows": "凯尔姆斯哥特印刷厂 1892 年版本页：显示莫里斯字体的排版式样，对应正文「在这里他设计了自己的字体」。",
+     "linked_uids": [
+      "ch10-s08-u06",
+      "ch10-s08-u07"
+     ]
+    },
+    {
+     "fid": "ch10-s08-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/3b63f7b7c3314707490bfbea70c8e2c4b200cea8fa2e6c059a654478655cf136.jpg",
+     "shows": "《闪亮平原的故事》书页：大写标题「THESTORYOFTHEGLITTER ING PLAIN」与章节行，对应正文对该书的跨页设计讨论。",
+     "linked_uids": [
+      "ch10-s08-u11"
+     ]
+    },
+    {
+     "fid": "ch10-s08-f04",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/c595167366236155f415abeb79ddad25ed093c1d22f9d6c45f8baf9d303dd2df.jpg",
+     "shows": "《闪亮平原的故事》正文跨页：无空格转写的英文叙事文字，对应正文「文本和插图在跨页幅面中平衡」的书页实例。",
+     "linked_uids": [
+      "ch10-s08-u11"
+     ]
+    },
+    {
+     "fid": "ch10-s08-f05",
+     "caption_no": "10.14",
+     "caption_line": 288,
+     "caption_quote": "图10.14：凯尔姆斯哥特印刷厂，《杰弗雷·乔叟作品集》，封底标题页，1896年。",
+     "image": "images/cd5f335ea7a64c71b287b6765d24083bf5b7d4f6dff988ab7762510b5a95a061.jpg",
+     "shows": "《杰弗雷·乔叟作品集》封底标题页：黑红双色印刷的大标题，对应正文「这本556页的书花了四年时间才完成」。",
+     "linked_uids": [
+      "ch10-s08-u10",
+      "ch10-s08-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "同一编辑第 243 行作「赫伯特·霍恩（Herbert Horne）」、第 247 行作「赫伯特·豪恩（Herbert Horme）」；伊米奇亦有「希文／希尔文／塞尔文」三写，均为同一人的译名／转写差异，未统一。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "赫伯特·豪恩（Herbert Horme）"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "工作单在 277、283 行登记了两张《闪亮平原的故事》书页图，但 caption_no、caption_line、caption_quote 均为 null；按 read_mode 原样照抄空图注，不编图号。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "THESTORYOFTHEGLITTER ING PLAIN"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "书页插图正文被转写成无空格的英文串（如「T HAS BEEN told that there was once」），属图版 OCR 残缺；只作书页图证，不据此建文字单元。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "T HAS BEEN told that there was once"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "《木马》对欧洲大陆小杂志的影响，除比利时《当下及以后》外只用「可能还有」列举《圣春》《潘》《青年》，属推测语气，不写成确定影响关系。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "可能还有维也纳的《圣春》"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「金色」等字体既是被设计、可在印本中观看的视觉成品（作品），又是排印术语（术语）；按被设计与观看的产品判为作品，别读不代判。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "作为莫里斯第一种字体的典范，他称其为“金色”（GOLDEN）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s09",
+   "title": "设计教育和艺术与手工艺",
+   "heading_line": 306,
+   "span": [
+    306,
+    317
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s09-u01",
+     "name": "威廉·理查德·莱斯比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1896 年被选为中央工艺美术学校联合校长，后任皇家艺术学院教授。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "莱斯比继续将自己定位为一个教育家而不是建筑师或家具设计师"
+      },
+      {
+       "line": 308,
+       "quote": "他被伦敦市议会选定为一个新学校—中央工艺美术学校的联合校长"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u02",
+     "name": "中央工艺美术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1896 年新设学校，意图发展装饰艺术的工业化应用，强调制图和绘画是工匠教育的一部分。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "该校意图发展装饰艺术的工业化应用"
+      },
+      {
+       "line": 310,
+       "quote": "制图和绘画是工匠教育的一部分"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u03",
+     "name": "科尔设计学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以制图为主要训练方式的设计学校，被莱斯比等人间接批评。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "还间接地参与了他们对科尔设计学校的批评"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u04",
+     "name": "爱德华·约翰斯顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：书法家、莱斯比明星学生，负责字母班并在书籍设计与印刷系执教。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "莱斯比的明星学生有书法家爱德华·约翰斯顿"
+      },
+      {
+       "line": 310,
+       "quote": "他后来负责莱斯比创办的字母班"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u05",
+     "name": "书籍设计与印刷系",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1905 年应沃克与科布登-桑德森要求设立，有教师与最初学生。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "约翰斯顿还在该学校的书籍设计与印刷系执教"
+      },
+      {
+       "line": 310,
+       "quote": "该系最初的学生包括艾瑞克·吉尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u06",
+     "name": "艾莫瑞·沃克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：丹弗印刷厂创办人，与科布登-桑德森共同要求设立书籍设计与印刷系。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "该系是应丹弗印刷厂创办人艾莫瑞·沃克和科布登-桑德森要求而在1905年设立的"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u07",
+     "name": "科布登-桑德森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：丹弗印刷厂创办人，参与倡议设立书籍设计与印刷系。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "应丹弗印刷厂创办人艾莫瑞·沃克和科布登-桑德森要求"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u08",
+     "name": "艾瑞克·吉尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：该系最初学生，后来成为英国最重要的字体排印商之一。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "该系最初的学生包括艾瑞克·吉尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u09",
+     "name": "安娜·西蒙斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：该系最初学生，把私人印刷运动改革派理想带到德国。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "她将私人印刷运动改革派的理想带到了德国"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u10",
+     "name": "瓦尔特·克兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：艺术工作者协会创办人，1893 年主持曼彻斯特艺术学校设计教学，1898 年任皇家艺术学院院长。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "艺术工作者协会的另一位创办人瓦尔特·克兰"
+      },
+      {
+       "line": 312,
+       "quote": "他受邀担任新成立的伦敦皇家艺术学院院长"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u11",
+     "name": "曼彻斯特艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1893 年克兰成为该校设计教学负责人，是可指认的教育机构。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "成为曼彻斯特艺术学校设计教学的负责人"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u12",
+     "name": "伦敦皇家艺术学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1898 年新成立并由克兰任院长，1901 年改组设四个系，领导层均为艺术工作者协会成员。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "他受邀担任新成立的伦敦皇家艺术学院院长"
+      },
+      {
+       "line": 314,
+       "quote": "学校的所有领导都是艺术工作者协会的成员"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u13",
+     "name": "《设计的基础》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1898 年出版的克兰设计演讲集。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "他关于设计的演讲集以《设计的基础》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s09-u14",
+     "name": "《线与形》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1900 年出版，详述克兰在皇家艺术学院引入的课程。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "他在皇家艺术学院所引入课程的详细版《线与形》"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s09-r01",
+     "subject_uid": "ch10-s09-u01",
+     "predicate": "associated_institution",
+     "object_uid": "ch10-s09-u02",
+     "direction_basis": "原文「他被伦敦市议会选定为一个新学校—中央工艺美术学校的联合校长」，人物→学校。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "他被伦敦市议会选定为一个新学校—中央工艺美术学校的联合校长"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s09-r02",
+     "subject_uid": "ch10-s09-u05",
+     "predicate": null,
+     "object_uid": "ch10-s09-u06",
+     "direction_basis": "原文「该系是应丹弗印刷厂创办人艾莫瑞·沃克和科布登-桑德森要求而在1905年设立的」，是「倡议设立」而非制作或创作；受控 67 条谓词无对应，故记缺口。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "该系是应丹弗印刷厂创办人艾莫瑞·沃克和科布登-桑德森要求而在1905年设立的"
+      }
+     ],
+     "predicate_gap_note": "缺「倡议设立／推动成立」谓词：主语为被设立的系，宾语为倡议者，67 条中最接近的 created_by 表示实际创建，语义不符。"
+    },
+    {
+     "rid": "ch10-s09-r03",
+     "subject_uid": "ch10-s09-u04",
+     "predicate": "associated_institution",
+     "object_uid": "ch10-s09-u05",
+     "direction_basis": "原文「约翰斯顿还在该学校的书籍设计与印刷系执教」，教师→系。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "约翰斯顿还在该学校的书籍设计与印刷系执教"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s09-r04",
+     "subject_uid": "ch10-s09-u10",
+     "predicate": "associated_institution",
+     "object_uid": "ch10-s09-u12",
+     "direction_basis": "原文「他受邀担任新成立的伦敦皇家艺术学院院长」，院长→学院。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "他受邀担任新成立的伦敦皇家艺术学院院长"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s09-r05",
+     "subject_uid": "ch10-s09-u13",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s09-u10",
+     "direction_basis": "原文「他关于设计的演讲集以《设计的基础》面世」，作者为克兰。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "他关于设计的演讲集以《设计的基础》"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节第 306—317 行只有正文、无任何插图或图注，工作单 figures 为空；按规范登记空数组，不跨节挪用 s08 的《丹弗圣经》等图。",
+     "evidence": []
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一学院第 312 行作「伦敦皇家艺术学院」，第 314 行简作「皇家艺术学院」；按上下文视为同一机构，未改写原文。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "1901年克兰从皇家艺术学院辞职"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「伦敦市议会」是地方政府机关，15 类中「政治主体」与「机构」边界不清；因它只是任命主体、本节无进一步陈述，未建 unit。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "他被伦敦市议会选定为一个新学校"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch10-s10",
+   "title": "英国之外的艺术与手工艺运动",
+   "heading_line": 318,
+   "span": [
+    318,
+    328
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch10-s10-u01",
+     "name": "《工作室》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可阅读期刊：英国第一份艺术期刊，刊载主要艺术与手工艺设计师和新插图师，图 10.16 有封面图证。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "另一个是《工作室》，英国的第一份艺术期刊"
+      },
+      {
+       "line": 320,
+       "quote": "这份杂志在欧洲大陆被热切地阅读着"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u02",
+     "name": "查尔斯·霍尔姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：《工作室》成立背后的推动力量之一。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "该杂志成立背后的推动力量是查尔斯·霍尔姆"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u03",
+     "name": "格里森·怀特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：艺术作家、艺术工作者协会成员，成为《工作室》第一位编辑。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "艺术作家格里森·怀特"
+      },
+      {
+       "line": 320,
+       "quote": "他成为杂志的第一位编辑"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u04",
+     "name": "奥博利·比亚兹莱",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：为《工作室》第一期设计封面的新插图师。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "如奥博利·比亚兹莱，他设计了杂志第一期的封面"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u05",
+     "name": "艺术与手工艺展览协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1891 年在布鲁塞尔举行首次海外展览，1902 年又在都灵博览会上于意大利展出。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "艺术与手工艺展览协会的第一次海外展览是在1891年的布鲁塞尔"
+      },
+      {
+       "line": 322,
+       "quote": "1902年都灵博览会上一个由瓦尔特·克兰组织的展览"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u06",
+     "name": "“艺术协会”",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "布鲁塞尔受展览激发而成立的类似组织，有法文原名。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "在那里它激发了一个类似的组织“艺术协会”"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u07",
+     "name": "“自由美学”",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被展览强烈影响的艺术家组织，成员专注所有艺术形式的联合。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "并强烈影响了艺术家组织“自由美学”"
+      },
+      {
+       "line": 322,
+       "quote": "其成员专注于所有艺术形式的联合"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u08",
+     "name": "赫曼·穆特修斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：1896 年被派往英国学习建筑，后返乡写作大量英国建筑与设计文章。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "尤其是在经过赫曼·穆特修斯"
+      },
+      {
+       "line": 324,
+       "quote": "写作了大量关于英国建筑和设计的文章"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u09",
+     "name": "普鲁士贸易局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有派遣行为的行政机构：1896 年意识到英国成就后派穆特修斯赴英学习。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "1896年，已经意识到英国成就的普鲁士贸易局"
+      },
+      {
+       "line": 324,
+       "quote": "送穆特修斯到英国学习"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u10",
+     "name": "《英国的房子》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "可阅读文本：1904—1905 年的三卷本研究著作，收入穆特修斯大部分相关文章。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "他1904至1905年间的庞大三卷本研究著作《英国的房子》"
+      }
+     ]
+    },
+    {
+     "uid": "ch10-s10-u11",
+     "name": "德意志制造联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1907 年建立，致力于把德国艺术与产业联合起来；本节只陈述其宗旨与建立年份。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "在致力于将德国艺术与产业联合起来的“德意志制造联盟”在1907年的建立中"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch10-s10-r01",
+     "subject_uid": "ch10-s10-u01",
+     "predicate": "illustrated_by",
+     "object_uid": "ch10-s10-u04",
+     "direction_basis": "原文「如奥博利·比亚兹莱，他设计了杂志第一期的封面」，期刊→封面设计者。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "如奥博利·比亚兹莱，他设计了杂志第一期的封面"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s10-r02",
+     "subject_uid": "ch10-s10-u06",
+     "predicate": "influenced_by",
+     "object_uid": "ch10-s10-u05",
+     "direction_basis": "原文「在那里它激发了一个类似的组织『艺术协会』」，被激发者→激发者。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "在那里它激发了一个类似的组织“艺术协会”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s10-r03",
+     "subject_uid": "ch10-s10-u07",
+     "predicate": "influenced_by",
+     "object_uid": "ch10-s10-u05",
+     "direction_basis": "原文「并强烈影响了艺术家组织『自由美学』」，被影响者→影响源。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "并强烈影响了艺术家组织“自由美学”"
+      }
+     ]
+    },
+    {
+     "rid": "ch10-s10-r04",
+     "subject_uid": "ch10-s10-u10",
+     "predicate": "authored_by",
+     "object_uid": "ch10-s10-u08",
+     "direction_basis": "原文「写作了大量关于英国建筑和设计的文章，其中的大部分收录在……《英国的房子》中」，作者为穆特修斯。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "写作了大量关于英国建筑和设计的文章"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch10-s10-f01",
+     "caption_no": "10.16",
+     "caption_line": 327,
+     "caption_quote": "图10.16：奥博利·比亚兹莱，《工作室》封面，1895年。版权信息：V&A Images/Alamy",
+     "image": "images/3ef2df79b2d78f92bffa3cdcf433dc771d3e2deef235dde24134724bb4591599.jpg",
+     "shows": "《工作室》1895 年封面：比亚兹莱绘制的黑白线描插图，对应正文「他设计了杂志第一期的封面」。",
+     "linked_uids": [
+      "ch10-s10-u01",
+      "ch10-s10-u04"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 322 行法文组织名转写为「L’Associationpour1’Art」，缺空格且以数字 1 代字母；按原文逐字保留作为图注外的指称证据，不校正。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "L’Associationpour1’Art"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 324 行穆特修斯括注作「HermannMuthesius（1861—1927年）」，缺右括号、姓名黏连；原文逐字保留。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "HermannMuthesius（1861—1927年）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "本节末句停在「德意志制造联盟在1907年的建立中，」，后文缺失；只按已陈述的名称、年份与宗旨登记，不推测穆特修斯在建立中的角色。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "在致力于将德国艺术与产业联合起来的“德意志制造联盟”在1907年的建立中"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

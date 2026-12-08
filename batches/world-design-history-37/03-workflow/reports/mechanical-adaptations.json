@@ -1,0 +1,749 @@
+{
+  "generated_at": "2026-12-07 20:31:36",
+  "chapter_structure_probe": {
+    "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+    "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+    "total_lines": 700,
+    "heading_count": 70,
+    "heading_level_counts": {
+      "1": 6,
+      "2": 64
+    },
+    "observed_levels": [
+      1,
+      2
+    ],
+    "segments": [
+      {
+        "line": 3,
+        "level": 2,
+        "title": "·起源于英国",
+        "body_start": 4,
+        "body_end": 100,
+        "line_span": 97
+      },
+      {
+        "line": 101,
+        "level": 2,
+        "title": "排版、印刷与广告",
+        "body_start": 102,
+        "body_end": 114,
+        "line_span": 13
+      },
+      {
+        "line": 115,
+        "level": 1,
+        "title": "ASPECIMEN",
+        "body_start": 116,
+        "body_end": 116,
+        "line_span": 1
+      },
+      {
+        "line": 117,
+        "level": 1,
+        "title": "By W. CASLON, Letter-Founder, in Ironmonger-Row, Old-Street, LONDON.",
+        "body_start": 118,
+        "body_end": 120,
+        "line_span": 3
+      },
+      {
+        "line": 121,
+        "level": 2,
+        "title": "French Casunan. Quoufque tandem abutere, Catilina, pati-",
+        "body_start": 122,
+        "body_end": 124,
+        "line_span": 3
+      },
+      {
+        "line": 125,
+        "level": 2,
+        "title": "Two Lines Creat Prisner.",
+        "body_start": 126,
+        "body_end": 130,
+        "line_span": 5
+      },
+      {
+        "line": 131,
+        "level": 2,
+        "title": "Two Lines Engulh",
+        "body_start": 132,
+        "body_end": 134,
+        "line_span": 3
+      },
+      {
+        "line": 135,
+        "level": 2,
+        "title": "DOUBLEPICAROMAN.",
+        "body_start": 136,
+        "body_end": 138,
+        "line_span": 3
+      },
+      {
+        "line": 139,
+        "level": 2,
+        "title": "GREAT PRIMER ROMAN.",
+        "body_start": 140,
+        "body_end": 142,
+        "line_span": 3
+      },
+      {
+        "line": 143,
+        "level": 2,
+        "title": "ENGLTSU ROMAN.",
+        "body_start": 144,
+        "body_end": 146,
+        "line_span": 3
+      },
+      {
+        "line": 147,
+        "level": 2,
+        "title": "PICA MOAX.",
+        "body_start": 148,
+        "body_end": 150,
+        "line_span": 3
+      },
+      {
+        "line": 151,
+        "level": 2,
+        "title": "SMALLPICAROMA»NDi.",
+        "body_start": 152,
+        "body_end": 152,
+        "line_span": 1
+      },
+      {
+        "line": 153,
+        "level": 2,
+        "title": "BHASK PACA RoMAM, Mex",
+        "body_start": 154,
+        "body_end": 154,
+        "line_span": 1
+      },
+      {
+        "line": 155,
+        "level": 2,
+        "title": "Lone Paiman Roman Hos.",
+        "body_start": 156,
+        "body_end": 172,
+        "line_span": 17
+      },
+      {
+        "line": 173,
+        "level": 2,
+        "title": "hthos",
+        "body_start": 174,
+        "body_end": 174,
+        "line_span": 1
+      },
+      {
+        "line": 175,
+        "level": 2,
+        "title": "Double Pica Italick.",
+        "body_start": 176,
+        "body_end": 178,
+        "line_span": 3
+      },
+      {
+        "line": 179,
+        "level": 2,
+        "title": "Greal Primer Italick.",
+        "body_start": 180,
+        "body_end": 182,
+        "line_span": 3
+      },
+      {
+        "line": 183,
+        "level": 2,
+        "title": "Erglißb Italick.",
+        "body_start": 184,
+        "body_end": 186,
+        "line_span": 3
+      },
+      {
+        "line": 187,
+        "level": 2,
+        "title": "Pue Draduk.,",
+        "body_start": 188,
+        "body_end": 190,
+        "line_span": 3
+      },
+      {
+        "line": 191,
+        "level": 2,
+        "title": "ima'l Pis drahil. No t.",
+        "body_start": 192,
+        "body_end": 192,
+        "line_span": 1
+      },
+      {
+        "line": 193,
+        "level": 2,
+        "title": "\"Smell Pie dialirt. Ma s.",
+        "body_start": 194,
+        "body_end": 194,
+        "line_span": 1
+      },
+      {
+        "line": 195,
+        "level": 2,
+        "title": "Log Prime Sualid. N01.",
+        "body_start": 196,
+        "body_end": 198,
+        "line_span": 3
+      },
+      {
+        "line": 199,
+        "level": 2,
+        "title": "bra Mind sulid. No 2.",
+        "body_start": 200,
+        "body_end": 208,
+        "line_span": 9
+      },
+      {
+        "line": 209,
+        "level": 2,
+        "title": "Long Prisey Sexoe.",
+        "body_start": 210,
+        "body_end": 214,
+        "line_span": 5
+      },
+      {
+        "line": 215,
+        "level": 2,
+        "title": "Pica Blach.",
+        "body_start": 216,
+        "body_end": 218,
+        "line_span": 3
+      },
+      {
+        "line": 219,
+        "level": 2,
+        "title": "Boma Blade",
+        "body_start": 220,
+        "body_end": 220,
+        "line_span": 1
+      },
+      {
+        "line": 221,
+        "level": 2,
+        "title": "Pia Godad",
+        "body_start": 222,
+        "body_end": 224,
+        "line_span": 3
+      },
+      {
+        "line": 225,
+        "level": 2,
+        "title": "Trioa Copic",
+        "body_start": 226,
+        "body_end": 228,
+        "line_span": 3
+      },
+      {
+        "line": 229,
+        "level": 2,
+        "title": "Pia Arzmin.",
+        "body_start": 230,
+        "body_end": 232,
+        "line_span": 3
+      },
+      {
+        "line": 233,
+        "level": 2,
+        "title": "Engidh Sysink.",
+        "body_start": 234,
+        "body_end": 236,
+        "line_span": 3
+      },
+      {
+        "line": 237,
+        "level": 2,
+        "title": "Fia Samuiss",
+        "body_start": 238,
+        "body_end": 240,
+        "line_span": 3
+      },
+      {
+        "line": 241,
+        "level": 2,
+        "title": "Eagies Aabs",
+        "body_start": 242,
+        "body_end": 246,
+        "line_span": 5
+      },
+      {
+        "line": 247,
+        "level": 2,
+        "title": "Hebrre wiehaon Poiag.",
+        "body_start": 248,
+        "body_end": 250,
+        "line_span": 3
+      },
+      {
+        "line": 251,
+        "level": 2,
+        "title": "Beie Hidee.",
+        "body_start": 252,
+        "body_end": 252,
+        "line_span": 1
+      },
+      {
+        "line": 253,
+        "level": 2,
+        "title": "Englith Grek.",
+        "body_start": 254,
+        "body_end": 254,
+        "line_span": 1
+      },
+      {
+        "line": 255,
+        "level": 2,
+        "title": "Pics Gooek.",
+        "body_start": 256,
+        "body_end": 258,
+        "line_span": 3
+      },
+      {
+        "line": 259,
+        "level": 2,
+        "title": "Loeg Priner Grok.",
+        "body_start": 260,
+        "body_end": 260,
+        "line_span": 1
+      },
+      {
+        "line": 261,
+        "level": 2,
+        "title": "Beviee Greek.",
+        "body_start": 262,
+        "body_end": 264,
+        "line_span": 3
+      },
+      {
+        "line": 265,
+        "level": 2,
+        "title": "262. First Broudside Specimen issued by Willoun Caslon, 1734 (redued)",
+        "body_start": 266,
+        "body_end": 323,
+        "line_span": 58
+      },
+      {
+        "line": 324,
+        "level": 1,
+        "title": "THELOTTERY DRAWS Numidian time £123456789",
+        "body_start": 325,
+        "body_end": 331,
+        "line_span": 7
+      },
+      {
+        "line": 332,
+        "level": 1,
+        "title": "THEATRE OF ASTRONOMY,",
+        "body_start": 333,
+        "body_end": 339,
+        "line_span": 7
+      },
+      {
+        "line": 340,
+        "level": 1,
+        "title": "MR.LLOYD",
+        "body_start": 341,
+        "body_end": 351,
+        "line_span": 11
+      },
+      {
+        "line": 352,
+        "level": 2,
+        "title": "2nd. GRAND SCENE.",
+        "body_start": 353,
+        "body_end": 357,
+        "line_span": 5
+      },
+      {
+        "line": 358,
+        "level": 2,
+        "title": "4th GRAND SCENE.",
+        "body_start": 359,
+        "body_end": 369,
+        "line_span": 11
+      },
+      {
+        "line": 370,
+        "level": 2,
+        "title": "ALL THE SPLENDID SCENERY,",
+        "body_start": 371,
+        "body_end": 387,
+        "line_span": 17
+      },
+      {
+        "line": 388,
+        "level": 2,
+        "title": "威廉·普莱费尔的统计图表",
+        "body_start": 389,
+        "body_end": 398,
+        "line_span": 10
+      },
+      {
+        "line": 399,
+        "level": 2,
+        "title": "印刷技术",
+        "body_start": 400,
+        "body_end": 416,
+        "line_span": 17
+      },
+      {
+        "line": 417,
+        "level": 2,
+        "title": "·欧洲大陆",
+        "body_start": 418,
+        "body_end": 418,
+        "line_span": 1
+      },
+      {
+        "line": 419,
+        "level": 2,
+        "title": "法国",
+        "body_start": 420,
+        "body_end": 443,
+        "line_span": 24
+      },
+      {
+        "line": 444,
+        "level": 2,
+        "title": "排版与书籍设计",
+        "body_start": 445,
+        "body_end": 470,
+        "line_span": 26
+      },
+      {
+        "line": 471,
+        "level": 2,
+        "title": "德国与奥地利",
+        "body_start": 472,
+        "body_end": 474,
+        "line_span": 3
+      },
+      {
+        "line": 475,
+        "level": 2,
+        "title": "家具",
+        "body_start": 476,
+        "body_end": 480,
+        "line_span": 5
+      },
+      {
+        "line": 481,
+        "level": 2,
+        "title": "排版",
+        "body_start": 482,
+        "body_end": 484,
+        "line_span": 3
+      },
+      {
+        "line": 485,
+        "level": 2,
+        "title": "·意大利",
+        "body_start": 486,
+        "body_end": 486,
+        "line_span": 1
+      },
+      {
+        "line": 487,
+        "level": 2,
+        "title": "排版",
+        "body_start": 488,
+        "body_end": 495,
+        "line_span": 8
+      },
+      {
+        "line": 496,
+        "level": 2,
+        "title": "·俄罗斯",
+        "body_start": 497,
+        "body_end": 512,
+        "line_span": 16
+      },
+      {
+        "line": 513,
+        "level": 2,
+        "title": "排版、印刷与出版",
+        "body_start": 514,
+        "body_end": 520,
+        "line_span": 7
+      },
+      {
+        "line": 521,
+        "level": 2,
+        "title": "·北美殖民地和美国",
+        "body_start": 522,
+        "body_end": 575,
+        "line_span": 54
+      },
+      {
+        "line": 576,
+        "level": 2,
+        "title": "传单、海报与木制活字",
+        "body_start": 577,
+        "body_end": 581,
+        "line_span": 5
+      },
+      {
+        "line": 582,
+        "level": 1,
+        "title": "Ho for Kansas!",
+        "body_start": 583,
+        "body_end": 605,
+        "line_span": 23
+      },
+      {
+        "line": 606,
+        "level": 2,
+        "title": "·参考文献",
+        "body_start": 607,
+        "body_end": 607,
+        "line_span": 1
+      },
+      {
+        "line": 608,
+        "level": 2,
+        "title": "文献综述",
+        "body_start": 609,
+        "body_end": 613,
+        "line_span": 5
+      },
+      {
+        "line": 614,
+        "level": 2,
+        "title": "著作",
+        "body_start": 615,
+        "body_end": 615,
+        "line_span": 1
+      },
+      {
+        "line": 616,
+        "level": 2,
+        "title": "综合",
+        "body_start": 617,
+        "body_end": 651,
+        "line_span": 35
+      },
+      {
+        "line": 652,
+        "level": 2,
+        "title": "英国",
+        "body_start": 653,
+        "body_end": 667,
+        "line_span": 15
+      },
+      {
+        "line": 668,
+        "level": 2,
+        "title": "德国和奥地利",
+        "body_start": 669,
+        "body_end": 671,
+        "line_span": 3
+      },
+      {
+        "line": 672,
+        "level": 2,
+        "title": "俄国",
+        "body_start": 673,
+        "body_end": 679,
+        "line_span": 7
+      },
+      {
+        "line": 680,
+        "level": 2,
+        "title": "美国",
+        "body_start": 681,
+        "body_end": 689,
+        "line_span": 9
+      },
+      {
+        "line": 690,
+        "level": 2,
+        "title": "论文",
+        "body_start": 691,
+        "body_end": 697,
+        "line_span": 7
+      },
+      {
+        "line": 698,
+        "level": 2,
+        "title": "网络资料",
+        "body_start": 699,
+        "body_end": 700,
+        "line_span": 2
+      }
+    ],
+    "sample_refs": [
+      {
+        "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+        "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+        "line": 3,
+        "quote": "## ·起源于英国"
+      },
+      {
+        "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+        "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+        "line": 101,
+        "quote": "## 排版、印刷与广告"
+      },
+      {
+        "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+        "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+        "line": 115,
+        "quote": "# ASPECIMEN"
+      }
+    ],
+    "probe_file_count": 45,
+    "probe_source_kind": "utf8_parsed_full_md",
+    "probe_selected_reason": "chapter_with_max_markdown_headings（跳过目录页与序；只统计结构，不读语义）"
+  },
+  "dry_run_probe": {
+    "probe_is_chapter_source": false,
+    "note": "用真实存在的 examples.md 验证 A 类结构探测算法可运行；它不是设计史章节，其统计不用于正式参数。",
+    "dry_run_would_change": false,
+    "dry_run_verdict": "该语料标题层级与引擎默认值一致，算法判定 NO_CHANGE；验证的是「探测 + 判定」能运行，不是章节适配结果。",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "total_lines": 5908,
+    "heading_count": 188,
+    "heading_level_counts": {
+      "1": 1,
+      "2": 46,
+      "3": 141
+    },
+    "observed_levels": [
+      1,
+      2,
+      3
+    ],
+    "sample_refs": [
+      {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 1,
+        "quote": "# 九类知识元：每类总行数前两名的完整源稿"
+      },
+      {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 7,
+        "quote": "## 示例目录"
+      },
+      {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 21,
+        "quote": "## 人物 `person`"
+      }
+    ],
+    "segment_count": 188
+  },
+  "records": [
+    {
+      "param_key": "segmentation.heading_levels",
+      "class": "A_mechanical_auto_adaptable",
+      "status": "ADAPTED",
+      "auto_applied": true,
+      "before": [
+        1,
+        2,
+        3
+      ],
+      "after": [
+        1,
+        2
+      ],
+      "rollback_to": [
+        1,
+        2,
+        3
+      ],
+      "reason": "按真实章节标题层级分布适配；只改机械切分参数，不改任何类型/字段/谓词语义。",
+      "evidence": [
+        {
+          "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+          "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+          "line": 3,
+          "quote": "## ·起源于英国"
+        },
+        {
+          "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+          "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+          "line": 101,
+          "quote": "## 排版、印刷与广告"
+        },
+        {
+          "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+          "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+          "line": 115,
+          "quote": "# ASPECIMEN"
+        },
+        {
+          "path": "../世界设计史/世界设计史I_解析结果/第8章 欧洲与美国的工业革命/full.md",
+          "sha256": "2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+          "line": 1,
+          "quote": "第8章 欧洲与美国的工业革命(1750—1830)"
+        }
+      ],
+      "rule_refs": [
+        {
+          "anchor_id": "A14",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 614,
+          "quote": "1. 按章节切分 `full.md`，以行号为定位单位；",
+          "label": "按章节切分，以行号为定位单位"
+        },
+        {
+          "anchor_id": "B04",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/pipeline.md",
+          "sha256": "d9825985fe21380c23bbb765e70f44d55bc82ee642a00de6261f68375fd1e556",
+          "line": 84,
+          "quote": "L0 机械检查/索引：允许全量自动化",
+          "label": "L0 机械工作允许全量自动化"
+        },
+        {
+          "anchor_id": "B10",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/apply-gates.md",
+          "sha256": "aec4b7d1a8f53be0ed4509cfe527a962a218638561aa5e34b7219d571e6cb152",
+          "line": 14,
+          "quote": "6. Agent 已完成语义阅读与类型裁决；机械覆盖检查不能替代该判断。",
+          "label": "覆盖检查不能替代 Agent 语义裁决"
+        }
+      ]
+    },
+    {
+      "param_key": "batch.relation_review_size",
+      "class": "A_mechanical_auto_adaptable",
+      "status": "NOT_STATED_IN_SOURCE",
+      "auto_applied": false,
+      "before": null,
+      "after": null,
+      "rollback_to": null,
+      "reason": "规范未给出批次大小；保持 null，不编造数值。章节到位后可按真实小节数机械计算建议值，仍不触碰语义。",
+      "evidence": [],
+      "rule_refs": [
+        {
+          "anchor_id": "A01",
+          "path": "知识蒸馏系统搭建手册(1).md",
+          "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+          "line": 33,
+          "quote": "| 5 | **工作流** | 五个语义任务 + 触发条件 | 任务按需触发，不强制走全流程 |",
+          "label": "工作流按需触发，不是强制全流程"
+        },
+        {
+          "anchor_id": "B09",
+          "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/state-honesty.md",
+          "sha256": "0672e5822c95da0e7bf2e0c50211a9a17ec053b8ab074519ccbabcc981069c24",
+          "line": 38,
+          "quote": "- `plan.json` = 执行计划，不是知识裁决。",
+          "label": "计划/候选不是知识裁决"
+        }
+      ]
+    }
+  ],
+  "auto_applied_count": 1,
+  "note": "A 类 = L0 机械工作，允许自动化但必须留痕可回滚；B 类一律见 proposals/，不自动生效。"
+}

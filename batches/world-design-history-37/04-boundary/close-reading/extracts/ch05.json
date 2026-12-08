@@ -1,0 +1,3512 @@
+{
+ "chapter": "ch05",
+ "label": "第5章亚洲、非洲和美洲",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第5章亚洲、非洲和美洲/full.md",
+ "source_sha256": "d4787020e702c373b8523256cde505a070d1a1c41badde9b44c3ff3790993e13",
+ "read_mode": "逐小节精读：按工作单 ch05 的 10 个小节逐行通读，正文与图注分开登记；每个小节分别记录知识元、知识关系、示例图与边界疑点，不抽样、不跳节。",
+ "sections": [
+  {
+   "sid": "ch05-s01",
+   "title": "简介",
+   "heading_line": 5,
+   "span": [
+    5,
+    14
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s01-u01",
+     "name": "中国",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以一个成体系的技术传统（组装线、陶瓷、漆器、活字印刷）出现，不是单个地点或人物；15 类中「文明」最能容纳这种整体技术体。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "中国早在公元前2世纪就开始尝试组装线生产技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u02",
+     "name": "组装线生产",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "是一套把部件分发给工位、按序组合的制造流程，原文称「组装线生产技术」，属可复用的过程而非器物。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "中国早在公元前2世纪就开始尝试组装线生产技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u03",
+     "name": "活字印刷系统",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文说「发明了第一个活字印刷系统」，指的是一套排字—印刷流程，不是某一本书。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "并且被公认发明了第一个活字印刷系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u04",
+     "name": "日本",
+     "type": "文明",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "与「中国」并列叙述技术依赖关系，是整体文明体而非单个地点。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "日本比中国落后很多，在此期间严重依赖中国的先进技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u05",
+     "name": "印度",
+     "type": "文明",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "同段以「印度的生产力」立论，属文明体层面的叙述对象。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "印度的生产力进展缓慢"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u06",
+     "name": "种姓制度",
+     "type": "观念",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "是一套关于身份等级与职业限制的观念秩序，原文以「受到种姓制度的阻碍」说明其作用，不是机构实体。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "由于受到种姓制度的阻碍"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u07",
+     "name": "班图（Bantu）部落",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以部落共同体的技术与传承出现（「保留了先前铁器时代的技术」），不是政治主体也不是地点。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在南非，班图（Bantu）部落保留了先前铁器时代的技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u08",
+     "name": "萨巴特克人（The Zapotec）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以族群—文化共同体的手艺扶持行为被陈述（「扶持金匠和陶工」）。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "萨巴特克人(The Zapotec)扶持金匠和陶工"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u09",
+     "name": "特奥蒂瓦坎人（Teotihuacán）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文以其生产组织方式（模具组装线）陈述，属文化共同体，不是单纯地点。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "拥有用模具制造陶器和其他陶瓷的组装线生产方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u10",
+     "name": "莫切文化（Moche）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文直接以「莫切文化」命名，并以器物造型特征陈述。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "创造了雕刻着人类和动物形状的精致陶瓷器皿"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s01-u11",
+     "name": "雪屋",
+     "type": "建筑",
+     "type_id": null,
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "可说「在雪屋之内」，是可建造、可栖居的构筑物，属建筑而非可移动作品。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "生活在北极苔原地区的人们建造了雪屋"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s01-r01",
+     "subject_uid": "ch05-s01-u01",
+     "predicate": "uses_procedure",
+     "object_uid": "ch05-s01-u02",
+     "direction_basis": "原文主动句「中国……开始尝试组装线生产技术」，中国为使用方，工序为被使用方。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "中国早在公元前2世纪就开始尝试组装线生产"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s01-r02",
+     "subject_uid": "ch05-s01-u03",
+     "predicate": "created_by",
+     "object_uid": "ch05-s01-u01",
+     "direction_basis": "原文被动「被公认发明了」，被发明者为印刷系统，发明方为中国。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "被公认发明了第一个活字印刷系统"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s01-r03",
+     "subject_uid": "ch05-s01-u04",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s01-u01",
+     "direction_basis": "原文「严重依赖中国的先进技术」，技术流向由中国到日本。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "在此期间严重依赖中国的先进技术"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s01-r04",
+     "subject_uid": "ch05-s01-u09",
+     "predicate": "uses_procedure",
+     "object_uid": "ch05-s01-u02",
+     "direction_basis": "原文主动「拥有用模具制造……的组装线生产方法」，该文化为方法的使用方。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "拥有用模具制造陶器和其他陶瓷的组装线生产方法"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s01-r05",
+     "subject_uid": "ch05-s01-u06",
+     "predicate": null,
+     "object_uid": "ch05-s01-u05",
+     "predicate_gap_note": "受控 67 条谓词中没有「限制／阻碍／制约」(constrains) 一类：原文「受到种姓制度的阻碍」是负面制约关系，用 influenced_by 会反转语义，故记缺口。",
+     "direction_basis": "原文介词结构「受到……的阻碍」，制约方为制度，被制约方为生产力（所属文明为印度）。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "由于受到种姓制度的阻碍"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「中国／日本／印度」在本节既是文明体（技术传统、制度），又满足地点判定问（可说「在……之内」）。本节按「文明」登记，理由是其陈述落在技术与制度层面而非空间范围；两个读法都成立，不代判。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "中国早在公元前2世纪就开始尝试组装线生产技术"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「穆斯林商人」「金匠和陶工」「陶工」等职业群体在本节承担关键陈述，但 15 类无「社会角色／职业」：人物要求单个自然人，机构要求章程与成员资格，工序是过程不是人。故不登记为知识元，只在此记类型缺口。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "穆斯林商人所取代"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节为全章导论，正文 4 段、无任何图注与图片；所述兵马俑、陶瓷、雪屋等实物均无图证，实物信息只能靠后续小节。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "在北美，许多部落继续着半游牧的生活"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「一些群体生产的商品有了富余，他们开始从事贸易」这类「剩余—交换」的经济关系在受控表中无对应（无 surplus／exchange 谓词），只能不建边。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "一些群体生产的商品有了富余，他们开始从事贸易"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s02",
+   "title": "中国",
+   "heading_line": 15,
+   "span": [
+    15,
+    16
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "section_kind",
+     "note": "本节只有标题「## ·中国」（L15），标题下没有任何正文段落，标题行到下一节标题行之间为空；工作单 paragraphs=0、chars=0。它是章内的分区标题，不是独立内容小节，故 units/relations 均为空，不代正文补写。中国部分的实际内容由 s03「早期系列生产和发明」承接。"
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节无正文亦无图注与图片，figures 为空。"
+    },
+    {
+     "kind": "field_gap",
+     "note": "工作单的小节切分把「中国」「日本」「印度」「非洲」「拉丁美洲」「北美洲」这类分区标题都切成独立小节，导致 s02 只有标题；若下游按 sid 统计小节字数与知识密度，会把空节计入分母，需要口径说明（本节以 section_kind 记录，不删节、不合并）。"
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s03",
+   "title": "早期系列生产和发明",
+   "heading_line": 17,
+   "span": [
+    17,
+    66
+   ],
+   "read": {
+    "paragraphs_read": 19,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s03-u01",
+     "name": "秦始皇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个历史人物，有称号与统一中国的行为陈述。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "中国第一个皇帝秦始皇于公元前221年统一中国"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u02",
+     "name": "兵马俑",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的陶俑群，是本节的核心造物（图 5.01 有图证）。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "栩栩如生的士兵与马匹所组成的兵马俑军队"
+      },
+      {
+       "line": 22,
+       "quote": "图5.01：秦始皇兵马俑士兵，再现了秦始皇的军队"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u03",
+     "name": "官窑",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有组织形态与职能（「具有高度严密组织」「负责生产这些陶俑」），是生产机构而非单件器物。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "负责生产这些陶俑的是具有高度严密组织的官窑"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u04",
+     "name": "陶瓷模块",
+     "type": "术语",
+     "type_id": "term",
+     "role": "object",
+     "decision": "pending",
+     "type_basis": "原文把「模块」当作可命名、可反复组合的构件概念（「七大部分」「基本部件」），既不是独立作品，也不是完整工序；归「术语」是最不坏的选择，三读并存已在 type_ambiguity 记录。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "而是掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u05",
+     "name": "漆器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可使用的器物门类，原文以其生产组织与使用对象陈述。",
+     "evidence": [
+      {
+       "line": 26,
+       "quote": "漆器作为奢侈品，主要由朝廷控制的工厂生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u06",
+     "name": "白瓷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "可移动、可观看的瓷器品类，原文给出出现朝代（7 世纪唐）。",
+     "evidence": [
+      {
+       "line": 28,
+       "quote": "在陶瓷行业已经能够生产出一种称之为白瓷的瓷器"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u07",
+     "name": "青花（blue-and-white）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可外销的瓷器品类，原文给出工艺（钴料绘纹—上釉—烧窑）与产地。",
+     "evidence": [
+      {
+       "line": 28,
+       "quote": "一种在瓷器上用蓝色氧化钴料绘制纹饰图像，然后上釉和烧窑的技术首先出现在景德镇"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u08",
+     "name": "舢板（junk）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被建造、可移动的水上器物，原文以船型特征（方形船尾、平底）陈述。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "被称为“舢板”（junk）的中国船舶设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u09",
+     "name": "H.沃灵顿·史密斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "commentator",
+     "decision": "admit",
+     "type_basis": "单个具名学者，原文以其判断（高效设计、适合狂风暴雨海区）陈述。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "历史学家H.沃灵顿·史密斯（H. Warrington Smyth）认为"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u10",
+     "name": "胸带马具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的挽具部件，原文给出功能（防止马匹窒息）与传播时间差。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "中国还发明了防止马匹窒息的胸带马具"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u11",
+     "name": "水车（垂直水轮机）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被建造的机械装置，原文给出用途（驱动杵锤去壳、为风箱供动力）与年代争议。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "中国就开始利用垂直水轮机驱动杵锤进行稻谷去壳"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u12",
+     "name": "宋朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有起止、都城、军事与财政行为的王朝政权，符合政治主体；不归「文明」因原文强调其政权行为（迁都、发纸币）。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "宋朝的经济十分活跃，掌握着先进技术和文化"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u13",
+     "name": "汴梁",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在汴梁之内」，是宋的都城（今开封）。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "宋最初建都于北方的汴梁，即现在的开封"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u14",
+     "name": "纸币",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被印制、可流通的物件，原文称「世界上最早的纸币」，有发行方与储备支撑。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "宋朝廷推出了世界上最早的纸币"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u15",
+     "name": "青瓷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "可移动、可观看的瓷器品类，原文以釉色（青绿色青瓷釉）与专烧窑口陈述。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "尤其有一种青绿色的青瓷釉广为人知"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u16",
+     "name": "定窑",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有专门产品与工艺发明的窑场组织（「以生产纯净的白瓷闻名」「重要的发明」）。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "定窑则以生产纯净的白瓷闻名"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u17",
+     "name": "筒形窑具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的窑炉用具（匣钵类），原文给出结构（阶梯式叠置）与效益（增加一次性烧制数量）。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "使用了呈阶梯式叠置的筒形窑具"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u18",
+     "name": "磁州窑",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有专长产品（黑白花瓷器）与使用阶层的窑场组织。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "擅长生产黑白花瓷器的磁州窑"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u19",
+     "name": "曲辕犁",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的农具，原文给出改良朝代与用途（开垦荒地、切断芦苇根茎）。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "如改良了唐朝的曲辕犁"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u20",
+     "name": "火药",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "是配方与材料，被制作但不是可观看的独立器物，也不是流程；15 类无「材料／物质」，暂寄「术语」并记 type_gap。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u21",
+     "name": "《武经总要》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source",
+     "decision": "admit",
+     "type_basis": "有书名、出版年（1044）与内容的著作，且原文点明其为雕版印刷代表作。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u22",
+     "name": "活塞泵喷火器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的兵器，原文给出使用时段（五代十国）与场合（战斗）。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "在宋朝之前的五代十国时期，活塞泵喷火器就已在战斗中使用"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u23",
+     "name": "明轮快船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被建造的战船，原文给出动力方式（明轮）、建造方与装备（火药炸弹弹射器）。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "宋朝海军建造了由明轮驱动的快船"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s03-u24",
+     "name": "乔瑟芬·李约瑟",
+     "type": "人物",
+     "type_id": "person",
+     "role": "commentator",
+     "decision": "admit",
+     "type_basis": "单个具名学者，原文以其对明轮船只数量的判断陈述。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "乔瑟芬·李约瑟(Joseph Needham)认为"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s03-r01",
+     "subject_uid": "ch05-s03-u04",
+     "predicate": "part_of",
+     "object_uid": "ch05-s03-u02",
+     "direction_basis": "原文「每个陶俑一般由七大部分组成」，模块为部分、陶俑为整体。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "每个陶俑一般由七大部分组成"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r02",
+     "subject_uid": "ch05-s03-u03",
+     "predicate": "creator_of",
+     "object_uid": "ch05-s03-u02",
+     "direction_basis": "原文主动「负责生产这些陶俑的是……官窑」，官窑为创造方。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "负责生产这些陶俑的是具有高度严密组织的官窑"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r03",
+     "subject_uid": "ch05-s03-u14",
+     "predicate": "introduced_by",
+     "object_uid": "ch05-s03-u12",
+     "direction_basis": "原文主动「宋朝廷推出了……纸币」，发行方为宋朝廷，被推出物为纸币。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "宋朝廷推出了世界上最早的纸币"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r04",
+     "subject_uid": "ch05-s03-u12",
+     "predicate": "location_of",
+     "object_uid": "ch05-s03-u13",
+     "direction_basis": "原文「宋最初建都于北方的汴梁」，朝代以汴梁为都城，汴梁在其辖域内。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "宋最初建都于北方的汴梁，即现在的开封"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r05",
+     "subject_uid": "ch05-s03-u21",
+     "predicate": "cites",
+     "object_uid": "ch05-s03-u20",
+     "direction_basis": "原文被动「火药的配方最早被记录于……《武经总要》」，记录方为书、被记录内容为火药配方。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r06",
+     "subject_uid": "ch05-s03-u23",
+     "predicate": "created_by",
+     "object_uid": "ch05-s03-u12",
+     "direction_basis": "原文主动「宋朝海军建造了……快船」，建造方为宋朝（海军为其建制），被造物为快船。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "宋朝海军建造了由明轮驱动的快船"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r07",
+     "subject_uid": "ch05-s03-u16",
+     "predicate": null,
+     "object_uid": "ch05-s03-u17",
+     "predicate_gap_note": "受控表有 uses_procedure（用于工序），但没有「使用某器物／工具」(uses_tool)：「定窑……使用了呈阶梯式叠置的筒形窑具」是窑场对窑具的使用，硬套 uses_procedure 会把器物误当流程。",
+     "direction_basis": "原文主动「定窑的一个重要的发明是使用了……筒形窑具」，使用方为定窑，被使用物为窑具。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "使用了呈阶梯式叠置的筒形窑具"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s03-r08",
+     "subject_uid": "ch05-s03-u22",
+     "predicate": null,
+     "object_uid": "ch05-s03-u20",
+     "predicate_gap_note": "缺「由某种材料制成／以某物为原料」(uses_material) 谓词：喷火器与火药是材料—器物关系，67 条里只有 uses_procedure（流程）、part_of（部分），都不合。",
+     "direction_basis": "原文「有生产使用火药的『火器』大型制造厂」，火药为被使用的材料，火器为消耗材料的一方。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "有生产使用火药的“火器”大型制造厂"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch05-s03-f01",
+     "caption_no": "5.01",
+     "caption_line": 22,
+     "caption_quote": "图5.01：秦始皇兵马俑士兵，再现了秦始皇的军队，中国陕西西安，公元前3世纪晚期。版权信息：Maros Mraz/Wikimedia Commons",
+     "image": "images/620537f953a3a14f1bdb046945e216378098c827ae422c500e56b6d803260b91.jpg",
+     "shows": "一尊等身陶俑士兵，铠甲、发髻与面部细节清晰，背后是俑坑中的队列；对应正文「几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队」，也支撑「模块组合＋手工加细节」的制作描述。",
+     "linked_uids": [
+      "ch05-s03-u02",
+      "ch05-s03-u01",
+      "ch05-s03-u03"
+     ]
+    },
+    {
+     "fid": "ch05-s03-f02",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/63ee01efcd7eb7d71d485597591af25be73101ab237e566daaaf81743c3af07f.jpg",
+     "shows": "欧洲铜版画风格的中国帆船：高翘方尾、平底船身、硬帆与多根桅杆，甲板上有数名人物，背景是海岸与浪；与正文舢板段「方形船尾和平底船体（图5.02）」对应。工作单未识别出该图图注（caption_no/caption_line/caption_quote 均为 null），此处只描述画面，不代为补图注。",
+     "linked_uids": [
+      "ch05-s03-u08",
+      "ch05-s03-u09"
+     ]
+    },
+    {
+     "fid": "ch05-s03-f03",
+     "caption_no": "5.03",
+     "caption_line": 47,
+     "caption_quote": "图 5.03:磁州窑瓷枕，北宋，960—1127 年。版权信息：The Art Archive/Alamy",
+     "image": "images/c2a1247d9077b2287a03be54eddfd41d46c66998b0b5082cceeac259e84f7be7.jpg",
+     "shows": "磁州窑白地黑花瓷枕，枕面绘有图案；对应正文「瓷枕在这段时期也比较常见（图5.03）」及「枕头上经常绘有不寻常的图案」。",
+     "linked_uids": [
+      "ch05-s03-u18"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「陶瓷模块／基本部件」三种读法都通：作品（可移动的模制件）、工序（模块化制作法）、术语（「模块」作为构件概念）。原文既说「掌握了如何制造陶瓷模块」，又说「使用相同的、数量有限的基本部件」，指物与指法混在一起；本节以 pending 记「术语」，不代判。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "而是掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「火药」是配方化的材料，15 类没有「材料／物质」：作品要求可观看的独立造物，工序要求流程，术语只能算权宜；同一缺口也适用于后文的大马士革钢。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "本节给出了兵马俑的可结构化工艺参数（七大部分、两种脚腿×八种躯干头部的组合数、湿黏土粘接、监工管理的小队），但现有类型字段表没有「部件数与组合方式」「工序分工」字段，只能整段落描述，无法跨器物比较。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "两种类型的脚和腿与八种不同的躯干和头部的组合"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L40 的年表区间丢了连接号：「北宋（9601127年）」应为「960—1127年」，属转写残缺；本卡逐字保留，不补字。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "北宋（9601127年）"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 5.02 的图注被并进正文 L40 开头（「版权信息：De Agostini/Getty Lmages北方五代和南方十国的快速崛起和沉沦」），图号与说明文字被拆散，工作单因此把该图记为无图注；同节图 5.01、5.03 的图注完好，顺序上 5.02 夹在中间，属图注与图片错位。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "版权信息：De Agostini/Getty Lmages北方五代和南方十国的快速崛起和沉沦"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "水车来源存在学界分歧：亚当·卢卡斯认为中国到 3 世纪末—5 世纪初才把水车用于工业，故系地中海进口；原文随即举出公元前 1 世纪中国已用垂直水轮机驱动杵锤。两种说法并列，本卡不作裁决，只把水车登记为作品。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "尽管亚当·卢卡斯认为"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「有证据表明，早在公元前3000年就有模块化生产的陶罐」只给结论不给证据出处，属原文的弱证据表述；本卡照录，不升格为确定年代事实。",
+     "evidence": [
+      {
+       "line": 24,
+       "quote": "有证据表明，早在公元前3000年就有模块化生产的陶罐"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s04",
+   "title": "印刷和书法",
+   "heading_line": 67,
+   "span": [
+    67,
+    92
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s04-u01",
+     "name": "纸",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可书写的材料制品，原文以发明人与工序陈述。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "中国在汉朝的一项主要创新发明是纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u02",
+     "name": "蔡伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名官员，有生卒年（50—121）与发明行为。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "这要归功于汉和帝时期的一位官员蔡伦（50-121年）在105年的发明"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u03",
+     "name": "造纸工序",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文逐步骤描述浸泡—捣浆—过筛—晾干的流程，是典型的可复用工序。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "将不同种类的天然纤维浸泡在大水桶里，然后捣碎成浆稀释"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u04",
+     "name": "雕版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出「绘—雕镌木板—上墨—印刷」的完整流程，属工序而非某一件印品。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "然后将其雕镌在木板上，上墨后就可以印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u05",
+     "name": "《金刚经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "有书名、出版年（868）、形制（手卷）与宗教内容的书籍，是可移动的出版物。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "雕版印刷被用于印刷最古老的书籍中国版的《金刚经》"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u06",
+     "name": "书法",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "指一门书写艺术及其评价体系（「受人尊敬的艺术」「自我表达的媒介」），不是单件作品，也不是机构；15 类无「艺术门类」，归术语。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "雕版印刷并没有取代书法，书法仍然是一种受人尊敬的艺术"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u07",
+     "name": "张旭",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名书法家，有官职、时代与风格评价。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "他是楷书大师，但其最出名的是草书"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u08",
+     "name": "《古诗四帖》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "可观看、可展卷的书法作品，原文点明其能见「笔法之韵律」。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "这在其据传是他的书法作品《古诗四帖》中表现得十分明显"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u09",
+     "name": "怀素",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名僧人书法家，有生卒年（725—785）与声名陈述。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "怀素是一个和尚，在进人首都长安后得到杰出诗人们的关注"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u10",
+     "name": "沈括",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名科学家与官员，有生卒年与著作。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "宋代的科学家和官员沈括（1031—1095年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u11",
+     "name": "《梦溪笔谈》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source",
+     "decision": "admit",
+     "type_basis": "有书名、成书年（1088）与记载内容的著作。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "在其1088年出版的《梦溪笔谈》手稿中记载了毕昇"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u12",
+     "name": "毕昇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名工匠，有生卒年（990—1051）、原职业与发明行为。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "毕昇原为印刷的雕版工"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u13",
+     "name": "活字印刷术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出制字（胶泥刻字—烧陶）、排字、复用的一整套流程，是工序。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "毕昇使用胶泥片刻字，然后烧制成陶一字一印"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u14",
+     "name": "王祯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名元代官员，有生卒年与多项技术改进陈述。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "在1298年左右开发了一个替代毕昇使用胶泥制字的方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u15",
+     "name": "旋转台字盘",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可转动的排字器具，原文指出其效益（更有效储存字符）并配图 5.05。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u16",
+     "name": "黄庭坚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名书法家，有生卒年、兼擅领域与作品。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "黄庭坚（1045—1105年）是宋代杰出的书法家"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u17",
+     "name": "《廉颇蔺相如列传》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "可展卷观看的书法长卷，原文给出尺寸（近 60 英尺）与字数（近 1,200 字）。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s04-u18",
+     "name": "纸莎草卷轴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "reject",
+     "type_basis": "只在类比句「类似于埃及人之前制作的纸莎草卷轴」中出现，原文没有对其制作、用途或形制的任何实质陈述，按规则只被提到即 reject。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "类似于埃及人之前制作的纸莎草卷轴"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s04-r01",
+     "subject_uid": "ch05-s04-u01",
+     "predicate": "created_by",
+     "object_uid": "ch05-s04-u02",
+     "direction_basis": "原文「归功于……蔡伦……的发明」，纸为被发明物，蔡伦为发明者。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "在105年的发明"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s04-r02",
+     "subject_uid": "ch05-s04-u01",
+     "predicate": "uses_procedure",
+     "object_uid": "ch05-s04-u03",
+     "direction_basis": "原文以工序描述纸的制成（泡—捣—筛—干），纸为工序的产物/使用方。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "将不同种类的天然纤维浸泡在大水桶里"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s04-r03",
+     "subject_uid": "ch05-s04-u05",
+     "predicate": "created_by",
+     "object_uid": "ch05-s04-u04",
+     "direction_basis": "原文被动「雕版印刷被用于印刷……《金刚经》」，印品为被造物，雕版印刷为制作工序。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "雕版印刷被用于印刷最古老的书籍中国版的《金刚经》"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s04-r04",
+     "subject_uid": "ch05-s04-u13",
+     "predicate": "created_by",
+     "object_uid": "ch05-s04-u12",
+     "direction_basis": "原文「毕昇……发明的活字印刷术」，发明者为毕昇。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "在1045年左右发明的活字印刷术"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s04-r05",
+     "subject_uid": "ch05-s04-u10",
+     "predicate": "author_of",
+     "object_uid": "ch05-s04-u11",
+     "direction_basis": "原文「沈括……在其1088年出版的《梦溪笔谈》手稿中记载」，书为沈括所著。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s04-r06",
+     "subject_uid": "ch05-s04-u14",
+     "predicate": "contributor_to",
+     "object_uid": "ch05-s04-u13",
+     "direction_basis": "原文「开发了一个替代毕昇使用胶泥制字的方法」，王祯的改进发生在毕昇活字技术之上，属后续贡献方。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "开发了一个替代毕昇使用胶泥制字的方法"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s04-r07",
+     "subject_uid": "ch05-s04-u16",
+     "predicate": "creator_of",
+     "object_uid": "ch05-s04-u17",
+     "direction_basis": "原文「他的主要作品是《廉颇蔺相如列传》」，「他」指黄庭坚，作者在前、作品在后，故方向为作者→作品。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年）"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch05-s04-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+     "shows": "《金刚经》刻本卷首：右为扉画（佛陀说法，周围弟子、菩萨与供养人，饰带与花树满布），左为竖排经文与题名「金剛般若波羅蜜經」；对应正文「雕版印刷被用于印刷最古老的书籍中国版的《金刚经》」。该图的工作单记录无图注（正文 L71 把图注拆成「……中国的日图 5.04：《金刚经》，中国，868年。」并入句内）。",
+     "linked_uids": [
+      "ch05-s04-u05",
+      "ch05-s04-u04"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「在进人首都长安后」中的「进人」应为「进入」，属形近误转；本卡逐字保留原文，不改字。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "怀素是一个和尚，在进人首都长安后得到杰出诗人们的关注"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "王祯生卒年丢失连接号：「王祯（12901333年）」应为「1290—1333年」；同类问题在本章出现多次（北宋 9601127 年、图 5.10 公元前100公元 500 年）。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "元代的一位官员王祯（12901333年）"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "图 5.04 的图注被拆散并塞进正文句子：「中国的日图 5.04：《金刚经》，中国，868年。」——「日」字前是「中国的日」，后接「历也是大约这个时候被印刷出来」，可见图注把「日历」一词劈开；工作单因此未识别该图图注。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "中国的日图 5.04：《金刚经》，中国，868年。"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "张旭的草书风格与作品归属都带「据说／据传」：风格「据说是受一位舞者的启发」，作品是「据传是他的书法作品」。原文本身留了余地，本卡不把《古诗四帖》写成确证真迹。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "其草书风格据说是受一位舞者的启发"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「书法仍然是……受人尊敬的艺术」「他相信书法应该是一个自我表达的媒介」是艺术门类与观念之间的关系（表现／承载），67 条谓词里没有 expresses／embodies，无法建边。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "他相信书法应该是一个自我表达的媒介"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s05",
+   "title": "日本",
+   "heading_line": 93,
+   "span": [
+    93,
+    109
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s05-u01",
+     "name": "日本",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以吸收中国科技文化、建立朝廷与幕府的整体体出现，是文明体而非单点。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "7世纪初，日本已经吸收了大量来自中国的科技和文化影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u02",
+     "name": "中国",
+     "type": "文明",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "作为技术、文字与制度的来源方被陈述（「中国文化进入日本的一个强大基地」）。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "成为中国文化进入日本的一个强大基地"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u03",
+     "name": "汉武帝",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名帝王，有军事占领与设郡的行为陈述。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "更早以前，汉武帝已占领满洲里和朝鲜北部"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u04",
+     "name": "孔子",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个具名思想家，原文以其思想在 4 世纪传入日本陈述。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "周代哲学家孔子的思想也随之传入日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u05",
+     "name": "铁制工具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的器具（铁轴、刀、镰刀、锄头、剑、矛），原文并讨论其进入日本的方式（实用品还是财富象征）。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "其中可能包括铁制工具—铁轴、刀、镰刀、锄头以及战争工具如剑和长矛"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u06",
+     "name": "奈良时代",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有起止年（710—784）与后果（中央集权模式改变日本）的时期单位，按事件登记。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "在710年到784年的奈良时代，随着私人财产的增加"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u07",
+     "name": "平安京",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在平安京之内」，是 794 年建立朝廷的都城（今京都）。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "日本在平安京，即现今的京都建立了朝廷"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u08",
+     "name": "平安时代",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有起止与内部特征（宫廷高雅审美文化、汉语书写）的时期单位。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "平安时代的大部分时期在朝廷都活跃着一种纯粹的高雅审美文化"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u09",
+     "name": "孝谦（Shotuku）天皇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名天皇，有 764 年下令分送经卷的行为陈述；名号与对音的不一致另见 name_boundary。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "孝谦（Shotuku）天皇于764年命令将这种卷轴放于木塔之中"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u10",
+     "name": "佛教经文微型卷轴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被印刷、可放置供奉的小型卷轴，是日本最早雕版印刷的范本。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "日本最早雕版印刷的范本是佛教经文的微型卷轴"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u11",
+     "name": "日本刀",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被锻造、可移动的刃器，原文给出形制（双手握、微弯、削切而非刺）与战术效果。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "这是一种用双手握住用来削切的刀而不是用来刺的剑（图5.06）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u12",
+     "name": "阿伊努（Ainu）人",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以族群—文化共同体出现（占据日本北部领土、与铸剑工匠贸易）。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "占据日本北部领土的阿伊努（Ainu）人之间进行贸易来获得他们的技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u13",
+     "name": "武士阶层",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "是「阶层」，15 类里没有社会阶层：人物要求自然个人，机构要求章程，文化只能算最接近；故 pending 并把缺口写进 type_gap。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "精致的宫廷生活因为新武士阶层的出现而受到挑战"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u14",
+     "name": "源赖朝（Minamoto Yoritomo）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名武将，有战争胜利与建府行为。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "当源赖朝（Minamoto Yoritomo）在长期的部落战争中胜利后"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s05-u15",
+     "name": "镰仓幕府",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有建立者、驻地、存续期（至 1868）与统治职能的军政机构。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "在镰仓建立了一个军事政府"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s05-r01",
+     "subject_uid": "ch05-s05-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s05-u02",
+     "direction_basis": "原文「日本已经吸收了大量来自中国的科技和文化影响」，影响由来源方中国流向日本。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "日本已经吸收了大量来自中国的科技和文化影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s05-r02",
+     "subject_uid": "ch05-s05-u11",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s05-u12",
+     "direction_basis": "原文「这些技术影响了日本刀的设计」，上文「这些技术」指与唐朝、西伯利亚、阿伊努贸易所得技术；本节只登记了阿伊努，另两源无对应知识元，故方向仍为由外到刀。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "这些技术影响了日本刀的设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s05-r03",
+     "subject_uid": "ch05-s05-u15",
+     "predicate": "created_by",
+     "object_uid": "ch05-s05-u14",
+     "direction_basis": "原文主动「源赖朝……胜利后，在镰仓建立了一个军事政府」，建立者为源赖朝。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "当源赖朝（Minamoto Yoritomo）在长期的部落战争中胜利后，在镰仓建立了一个军事政府"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s05-r04",
+     "subject_uid": "ch05-s05-u07",
+     "predicate": "located_at",
+     "object_uid": "ch05-s05-u01",
+     "direction_basis": "原文「日本在平安京……建立了朝廷」，都城位于日本境内。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "日本在平安京，即现今的京都建立了朝廷"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch05-s05-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/b04957f11b44ad6a45316b999a75861e88999270a788fd0c37c4f759e85e2f87.jpg",
+     "shows": "俯视拍摄的环形排字盘：多圈木格内密排活字字块，中心是空轴，格条上可见编号与汉字；这是中国活字印刷的旋转字盘（与 s04 正文 L85「旋转台上的字盘（图5.05）」对应），画面中没有任何日本器物。工作单把该图放在「日本」小节且无图注，图文并不对应。",
+     "linked_uids": [
+      "ch05-s04-u15"
+     ]
+    },
+    {
+     "fid": "ch05-s05-f02",
+     "caption_no": "5.06",
+     "caption_line": 108,
+     "caption_quote": "图 5.06:尾形月耕，“工匠宗近在日本神道教神灵的帮助下锻造‘Ko-Kitsune’(小狐狸)刀”，雕版印刷，1887年。版权信息：Victoria and Albert Museum， London",
+     "image": "images/b32bb9eae012e8bee820f59f1261b0dd0571bff390171a6a553a18de514b37f5.jpg",
+     "shows": "浮世绘版画：工匠宗近在神道教神灵显形的协助下锻打刀身，旁有炉火与锻具；对应正文日本刀的锻造与技术来源。需注意这是 1887 年的版画（后世图像），不是刀本身，也不是平安时代实物。",
+     "linked_uids": [
+      "ch05-s05-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "中国铁器进入日本的动机属学者推测：「一些学者注意到，中国的武器是作为稀有物品或财富的象征，并非因具备实际功能进入日本」，前文还有「其中可能包括」。本卡只把铁制工具登记为作品，不把「象征物而非实用器」写成定论。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "一些学者注意到，中国的武器是作为稀有物品或财富的象征"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「孝谦（Shotuku）天皇」的中日对音不一致：孝谦／称德天皇的日文读音不是 Shotuku，Shotoku 通常对应「圣德」（圣德太子）。原文把「孝谦」与「Shotuku」并列，指称到底是谁无法在本书内确定，故只按原文名号登记，不改写。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "孝谦（Shotuku）天皇于764年命令将这种卷轴放于木塔之中"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 5.05（旋转排版板，属中国活字印刷）的图片落在「日本」小节正文 L97，且图注被并进 s04 的 L85 句尾「……字符块即被图5.05：旋转排版板，中国，年代不详。版权信息：yang yu/Alamy 选中。」——图、图注、所属小节三者错位，工作单因此把该图记为无图注（caption 全 null）。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "图5.05：旋转排版板，中国，年代不详。"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「武士阶层」是 social class／等级集团，15 类没有对应项：机构要有建制与章程，文化是共享实践，人物是自然人。本节以 pending 暂寄「文化」，缺口在此记录。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "这些武士最初是在地方建立武装"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "日本刀的形制描述（双手握、刀锋微弯、削切而非刺、对抗骑兵）没有对应字段：现有作品字段只能记名称与年代，无法记「刃型—握法—战术对象」这类形制参数。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "它的刀锋微微弯曲，使其成为一种更有效的对抗骑兵的武器"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s06",
+   "title": "写作和书法",
+   "heading_line": 110,
+   "span": [
+    110,
+    119
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s06-u01",
+     "name": "汉字（kanji）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "指日本借用的汉字书写系统，是可命名的文字体系概念，不是单件作品或机构。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "他们称之为“汉字”（kanji）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u02",
+     "name": "平假名",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "9 世纪在简化汉字基础上创制的音节表，代表语音，是文字体系。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "他们又创建了两个音节表——平假名和片假名"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u03",
+     "name": "片假名",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与平假名并列的第二套音节表，同属文字体系。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "用此来代表语音。这两者都是假名"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u04",
+     "name": "男手（otokode）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "指采用音节表之前男性使用的楷书书写体，是有名字的书写体式。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "这被称为“男手”（otokode）或男性书写"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u05",
+     "name": "sosho（草书）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "女性使用的草书书体，原文以日语音译加「草书」并置命名。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "而女性使用名为“sosho”的草书"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u06",
+     "name": "onnade（女性书写）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "平假名因女性采用而得的别名，是有名字的书写体式与社会用法。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "它被称为“onnade”或女性书写"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u07",
+     "name": "藤原紫式部",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名作者，原文以其长篇小说署名。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "藤原紫式部的长篇小说《源氏物语》"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u08",
+     "name": "《源氏物语》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "有书名、作者、形制（手绘插图画卷）与流传方式（手工副本—17 世纪雕版）的著作。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "最初两本书都是手绘插图的画卷"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u09",
+     "name": "清少纳言（Sei Shonagon）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名作者，有宫廷身份与回忆录作品。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "清少纳言（Sei Shonagon)的宫廷生活回忆录《枕草子》"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u10",
+     "name": "《枕草子》（The Pillow Book）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "有书名、作者与体裁（宫廷生活回忆录）的著作。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "宫廷生活回忆录《枕草子》（The Pillow Book)"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u11",
+     "name": "小野道风（Ono Michikaze）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名官员、诗人、书法家，有生卒年（894—966）与风格开创行为。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "他是这种新书法风格的创始人"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u12",
+     "name": "王羲之",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个具名书法家，被举为 4 世纪中国行书大家、道风的影响来源。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "他的作品受到4世纪中国行书大家王羲之（年代不详）的一些影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s06-u13",
+     "name": "三迹",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "日本书法史上的三人合称，是可命名的评价性集合名，不是机构。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "和小野道风一起被称作日本书法史上的“三迹”"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s06-r01",
+     "subject_uid": "ch05-s06-u02",
+     "predicate": "derived_from",
+     "object_uid": "ch05-s06-u01",
+     "direction_basis": "原文「在简化汉字的基础上……创建了两个音节表」，假名由汉字简化而来。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "在简化汉字的基础上、他们又创建了两个音节表"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s06-r02",
+     "subject_uid": "ch05-s06-u08",
+     "predicate": "authored_by",
+     "object_uid": "ch05-s06-u07",
+     "direction_basis": "原文「藤原紫式部的长篇小说《源氏物语》」，所有格指明作者。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "藤原紫式部的长篇小说《源氏物语》"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s06-r03",
+     "subject_uid": "ch05-s06-u10",
+     "predicate": "authored_by",
+     "object_uid": "ch05-s06-u09",
+     "direction_basis": "原文「清少纳言……的宫廷生活回忆录《枕草子》」，所有格指明作者。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "清少纳言（Sei Shonagon)的宫廷生活回忆录《枕草子》"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s06-r04",
+     "subject_uid": "ch05-s06-u11",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s06-u12",
+     "direction_basis": "原文「他的作品受到……王羲之……的一些影响」，影响由王羲之流向小野道风。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "受到4世纪中国行书大家王羲之（年代不详）的一些影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s06-r05",
+     "subject_uid": "ch05-s06-u13",
+     "predicate": "includes_unit",
+     "object_uid": "ch05-s06-u11",
+     "direction_basis": "原文「和小野道风一起被称作……三迹」，小野道风为集合成员。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "和小野道风一起被称作日本书法史上的“三迹”"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节讲平假名、片假名、男手、sosho 四种书体并列举《源氏物语》《枕草子》的插图画卷，但全节无一条图注与图片，书体差异与画卷形制均无图证。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "平假名最初在女性之间流行"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "三个名称的所指需要小心：「汉字（kanji）」是日语中的汉字书写系统，与中文语境「汉字」不完全同指；「sosho」是草书的日语音译，「男手／onnade」是书写体的性别称谓而非字体学分类。原文把音译名与类名并置，本卡按原文登记，不强行归一。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "这被称为“男手”（otokode）或男性书写"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "英文书名丢空格：「(The Taleof Genji)」应为「The Tale of Genji」；同段「(The Pillow Book)」正确，可见是单处转写脱落。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "《源氏物语》（The Taleof Genji)"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「男手／sosho／onnade」这类书写体式既像术语又像风格流派，15 类里没有「书体／字体」；本节一律归术语，但术语字段无法记录其字形特征与使用群体，属类型—字段双重不足。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "而女性使用名为“sosho”的草书"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s07",
+   "title": "印度",
+   "heading_line": 120,
+   "span": [
+    120,
+    144
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s07-u01",
+     "name": "印度",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以次大陆整体的生产、文字与宗教文化立论，属文明体；同时满足地点判定问，已在 type_boundary 记录。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "但其在生产和印刷文化方面的发展要缓慢得多"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u02",
+     "name": "种姓制度",
+     "type": "观念",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "一套身份等级与职业限制的观念秩序，原文以其对生产力与工匠地位的约束陈述。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "原因之一是种姓制度，它严格限制个人，只能做特定的工作"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u03",
+     "name": "笈多王朝（Gupta）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有起止年（320—500）与统治范围的王朝政权。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "印度的艺术、哲学和文学在笈多王朝（Gupta）时期（320—500年）繁荣起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u04",
+     "name": "棉布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被织造、可外销的织物，原文给出薄度（「编织的风」）与贸易地位。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "罗马人称之为“编织的风”（wovenwind）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u05",
+     "name": "昌德拉（Chandela）王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有首都、建筑活动（80 余座寺庙）的王朝政权。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "昌德拉（Chandela）王朝在克久拉霍（Khajuraho）建立了首都"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u06",
+     "name": "克久拉霍（Khajuraho）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在克久拉霍之内」，是昌德拉王朝首都与寺庙群所在地。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "并以建立了80多个印度教和耆那教寺庙而闻名"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u07",
+     "name": "德里苏丹国（Delhi Sultanate）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有成立年（约 1206）与统治时期（印度—穆斯林文化融合）的政权。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "约 1206年德里苏丹国（Delhi Sultanate）成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u08",
+     "name": "朱罗（Chola）王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有势力范围（南亚部分、斯里兰卡）与建筑成就的王朝政权。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "在中世纪早期，南方的主导力量是朱罗(Chola)王朝"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u09",
+     "name": "泰米尔族（Tamils）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以族群—文化共同体出现，是朱罗人的来源群体。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "朱罗人源自印度南部和斯里兰卡的土著泰米尔族（Tamils）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u10",
+     "name": "纺车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的纺织机械，原文给出引入时间（约 13 世纪）与效果（加快纱线生产）。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "约13世纪时，纺车的引入刺激了生产，大大加快了纱线的生产速度"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u11",
+     "name": "镀锡技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出应用对象（铜与黄铜容器内壁）与目的（防酸污染），是表面处理流程。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "镀锡技术也被应用到覆盖铜和黄铜容器的内部"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u12",
+     "name": "大马士革钢（Damascus steel）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被冶炼、可外销的钢材，原文给出技术成熟时间（公元 200 年）与贸易范围。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "这种钢被称作大马士革钢（Damascus steel）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u13",
+     "name": "维什瓦卡玛（Vishwakarma）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "既是神名又是工匠群体的自称与理念，原文说「工匠们的理念统一在维什瓦卡玛的理念下」；机构要有章程与成员资格，术语只能记名，两读并存故 pending。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "建筑师和工匠们自称维什瓦卡玛（Vishwakarma）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u14",
+     "name": "行会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有成员（纺织工、编织工）、特权与经营行为（贷款给商人）的组织。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "罗湿陀罗拘陀王朝的工匠不是单独的生产商，他们在行会里进行经营"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u15",
+     "name": "婆罗米文（Brahmi）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "印度第一个文字系统，有来源（阿拉姆语派生）、年代（公元前 7—8 世纪）与使用方式。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u16",
+     "name": "阿育王（Ashoka）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "单个具名君主，有在位年（前 269—前 232）与刻铭行为。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "阿育(Ashoka）王是公元前269年到公元前232年之间统治印度次大陆大部分地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u17",
+     "name": "佉卢文（Kharosthi）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "早期文字系统，有最早铭文年代（约前 250）与来源（可能为波斯占领期阿拉姆字母表）。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "另一个早期的文字系统是佉卢文（Kharosthi）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u18",
+     "name": "笈多文",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "4—6 世纪北印度的字母文字系统，有命名来源（笈多帝国统治者）与派生关系。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "这是一种产生于4世纪到6世纪印度北部的字母文字系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s07-u19",
+     "name": "梵文字母（Devanagari）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "7 世纪开始使用的字母文字，原文给出字形特征（顶部连贯水平线）。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "梵文字母在7世纪开始使用，并在那段时期逐渐成熟"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s07-r01",
+     "subject_uid": "ch05-s07-u18",
+     "predicate": "derived_from",
+     "object_uid": "ch05-s07-u15",
+     "direction_basis": "原文「它发源于婆罗米文」，笈多文为后出、婆罗米文为来源。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "它发源于婆罗米文并且影响了其他的印度文字"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s07-r02",
+     "subject_uid": "ch05-s07-u19",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s07-u18",
+     "direction_basis": "原文「……影响了其他的印度文字，包括用来书写梵文（Devanagari）字母」，影响由笈多文流向梵文字母。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "它发源于婆罗米文并且影响了其他的印度文字，包括用来书写梵文（Devanagari）字母"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s07-r03",
+     "subject_uid": "ch05-s07-u16",
+     "predicate": "operationalizes",
+     "object_uid": "ch05-s07-u15",
+     "direction_basis": "原文主动「他使用这种文字发布一系列的法令」，统治者为文字的使用/推行方。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "他使用这种文字发布一系列的法令"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s07-r04",
+     "subject_uid": "ch05-s07-u05",
+     "predicate": "located_at",
+     "object_uid": "ch05-s07-u06",
+     "direction_basis": "原文「在克久拉霍建立了首都」，王朝以该城为都，故位于其地。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "昌德拉（Chandela）王朝在克久拉霍（Khajuraho）建立了首都"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s07-r05",
+     "subject_uid": "ch05-s07-u08",
+     "predicate": "derived_from",
+     "object_uid": "ch05-s07-u09",
+     "direction_basis": "原文「朱罗人源自……土著泰米尔族」，朱罗为后出群体。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "朱罗人源自印度南部和斯里兰卡的土著泰米尔族（Tamils）"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s07-r06",
+     "subject_uid": "ch05-s07-u17",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s07-u15",
+     "direction_basis": "原文「它也受到过婆罗米文的一些影响」，影响由婆罗米文流向佉卢文。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "它也受到过婆罗米文的一些影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s07-r07",
+     "subject_uid": "ch05-s07-u02",
+     "predicate": null,
+     "object_uid": "ch05-s07-u01",
+     "predicate_gap_note": "与 s01 同一缺口：种姓制度对生产力与工匠地位是「限制／压制」，67 条谓词无 constrains／limits；用 influenced_by 会把负面约束写成中性影响，故记缺口而不硬塞。",
+     "direction_basis": "原文「它严格限制个人，只能做特定的工作」，制度为施限方，被限方为个人与生产力。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "它严格限制个人，只能做特定的工作"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch05-s07-f01",
+     "caption_no": "5.07",
+     "caption_line": 143,
+     "caption_quote": "图 5.07：在北方邦城市瓦拉纳西（Varanasi)附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪。版权信息：Robert Preston Photography/Alamy",
+     "image": "images/3bfacb44c1a464acdca101f1e6c26c3e9dd5ba09a8411128be1d0d71f0ba5bc7.jpg",
+     "shows": "阿育王石柱残段的表面，刻有横向排列的婆罗米文字符；对应正文「他使用这种文字发布一系列的法令。这些文字都被雕刻在遍布印度北部的许多大柱子上（图5.07）」。",
+     "linked_uids": [
+      "ch05-s07-u15",
+      "ch05-s07-u16"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "印度「中世纪」的起点本身就是学界争议：原文「学者们对印度中世纪开始的时期存在分歧」，随后又给「7 世纪或 8 世纪很可能是一个起点」与「一些学者将时间延伸到 13 世纪的早期阶段」两种说法。本卡不裁时点，只按原文登记王朝与文字。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "学者们对印度中世纪开始的时期存在分歧"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「很可能是一个起点」是推测语气，且主语是「一些学者」；同段还有「我们几乎对这段时期或之前的工艺不甚了解」，说明本节对早期工艺的判断建立在有限材料上。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "据一些学者观点，7世纪或8世纪很可能是一个起点"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「摩揭陀（Maura）王朝」名实不符：阿育王属孔雀王朝（Maurya），「摩揭陀」是地区/国名，Maura 也非 Maurya 的通行拼写。原文三处并置，属转写与译名混用，本卡照录不改。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "摩揭陀（Maura）王朝皇帝"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「维什瓦卡玛」同时是印度教神名、工匠的自我称谓与一种职业共同体理念（「五个工艺群体」「理念统一在维什瓦卡玛的理念下」）。按机构登记需要章程与成员资格，按术语登记只能记名，按观念登记又丢掉群体实体；本节 pending，不代判。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "并且形成了五个工艺群体—金匠、铜匠、铁匠、木匠和石匠"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「印度」在本节既是文明体（生产与印刷文化、种姓制度）又是地理范围（「仅次于中国的第二大地理区域」）。本节按「文明」登记，因其陈述重心在制度与技术而非疆域；两读并存。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "印度虽然在亚洲是仅次于中国的第二大地理区域"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s08",
+   "title": "非洲",
+   "heading_line": 145,
+   "span": [
+    145,
+    173
+   ],
+   "read": {
+    "paragraphs_read": 12,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s08-u01",
+     "name": "诺克文化（Nok）",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年代（前 1000—公元 500）、地域（西非）与技术特征（最早铁器、陶俑）的文化单位。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u02",
+     "name": "伊博乌科渥（Igbo-Ukwu）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在伊博乌科渥之内」，是尼日利亚东南部的遗址小镇。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u03",
+     "name": "伊博乌科渥青铜器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被铸造、可移动的器物群（盆、碗、刀、剑、随葬品），图 5.08 有图证。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u04",
+     "name": "柏柏尔语（Berber）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被明确称为「本土准文字」的书写系统，有载体（史前石刻岩画）与派生关系。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "古老的本土准文字柏柏尔语(Berber)则是一个例外"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u05",
+     "name": "提非纳文（Tifinagh）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有出现年代（前 3 世纪）与当代沿用（图瓦雷克改良形式）的文字系统。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "提非纳文被发现于公元前3世纪"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u06",
+     "name": "麦罗埃文",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有出现年代（前 2 世纪）与使用地（麦罗埃）的文字系统。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "南方首都麦罗埃（Meroë）的麦罗埃文"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u07",
+     "name": "倭马亚（Umayyad）王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有成立年（661）、帝国规模与军事—宗教传播行为的政权。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "成立于661年的倭马亚(Umayyad)王朝的统治者是其中的第二任"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u08",
+     "name": "凯鲁万大清真寺（Great Mosque）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "可进入、不可移动的宗教建筑，原文称其为「阿拉伯建筑技术和设计的代表」，有建造年（约 670）与地点。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "是阿拉伯建筑技术和设计的代表"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u09",
+     "name": "奥卡巴清真寺（Uqba）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "不可移动的大型宗教建筑遗迹，原文以其规模（北非最大之一）与用工组织陈述。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "现在被称为奥卡巴（Uqba）的清真寺"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u10",
+     "name": "柏柏尔人",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以族群—文化共同体出现，有生计方式（游牧、贸易、驯养骆驼）与手艺（制陶、编织、皮革）。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "柏柏尔人是一个游牧民族，还是活跃的商人"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u11",
+     "name": "法蒂玛（Fatimid）王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有哈里发、迁徙政策、铸币与贸易行为的政权。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "埃及在法蒂玛家族掌权时期繁荣起来，成为亚麻布和棉布的主要供应国"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u12",
+     "name": "穆拉比特（Almoravid）王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "11 世纪兴起、有跨北非军事行动的政权。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "在11世纪，穆拉比特（Almoravid）王朝强大起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u13",
+     "name": "加纳帝国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有建立者（索宁克人先民）、首都、财政来源（黄金、贸易）与灭亡过程的政权。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "加纳由索宁克(Soninke)人的先民建立，全盛时期的帝国非常富有"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u14",
+     "name": "昆比撒勒城（Kumbi Saleh）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在昆比撒勒城之内」，是加纳首都与撒哈拉商路南端贸易中心。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "帝国的首都是昆比撒勒城（Kumbi Saleh）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u15",
+     "name": "台克鲁尔（Takrur）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "被称为「伊斯兰贸易帝国」，有军事占领（1230 年占加纳首都）与后续被取代的政权。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "加纳的竞争对手伊斯兰贸易帝国台克鲁尔（Takrur）在1230年占领其首都"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u16",
+     "name": "马里（Mali）帝国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "agent",
+     "decision": "admit",
+     "type_basis": "有取代关系（1235 年接替台克鲁尔）与文化传播行为的政权。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "台克鲁尔的权力已经被在西非传播其文化的新马里（Mali）帝国所取代"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u17",
+     "name": "加涅姆（Kanem）王国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有地域（乍得、尼日利亚、利比亚）、建立与衰败时间的王国政权。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u18",
+     "name": "班图部落",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以族群—文化共同体出现，有迁移路线、定居地与铁器技术传承。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u19",
+     "name": "早期钢铁厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "product",
+     "decision": "pending",
+     "type_basis": "是生产场所（炼铁设施），既像建筑（可进入的构筑物）又像工序载体；原文只给年代（1050 年左右）不给形制，故 pending 并记 type_ambiguity。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "1050年左右建立了早期的钢铁厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s08-u20",
+     "name": "口述传统",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "指以口头传承维持知识的方式，是可命名的文化实践概念，不是具体作品。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "许多非洲语言都维持着口述传统"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s08-r01",
+     "subject_uid": "ch05-s08-u05",
+     "predicate": "derived_from",
+     "object_uid": "ch05-s08-u04",
+     "direction_basis": "原文「柏柏尔语被认为是提非纳文（Tifinagh）的起源」，提非纳文为后出，柏柏尔语为源。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "柏柏尔语被认为是提非纳文（Tifinagh）的起源"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s08-r02",
+     "subject_uid": "ch05-s08-u15",
+     "predicate": "successor_of",
+     "object_uid": "ch05-s08-u13",
+     "direction_basis": "原文「在1230年占领其首都，加纳帝国随即灭亡」，台克鲁尔接替加纳，时间在后。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "在1230年占领其首都"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s08-r03",
+     "subject_uid": "ch05-s08-u16",
+     "predicate": "successor_of",
+     "object_uid": "ch05-s08-u15",
+     "direction_basis": "原文「台克鲁尔的权力已经被……马里帝国所取代」，马里为接替者。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "台克鲁尔的权力已经被在西非传播其文化的新马里（Mali）帝国所取代"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s08-r04",
+     "subject_uid": "ch05-s08-u13",
+     "predicate": "challenged_by",
+     "object_uid": "ch05-s08-u12",
+     "direction_basis": "原文被动「击败了西部的加纳帝国」，被挑战方为加纳，挑战方为穆拉比特。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s08-r05",
+     "subject_uid": "ch05-s08-u03",
+     "predicate": "located_at",
+     "object_uid": "ch05-s08-u02",
+     "direction_basis": "原文「在……伊博乌科渥……考古发掘中，人们发现青铜铸造……」，器物出土地为该遗址。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "人们发现青铜铸造在9世纪逐渐兴盛繁荣起来"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s08-r06",
+     "subject_uid": "ch05-s08-u19",
+     "predicate": "created_by",
+     "object_uid": "ch05-s08-u18",
+     "direction_basis": "原文「班图人在公元500年引人了铁器时代的文化，1050年左右建立了早期的钢铁厂」，建立者为班图部落，钢铁厂为被建立物。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "班图人在公元500年引人了铁器时代的文化"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch05-s08-f01",
+     "caption_no": "5.08",
+     "caption_line": 152,
+     "caption_quote": "图5.08：脱蜡铸造的青铜器皿，伊博乌科渥，尼日利亚东部，9世纪。版权信息：Heritage Image Partnership Ltd/Alamy",
+     "image": "images/9e3c9909852271b2120926a6771c6c589735a20dad61db1680040aaa8dee4fd8.jpg",
+     "shows": "一件带提梁/环耳的青铜器皿，器表满布细密的几何与螺旋纹，可见脱蜡铸造的立体装饰；对应正文「青铜铸造在9世纪逐渐兴盛繁荣起来」与图注所指的脱蜡铸造工艺。",
+     "linked_uids": [
+      "ch05-s08-u03",
+      "ch05-s08-u02"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「1632年伊斯兰教的创始人穆罕默德去世后」年代颠倒：穆罕默德卒于 632 年，与同段 661 年倭马亚王朝建立、641 年征服埃及的时间线相差千年，属数字转写错误；本卡逐字保留，不作改动。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "1632年伊斯兰教的创始人穆罕默德去世后"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「图瓦雷克（Taureg）」的通行拼写是 Tuareg，原文 Taureg 为字母换位；同段「柏柏尔语（Berber）」「提非纳文（Tifinagh）」拼写正常，属单处转写问题。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "图瓦雷克（Taureg）"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "加纳衰亡原因是并列的推测：「也许部分原因是来自北方穆拉比特王朝的突袭，另外也是由于干旱和其他金矿的发现等因素」，原文用「也许」，本卡不把单一原因写成定论。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "加纳王国在11世纪中衰落，也许部分原因是来自北方穆拉比特王朝的突袭"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "本节开篇即声明材料不足：「早期文化中的工艺品几乎没有什么保存下来，但我们能够推测出当时都生产了什么」；因此诺克陶俑、伊博乌科渥金属器之外的多数结论属推断，登记时保留原文的推测语气。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "我们能够推测出当时都生产了什么"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「早期的钢铁厂」没有形制描述：按建筑（可进入的构筑物）与按机构（生产组织）都说得通，按工序（冶炼流程的场所化）也通。原文只说「建立了早期的钢铁厂」，不给规模与组织，故 pending。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "1050年左右建立了早期的钢铁厂"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来」的年代与通行的 9 世纪前后差距极大，且以亚述灭亡为时间锚也非通常写法；原文未给依据，本卡照录并标为存疑，不代改年代。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s09",
+   "title": "拉丁美洲",
+   "heading_line": 174,
+   "span": [
+    174,
+    196
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s09-u01",
+     "name": "萨巴特克（Zapotec）文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有起源地（瓦哈卡山谷）、中心（阿尔班山）、年代（前 500—前 200 繁荣）与信仰、文字的文化单位。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "起源于瓦哈卡(Oaxaca)山谷的早期萨巴特克（Zapotec）文化就是其中之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u02",
+     "name": "阿尔班山（Albán）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在阿尔班山之上」，是举行仪式的山丘与石碑所在地。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "其中心是阿尔班（Albán）山举行仪式的地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u03",
+     "name": "瓮棺",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的陶制葬具，有动物与拟人化造型（图 5.09 有图证）。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "陶工以制造有动物和拟人化形状的瓮棺而闻名（图5.09）"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u04",
+     "name": "萨巴特克文字",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "中美洲最早的文字系统之一，有载体（石碑）与未破译状态。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "萨巴特克人的文字系统是中美洲最早的文字系统之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u05",
+     "name": "特奥蒂瓦坎（Teotihuacán）",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文既写其城市规模（20 万居民），又在后文称「特奥蒂瓦坎文明」；本节按文明体登记，地点读法见 type_boundary。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "是一个可能有多达20万居民的大都市"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u06",
+     "name": "陶土模具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的制陶工具，原文给出数量（15,000 余个）与用途（碗的基本形状）。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "考古学家发现了15,000多个用来制造碗的基本形状的陶土模具"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u07",
+     "name": "特奥蒂瓦坎陶器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可交易的器物群，原文给出器型（带盖和腿的碗）、纹饰与釉色。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "容器都经过精心装饰，附以复杂的鸟类和动物图案"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u08",
+     "name": "莫希（Moche）文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年代（约 200—700）、地域（秘鲁北海岸）与工艺特征（模具批量生产）的文化单位。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "大约在公元200到700年之间，莫希(Moche)文化主导着秘鲁北海岸"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u09",
+     "name": "马镫壶嘴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、附着于容器上的部件，原文给出形制改进（圆弧与直线管结合）。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "莫希陶工改善了马镫壶嘴"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u10",
+     "name": "玛雅文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有形成与鼎盛年代（前 600 形成、前 250—公元 900 鼎盛）、成就（历法、文字）的文化单位。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "墨西哥南部和中美洲部分地区的玛雅文化获得了极大的发展"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u11",
+     "name": "玛雅文字",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以符号表语言的象形文字书写系统，有载体（花瓶、书籍、石碑、壁画）。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "后者是一个由代表玛雅语言符号组成的象形文字书写系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u12",
+     "name": "玛雅花瓶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被绘制、可移动的彩绘陶瓶，图 5.11 有图证，原文指出其上绘历史/神话场景。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "多色花瓶上的复杂场景描绘的是当时的历史事件"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s09-u13",
+     "name": "奥尔梅克（Olmec）文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以「早期奥尔梅克文明」出现，是对玛雅产生强烈影响的文化单位。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "在特奧蒂瓦坎文明和早期奥尔梅克文明(Olmec culture)的强烈影响下"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s09-r01",
+     "subject_uid": "ch05-s09-u01",
+     "predicate": "located_at",
+     "object_uid": "ch05-s09-u02",
+     "direction_basis": "原文「其中心是阿尔班（Albán）山举行仪式的地区」，文化以该山为中心，位于其地。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "其中心是阿尔班（Albán）山举行仪式的地区"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s09-r02",
+     "subject_uid": "ch05-s09-u10",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s09-u05",
+     "direction_basis": "原文「在特奧蒂瓦坎文明和……的强烈影响下，玛雅文化获得了极大的发展」，影响由特奥蒂瓦坎流向玛雅。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "在特奧蒂瓦坎文明和早期奥尔梅克文明(Olmec culture)的强烈影响下"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s09-r03",
+     "subject_uid": "ch05-s09-u10",
+     "predicate": "influenced_by",
+     "object_uid": "ch05-s09-u13",
+     "direction_basis": "同句并列的两个影响源，奥尔梅克为其中之一，影响方向由奥尔梅克到玛雅。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "早期奥尔梅克文明(Olmec culture)的强烈影响下"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s09-r04",
+     "subject_uid": "ch05-s09-u11",
+     "predicate": "visualized_in",
+     "object_uid": "ch05-s09-u12",
+     "direction_basis": "原文「在彩绘花瓶……中最常出现这些字符」，文字被呈现在花瓶上。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "在彩绘花瓶、插图书籍或文本、大量的石碑和壁画中最常出现这些字符"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s09-r05",
+     "subject_uid": "ch05-s09-u05",
+     "predicate": null,
+     "object_uid": "ch05-s09-u06",
+     "predicate_gap_note": "同一缺口（s03 已记）：陶工对模具是「使用工具」，67 条只有 uses_procedure，没有 uses_tool；「用来制造碗的基本形状的陶土模具」无法与使用方建边。",
+     "direction_basis": "原文「用来制造碗的基本形状的陶土模具」，模具为被使用物，使用方为特奥蒂瓦坎的作坊。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "用来制造碗的基本形状的陶土模具"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch05-s09-f01",
+     "caption_no": "5.09",
+     "caption_line": 181,
+     "caption_quote": "图 5.09：瓮棺，萨巴特克，瓦哈卡，约2世纪。版权信息：Wellcome Library, London",
+     "image": "images/1e9aa25d97509c28da685ad52c60499ed53e64727b2da4ff201b33f834252e16.jpg",
+     "shows": "萨巴特克瓮棺：器身塑成动物/拟人形，表面刻划纹样，顶部有盖；对应正文「陶工以制造有动物和拟人化形状的瓮棺而闻名（图5.09）」。",
+     "linked_uids": [
+      "ch05-s09-u03",
+      "ch05-s09-u01"
+     ]
+    },
+    {
+     "fid": "ch05-s09-f02",
+     "caption_no": "5.10",
+     "caption_line": 190,
+     "caption_quote": "图 5.10：莫希一位统治者的肖像容器，秘鲁北海岸，公元前100公元 500 年。",
+     "image": "images/27fcc869999961baa97c6f376e6d86f633a651b2785e42adfb3abc3afb07d103.jpg",
+     "shows": "莫希人头形肖像容器：器身即一张带头饰的人脸，颈部接壶嘴；对应正文「他们还创造了人类头部形状的器Ⅲ（图5.10）」与马镫壶嘴的形制。",
+     "linked_uids": [
+      "ch05-s09-u08",
+      "ch05-s09-u09"
+     ]
+    },
+    {
+     "fid": "ch05-s09-f03",
+     "caption_no": "5.11",
+     "caption_line": 194,
+     "caption_quote": "图5.11：描绘宫廷场景的玛雅花瓶，墨西哥，古典时期，600900年。",
+     "image": "images/6bae89ab9dd14c3306bfc31ea69e2b05a2a0b5a98f3a02321b3fdf15dd0b4544.jpg",
+     "shows": "玛雅彩绘花瓶展开图：多位人物围绕坐者，戴头饰、有手势与器物，旁有象形文字栏；对应正文「多色花瓶上的复杂场景描绘的是当时的历史事件」与「在彩绘花瓶……最常出现这些字符」。",
+     "linked_uids": [
+      "ch05-s09-u12",
+      "ch05-s09-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「特奥蒂瓦坎」在原文里两读并存：先是城市（「可能有多达20万居民的大都市」「陶器生产作坊超过150个」），后又称「特奥蒂瓦坎文明」。按地点登记则丢掉文明体陈述，按文明登记则丢掉城市规模；本节取「文明」，两读不裁。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "位于今天的墨西哥城不远的特奥蒂瓦坎(Teotihuacán)"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "瓮棺所绘是祖先是神，原文明确标为学者意见：「一些学者认为，当时高级官员和精英们坟墓中的人形瓮棺描绘的是祖先而不是神」。本卡不把「祖先而非神」写成定论。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "一些学者认为，当时高级官员和精英们坟墓中的人形瓮棺描绘的是祖先而不是神"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "萨巴特克文字既无年代也未被释读：「它们的年代还不确定，文字亦未能被破译」。因此本卡只登记「中美洲最早的文字系统之一」这一定性，不记任何释读内容。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "但是它们的年代还不确定，文字亦未能被破译"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "两处转写残缺：图 5.10 图注「公元前100公元 500 年」缺连接号（应为前 100—公元 500），图 5.11 图注「600900年」缺连接号（应为 600—900）；正文「人类头部形状的器Ⅲ」中的「Ⅲ」应为「皿」。本卡均按原文照录。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "公元前100公元 500 年"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「瓮棺」同时是陶制容器（作品）与葬具（制度化的丧葬器物），15 类没有「葬具」；按作品登记能记录造型与工艺，但会稀释其仪式功能。此处以作品 admit，并把功能留在 type_basis。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "他们的祖先崇拜是萨巴特克人的中心信仰"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch05-s10",
+   "title": "北美洲",
+   "heading_line": 197,
+   "span": [
+    197,
+    202
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch05-s10-u01",
+     "name": "林地（Woodland）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "是一个时期/文化期的名称（前 1000—公元 1000），有起止与内部特征，可命名但非器物。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "“林地”（Woodland）一词指的是北美在公元前1000年到公元1000年的时期"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s10-u02",
+     "name": "多塞特（Dorset）文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年代（前 500—公元 1500）、地域（加拿大北部与格陵兰苔原）与技术成就的文化单位。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s10-u03",
+     "name": "图勒（Thule）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "被称为「原始因纽特人」，是族群—文化单位；但本节句子在「被图勒（Thule）的原始因纽特人」处截断，其后续行为（取代）没有完整陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "他们最终被图勒（Thule）的原始因纽特人"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s10-u04",
+     "name": "弓箭",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的狩猎工具，原文给出替代关系（后期替代长矛）。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "仅在后期才以弓和箭替代长矛"
+      }
+     ]
+    },
+    {
+     "uid": "ch05-s10-u05",
+     "name": "长矛",
+     "type": "作品",
+     "type_id": "work",
+     "role": "product",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的狩猎工具，原文给出其长期使用与被替代。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "并继续用长矛打猎"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch05-s10-r01",
+     "subject_uid": "ch05-s10-u04",
+     "predicate": "replaces",
+     "object_uid": "ch05-s10-u05",
+     "direction_basis": "原文「仅在后期才以弓和箭替代长矛」，弓为替代者、矛为被替代者，时间在后。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "仅在后期才以弓和箭替代长矛"
+      }
+     ]
+    },
+    {
+     "rid": "ch05-s10-r02",
+     "subject_uid": "ch05-s10-u03",
+     "predicate": null,
+     "object_uid": "ch05-s10-u02",
+     "predicate_gap_note": "本应有的「取代／继承」关系无法确认：原文句子在「他们最终被图勒（Thule）的原始因纽特人」处被截断，缺谓语（应为「取代」）与后续宾语，方向与时间都只能推测，故 predicate=null 而不硬填 replaces。",
+     "direction_basis": "原文被动「被图勒……」，多塞特为被取代方，但句子未完，方向仅据语序推定。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "他们最终被图勒（Thule）的原始因纽特人"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节 2 段、无图注与图片；所述陶器、弓箭替代长矛、北极苔原技术均无图证。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "林地时期，人们制作陶器"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本节末句被截断：「他们最终被图勒（Thule）的原始因纽特人」缺谓语与宾语，正文到此为止（工作单该小节正文最后一行即此），下一章内容未接续；因此多塞特与图勒的关系无法完整登记，只能记 predicate 缺口。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "他们最终被图勒（Thule）的原始因纽特人"
+      }
+     ]
+    },
+    {
+     "kind": "section_kind",
+     "note": "本节仅 2 段、253 字，且末句未完，篇幅与其余小节差距悬殊；工作单的 span 到 202 行为止，其后即第 6 章。此处按实际正文登记，不推断缺失内容。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "这一时期内的工具生产发展缓慢"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

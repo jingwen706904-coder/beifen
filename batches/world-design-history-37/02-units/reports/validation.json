@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "第二步 selftest 语料回读产出；机械校验，不含语义正确性判断",
+  "cards": 18,
+  "source_refs_checked": 6172,
+  "unique_source_lines": 4717,
+  "source_files": [
+    "知识元分析/PNP-KU/examples.md"
+  ],
+  "controlled_predicates": 67,
+  "legacy_predicates": 6,
+  "formal_cards": 0,
+  "ingest_status_present": true,
+  "errors": [],
+  "warnings": [],
+  "not_checked": [
+    "字段值是否符合来源语义",
+    "类型判定是否正确",
+    "关系方向与关系是否成立",
+    "图示观测是否真为示例图"
+  ]
+}

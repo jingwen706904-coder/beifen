@@ -1,0 +1,8142 @@
+{
+ "chapter": "ch15",
+ "label": "第15章其他各个地区的初步工业化",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第15章其他各个地区的初步工业化/full.md",
+ "source_sha256": "57f8060c6573794806182d94e2c4b7668fe99d01878f553d52ae6cb521bece73",
+ "read_mode": "逐小节精读：按工作单逐小节逐段读完 text:[{line,text}]，收「有名字且有实质陈述」的对象，只收原文明确陈述的关系；不读 full.md，不跨节建边，不补原文没有的类型、谓词与图注；图注逐字照登，疑点落 boundary_notes。",
+ "sections": [
+  {
+   "sid": "ch15-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    20
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s01-u01",
+     "name": "世界中心（工业化国家）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文以「世界中心」划分出由快速工业化国家组成的一组，是概念性分类而非具体机构。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "“世界中心”和世界其他地区之间的分野"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u02",
+     "name": "消费群落",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文以历史学家的专门说法引出，指初始消费阶级，可下定义。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "所说的“消费群落”"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u03",
+     "name": "丹尼尔·布尔斯廷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名为提出该说法的历史学家。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "历史学家丹尼尔·布尔斯廷(Daniel Boorstin)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u04",
+     "name": "拉丁美洲新建国家",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "复数新建国家的集合，原文说其对现代化感兴趣；集合性政治主体是否算单一主体未明。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "拉丁美洲那些新建国家对现代化是很感兴趣的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u05",
+     "name": "日本（国家）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以国家整体为行动者说它想工业化；与地点／族称「日本人」的落点两可。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "日本人也想要工业化"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u06",
+     "name": "中国（清帝国）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以国家整体说它有出口制成品的经验、缺政令；地点读法亦成立。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "中国有出口制成品的经验"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u07",
+     "name": "奥斯曼帝国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "帝国作为政治体在某些行业形成产业优势，有明确陈述。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "奥斯曼帝国在某些行业已形成产业优势"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u08",
+     "name": "英国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "作为外部势力控制拉美地区，有明确时间与作用陈述。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "英国在19世纪大部分时间控制了拉美地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u09",
+     "name": "美国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "作为后起的外部势力，原文说其到1910年成为最主要外部势力。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "到了1910年，美国成为该地区最主要的外部势力"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u10",
+     "name": "施耐德公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "法国公司作为签约法人与智利政府签订合同并欲建铁路。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "法国的施耐德公司在1890年与智利政府签订合同"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u11",
+     "name": "智利政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "政府作为签约方与利益出让方出现，有实质陈述。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "与智利政府签订合同，欲建造长约2,000英里的铁路"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u12",
+     "name": "有轨电车系统",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被建立的固定设施系统，可说被制作、可观看；但作为城市网络又近于建筑，类型两可。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在那些大城市里建立了有轨电车系统以取代马车"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u13",
+     "name": "民兵组织",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由恶劣工厂条件导致的组织，有成员与工人运动中的作用陈述。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "这导致了民兵组织的形成"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u14",
+     "name": "早期拉美工人运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有历史阶段与参与者的事件，民兵组织在其中起重要作用。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "它们在早期拉美工人运动中起到了重要的作用"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u15",
+     "name": "印第安群落",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以族称出现的群体，有自给自足、极少参与市场经济的陈述；无组织边界，文化读法优先但不定。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "遍及拉美的印第安群落在很大程度上是自给自足的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u16",
+     "name": "奥夫拉赫（obraje）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "殖民工业企业，可雇佣几百名工人、由奴隶工转为付薪工，有组织陈述。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "最典型的殖民地工业企业是奥夫拉赫(obraje）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u17",
+     "name": "纺织（毛织品与棉织品）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "工厂核心产品，可被制作、运输、销售，有毛／棉构成陈述。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "它们的核心产品是纺织，主要是毛织品"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u18",
+     "name": "陶器、瓷器和玻璃制品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "工厂生产的可移动制品，有主要购买者的陈述。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "而其他工厂则生产陶器、瓷器和玻璃"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u19",
+     "name": "工艺品传统做法",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "可重复的制作方式，原文说上述物件遵循它并转入工业生产；是否构成独立工序未明。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "它们遵循了工艺品的传统做法"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u20",
+     "name": "FabricaProgresso a Vapor",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被点名的本地家具生产商，有供货陈述。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "FabricaProgresso a Vapor"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s01-u21",
+     "name": "Moreiro Carvalho e Cia",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被点名的本地家具生产商，有供货陈述。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "Moreiro Carvalho e Cia"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s01-r01",
+     "subject_uid": "ch15-s01-u10",
+     "predicate": "associated_institution",
+     "object_uid": "ch15-s01-u11",
+     "direction_basis": "原文以施耐德公司为主语「与智利政府签订合同」，两方为签约关联机构。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "法国的施耐德公司在1890年与智利政府签订合同"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s01-r02",
+     "subject_uid": "ch15-s01-u08",
+     "predicate": "predecessor_of",
+     "object_uid": "ch15-s01-u09",
+     "direction_basis": "原文「英国在19世纪大部分时间控制……随后是……美国」，时间在先者为 predecessor。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "随后是其他各主要工业国美国、法国以及德国"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s01-r03",
+     "subject_uid": "ch15-s01-u18",
+     "predicate": "derived_from",
+     "object_uid": "ch15-s01-u19",
+     "direction_basis": "原文「它们遵循了工艺品的传统做法，而后又转型于……工业系统」，传统做法为来源。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "它们遵循了工艺品的传统做法"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s01-r04",
+     "subject_uid": "ch15-s01-u16",
+     "predicate": null,
+     "object_uid": "ch15-s01-u17",
+     "direction_basis": "原文以奥夫拉赫为主语给出「核心产品是纺织」；产品方向明确。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "它们的核心产品是纺织，主要是毛织品"
+      }
+     ],
+     "predicate_gap_note": "生产组织—产品关系在 67 条正式谓词中无 produces／outputs，不能用 related_to 凑数。"
+    },
+    {
+     "rid": "ch15-s01-r05",
+     "subject_uid": "ch15-s01-u13",
+     "predicate": null,
+     "object_uid": "ch15-s01-u14",
+     "direction_basis": "原文「它们在早期拉美工人运动中起到了重要的作用」，组织为作用方。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "它们在早期拉美工人运动中起到了重要的作用"
+      }
+     ],
+     "predicate_gap_note": "组织对历史进程「起作用」无正式谓词（involved_in 不在受控表）。"
+    },
+    {
+     "rid": "ch15-s01-r06",
+     "subject_uid": "ch15-s01-u02",
+     "predicate": null,
+     "object_uid": "ch15-s01-u03",
+     "direction_basis": "原文「历史学家丹尼尔·布尔斯廷所说的『消费群落』」，术语由该人使用。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "所说的“消费群落”"
+      }
+     ],
+     "predicate_gap_note": "术语—提出者／引用关系无 coined_by／cited_from 正式谓词，cites 的方向与语义不合。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本小节详述铁路、奥夫拉赫、家具生产商等，但工作单 figures 为空，未登记任何图证。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "最典型的殖民地工业企业是奥夫拉赫(obraje）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "硝酸盐、火药等原料／制成品链条在 15 类里没有对应类型：硝酸盐是天然开采物，不是被设计制作的「作品」。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "施耐德公司的动机之一是获取智利的硝酸盐"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「新兴城市中产阶级」「富有的精英阶层」是反复出现且承担关键陈述的社会阶层，15 类无社会角色／阶层类型。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "新兴城市中产阶级买不起昂贵的进口家具"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「有轨电车系统」既满足作品（被制作、可观看）也满足建筑（固定城市设施）的判定问，故 decision=pending，不代判。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在那些大城市里建立了有轨电车系统以取代马车"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「日本」「中国」「奥斯曼帝国」在原文里既可指地点又可指政治主体，按「谁在行动」取政治主体仍带不确定性，故 pending。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "日本人也想要工业化"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「核心产品是纺织」「在工人运动中起作用」两条都是原文明确陈述，但受控表无对应生产／参与谓词，已在 r04／r05 保留缺口。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "它们在早期拉美工人运动中起到了重要的作用"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s02",
+   "title": "平面艺术",
+   "heading_line": 21,
+   "span": [
+    21,
+    27
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s02-u01",
+     "name": "天主教会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "教会作为组织在16世纪建立印刷所，有明确行动陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "天主教会早在16世纪就在拉丁美洲建立了印刷所"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u02",
+     "name": "印刷所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由教会建立的印刷机构，有建立者与年代陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "天主教会早在16世纪就在拉丁美洲建立了印刷所"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u03",
+     "name": "世俗文学",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文说「一种世俗文学得以形成」，是出版物集合而非单本；类型边界存疑。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "一种世俗文学得以形成"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u04",
+     "name": "政治动荡",
+     "type": "事件",
+     "type_id": "event",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "被说成引发世俗文学的原因，但无具体事件边界。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "这在一定程度上是由政治动荡引发的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u05",
+     "name": "法国和美国革命",
+     "type": "事件",
+     "type_id": "event",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "两个具体革命被合并提及作为鼓舞来源，事件类型要求单一体，故 pending。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在法国和美国革命的鼓舞下"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u06",
+     "name": "西班牙的统治者们",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "统治当局禁止小说出版，有明确政令陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "西班牙的统治者们禁止小说的出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u07",
+     "name": "小说",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被禁止出版的书籍类别，有明确陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "西班牙的统治者们禁止小说的出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u08",
+     "name": "各类印刷品",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文列举报纸、杂志、小册子、书籍及公开声明，并有需求陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "造成了对于各类印刷品的需求"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u09",
+     "name": "啤酒厂和家具公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以泛称出现的地方企业，有拉动商业图像需求的陈述；非单一法人。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "而啤酒厂和家具公司之类的地方企业的增多"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s02-u10",
+     "name": "标签、招贴等商业图像",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被企业需求拉动的可观看图像，有明确陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "又拉动了标签、招贴等商业图像的需求"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s02-r01",
+     "subject_uid": "ch15-s02-u02",
+     "predicate": "created_by",
+     "object_uid": "ch15-s02-u01",
+     "direction_basis": "原文以天主教会为主语「建立了印刷所」，建立者为动作发出方。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "天主教会早在16世纪就在拉丁美洲建立了印刷所"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s02-r02",
+     "subject_uid": "ch15-s02-u04",
+     "predicate": "influenced",
+     "object_uid": "ch15-s02-u03",
+     "direction_basis": "原文「世俗文学……在一定程度上是由政治动荡引发的」，动荡为影响方。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "这在一定程度上是由政治动荡引发的"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s02-r03",
+     "subject_uid": "ch15-s02-u06",
+     "predicate": null,
+     "object_uid": "ch15-s02-u07",
+     "direction_basis": "原文「西班牙的统治者们禁止小说的出版」；禁止／审查关系无正式谓词。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "西班牙的统治者们禁止小说的出版"
+      }
+     ],
+     "predicate_gap_note": "67 条谓词里无 bans／censorship，challenges_claim 是主张层面的挑战，语义不合。"
+    },
+    {
+     "rid": "ch15-s02-r04",
+     "subject_uid": "ch15-s02-u09",
+     "predicate": null,
+     "object_uid": "ch15-s02-u10",
+     "direction_basis": "原文「地方企业的增多又拉动了……需求」，需求拉动为间接因果。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "又拉动了标签、招贴等商业图像的需求"
+      }
+     ],
+     "predicate_gap_note": "「拉动需求」属经济因果，受控表无对应正式谓词。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s02-f01",
+     "caption_no": "15.01",
+     "caption_line": 26,
+     "caption_quote": "图15.01：伊格纳西奥·甘布里多，《墨西哥专辑》，扉页，1849年。版权信息：Courtesy of Boston Public Library",
+     "image": "images/27e5ade9eea611c105e7f2afa2c22c367759451eb6b32d0a34be41637babac90.jpg",
+     "shows": "图注标明《墨西哥专辑》1849 年扉页，对应本节「印刷商原本注重宗教文本……世俗文学得以形成」的出版背景；图中为扉页实物。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「知识分子」「中产阶级」在本节承担印刷品需求的陈述，但 15 类无社会角色／阶层类型。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "城市化和逐渐形成的中产阶级造成了对于各类印刷品的需求"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「世俗文学」既可作出版物集合，也可视为一种观念性写作取向；原文只说「得以形成」，故取出版物并标 pending。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "一种世俗文学得以形成"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「禁止出版」是原文明确陈述却无正式谓词承载，已在 r03 记为 predicate=null。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "西班牙的统治者们禁止小说的出版"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s03",
+   "title": "墨西哥",
+   "heading_line": 28,
+   "span": [
+    28,
+    95
+   ],
+   "read": {
+    "paragraphs_read": 26,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s03-u01",
+     "name": "迪渡字体（Didot）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名并给出使用范围与流行程度，字体系统可下定义。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "而迪渡字体（Didot）是使用最为广泛的字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u02",
+     "name": "英文装饰字体（菲金斯、索罗古德、卡斯隆）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "三种字体名被并列点名且有「非常流行」的陈述。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "菲金斯(Figgins)、索罗古德(Thorowgood)、威廉·卡斯隆"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u03",
+     "name": "宽幅报纸",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "字体被用于其版面，且后文说它刊载时事与骷髅隐喻，有实质陈述。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "这些字体被用于宽幅报纸以及书籍和期刊的扉页上"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u04",
+     "name": "装饰浓重的美学",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文由「极尽装饰之能」概括出的美学取向，可说是一种观念。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "形成一种装饰浓重的美学"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u05",
+     "name": "伊格纳西奥·甘布里多",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年、籍贯、职业与项目陈述。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "墨西哥人伊格纳西奥·甘布里多(IgnacioCumplido"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u06",
+     "name": "瓜达拉哈拉",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "人物所来自的城市，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "甘布里多来自于瓜达拉哈拉"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u07",
+     "name": "墨西哥城",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "人物开始印刷事业的地点，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "于1832年开始在墨西哥城作印刷商"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u08",
+     "name": "《墨西哥专辑》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1849 年由甘氏编辑出版，有扉页设计陈述。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "在甘氏编辑出版的1849年《墨西哥专辑》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u09",
+     "name": "迪亚斯·德·莱昂内·怀特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1869 年评论的作者／印刷商／出版者。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "迪亚斯·德·莱昂内·怀特（Díazde Leóny White)作于1869年"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u10",
+     "name": "《文艺复兴》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1869 年评论，有扉页设计与编辑出版者陈述。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "评论《文艺复兴》(El Renacimiento）的扉页上"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u11",
+     "name": "玛丽安·加罗尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，其观察被原文引用。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "历史学家玛丽安·加罗尼(Marian Garone)所指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u12",
+     "name": "维森特·加西亚·托里斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年、刊物创立者陈述。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "维森特·加西亚·托里斯(Vicente García Torres"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u13",
+     "name": "《共和监督者》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名的激进刊物，有创立者陈述。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "激进刊物《共和监督者》（ElMonitorRepublicano)的创立者"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u14",
+     "name": "何塞·马里亚诺·劳拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：编辑，其版面平衡被原文称赞。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "何塞·马里亚诺·劳拉(José Mariano Lara，生卒年不详)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u15",
+     "name": "何塞·瓜达卢普·波萨达",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年、媒介转向与大量作品陈述。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "何塞·瓜达卢普·波萨达(JoseGuadalupe Posada"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u16",
+     "name": "锌版蚀刻技巧",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的制作流程：以耐酸蜡笔在锌版作画、酸腐蚀其余部分。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "最后归于一种锌版蚀刻技巧"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u17",
+     "name": "安东尼奥·贝内加斯·阿罗约",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印刷企业主、出版商，波萨达职业生涯所在。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "安东尼奥·贝内加斯·阿罗约(Antonio Vanegas Arroyo"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u18",
+     "name": "阿罗约的印刷企业",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有雇主、刻工、出版目录与发行范围的实体企业。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "的印刷企业中度过的，这家企业为大众发行文学和政治方面的宽幅报纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u19",
+     "name": "曼努埃尔·马尼拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：著名刻工，传授锌版雕刻技术并创作插图。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "著名刻工曼努埃尔·马尼拉(Manuel Manilla"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u20",
+     "name": "锌版雕刻技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、可传授的技艺，由马尼拉传给波萨达。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "那里学到了锌版雕刻技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u21",
+     "name": "《丢失的分币》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由阿罗约创建的大众性报纸之一，有画稿陈述。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "《丢失的分币》(El Centavo Perdido)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u22",
+     "name": "《街公报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由阿罗约创建的大众性报纸之一，有画稿陈述。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "《街公报》(la GacetaCallejera）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u23",
+     "name": "《新闻快报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由阿罗约创建的大众性报纸之一，有画稿陈述。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "《新闻快报》（El Boletin）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u24",
+     "name": "康斯坦西奥·苏亚雷斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：诗人，与波萨达、马尼拉密切合作。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "诗人康斯坦西奥·苏亚雷斯（Constancio Suárez）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u25",
+     "name": "科里多（corridos）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出释义：包含韵文、可由巡回表演者演唱的文体。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "有的被称为科里多（corridos），里面包含韵文"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u26",
+     "name": "波费里奥·迪亚斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：墨西哥总统，宽幅报纸记述其不义之事。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "墨西哥总统波费里奥·迪亚斯（Porfirio Diaz）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u27",
+     "name": "艾米里亚诺·萨帕塔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1910 年后常被描绘的墨西哥革命者。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "墨西哥革命者艾米里亚诺·萨帕塔（EmilianoZapata）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u28",
+     "name": "骷髅（calavera）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出词源释义（意为「头骨」），并说明其作为隐喻的用法。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "或是calavera（意为“头骨”）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u29",
+     "name": "亡灵节",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "一年一度的庆典，有参与者与所用传统形象陈述；重复性使「一次性事件」边界不清。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "这是一年一度的亡灵节庆典所使用的传统形象"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u30",
+     "name": "胡里奥·鲁拉斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年、教育经历与《现代评论》首席插画家身份。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "胡里奥·鲁拉斯(Julio Ruelas,1870—1907年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u31",
+     "name": "《现代评论》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1898 至 1911 年在墨西哥城发行的评论，有插画家与内容陈述。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "在墨西哥城发行的《现代评论》（RevistaModerna）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u32",
+     "name": "卡尔斯鲁厄大学",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认的高等教育机构，鲁拉斯在此完成学业。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "在卡尔斯鲁厄大学完成学业"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u33",
+     "name": "马克斯·克林格尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名为影响鲁拉斯的象征主义画家。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "象征主义画家马克斯·克林格尔(Max Klinger)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u34",
+     "name": "法兰兹·冯·斯托克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名为影响鲁拉斯的画家。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "法兰兹·冯·斯托克（Franzvon Stuck）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s03-u35",
+     "name": "阿诺德·博科林",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名为影响鲁拉斯的德国浪漫主义画家。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "阿诺德·博科林（Arnold Böcklin）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s03-r01",
+     "subject_uid": "ch15-s03-u02",
+     "predicate": "visualized_in",
+     "object_uid": "ch15-s03-u03",
+     "direction_basis": "原文「这些字体被用于宽幅报纸以及书籍和期刊的扉页上」，字体为被呈现者。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "这些字体被用于宽幅报纸以及书籍和期刊的扉页上"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r02",
+     "subject_uid": "ch15-s03-u05",
+     "predicate": "publisher_of",
+     "object_uid": "ch15-s03-u08",
+     "direction_basis": "原文以甘氏为主语「编辑出版」《墨西哥专辑》，出版者为主语。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "在甘氏编辑出版的1849年《墨西哥专辑》"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r03",
+     "subject_uid": "ch15-s03-u09",
+     "predicate": "publisher_of",
+     "object_uid": "ch15-s03-u10",
+     "direction_basis": "原文「像甘氏一样，这位印刷商也是这本评论的编辑者和出版者」。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "这位印刷商也是这本评论的编辑者和出版者"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r04",
+     "subject_uid": "ch15-s03-u12",
+     "predicate": "created_by",
+     "object_uid": "ch15-s03-u13",
+     "direction_basis": "原文称维森特·加西亚·托里斯为激进刊物《共和监督者》的创立者。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "激进刊物《共和监督者》（ElMonitorRepublicano)的创立者"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r05",
+     "subject_uid": "ch15-s03-u15",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s03-u19",
+     "direction_basis": "原文「波萨达从……马尼拉那里学到了锌版雕刻技术」，学习者为受影响方。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "那里学到了锌版雕刻技术"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r06",
+     "subject_uid": "ch15-s03-u15",
+     "predicate": "illustrator_of",
+     "object_uid": "ch15-s03-u21",
+     "direction_basis": "原文「波萨达也为阿罗约那些有关时事的宽幅报纸画插图」，插画者为主语。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "波萨达也为阿罗约那些有关时事的宽幅报纸画插图"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r07",
+     "subject_uid": "ch15-s03-u17",
+     "predicate": "published_by",
+     "object_uid": "ch15-s03-u21",
+     "direction_basis": "原文把《丢失的分币》等列为「这位出版商创建的大众性报纸」。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "《丢失的分币》(El Centavo Perdido)"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r08",
+     "subject_uid": "ch15-s03-u16",
+     "predicate": null,
+     "object_uid": "ch15-s03-u17",
+     "direction_basis": "原文「波萨达为阿罗约出版的那些廉价的书籍设计封面」；此处只确认设计者与出版者同处于一条陈述。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "波萨达为阿罗约出版的那些廉价的书籍设计封面"
+      }
+     ],
+     "predicate_gap_note": "设计者与出版者围绕同一书籍的协作关系无 designed_for／published_with 正式谓词。"
+    },
+    {
+     "rid": "ch15-s03-r09",
+     "subject_uid": "ch15-s03-u03",
+     "predicate": "has_subject",
+     "object_uid": "ch15-s03-u26",
+     "direction_basis": "原文「有些也会记述墨西哥总统波费里奥·迪亚斯所做的不义之事」，报纸为主语、总统为其主题。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "记述墨西哥总统波费里奥·迪亚斯（Porfirio Diaz）"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r10",
+     "subject_uid": "ch15-s03-u30",
+     "predicate": "illustrator_of",
+     "object_uid": "ch15-s03-u31",
+     "direction_basis": "原文称鲁拉斯为《现代评论》的首席插画家。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "《现代评论》（RevistaModerna）的首席插画家"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r11",
+     "subject_uid": "ch15-s03-u30",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s03-u33",
+     "direction_basis": "原文「在那里，他受到象征主义画家马克斯·克林格尔……的影响」。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "他受到象征主义画家马克斯·克林格尔(Max Klinger)"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s03-r12",
+     "subject_uid": "ch15-s03-u15",
+     "predicate": "associated_person",
+     "object_uid": "ch15-s03-u24",
+     "direction_basis": "原文「他与马尼拉和诗人康斯坦西奥·苏亚雷斯密切合作」，承前主语为波萨达。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "诗人康斯坦西奥·苏亚雷斯（Constancio Suárez）密切合作"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s03-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/273efe82bad61df684fd7ba064807ac9d4b8765918fdc96eb62d247be4bcd259.jpg",
+     "shows": "无图注的宽幅报纸图像残片，夹在骷髅诗行之间，对应「波萨达也为阿罗约那些有关时事的宽幅报纸画插图」。",
+     "linked_uids": [
+      "ch15-s03-u15"
+     ]
+    },
+    {
+     "fid": "ch15-s03-f02",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/420e97818fc7ea662d82828925d829465c3cba8d3d5b46c6ff370448f5e5cd57.jpg",
+     "shows": "第二幅无图注的宽幅报纸图像，与前一图同属骷髅报版面组，支撑「这些宽幅报纸印在廉价的有色纸张上面」的原文描述。",
+     "linked_uids": [
+      "ch15-s03-u15"
+     ]
+    },
+    {
+     "fid": "ch15-s03-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/befff9138473d02deccf9b7594bf967fb1cf7aaa06aadceb10b9eca44c8500c8.jpg",
+     "shows": "第三幅无图注图像，出现在诗行中段，支撑「主题包括犯罪、灾难、政治事件以及民间英雄的歌颂」的图文并置。",
+     "linked_uids": [
+      "ch15-s03-u15"
+     ]
+    },
+    {
+     "fid": "ch15-s03-f04",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/f21dc26513407bc110b226ab4bacced8cbbc8878421f2af620d334265cb1ed10.jpg",
+     "shows": "第四幅无图注图像，位于诗行与「Imprenla de Antonio Vanegas Arroyo」印行信息之间，支撑阿罗约企业印刷宽幅报纸的陈述。",
+     "linked_uids": [
+      "ch15-s03-u17",
+      "ch15-s03-u15"
+     ]
+    },
+    {
+     "fid": "ch15-s03-f05",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/56e89164ab01daf759964965ac6e619c5e88b8c8dc64bfb5ca2170f7b0ccfa7e.jpg",
+     "shows": "第五幅无图注图像，紧接印行信息行，属同一组宽幅报纸图版，对应「在大街上只卖两分钱」的廉价印刷品。",
+     "linked_uids": [
+      "ch15-s03-u15"
+     ]
+    },
+    {
+     "fid": "ch15-s03-f06",
+     "caption_no": "15.02",
+     "caption_line": 90,
+     "caption_quote": "图15.02：何塞·瓜达卢普·波萨达，1号，封面，1910年左右。",
+     "image": null,
+     "shows": "图注标明《1号》封面、1910 年左右；对应「骷髅被当作隐喻，用以描绘当代事件」的陈述，工作单未附该图资产。",
+     "linked_uids": [
+      "ch15-s03-u15",
+      "ch15-s03-u28",
+      "ch15-s03-u29"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「印刷商」「刻工」「编辑」反复出现且承担关键陈述，但 15 类无社会角色／职业类型；人物要求单个自然人，机构要求组织章程。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "在19世纪，印刷商们拥有印刷厂"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「锌版蚀刻技巧」既像可重复工序，又与具体版种「锌版」混称；原文未界定它是工序还是器物，故取工序并保留说明。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "最后归于一种锌版蚀刻技巧"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「波萨达最先使用了骷髅的形象」是原文的唯一性断言，未给出依据或限定，故骷髅条目的「最先」不扩写为定论。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "波萨达最先使用了骷髅的形象"
+      }
+     ]
+    },
+    {
+     "kind": "figure_asset_gap",
+     "note": "图 15.02 有逐字图注（L90）但工作单 image 为 null、asset_exists=false；精读卡照登图注，不补图片路径。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "图15.02：何塞·瓜达卢普·波萨达，1号，封面，1910年左右。"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L44 起西班牙文诗行转写混杂标题符号与 OCR 错字（如「NUMERO1. CALAVERASMONTON.」），无法据此逐字翻译或复原诗题。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "# 业 NUMERO1. CALAVERASMONTON."
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "五幅无图注图片（L46—L78）与两处图注（L90、L92）之间夹着长段诗行与印行信息，图注与具体图版的配对无法从转写判定。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "Imprenla de Antonio Vanegas Arroyo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s04",
+   "title": "巴西",
+   "heading_line": 96,
+   "span": [
+    96,
+    119
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s04-u01",
+     "name": "若昂六世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为躲避侵略逃往里约并下令建立皇家印刷所。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "国王若昂六世逃到里约热内卢"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u02",
+     "name": "拿破仑·波拿巴",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其对葡萄牙的侵略是若昂出逃的原因。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "为躲避拿破仑·波拿巴对葡萄牙的侵略"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u03",
+     "name": "皇家印刷所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在若昂指令下建立、出版第一份巴西报纸的实体机构。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "就建立起一座皇家印刷所"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u04",
+     "name": "《里约热内卢公报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1808 年由皇家印刷所出版的第一份巴西报纸，有实质陈述。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "即《里约热内卢公报》（Gazeta de Rio deJaneiro）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u05",
+     "name": "弗朗西斯科·德·保拉·布里托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年、学徒经历与经营工坊陈述。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "弗朗西斯科·德·保拉·布里托"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u06",
+     "name": "Impressão或Tipografia Nacional（国家铸造厂）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "原文以「或」并列两个名称并括注中文；是否同一机构未明。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "Impressão或 Tipografia Nacional（国家铸造厂）的学徒"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u07",
+     "name": "里约印刷工坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "布里托 1831—1861 年经营的场所，是知识分子与音乐家汇聚地。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "他在里约经营一家印刷工坊"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u08",
+     "name": "恩里克·弗洛伊斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德裔出版商、平面艺术家、美术指导，有抵达年份。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "恩里克·弗洛伊斯(Henrique Fleuiss，1824—1882年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u09",
+     "name": "卡洛斯·林德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与弗洛伊斯兄弟共同建立平版印刷所的艺术家。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "艺术家卡洛斯·林德（Carlos Linde）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u10",
+     "name": "平版印刷所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由弗洛伊斯等人建立的印刷机构，有合作者与年代陈述。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "一起建立了平版印刷所"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u11",
+     "name": "《图画周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1860 年创刊的巴西首批重要画报之一，有内容、评价与竞争陈述。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "《图画周刊》（SemanaIlustrada）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u12",
+     "name": "《伦敦新闻画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名为《图画周刊》等刊物效仿的欧洲画报。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "它在很大程度上也是在步《伦敦新闻画报》的后尘"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u13",
+     "name": "《走马灯》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1844 年出现的巴西早期带插图杂志，有编辑与插图作者陈述。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "《走马灯》(A Laterna Mágica)是巴西带插图杂志的早期典范"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u14",
+     "name": "曼努埃尔·阿罗约·波尔图-阿莱格里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：诗人、画家、《走马灯》编辑。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "曼努埃尔·阿罗约·波尔图 - 阿莱格里"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u15",
+     "name": "拉斐尔·曼德斯·德·卡瓦略",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：石版画插图作者，以漫画讽刺王室。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "拉斐尔·曼德斯·德·卡瓦略"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u16",
+     "name": "《巴西画刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1876—1878 年发行的画报，由弗洛伊斯启动。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "1876年至1878年之间发行的《巴西画刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u17",
+     "name": "《新图画周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1881 年由弗洛伊斯创办的画报，有明确年代与创办人。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "他在1881年创办的《新图画周刊》（NovaSemana Ilustrada)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u18",
+     "name": "《图画评论》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1876 年创办、发行 20 年的刊物，有编辑与内容陈述。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "创办于1876年的《图画评论》(Revista Ilustrada)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u19",
+     "name": "安吉洛·阿格斯蒂尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：漫画家、记者、编辑，《图画评论》创办者。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "安吉洛·阿格斯蒂尼(Ángelo Agostini,1843—1910 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u20",
+     "name": "《里约生活》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "阿格斯蒂尼合作的刊物，其上发表了系列形象故事。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "以及《里约生活》（VidaFluminense）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u21",
+     "name": "As Aventuras de NhôQuim",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在《里约生活》发表的系列故事，表现城乡文化差别并带政治评论。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "As Aventuras de NhôQuim，这是同名连环画的早期版本"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u22",
+     "name": "累西腓",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "里约之外的印刷与商业艺术中心，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "这就是巴西北部的累西腓"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u23",
+     "name": "弗里德里希·海因里希·卡尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国人，平版印刷公司创办者。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "德国人弗里德里希·海因里希·卡尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u24",
+     "name": "卡尔的平版印刷公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "承担信件、公文、地图、乐谱、肖像、画报与商标印刷的企业。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "他的平版印刷公司承担了各种印刷工作"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s04-u25",
+     "name": "雪茄烟商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由公司创作与印刷、风格各异的可观看图像，有明确陈述。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "为产于巴西北部的雪茄烟和其他产品创作和印刷商标"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s04-r01",
+     "subject_uid": "ch15-s04-u03",
+     "predicate": "created_by",
+     "object_uid": "ch15-s04-u01",
+     "direction_basis": "原文「在他的指令下……建立起一座皇家印刷所」，若昂为建立者。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "在他的指令下，印刷业在巴西得以正式发展"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r02",
+     "subject_uid": "ch15-s04-u04",
+     "predicate": "published_by",
+     "object_uid": "ch15-s04-u03",
+     "direction_basis": "原文「印刷所在1808年出版了第一份巴西报纸」。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "印刷所在1808年出版了第一份巴西报纸"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r03",
+     "subject_uid": "ch15-s04-u05",
+     "predicate": "associated_institution",
+     "object_uid": "ch15-s04-u06",
+     "direction_basis": "原文说布里托原是学习机构（国家铸造厂）的学徒，以其为关联机构。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "Impressão或 Tipografia Nacional（国家铸造厂）的学徒"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r04",
+     "subject_uid": "ch15-s04-u07",
+     "predicate": "operated_by",
+     "object_uid": "ch15-s04-u05",
+     "direction_basis": "原文「他在里约经营一家印刷工坊」，经营者为主语。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "他在里约经营一家印刷工坊"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r05",
+     "subject_uid": "ch15-s04-u10",
+     "predicate": "created_by",
+     "object_uid": "ch15-s04-u08",
+     "direction_basis": "原文「他和他的哥哥以及艺术家卡洛斯·林德一起建立了平版印刷所」，以弗洛伊斯为主要发出者。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "一起建立了平版印刷所"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r06",
+     "subject_uid": "ch15-s04-u11",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s04-u12",
+     "direction_basis": "原文「在很大程度上也是在步《伦敦新闻画报》的后尘」，后者为样板。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "它在很大程度上也是在步《伦敦新闻画报》的后尘"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r07",
+     "subject_uid": "ch15-s04-u11",
+     "predicate": "illustrated_by",
+     "object_uid": "ch15-s04-u08",
+     "direction_basis": "原文「他的画常常出现在《图画周刊》上」，画家为图像提供方。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "他的画常常出现在《图画周刊》（SemanaIlustrada）上"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r08",
+     "subject_uid": "ch15-s04-u17",
+     "predicate": "created_by",
+     "object_uid": "ch15-s04-u19",
+     "direction_basis": "原文「漫画家、记者和编辑安吉洛·阿格斯蒂尼……创办于1876年的《图画评论》」。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "创办于1876年的《图画评论》(Revista Ilustrada)"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r09",
+     "subject_uid": "ch15-s04-u16",
+     "predicate": "created_by",
+     "object_uid": "ch15-s04-u08",
+     "direction_basis": "原文「弗洛伊斯又启动了其他几种画报，包括……《巴西画刊》」。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "弗洛伊斯又启动了其他几种画报"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r10",
+     "subject_uid": "ch15-s04-u25",
+     "predicate": "created_by",
+     "object_uid": "ch15-s04-u24",
+     "direction_basis": "原文「公司最重要的一种工作是为……雪茄烟和其他产品创作和印刷商标」。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "为产于巴西北部的雪茄烟和其他产品创作和印刷商标"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s04-r11",
+     "subject_uid": "ch15-s04-u22",
+     "predicate": "host_of",
+     "object_uid": "ch15-s04-u10",
+     "direction_basis": "原文「1834年，这里建立了第一个平版印刷所」，累西腓为地点宿主。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "1834年，这里建立了第一个平版印刷所"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s04-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/15f65a07f8ce6c9f2da95ab6030b0d4ee253b8b1b2bd1a07997b51714db18ea6.jpg",
+     "shows": "无图注的画报图像，位于《图画周刊》封面图之前，对应本节「恩里克·弗洛伊斯……他的画常常出现在《图画周刊》上」的画报语境。",
+     "linked_uids": [
+      "ch15-s04-u11",
+      "ch15-s04-u08"
+     ]
+    },
+    {
+     "fid": "ch15-s04-f02",
+     "caption_no": "15.03",
+     "caption_line": 106,
+     "caption_quote": "图15.03：《图画周刊》，封面，1869年。",
+     "image": "images/48e8d7c044659257cc3e35e95c21e8f47e44ccbb3b145db49f36322d93fbf270.jpg",
+     "shows": "图注标明《图画周刊》1869 年封面，对应「里约日常生活的博物馆」这一评论及画报记录城市发展的陈述。",
+     "linked_uids": [
+      "ch15-s04-u11",
+      "ch15-s04-u08"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "本节两幅图中第一幅（L100）无图注，第二幅（L102）才对应图 15.03；组图与单一图注的配对只能按工作单顺序登记。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "images/15f65a07f8ce6c9"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图注 L106 与版权 L108 之前夹有一行葡萄牙文 OCR（L104），使两幅图的归属与图注顺序反常。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "i'a Saxs (comsigo)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L104 的葡萄牙文诗句转写残缺（「R vendade, je no ba criaoç M.」等），不足以据此判断其内容或所对应的画报页。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "R vendade, je no ba criaoç M."
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「Impressão或Tipografia Nacional（国家铸造厂）」以「或」并列两个名称，未说明是同一处的两种写法还是两个机构，故标 pending。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "Impressão或 Tipografia Nacional（国家铸造厂）的学徒"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「漫画家、记者和编辑」「出版商、平面艺术家和美术指导」等复合身份在 15 类里无对应类型，人物单元只收可指认的自然人。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "漫画家、记者和编辑安吉洛·阿格斯蒂尼"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「按照某位评论家的观点，《图画周刊》是里约日常生活的博物馆」是引述他人评价，不作为作者的确定结论。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "按照某位评论家的观点，《图画周刊》是里约日常生活的博物馆"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s05",
+   "title": "阿根廷",
+   "heading_line": 120,
+   "span": [
+    120,
+    139
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s05-u01",
+     "name": "阿根廷",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以国家整体说其拥有最强经济实力；地点读法同样成立。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "阿根廷拥有了拉丁美洲最强的经济实力"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u02",
+     "name": "布宜诺斯艾利斯",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "阿根廷首都，新艺术运动产生特殊影响之地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "在阿根廷首都布宜诺斯艾利斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u03",
+     "name": "新艺术运动",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "作为艺术潮流被说成产生特殊影响；是风格运动而非具体组织。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "却是新艺术运动产生了一种特殊的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u04",
+     "name": "曼努埃尔·马格瑞特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：西班牙移民，组织国际大赛。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "曼努埃尔·马格瑞特(Manuel Malagrida1864—1946年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u05",
+     "name": "“巴黎”牌阿根廷香烟",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、做广告宣传的商品，有品牌与产地陈述。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "品牌为“巴黎”的阿根廷香烟"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u06",
+     "name": "全国海报设计大赛",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1900 年举办、有明确目的的一次性比赛。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u07",
+     "name": "国际大赛",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由马格瑞特组织、产生 500 种设计的比赛。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "组织了国际大赛，该比赛一共产生了500种招贴设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u08",
+     "name": "招贴设计（500种）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "比赛的产出，可观看的平面设计，有数量陈述。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "该比赛一共产生了500种招贴设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u09",
+     "name": "莱奥波尔多·麦提尔科维奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：获一二三等奖的意大利设计师。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "意大利的莱奥波尔多·麦提尔科维奇(Leopoldo Metlicovitz)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u10",
+     "name": "雷蒙德·卡萨斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：获一二三等奖的西班牙设计师。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "西班牙的雷蒙德·卡萨斯（Raymond Casas)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u11",
+     "name": "佩奥·科利瓦迪诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：阿根廷现代主义画家，获第四名。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "阿根廷人佩奥·科利瓦迪诺（PioCollivadino,1869—1945年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u12",
+     "name": "科利瓦迪诺的招贴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "表现中产阶级吸烟场面并有新艺术字体叠加的可观看图像。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "科利瓦迪诺的招贴表现了一群中产阶级人士津津有味地吸着香烟的场面"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u13",
+     "name": "赫克多·吉玛德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为巴黎地铁站设计字体，启发招贴字体。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "赫克多·吉玛德（Hector Guimard）为巴黎地铁站设计的别致字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u14",
+     "name": "《商务电讯报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1801 年起发行的阿根廷报纸，有年代陈述。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "从1801年的《商务电讯报》（ElTelégrafo Mercantil）算起"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u15",
+     "name": "《民族报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "布宜诺斯艾利斯最主要报纸之一，始于 19 世纪。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "《民族报》(La Nación)和《新闻报》（LaPrensa）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u16",
+     "name": "《新闻报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "布宜诺斯艾利斯最主要报纸之一，始于 19 世纪。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "和《新闻报》（LaPrensa）是布宜诺斯艾利斯最主要报纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u17",
+     "name": "《每周公告》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "该城第一份带插图的期刊，有明确陈述。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "第一份带插图的期刊是《每周公告》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u18",
+     "name": "《时尚》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1837 年出现的时尚杂志，有明确年代。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "又有了时尚杂志—《时尚》（La Moda）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u19",
+     "name": "《面孔和面具》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1898 年初刊的带插图周刊，有内容、编辑与画家陈述。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "《面孔和面具》（Carasy"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u20",
+     "name": "何塞·S.阿尔瓦雷茨",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年、别名与杂志编辑身份。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "何塞·S.阿尔瓦雷茨（José S.Alvarez,1858—1903 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u21",
+     "name": "曼努埃尔·马约尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：著名画家，为杂志画封面与素描。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "画家曼努埃尔·马约尔（ManuelMayol,1865—1929年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u22",
+     "name": "何塞·玛丽亚·曹",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为杂志画封面与政治讽刺画的画家。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "何塞·玛丽亚·曹(JoséMaría Cao,1862—1918年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u23",
+     "name": "《炸弹》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由曹指导的政治讽刺杂志，刊载「血腥漫画」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "名为《炸弹》（La Bomba)的观点犀利的政治讽刺杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s05-u24",
+     "name": "美国对古巴独立战争的干涉",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性历史事件，被《炸弹》的政治讽刺画作为矛头所指。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "把矛头指向美国对于古巴独立战争的干涉"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s05-r01",
+     "subject_uid": "ch15-s05-u07",
+     "predicate": "created_by",
+     "object_uid": "ch15-s05-u04",
+     "direction_basis": "原文「一位名叫曼努埃尔·马格瑞特的西班牙移民组织了国际大赛」。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "西班牙移民组织了国际大赛"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r02",
+     "subject_uid": "ch15-s05-u06",
+     "predicate": "predecessor_of",
+     "object_uid": "ch15-s05-u07",
+     "direction_basis": "原文「全国海报设计大赛成功举办之后……组织了国际大赛」，时间在先者为 predecessor。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "全国海报设计大赛成功举办之后"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r03",
+     "subject_uid": "ch15-s05-u08",
+     "predicate": null,
+     "object_uid": "ch15-s05-u07",
+     "direction_basis": "原文「该比赛一共产生了500种招贴设计」，比赛产出设计作品。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "该比赛一共产生了500种招贴设计"
+      }
+     ],
+     "predicate_gap_note": "受控表无 produces／output_of 谓词，part_of 会把产出误说成比赛组成部分。"
+    },
+    {
+     "rid": "ch15-s05-r04",
+     "subject_uid": "ch15-s05-u12",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s05-u13",
+     "direction_basis": "原文「这种字体是受到了赫克多·吉玛德……为巴黎地铁站设计的别致字体的启示」。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "为巴黎地铁站设计的别致字体的启示"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r05",
+     "subject_uid": "ch15-s05-u12",
+     "predicate": "created_by",
+     "object_uid": "ch15-s05-u11",
+     "direction_basis": "原文「科利瓦迪诺的招贴表现了一群中产阶级人士……」，作品归属画家本人。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "科利瓦迪诺的招贴表现了一群中产阶级人士"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r06",
+     "subject_uid": "ch15-s05-u20",
+     "predicate": "illustrator_of",
+     "object_uid": "ch15-s05-u19",
+     "direction_basis": "原文「他们为杂志画了许多封面画以及许多素描和政治讽刺画」，马约尔为作画者之一。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "他们为杂志画了许多封面画以及许多素描和政治讽刺画"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r07",
+     "subject_uid": "ch15-s05-u21",
+     "predicate": "illustrator_of",
+     "object_uid": "ch15-s05-u19",
+     "direction_basis": "原文「他们为杂志画了许多封面画以及许多素描和政治讽刺画」，曹为作画者之一。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "他们为杂志画了许多封面画以及许多素描和政治讽刺画"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r08",
+     "subject_uid": "ch15-s05-u22",
+     "predicate": "has_subject",
+     "object_uid": "ch15-s05-u23",
+     "direction_basis": "原文《炸弹》「刊载了一系列『血腥漫画』，把矛头指向美国对于古巴独立战争的干涉」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "把矛头指向美国对于古巴独立战争的干涉"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s05-r09",
+     "subject_uid": "ch15-s05-u03",
+     "predicate": "influenced",
+     "object_uid": "ch15-s05-u12",
+     "direction_basis": "原文说布宜诺斯艾利斯受新艺术运动特殊影响，招贴叠加新艺术字体并使用常见曲线样式。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "图像和文字周边的装饰图案是新艺术运动风格那种常见的曲线样式"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s05-f01",
+     "caption_no": "15.04",
+     "caption_line": 128,
+     "caption_quote": "图15.04：《面孔和面具》，封面，1905年。",
+     "image": "images/29c7a938b1d440ad98ea44b15215590bb525f4542d9ee08b6f66b2112cbdde8d.jpg",
+     "shows": "图注标明《面孔和面具》1905 年封面，对应「带插图的周刊……初刊于1898年」及「杂志的视觉成分包括绘画、照片以及漫画」。",
+     "linked_uids": [
+      "ch15-s05-u19",
+      "ch15-s05-u20",
+      "ch15-s05-u21"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "标题《面孔和面具》的西班牙文在 L136—L138 被切为「（Carasy」与「Caretas）」两行，原文跨行断裂。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "《面孔和面具》（Carasy"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图片 L126、图注 L128、版权 L130 之后紧接正文 L132，图注与正文分段反常，无法从转写确认图版位置。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "Robarts Library, University of Toronto"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「生在80年代的现代主义画家」「首席插画家」等身份在 15 类中无角色类型；只将可指认到自然人者收作人物。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "这是一位生在80年代的现代主义画家"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「比赛产生了500种招贴设计」这一产出关系无正式谓词，已在 r03 记 predicate=null。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "该比赛一共产生了500种招贴设计"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s06",
+   "title": "古巴",
+   "heading_line": 140,
+   "span": [
+    140,
+    145
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s06-u01",
+     "name": "古巴",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以国家整体说其 1902 年才获主权；地点读法同时成立。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "古巴直到1902年才获得主权"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u02",
+     "name": "西班牙",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "对古巴实施漫长统治的政治主体，有明确陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "它经历了漫长的西班牙统治和短暂的美国统治"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u03",
+     "name": "美国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "对古巴实施短暂统治的政治主体，有明确陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "它经历了漫长的西班牙统治和短暂的美国统治"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u04",
+     "name": "蔗糖",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被生产、出口的商品，但属农产品而非设计制作物，类型两可。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "蔗糖一直是主要的出口商品"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u05",
+     "name": "雪茄",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可交易的工业产品，有明确陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "雪茄是古巴最成功的工业产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u06",
+     "name": "雪茄商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "平版印刷的彩色图像，贴在盒子上并用于品牌识别。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "雪茄商标设计登峰造极"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u07",
+     "name": "雪松木盒子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可承载商标的包装物，成为标准包装。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "这种盒子成为古巴雪茄的标准包装"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u08",
+     "name": "H.阿普曼的金融公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1830 年开始将雪茄封盒运往伦敦的法人实体。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "H.阿普曼的金融公司开始将雪茄封存在雪松木盒子里"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u09",
+     "name": "雷蒙·阿隆尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：西班牙移民，1837 年起在自创品牌上使用彩色标志。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "西班牙移民雷蒙·阿隆尼（Ramon Allones，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u10",
+     "name": "哈瓦那平版印刷公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被点名在古巴印制雪茄标志的印刷企业。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "由哈瓦那平版印刷公司及其他公司印制的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u11",
+     "name": "弗兰斯·哈尔斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其画被用作雪茄商标图像来源。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "弗兰斯·哈尔斯(FranzHals)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u12",
+     "name": "华托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其画被用作雪茄商标图像来源。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "华托(Watteau)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u13",
+     "name": "提埃坡罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其画被用作雪茄商标图像来源。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "提埃坡罗（Tiepolo）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s06-u14",
+     "name": "雪茄条带",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "包在每支雪茄上的细小印刷物，有成本与功能陈述。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "每一支雪茄上都包着细小的条带"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s06-r01",
+     "subject_uid": "ch15-s06-u14",
+     "predicate": "derived_from",
+     "object_uid": "ch15-s06-u06",
+     "direction_basis": "原文「它的设计衍生于雪茄盒上的商标」，条带为派生方。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "它的设计衍生于雪茄盒上的商标"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s06-r02",
+     "subject_uid": "ch15-s06-u01",
+     "predicate": "predecessor_of",
+     "object_uid": "ch15-s06-u02",
+     "direction_basis": "原文「漫长的西班牙统治和短暂的美国统治」，时间在前者在先。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "它经历了漫长的西班牙统治和短暂的美国统治"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s06-r03",
+     "subject_uid": "ch15-s06-u06",
+     "predicate": "located_at",
+     "object_uid": "ch15-s06-u07",
+     "direction_basis": "原文「商标被贴在雪松木盒子上」，商标在盒子表面。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "商标被贴在雪松木盒子上"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s06-r04",
+     "subject_uid": "ch15-s06-u07",
+     "predicate": "introduced_by",
+     "object_uid": "ch15-s06-u08",
+     "direction_basis": "原文「1830年，H.阿普曼的金融公司开始将雪茄封存在雪松木盒子里」。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "H.阿普曼的金融公司开始将雪茄封存在雪松木盒子里"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s06-r05",
+     "subject_uid": "ch15-s06-u06",
+     "predicate": "derived_from",
+     "object_uid": "ch15-s06-u11",
+     "direction_basis": "原文说画家们搜尽美术史获取图像以创作可转为商标的图画，并以哈尔斯等人为来源。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "他们的画被用在精致的商标设计中"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节详述雪茄商标、条带与雪松木盒，但工作单 figures 为空；原文所提「彩图53」不在本节图单中。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "品牌的数量也开始增加（彩图53）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「巴伐利亚石灰石」「金叶」是制版与包装材料，15 类无材料类型；不把它们误立为作品。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "每一种都需要准备单独的一块巴伐利亚石灰石"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「宾虚(BenHur)」「罗密欧与朱丽叶」既被说成历史人物／戏剧角色，又被说成品牌名称，指称不清。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "还有莎士比亚戏剧中的角色，如罗密欧与朱丽叶，这实际上是最著名的品牌之一"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「蔗糖」既是出口农产品又是可移动商品，作品判定问不能完全满足，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "蔗糖一直是主要的出口商品"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s07",
+   "title": "德川时代晚期和明治时代早期的日本",
+   "heading_line": 146,
+   "span": [
+    146,
+    183
+   ],
+   "read": {
+    "paragraphs_read": 15,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s07-u01",
+     "name": "日本",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以国家整体说其快速工业化；地点读法亦成立。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "日本是唯一一个实现快速工业化的国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u02",
+     "name": "马修·佩里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：美国海军准将，率舰队驶入江户湾。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "马修·佩里（Matthew Perry）率领一支美国舰队驶入江户湾"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u03",
+     "name": "德川政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被迫使建立外交商务关系的幕府政权，有明确陈述。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "迫使德川政府与美国建立外交与商务关系"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u04",
+     "name": "美国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以舰队迫使日本开国的政治主体，有明确陈述。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "迫使德川政府与美国建立外交与商务关系"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u05",
+     "name": "幕府将军",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以称号出现的统治者群体，原文说其资助手工艺生产；是否单一主体未明。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "独自为政的幕府将军资助并鼓励手工艺生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u06",
+     "name": "明治天皇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1867 年复位并成为至高统治者。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "1867年，明治天皇复位，并成为至高无上的统治者"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u07",
+     "name": "福泽谕吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年，是西化运动的知识分子支持者。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "福泽谕吉(Fukuzawa Yukichi, 1835—1901年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u08",
+     "name": "西方式产业体系",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文列举船厂、兵工厂、铸造厂等为「整套西方式的产业」，是集合而非单一法人。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "建立起整套西方式的产业，包括船厂、兵工厂、铸造厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u09",
+     "name": "第一条铁路线（东京—横滨）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "1872 年开通的固定交通设施；与建筑／基础设施边界不清。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "第一条铁路线在1872年开通，它往来于东京与横滨之间"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u10",
+     "name": "自行建造的火车机车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1893 年在特里维西克指导下制造的可移动机器。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u11",
+     "name": "理查德·弗朗西斯·特里维西克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指导日本建造机车，有其祖父发明蒸汽机的陈述。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "理查德·弗朗西斯·特里维西克"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u12",
+     "name": "重工业优先政策",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "政府最终决定的工业化取向并有军事力量理由，可说是一种观念。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "政府最终决定偏重重工业"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u13",
+     "name": "西式马车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被说成人力车设计的启示来源，但原文未描述其本身。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "它的设计受到西式马车的启示"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u14",
+     "name": "人力车（jinrikisha）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可乘坐、有装饰漆艺图样，图 15.05 有图证。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "它发明于1869年，随后便风靡日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u15",
+     "name": "乔纳森·戈布尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "可指认到单个自然人，但「有些学者认为」使其为发明者的归属存疑。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "美国浸礼会传教士乔纳森·戈布尔（Jonathan Goble，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u16",
+     "name": "和泉要助",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "被列为人力车发明者三人之一，但只是「还有人认为」的说法。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "东京的和泉要助（IzumiYosuke，1829—1900年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u17",
+     "name": "铃木笃次郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "被列为人力车发明者三人之一，归属存疑。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "铃木笃次郎（SuzukiTokujiro,1827—1881年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u18",
+     "name": "高山幸助",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "被列为人力车发明者三人之一，归属存疑。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "高山幸助（TakayamaKosuke，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u19",
+     "name": "轿子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "安在横杆上、由两名轿夫扛的封闭坐厢，被人力车取代。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "从而取代了笨重的轿子或日式轿子"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u20",
+     "name": "1873年维也纳世博会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有地点、年份、代表团与 96 卷报告后果的一次性事件。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "1873年维也纳世博会有着特殊的意义"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u21",
+     "name": "96卷报告",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "代表团归国后撰写，成为政府工业化战略蓝图。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "撰写了一篇长达96卷的报告"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u22",
+     "name": "政府工业化战略",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "报告所服务的政策蓝图，原文明确其指导作用。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "该报告后来成为政府工业化战略的一份蓝图"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u23",
+     "name": "神户美术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1876 年由公共工程部建立、隶属帝国工程学院的学校。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "公共工程部建立了神户美术学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u24",
+     "name": "帝国工程学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "建立目的在于将西方技术引入日本原有生产体系的学院。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "这所学校是帝国工程学院的一部分"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u25",
+     "name": "1877年日本国家博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本自办、有展示目的与国外产品类比安排的一次性展会。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "1877年，日本举办了自己的国家博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u26",
+     "name": "美术（bijutsu）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "明治时代创制，原文给出所指并与工艺相对立。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "美术是明治时代创制的术语"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u27",
+     "name": "工艺（kogei）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为固有概念被点名，与美术对举，释为技能学习。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "与固有的工艺（kogei，技能学习）相对立"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u28",
+     "name": "纳富介次郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年，第一代设计教育家之一。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "纳富介次郎（Notomi Kaijiro,1844—1918年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u29",
+     "name": "金沢工业学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由纳富建立、设绘画与工艺分部的学校。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "建立的金沢工业学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u30",
+     "name": "香川县工艺学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1898 年创建，木工课用机器教授，更接近工艺与设计分离状态。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "这就是创建于1898年的香川县工艺学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u31",
+     "name": "藤田晴彦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计史家，其观点被原文引用。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "按照设计史家藤田晴彦(Haruhiko Fujita)的观点"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u32",
+     "name": "丝织品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "明治时代主要出口物之一，有明确陈述。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "那就是丝织品，它成为日本在明治时代主要出口物之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u33",
+     "name": "《艺术日本》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由齐格弗里德·平出版的评论集，有出版人陈述。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "评论集《艺术日本》（Le Japon Artistique)的出版人"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u34",
+     "name": "齐格弗里德·平",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：新艺术运动倡导者、日本装饰艺术经销者。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "那里有齐格弗里德·平(Siegfried Bing)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u35",
+     "name": "克里斯托弗·德莱赛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国设计师，赴日追寻古旧装饰性器物。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "英国设计师克里斯托弗·德莱赛(ChristopherDresser）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u36",
+     "name": "中日战争（1894—1895）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有起止年份、交战方与结果的一次性战争。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "在1894年至1895年中日战争中"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s07-u37",
+     "name": "日俄战争（1904—1905）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有起止年份与日本决定性胜利结果的一次性战争。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "在1904年至1905年之间的日俄战争中"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s07-r01",
+     "subject_uid": "ch15-s07-u04",
+     "predicate": "influenced",
+     "object_uid": "ch15-s07-u03",
+     "direction_basis": "原文「迫使德川政府与美国建立外交与商务关系」，美国为施动方。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "迫使德川政府与美国建立外交与商务关系"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r02",
+     "subject_uid": "ch15-s07-u01",
+     "predicate": "supported_by",
+     "object_uid": "ch15-s07-u07",
+     "direction_basis": "原文「明治统治者们在西化运动中得到一些知识分子的支持，例如福泽谕吉」，支持者为福泽。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "得到一些知识分子的支持，例如福泽谕吉"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r03",
+     "subject_uid": "ch15-s07-u10",
+     "predicate": "created_by",
+     "object_uid": "ch15-s07-u11",
+     "direction_basis": "原文「在理查德·弗朗西斯·特里维西克的指导下建造了自己的火车机车」。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "的指导下建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r04",
+     "subject_uid": "ch15-s07-u14",
+     "predicate": "derived_from",
+     "object_uid": "ch15-s07-u13",
+     "direction_basis": "原文「它的设计受到西式马车的启示」，后者为形态来源。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "它的设计受到西式马车的启示"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r05",
+     "subject_uid": "ch15-s07-u14",
+     "predicate": "replaces",
+     "object_uid": "ch15-s07-u19",
+     "direction_basis": "原文「从而取代了笨重的轿子或日式轿子」。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "从而取代了笨重的轿子或日式轿子"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r06",
+     "subject_uid": "ch15-s07-u14",
+     "predicate": "introduced_by",
+     "object_uid": "ch15-s07-u15",
+     "direction_basis": "原文「有些学者认为这要归功于美国浸礼会传教士乔纳森·戈布尔」，方向为发明者→人力车；归属存疑见边界疑点。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "有些学者认为这要归功于美国浸礼会传教士乔纳森·戈布尔"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r07",
+     "subject_uid": "ch15-s07-u14",
+     "predicate": null,
+     "object_uid": "ch15-s07-u16",
+     "direction_basis": "原文「还有人认为它是由三个日本人发明的，他们是……和泉要助……」。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "还有人认为它是由三个日本人发明的"
+      }
+     ],
+     "predicate_gap_note": "共同发明关系在 67 条谓词里无 co-invented_by 条目，不硬塞 introduced_by 与戈布尔说并列为定论。"
+    },
+    {
+     "rid": "ch15-s07-r08",
+     "subject_uid": "ch15-s07-u21",
+     "predicate": "source_of",
+     "object_uid": "ch15-s07-u22",
+     "direction_basis": "原文「该报告后来成为政府工业化战略的一份蓝图」。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "该报告后来成为政府工业化战略的一份蓝图"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r09",
+     "subject_uid": "ch15-s07-u25",
+     "predicate": "part_of",
+     "object_uid": "ch15-s07-u24",
+     "direction_basis": "原文「这所学校是帝国工程学院的一部分」。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "这所学校是帝国工程学院的一部分"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r10",
+     "subject_uid": "ch15-s07-u26",
+     "predicate": null,
+     "object_uid": "ch15-s07-u27",
+     "direction_basis": "原文「美术……与固有的工艺（kogei，技能学习）相对立」，两者为术语对立。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "与固有的工艺（kogei，技能学习）相对立"
+      }
+     ],
+     "predicate_gap_note": "术语之间的对立／区分关系无正式谓词，disambiguates 语义不合。"
+    },
+    {
+     "rid": "ch15-s07-r11",
+     "subject_uid": "ch15-s07-u28",
+     "predicate": "created_by",
+     "object_uid": "ch15-s07-u27",
+     "direction_basis": "原文「纳富介次郎……建立的金沢工业学校」。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "建立的金沢工业学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r12",
+     "subject_uid": "ch15-s07-u29",
+     "predicate": "created_by",
+     "object_uid": "ch15-s07-u27",
+     "direction_basis": "原文「纳富后来建立的一所学校……这就是创建于1898年的香川县工艺学校」。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "纳富后来建立的一所学校更接近于将工艺和设计区分开来的状态"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s07-r13",
+     "subject_uid": "ch15-s07-u33",
+     "predicate": "published_by",
+     "object_uid": "ch15-s07-u32",
+     "direction_basis": "原文「评论集《艺术日本》……的出版人」，出版人为主语。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "评论集《艺术日本》（Le Japon Artistique)的出版人"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s07-f01",
+     "caption_no": "15.05",
+     "caption_line": 164,
+     "caption_quote": "图15.05：人力车，日本，1890年左右。",
+     "image": "images/27bfd18b2e143a592f6c1814bac3a6586c135b884579ca8e48122eb7f012553d.jpg",
+     "shows": "图注标明人力车、日本、1890 年左右，对应「它发明于1869年，随后便风靡日本」及三面围闭座位的形态陈述。",
+     "linked_uids": [
+      "ch15-s07-u14",
+      "ch15-s07-u19"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「日本」既可作为地点也可作为政治主体；原文以国家整体为行动者，故取政治主体并标 pending。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "日本是唯一一个实现快速工业化的国家"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "人力车发明者有两说：一为戈布尔，一为和泉要助、铃木笃次郎、高山幸助三人；原文均用「有些学者认为」「还有人认为」，不代判。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "有些学者认为这要归功于美国浸礼会传教士乔纳森·戈布尔"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「按照设计史家藤田晴彦的观点」是明确 attributed 的学界观点，不能写成作者自述的定论。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "按照设计史家藤田晴彦(Haruhiko Fujita)的观点"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「外国专家」「部官员们」「知识分子」在原文中承担关键行动陈述，但 15 类无社会角色类型。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "它邀请外国专家到日本"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "图注版权行与正文在 L166 粘连（「LC-USZC4-14282是jinrikisha」），且 L160 的句子延至 L166 才接续。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "LC-USZC4-14282是jinrikisha"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「美术」与「工艺」相对立是原文明确陈述，但受控表无术语对立谓词，已在 r26 记 predicate=null。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "与固有的工艺（kogei，技能学习）相对立"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s08",
+   "title": "版画和书籍",
+   "heading_line": 184,
+   "span": [
+    184,
+    201
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s08-u01",
+     "name": "木版画",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的视觉手段，有制作分工与风格特性陈述。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "在江户时代，木版画是记录日常生活的主要视觉手段"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u02",
+     "name": "铃木春信",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名的木版画家，有生卒年。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "铃木春信（SuzukiHarunobu，约1725—1770年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u03",
+     "name": "安藤广重",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名的木版画家，有生卒年。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "安藤广重(UtagawaHiroshige,1797—1858年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u04",
+     "name": "喜多川歌麿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名的木版画家，有生卒年。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "喜多川歌麿(KitagawaUtamaro，约1753—1806年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u05",
+     "name": "葛饰北斋",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被点名的木版画家，有生卒年。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "葛饰北斋(Katsushika Hokusai,1760—1849年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u06",
+     "name": "浮世绘",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文点明「那些版画被称作『浮世绘』」，可下定义。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "那些版画被称作“浮世绘”"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u07",
+     "name": "西方艺术家",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "作为受浮世绘影响的群体出现，无固定组织边界。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这种风格后来对西方艺术家产生了很大的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u08",
+     "name": "瓦版画（kawaraban）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "佩里来访后出现的宽幅印刷品，有内容与形式陈述。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "名为瓦版画（kawaraban）的宽幅印刷品"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u09",
+     "name": "读卖瓦版",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被说成瓦版画的前身，有明确陈述。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "日本在明治时代初期有了现代报刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u10",
+     "name": "横滨",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "外国人光顾的港口城市，有版画数量与地图陈述。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "在许多外国人都要光顾的重要港口城市横滨"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u11",
+     "name": "桥本桢彦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：木版画家，以鸟瞰全景记录横滨发展。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "画家桥本桢彦（HashimotoSadahide，1807—1878年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u12",
+     "name": "歌川芳虎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：活跃于横滨的木版画家。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "木版画家歌川芳虎(Utagawa Yoshikazu，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u13",
+     "name": "《西人制衣图》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有画面内容陈述的木版画，且被指出由两幅插图拼合。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "《西人制衣图》（ForeignerMaking Clothes）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u14",
+     "name": "朱莉娅·米奇·佩卡里克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术史家，其图像来源判断被引用。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "艺术史家朱莉娅·米奇·佩卡里克（JuliaMeech-Pekarik）指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u15",
+     "name": "《弗兰克·莱斯利新闻画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "美国刊物，其两幅插图被指为《西人制衣图》的来源。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "美国刊物《弗兰克·莱斯利新闻画报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u16",
+     "name": "福泽谕吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：西化派人物，其书有木版插图。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "前面提到过福泽谕吉，此人是明治时代日本西化派人物之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u17",
+     "name": "《西洋事情》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "福泽第一本书，1866 年销售量巨大并使其成为权威。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u18",
+     "name": "《西洋衣食住》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "福泽第二本书，次年出版，展示西洋衣食住方式。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "他的第二本书《西洋衣食住》（Seiyoishokuju）于次年出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s08-u19",
+     "name": "黑白木刻英语课本",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本孩子借此了解福泽书中信息，有媒介与受众陈述。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "那些粗糙的黑白木刻英语课本"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s08-r01",
+     "subject_uid": "ch15-s08-u13",
+     "predicate": "derived_from",
+     "object_uid": "ch15-s08-u15",
+     "direction_basis": "原文「这种版画实则是美国刊物《弗兰克·莱斯利新闻画报》上面两幅插图的拼合」。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "上面两幅插图的拼合"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s08-r02",
+     "subject_uid": "ch15-s08-u13",
+     "predicate": "illustrated_by",
+     "object_uid": "ch15-s08-u12",
+     "direction_basis": "原文「画家歌川芳虎……他的《西人制衣图》呈现了这样一幅画面」。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "《西人制衣图》（ForeignerMaking Clothes）"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s08-r03",
+     "subject_uid": "ch15-s08-u16",
+     "predicate": "author_of",
+     "object_uid": "ch15-s08-u17",
+     "direction_basis": "原文「福泽的第一本书《西洋事情》」。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s08-r04",
+     "subject_uid": "ch15-s08-u18",
+     "predicate": "successor_of",
+     "object_uid": "ch15-s08-u17",
+     "direction_basis": "原文「他的第二本书《西洋衣食住》……于次年出版」，后者在序。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "他的第二本书《西洋衣食住》（Seiyoishokuju）于次年出版"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s08-r05",
+     "subject_uid": "ch15-s08-u06",
+     "predicate": "influenced",
+     "object_uid": "ch15-s08-u07",
+     "direction_basis": "原文「这种风格后来对西方艺术家产生了很大的影响」。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这种风格后来对西方艺术家产生了很大的影响"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本小节逐段分析《西人制衣图》的画面内容与图像来源，但工作单 figures 为空，未登记该版画图证。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "《西人制衣图》（ForeignerMaking Clothes）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「画家们制作画稿，刻工们会将其转至木板之上，而后印刷工们会做出色彩丰富的版画」中的刻工与印刷工是职业角色，15 类无对应类型。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "刻工们会将其转至木板之上"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「读卖瓦版实为其前身」被切在 L188 与 L190 两行，L190 只剩「前身。」，属转写断句残缺。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "日本在明治时代初期有了现代报刊"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「艺术史家朱莉娅·米奇·佩卡里克指出：这种版画实则是……两幅插图的拼合」是学者判断，正文未独立证明。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "艺术史家朱莉娅·米奇·佩卡里克（JuliaMeech-Pekarik）指出"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s09",
+   "title": "羽饰、招牌、招贴",
+   "heading_line": 202,
+   "span": [
+    202,
+    225
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s09-u01",
+     "name": "家纹",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文定义为 1100 年左右形成的身份标志，有图像范围扩展陈述。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "家纹这种在1100年左右形成的身份标志"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u02",
+     "name": "幕府将军",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "以称号出现在时代背景中，非单一可指认主体。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "在17世纪至19世纪幕府将军执政的江户时代"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u03",
+     "name": "暖帘",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "印有家纹的大块彩色棉布，用于装饰店面。",
+     "evidence": [
+      {
+       "line": 206,
+       "quote": "前者大块的彩色棉布，家纹会印成白色"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u04",
+     "name": "看板",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "店铺上方挂着的木质招牌，有建立商家形象的功能陈述。",
+     "evidence": [
+      {
+       "line": 206,
+       "quote": "后者是店铺上方挂着的木质招牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u05",
+     "name": "三菱（百货商场）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名为由干货店发展而来的大百货商场，也是平版招贴推动者。",
+     "evidence": [
+      {
+       "line": 208,
+       "quote": "这些店铺正是三菱这样的大百货商场的前身"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u06",
+     "name": "引札",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文定义为一种商业木刻版画，有形态与用途陈述。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "这就是引札，一种商业木刻版画"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u07",
+     "name": "福泽谕吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1884 年在报纸上发表区分广告形式的文章。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "西方现代化专家福泽谕吉(Fukuzawa Yukichi）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u08",
+     "name": "番付",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文点名为一种信息量很大的招贴，并给出用途。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "这些招贴被称作番付"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u09",
+     "name": "普鲁士代表团",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以代表团形式出现，有带机年份陈述；非常设法人。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "1860年，一个普鲁士代表团将平版印刷机带到日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u10",
+     "name": "平版印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可移动、可操作的机器，有引入与启用年份陈述。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "一个普鲁士代表团将平版印刷机带到日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u11",
+     "name": "第一本带平版插图的书籍（绘画手册）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1874 年印出，有「第一本」与内容陈述。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "人们用它印出了第一本带有平版插图的书籍"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u12",
+     "name": "香烟生产商平版招贴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1900 年左右的可观看招贴，有构图与叙事陈述。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "如1900年左右的一幅关于香烟生产商的招贴"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u13",
+     "name": "美人画",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被说成平版招贴的流行主题，主题与具体图像边界不清。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "早期平版招贴广告的另一种流行主题是美人画"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u14",
+     "name": "浮世绘上的艺伎画像",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被称为美人画招贴的可能影响来源，未单独描述。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "这很可能是受到了浮世绘上的艺伎画像的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u15",
+     "name": "基奥索内",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：意大利印刷商，印制 1 日元钞票。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "意大利印刷商基奥索内(Chiossone)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u16",
+     "name": "1日元钞票",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1877 年用蚀刻铜版印出的可观看纸品，有明确陈述。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "用蚀刻铜版印出一张1日元钞票"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u17",
+     "name": "横断面木版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复印刷方式，被《太阳》插图采用并后遭替代。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "其插图完全采用横断面木版印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u18",
+     "name": "照相平版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复印刷方式，取代横断面木版印刷。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "但最终被照相平版印刷所取代"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u19",
+     "name": "《太阳》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1895 年创刊的杂志典范，插图工艺与阅读方式陈述明确。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "始于1895年的《太阳》（Taiyo）是杂志中的典范"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s09-u20",
+     "name": "约翰·克拉克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，其关于杂志的判断被引用。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "历史学家约翰·克拉克（John Clark）指出"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s09-r01",
+     "subject_uid": "ch15-s09-u01",
+     "predicate": "visualized_in",
+     "object_uid": "ch15-s09-u03",
+     "direction_basis": "原文「用来装饰店面时，它们会被印在暖帘或看板之上」。",
+     "evidence": [
+      {
+       "line": 206,
+       "quote": "它们会被印在暖帘或看板之上"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s09-r02",
+     "subject_uid": "ch15-s09-u08",
+     "predicate": "variant_of",
+     "object_uid": "ch15-s09-u06",
+     "direction_basis": "原文「引札也被用作早期招贴……这些招贴被称作番付」，番付为引札用于招贴时的称法。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "这些招贴被称作番付"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s09-r03",
+     "subject_uid": "ch15-s09-u10",
+     "predicate": "introduced_by",
+     "object_uid": "ch15-s09-u09",
+     "direction_basis": "原文「1860年，一个普鲁士代表团将平版印刷机带到日本」。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "1860年，一个普鲁士代表团将平版印刷机带到日本"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s09-r04",
+     "subject_uid": "ch15-s09-u12",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s09-u14",
+     "direction_basis": "原文「这很可能是受到了浮世绘上的艺伎画像的影响」，影响方向为画像→招贴。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "这很可能是受到了浮世绘上的艺伎画像的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s09-r05",
+     "subject_uid": "ch15-s09-u16",
+     "predicate": "created_by",
+     "object_uid": "ch15-s09-u15",
+     "direction_basis": "原文「1877年，意大利印刷商基奥索内……用蚀刻铜版印出一张1日元钞票」。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "用蚀刻铜版印出一张1日元钞票"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s09-r06",
+     "subject_uid": "ch15-s09-u19",
+     "predicate": "uses_procedure",
+     "object_uid": "ch15-s09-u17",
+     "direction_basis": "原文「《太阳》……其插图完全采用横断面木版印刷」。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "其插图完全采用横断面木版印刷"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s09-r07",
+     "subject_uid": "ch15-s09-u18",
+     "predicate": "replaces",
+     "object_uid": "ch15-s09-u17",
+     "direction_basis": "原文「但最终被照相平版印刷所取代」，取代者为主语。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "但最终被照相平版印刷所取代"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s09-f01",
+     "caption_no": "15.06",
+     "caption_line": 219,
+     "caption_quote": "图 15.06：番付（剧院海报)，1815 年。",
+     "image": "images/52062db5903353627da97ae2c9b761b1dd867634a577d7b148ce1938c434ed17.jpg",
+     "shows": "图注标明「番付（剧院海报)，1815 年」，对应「引札也被用作早期招贴……这些招贴被称作番付」及信息量大的陈述。",
+     "linked_uids": [
+      "ch15-s09-u08",
+      "ch15-s09-u06"
+     ]
+    },
+    {
+     "fid": "ch15-s09-f02",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/a0e8b0cef1db662b8b0e172f43dd5b6a7296e8f99ce059946f4a24ddeb0097db.jpg",
+     "shows": "第二幅无图注图像紧随番付图注之后，属同一招贴图版组，对应「挂在茶肆和澡堂」的招贴用途。",
+     "linked_uids": [
+      "ch15-s09-u08"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "两幅图片在 L216 与 L218，图注在 L219、版权在 L220；图注位于两图之后，图版与图注的一一对应不能由转写判定。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "images/a0e8b0cef1db662b8b0e17"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「引札」既可作术语（商业木刻版画的称法）也可作出版物（具体印刷品）；原文先定义为版画种类，故取术语并保留边界。",
+     "evidence": [
+      {
+       "line": 212,
+       "quote": "这就是引札，一种商业木刻版画"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「这很可能是受到了浮世绘上的艺伎画像的影响」是推测语气，不改写为确定影响。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "这很可能是受到了浮世绘上的艺伎画像的影响"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「历史学家约翰·克拉克指出……杂志在日本的现代转型中起了重要的作用」为学者观点，原文以指出引出。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "历史学家约翰·克拉克（John Clark）指出"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s10",
+   "title": "中国",
+   "heading_line": 226,
+   "span": [
+    226,
+    227
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单将该节标为 text_status=empty：span [226,227] 内转写没有正文行，只有标题「中国」；按规范不建任何知识元或关系，图单也为空。",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s11",
+   "title": "中国工业化之初",
+   "heading_line": 228,
+   "span": [
+    228,
+    255
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s11-u01",
+     "name": "清朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "皇帝与朝廷作决策，有起止年（1664—1911）与政策陈述。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "当时的清朝(1664—1911年)皇帝"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u02",
+     "name": "英国贸易代表团（1793）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以一次性出访团体出现，有年份与访问陈述；非常设机构。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "1793年，一支英国贸易代表团访问中国"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u03",
+     "name": "大清户部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "监管丝绸与瓷器出口的政府部门，有明确职能陈述。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "大清户部仍旧监管着丝绸和瓷器的出口"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u04",
+     "name": "丝绸和瓷器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产、出口的商品，有监管陈述。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "大清户部仍旧监管着丝绸和瓷器的出口"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u05",
+     "name": "小作坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "生产进行的场所，常以家庭成员为劳动力；作为生产单位而非法人，类型存疑。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "大多数生产是在小作坊里进行的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u06",
+     "name": "纺织棉布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "主要服饰面料，有家用与出口陈述。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "最突出的手工产品是纺织棉布"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u07",
+     "name": "上海市机械织造局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1890 年开工、用于抗衡外国进口的大型企业雏形。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "其中有1890年开工的上海市机械织造局"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u08",
+     "name": "鸦片战争（1840—1842）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有起止年份、起因与条约后果的一次性战争。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "引发了1840年至1842年之间的鸦片战争"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u09",
+     "name": "《南京条约》",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1842 年签订，列有香港与五口通商条款的历史文献。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "并导致《南京条约》（1842年）的签订"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u10",
+     "name": "香港",
+     "type": "地点",
+     "type_id": "place",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "条约使香港成为英国殖民地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "香港成为英国殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u11",
+     "name": "通商口岸（五处）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "上海、宁波、福州、厦门、广州被合称五口；原文以集合形式陈述。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "中国设立五个“通商口岸”上海、宁波、福州、厦门以及广州"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u12",
+     "name": "卡尔·格特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，其关于口岸的判断被引用。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "历史学家卡尔·格特（Carl Gerth）指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u13",
+     "name": "科举考试",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "教育体制所受制的制度名称，原文说明其不承认西方技术价值。",
+     "evidence": [
+      {
+       "line": 240,
+       "quote": "当时的教育体制是受制于科举考试的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u14",
+     "name": "洋务运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1861—1895 年、有领袖与政策主张的革新运动。",
+     "evidence": [
+      {
+       "line": 240,
+       "quote": "对于清廷态度的反对来自于洋务运动(1861—1895年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u15",
+     "name": "冯桂芬",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：首位领袖，有生卒年与主张陈述。",
+     "evidence": [
+      {
+       "line": 240,
+       "quote": "洋务运动的首位领袖是冯桂芬(18091874年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u16",
+     "name": "曾国藩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年，调和儒家与现代化并建立机构。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "步冯氏后尘，曾国藩（1811—1872年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u17",
+     "name": "李鸿章",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：协助曾国藩并提携招商局。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "在另一位大员李鸿章（1823—1901年）的协助下"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u18",
+     "name": "江南制造局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "上海的现代武器制造与翻译中心，有产量下降陈述。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "同时还在上海建立起江南制造局"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u19",
+     "name": "印刷儒家经典的政府机构",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1864—1865 年间建立的政府印刷机构，有明确职能。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "建立起一所印刷儒家经典的政府机构"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u20",
+     "name": "第一艘现代国产蒸汽船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1868 年完成的可移动船只，有建造年份陈述。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "制造局完成了第一艘现代国产蒸汽船的建造"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u21",
+     "name": "福州船政学堂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "学习西方科技与语言的机构，有明确陈述。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "福州船政学堂，后者也成为学习西方科技和语言的中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u22",
+     "name": "上海棉纺厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "70 年代早期政策转向后的重要企业。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "这一时期的重要企业包括上海棉纺厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u23",
+     "name": "招商局轮船股份有限公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "受李鸿章提携的重要企业，有明确陈述。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "招商局轮船股份有限公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u24",
+     "name": "甲午战争（1894—1895）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以「日本在1894年至1895年之间的甲午战争中击败中国」提及；事件陈述集中于后果。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "日本在1894年至1895年之间的甲午战争中击败中国"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u25",
+     "name": "康有为",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：革新运动领导者，有生卒年与主张。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "这一革新运动的领导者康有为(1858—1927年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u26",
+     "name": "民族自强研究会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "康有为创立的组织，旨在激励民办企业的发展。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "康有为创立民族自强研究会"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u27",
+     "name": "《马关条约》",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1895 年签订，使外国工厂在口岸建设合法化。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "签订于1895年的《马关条约》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u28",
+     "name": "外国工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "条约后增多、生产消费品的工厂群体，非单一法人。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "它使得外国工厂在各通商口岸的建设合法化了"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u29",
+     "name": "贸易局（1903）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1903 年创立的政府贸易管理机构，有更名陈述。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "清朝创立了贸易局"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u30",
+     "name": "农工商部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "贸易局三年后的更名，有明确年份。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "三年后又更名为“农工商部”"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u31",
+     "name": "南京南洋劝业会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1910 年举办的中国首届世博会，有参展国数与展品陈述。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "这次会展举办于1910年，名为“南京南洋劝业会”"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u32",
+     "name": "孙逸仙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：清亡后就任中华民国总统。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "孙逸仙博士就任新生的“中华民国”的“总统”"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s11-u33",
+     "name": "中华民国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "清朝覆灭后新生的政治主体，有总统就任陈述。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "新生的“中华民国”"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s11-r01",
+     "subject_uid": "ch15-s11-u08",
+     "predicate": "predecessor_of",
+     "object_uid": "ch15-s11-u09",
+     "direction_basis": "原文「引发了……鸦片战争，并导致《南京条约》……的签订」，战争在先并致条约。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "引发了1840年至1842年之间的鸦片战争"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r02",
+     "subject_uid": "ch15-s11-u09",
+     "predicate": "contains",
+     "object_uid": "ch15-s11-u11",
+     "direction_basis": "原文「条约的两个主要条款是香港成为英国殖民地以及中国设立五个『通商口岸』……」。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "条约的两个主要条款是香港成为英国殖民地"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r03",
+     "subject_uid": "ch15-s11-u13",
+     "predicate": "challenged_by",
+     "object_uid": "ch15-s11-u01",
+     "direction_basis": "原文「对于清廷态度的反对来自于洋务运动」，清朝为被反对方。",
+     "evidence": [
+      {
+       "line": 240,
+       "quote": "对于清廷态度的反对来自于洋务运动(1861—1895年）"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r04",
+     "subject_uid": "ch15-s11-u14",
+     "predicate": "member_of",
+     "object_uid": "ch15-s11-u13",
+     "direction_basis": "原文「洋务运动的首位领袖是冯桂芬」，领袖属于该运动。",
+     "evidence": [
+      {
+       "line": 240,
+       "quote": "洋务运动的首位领袖是冯桂芬"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r05",
+     "subject_uid": "ch15-s11-u15",
+     "predicate": "supported_by",
+     "object_uid": "ch15-s11-u16",
+     "direction_basis": "原文「在另一位大员李鸿章的协助下，曾国藩建立起……」。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "在另一位大员李鸿章（1823—1901年）的协助下"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r06",
+     "subject_uid": "ch15-s11-u17",
+     "predicate": "created_by",
+     "object_uid": "ch15-s11-u15",
+     "direction_basis": "原文「曾国藩……同时还在上海建立起江南制造局」。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "同时还在上海建立起江南制造局"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r07",
+     "subject_uid": "ch15-s11-u20",
+     "predicate": "created_by",
+     "object_uid": "ch15-s11-u17",
+     "direction_basis": "原文「1868年，制造局完成了第一艘现代国产蒸汽船的建造」。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "制造局完成了第一艘现代国产蒸汽船的建造"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r08",
+     "subject_uid": "ch15-s11-u23",
+     "predicate": "supported_by",
+     "object_uid": "ch15-s11-u16",
+     "direction_basis": "原文「招商局轮船股份有限公司，后者受到了李鸿章的提携」。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "后者受到了李鸿章的提携"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r09",
+     "subject_uid": "ch15-s11-u24",
+     "predicate": "influenced",
+     "object_uid": "ch15-s11-u25",
+     "direction_basis": "原文「日本……击败中国，这激发了要求清朝转变对于工业化的态度的呼声」。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "这激发了要求清朝转变对于工业化的态度的呼声"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r10",
+     "subject_uid": "ch15-s11-u26",
+     "predicate": "created_by",
+     "object_uid": "ch15-s11-u25",
+     "direction_basis": "原文「康有为创立民族自强研究会」，创立者为主语。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "康有为创立民族自强研究会"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r11",
+     "subject_uid": "ch15-s11-u26",
+     "predicate": null,
+     "object_uid": "ch15-s11-u27",
+     "direction_basis": "原文「它使得外国工厂在各通商口岸的建设合法化了」，条约为合法化原因。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "它使得外国工厂在各通商口岸的建设合法化了"
+      }
+     ],
+     "predicate_gap_note": "法律许可／合法化关系在 67 条谓词中无对应项，不挪用 supported_by。"
+    },
+    {
+     "rid": "ch15-s11-r12",
+     "subject_uid": "ch15-s11-u29",
+     "predicate": "renamed_from",
+     "object_uid": "ch15-s11-u28",
+     "direction_basis": "原文「1903年，清朝创立了贸易局，三年后又更名为『农工商部』」。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "三年后又更名为“农工商部”"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r13",
+     "subject_uid": "ch15-s11-u30",
+     "predicate": "created_by",
+     "object_uid": "ch15-s11-u01",
+     "direction_basis": "原文「清廷在南京发起了中国首届世博会……名为『南京南洋劝业会』」。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "清廷在南京发起了中国首届世博会"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s11-r14",
+     "subject_uid": "ch15-s11-u32",
+     "predicate": "successor_of",
+     "object_uid": "ch15-s11-u01",
+     "direction_basis": "原文「翌年，清朝覆灭，孙逸仙博士就任新生的『中华民国』的『总统』」。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "翌年，清朝覆灭，孙逸仙博士就任"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节篇幅较长并详述江南制造局、蒸汽船与南洋劝业会，但工作单 figures 为空，未登记任何图证。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "制造局完成了第一艘现代国产蒸汽船的建造"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「小作坊」「手工工坊」是原文反复出现且承担生产陈述的单位，15 类里机构要求成员与章程，建筑要求可进入空间，均不贴合。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "大多数生产是在小作坊里进行的"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "《南京条约》《马关条约》作为历史文献可归档案，也可视为出版物；原文只说签订与条款，故取档案并标边界。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "并导致《南京条约》（1842年）的签订"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「江南制造局」与「上海制造局」在原文并列出现，是否指同一机构、或一为总称一为分厂，原文未说明。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "除了江南制造局之外，还有其他一些项目，包括上海制造局"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「历史学家卡尔·格特指出……口岸已成为西方产品的展演场」为学者观点，原文以指出引出。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "历史学家卡尔·格特（Carl Gerth）指出"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "Feng Guifen 的生卒年在 L240 写作「冯桂芬(18091874年）」，缺连接号，属转写残缺。",
+     "evidence": [
+      {
+       "line": 240,
+       "quote": "冯桂芬(18091874年）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「条约使外国工厂建设合法化」是原文明确陈述却无正式谓词，已在 r26 保留缺口。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "它使得外国工厂在各通商口岸的建设合法化了"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s12",
+   "title": "印刷、出版、广告",
+   "heading_line": 256,
+   "span": [
+    256,
+    274
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s12-u01",
+     "name": "活字印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印刷方法，原文给出发明时间与发明者。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "中国人在11世纪发明了活字印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u02",
+     "name": "朝鲜金属字块",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被铸造的具体物件，有年代陈述。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "朝鲜人在1230年左右铸造了第一枚金属字块"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u03",
+     "name": "汉语铸字印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可操作的机器，1814 年启用，有明确陈述。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "第一台使用汉语铸字的印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u04",
+     "name": "平版印刷术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印刷方法，被引入中国并取代木版。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "将平版印刷术引入中国的也是传教士"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u05",
+     "name": "《申报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1872 年创立，成为中国首屈一指的报纸。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "创立了《申报》（《上海新闻》），成为中国首屈一指的报纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u06",
+     "name": "弗雷德里克·梅杰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：来自英国的办报者，与兄弟及中国员工创立《申报》。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "来自英国的弗雷德里克·梅杰(Frederick，生卒年不详)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u07",
+     "name": "欧内斯特·梅杰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年，参与创立报纸与画刊。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "欧内斯特·梅杰(ErnestMajor，1841—1908年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u08",
+     "name": "《寰瀛画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "五年后发行的中国第一份画刊，有形态与来源陈述。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "中国第一份画刊，即不定期发行的《寰瀛画报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u09",
+     "name": "《伦敦新闻画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名为《寰瀛画报》的可能样板。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "这很可能是受到了《伦敦新闻画报》的启示"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u10",
+     "name": "点石斋",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被收购的中国书籍公司之一，用于推行《点石斋画报》。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "弗雷德里克·梅杰通过点石斋（收购公司之一）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u11",
+     "name": "《点石斋画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "中国第一家旬刊画报，1884—1898 年发行，有每期图像数陈述。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "推行《点石斋画报》，这是中国第一家旬刊画报"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u12",
+     "name": "照相平版技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复印刷技术，用于中文书籍与画报。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "并开始以照相平版技术印刷中文书籍"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u13",
+     "name": "吴友如",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《点石斋画报》首席画家，后创立《飞影阁画报》。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "首席画家是吴友如（生年不详一1893年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u14",
+     "name": "《飞影阁画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1890 年由吴友如创立，与《点石斋画报》竞争。",
+     "evidence": [
+      {
+       "line": 273,
+       "quote": "创立《飞影阁画报》，与前者形成竞争"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u15",
+     "name": "周幕桥",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年，协助吴友如，后为上海月份牌画家。",
+     "evidence": [
+      {
+       "line": 273,
+       "quote": "他得到周幕桥（1868—1922年）的帮助"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s12-u16",
+     "name": "木版",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "被平版印刷术取代的既有印刷方式，原文只说「取代了木版」。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "它立即取代了木版，成为大家青睐的印刷工具"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s12-r01",
+     "subject_uid": "ch15-s12-u08",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s12-u09",
+     "direction_basis": "原文「这很可能是受到了《伦敦新闻画报》的启示」。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "这很可能是受到了《伦敦新闻画报》的启示"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s12-r02",
+     "subject_uid": "ch15-s12-u05",
+     "predicate": "created_by",
+     "object_uid": "ch15-s12-u06",
+     "direction_basis": "原文「弗雷德里克·梅杰和欧内斯特·梅杰兄弟与中国员工一同创立了《申报》」。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "兄弟与中国员工一同创立了《申报》"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s12-r03",
+     "subject_uid": "ch15-s12-u11",
+     "predicate": "published_by",
+     "object_uid": "ch15-s12-u10",
+     "direction_basis": "原文「弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》」。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "通过点石斋（收购公司之一）推行《点石斋画报》"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s12-r04",
+     "subject_uid": "ch15-s12-u11",
+     "predicate": "illustrated_by",
+     "object_uid": "ch15-s12-u13",
+     "direction_basis": "原文「首席画家是吴友如……吴友如及其他《点石斋画报》画家描绘着当前事件」。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "首席画家是吴友如（生年不详一1893年）"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s12-r05",
+     "subject_uid": "ch15-s12-u14",
+     "predicate": "created_by",
+     "object_uid": "ch15-s12-u13",
+     "direction_basis": "原文「1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》」。",
+     "evidence": [
+      {
+       "line": 273,
+       "quote": "创立《飞影阁画报》"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s12-r06",
+     "subject_uid": "ch15-s12-u04",
+     "predicate": "replaces",
+     "object_uid": "ch15-s12-u16",
+     "direction_basis": "原文「它立即取代了木版，成为大家青睐的印刷工具」；替代者为平版印刷术。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "它立即取代了木版，成为大家青睐的印刷工具"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s12-f01",
+     "caption_no": "15.07",
+     "caption_line": 266,
+     "caption_quote": "图15.07：《点石斋画报》，封面。",
+     "image": "images/4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+     "shows": "图注标明《点石斋画报》封面，对应「中国第一家旬刊画报，自1884年至1898年」及「每一期都有八幅白描」的陈述。",
+     "linked_uids": [
+      "ch15-s12-u11",
+      "ch15-s12-u13"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "图 15.07 有逐字图注（L266）与版权行（L267），但工作单 figures 只登记该图注，未单列版权行。",
+     "evidence": [
+      {
+       "line": 267,
+       "quote": "The New York Public Library"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "L262「后来，梅杰兄弟收购了几家中国书籍公司，」被图片 L264 与图注 L266 打断，句子到 L269「并开始以照相平版技术……」才续。",
+     "evidence": [
+      {
+       "line": 262,
+       "quote": "后来，梅杰兄弟收购了几家中国书籍公司，"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「一位来自英格兰的新教传教士」在原文中未具名却承担启动印刷机的行动陈述；人物类型要求可指认自然人，故不立为 unit。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "一位来自英格兰的新教传教士于1814年启动的"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「这很可能是受到了《伦敦新闻画报》的启示」用「很可能」，属推测而非确定来源。",
+     "evidence": [
+      {
+       "line": 260,
+       "quote": "这很可能是受到了《伦敦新闻画报》的启示"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s13",
+   "title": "广告",
+   "heading_line": 275,
+   "span": [
+    275,
+    285
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s13-u01",
+     "name": "消费品（通商口岸）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "从口岸进入或在当地生产的可移动商品，类别集合而非单件。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "从国外进入通商口岸或是在这些地方生产的消费品的数量不断增多"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u02",
+     "name": "包装、标签及广告设计",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由艺术家设计的可观看物，原文以三类并列，边界不清。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "促使艺术家们去设计包装、标签以及广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u03",
+     "name": "《南京条约》",
+     "type": "档案",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "作为时间坐标的已签订文献，有明确名称。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "《南京条约》签订以后"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u04",
+     "name": "面向中国市场的洋广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为特定公众量身定做的商业图像，有成败与转型陈述。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "为中国市场量身定做的洋广告便应运而生了"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u05",
+     "name": "本地图像",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由本地艺术家创制并替代外国主题的图像，原文未给具体作品名。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "依赖本地艺术家创制的本地图像"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u06",
+     "name": "《申报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "报纸，刊登中国第一个带插图的上海报纸广告。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "而《申报》却在1873年刊载了第一个带插图的上海报纸广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u07",
+     "name": "带插图的上海报纸广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1873 年刊载的可观看广告，有年份与「第一个」陈述。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "第一个带插图的上海报纸广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u08",
+     "name": "月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "流行广告媒介，有形式与流行时期陈述。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "月份牌也成为一种流行的广告媒介"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u09",
+     "name": "刻本灶君月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被称作 19 世纪最早的招贴，原文用「或许」，归属存疑。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "19世纪最早的招贴或许是刻本灶君月份牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s13-u10",
+     "name": "《申报》刊印的灶君海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1888 年作为读者赠品刊印、以灶君月份牌为前身的海报。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "1888年，《申报》刊印了一幅海报，其前身为灶君月份牌"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s13-r01",
+     "subject_uid": "ch15-s13-u04",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s13-u05",
+     "direction_basis": "原文「本来，这些广告是依赖外国主题的，但做得不成功……要依赖本地艺术家创制的本地图像」。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "依赖本地艺术家创制的本地图像"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s13-r02",
+     "subject_uid": "ch15-s13-u09",
+     "predicate": "predecessor_of",
+     "object_uid": "ch15-s13-u10",
+     "direction_basis": "原文「其前身为灶君月份牌」，灶君月份牌在先。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "其前身为灶君月份牌"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s13-r03",
+     "subject_uid": "ch15-s13-u10",
+     "predicate": "published_by",
+     "object_uid": "ch15-s13-u06",
+     "direction_basis": "原文「1888年，《申报》刊印了一幅海报」。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "1888年，《申报》刊印了一幅海报"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s13-f01",
+     "caption_no": "15.08",
+     "caption_line": 284,
+     "caption_quote": "图15.08：灶君，招贴，1920年左右。版权信息：©GL Archive/Alamy",
+     "image": "images/4ca59b3d2b9303df72bdda0676036d1ae640a76cd15439c11d3283e179cce321.jpg",
+     "shows": "图注标明「灶君，招贴，1920年左右」，对应「19世纪最早的招贴或许是刻本灶君月份牌」及海报主题转向的陈述。",
+     "linked_uids": [
+      "ch15-s13-u09",
+      "ch15-s13-u10"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「清代还没有设立艺术学校，无法培训设计师」中的设计师／艺术家是角色，15 类无社会角色类型；不把它们误作人物单元。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "清代还没有设立艺术学校，无法培训设计师"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「19世纪最早的招贴或许是刻本灶君月份牌」用「或许」表达不确定性，不写成确定结论。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "19世纪最早的招贴或许是刻本灶君月份牌"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「月份牌」既像作品（可观看的印刷图像）又像出版物（按月刊印的媒介）；取作品并标 pending。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "月份牌也成为一种流行的广告媒介"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「刻本灶君月份牌」与「《申报》刊印的灶君海报」前者为前身、后者为 1888 年实物，原文未明确是否同名同物。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "其前身为灶君月份牌"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s14",
+   "title": "香港地区",
+   "heading_line": 286,
+   "span": [
+    286,
+    295
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s14-u01",
+     "name": "香港",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以殖民地整体说其成为英国殖民地；地点读法亦成立。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "香港依照《南京条约》成为英国殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u02",
+     "name": "《南京条约》",
+     "type": "档案",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "使香港成为英国殖民地的条约文献，有明确名称与年份。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "在1842年第一次鸦片战争之后，香港依照《南京条约》"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u03",
+     "name": "珠江三角洲",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "香港移交时的外销陶瓷设计中心，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "珠江三角洲是外销陶瓷设计中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u04",
+     "name": "外销陶瓷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为异域口味生产、可复制西方风格的可移动瓷器，有明确陈述。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "他们甚至复制西方陶瓷，或对中国风格进行商业调整"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u05",
+     "name": "船具厂、造船厂及制绳厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "1846 年注册的工厂类别集合，非单一法人。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "它们主要是船具厂、造船厂以及制绳厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u06",
+     "name": "港岛消费品（火柴、肥皂、家具和纺织品）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由香港小工厂生产的可移动商品，原文以类别列举。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "包括火柴、肥皂、家具和纺织品"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u07",
+     "name": "马修·弥敦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国殖民总督，组织首届工业艺术展。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "英国殖民总督马修·弥敦（MatthewNathan）爵士"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u08",
+     "name": "香港第一届工业艺术展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1906 年举办、有组织者与展示目的的一次性展会。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "组织了香港第一届工业艺术展"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u09",
+     "name": "中华厂商联合会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1934 年成立，组织工业产品年展。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "这成为中华厂商联合会在1934年成立后组织"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u10",
+     "name": "工业产品年展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由中华厂商联合会组织的年度展会，有前身陈述。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "组织的工业产品年展的前身"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u11",
+     "name": "关伟农",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有出生年、别称、职业经历与报纸任职。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "被称为“月份牌之王”的关伟农（1880-卒年不详)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u12",
+     "name": "香港第一幅五色石版画",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "关伟农制作的可观看印刷品，有「第一幅」陈述。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "制作出香港第一幅五色石版画"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u13",
+     "name": "《南华早报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "香港英文报纸，1911—1915 年关伟农任美术指导。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "香港英文报纸《南华早报》的美术指导"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s14-u14",
+     "name": "港岛产品招贴、标签、商标及包装",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由香港艺术家创作、供本地工厂产品使用的图像集合。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "创作出许多产品的招贴、标签、商标以及包装"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s14-r01",
+     "subject_uid": "ch15-s14-u08",
+     "predicate": "created_by",
+     "object_uid": "ch15-s14-u07",
+     "direction_basis": "原文「1906年，英国殖民总督马修·弥敦爵士组织了香港第一届工业艺术展」。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "组织了香港第一届工业艺术展"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s14-r02",
+     "subject_uid": "ch15-s14-u08",
+     "predicate": "predecessor_of",
+     "object_uid": "ch15-s14-u10",
+     "direction_basis": "原文「这成为中华厂商联合会……组织的工业产品年展的前身」。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "组织的工业产品年展的前身"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s14-r03",
+     "subject_uid": "ch15-s14-u11",
+     "predicate": "associated_institution",
+     "object_uid": "ch15-s14-u13",
+     "direction_basis": "原文「在1911年又成为香港英文报纸《南华早报》的美术指导，直至1915年卸任」。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "香港英文报纸《南华早报》的美术指导"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s14-r04",
+     "subject_uid": "ch15-s14-u12",
+     "predicate": "created_by",
+     "object_uid": "ch15-s14-u11",
+     "direction_basis": "原文「他以版画为业，制作出香港第一幅五色石版画」。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "制作出香港第一幅五色石版画"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s14-r05",
+     "subject_uid": "ch15-s14-u04",
+     "predicate": "located_at",
+     "object_uid": "ch15-s14-u03",
+     "direction_basis": "原文「珠江三角洲是外销陶瓷设计中心」。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "珠江三角洲是外销陶瓷设计中心"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节详述关伟农的五色石版画与招贴、标签、包装，但工作单 figures 为空，未登记任何图证。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "制作出香港第一幅五色石版画"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「中国工匠」「香港艺术家」以职业群体身份承担生产陈述，15 类无社会角色／职业类型。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "中国工匠已经对生产满足各种异域口味的瓷器十分在行"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「月份牌之王」是关伟农的别称，正文未说明该称号与内地「月份牌」画作是否同一类型。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "被称为“月份牌之王”的关伟农"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L292「关伟农（1880-卒年不详)」缺连接号且括号不配对；L294 的句子跨行到「的，以药品居多。」才结束。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "关伟农（1880-卒年不详)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s15",
+   "title": "奥斯曼土耳其帝国和阿拉伯 世界",
+   "heading_line": 296,
+   "span": [
+    296,
+    326
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s15-u01",
+     "name": "奥斯曼帝国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "帝国作为政治体有工业下降、现代化政策与战争陈述。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "到了18世纪后期，奥斯曼工业已举步维艰"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u02",
+     "name": "穆罕默德二世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1808—1839 年统治，推动中央集权与军事现代化。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "穆罕默德自1808年至1839年统治该国"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u03",
+     "name": "穆罕默德·阿里帕夏",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1805 年夺取埃及权力并领导改革。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "穆罕默德·阿里帕夏（MuhammadAliPasha,17691849年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u04",
+     "name": "埃及",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文说其宣布脱离奥斯曼帝国独立；地点读法也成立。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "他宣布脱离奥斯曼帝国正式独立"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u05",
+     "name": "丝绸织造厂、制毯厂及棉纺厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被点名的产业类别，原文说是个人创建的结果，未给单一法人。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "例如丝绸织造厂、制毯厂以及棉纺厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u06",
+     "name": "英国人",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以人群身份提供建议与技术支持，无固定组织边界。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "在英国人的建议和技术支持之下"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u07",
+     "name": "现代蒸汽船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可航行的船只，用于取代老旧帆船。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "以现代蒸汽船取代海军的老旧帆船的过程"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u08",
+     "name": "老旧帆船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被现代蒸汽船取代的对象，原文未描述其本身。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "以现代蒸汽船取代海军的老旧帆船的过程"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u09",
+     "name": "被服厂（1827）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1827 年开张、生产制服鞋类餐具盒的新式工厂。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "一家被服厂在1827年开张了"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u10",
+     "name": "土耳其毡帽厂（1835，伊兹密尔）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1835 年建于伊兹密尔，使传统帽类生产机械化。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "一家土耳其毡帽厂在伊兹密尔建立起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u11",
+     "name": "伊兹密尔",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "毡帽厂与铸炮厂所在地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "一家土耳其毡帽厂在伊兹密尔建立起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u12",
+     "name": "铸炮厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "生产维修加农炮、迫击炮、炮车、地雷和炮弹的工厂。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "一家新建的铸炮厂也成为加农炮、迫击炮、炮车、地雷和炮弹的生产和维修基地"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u13",
+     "name": "现代枪炮工厂（多玛巴切）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在多玛巴切建立、生产枪炮与其他武器的工厂。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "土耳其人建立了一家现代枪炮工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u14",
+     "name": "克里米亚战争",
+     "type": "事件",
+     "type_id": "event",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有结束年份、参战方与引入电报后果的一次性战争。",
+     "evidence": [
+      {
+       "line": 304,
+       "quote": "1856年，克里米亚战争结束"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u15",
+     "name": "铁路建设（1856起）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被建设、可使用的交通设施网络；作为系统工程与事件边界不清。",
+     "evidence": [
+      {
+       "line": 304,
+       "quote": "奥斯曼帝国政府开始了野心勃勃的铁路建设"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u16",
+     "name": "阿卜杜拉哈米德二世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：苏丹，提速铁路建设并禁用私人电报。",
+     "evidence": [
+      {
+       "line": 304,
+       "quote": "但在80年代后期被苏丹阿卜杜拉哈米德二世提速"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u17",
+     "name": "塞缪尔·莫尔斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：电报的发明者，原文点名。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "塞缪尔·莫尔斯（Samuel Morse)发明的电报"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u18",
+     "name": "电报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被发明、可操作的通信设备，有战争引入与行业化陈述。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "塞缪尔·莫尔斯（Samuel Morse)发明的电报"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u19",
+     "name": "土耳其文字电报机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为发送非拉丁文字而设计的可操作机器，有明确陈述。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "人们设计出一架土耳其文字的电报机，用以发送非拉丁文字"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u20",
+     "name": "实验性电报机构（1881）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1881 年设立于伊斯坦布尔，用作邮政服务。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "1881年，伊斯坦布尔设立了实验性电报机构"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u21",
+     "name": "纳尔吉尔（水烟管）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由多部分组成、由专业工匠制作并在当地销售的可移动器物，图 15.09 有图证。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "纳尔吉尔是由好几部分组成的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u22",
+     "name": "咖啡馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可进入的城市空间，人们在此吸水烟，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "在19世纪布满土耳其城市的咖啡馆里吸着这种水烟"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u23",
+     "name": "辛格公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "美国公司，生产廉价缝纫机并以分期付款销售。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "美国辛格公司生产的廉价缝纫机出口到这里"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u24",
+     "name": "廉价缝纫机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产、可移动、以分期付款销售的机器，促成国内产业。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "美国辛格公司生产的廉价缝纫机出口到这里"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u25",
+     "name": "土耳其织毯",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "批量生产、由机器毛纱与合成染料制作的可观看织物，有出口陈述。",
+     "evidence": [
+      {
+       "line": 319,
+       "quote": "但大多数毯子实际上是批量生产的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u26",
+     "name": "东方织毯公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1897 年由几个商人在伊兹密尔创立，专事纺纱、印染与结边。",
+     "evidence": [
+      {
+       "line": 319,
+       "quote": "几个商人在1897年联手创立了东方织毯公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u27",
+     "name": "华托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其油画图像被土耳其织毯普遍抄袭。",
+     "evidence": [
+      {
+       "line": 319,
+       "quote": "尤以华托的画最为流行"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u28",
+     "name": "1867年巴黎世界博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份、地点、奥斯曼参展布置与评论的一次性展会。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "为参加1867年巴黎世界博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u29",
+     "name": "三种学术性刊物",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "奥斯曼政府为参展出版，原文未列刊名。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "奥斯曼政府出版了三种学术性刊物"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u30",
+     "name": "希波吕忒·戈蒂埃",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法国评论家，参观并评论博览会东方区。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "一位名叫希波吕忒·戈蒂埃(Hippolyte Gautier）的法国评论家"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u31",
+     "name": "艾哈迈德·扎基",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：埃及知识分子，哀叹展览缺少工业商业展示。",
+     "evidence": [
+      {
+       "line": 323,
+       "quote": "一位名为艾哈迈德·扎基（Ahmad Zaki）的埃及知识分子"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u32",
+     "name": "1863年奥斯曼博览会（伊斯坦布尔）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1863 年举办、展现经济实力并探索发展战略的一次性展会。",
+     "evidence": [
+      {
+       "line": 325,
+       "quote": "1863年，奥斯曼博览会在伊斯坦布尔举办"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s15-u33",
+     "name": "伊斯坦布尔农工展（1893）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1893 年开始筹划、因 1894 年地震无限期取消的展会。",
+     "evidence": [
+      {
+       "line": 325,
+       "quote": "即伊斯坦布尔农工展"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s15-r01",
+     "subject_uid": "ch15-s15-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s15-u02",
+     "direction_basis": "原文「奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程」，统治者为影响方。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r02",
+     "subject_uid": "ch15-s15-u07",
+     "predicate": "replaces",
+     "object_uid": "ch15-s15-u08",
+     "direction_basis": "原文「以现代蒸汽船取代海军的老旧帆船的过程」。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "以现代蒸汽船取代海军的老旧帆船的过程"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r03",
+     "subject_uid": "ch15-s15-u09",
+     "predicate": "created_by",
+     "object_uid": "ch15-s15-u02",
+     "direction_basis": "原文「他还创建了一些新型工厂……一家被服厂在1827年开张了」。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "他还创建了一些新型工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r04",
+     "subject_uid": "ch15-s15-u10",
+     "predicate": "located_at",
+     "object_uid": "ch15-s15-u11",
+     "direction_basis": "原文「1835年，一家土耳其毡帽厂在伊兹密尔建立起来」。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "一家土耳其毡帽厂在伊兹密尔建立起来"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r05",
+     "subject_uid": "ch15-s15-u18",
+     "predicate": "created_by",
+     "object_uid": "ch15-s15-u17",
+     "direction_basis": "原文「塞缪尔·莫尔斯发明的电报」。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "塞缪尔·莫尔斯（Samuel Morse)发明的电报"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r06",
+     "subject_uid": "ch15-s15-u19",
+     "predicate": "variant_of",
+     "object_uid": "ch15-s15-u18",
+     "direction_basis": "原文「人们设计出一架土耳其文字的电报机，用以发送非拉丁文字」，以原电报为基础改造。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "人们设计出一架土耳其文字的电报机，用以发送非拉丁文字"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r07",
+     "subject_uid": "ch15-s15-u24",
+     "predicate": "created_by",
+     "object_uid": "ch15-s15-u23",
+     "direction_basis": "原文「美国辛格公司生产的廉价缝纫机出口到这里」。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "美国辛格公司生产的廉价缝纫机出口到这里"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r08",
+     "subject_uid": "ch15-s15-u26",
+     "predicate": "derived_from",
+     "object_uid": "ch15-s15-u28",
+     "direction_basis": "原文「抄袭欧洲油画图像是很普遍的，尤以华托的画最为流行」。",
+     "evidence": [
+      {
+       "line": 319,
+       "quote": "而抄袭欧洲油画图像是很普遍的，尤以华托的画最为流行"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r09",
+     "subject_uid": "ch15-s15-u27",
+     "predicate": "published_by",
+     "object_uid": "ch15-s15-u01",
+     "direction_basis": "原文「为参加1867年巴黎世界博览会，奥斯曼政府出版了三种学术性刊物」。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "奥斯曼政府出版了三种学术性刊物"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s15-r10",
+     "subject_uid": "ch15-s15-u30",
+     "predicate": "commentator_on",
+     "object_uid": "ch15-s15-u27",
+     "direction_basis": "原文「一位名叫希波吕忒·戈蒂埃的法国评论家参观了博览会东方区的奥斯曼展品……他盛赞工业展品的缺位」，评论者为主语。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "他盛赞工业展品的缺位"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s15-f01",
+     "caption_no": "15.09",
+     "caption_line": 317,
+     "caption_quote": "图15.09：吸纳尔吉尔(水烟管)的男子，1900年左右。版权信息：Library of Congress， LC-M32-1310",
+     "image": "images/ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+     "shows": "图注标明「吸纳尔吉尔(水烟管)的男子，1900年左右」，对应「19世纪去土耳其旅行的人常常将使用纳尔吉尔的经历视为其访问过程中的大事情」。",
+     "linked_uids": [
+      "ch15-s15-u20",
+      "ch15-s15-u21"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "「穆罕默德二世」与「穆罕默德·阿里帕夏」是两位不同统治者，原文前者的译名与常见译法有出入；不据外部知识改写。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "穆罕默德自1808年至1839年统治该国"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「外籍工作人员包括绘图员、模型工、蒸汽工程师以及造船师」是职业集合，15 类无社会角色类型；不立为人物或机构单元。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "外籍工作人员包括绘图员、模型工、蒸汽工程师以及造船师"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「织毯业」「雨伞装配业」「成衣产业」是产业门类，既非单一机构也非工序，15 类无对应类型。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "包括部件来自欧洲的雨伞装配业"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「铁路建设」在原文中既指工程产物又指政府政策过程，作品与事件边界不清，故标 pending。",
+     "evidence": [
+      {
+       "line": 304,
+       "quote": "奥斯曼帝国政府开始了野心勃勃的铁路建设"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "戈蒂埃「你身处冥思静虑的境界；禅悦优先于实用」是评论家的东方主义式赞语，原文引述而非作者结论。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "禅悦优先于实用，诗性融于存在之微"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L321 引文开头有中文引号而结尾缺闭合引号；L300「17691849年」亦缺连接号，均为转写残缺。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "穆罕默德·阿里帕夏（MuhammadAliPasha,17691849年)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s16",
+   "title": "印刷、期刊和书法",
+   "heading_line": 327,
+   "span": [
+    327,
+    351
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s16-u01",
+     "name": "拿破仑",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：入侵埃及并带去印刷机与学者。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "1798年，拿破仑入侵埃及"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u02",
+     "name": "Congregatio de Propaganda Fide",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的传教机构，拿破仑从其处带走印刷机。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "Congregatio de PropagandaFide随军带去了几台印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u03",
+     "name": "印刷机（阿、希、法文字体）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "随军带走的可操作机器，配有四种文字字体陈述。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "连同阿拉伯文、希腊文和法文字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u04",
+     "name": "埃及学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "学者工作的新建机构，产出《描述埃及》。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "他们在新建的埃及学院工作"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u05",
+     "name": "《描述埃及》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "20 卷巨著，有出版年数、插图数量与参与者陈述。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "名为《描述埃及》(Description de l'Égypte)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u06",
+     "name": "《埃及十年》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在埃及出版的法文文学期刊，有出版周期陈述。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "《埃及十年》(La DecadeÉgyptienne)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u07",
+     "name": "《埃及邮报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在埃及出版的法文政治期刊，每十天为占领军出版一次。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "《埃及邮报》(Courrier de l'Ègypte)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u08",
+     "name": "马克·奥里尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：拿破仑御用印刷商，掌管两份刊物出版。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "马克·奥里尔（Marc Aurel，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u09",
+     "name": "国家印刷局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "拿破仑建立、刊印两份法文刊物的印刷机构。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "该印刷局是拿破仑在他和他的军队于1801年离开埃及之前建立的"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u10",
+     "name": "穆罕默德·阿里帕夏",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：创立布拉奇印刷所，推动现代化计划。",
+     "evidence": [
+      {
+       "line": 333,
+       "quote": "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u11",
+     "name": "布拉奇印刷所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1820 年创立，1822—1842 年出版 243 种阿拉伯语图书。",
+     "evidence": [
+      {
+       "line": 333,
+       "quote": "自1822年至1842年，布拉奇印刷所共以阿拉伯语出版了243种图书"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u12",
+     "name": "尼古拉斯·穆萨卡比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：赴意大利学习印刷，回国后任印刷所经理。",
+     "evidence": [
+      {
+       "line": 333,
+       "quote": "尼古拉斯·穆萨卡比（Nicolas Musabiki，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u13",
+     "name": "奥斯曼·诺罗·丁",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：布拉奇印刷所第一任总监。",
+     "evidence": [
+      {
+       "line": 333,
+       "quote": "第一任总监是奥斯曼·诺罗·丁（Uthman Noral-Din，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u14",
+     "name": "《政府公报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "第一份阿拉伯语报纸，1828 年在埃及开始发行。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "第一份阿拉伯语报纸名为《政府公报》(al'Waqai al-Misriyyah)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u15",
+     "name": "Rifa’a Bey Rafi’al-Tahtawi",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1836 年创立翻译学校并督导翻译。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "Rifa’a Bey Rafi’al-Tahtawi（1801—1873年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u16",
+     "name": "翻译学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1836 年创立，校长督导 2000 多本书的阿拉伯语翻译。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "于1836创立了一所翻译学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u17",
+     "name": "Abou Naddara: Organe de la Jeunesse d'Egypte",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1877 年出版的第一本带漫画阿拉伯语杂志，有编辑与打压陈述。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "第一本带有漫画的阿拉伯语杂志Abou Naddara"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u18",
+     "name": "Yaqub Sanu",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有生卒年与别名，是杂志编辑、剧作家、记者。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "它的编辑是 Yaqub Sanu(1839—1912年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u19",
+     "name": "《女子公报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "廉价的妇女画报范例，有促销土耳其产品的陈述。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "例如《女子公报》（HanimlaraMahsus Gazete)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u20",
+     "name": "伊丽莎白·弗赖尔森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，其对这些杂志的判断被引用。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "历史学家伊丽莎白·弗赖尔森(Elizabeth Frierson)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u21",
+     "name": "levhas",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "书写铭文的纸张，可悬挂于清真寺、家里和商业场所。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "在称为levhas的纸张上书写悬挂在清真寺、家里和商业场所的铭文"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u22",
+     "name": "誊写手稿",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由书法家誊写的文献，因印刷扩张而需求减少；作为类别边界不清。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "这大大减少了对于誊写手稿的书法家的需求"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u23",
+     "name": "简化土耳其书面语运动",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文点名的语言改革取向，与读物发行量增加相伴相生。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "简化土耳其书面语的运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u24",
+     "name": "Kadiaskar Mustafa Izzet Effendi",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：19 世纪土耳其书法大师之一，有生卒年。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "Kadiaskar MustafaIzzet Effendi"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u25",
+     "name": "Mehmed Şefik Bey",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：19 世纪土耳其书法大师之一，有生卒年。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "Mehmed ŞefikBey(18191880 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s16-u26",
+     "name": "Sami Efendi",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：19 世纪土耳其书法大师之一，有生卒年。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "Sami Efendi(18371914年）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s16-r01",
+     "subject_uid": "ch15-s16-u05",
+     "predicate": "created_by",
+     "object_uid": "ch15-s16-u04",
+     "direction_basis": "原文「他们在新建的埃及学院工作，做出了一份关于埃及的自然和文化现象的详细记述……名为《描述埃及》」。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "他们在新建的埃及学院工作"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s16-r02",
+     "subject_uid": "ch15-s16-u06",
+     "predicate": "published_by",
+     "object_uid": "ch15-s16-u09",
+     "direction_basis": "原文「它们都是在国家印刷局刊印的」。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "它们都是在国家印刷局刊印的"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s16-r03",
+     "subject_uid": "ch15-s16-u09",
+     "predicate": "created_by",
+     "object_uid": "ch15-s16-u08",
+     "direction_basis": "原文「该印刷局是拿破仑在他和他的军队于1801年离开埃及之前建立的」。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "该印刷局是拿破仑在他和他的军队于1801年离开埃及之前建立的"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s16-r04",
+     "subject_uid": "ch15-s16-u11",
+     "predicate": "created_by",
+     "object_uid": "ch15-s16-u10",
+     "direction_basis": "原文「穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所」。",
+     "evidence": [
+      {
+       "line": 333,
+       "quote": "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s16-r05",
+     "subject_uid": "ch15-s16-u11",
+     "predicate": "operated_by",
+     "object_uid": "ch15-s16-u12",
+     "direction_basis": "原文「穆氏回国以后，穆罕默德·阿里就任命他为印刷所的经理」。",
+     "evidence": [
+      {
+       "line": 333,
+       "quote": "穆氏回国以后，穆罕默德·阿里就任命他为印刷所的经理"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s16-r06",
+     "subject_uid": "ch15-s16-u16",
+     "predicate": "created_by",
+     "object_uid": "ch15-s16-u15",
+     "direction_basis": "原文「Rifa’a Bey Rafi’al-Tahtawi……于1836创立了一所翻译学校，他担任校长」。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "于1836创立了一所翻译学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s16-r07",
+     "subject_uid": "ch15-s16-u17",
+     "predicate": null,
+     "object_uid": "ch15-s16-u18",
+     "direction_basis": "原文「它的编辑是 Yaqub Sanu」，编辑身份与杂志的关系无 edited_by 正式谓词。",
+     "evidence": [
+      {
+       "line": 335,
+       "quote": "它的编辑是 Yaqub Sanu"
+      }
+     ],
+     "predicate_gap_note": "67 条谓词里有 publisher_of、commentary_by，但无 editor_of／edited_by，不挪用。"
+    },
+    {
+     "rid": "ch15-s16-r08",
+     "subject_uid": "ch15-s16-u23",
+     "predicate": null,
+     "object_uid": "ch15-s16-u01",
+     "direction_basis": "原文「读物发行量的增加与简化土耳其书面语的运动相伴相生」，只说伴随，未给因果方向。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "读物发行量的增加与简化土耳其书面语的运动相伴相生"
+      }
+     ],
+     "predicate_gap_note": "「相伴相生」非因果、非时间先后，受控表无 correlates_with 谓词。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch15-s16-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+     "shows": "无图注图像，图旁有法文图版标题「VCE DU SPHINX ET DE LA SECONDE PYRAMIDE」，对应《描述埃及》「3000多幅黑白及彩色插图」中的狮身人面像图版。",
+     "linked_uids": [
+      "ch15-s16-u05"
+     ]
+    },
+    {
+     "fid": "ch15-s16-f02",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+     "shows": "第二幅无图注图像夹在土耳其语简化叙述之间，图旁仅有转写符号串「-()」，不足以确认所绘内容。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "L329 正文内嵌入了本应属于图 15.10 的图注与版权信息（「埃及学院也图15.10：《描述埃及》……」），工作单 figures 未单列该条。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "埃及学院也图15.10：《描述埃及》"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L346「ーと小リーとーハーロンーークとーンーー波斯语词汇。」为 OCR 乱码，不能据此还原原文用词。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "ーンーー波斯语词汇。"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图片 L337 与法文图版标题 L338、图片 L342 与符号串 L344 使正文在 L340 与 L346 之间断裂，图版归属不清。",
+     "evidence": [
+      {
+       "line": 338,
+       "quote": "VCE DU SPHINX ET DE LA SECONDE PYRAMIDE"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「150多位杰出的学者和科学家，包括400名版画家在内的2,000位画家」是职业群体，15 类无角色类型；不立为人物单元。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "包括400名版画家在内的2,000位画家"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「历史学家伊丽莎白·弗赖尔森把这些杂志看作对于无处不在的欧洲制造商的一种抵触」是学者解释，不作作者定论。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "历史学家伊丽莎白·弗赖尔森(Elizabeth Frierson)把这些杂志看作"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch15-s17",
+   "title": "波斯",
+   "heading_line": 352,
+   "span": [
+    352,
+    357
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch15-s17-u01",
+     "name": "波斯",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以国家整体说其现代化始于 19 世纪中叶；地点读法亦成立。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "波斯的现代化始于19世纪中叶"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u02",
+     "name": "恺加王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有明确统治起止年（1794—1924）的王朝。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "恺加王朝自1794年开始统治波斯，直至1924年结束"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u03",
+     "name": "纳歇尔-丁国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：认同西方科学、技术与教育方法的国王。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "纳歇尔-丁国王认同西方的科学、技术以及教育方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u04",
+     "name": "阿米尔·卡比尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：首相，建立两所学校并实施改革。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "他的首相阿米尔·卡比尔（AmirKabir）"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u05",
+     "name": "Dar-al Fonoun（波斯第一所现代化大学）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由卡比尔建立，原文明确其为波斯第一所现代化大学。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "建立了Dar-al Fonoun，即波斯第一所现代化大学"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u06",
+     "name": "工艺技术学校（Majma’-e Dar-al-Sanayeh）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卡比尔开设的第二所学校，可教授传统与现代工艺技术。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "第二所学校—工艺技术学校(Majma’-e Dar-al-Sanayeh)"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u07",
+     "name": "德黑兰商贸市场",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被建立的市场场所；原文未描述建筑形态，亦可读作机构。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "鼓励国外贸易和建立德黑兰商贸市场"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u08",
+     "name": "德黑兰",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "商贸市场所在城市，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "建立德黑兰商贸市场"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u09",
+     "name": "传统陶瓷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可使用的器物，质量下降有明确陈述。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "传统陶瓷的质量有所下降"
+      }
+     ]
+    },
+    {
+     "uid": "ch15-s17-u10",
+     "name": "欧洲和亚洲的廉价工业陶瓷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "进口的可移动制品，泛滥导致本地陶瓷质量下降。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "来自于欧洲和亚洲的廉价工业陶瓷的泛滥"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch15-s17-r01",
+     "subject_uid": "ch15-s17-u05",
+     "predicate": "created_by",
+     "object_uid": "ch15-s17-u04",
+     "direction_basis": "原文「他的首相阿米尔·卡比尔建立了Dar-al Fonoun」。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "他的首相阿米尔·卡比尔（AmirKabir）建立了Dar-al Fonoun"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s17-r02",
+     "subject_uid": "ch15-s17-u06",
+     "predicate": "created_by",
+     "object_uid": "ch15-s17-u04",
+     "direction_basis": "原文「卡比尔接着又开设了第二所学校——工艺技术学校」。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "卡比尔接着又开设了第二所学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s17-r03",
+     "subject_uid": "ch15-s17-u09",
+     "predicate": "influenced_by",
+     "object_uid": "ch15-s17-u10",
+     "direction_basis": "原文「传统陶瓷的质量有所下降，这是由于来自于欧洲和亚洲的廉价工业陶瓷的泛滥」。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "传统陶瓷的质量有所下降"
+      }
+     ]
+    },
+    {
+     "rid": "ch15-s17-r04",
+     "subject_uid": "ch15-s17-u06",
+     "predicate": null,
+     "object_uid": "ch15-s17-u05",
+     "direction_basis": "原文「卡比尔接着又开设了第二所学校」，只给出先后顺序，未说替代、派生或包含。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "第二所学校—工艺技术学校(Majma’-e Dar-al-Sanayeh)"
+      }
+     ],
+     "predicate_gap_note": "「第二所」这种序号关系在受控谓词里无条目，不能硬塞 successor_of。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本小节涉及现代化大学、工艺技术学校与陶瓷质量变化，但工作单 figures 为空，未登记图证。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "传统陶瓷的质量有所下降"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "正文在 L356「在视觉艺术领域，欧洲的影响起到了积极作」处截断，句子未完，后续转写缺失。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "在视觉艺术领域，欧洲的影响起到了积极作"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「波斯」既可指地点也可指政治主体；原文以国家现代化为陈述对象，故取政治主体并标 pending。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "波斯的现代化始于19世纪中叶"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「德黑兰商贸市场」既可读作可进入的建筑场所，也可读作经营机构；原文只说「建立」，故取建筑并标 pending。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "建立德黑兰商贸市场"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

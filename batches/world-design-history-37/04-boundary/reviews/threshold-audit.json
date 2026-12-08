@@ -1,0 +1,472 @@
+{
+  "generated_at": "2026-12-07 20:31:41",
+  "scope": "五类门槛的机械核算。命中只表示可进入再评估，不等于转正、实施或建边。",
+  "new_type": {
+    "threshold": "新类型/子类：先入 Other 池，攒够同类再涌现，不得为单个案例新增",
+    "anchor": {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 535,
+      "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |"
+    },
+    "observed_pending": 4,
+    "observed_reject_mention": 3,
+    "objects_without_type": 7,
+    "candidate_count": 0,
+    "promoted_count": 0,
+    "met": false,
+    "verdict": "no_new_type_candidate",
+    "reason": "pending / reject 对象是证据不足或仅提及（mention），不是『现有类型无法表达』；且手册 L535 明令不得为单个案例新增类型。这批对象入 Other 池，不删除、可复活。",
+    "catalog_ref": {
+      "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+      "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+      "line": 1,
+      "quote": "{\"name\": \"刘既漂\", \"type\": \"人物\", \"role\": \"actor\", \"decision\": \"admit\", \"ku_id\": \"units/persons/liu-jipiao\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"论文记载，刘既漂于1918至1927年间在法国求学。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 71, \"quote\": \"From 1918 to 1927, he studied in France, where he graduated from the Université",
+      "key": "decision",
+      "value": "admit"
+    }
+  },
+  "field": {
+    "threshold": "字段缺口：攒够 ≥5 个对象再转正",
+    "anchor": {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 536,
+      "quote": "| 字段缺口 | 进字段候选池，攒够 ≥5 个对象再转正 |"
+    },
+    "observed": "真实批次卡使用中文内容分组（描述／知识主体／来源语境／关系）与 frontmatter 键，未写出新的 ASCII 机器字段名；第一步 FieldSpec 也未登记这些中文分组。",
+    "sample_ref": {
+      "path": "my-agent/02-units/batches/ArtDeco-KU/03-knowledge/units/buildings/china-pavilion-1925.md",
+      "sha256": "776574e2173b5b37e7c7326ef972b9b0b0cb1122b3511ba99e7e00fa05ba4c84",
+      "line": 24,
+      "quote": "## 知识主体",
+      "key": "section",
+      "value": "知识主体",
+      "match_count": 1
+    },
+    "candidate_count": 0,
+    "promoted_count": 0,
+    "met": false,
+    "verdict": "no_field_candidate",
+    "reason": "这是已有卡的表达格式，不是『某类对象反复缺少字段』的证据；本步不把中文分组擅自转成机器字段名，也不新增字段。"
+  },
+  "predicate": {
+    "threshold": "谓词缺口：攒够 ≥5 条或跨 3 来源再评估",
+    "anchor": {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 537,
+      "quote": "| 谓词缺口 | 进候选关系池，攒够 ≥5 条或跨 3 来源再评估 |"
+    },
+    "observed_relation_candidates": 11,
+    "distinct_source_readings": 8,
+    "rows": [
+      {
+        "source_reading": "设计",
+        "record_count": 3,
+        "independence_groups": [
+          "book_AD05",
+          "book_AD06",
+          "book_AD10"
+        ],
+        "distinct_source_groups": 3,
+        "meets_5_records": false,
+        "meets_3_sources": true,
+        "threshold_met_for_reassessment": true,
+        "status": "reassessment_only",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 5,
+          "quote": "{\"subject\": \"units/persons/schoemaker\", \"object\": \"units/buildings/de-majestic\", \"source_reading\": \"设计\", \"verdict\": \"pending\", \"source_id\": \"AD05\", \"location\": \"L53\", \"original_quote\": \"De Majestic was designed by C.P. Wolff Schoemaker in 1925.\", \"reason\": \"原文可定位，本批未取得 KDS 完整谓词、方向与端点类型约束。\"}",
+          "key": "source_reading",
+          "value": "设计"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "共同创办",
+        "record_count": 2,
+        "independence_groups": [
+          "book_AD04"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 3,
+          "quote": "{\"subject\": \"units/persons/lin-fengmian\", \"object\": \"units/institutions/hangzhou-academy\", \"source_reading\": \"共同创办\", \"verdict\": \"pending\", \"source_id\": \"AD04\", \"location\": \"L116\", \"original_quote\": \"In 1928, Lin Fengmian, together with Liu Jipiao, founded the Hangzhou National Academy of Art (now Ch",
+          "key": "source_reading",
+          "value": "共同创办"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "任建筑师兼总监",
+        "record_count": 1,
+        "independence_groups": [
+          "book_AD04"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 1,
+          "quote": "{\"subject\": \"units/persons/liu-jipiao\", \"object\": \"units/buildings/china-pavilion-1925\", \"source_reading\": \"任建筑师兼总监\", \"verdict\": \"pending\", \"source_id\": \"AD04\", \"location\": \"L118\", \"original_quote\": \"served as the architect and general director of the Chinese pavilion at the 1925 Exposition Internat",
+          "key": "source_reading",
+          "value": "任建筑师兼总监"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "任总设计师",
+        "record_count": 1,
+        "independence_groups": [
+          "book_AD01"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 2,
+          "quote": "{\"subject\": \"units/persons/liu-jipiao\", \"object\": \"units/events/west-lake-1929\", \"source_reading\": \"任总设计师\", \"verdict\": \"pending\", \"source_id\": \"AD01\", \"location\": \"L129\", \"original_quote\": \"As the chief designer, Liu Jipiao not only collaborated with Li Zongkan (李宗侃) on the design of the exposition’",
+          "key": "source_reading",
+          "value": "任总设计师"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "创作",
+        "record_count": 1,
+        "independence_groups": [
+          "book_AD13"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 8,
+          "quote": "{\"subject\": \"units/persons/apsitis\", \"object\": \"units/works/near-opera\", \"source_reading\": \"创作\", \"verdict\": \"pending\", \"source_id\": \"AD13\", \"location\": \"L55\", \"original_quote\": \"It is an aquarelle of Aleksandrs Apsītis (1880–1942) called Near the Opera.\", \"reason\": \"原文可定位，本批未取得 KDS 完整谓词、方向与端点类型约束。\"}",
+          "key": "source_reading",
+          "value": "创作"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "创作（图注署名）",
+        "record_count": 1,
+        "independence_groups": [
+          "book_AD17"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 9,
+          "quote": "{\"subject\": \"units/persons/ruhlmann\", \"object\": \"units/works/ruhlmann-cabinet\", \"source_reading\": \"创作（图注署名）\", \"verdict\": \"pending\", \"source_id\": \"AD17\", \"location\": \"PDF p.89 · L1875\", \"original_quote\": \"Emile-Jacques Ruhlmann, Kabin (1926)\", \"reason\": \"原文可定位，本批未取得 KDS 完整谓词、方向与端点类型约束。\"}",
+          "key": "source_reading",
+          "value": "创作（图注署名）"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "用作该刊封面",
+        "record_count": 1,
+        "independence_groups": [
+          "homziak_lviv"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 11,
+          "quote": "{\"subject\": \"units/works/novakhata-1934\", \"object\": \"units/publications/nova-khata\", \"source_reading\": \"用作该刊封面\", \"verdict\": \"pending\", \"source_id\": \"AD11\", \"location\": \"L91\", \"original_quote\": \"Обкладинка літературно-мистецького ілюстрованого журналу для жінок «Нова хата». Автор Галина Мазепа. Львів",
+          "key": "source_reading",
+          "value": "用作该刊封面"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      },
+      {
+        "source_reading": "用作该期封面",
+        "record_count": 1,
+        "independence_groups": [
+          "homziak_lviv"
+        ],
+        "distinct_source_groups": 1,
+        "meets_5_records": false,
+        "meets_3_sources": false,
+        "threshold_met_for_reassessment": false,
+        "status": "accumulating",
+        "promoted": false,
+        "first_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/relation-candidates.jsonl",
+          "sha256": "db60cbc13bff85c284f4bfd1ea3b3c0ad5f927c6e8526bd8655f8fd0c882be84",
+          "line": 10,
+          "quote": "{\"subject\": \"units/works/nova-khata-1929\", \"object\": \"units/publications/nova-khata\", \"source_reading\": \"用作该期封面\", \"verdict\": \"pending\", \"source_id\": \"AD16\", \"location\": \"PDF p.4 · L57\", \"original_quote\": \"on the cover of Nova Khata (1929, no. 1)\", \"reason\": \"原文可定位，本批未取得 KDS 完整谓词、方向与端点类型约束。\"}",
+          "key": "source_reading",
+          "value": "用作该期封面"
+        },
+        "independence_ref": {
+          "path": "my-agent/02-units/batches/ArtDeco-KU/02-sources/registry.yml",
+          "sha256": "971af704096dad9720b097a1d79e053d269d2c1238d3849e8615924a4219687e",
+          "line": 9,
+          "quote": "\"independence_group\": \"book_AD01\",",
+          "key": "independence_group",
+          "value": "book_AD01",
+          "match_count": 1
+        }
+      }
+    ],
+    "reassessment_rows": [
+      "设计"
+    ],
+    "workbench_recheck_line_verbatim": "| 设计 | 3 | 3 | 进入关系复核 | [AD05 L53](逐篇/AD05.md)、[AD06 L27](逐篇/AD06.md)、[AD10 L83](逐篇/AD10.md) |",
+    "workbench_recheck_ref": {
+      "path": "my-agent/03-workflow/实源工作流/runs/879c2e152101d9a2/待复核.md",
+      "sha256": "87e65638554e658a0d8864237f1aeb90f17ff0e0cfb2bdb237655abd2ed46220",
+      "line": 16,
+      "quote": "| 设计 | 3 | 3 | 进入关系复核 | [AD05 L53](逐篇/AD05.md)、[AD06 L27](逐篇/AD06.md)、[AD10 L83](逐篇/AD10.md) |",
+      "key": "row",
+      "value": "设计",
+      "match_count": 1
+    },
+    "selftest_predicate_pool_count": 18,
+    "selftest_pool_ref": {
+      "path": "my-agent/02-units/corpus/gaps.json",
+      "sha256": "6cc254848e9a44ad4f4d1122e71ef9a9524a32b1ceea085ec99f3e6941a75377",
+      "line": 69,
+      "quote": "\"gap_kind\": \"predicate_gaps\",",
+      "key": "gap_kind",
+      "value": "predicate_gaps",
+      "match_count": 1
+    },
+    "selftest_note": "第二步 selftest 的 18 个谓词来自 examples.md 回归夹具，与真实批次不是同一批语料，独立性组不同；本步不合并计数、不借它凑门槛。",
+    "promoted_count": 0,
+    "verdict": "reassessment_only_no_promotion",
+    "reason": "命中 L537 只表示『再评估』；谓词转正还需 Agent 逐条核对端点、方向、原文措辞与用户裁决。副本 evolve-hierarchy L26 亦规定不得由数量阈值自动晋升。"
+  },
+  "discovery_gate": {
+    "threshold": "攒批：新增/修改 KU 攒够 20 个，Agent 触发一次增量发现",
+    "anchor": {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 557,
+      "quote": "**攒批**：新增/修改 KU 攒够 20 个，Agent 触发一次增量发现（只重推理受影响的节点）。"
+    },
+    "admitted_units_in_batch": 56,
+    "numeric_threshold": 20,
+    "count_ge_20": true,
+    "triggered": false,
+    "reason": "计数达到只是可观测量；手册 P7 / L817 要求纯语义推理，副本 evolve-hierarchy L26、L32 明确不得由数量阈值自动晋升、脚本不得自动决定 placement。是否触发一次增量发现由 Agent 判定。",
+    "anchors": [
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 51,
+        "quote": "| P7 | 知识发现靠纯语义推理，涌现不写死 | Topic→Theme→Dimension→Domain |"
+      },
+      {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 817,
+        "quote": "- 纯语义推理，不用聚类算法。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/evolve-hierarchy/SKILL.md",
+        "sha256": "a465c7a412f631a732dfdc2d99f117b75b22d8c22b3ddb0c44bd02ebd5bfe837",
+        "line": 26,
+        "quote": "3. 新 Dimension 与 Domain 分别满足 `01-domain/dimension-registry.md` 和 `01-domain/domain-registry.md`，不得由数量阈值自动晋升。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/06-growth/evolve-hierarchy/SKILL.md",
+        "sha256": "a465c7a412f631a732dfdc2d99f117b75b22d8c22b3ddb0c44bd02ebd5bfe837",
+        "line": 32,
+        "quote": "脚本可计算增量、链接和覆盖率，不得自动决定 Domain、Dimension、Theme、Topic 或 KU placement。`hierarchy_stress_test.py` 默认只输出 JSON 摘要，只有显式 `--queue-output` 才生成语义待审队列。"
+      }
+    ],
+    "catalog_ref": {
+      "path": "my-agent/02-units/batches/ArtDeco-KU/04-processing/catalog.jsonl",
+      "sha256": "659c3dfc84f17c671a3df12cf03318f10a75a493db42728b698c4ce3a0f53d76",
+      "line": 1,
+      "quote": "{\"name\": \"刘既漂\", \"type\": \"人物\", \"role\": \"actor\", \"decision\": \"admit\", \"ku_id\": \"units/persons/liu-jipiao\", \"sources\": [\"AD01\", \"AD04\"], \"basis\": \"论文记载，刘既漂于1918至1927年间在法国求学。\", \"ref\": {\"doc_id\": \"AD01\", \"line\": 71, \"quote\": \"From 1918 to 1927, he studied in France, where he graduated from the Université",
+      "key": "decision",
+      "value": "admit"
+    }
+  },
+  "figure_asset": {
+    "threshold": "新类型/子类：先入 Other 池，攒够同类再涌现，不得为单个案例新增；四套体系均未把示例图列为独立知识元类型（第一步 DIFF-REPORT 观测）",
+    "anchor": {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+      "line": 535,
+      "quote": "| 类型/子类新增 | 先入 Other 池，攒够同类再涌现；不得为单个案例新增 |"
+    },
+    "figure_rows": 527,
+    "figure_kinds": {
+      "image": 161,
+      "caption": 366
+    },
+    "caption_observations": 366,
+    "located_image_references": 0,
+    "unresolved_image_references": 161,
+    "status_ref": {
+      "path": "my-agent/03-workflow/实源工作流/runs/879c2e152101d9a2/status.json",
+      "sha256": "cf736a832ff123f52c3b9caae94dfa6421535150ebc7b935df44c365da77f69d",
+      "line": 14,
+      "quote": "\"unresolved_image_references\": 161,",
+      "key": "unresolved_image_references",
+      "value": 161,
+      "match_count": 1
+    },
+    "classification": "asset_availability_gap_not_type_gap",
+    "new_type_candidates": 0,
+    "promoted_count": 0,
+    "met": false,
+    "reason": "161 条引用缺的是转写目录里的真实图片文件（0 个本地图像引用有对应文件），属资产可用性与路径定位缺口，不是『现有类型/字段无法表达示例图』。不为单个案例新增类型；继续按图示证据资产登记，不造图、不造路径、不造图注。"
+  },
+  "step3_proposals": {
+    "total": 10,
+    "states": {
+      "blocked": 1,
+      "candidate": 5,
+      "needs_evidence": 1,
+      "no_delta": 2,
+      "deferred": 1
+    },
+    "applied": 0,
+    "apply_allowed": 0,
+    "admitted_to_step4_review": 0,
+    "ref": {
+      "path": "my-agent/03-workflow/proposals/CHANGE-PROPOSALS.json",
+      "sha256": "bcdab2d93186cbd3d7e80a5d9b296b34008d65b263a44d0bb065264fb2dc2e2e",
+      "line": 5,
+      "quote": "\"proposal_id\": \"P-01\",",
+      "key": "proposal_id",
+      "value": "P-01",
+      "match_count": 1
+    },
+    "reason": "四步契约第 4 节规定：只有『门槛已达 + Agent 语义复核 + 用户采纳』的提案才进入审查；当前 8 条全部未获授权、可授权 0 条，因此全部留在第三步，不进入本步裁决。",
+    "anchors": [
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/08-inspection/system-review/SKILL.md",
+        "sha256": "1d8e5401a5d88baf6fcc2b59a246e50b36975246971e985c6fdd7c18325434f1",
+        "line": 40,
+        "quote": "6. 用户确认采纳后才路由 `system-upgrade`；本 Skill 不直接写回。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/08-inspection/system-review/SKILL.md",
+        "sha256": "1d8e5401a5d88baf6fcc2b59a246e50b36975246971e985c6fdd7c18325434f1",
+        "line": 73,
+        "quote": "无 findings 是合法结果，但必须说明已审查范围。未经确认不得把建议记为 implemented，也不得自动修改规则、知识或运行状态。"
+      },
+      {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/guards/state-honesty.md",
+        "sha256": "0672e5822c95da0e7bf2e0c50211a9a17ec053b8ab074519ccbabcc981069c24",
+        "line": 23,
+        "quote": "- 禁止把“脚本检查通过”解释为知识成立。"
+      }
+    ]
+  },
+  "total_promoted": 0,
+  "total_new_types": 0,
+  "total_new_fields": 0,
+  "total_new_predicates": 0,
+  "anchors_used": [
+    "R04",
+    "R05",
+    "R06",
+    "R16",
+    "B02",
+    "B04",
+    "B09",
+    "B10",
+    "B11"
+  ]
+}

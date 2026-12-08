@@ -1,0 +1,182 @@
+[
+  {
+    "doc": "AD01",
+    "title": "A Study of Art Déco in the Context of Modern Chinese Design History",
+    "text_sha256": "48edbe04c7fe529ec62173015369436cb64d228db7a89f32ee6f30ddbda9f6ea",
+    "pdf_sha256": "6878d0e395630d82f33ad8aea451ab646cb8ed68c2067731910f38914681def6",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs\\05.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD01.md",
+    "independence_group": "book_AD01"
+  },
+  {
+    "doc": "AD02",
+    "title": "Prosthetic Nostalgia: History and Memory in “Art Deco Napier”",
+    "text_sha256": "e8bd1a4b9b4df1491a1203f15d64bd274a98299e6f6a6e450817fbf94ef43e8e",
+    "pdf_sha256": "61f123cf1163a07d8b372c2319e17ff695bda4123158c22b3cd8350d84aca771",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e01.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD02.md",
+    "independence_group": "book_AD02"
+  },
+  {
+    "doc": "AD03",
+    "title": "MODERNIST HERITAGE OF KARACHI: AN ARCHIVAL OF A COLLECTIVE MEMORY FROM AN ART DECO LENS",
+    "text_sha256": "8391fa2d0af71ca9db86a37e091f2489244bf11b2594cab5979286161f2969ad",
+    "pdf_sha256": "fe6d96a644edcb17e8976bf7c8e63974b91c29ef3440bfbdd922b3b2f62c81d6",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e00.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD03.md",
+    "independence_group": "book_AD03"
+  },
+  {
+    "doc": "AD04",
+    "title": "Adaptations in early 20th-century modern Chinese architecture: The pursuit of a “new architectural style” in Art Deco",
+    "text_sha256": "d549c4890975c2b01643bd8c45dc3990bab859dc95f909464a0e12d02fa62cc2",
+    "pdf_sha256": "bf1cc03f43362a4f5b8ab3f55d112ae24c1fb0638c4b7d9c981766ca6bbd3834",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs\\03.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD04.md",
+    "independence_group": "book_AD04"
+  },
+  {
+    "doc": "AD05",
+    "title": "TROPICAL ART DECO ARCHITECTURE IN BANDUNG 1925 - 1940: HOW GLOBAL ISSUES UNDERGO LOCALIZATION",
+    "text_sha256": "8460df5d2328c5bbb5af0a094cf66c167a12710607031322bea0847bf7c0816a",
+    "pdf_sha256": "a05a2c3fd9c12384e1135a347bb776c7bab2d28a79db890f9f11949366938a6e",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs\\12.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD05.md",
+    "independence_group": "book_AD05"
+  },
+  {
+    "doc": "AD06",
+    "title": "Bulacan capitol building: A reconnaissance survey of art deco heritage structure designed by Arch. Juan M. Arellano",
+    "text_sha256": "e1ad0a6ab03e34856b3c5ccd23f0750b384921ad2898804c5748784f91a61658",
+    "pdf_sha256": "8354f43490a053fb0597cb3200ea29fc5e4483c113ca37c550454d7579005626",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e05.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD06.md",
+    "independence_group": "book_AD06"
+  },
+  {
+    "doc": "AD07",
+    "title": "The Transformation of Early Chinese Comics in the Context of Art Deco",
+    "text_sha256": "dd60b63f068ebd5a22ff8b3d546468f10be6fa4c216462152d70c3bb8fc3df29",
+    "pdf_sha256": "8ee172c7e0b07678ac331b682ee466724e4593236f8bb6e4b7b9107a9ec349fc",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e06.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD07.md",
+    "independence_group": "book_AD07"
+  },
+  {
+    "doc": "AD08",
+    "title": "Langgam Art Deco pada Desain Interior Maison Teraskita Bandung",
+    "text_sha256": "377396328e849d6fa619511d7832b8f7c523e5a682bad57c63ed762702ad03f8",
+    "pdf_sha256": "a2fc8fabe03b7b63816cd4b834078cef343ee6b713c597ceeeb59883823be36c",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e29.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD08.md",
+    "independence_group": "book_AD08"
+  },
+  {
+    "doc": "AD09",
+    "title": "Interior Revitalization of Indonesian National Building Gresik with Art Deco Themed Damar Kurung",
+    "text_sha256": "7a0b372d7b6084de58301f1c51540c3c9ebf2b29c27b6e5101c5d8808bc5a0b7",
+    "pdf_sha256": "1ae61dd1b87fd9c903376ad1a680f98bc6b002afed215891020345578e8debbc",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e32.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD09.md",
+    "independence_group": "book_AD09"
+  },
+  {
+    "doc": "AD10",
+    "title": "Eksplorasi Karakteristik Art deco di Kota Bandung sebagai Inspirasi Desain Interior Lobi Hotel dengan Pendekatan Eklektik",
+    "text_sha256": "e80229f358d45eb6b22a60d0900ddf2d21d88f0bc4d00ffc5b35d45a55ae1060",
+    "pdf_sha256": "46e5f6196ac8e02eb3f00de45b705ea3367e6c8bb3c06f4d17546b443d6f9e04",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e36.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD10.md",
+    "independence_group": "book_AD10"
+  },
+  {
+    "doc": "AD11",
+    "title": "FEMALE FIGURES IN THE ART DECO STYLE: AN ANALYSIS OF GRAPHIC ART IN PERIODICALS FROM LVIV, WESTERN EUROPE, AND THE USA (1919–1939)",
+    "text_sha256": "88fddb6d2789abfab339dca6518a8af89c8e9ac56e35539c5bcf6bbfb5fbc863",
+    "pdf_sha256": "75fbc0405e60efbe3193ec8ff71fecb7f2bb982b86d4f2084183936cfb1f1214",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e09.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD11.md",
+    "independence_group": "homziak_lviv"
+  },
+  {
+    "doc": "AD12",
+    "title": "STUDI LITERATUR : HUBUNGAN SEJARAH PERKEMBANGAN ART DECO DENGAN DUNIA FASHION",
+    "text_sha256": "134a9d7f9ebd1e4a38004392ff927311adf8f72a1693b1ddcab1697bb85a2001",
+    "pdf_sha256": "79d1bd66e8815a040be72a3fec149232387d1a06bba6e52d6ab770de6969ce0d",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e11.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD12.md",
+    "independence_group": "book_AD12"
+  },
+  {
+    "doc": "AD13",
+    "title": "Art Deco in Estonian and Latvian Graphic Design Journals",
+    "text_sha256": "f979cebf87b58d6f6a6175c52d6a123f989536e1e9b2e7d61be5b154b86a5744",
+    "pdf_sha256": "400722c908a623a37982aaf0c3e8928bd121172c2833a5145751698258be8446",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs\\13.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD13.md",
+    "independence_group": "book_AD13"
+  },
+  {
+    "doc": "AD14",
+    "title": "Consuming the image of “Japan” in British Art Deco fashion",
+    "text_sha256": "b3205a600d60b3a3e869605b4609f6b5dccbffa97c6ce48d3bb828ed072976d7",
+    "pdf_sha256": "aaa0a389ff8275dbe292ace0315d749799ea18a869183873df4f74e103ace440",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e12.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD14.md",
+    "independence_group": "book_AD14"
+  },
+  {
+    "doc": "AD15",
+    "title": "Penerapan Gaya Art Deco pada Environmental Graphic Design di SMKN 15 Bandung",
+    "text_sha256": "c3a362297047f14597331ae96ed9c40223ecbda5d54769c3ba3028473dc084e9",
+    "pdf_sha256": "9175b1baf3691506a3eca7c04eec5d72851a096aa7ddfd7cea2d6f51a8c871d1",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e13.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD15.md",
+    "independence_group": "book_AD15"
+  },
+  {
+    "doc": "AD16",
+    "title": "ART DECO IN THE GRAPHICS OF UKRAINIAN PERIODICALS OF LVIV AND EUROPE IN THE INTERWAR PERIOD OF THE 20TH CENTURY: ZOOMORPHIC MOTIFS",
+    "text_sha256": "fd422ee91ec08594ea16d39ea95946419d82422ca286c74873c58cbf28456f0f",
+    "pdf_sha256": "56d2156c705ce1b23e865a85a63cae1c485b15ac6e6f6dd0baff373461117afe",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e14.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD16.md",
+    "independence_group": "homziak_lviv"
+  },
+  {
+    "doc": "AD17",
+    "title": "Mobilya tarihine genel bakış ve art deco",
+    "text_sha256": "e4772c65d180e2475cbf2ea91c8370859260ce7402790eb3c878e60b68325795",
+    "pdf_sha256": "f7346eea568f08e62559c68474710b961b0f7c1b110d1769f213a825a71f924f",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e16.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD17.md",
+    "independence_group": "book_AD17"
+  },
+  {
+    "doc": "AD18",
+    "title": "The Participation of Russian Architects and Sculptors in Making the Art Deco Architecture in Serbia.",
+    "text_sha256": "61f55cf509e8b6fae99145150ebf12807a28bcf4cf9126add5ae554005aa3e7c",
+    "pdf_sha256": "166fbbbd65bd2082812b7b41c6c2d02203b0e94373632a76602ada7c3d50a6a9",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs\\02.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD18.md",
+    "independence_group": "book_AD18"
+  },
+  {
+    "doc": "AD19",
+    "title": "Art Deco: The Period, the Jewelry",
+    "text_sha256": "465ec515dd1db85de76b224aac2fe52f776ce1e43d55a98a47c6bf4b611e3b76",
+    "pdf_sha256": "29ec8923766bbff3e561a56c88972fa818d66da8d74bed7a05db7b7af22beacb",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e17.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD19.md",
+    "independence_group": "book_AD19"
+  },
+  {
+    "doc": "AD20",
+    "title": "Masterpieces of Jeweller's Art in the Egyptian Style Made by Cartier in the Period of Art Deco",
+    "text_sha256": "74438d1092c74c9577b83c2d9ecd560745efd7e289c42984540c0cb26dabebbf",
+    "pdf_sha256": "374fb7e5bfe91f5c0ad2e7d0a23171146d0cb35db165cbeef9132bdc4a500cf1",
+    "pdf": "C:\\Users\\TJW\\WorkBuddy\\automation-2026-12-07-03-43-51\\data\\pdfs_extra\\e19.pdf",
+    "text": "C:\\Users\\TJW\\Desktop\\知识库\\my-agent\\02-units\\batches\\ArtDeco-KU\\02-sources\\AD20.md",
+    "independence_group": "book_AD20"
+  }
+]

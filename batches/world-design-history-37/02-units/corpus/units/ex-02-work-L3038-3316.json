@@ -1,0 +1,3982 @@
+{
+  "unit_id": "ex-02-work-L3038-3316",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 3038,
+    "line_end": 3316,
+    "heading": "圭多·本蒂沃利奥枢机肖像（Portrait of Cardinal Guido Bentivoglio）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 3028,
+      "quote": "### 示例2：圭多·本蒂沃利奥枢机肖像（Portrait of Cardinal Guido Bentivoglio）"
+    },
+    "example_no": 2,
+    "corpus_type": "work",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "圭多·本蒂沃利奥枢机肖像（Portrait of Cardinal Guido Bentivoglio）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3040,
+            "quote": "title: 圭多·本蒂沃利奥枢机肖像（Portrait of Cardinal Guido Bentivoglio）"
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "Portrait of Cardinal Guido Bentivoglio",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3041,
+            "quote": "name_en: Portrait of Cardinal Guido Bentivoglio"
+          }
+        },
+        {
+          "name": "type",
+          "value": "work",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3042,
+            "quote": "type: work"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3043,
+            "quote": "evidence_status: source_backed"
+          }
+        },
+        {
+          "name": "created",
+          "value": "'2026-09-14'",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3069,
+            "quote": "created: '2026-09-14'"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "'2026-09-15'",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3070,
+            "quote": "updated: '2026-09-15'"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "work",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "kds-15",
+          "info-ku-8",
+          "pnp-9",
+          "wf-v4.0-8"
+        ],
+        "unmapped_systems": []
+      },
+      "corpus_type_observation": {
+        "value": "work",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 2729,
+          "quote": "## 艺术作品与设计对象 `work`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3229,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3231,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 范·戴克在罗马受本蒂沃利奥枢机委托绘制的坐姿肖像，现属皮蒂宫帕拉蒂纳画廊。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3233,
+                "quote": "**中文：** 范·戴克在罗马受本蒂沃利奥枢机委托绘制的坐姿肖像，现属皮蒂宫帕拉蒂纳画廊。"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** A seated portrait commissioned from Van Dyck by Cardinal Bentivoglio in Rome, now held by the Galleria Palatina at Palazzo Pitti.",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3235,
+                "quote": "**English:** A seated portrait commissioned from Van Dyck by Cardinal Bentivoglio in Rome, now held by the Galleria Palatina at Palazzo Pitti."
+              }
+            }
+          ]
+        },
+        {
+          "heading": "名称",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3237,
+            "quote": "### 名称"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3239,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "原文名称",
+                "Cardinal Bentivoglio",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3241,
+                "quote": "| 原文名称 | Cardinal Bentivoglio | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "中文名性质",
+                "项目工作译名",
+                "项目命名"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3242,
+                "quote": "| 中文名性质 | 项目工作译名 | 项目命名 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "来源所载信息",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3244,
+            "quote": "### 来源所载信息"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3246,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "图版编号",
+                "04a",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3248,
+                "quote": "| 图版编号 | 04a | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "创作者",
+                "[范·戴克](../persons/van-dyck.md)",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3249,
+                "quote": "| 创作者 | [范·戴克](../persons/van-dyck.md) | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "描绘／纪念对象",
+                "[本蒂沃利奥枢机](../persons/cardinal-bentivoglio.md)",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3250,
+                "quote": "| 描绘／纪念对象 | [本蒂沃利奥枢机](../persons/cardinal-bentivoglio.md) | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "书中位置",
+                "[皮蒂宫](../places/palazzo-pitti.md)",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3251,
+                "quote": "| 书中位置 | [皮蒂宫](../places/palazzo-pitti.md) | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "书中位置",
+                "[佛罗伦萨](../places/florence.md)",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3252,
+                "quote": "| 书中位置 | [佛罗伦萨](../places/florence.md) | S1 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "作品信息",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3254,
+            "quote": "### 作品信息"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3256,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "制作年（OPD、Frick）",
+                "1623",
+                "S2、S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3258,
+                "quote": "| 制作年（OPD、Frick） | 1623 | S2、S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "制作年（ICCD）",
+                "1622–1623",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3259,
+                "quote": "| 制作年（ICCD） | 1622–1623 | S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "材质",
+                "布面油画／Oil on canvas",
+                "S3、S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3260,
+                "quote": "| 材质 | 布面油画／Oil on canvas | S3、S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "尺寸（ICCD、Frick，高×宽）",
+                "195 × 147 cm",
+                "S3、S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3261,
+                "quote": "| 尺寸（ICCD、Frick，高×宽） | 195 × 147 cm | S3、S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "现测尺寸（OPD，高×宽）",
+                "195.8 × 146.6 cm；边缘裁切后的尺寸",
+                "S2，Tecnica esecutiva"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3262,
+                "quote": "| 现测尺寸（OPD，高×宽） | 195.8 × 146.6 cm；边缘裁切后的尺寸 | S2，Tecnica esecutiva |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "委托人",
+                "[圭多·本蒂沃利奥](../persons/cardinal-bentivoglio.md)",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3263,
+                "quote": "| 委托人 | [圭多·本蒂沃利奥](../persons/cardinal-bentivoglio.md) | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "创作地点",
+                "[罗马](../places/rome.md)",
+                "S2、S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3264,
+                "quote": "| 创作地点 | [罗马](../places/rome.md) | S2、S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "库存号",
+                "Palatina 82",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3265,
+                "quote": "| 库存号 | Palatina 82 | S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "国家目录号",
+                "0900129521",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3266,
+                "quote": "| 国家目录号 | 0900129521 | S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "现保管机构",
+                "[帕拉蒂纳画廊](../institutions/galleria-palatina.md)",
+                "S2、S3、S4"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3267,
+                "quote": "| 现保管机构 | [帕拉蒂纳画廊](../institutions/galleria-palatina.md) | S2、S3、S4 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "制作时间（Haskell所引述）",
+                "早期1623年（注释引Bellori、Vaes）",
+                "S1：第2章注3；印刷页48；L212"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3268,
+                "quote": "| 制作时间（Haskell所引述） | 早期1623年（注释引Bellori、Vaes） | S1：第2章注3；印刷页48；L212 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "赠送与流传",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3270,
+            "quote": "### 赠送与流传"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3272,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1653年赠送者",
+                "[安尼巴莱·本蒂沃利奥](../persons/annibale-bentivoglio.md)",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3274,
+                "quote": "| 1653年赠送者 | [安尼巴莱·本蒂沃利奥](../persons/annibale-bentivoglio.md) | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1653年受赠者",
+                "[费迪南多二世·德·美第奇](../persons/ferdinando-ii-de-medici.md)",
+                "S2、S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3275,
+                "quote": "| 1653年受赠者 | [费迪南多二世·德·美第奇](../persons/ferdinando-ii-de-medici.md) | S2、S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1653年安置",
+                "[乌菲齐特里布纳厅](../places/tribuna-uffizi.md)",
+                "S2、S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3276,
+                "quote": "| 1653年安置 | [乌菲齐特里布纳厅](../places/tribuna-uffizi.md) | S2、S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1799年征收前所在地",
+                "[皮蒂宫](../places/palazzo-pitti.md)",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3277,
+                "quote": "| 1799年征收前所在地 | [皮蒂宫](../places/palazzo-pitti.md) | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "1799年转运目的地",
+                "[巴黎](../places/paris.md)",
+                "S2、S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3278,
+                "quote": "| 1799年转运目的地 | [巴黎](../places/paris.md) | S2、S3 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "返还皮蒂宫年份（OPD）",
+                "1815",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3279,
+                "quote": "| 返还皮蒂宫年份（OPD） | 1815 | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "返还年份（ICCD）",
+                "1814；异文",
+                "S3"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3280,
+                "quote": "| 返还年份（ICCD） | 1814；异文 | S3 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "保存状态",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3282,
+            "quote": "### 保存状态"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "字段",
+                "值",
+                "证据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3284,
+                "quote": "| 字段 | 值 | 证据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "支撑物变更",
+                "曾将颜料层转移至其他画布；原始画布已不存",
+                "S2，Tecnica esecutiva、Stato di conservazione"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3286,
+                "quote": "| 支撑物变更 | 曾将颜料层转移至其他画布；原始画布已不存 | S2，Tecnica esecutiva、Stato di conservazione |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3288,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        },
+        {
+          "heading": "身份与外部链接",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3290,
+            "quote": "### 身份与外部链接"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "[ICCD 0900129521／Palatina 82](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521)（S3，馆藏身份）；[OPD GR13382（ex7505）](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)（S2，修复档案标识）；[Frick作品展签](https://www.frick.org/exhibitions/van_dyck/15)（S4）。",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 3292,
+                "quote": "[ICCD 0900129521／Palatina 82](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521)（S3，馆藏身份）；[OPD GR13382（ex7505）](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)（S2，修复档案标识）；[Frick作品展签](https://www.frick.org/exhibitions/van_dyck/15)（S4）。"
+              }
+            }
+          ]
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3239,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "原文名称",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3241,
+            "quote": "| 原文名称 | Cardinal Bentivoglio | S1 |"
+          }
+        },
+        {
+          "label": "中文名性质",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3242,
+            "quote": "| 中文名性质 | 项目工作译名 | 项目命名 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3246,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "图版编号",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3248,
+            "quote": "| 图版编号 | 04a | S1 |"
+          }
+        },
+        {
+          "label": "创作者",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3249,
+            "quote": "| 创作者 | [范·戴克](../persons/van-dyck.md) | S1 |"
+          }
+        },
+        {
+          "label": "描绘／纪念对象",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3250,
+            "quote": "| 描绘／纪念对象 | [本蒂沃利奥枢机](../persons/cardinal-bentivoglio.md) | S1 |"
+          }
+        },
+        {
+          "label": "书中位置",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3251,
+            "quote": "| 书中位置 | [皮蒂宫](../places/palazzo-pitti.md) | S1 |"
+          }
+        },
+        {
+          "label": "书中位置",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3252,
+            "quote": "| 书中位置 | [佛罗伦萨](../places/florence.md) | S1 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3256,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "制作年（OPD、Frick）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3258,
+            "quote": "| 制作年（OPD、Frick） | 1623 | S2、S4 |"
+          }
+        },
+        {
+          "label": "制作年（ICCD）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3259,
+            "quote": "| 制作年（ICCD） | 1622–1623 | S3 |"
+          }
+        },
+        {
+          "label": "材质",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3260,
+            "quote": "| 材质 | 布面油画／Oil on canvas | S3、S4 |"
+          }
+        },
+        {
+          "label": "尺寸（ICCD、Frick，高×宽）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3261,
+            "quote": "| 尺寸（ICCD、Frick，高×宽） | 195 × 147 cm | S3、S4 |"
+          }
+        },
+        {
+          "label": "现测尺寸（OPD，高×宽）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3262,
+            "quote": "| 现测尺寸（OPD，高×宽） | 195.8 × 146.6 cm；边缘裁切后的尺寸 | S2，Tecnica esecutiva |"
+          }
+        },
+        {
+          "label": "委托人",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3263,
+            "quote": "| 委托人 | [圭多·本蒂沃利奥](../persons/cardinal-bentivoglio.md) | S2 |"
+          }
+        },
+        {
+          "label": "创作地点",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3264,
+            "quote": "| 创作地点 | [罗马](../places/rome.md) | S2、S4 |"
+          }
+        },
+        {
+          "label": "库存号",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3265,
+            "quote": "| 库存号 | Palatina 82 | S3 |"
+          }
+        },
+        {
+          "label": "国家目录号",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3266,
+            "quote": "| 国家目录号 | 0900129521 | S3 |"
+          }
+        },
+        {
+          "label": "现保管机构",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3267,
+            "quote": "| 现保管机构 | [帕拉蒂纳画廊](../institutions/galleria-palatina.md) | S2、S3、S4 |"
+          }
+        },
+        {
+          "label": "制作时间（Haskell所引述）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3268,
+            "quote": "| 制作时间（Haskell所引述） | 早期1623年（注释引Bellori、Vaes） | S1：第2章注3；印刷页48；L212 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3272,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "1653年赠送者",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3274,
+            "quote": "| 1653年赠送者 | [安尼巴莱·本蒂沃利奥](../persons/annibale-bentivoglio.md) | S2 |"
+          }
+        },
+        {
+          "label": "1653年受赠者",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3275,
+            "quote": "| 1653年受赠者 | [费迪南多二世·德·美第奇](../persons/ferdinando-ii-de-medici.md) | S2、S3 |"
+          }
+        },
+        {
+          "label": "1653年安置",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3276,
+            "quote": "| 1653年安置 | [乌菲齐特里布纳厅](../places/tribuna-uffizi.md) | S2、S3 |"
+          }
+        },
+        {
+          "label": "1799年征收前所在地",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3277,
+            "quote": "| 1799年征收前所在地 | [皮蒂宫](../places/palazzo-pitti.md) | S2 |"
+          }
+        },
+        {
+          "label": "1799年转运目的地",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3278,
+            "quote": "| 1799年转运目的地 | [巴黎](../places/paris.md) | S2、S3 |"
+          }
+        },
+        {
+          "label": "返还皮蒂宫年份（OPD）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3279,
+            "quote": "| 返还皮蒂宫年份（OPD） | 1815 | S2 |"
+          }
+        },
+        {
+          "label": "返还年份（ICCD）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3280,
+            "quote": "| 返还年份（ICCD） | 1814；异文 | S3 |"
+          }
+        },
+        {
+          "label": "字段",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3284,
+            "quote": "| 字段 | 值 | 证据 |"
+          }
+        },
+        {
+          "label": "支撑物变更",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3286,
+            "quote": "| 支撑物变更 | 曾将颜料层转移至其他画布；原始画布已不存 | S2，Tecnica esecutiva、Stato di conservazione |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 创作者（`created_by`）",
+          "target_text": "[安东尼·范·戴克（Anthony van Dyck）](../persons/van-dyck.md)",
+          "target_links": [
+            {
+              "text": "安东尼·范·戴克（Anthony van Dyck）",
+              "path_raw": "../persons/van-dyck.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1623（OPD）；角色：画家；范围：Palatina82；ICCD断代1622–1623并列；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；作者、作品日期及Informazioni sull’opera",
+          "predicate_candidates": [
+            "created_by"
+          ],
+          "controlled_vocab_hit": [
+            "created_by"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3298,
+            "quote": "| → 创作者（`created_by`） | [安东尼·范·戴克（Anthony van Dyck）](../persons/van-dyck.md) | 时间：1623（OPD）；角色：画家；范围：Palatina82；ICCD断代1622–1623并列；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；作者、作品日期及Informazioni sull’opera |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 所涉对象（`has_subject`）",
+          "target_text": "[圭多·本蒂沃利奥（Guido Bentivoglio）](../persons/cardinal-bentivoglio.md)",
+          "target_links": [
+            {
+              "text": "圭多·本蒂沃利奥（Guido Bentivoglio）",
+              "path_raw": "../persons/cardinal-bentivoglio.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "角色：肖像人物；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；题名与Informazioni sull’opera",
+          "predicate_candidates": [
+            "has_subject"
+          ],
+          "controlled_vocab_hit": [
+            "has_subject"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3299,
+            "quote": "| → 所涉对象（`has_subject`） | [圭多·本蒂沃利奥（Guido Bentivoglio）](../persons/cardinal-bentivoglio.md) | 角色：肖像人物；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；题名与Informazioni sull’opera |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 由其委托（`commissioned_by`）",
+          "target_text": "[圭多·本蒂沃利奥（Guido Bentivoglio）](../persons/cardinal-bentivoglio.md)",
+          "target_links": [
+            {
+              "text": "圭多·本蒂沃利奥（Guido Bentivoglio）",
+              "path_raw": "../persons/cardinal-bentivoglio.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1623；角色：委托人；范围：在罗马委托肖像；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1623委托",
+          "predicate_candidates": [
+            "commissioned_by"
+          ],
+          "controlled_vocab_hit": [
+            "commissioned_by"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3300,
+            "quote": "| → 由其委托（`commissioned_by`） | [圭多·本蒂沃利奥（Guido Bentivoglio）](../persons/cardinal-bentivoglio.md) | 时间：1623；角色：委托人；范围：在罗马委托肖像；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1623委托 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[罗马（Rome）](../places/rome.md)",
+          "target_links": [
+            {
+              "text": "罗马（Rome）",
+              "path_raw": "../places/rome.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1623；角色：创作城市；范围：Palatina82；证据：[来源](https://www.frick.org/exhibitions/van_dyck/15)；src-7572321cb6f7111f；完整作品展签：罗马绘制",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3301,
+            "quote": "| → 位于（`located_at`） | [罗马（Rome）](../places/rome.md) | 时间：1623；角色：创作城市；范围：Palatina82；证据：[来源](https://www.frick.org/exhibitions/van_dyck/15)；src-7572321cb6f7111f；完整作品展签：罗马绘制 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 由其保管（`held_by`）",
+          "target_text": "[帕拉蒂纳画廊（Galleria Palatina）](../institutions/galleria-palatina.md)",
+          "target_links": [
+            {
+              "text": "帕拉蒂纳画廊（Galleria Palatina）",
+              "path_raw": "../institutions/galleria-palatina.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "角色：所引目录保管机构；范围：Palatina82；证据：[来源](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521)；src-0a34aad732e56a3d；定位及库存字段",
+          "predicate_candidates": [
+            "held_by"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "held_by"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3302,
+            "quote": "| → 由其保管（`held_by`） | [帕拉蒂纳画廊（Galleria Palatina）](../institutions/galleria-palatina.md) | 角色：所引目录保管机构；范围：Palatina82；证据：[来源](https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521)；src-0a34aad732e56a3d；定位及库存字段 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 由其贡献（`contributed_by`）",
+          "target_text": "[安尼巴莱·本蒂沃利奥（Annibale Bentivoglio）](../persons/annibale-bentivoglio.md)",
+          "target_links": [
+            {
+              "text": "安尼巴莱·本蒂沃利奥（Annibale Bentivoglio）",
+              "path_raw": "../persons/annibale-bentivoglio.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1653；角色：赠予者；范围：赠Ferdinando II的肖像；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1653赠送",
+          "predicate_candidates": [
+            "contributed_by"
+          ],
+          "controlled_vocab_hit": [
+            "contributed_by"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3303,
+            "quote": "| → 由其贡献（`contributed_by`） | [安尼巴莱·本蒂沃利奥（Annibale Bentivoglio）](../persons/annibale-bentivoglio.md) | 时间：1653；角色：赠予者；范围：赠Ferdinando II的肖像；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1653赠送 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 由其取得（`acquired_by`）",
+          "target_text": "[费迪南多二世·德·美第奇（Ferdinando II de’ Medici）](../persons/ferdinando-ii-de-medici.md)",
+          "target_links": [
+            {
+              "text": "费迪南多二世·德·美第奇（Ferdinando II de’ Medici）",
+              "path_raw": "../persons/ferdinando-ii-de-medici.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1653；角色：受赠者；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1653赠送",
+          "predicate_candidates": [
+            "acquired_by"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "acquired_by"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3304,
+            "quote": "| → 由其取得（`acquired_by`） | [费迪南多二世·德·美第奇（Ferdinando II de’ Medici）](../persons/ferdinando-ii-de-medici.md) | 时间：1653；角色：受赠者；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1653赠送 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 安置于（`installed_at`）",
+          "target_text": "[乌菲齐特里布纳厅（Tribuna of the Uffizi）](../places/tribuna-uffizi.md)",
+          "target_links": [
+            {
+              "text": "乌菲齐特里布纳厅（Tribuna of the Uffizi）",
+              "path_raw": "../places/tribuna-uffizi.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1653受赠后；角色：受赠后安置空间；范围：肖像最初置乌菲齐Tribuna；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：Tribuna",
+          "predicate_candidates": [
+            "installed_at"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "installed_at"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3305,
+            "quote": "| → 安置于（`installed_at`） | [乌菲齐特里布纳厅（Tribuna of the Uffizi）](../places/tribuna-uffizi.md) | 时间：1653受赠后；角色：受赠后安置空间；范围：肖像最初置乌菲齐Tribuna；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：Tribuna |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md)",
+          "target_links": [
+            {
+              "text": "皮蒂宫（Palazzo Pitti）",
+              "path_raw": "../places/palazzo-pitti.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1799征收前；角色：征收前所在地；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1799从Pitti转运",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3306,
+            "quote": "| → 位于（`located_at`） | [皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md) | 时间：1799征收前；角色：征收前所在地；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1799从Pitti转运 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[巴黎（Paris）](../places/paris.md)",
+          "target_links": [
+            {
+              "text": "巴黎（Paris）",
+              "path_raw": "../places/paris.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1799转运；角色：征收转运目的地；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1799巴黎",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3307,
+            "quote": "| → 位于（`located_at`） | [巴黎（Paris）](../places/paris.md) | 时间：1799转运；角色：征收转运目的地；范围：Palatina82；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1799巴黎 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md)",
+          "target_links": [
+            {
+              "text": "皮蒂宫（Palazzo Pitti）",
+              "path_raw": "../places/palazzo-pitti.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：1815（OPD）；1814（ICCD异文）；角色：返还目的地；范围：OPD记1815；ICCD0900129521历史评论记1814，返还年份并列待核；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1815返还；对照S3历史评论1814",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3308,
+            "quote": "| → 位于（`located_at`） | [皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md) | 时间：1815（OPD）；1814（ICCD异文）；角色：返还目的地；范围：OPD记1815；ICCD0900129521历史评论记1814，返还年份并列待核；证据：[来源](https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/)；src-36e508bc620bf581；Informazioni sull’opera：1815返还；对照S3历史评论1814 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md)",
+          "target_links": [
+            {
+              "text": "皮蒂宫（Palazzo Pitti）",
+              "path_raw": "../places/palazzo-pitti.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中建筑位置；范围：图版04a；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 43–43; 章前：图版目录；印刷页xii",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3309,
+            "quote": "| → 位于（`located_at`） | [皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md) | 时间：本书所述时点；角色：书中建筑位置；范围：图版04a；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 43–43; 章前：图版目录；印刷页xii |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 位于（`located_at`）",
+          "target_text": "[佛罗伦萨（Florence）](../places/florence.md)",
+          "target_links": [
+            {
+              "text": "佛罗伦萨（Florence）",
+              "path_raw": "../places/florence.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "时间：本书所述时点；角色：书中所在城市；范围：图版04a；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 43–43; 章前：图版目录；印刷页xii",
+          "predicate_candidates": [
+            "located_at"
+          ],
+          "controlled_vocab_hit": [
+            "located_at"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3310,
+            "quote": "| → 位于（`located_at`） | [佛罗伦萨（Florence）](../places/florence.md) | 时间：本书所述时点；角色：书中所在城市；范围：图版04a；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 43–43; 章前：图版目录；印刷页xii |"
+          }
+        }
+      ],
+      "count": 13,
+      "section_notes": [
+        {
+          "text": "[章前原文关系候选与端点映射](../../../03-processing/patrons-and-painters-front-matter/process/knowledge.md#候选登记映射)",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3314,
+            "quote": "[章前原文关系候选与端点映射](../../../03-processing/patrons-and-painters-front-matter/process/knowledge.md#候选登记映射)"
+          }
+        }
+      ],
+      "frontmatter_relation_keys": [
+        {
+          "name": "relations",
+          "value": null,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3072,
+            "quote": "relations:"
+          }
+        }
+      ],
+      "frontmatter_relation_observations": [
+        {
+          "raw_key": "target",
+          "value": "persons/van-dyck.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3074,
+            "quote": "  target: persons/van-dyck.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3075,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3076,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3077,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "作者、作品日期及Informazioni sull’opera",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3078,
+            "quote": "    source_span: 作者、作品日期及Informazioni sull’opera"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3079,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3080,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3081,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "画家",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3082,
+            "quote": "  role: 画家"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82；ICCD断代1622–1623并列",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3083,
+            "quote": "  scope: Palatina82；ICCD断代1622–1623并列"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "1623（OPD）",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3084,
+            "quote": "  time: 1623（OPD）"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "persons/cardinal-bentivoglio.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3086,
+            "quote": "  target: persons/cardinal-bentivoglio.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3087,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3088,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3089,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "题名与Informazioni sull’opera",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3090,
+            "quote": "    source_span: 题名与Informazioni sull’opera"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3091,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3092,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3093,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "肖像人物",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3094,
+            "quote": "  role: 肖像人物"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3095,
+            "quote": "  scope: Palatina82"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "persons/cardinal-bentivoglio.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3097,
+            "quote": "  target: persons/cardinal-bentivoglio.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3098,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3099,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3100,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：1623委托",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3101,
+            "quote": "    source_span: Informazioni sull’opera：1623委托"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3102,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3103,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3104,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "委托人",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3105,
+            "quote": "  role: 委托人"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "在罗马委托肖像",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3106,
+            "quote": "  scope: 在罗马委托肖像"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "'1623'",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3107,
+            "quote": "  time: '1623'"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/rome.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3109,
+            "quote": "  target: places/rome.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3110,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3111,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://www.frick.org/exhibitions/van_dyck/15",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3112,
+            "quote": "    source_file: https://www.frick.org/exhibitions/van_dyck/15"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "完整作品展签：罗马绘制",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3113,
+            "quote": "    source_span: 完整作品展签：罗马绘制"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3114,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3115,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3116,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "创作城市",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3117,
+            "quote": "  role: 创作城市"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3118,
+            "quote": "  scope: Palatina82"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "'1623'",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3119,
+            "quote": "  time: '1623'"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "institutions/galleria-palatina.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3121,
+            "quote": "  target: institutions/galleria-palatina.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3122,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3123,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3124,
+            "quote": "    source_file: https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "定位及库存字段",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3125,
+            "quote": "    source_span: 定位及库存字段"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3126,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3127,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3128,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "所引目录保管机构",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3129,
+            "quote": "  role: 所引目录保管机构"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3130,
+            "quote": "  scope: Palatina82"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "persons/annibale-bentivoglio.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3132,
+            "quote": "  target: persons/annibale-bentivoglio.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3133,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3134,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3135,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：1653赠送",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3136,
+            "quote": "    source_span: Informazioni sull’opera：1653赠送"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3137,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3138,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3139,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "赠予者",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3140,
+            "quote": "  role: 赠予者"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "赠Ferdinando II的肖像",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3141,
+            "quote": "  scope: 赠Ferdinando II的肖像"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "'1653'",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3142,
+            "quote": "  time: '1653'"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "persons/ferdinando-ii-de-medici.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3144,
+            "quote": "  target: persons/ferdinando-ii-de-medici.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3145,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3146,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3147,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：1653赠送",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3148,
+            "quote": "    source_span: Informazioni sull’opera：1653赠送"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3149,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3150,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3151,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "受赠者",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3152,
+            "quote": "  role: 受赠者"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3153,
+            "quote": "  scope: Palatina82"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "'1653'",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3154,
+            "quote": "  time: '1653'"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/tribuna-uffizi.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3156,
+            "quote": "  target: places/tribuna-uffizi.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3157,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3158,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3159,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：Tribuna",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3160,
+            "quote": "    source_span: Informazioni sull’opera：Tribuna"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3161,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3162,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3163,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "受赠后安置空间",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3164,
+            "quote": "  role: 受赠后安置空间"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "肖像最初置乌菲齐Tribuna",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3165,
+            "quote": "  scope: 肖像最初置乌菲齐Tribuna"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "1653受赠后",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3166,
+            "quote": "  time: 1653受赠后"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/palazzo-pitti.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3168,
+            "quote": "  target: places/palazzo-pitti.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3169,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3170,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3171,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：1799从Pitti转运",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3172,
+            "quote": "    source_span: Informazioni sull’opera：1799从Pitti转运"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3173,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3174,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3175,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "征收前所在地",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3176,
+            "quote": "  role: 征收前所在地"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3177,
+            "quote": "  scope: Palatina82"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "1799征收前",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3178,
+            "quote": "  time: 1799征收前"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/paris.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3180,
+            "quote": "  target: places/paris.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3181,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3182,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3183,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：1799巴黎",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3184,
+            "quote": "    source_span: Informazioni sull’opera：1799巴黎"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3185,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3186,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3187,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "征收转运目的地",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3188,
+            "quote": "  role: 征收转运目的地"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "Palatina82",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3189,
+            "quote": "  scope: Palatina82"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "1799转运",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3190,
+            "quote": "  time: 1799转运"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/palazzo-pitti.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3192,
+            "quote": "  target: places/palazzo-pitti.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3193,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "works-van-dyck-cardinal-bentivoglio",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3194,
+            "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3195,
+            "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "Informazioni sull’opera：1815返还；对照S3历史评论1814",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3196,
+            "quote": "    source_span: Informazioni sull’opera：1815返还；对照S3历史评论1814"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3197,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3198,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3199,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "返还目的地",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3200,
+            "quote": "  role: 返还目的地"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "OPD记1815；ICCD0900129521历史评论记1814，返还年份并列待核",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3201,
+            "quote": "  scope: OPD记1815；ICCD0900129521历史评论记1814，返还年份并列待核"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "1815（OPD）；1814（ICCD异文）",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3202,
+            "quote": "  time: 1815（OPD）；1814（ICCD异文）"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/palazzo-pitti.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3204,
+            "quote": "  target: places/palazzo-pitti.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3205,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3206,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3207,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 43–43; 章前：图版目录；印刷页xii",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3208,
+            "quote": "    source_span: lines 43–43; 章前：图版目录；印刷页xii"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3209,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3210,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3211,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "书中建筑位置",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3212,
+            "quote": "  role: 书中建筑位置"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "图版04a",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3213,
+            "quote": "  scope: 图版04a"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "本书所述时点",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3214,
+            "quote": "  time: 本书所述时点"
+          }
+        },
+        {
+          "raw_key": "target",
+          "value": "places/florence.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3216,
+            "quote": "  target: places/florence.md"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3217,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3218,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3219,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 43–43; 章前：图版目录；印刷页xii",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3220,
+            "quote": "    source_span: lines 43–43; 章前：图版目录；印刷页xii"
+          }
+        },
+        {
+          "raw_key": "review_status",
+          "value": "evidence_backed_relation",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3221,
+            "quote": "  review_status: evidence_backed_relation"
+          }
+        },
+        {
+          "raw_key": "relation_source",
+          "value": "explicit",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3222,
+            "quote": "  relation_source: explicit"
+          }
+        },
+        {
+          "raw_key": "bidirectional_required",
+          "value": "false",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3223,
+            "quote": "  bidirectional_required: false"
+          }
+        },
+        {
+          "raw_key": "role",
+          "value": "书中所在城市",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3224,
+            "quote": "  role: 书中所在城市"
+          }
+        },
+        {
+          "raw_key": "scope",
+          "value": "图版04a",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3225,
+            "quote": "  scope: 图版04a"
+          }
+        },
+        {
+          "raw_key": "time",
+          "value": "本书所述时点",
+          "parent_hint": "relations",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3226,
+            "quote": "  time: 本书所述时点"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "章前：图版目录；印刷页xii；OCR L43–43",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3047,
+            "quote": "  location: 章前：图版目录；印刷页xii；OCR L43–43"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "《赞助人与画家》图版04a目录所记的《本蒂沃利奥枢机》艺术对象。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3048,
+            "quote": "  sentence_summary: 《赞助人与画家》图版04a目录所记的《本蒂沃利奥枢机》艺术对象。"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3049,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 43–43",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3050,
+            "quote": "  - source_span: lines 43–43"
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "'4 a Van Dyck: Cardinal Bentivoglio (Pitti, Florence)'",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3051,
+            "quote": "    text: '4 a Van Dyck: Cardinal Bentivoglio (Pitti, Florence)'"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3052,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3053,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/00_05_List_of_Plates.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3054,
+            "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 43–43; 章前：图版目录；印刷页xii",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3055,
+            "quote": "    source_span: lines 43–43; 章前：图版目录；印刷页xii"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "作品字段、Informazioni sull’opera、Tecnica esecutiva、Stato di conservazione、Descrizione intervento及书目",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3058,
+            "quote": "  location: 作品字段、Informazioni sull’opera、Tecnica esecutiva、Stato di conservazione、Descrizione intervento及书目"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "Guido Bentivoglio于1623年在罗马委托肖像；1653年Annibale Bentivoglio赠Ferdinando II，先置乌菲齐Tribuna，1799年从Pitti被运往巴黎，OPD记1815年返还。现测195.8×146.6厘米，曾发生颜料层转移。GR13382为OPD修复档案标识。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3059,
+            "quote": "  sentence_summary: Guido Bentivoglio于1623年在罗马委托肖像；1653年Annibale Bentivoglio赠Ferdinando II，先置乌菲齐Tribuna，1799年从Pitti被运往巴黎，OPD记1815年返还。现测195.8×146.6厘米，曾发生颜料层转移。GR13382为OPD修复档案标识。"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "完整公开目录：身份、材质、尺寸、历史评论、库存及编目字段；1979编目、2006更新",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3062,
+            "quote": "  location: 完整公开目录：身份、材质、尺寸、历史评论、库存及编目字段；1979编目、2006更新"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "Antonie Van Dyck，1599–1641，1622–1623年布面油画，195×147厘米，Palatina82，藏Galleria Palatina e Appartamenti",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3063,
+            "quote": "  sentence_summary: Antonie Van Dyck，1599–1641，1622–1623年布面油画，195×147厘米，Palatina82，藏Galleria Palatina e Appartamenti"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "完整作品展签、作者和技术字段",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3067,
+            "quote": "  location: 完整作品展签、作者和技术字段"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "Anthony van Dyck（1599–1641），1623年在罗马绘制；Guido Bentivoglio是外交官、艺术赞助人和历史学家。画家可能住在枢机宅邸，不能写成确定居住事实。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3068,
+            "quote": "  sentence_summary: Anthony van Dyck（1599–1641），1623年在罗马绘制；Guido Bentivoglio是外交官、艺术赞助人和历史学家。画家可能住在枢机宅邸，不能写成确定居住事实。"
+          }
+        }
+      ],
+      "source_record_count": 15,
+      "continuation_lines": [
+        {
+          "line": 3046,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3046,
+            "quote": "    printing 2006)."
+          }
+        },
+        {
+          "line": 3057,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3057,
+            "quote": "    Accessed 2026-09-14."
+          }
+        },
+        {
+          "line": 3061,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3061,
+            "quote": "    82. https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900129521. Accessed 2026-09-14."
+          }
+        },
+        {
+          "line": 3064,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3064,
+            "quote": "    Reali。1653年赠Ferdinando II；返还年记1814，与OPD1815并列。人物生卒1577–1644；Clemente VII任职表述明显年代不合，不采纳。"
+          }
+        },
+        {
+          "line": 3066,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3066,
+            "quote": "    Accessed 2026-09-14.'"
+          }
+        }
+      ],
+      "figure_observations": [
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3248,
+            "quote": "| 图版编号 | 04a | S1 |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3309,
+            "quote": "| → 位于（`located_at`） | [皮蒂宫（Palazzo Pitti）](../places/palazzo-pitti.md) | 时间：本书所述时点；角色：书中建筑位置；范围：图版04a；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 43–43; 章前：图版目录；印刷页xii |"
+          }
+        },
+        {
+          "matched_token": "图版",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3310,
+            "quote": "| → 位于（`located_at`） | [佛罗伦萨（Florence）](../places/florence.md) | 时间：本书所述时点；角色：书中所在城市；范围：图版04a；证据：[来源](../../../02-sources/02-Markdown/00_05_List_of_Plates.md)；haskell-1980-rev-ed；lines 43–43; 章前：图版目录；印刷页xii |"
+          }
+        }
+      ],
+      "figure_observation_count": 3,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 3036,
+        "quote": "原文件 SHA-256：`4f6ff85da0d6f2b458334039b057a78e992fc8e520ba663fce44a82e4e7fc831`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3239,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "原文名称",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3241,
+          "quote": "| 原文名称 | Cardinal Bentivoglio | S1 |"
+        }
+      },
+      {
+        "label": "中文名性质",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3242,
+          "quote": "| 中文名性质 | 项目工作译名 | 项目命名 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3246,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "图版编号",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3248,
+          "quote": "| 图版编号 | 04a | S1 |"
+        }
+      },
+      {
+        "label": "创作者",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3249,
+          "quote": "| 创作者 | [范·戴克](../persons/van-dyck.md) | S1 |"
+        }
+      },
+      {
+        "label": "描绘／纪念对象",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3250,
+          "quote": "| 描绘／纪念对象 | [本蒂沃利奥枢机](../persons/cardinal-bentivoglio.md) | S1 |"
+        }
+      },
+      {
+        "label": "书中位置",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3251,
+          "quote": "| 书中位置 | [皮蒂宫](../places/palazzo-pitti.md) | S1 |"
+        }
+      },
+      {
+        "label": "书中位置",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3252,
+          "quote": "| 书中位置 | [佛罗伦萨](../places/florence.md) | S1 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3256,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "制作年（OPD、Frick）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3258,
+          "quote": "| 制作年（OPD、Frick） | 1623 | S2、S4 |"
+        }
+      },
+      {
+        "label": "制作年（ICCD）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3259,
+          "quote": "| 制作年（ICCD） | 1622–1623 | S3 |"
+        }
+      },
+      {
+        "label": "材质",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3260,
+          "quote": "| 材质 | 布面油画／Oil on canvas | S3、S4 |"
+        }
+      },
+      {
+        "label": "尺寸（ICCD、Frick，高×宽）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3261,
+          "quote": "| 尺寸（ICCD、Frick，高×宽） | 195 × 147 cm | S3、S4 |"
+        }
+      },
+      {
+        "label": "现测尺寸（OPD，高×宽）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3262,
+          "quote": "| 现测尺寸（OPD，高×宽） | 195.8 × 146.6 cm；边缘裁切后的尺寸 | S2，Tecnica esecutiva |"
+        }
+      },
+      {
+        "label": "委托人",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3263,
+          "quote": "| 委托人 | [圭多·本蒂沃利奥](../persons/cardinal-bentivoglio.md) | S2 |"
+        }
+      },
+      {
+        "label": "创作地点",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3264,
+          "quote": "| 创作地点 | [罗马](../places/rome.md) | S2、S4 |"
+        }
+      },
+      {
+        "label": "库存号",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3265,
+          "quote": "| 库存号 | Palatina 82 | S3 |"
+        }
+      },
+      {
+        "label": "国家目录号",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3266,
+          "quote": "| 国家目录号 | 0900129521 | S3 |"
+        }
+      },
+      {
+        "label": "现保管机构",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3267,
+          "quote": "| 现保管机构 | [帕拉蒂纳画廊](../institutions/galleria-palatina.md) | S2、S3、S4 |"
+        }
+      },
+      {
+        "label": "制作时间（Haskell所引述）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3268,
+          "quote": "| 制作时间（Haskell所引述） | 早期1623年（注释引Bellori、Vaes） | S1：第2章注3；印刷页48；L212 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3272,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "1653年赠送者",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3274,
+          "quote": "| 1653年赠送者 | [安尼巴莱·本蒂沃利奥](../persons/annibale-bentivoglio.md) | S2 |"
+        }
+      },
+      {
+        "label": "1653年受赠者",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3275,
+          "quote": "| 1653年受赠者 | [费迪南多二世·德·美第奇](../persons/ferdinando-ii-de-medici.md) | S2、S3 |"
+        }
+      },
+      {
+        "label": "1653年安置",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3276,
+          "quote": "| 1653年安置 | [乌菲齐特里布纳厅](../places/tribuna-uffizi.md) | S2、S3 |"
+        }
+      },
+      {
+        "label": "1799年征收前所在地",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3277,
+          "quote": "| 1799年征收前所在地 | [皮蒂宫](../places/palazzo-pitti.md) | S2 |"
+        }
+      },
+      {
+        "label": "1799年转运目的地",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3278,
+          "quote": "| 1799年转运目的地 | [巴黎](../places/paris.md) | S2、S3 |"
+        }
+      },
+      {
+        "label": "返还皮蒂宫年份（OPD）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3279,
+          "quote": "| 返还皮蒂宫年份（OPD） | 1815 | S2 |"
+        }
+      },
+      {
+        "label": "返还年份（ICCD）",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3280,
+          "quote": "| 返还年份（ICCD） | 1814；异文 | S3 |"
+        }
+      },
+      {
+        "label": "字段",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3284,
+          "quote": "| 字段 | 值 | 证据 |"
+        }
+      },
+      {
+        "label": "支撑物变更",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3286,
+          "quote": "| 支撑物变更 | 曾将颜料层转移至其他画布；原始画布已不存 | S2，Tecnica esecutiva、Stato di conservazione |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "bidirectional_required",
+          "occurrences": 13,
+          "candidate_registered_paths": [
+            "relations[].bidirectional_required"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3081,
+              "quote": "  bidirectional_required: false"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3093,
+              "quote": "  bidirectional_required: false"
+            }
+          ]
+        },
+        {
+          "raw_key": "doc_id",
+          "occurrences": 14,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3053,
+              "quote": "    doc_id: patrons-and-painters"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3076,
+              "quote": "    doc_id: works-van-dyck-cardinal-bentivoglio"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 14,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3052,
+              "quote": "  evidence_ref:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3075,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3047,
+              "quote": "  location: 章前：图版目录；印刷页xii；OCR L43–43"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3058,
+              "quote": "  location: 作品字段、Informazioni sull’opera、Tecnica esecutiva、Stato di conservazione、Descrizione intervento及书目"
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3049,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "relation_source",
+          "occurrences": 13,
+          "candidate_registered_paths": [
+            "relations[].relation_source"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3080,
+              "quote": "  relation_source: explicit"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3092,
+              "quote": "  relation_source: explicit"
+            }
+          ]
+        },
+        {
+          "raw_key": "review_status",
+          "occurrences": 13,
+          "candidate_registered_paths": [
+            "relations[].review_status"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3079,
+              "quote": "  review_status: evidence_backed_relation"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3091,
+              "quote": "  review_status: evidence_backed_relation"
+            }
+          ]
+        },
+        {
+          "raw_key": "role",
+          "occurrences": 13,
+          "candidate_registered_paths": [
+            "role"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3082,
+              "quote": "  role: 画家"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3094,
+              "quote": "  role: 肖像人物"
+            }
+          ]
+        },
+        {
+          "raw_key": "scope",
+          "occurrences": 13,
+          "candidate_registered_paths": [
+            "scope"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3083,
+              "quote": "  scope: Palatina82；ICCD断代1622–1623并列"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3095,
+              "quote": "  scope: Palatina82"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3048,
+              "quote": "  sentence_summary: 《赞助人与画家》图版04a目录所记的《本蒂沃利奥枢机》艺术对象。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3059,
+              "quote": "  sentence_summary: Guido Bentivoglio于1623年在罗马委托肖像；1653年Annibale Bentivoglio赠Ferdinando II，先置乌菲齐Tribuna，1799年从Pitti被运往巴黎，OPD记1815年返还。现测195.8×146.6厘米，曾发生颜料层转移。GR13382为OPD修复档案标识。"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 14,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3054,
+              "quote": "    source_file: 02-sources/02-Markdown/00_05_List_of_Plates.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3077,
+              "quote": "    source_file: https://opificiodellepietredure.cultura.gov.it/attivita/antoon-van-dyck-il-ritratto-del-cardinale-bentivoglio-1623-galleria-palatina-le-gallerie-degli-uffizi-firenze/"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 15,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3050,
+              "quote": "  - source_span: lines 43–43"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3055,
+              "quote": "    source_span: lines 43–43; 章前：图版目录；印刷页xii"
+            }
+          ]
+        },
+        {
+          "raw_key": "target",
+          "occurrences": 13,
+          "candidate_registered_paths": [
+            "relations[].target",
+            "weak_associations[].target"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3074,
+              "quote": "  target: persons/van-dyck.md"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3086,
+              "quote": "  target: persons/cardinal-bentivoglio.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3051,
+              "quote": "    text: '4 a Van Dyck: Cardinal Bentivoglio (Pitti, Florence)'"
+            }
+          ]
+        },
+        {
+          "raw_key": "time",
+          "occurrences": 11,
+          "candidate_registered_paths": [
+            "time"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3084,
+              "quote": "  time: 1623（OPD）"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 3107,
+              "quote": "  time: '1623'"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-02-work-L3038-3316",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 3043,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 322
+}

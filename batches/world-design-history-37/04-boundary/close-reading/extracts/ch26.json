@@ -1,0 +1,5435 @@
+{
+ "chapter": "ch26",
+ "label": "第26章 斯堪的纳维亚",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第26章 斯堪的纳维亚/full.md",
+ "source_sha256": "b0388d6f373936126110791af2ae984cc72534e826168a52737a58c5e9493006",
+ "read_mode": "逐小节精读：按工作单 11 节逐节读完 text:[{line,text}]，逐字复核证据引文；空节不建元。",
+ "sections": [
+  {
+   "sid": "ch26-s01",
+   "title": "简介",
+   "heading_line": 5,
+   "span": [
+    5,
+    86
+   ],
+   "read": {
+    "paragraphs_read": 29,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s01-u01",
+     "name": "瑞典",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的国家：一战爆发时宣布中立，20 年代贸易条件改善而繁荣。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "一战爆发时，瑞典、丹麦和挪威宣布中立"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u02",
+     "name": "芬兰",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的国家：曾为俄罗斯一部分，1917 年独立，经济以农业为主。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "曾作为俄罗斯一部分的芬兰，在1917年俄国革命中也获得了独立"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u03",
+     "name": "人民之家（Folkhemmet）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的社会理念：把瑞典社会定义为照顾民众需求的人民之家。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "“人民之家”（Folkhemmet）这一术语进行阐述"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u04",
+     "name": "佩尔·阿尔宾·汉森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：时任总理，首次提出该术语。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "佩尔·阿尔宾·汉森（Per Albin Hansson)首次提出"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u05",
+     "name": "德意志制造联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与成员主张的组织：其观念由波尔森吸收并影响瑞典协会。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "德意志制造联盟（the DeutscherWerkbund）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u06",
+     "name": "瑞典手工艺与设计协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有秘书、会长、期刊与展览的组织：推动工业与设计师合作。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "瑞典手工艺与设计协会（SvenskaSlōjdforeningen）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u07",
+     "name": "艾瑞克·韦特格伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：协会秘书、批评家，与波尔森一道促进合作。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "批评家艾瑞克·韦特格伦（ErikWettergren，1883—1961）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u08",
+     "name": "格雷格尔·波尔森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术史家、协会会长与期刊编辑，著书倡导美好日用品。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "艺术史家格雷格尔·波尔森（GregorPaulsson，18891977）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u09",
+     "name": "艾伦·凯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：早期瑞典设计改革者，主张道德与美学相关。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "早期瑞典设计改革者艾伦·凯(Ellen Kay，1849—1926)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u10",
+     "name": "《每个人的美丽》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有作者与出版年的小册子，1899 年出版并论证道德与美学关系。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "小册子《每个人的美丽》(Skönhet at alla）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u11",
+     "name": "《更多美好的日用物品》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有作者与出版年（1919）的著作，形成为大众提供美丽物品的号召。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "《更多美好的日用物品》（Vackrarevardagsvara）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u12",
+     "name": "冈纳·阿斯普朗德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师和设计师，设计样板间、赛纳椅与展览主体。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "冈纳·阿斯普朗德（Gunar Asplund,1885—1940）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u13",
+     "name": "卡尔·玛姆斯登",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计样板间与传统椅子，捍卫传统主义。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "卡尔·玛姆斯登（Carl Malmsten,1888—1972）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u14",
+     "name": "1917 年斯德哥尔摩展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性事件：协会在斯德哥尔摩举办，发起良好设计带给工人阶级的讨论。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u15",
+     "name": "奥列佛玻璃厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、聘人记录与厂内手工艺人的生产企业。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "玻璃制造商奥列佛(Orrefors)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u16",
+     "name": "古斯塔夫斯贝里陶瓷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、雇用设计师与产品线的陶瓷生产企业。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "古斯塔夫斯贝里(Gustavsberg)陶瓷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u17",
+     "name": "威廉·科格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：前海报设计师，1917 年入陶瓷厂设计成套餐具。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "威廉·科格(Wilhelm Kâge， 18891960)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u18",
+     "name": "蓝色百合餐具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的成套餐具，有价格与装饰说明。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "带三种不同类型的装饰，名为“蓝色百合”"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u19",
+     "name": "西蒙·戈特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：画家，1916 年被奥列佛聘请，形成 Graal 方法。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在1916年聘请了西蒙·戈特（Simon Gate，1883—1945）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u20",
+     "name": "爱德华·哈尔德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：画家，曾随马蒂斯学习，1917 年被奥列佛聘请。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在1917年聘请了爱德华·哈尔德(Edward Hald, 1883—1980)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u21",
+     "name": "圣杯（Graal）方法",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的制作方法：从彩色玻璃切割形状、加热并覆透明水晶。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "被称作“圣杯”（Graal）类型的方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u22",
+     "name": "维克·林德斯特兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：雕塑家，20 年代后期被奥列佛引进。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "雕塑家维克·林德斯特兰"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u23",
+     "name": "1925 年法国国际艺术和装饰博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性国际博览会，奥列佛器具在此获金牌，瑞典馆被设计成新古典主义。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u24",
+     "name": "赛纳椅（Senna）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，由红木、皮革、象牙制成，图 26.02 有图证。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "赛纳椅(Senna)是其中的典型，其由红木、皮革、象牙制成"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u25",
+     "name": "乌诺·阿伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：瑞典早期现代建筑师，参与 1930 年展览。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "乌诺·阿伦（Uno Ahrén，1897—199)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u26",
+     "name": "沃尔沃",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与创始期产品的瑞典汽车制造商。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "刚刚起步的瑞典汽车制造商沃尔沃之间形成"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u27",
+     "name": "沃尔沃 ÖV4",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的汽车，1927 年开始出售，图 26.03 有图证。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "其中款沃尔沃在1927年开始出售（图26.03）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u28",
+     "name": "埃尔默·马斯·奥尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：肖像画家，为 ÖV4 设计原型体。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "埃尔默·马斯·奥尔(Helmer Mas Olle, 1884—1969)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u29",
+     "name": "让·海尔伯格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：挪威艺术家兼画家，设计电话听筒。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "挪威的艺术家兼画家，让·海尔伯格（1884—1976）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u30",
+     "name": "爱立信电话公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、型号与子公司的电话制造企业。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "瑞典的爱立信电话公司所采纳"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u31",
+     "name": "约翰·克利斯蒂安·布赫克利斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：挪威工程师，与海尔伯格共同设计电话。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "挪威工程师约翰·克利斯蒂安·布赫克利斯(Johan Christian"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u32",
+     "name": "爱立信 DHB1001 电话",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的电话，有弯曲底座与圆形话筒，图 26.04 有图证。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "DHB1001正如它的名字一样，由一个弯曲的底座构成"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u33",
+     "name": "艾斯特里德·埃里克森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1924 年创办室内设计公司。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "艾斯特里德·埃里克森(Estrid Ericson,1894—1981）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u34",
+     "name": "瑞典锡（Svenskt Tenn）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有创办人、店铺与产品的室内设计公司。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "一家名为“瑞典锡”(Svenskt Tenn）的室内设计公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u35",
+     "name": "约瑟夫·弗兰克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：奥地利移民设计师，1935 年任公司首席设计师。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank，1885—1967）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u36",
+     "name": "古斯塔夫·达伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：首席工程师，1922 年设计 AGA 炉。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "古斯塔夫·达伦（Gustav Dalén,18691937)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u37",
+     "name": "AGA 炉",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的设备，有双炉、恒温器与工作原理陈述。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "于1922设计了革命AGA炉（彩图33）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u38",
+     "name": "伊莱克斯（Elektrolux）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1919 年由两家公司共同创立，推出吸尘器、冰箱并在多国建厂。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "在1919年共同创立了伊莱克斯（Elektrolux）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u39",
+     "name": "阿克塞尔·温纳·格伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：发明第一个真空吸尘器。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "阿克塞尔·温纳·格伦(Axel Wenner Gren， 1881—1961)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u40",
+     "name": "伊莱克斯 V 型真空吸尘器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的设备，1921 年推出，图 26.05 有图证。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "并于1921年推出了V型真空吸尘器"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u41",
+     "name": "伊莱克斯 L1 冰箱",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的设备，由购入机器产权后生产，有型号与年份。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "生产出了第一台冰箱伊莱克斯L1（1931—1937）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u42",
+     "name": "Raymond Loewy",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：美国工业设计师，受委托做流线型产品。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "美国工业设计师 Raymond Loewy 进行流线型风格产品的设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u43",
+     "name": "富世华公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "瑞典古老工业公司，有建厂、转产与摩托车生产史。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "其中大多摩托车都是由富世华公司制造的"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u44",
+     "name": "福克·曼纳斯特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工程师兼设计师，1929 年前后加入富世华。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "工程师兼设计师福克·曼纳斯特(Folke Mannerstedt"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u45",
+     "name": "功能主义（funkis）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的设计立场：与标准化、大批量生产和进步社会环境相联。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "功能主义（funkis）与传统主义（tradis）之间的争论加剧"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u46",
+     "name": "传统主义（tradis）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下设计立场：由玛姆斯登领衔，捍卫个体工匠地位。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "“传统主义者”纷纷站出来捍卫个体工匠的地位"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u47",
+     "name": "1930 年斯德哥尔摩展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性展览：展示家居用品与建筑，使功能主义占主导。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "波尔森带领组织了斯德哥尔摩展览，广泛展示了一些家居用品和建筑"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u48",
+     "name": "布拉格提卡（Praktika）陶器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的餐具，有绿色圆环与可嵌套结构。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u49",
+     "name": "布鲁诺·马森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：木匠，研究坐姿并制作 Eva 椅。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "木匠布鲁诺·马森(Bruno Mathsson， 1907—1988)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u50",
+     "name": "Eva 椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，由弯曲压层木与网状织物制成。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "创作的 Eva椅，其中Eva 椅由弯曲的压层木和网状的织物制作而成"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u51",
+     "name": "《接受》宣言",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有议题与发行者的宣言书，支持功能主义。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "发行了一本宣言书来支持功能主义。宣言的辩论议题为“接受”"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u52",
+     "name": "斯文·马克利乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师兼策划人，设计服务舱住宅区。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "斯文·马克利乌斯(Sven Markelius，18891972)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u53",
+     "name": "阿尔瓦·麦达尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：社会学家，与马克利乌斯合作住宅区。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "社会学家阿尔瓦·麦达尔(AlvaMyrdal,1902—1986)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u54",
+     "name": "服务舱住宅区",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称与功能的建筑类型，为职业女性提供日托基础设施。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "合作设计的服务舱住宅区"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s01-u55",
+     "name": "瑞典合作联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与收购行为的组织：1937 年收购陶瓷厂。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "1937年被瑞典合作联盟(瑞典合作批发协会)收购后"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s01-r01",
+     "subject_uid": "ch26-s01-u08",
+     "predicate": "member_of",
+     "object_uid": "ch26-s01-u06",
+     "direction_basis": "原文「从1916年加入……协会起至30年代均是该协会的核心成员」，人为成员。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "从1916年加入瑞典手工艺与设计协会起至30年代均是该协会的核心成员"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r02",
+     "subject_uid": "ch26-s01-u05",
+     "predicate": "influenced",
+     "object_uid": "ch26-s01-u06",
+     "direction_basis": "原文「对瑞典手工艺与设计协会的重新定位产生了显著的影响」，影响方为主语。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "的重新定位产生了显著的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r03",
+     "subject_uid": "ch26-s01-u08",
+     "predicate": "challenges_claim",
+     "object_uid": "ch26-s01-u09",
+     "direction_basis": "原文「以此来反对艾伦·凯喜欢的那种质朴的乡村风格」，波尔森为反对方。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "以此来反对艾伦·凯喜欢的那种质朴的乡村风格"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r04",
+     "subject_uid": "ch26-s01-u06",
+     "predicate": "host_of",
+     "object_uid": "ch26-s01-u14",
+     "direction_basis": "原文「协会在斯德哥尔摩举办的当地的展览会」，协会为主办方。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r05",
+     "subject_uid": "ch26-s01-u19",
+     "predicate": "commissioned_by",
+     "object_uid": "ch26-s01-u15",
+     "direction_basis": "原文「奥列佛玻璃厂在1916年聘请了西蒙·戈特」，受聘人以被动式记。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "奥列佛玻璃厂在1916年聘请了西蒙·戈特"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r06",
+     "subject_uid": "ch26-s01-u20",
+     "predicate": "commissioned_by",
+     "object_uid": "ch26-s01-u15",
+     "direction_basis": "原文「在1917年聘请了爱德华·哈尔德」，同属厂方聘请。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在1917年聘请了爱德华·哈尔德(Edward Hald, 1883—1980)"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r07",
+     "subject_uid": "ch26-s01-u21",
+     "predicate": "introduced_by",
+     "object_uid": "ch26-s01-u19",
+     "direction_basis": "原文「戈特形成了一种被称作『圣杯』类型的方法」，方法由人引入。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "戈特形成了一种被称作“圣杯”（Graal）类型的方法"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r08",
+     "subject_uid": "ch26-s01-u17",
+     "predicate": "member_of",
+     "object_uid": "ch26-s01-u16",
+     "direction_basis": "原文「1917年加入古斯塔夫斯贝里陶瓷厂」，设计师加入厂方。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "1917年加入古斯塔夫斯贝里陶瓷厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r09",
+     "subject_uid": "ch26-s01-u18",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u17",
+     "direction_basis": "原文「餐具以科格式的蓝色花朵和边为特征」，产品为设计人所作。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "餐具以科格式的蓝色花朵和边（设计在白色平素的地面上）为特征"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r10",
+     "subject_uid": "ch26-s01-u24",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u12",
+     "direction_basis": "原文「由建筑师冈纳·阿斯普朗德……设计的……赛纳椅是其中的典型」。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r11",
+     "subject_uid": "ch26-s01-u28",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u27",
+     "direction_basis": "原文「马斯·奥尔为OV4设计了十种原型体」，设计人为动作主语。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "马斯·奥尔为OV4设计了十种原型体"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r12",
+     "subject_uid": "ch26-s01-u32",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u31",
+     "direction_basis": "原文「他们共同设计了一个现代雕塑手摇电话」，产品为设计成果。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "他们共同设计了一个现代雕塑手摇电话，并于1932年开始投产"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r13",
+     "subject_uid": "ch26-s01-u40",
+     "predicate": "created_by",
+     "object_uid": "ch26-s01-u38",
+     "direction_basis": "原文「并于1921年推出了V型真空吸尘器」，公司推出产品。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "并于1921年推出了V型真空吸尘器"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r14",
+     "subject_uid": "ch26-s01-u42",
+     "predicate": "commissioned_by",
+     "object_uid": "ch26-s01-u38",
+     "direction_basis": "原文「莱克斯委任美国工业设计师 Raymond Loewy」，设计师受委任。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "莱克斯委任美国工业设计师 Raymond Loewy 进行流线型风格产品的设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r15",
+     "subject_uid": "ch26-s01-u44",
+     "predicate": "member_of",
+     "object_uid": "ch26-s01-u43",
+     "direction_basis": "原文「工程师兼设计师福克·曼纳斯特……加入该公司」，人加入公司。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "加入该公司以提高该公司摩托车在"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r16",
+     "subject_uid": "ch26-s01-u45",
+     "predicate": "exemplified_by",
+     "object_uid": "ch26-s01-u47",
+     "direction_basis": "原文「斯德哥尔摩展览……具备功能主义设计的精华」，展览为实例。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "广泛展示了一些家居用品和建筑，这些东西都具备功能主义设计的精华"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r17",
+     "subject_uid": "ch26-s01-u48",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u17",
+     "direction_basis": "原文「威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡」。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "在1933年为古斯塔夫斯贝里地区设计的布拉格提卡"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r18",
+     "subject_uid": "ch26-s01-u50",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u49",
+     "direction_basis": "原文「木匠布鲁诺·马森……创作的 Eva椅」，产品为创作成果。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "马森(Bruno Mathsson， 1907—1988)创作的 Eva椅"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s01-r19",
+     "subject_uid": "ch26-s01-u54",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s01-u52",
+     "direction_basis": "原文「马克利乌斯与社会学家……合作设计的服务舱住宅区」，建筑为成果。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "建筑师兼策划人斯文·马克利乌斯与社会学家阿尔瓦·麦达尔"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s01-f01",
+     "caption_no": "26.01",
+     "caption_line": 26,
+     "caption_quote": "图 26.01：西蒙·戈特，奥列佛玻璃杯，1925 年。版权信息：LesArts Décoratifs, Paris/Jean Tholance/akg-images.©DACS 2014.",
+     "image": "images/f9eafdd3a2c6a7a1bc60ef9d38e4a4c600307142ec57d8a0caf60c3a1eafb2a2.jpg",
+     "shows": "奥列佛玻璃杯实物对应戈特与哈尔德的切割、绘画玻璃器皿说明。",
+     "linked_uids": [
+      "ch26-s01-u19",
+      "ch26-s01-u20"
+     ]
+    },
+    {
+     "fid": "ch26-s01-f02",
+     "caption_no": "26.02",
+     "caption_line": 37,
+     "caption_quote": "图26.02：冈纳·阿斯普朗德，赛纳椅，1925年。版权信息：Wright Auction House.",
+     "image": "images/4e30eb19ef4a36124986e88a851bd5c09bb1b6ed5397be269e9a2749f412e1fe.jpg",
+     "shows": "赛纳椅以红木、皮革、象牙制成，对应「看起来更像民族浪漫主义」的陈述。",
+     "linked_uids": [
+      "ch26-s01-u24",
+      "ch26-s01-u12"
+     ]
+    },
+    {
+     "fid": "ch26-s01-f03",
+     "caption_no": "26.03",
+     "caption_line": 42,
+     "caption_quote": "图26.03：埃尔默·马斯·奥尔，沃尔沃ÖV4，1927年。版权信息： Heritage ImagePartnership Ltd/Alamy",
+     "image": "images/2081c20bc4370e5752676ae5813fe887ed482f00de5544e49efaf96bf0b6ec85.jpg",
+     "shows": "沃尔沃 ÖV4 实物，对应马斯·奥尔为北欧气候设计原型体的叙述。",
+     "linked_uids": [
+      "ch26-s01-u27",
+      "ch26-s01-u28"
+     ]
+    },
+    {
+     "fid": "ch26-s01-f04",
+     "caption_no": "26.04",
+     "caption_line": 45,
+     "caption_quote": "图26.04：简·海博格和约翰·克利斯蒂安·布赫克利斯，爱立信 DHB 1001 电话，1932 年。版权信息：2014.数宇图像，现代艺术博物馆，纽约/斯卡拉，佛罗伦萨。",
+     "image": "images/1fda3f1537e1008e8a25015ae8c4c3d0f89adf647df6cad99d1cc15a17313604.jpg",
+     "shows": "爱立信 DHB 1001 电话，弯曲底座与圆形话筒对应正文结构描述。",
+     "linked_uids": [
+      "ch26-s01-u32",
+      "ch26-s01-u29"
+     ]
+    },
+    {
+     "fid": "ch26-s01-f05",
+     "caption_no": "26.05",
+     "caption_line": 56,
+     "caption_quote": "图 26.05：阿克塞尔·温纳·格伦，伊莱克斯V型真空吸尘器，1921年。伊莱克斯 PLC.",
+     "image": "images/215684feb82af6a5f933d6931846b2cde3783335c3ccbbd6ab3c1dffd863ed8b.jpg",
+     "shows": "伊莱克斯 V 型真空吸尘器，滑动圆筒与软管对应正文的装置原理说明。",
+     "linked_uids": [
+      "ch26-s01-u40",
+      "ch26-s01-u39"
+     ]
+    },
+    {
+     "fid": "ch26-s01-f06",
+     "caption_no": "26.06",
+     "caption_line": 64,
+     "caption_quote": "图 26.06：富世华摩托车，1938 年。",
+     "image": "images/b639e2fcb07492dc724ca558b7f0cccea6e69b7f44c80442531ba9ed8227f47f.jpg",
+     "shows": "富世华摩托车实物，对应公司由步枪桶转向摩托车生产的叙述。",
+     "linked_uids": [
+      "ch26-s01-u43",
+      "ch26-s01-u44"
+     ]
+    },
+    {
+     "fid": "ch26-s01-f07",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/d6d85ca9eaa4c9ce30f5e61c2a582ae658600a2384a544a5f42579935c67ace9.jpg",
+     "shows": "图片行在正文中无紧邻图注，画面内容无法由转写确定，故不硬连知识元。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "collection_boundary",
+     "note": "「人民之家」既是一个术语，又被用来定义整个瑞典社会理想；术语条目与社会观念在 15 类中分属「术语」与「观念」，本文以观念的实质陈述收录，不另立术语元。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "它把瑞典社会定义为一个可以照顾民众需求的人民之家"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "格雷格尔·波尔森在本节出现「波尔森」「格雷戈尔·鲍尔森」「雷格尔·波尔森」多种写法，另在 ch26-s10 有「保罗森」；本节不跨节合并，按同一人登记。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "虽然格雷戈尔·鲍尔森作为瑞士馆的负责人"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "多处年份转写缺连接号或误码，如「18891977」「1897—199」「19301931」「18891960」；引文一律照抄，不补字。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "艺术史家格雷格尔·波尔森（GregorPaulsson，18891977）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「爱立信采纳海尔伯格的设计」在 67 条正式谓词中没有 adopt/appropriate 条目，不挪用 related_to，故未在关系表中建边。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "此设计被瑞典的爱立信电话公司所采纳"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "图 26.07 所在行只有图片路径而无图注，工作单 caption_no 为 null；只在图示中登记，不据图编造器物名称。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "d6d85ca9eaa4c9ce30f5e61c2a582ae658600a"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文称波尔森「如乌诺·阿伦同样模仿了」柯布西耶的亭子，用「似乎／模仿」表达推测性判断，不作为确定影响关系建边。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "同样模仿了勒·柯布西耶设计的新精神亭子"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s02",
+   "title": "丹麦",
+   "heading_line": 87,
+   "span": [
+    87,
+    88
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单标为 empty：标题「丹麦」之下转写没有任何正文行，paragraphs=0、chars=0，因此不建知识元与关系；其下属内容另起 s03「家居用品及家具」等小节记录。",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s03",
+   "title": "家居用品及家具",
+   "heading_line": 89,
+   "span": [
+    89,
+    121
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s03-u01",
+     "name": "工艺品与设计协会（丹麦）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1907 年成立且有名称与活动陈述的组织。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "工艺品与设计协会(LandsforeningenDansk"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u02",
+     "name": "丹麦装饰艺术博物馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、展览与所属学校的机构，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "丹麦装饰艺术博物馆（DanskeKunstindustrimuseum）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u03",
+     "name": "丹麦皇家美术学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有家具与室内艺术部门、可对抗的机构。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "丹麦皇家美术学院(Det Kongelige Danske"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u04",
+     "name": "哥本哈根橱柜制造商协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、年度展览与会员企业的行业组织。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "哥本哈根橱柜制造商协会（Københavns Snedkerlaug)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u05",
+     "name": "工艺品学校（Haandvaerkerskole）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "博物馆建立的教学机构，有首任校长。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "装饰与艺术博物馆建立了它自己的工艺品学校(Haandvaerkerskole)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u06",
+     "name": "汉斯·泰格纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术家、插画师、邮票与钞票设计者，学校首任校长。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "第一任校长为艺术家、插画师、邮票和钞票的设计者汉斯·泰格纳"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u07",
+     "name": "橱柜制造商协会年度展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "自 1927 年起一年一度的展览，促进新式家具设计。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "橱柜制造商协会发起了一年一度的展览盛会"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u08",
+     "name": "卡雷·克林特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师，研究人体数据、工艺与历史类型。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "卡雷·克林特（Kaare Klint,1888—1954）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u09",
+     "name": "人体工程学",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文点名的学科术语：由收集人体数据用于设计发展而来。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "后来发展成为人体工程学"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u10",
+     "name": "折叠躺椅（甲板椅）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，有木框架与藤条表面，图 26.08 有图证。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "折叠躺椅具有木制框架和藤条表面"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u11",
+     "name": "摩根斯·库奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：克林特前助手，设计 MK 旅行椅。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "摩根斯·库奇(Mogens Koch，1898—1992)是克林特的一名前助手"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u12",
+     "name": "MK 旅行椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的椅子，以紧密针织物作椅背，1960 年投产。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "他于1932年设计的MK旅行椅保留了克林特对于合理风格的追求"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u13",
+     "name": "奥莱·万斯特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：克林特学生，设计取材早期历史成果。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "克林特的学生奥莱·万斯特(Ole Wanscher,1903—1985)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u14",
+     "name": "Fritz Hansen",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与销售方式的家具制造商，首销模块化分区家具。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "FritzHansen是第一家销售模块化分区家具的公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u15",
+     "name": "波尔·亨明森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：发起社会设计呼吁，设计 PH 系列灯具。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "波尔·亨明森（Poul Henningsen,"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u16",
+     "name": "《批评评论》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创办人、出版年份的杂志，用于宣传社会设计呼吁。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "他们创办杂志《批评评论》以宣传这一呼吁，并出版到1928年"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u17",
+     "name": "PH 系列灯具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的灯具，有金属罩片曲率与过滤眩光说明，图 26.09 有图证。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "PH系列灯具在漫射光线时要通过数层的金属罩片"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u18",
+     "name": "卡耶·博乔森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：银匠，1931 年开工作坊并设计平板餐具。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "银匠卡耶·博乔森(Kaj Bojesen， 1886—1958)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u19",
+     "name": "凯·费舍尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：银器设计师兼建筑师，撰述并设计银器。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u20",
+     "name": "《建筑》（Arkitekten）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919 至 1927 年出版的建筑类杂志，费舍尔撰稿推动现代设计。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "1919到1927年出版的建筑类杂志《建筑》（Arkitekten）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u21",
+     "name": "乔治·詹森公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有创始人、主要设计师与接班人的银器工坊。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "是在那期间詹森公司一位主要设计师"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u22",
+     "name": "哈拉尔德·尼尔森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：詹森公司主要设计师，设计金字塔餐具。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "哈拉尔德·尼尔森(Harald Nielsen，1892—1977）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u23",
+     "name": "金字塔餐具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的餐具，基座有台阶状设计，为畅销产品。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "他在1927年设计的金字塔餐具成为该公司最畅销的产品之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u24",
+     "name": "詹森·邦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1924 年入霍姆加德设计室，1928 年任设计总监。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "邦于1924年加入霍姆加德的设计室并在1928年成为设计总监"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u25",
+     "name": "霍姆加德玻璃工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有设计室、设计总监与批量生产转向的玻璃工厂。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "霍姆加德（Holmegaard）玻璃工厂设计的玻璃器皿"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s03-u26",
+     "name": "霍格拉啤酒杯（Hogla）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的玻璃杯，有厚重透明支撑和基座。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "邦于1928年设计的霍格拉啤酒杯（Hogla）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s03-r01",
+     "subject_uid": "ch26-s03-u05",
+     "predicate": "created_by",
+     "object_uid": "ch26-s03-u02",
+     "direction_basis": "原文「装饰与艺术博物馆建立了它自己的工艺品学校」，学校为建立成果。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "装饰与艺术博物馆建立了它自己的工艺品学校(Haandvaerkerskole)"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r02",
+     "subject_uid": "ch26-s03-u06",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s03-u05",
+     "direction_basis": "原文以「第一任校长」陈述其与学校的关系，人为主语。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "第一任校长为艺术家、插画师、邮票和钞票的设计者汉斯·泰格纳"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r03",
+     "subject_uid": "ch26-s03-u10",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s03-u08",
+     "direction_basis": "原文「克林特于1933年……设计的折叠躺椅」，作品为设计成果。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "克林特于1933年为家具制造商RudolphRasmussen设计的折叠躺椅"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r04",
+     "subject_uid": "ch26-s03-u11",
+     "predicate": "influenced_by",
+     "object_uid": "ch26-s03-u08",
+     "direction_basis": "原文「保留了克林特对于合理风格的追求」，学生受老师影响。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "他于1932年设计的MK旅行椅保留了克林特对于合理风格的追求"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r05",
+     "subject_uid": "ch26-s03-u08",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s03-u07",
+     "direction_basis": "原文「20年代协会的主要人物是卡雷·克林特」，人与协会相联。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "协会的主要人物是卡雷·克林特（Kaare Klint"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r06",
+     "subject_uid": "ch26-s03-u17",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s03-u15",
+     "direction_basis": "原文「他自己则注重照明，并在1924年开始为……设计吊灯和台灯」。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "并在1924年开始为照明制造商LouisPoulson设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r07",
+     "subject_uid": "ch26-s03-u16",
+     "predicate": "created_by",
+     "object_uid": "ch26-s03-u15",
+     "direction_basis": "原文「他们创办杂志《批评评论》」，杂志为创办成果。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "他们创办杂志《批评评论》以宣传这一呼吁"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r08",
+     "subject_uid": "ch26-s03-u18",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s03-u21",
+     "direction_basis": "原文「曾在乔治·詹森工作坊接受培训」，人为受训方。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "曾在乔治·詹森(Georg Jensen)工作坊接受培训"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r09",
+     "subject_uid": "ch26-s03-u22",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s03-u21",
+     "direction_basis": "原文「是在那期间詹森公司一位主要设计师」，人为公司成员。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "是在那期间詹森公司一位主要设计师"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r10",
+     "subject_uid": "ch26-s03-u23",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s03-u22",
+     "direction_basis": "原文「他在1927年设计的金字塔餐具」，产品为设计成果。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "他在1927年设计的金字塔餐具成为该公司最畅销的产品之一"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s03-r11",
+     "subject_uid": "ch26-s03-u26",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s03-u24",
+     "direction_basis": "原文「他1928年设计的霍格拉啤酒杯」，作品为设计成果。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "邦于1928年设计的霍格拉啤酒杯（Hogla）"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s03-f01",
+     "caption_no": "26.08",
+     "caption_line": 102,
+     "caption_quote": "图 26.08： 卡雷·克林特于 1993 年为 Rudolph Rasmussen 公司设计的甲板椅。版权信息：丹麦Mobelkunst 画廊。",
+     "image": "images/0aec0943e242b9a3842bd94438542da54934052d1285af1230f453709f08200f.jpg",
+     "shows": "甲板椅实物对应克林特 1933 年为 Rudolph Rasmussen 所设计的折叠躺椅陈述。",
+     "linked_uids": [
+      "ch26-s03-u10",
+      "ch26-s03-u08"
+     ]
+    },
+    {
+     "fid": "ch26-s03-f02",
+     "caption_no": "26.09",
+     "caption_line": 114,
+     "caption_quote": "图 26.09：波尔·亨明森，PH 4-3 系列台灯，1927 年版权信息：2014. 数码照，纽约现代艺术博物馆/ScalaFlorence.",
+     "image": "images/734c958d41307acba8976b9ce5a61f3682c2ecb94015ad5cb5b9f43fd80d40e4.jpg",
+     "shows": "PH 4-3 台灯的多层罩片对应正文「数层金属罩片……过滤眩光」的说明。",
+     "linked_uids": [
+      "ch26-s03-u17",
+      "ch26-s03-u15"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "图 26.08 图注写「1993 年」，正文写克林特于 1933 年设计该椅，二者不一致；按图注逐字照抄，不改图注也不替原文裁决。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "卡雷·克林特于 1993 年为 Rudolph Rasmussen 公司设计"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "本节「凯·费舍尔（Kay Fisker, 1893—）」生卒年在转写中被行尾截断，另一节 s04 的「费舍尔&尼尔森公司」与之是否同一人未明，不作跨节合并。",
+     "evidence": [
+      {
+       "line": 111,
+       "quote": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「人体工程学」既是一种知识/学科，又在本节作为设计方法的成果出现；按术语收录，其作为方法的面向写进 type_basis，不另造类型。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "这是收集人体数据以用于设计的早期案例，后来发展成为人体工程学"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s04",
+   "title": "工业化产品",
+   "heading_line": 122,
+   "span": [
+    122,
+    136
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s04-u01",
+     "name": "佩德·A. 菲斯克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：丹麦企业家，与尼尔森共同申请吸尘器专利。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "两位丹麦企业家佩德·A. 菲斯克(Peder A. Fisker"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u02",
+     "name": "H. M. 尼尔森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：丹麦企业家，共同申请专利。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "H. M. 尼 尔森(H. M. Nielsen,18701954）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u03",
+     "name": "Nilfsk 真空吸尘器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的便携式吸尘器，名字来源于公司创始人。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "Nilfsk真空吸尘器是第一款此类便携式吸尘器，其名字来源于公司创始人"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u04",
+     "name": "尼巴斯（Nimbus）摩托车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的摩托车，有型号 A/B/C 与「火炉管」称呼。",
+     "evidence": [
+      {
+       "line": 131,
+       "quote": "由佩德·A.菲斯克设计的尼巴斯(Nimbus)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u05",
+     "name": "邦 & 奥拉夫森公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1925 年由两位工程师创办，成为高端音响设备制造商。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "邦&奥拉夫森公司在后来几年内成为高端音响设备的首要制造商"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u06",
+     "name": "彼得·博阿斯·邦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工程师，公司创办人之一。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "两位工程师彼得·博阿斯·邦(Peter Boas Bang, 19001957)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u07",
+     "name": "安德烈安斯·格林·奥拉夫森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工程师，公司创办人之一。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "安德烈安斯·格林·奥拉夫森(Andreas"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s04-u08",
+     "name": "Beolit 39 收音机匣",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的收音机，1939 年流线型 Bakelite 机型，图 26.10 有图证。",
+     "evidence": [
+      {
+       "line": 135,
+       "quote": "在他们1939年产的流线型 Bakelite收音机中非常显著（图26.10）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s04-r01",
+     "subject_uid": "ch26-s04-u03",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s04-u01",
+     "direction_basis": "原文「其名字来源于公司创始人」，且上文二人申请专利，产品归于创始人。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "其名字来源于公司创始人"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s04-r02",
+     "subject_uid": "ch26-s04-u04",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s04-u01",
+     "direction_basis": "原文「由佩德·A.菲斯克设计的尼巴斯」，产品为设计成果。",
+     "evidence": [
+      {
+       "line": 131,
+       "quote": "由佩德·A.菲斯克设计的尼巴斯(Nimbus)"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s04-r03",
+     "subject_uid": "ch26-s04-u05",
+     "predicate": "created_by",
+     "object_uid": "ch26-s04-u06",
+     "direction_basis": "原文「于1925年由两位工程师……创办」，公司为创办成果。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "于1925年由两位工程师彼得·博阿斯·邦(Peter Boas"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s04-r04",
+     "subject_uid": "ch26-s04-u08",
+     "predicate": "created_by",
+     "object_uid": "ch26-s04-u05",
+     "direction_basis": "原文「他们的产品包括早期按钮式收音机……1939年产的流线型 Bakelite收音机」。",
+     "evidence": [
+      {
+       "line": 135,
+       "quote": "他们的产品包括早期按钮式收音机"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s04-f01",
+     "caption_no": "26.10",
+     "caption_line": 127,
+     "caption_quote": "图 26.10： 邦 & 奥拉夫森设计 Beolit 39 收音机匣。版权信息：Wikimedia/Teredmonkey.",
+     "image": "images/72f3939fffa4bf9806e233543bd4f84153a388e2d9ab492f2dc37901fd619404.jpg",
+     "shows": "Beolit 39 收音机匣实物，对应正文「1939 年产的流线型 Bakelite 收音机」陈述。",
+     "linked_uids": [
+      "ch26-s04-u08",
+      "ch26-s04-u05"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "公司名「Nilfsk」在正文只此一处，与创始人姓氏组合方式不合常规；按原文照抄，不改写为其他拼法。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "Nilfsk真空吸尘器是第一款此类便携式吸尘器"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「费舍尔&尼尔森公司」在正文以公司名出现，但 s03 另有设计师凯·费舍尔；本节不判断是否为同一家族或同名，按机构登记。",
+     "evidence": [
+      {
+       "line": 131,
+       "quote": "费舍尔&尼尔森公司也生产了一款流行的摩托车"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s05",
+   "title": "商店与展厅",
+   "heading_line": 137,
+   "span": [
+    137,
+    144
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s05-u01",
+     "name": "卡耶·博乔森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：致力于建立合作协会并设计餐具。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "卡耶·博乔森也致力于建立合作协会登·普尔莫特(Den Permanente)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u02",
+     "name": "登·普尔莫特（Den Permanente）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有地点、展览厅与分销职能的合作协会。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "该协会位于哥本哈根，拥有大规模的展览厅"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u03",
+     "name": "卡耶·德绍",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在哥本哈根创建零售店并推广商品。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "卡耶·德绍(Kaj Dessau)在哥本哈根创建了BO(生活）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u04",
+     "name": "BO（生活）零售店",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有创建人、商品范围与经营年代的零售店。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "这是一个贩卖室内家具和家居用品的零售店"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u05",
+     "name": "玛丽安·加维尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德绍的织造车间主任，赴克兰布鲁克学习。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "织造车间主任是玛丽安·加维尔（Marianne Strengell"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u06",
+     "name": "萨克斯博石器（Saxbo）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与彩釉著称的石器生产工坊，低价批量生产。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "萨克斯博石器（Saxbo）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u07",
+     "name": "娜塔莉·科雷布斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其彩釉成为萨克斯博石器特色。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "娜塔莉·科雷布斯(Natalie Krebs，1895—1978)彩釉"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u08",
+     "name": "阿克塞尔·索尔托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：曾在皇家瓷器厂工作，以萨克斯博为容器典范。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "阿克塞尔·索尔托(Axel Salto, 1889—1961 )"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u09",
+     "name": "玛丽·古德梅·莱斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：面料设计师，成立自己的纺织品车间。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "面料设计师玛丽·古德梅·莱斯（Marie GudmeLeth"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u10",
+     "name": "丹麦花布印刷厂（Dansk Kattuntrykkeri）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由莱斯成立的纺织车间，有名称与产品。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "丹麦花布印刷厂(Dansk Kattuntrykkeri)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u11",
+     "name": "哈泽斯莱乌织布厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "与德绍合作的织布厂，在动力织机上生产编织地毯。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "哈泽斯莱乌织布厂(Haderslev Klaedefabrik）合作"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u12",
+     "name": "Hadersbo 地毯",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的地毯，抽象图案由德绍与德鲁森合作设计。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "Hadersbo地毯的抽象图案由德绍他自己和布里塔·德鲁森"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s05-u13",
+     "name": "布里塔·德鲁森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与德绍合作设计地毯图案。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "布里塔·德鲁森（Brita Drewsen，1887—1983）合作设计"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s05-r01",
+     "subject_uid": "ch26-s05-u02",
+     "predicate": "created_by",
+     "object_uid": "ch26-s05-u01",
+     "direction_basis": "原文「卡耶·博乔森也致力于建立合作协会登·普尔莫特」，协会为建立成果。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "卡耶·博乔森也致力于建立合作协会登·普尔莫特(Den Permanente)"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s05-r02",
+     "subject_uid": "ch26-s05-u04",
+     "predicate": "created_by",
+     "object_uid": "ch26-s05-u03",
+     "direction_basis": "原文「卡耶·德绍在哥本哈根创建了BO」，商店为创建成果。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "卡耶·德绍(Kaj Dessau)在哥本哈根创建了BO(生活）"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s05-r03",
+     "subject_uid": "ch26-s05-u10",
+     "predicate": "created_by",
+     "object_uid": "ch26-s05-u09",
+     "direction_basis": "原文「成立了自己的纺织品车间—丹麦花布印刷厂」，车间为成立成果。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "丹麦花布印刷厂(Dansk Kattuntrykkeri)"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s05-r04",
+     "subject_uid": "ch26-s05-u12",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s05-u13",
+     "direction_basis": "原文「抽象图案由德绍他自己和布里塔·德鲁森合作设计」，地毯为设计成果。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "Hadersbo地毯的抽象图案由德绍他自己和布里塔·德鲁森"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s05-r05",
+     "subject_uid": "ch26-s05-u12",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s05-u03",
+     "direction_basis": "同上句，德绍为合作设计人之一。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "（Brita Drewsen，1887—1983）合作设计"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本工作单该小节 figures 为空，正文提到展览厅、地毯与布料图案但无图可直接登记。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "该协会位于哥本哈根，拥有大规模的展览厅"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "原文「曾于1937年离开美国前往克兰布鲁克艺术学院」与两人卒年格式混乱，且「他」指代加维尔存在歧义；只照抄，不修正指代。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "他曾于1937年离开美国前往克兰布鲁克艺术学院的织造部门学习"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「1935年和1935年Ⅰ、Ⅱ期布料图案」年份重复，疑为转写残缺，保留原文不推测正确年份。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "她1935年和1935年Ⅰ、Ⅱ期布料图案上不但绘制农村住宅和风车"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s06",
+   "title": "挪威",
+   "heading_line": 145,
+   "span": [
+    145,
+    161
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s06-u01",
+     "name": "挪威工艺和设计协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1918 年成立且有展览、出版物与辩论论坛陈述的组织。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "挪威工艺和设计协会(Landsforbundet Norsk"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u02",
+     "name": "哈拉尔德·阿尔斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：协会最初几年主席，建筑师。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "协会的主席由建筑师哈拉尔德·阿尔斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u03",
+     "name": "雅各布·托斯特普·普莱茨",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：协会副主席，创办家居与首饰公司。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "副主席是雅各布·托斯特普·普莱茨"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u04",
+     "name": "雅各布·托斯特普公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有创办人、销售品类与长期关联的公司。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "他创立的雅各布·托斯特普（Jacob Tostrup）公司销售家居用品和金银首饰"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u05",
+     "name": "汉斯·奥尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：挪威民俗博物馆创建者和主任。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "挪威民俗博物馆的创建者和主任汉斯·奥尔(Hans Aall"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u06",
+     "name": "索·B.基勒兰德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术史学家，1928 年任奥斯陆装饰艺术博物馆馆长。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "1928年成为奥斯陆装饰艺术博物馆馆长的艺术历史学家索·B.基勒兰德"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u07",
+     "name": "“新家”展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1920 年由协会组织的一次展览，呈现低花费家庭环境。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "1920年，协会组织名为“新家”展览以呈现低花费的家庭环境"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u08",
+     "name": "装饰艺术家联合协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1929 年由一群艺术家脱离原协会创办，主张本土传统。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "并创办新的团体装饰艺术家联合协会(Prydkunstnerlaget)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u09",
+     "name": "应用艺术家协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1931 年起的名称，同年成为挪威应用艺术协会的下属单位。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "从1931年起，这一团体被称为应用艺术家协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u10",
+     "name": "赫曼·蒙西-卡斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：家具设计师，设计 F-17 悬臂椅。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "赫曼.蒙西-卡斯（HermanMunthe-Kaas"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u11",
+     "name": "马塞尔·布鲁尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：切斯卡椅的设计者，其框架被 F-17 沿用。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "沿用马塞尔·布鲁尔(MarcelBreuer）设计的切斯卡椅"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u12",
+     "name": "切斯卡椅（Cesca）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，1928 年设计，有基本框架被沿用。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "设计的切斯卡椅（Cesca，1928）的基本框架"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u13",
+     "name": "F-17 悬臂式管状钢扶手椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，1929 年设计，添加软座与织物靠背。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "被称为“F-17”的悬臂式管状钢扶手椅(1929)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u14",
+     "name": "诺拉·古尔布兰森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1928—1945 年任瓷器厂艺术总监。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "诺拉·古尔布兰森（NoraGulbrandsen，1894—1978)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u15",
+     "name": "波斯格伦德瓷器厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与艺术总监的陶瓷生产企业。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "波斯格伦德瓷器厂（Porsgrund)，在1928年至1945年间担任艺术总监"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u16",
+     "name": "1929—1931 年咖啡壶系列",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的成组器皿，用不同色彩绘制并有红色条纹。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "在1929年至1931年间设计了一系列使用不同种色彩绘制的咖啡壶"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u17",
+     "name": "哈德兰玻璃厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有第一位艺术总监并把现代风格引入玻璃制品的工厂。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "哈德兰玻璃厂（Hadeland）的第一位艺术总监"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u18",
+     "name": "司福尔·比特森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：哈德兰玻璃厂第一位艺术总监，寻求装饰艺术。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "司福尔·比特森（Sverre Petterson,1994—1958）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u19",
+     "name": "托贝乔恩·列-乔根森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为大卫-安德森公司设计受装饰艺术影响的银器。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "托贝乔恩·列-乔根森(Torbjørn Lie-Jørgensen"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u20",
+     "name": "阿恩·科斯莫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为雅各布·托斯特普设计金属器。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "阿恩·科斯莫（Arne Korsmo， 1900—1968)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u21",
+     "name": "爱立信奥斯陆电气部门",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称与产品陈述的分支机构，生产电话接收机基本模型。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "在奥斯陆的电气部门生产了电话接收机模型"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u22",
+     "name": "雅各布·雅各布森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工程师兼照明设计师，改造 Anglepoise 灯。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "工程师兼照明设计师雅各布·雅各布森"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u23",
+     "name": "乔治·卡沃丁",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1934 年设计 Anglepoise 灯并提出弹性张力原理。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "1934年乔治·卡沃丁（GeorgeCarwardine）设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u24",
+     "name": "Anglepoise 灯",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的灯具，有平衡系统，为 Luxo L-1 的改造对象。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "1934年乔治·卡沃丁（GeorgeCarwardine）设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s06-u25",
+     "name": "Luxo L-1 台灯",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的灯具，1937 年上市，图 26.11 有图证。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "被他称为 Luxo L-1（图 26.11）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s06-r01",
+     "subject_uid": "ch26-s06-u02",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s06-u01",
+     "direction_basis": "原文「协会的主席由建筑师哈拉尔德·阿尔斯担任」，人为主语。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "协会的主席由建筑师哈拉尔德·阿尔斯"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r02",
+     "subject_uid": "ch26-s06-u03",
+     "predicate": "created_by",
+     "object_uid": "ch26-s06-u04",
+     "direction_basis": "原文「他创立的雅各布·托斯特普公司」，公司为创立成果。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "他创立的雅各布·托斯特普（Jacob Tostrup）公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r03",
+     "subject_uid": "ch26-s06-u09",
+     "predicate": "renamed_from",
+     "object_uid": "ch26-s06-u08",
+     "direction_basis": "原文「从1931年起，这一团体被称为应用艺术家协会」，后者为旧名。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "从1931年起，这一团体被称为应用艺术家协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r04",
+     "subject_uid": "ch26-s06-u09",
+     "predicate": "part_of",
+     "object_uid": "ch26-s06-u01",
+     "direction_basis": "原文「并于同年成为挪威应用艺术协会的下属单位」，整体为后者。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "并于同年成为挪威应用艺术协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r05",
+     "subject_uid": "ch26-s06-u13",
+     "predicate": "derived_from",
+     "object_uid": "ch26-s06-u12",
+     "direction_basis": "原文「沿用马塞尔·布鲁尔设计的切斯卡椅的基本框架」。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "设计的切斯卡椅（Cesca，1928）的基本框架"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r06",
+     "subject_uid": "ch26-s06-u14",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s06-u15",
+     "direction_basis": "原文以「在1928年至1945年间担任艺术总监」陈述人与厂的关系。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "在1928年至1945年间担任艺术总监"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r07",
+     "subject_uid": "ch26-s06-u25",
+     "predicate": "derived_from",
+     "object_uid": "ch26-s06-u24",
+     "direction_basis": "原文「根据1934年乔治·卡沃丁设计的 Anglepoise 灯改造而成」。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "根据1934年乔治·卡沃丁（GeorgeCarwardine）设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s06-r08",
+     "subject_uid": "ch26-s06-u25",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s06-u22",
+     "direction_basis": "原文「雅各布森设计的灯具使用了更加精致的灯罩和基座」。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "雅各布森设计的灯具使用了更加精致的灯罩和基座"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s06-f01",
+     "caption_no": "26.11",
+     "caption_line": 156,
+     "caption_quote": "图 26.11：雅各布·雅各布森，Luxo L-1 台灯，1937 年。由 Nils Petter Dale 摄于挪威 © Luxo。",
+     "image": "images/d0e716eb94580011ac69e012183d925a0217a41c861b110546c1647ff822aeff.jpg",
+     "shows": "Luxo L-1 台灯实物，对应正文「更加精致的灯罩和基座」与 1937 年上市陈述。",
+     "linked_uids": [
+      "ch26-s06-u25",
+      "ch26-s06-u22"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "「挪威应用艺术协会」「挪威工艺和设计协会」在本文交替对应 Landsforbundet Norsk Brukskunst，且另有「挪威应用艺术协会(Landsforbundet Nandsk Brukskunst)」拼写变体；均按原文照抄，不跨名合并。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "并于同年成为挪威应用艺术协会"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "司福尔·比特森生卒年写作「1994—1958」，早于其 20 世纪活动年代，且 s11 另有「1884—1959」；按本节原文照抄，不替原文校正。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "司福尔·比特森（Sverre Petterson,1994—1958）"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文称「由于挪威自然资源丰富，对本国的制造行业发展缺乏重视」，这是作者对国家发展路径的判断而非可核验事件，只作背景陈述。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "因为挪威自然资源丰富，对本国的制造行业发展缺乏重视"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s07",
+   "title": "芬兰",
+   "heading_line": 162,
+   "span": [
+    162,
+    163
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单标为 empty：标题「芬兰」之下转写没有任何正文行，paragraphs=0、chars=0，因此不建知识元与关系；芬兰内容见 s08 起的三个子节。",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s08",
+   "title": "芬兰工艺意识形态的起源",
+   "heading_line": 164,
+   "span": [
+    164,
+    177
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s08-u01",
+     "name": "芬兰",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的国家：1917 年脱离苏联，1919 年颁布宪法。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "受苏联大革命的影响于1917年脱离苏联"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u02",
+     "name": "卡尔·古斯塔夫·耶斯特兰达",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：教育家，1871 年建立艺术和工艺品学校。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "教育家卡尔·古斯塔夫·耶斯特兰达"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u03",
+     "name": "艺术和工艺品学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1871 年建立的学校，为手工制品行业年轻人提供训练。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "建立了一所新的艺术和工艺品学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u04",
+     "name": "芬兰工艺品和设计协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由耶斯特兰达协助创立并接手管理学校的组织。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "帮助创立了芬兰工艺品和设计协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u05",
+     "name": "国家工业艺术中心学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由前述学校发展而来的教育机构，原文给出 15 年的时间关系。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "15年后又发展为国家工业艺术中心学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u06",
+     "name": "阿玛斯·林格伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：民族浪漫主义建筑师，1912 年起相关教学。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "从1902年到1912年，由阿玛斯·林格伦（Armas"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u07",
+     "name": "拉斯金和莫里斯的艺术和工艺品价值",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的立场：在工业欠发达背景下重视艺术与工艺品价值。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "拉斯金（Ruskin）和莫里斯（Morris）的艺术和工艺品价值占重要地位"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u08",
+     "name": "阿多诺（Omamo）设计师协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1911 年成立的设计师协会，制定竞赛规则并获政府资金。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "一群在林格伦接受过训练的学生创建了设计师协会阿多诺（Omamo）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u09",
+     "name": "奥托·布鲁诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工艺品生产提倡者，1919 年起在教学。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "奥托·布鲁诺(Arttu Brummer， 1891—1951）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u10",
+     "name": "1925 年国际艺术博览会芬兰馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称与年份的展馆，由阿多诺筹办、布鲁诺设计家具。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "以筹办1925年在巴黎举行的国际艺术博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u11",
+     "name": "约翰·西格福瑞德·西伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师，设计 1931 年完工的国会大厦。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "由建筑师约翰·西格福瑞德·西伦"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u12",
+     "name": "国会大厦",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有设计者、完工年份与风格陈述的建筑。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "设计 于 1931年完工的古典风格的国会大厦"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u13",
+     "name": "卡尔胡拉玻璃工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与赞助比赛记录的玻璃生产企业。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "在一项由卡尔胡拉玻璃工厂（Karhula）赞助的比赛中"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s08-u14",
+     "name": "气泡玻璃花瓶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的玻璃器，1932 年比赛中获奖。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "凭借一只气泡玻璃花瓶获奖"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s08-r01",
+     "subject_uid": "ch26-s08-u03",
+     "predicate": "created_by",
+     "object_uid": "ch26-s08-u02",
+     "direction_basis": "原文「耶斯特兰达建立了一所新的艺术和工艺品学校」。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "建立了一所新的艺术和工艺品学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s08-r02",
+     "subject_uid": "ch26-s08-u04",
+     "predicate": "created_by",
+     "object_uid": "ch26-s08-u02",
+     "direction_basis": "原文「又帮助创立了芬兰工艺品和设计协会」，协会为创立成果。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "帮助创立了芬兰工艺品和设计协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s08-r03",
+     "subject_uid": "ch26-s08-u05",
+     "predicate": "successor_of",
+     "object_uid": "ch26-s08-u03",
+     "direction_basis": "原文「15年后又发展为国家工业艺术中心学校」，后者为前身。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "15年后又发展为国家工业艺术中心学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s08-r04",
+     "subject_uid": "ch26-s08-u10",
+     "predicate": "created_by",
+     "object_uid": "ch26-s08-u08",
+     "direction_basis": "原文「阿多诺还制定了竞争规则并从政府获得资金支持，以筹办……芬兰馆」。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "阿多诺还制定了竞争规则并从政府获得资金支持"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s08-r05",
+     "subject_uid": "ch26-s08-u12",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s08-u11",
+     "direction_basis": "原文「由建筑师……西伦设计于1931年完工的古典风格的国会大厦」。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "设计 于 1931年完工的古典风格的国会大厦"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s08-r06",
+     "subject_uid": "ch26-s08-u14",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s08-u09",
+     "direction_basis": "原文「布鲁诺……凭借一只气泡玻璃花瓶获奖」。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "凭借一只气泡玻璃花瓶获奖"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s08-r07",
+     "subject_uid": "ch26-s08-u09",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s08-u10",
+     "direction_basis": "原文「布鲁诺为好几个国家项目设计家具，如1925年……芬兰馆」。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "布鲁诺为好几个国家项目设计家具"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "原文转述布鲁诺 1923 年论文中「黑人……精神层面不高」「欧洲文化的优越性」等论断，这是作者记述的历史观点而非本书认定的事实；只登记为布鲁诺的主张，不作为知识元接纳。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "并于1923年发表论文指出黑人的例子"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "本节「奥托·布鲁诺」与 s10 的「阿尔瓦·奥托」姓氏译名近似，原文「与瑞典的格雷戈尔·保罗森（雷格尔·波尔森）相反」又给出别名；按本节名称登记，不跨节合并。",
+     "evidence": [
+      {
+       "line": 176,
+       "quote": "与瑞典的格雷戈尔·保罗森（雷格尔·波尔森）相反"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本工作单该小节 figures 为空，正文提到芬兰馆、国会大厦与花瓶，但无图可直接登记。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "凭借一只气泡玻璃花瓶获奖"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s09",
+   "title": "从工艺品到大批量生产",
+   "heading_line": 178,
+   "span": [
+    178,
+    216
+   ],
+   "read": {
+    "paragraphs_read": 16,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s09-u01",
+     "name": "伊塔拉玻璃厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "最古老的玻璃厂，1881 年建，后被收购并专造吹制玻璃。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "最古老的建于1881年的伊塔拉玻璃厂（Iittala）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u02",
+     "name": "卡尔胡拉玻璃厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1889 年成立，1917 年收购伊塔拉并组织设计竞赛。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "成立于1889年的卡尔胡拉玻璃厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u03",
+     "name": "德利玛基厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1910 年建立，为塔伊托·奥伊制造照明及家用玻璃。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "建立于1910年的德利玛基厂（Riihimäki）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u04",
+     "name": "卡尔胡拉-伊塔拉",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "收购后新公司的销售名称，至 1959 年使用并推出 Silko 等产品。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "新公司以卡尔胡拉-伊塔拉的名义销售其玻璃器皿"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u05",
+     "name": "塔伊托·奥伊公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与委托生产记录的公司，德利玛基为其制造玻璃。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "从1927年起为塔伊托·奥伊公司（Taito Oy）制造照明玻璃"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u06",
+     "name": "格伦·洪格尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1932 年被聘为卡尔胡拉兼职艺术顾问。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "格伦·洪格尔（Gōran Hongell, 19021973）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u07",
+     "name": "1932 年卡尔胡拉压制玻璃比赛",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性比赛，设压制玻璃类别，是功能主义对芬兰玻璃的首个影响。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "玻璃厂举办了另一场比赛，这恰恰成为功能主义对芬兰玻璃行业的第一个影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u08",
+     "name": "艾诺·阿尔托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计师，波纹状容器获奖者。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "一个奖项被设计师艾诺·阿尔托（Aino Aalto,1894—1949）获得"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u09",
+     "name": "波纹状容器（Bölgeblick）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的玻璃器皿，有阶状螺纹，图 26.12 有图证。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "被称作“波纹状容器”（Bölgeblick）的玻璃容器表面由阶状螺纹构成"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u10",
+     "name": "阿尔瓦·阿尔托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师，与艾诺共同获德利玛基奖项并设计萨沃伊花瓶。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "建筑师阿尔瓦·阿尔托（1898—1976）赢得了个由德利玛基赞助的奖项"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u11",
+     "name": "德利玛基花朵系列",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的玻璃系列，可堆叠，1953 年才投产。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "德利玛基花朵系列，由许多大小各异带喇叭口的玻璃杯"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u12",
+     "name": "压制玻璃丝绸（Silko）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的玻璃系列，1938 年由卡尔胡拉-伊塔拉推出。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "推出了格伦·洪格尔的压制玻璃丝绸（Silko）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u13",
+     "name": "萨沃伊（Savoy）花瓶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的花瓶，波形轮廓取自芬兰海岸线，因饭店得名。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "花瓶波形轮廓灵感来源于芬兰的海岸线形状"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u14",
+     "name": "芬兰的海岸线",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的地理景观：花瓶波形轮廓的灵感来源。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "花瓶波形轮廓灵感来源于芬兰的海岸线形状"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u15",
+     "name": "阿拉伯公司（Arabia）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "芬兰最大陶瓷厂，1873 年建立，20 世纪二三十年代为欧洲最大瓷器厂。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "阿拉伯公司（Arabia)是芬兰最大的陶瓷工厂，建立于1873年"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u16",
+     "name": "罗斯特兰公司（Rörstrand）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "瑞典陶瓷厂，原为阿拉伯母公司，1916 年被芬兰投资商买下子单位。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "原来是瑞典的罗斯特兰公司（Rörstrand）陶瓷厂的子单位"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u17",
+     "name": "卡尔·古斯塔夫·赫利茨",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：领导扩张计划与生产效率改革。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "卡尔·古斯塔夫·赫利茨（Carl Gustav"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u18",
+     "name": "埃尔克·O.W. 艾斯罗姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1912 年为阿拉伯设计美国市场餐桌用具。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "埃尔克·0.W. 艾斯罗姆"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u19",
+     "name": "格利塔-利萨·亚德霍姆·斯内尔曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为阿拉伯设计作品并在米兰获奖。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "格利塔-利萨·亚德霍姆·斯内尔曼"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u20",
+     "name": "库尔特·耶克霍姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1932 年任艺术总监，设立工作室并设计餐具。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "1932年公司聘请库尔特·耶克霍姆"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u21",
+     "name": "AH 晚餐具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的餐具，无装饰、多尺寸并有彩色金属釉。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "阿拉伯公司开始营销耶克霍姆的简化AH晚餐具"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u22",
+     "name": "AR（蓝白色）餐具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的餐具，有蓝色釉带并可堆叠。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "因其上有厚厚的蓝色釉带环绕每件作品，它也被称为“蓝白色”(Sinivalko)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u23",
+     "name": "帕沃·泰内尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：塔伊托·奥伊总设计师，教授金属艺术并招募设计师。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u24",
+     "name": "沃纳·韦斯特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：强调设计服务批量生产，1924 年任设计室主任。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "沃纳·韦斯特（Werner West,1890—1959）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u25",
+     "name": "斯多克曼百货公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1919 年收购凯拉瓦家具厂并建立设计室的商业机构。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "斯多克曼百货公司（Stockmann）联系紧密"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u26",
+     "name": "凯拉瓦家具工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被百货公司收购并生产其内部家具的工厂。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "斯多克曼百货公司于1919年收购了凯拉瓦（Kerava）家具工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u27",
+     "name": "玛雅·海金海默",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为阿斯克与阿尔泰克工作的设计师。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "玛雅·海金海默(Maija Heikinheimo，1908—1963)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u28",
+     "name": "阿斯克家具公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "芬兰第一家大规模生产家具的工厂，有永久雇员与艺术总监。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "阿斯克家具有限公司是芬兰第一家大规模生产家具的工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u29",
+     "name": "尔玛利·塔皮瓦拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1937—1940 年任阿斯克艺术总监，主张现代功能主义生产线。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "都主张引进一套现代功能主义生产线"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s09-u30",
+     "name": "保利·布罗姆斯特德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：功能主义建筑师，设计钢管家具。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "功能主义建筑师保利·布罗姆斯特德"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s09-r01",
+     "subject_uid": "ch26-s09-u04",
+     "predicate": "created_by",
+     "object_uid": "ch26-s09-u02",
+     "direction_basis": "原文「卡尔胡拉工厂于1917年收购了伊塔拉，新公司以……名义销售」。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "卡尔胡拉工厂于1917年收购了伊塔拉"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r02",
+     "subject_uid": "ch26-s09-u09",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s09-u08",
+     "direction_basis": "原文「一个奖项被设计师艾诺·阿尔托获得……被称作波纹状容器」。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "一个奖项被设计师艾诺·阿尔托（Aino Aalto,1894—1949）获得"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r03",
+     "subject_uid": "ch26-s09-u11",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s09-u10",
+     "direction_basis": "原文「1933年艾诺和她的丈夫……阿尔瓦·阿尔托赢得了……奖项」。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "建筑师阿尔瓦·阿尔托（1898—1976）赢得了个由德利玛基赞助的奖项"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r04",
+     "subject_uid": "ch26-s09-u12",
+     "predicate": "created_by",
+     "object_uid": "ch26-s09-u04",
+     "direction_basis": "原文「卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制玻璃丝绸」。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制玻璃丝绸"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r05",
+     "subject_uid": "ch26-s09-u12",
+     "predicate": "derived_from",
+     "object_uid": "ch26-s09-u09",
+     "direction_basis": "原文「这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的」。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r06",
+     "subject_uid": "ch26-s09-u13",
+     "predicate": "influenced_by",
+     "object_uid": "ch26-s09-u14",
+     "direction_basis": "原文「花瓶波形轮廓灵感来源于芬兰的海岸线形状」。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "花瓶波形轮廓灵感来源于芬兰的海岸线形状"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r07",
+     "subject_uid": "ch26-s09-u15",
+     "predicate": "created_by",
+     "object_uid": "ch26-s09-u16",
+     "direction_basis": "原文「原来是瑞典的罗斯特兰公司陶瓷厂的子单位」，母公司在先。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "原来是瑞典的罗斯特兰公司（Rörstrand）陶瓷厂的子单位"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r08",
+     "subject_uid": "ch26-s09-u21",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s09-u20",
+     "direction_basis": "原文「阿拉伯公司开始营销耶克霍姆的简化AH晚餐具」。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "阿拉伯公司开始营销耶克霍姆的简化AH晚餐具"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r09",
+     "subject_uid": "ch26-s09-u22",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s09-u20",
+     "direction_basis": "原文「阿拉伯公司推出了耶克霍姆的另一套简易系列餐具AR」。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "阿拉伯公司推出了耶克霍姆的另一套简易系列餐具AR"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r10",
+     "subject_uid": "ch26-s09-u26",
+     "predicate": "part_of",
+     "object_uid": "ch26-s09-u25",
+     "direction_basis": "原文「斯多克曼百货公司于1919年收购了凯拉瓦家具工厂」。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "斯多克曼百货公司于1919年收购了凯拉瓦（Kerava）家具工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s09-r11",
+     "subject_uid": "ch26-s09-u29",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s09-u28",
+     "direction_basis": "原文「从1937年到1940年担任阿斯克的艺术总监」。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "从1937年到1940年担任阿斯克的艺术总监"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s09-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/52a70300907cbb4aefd3d83d1f4dc8edbab0f51fcbce913a99079da8f196b37d.jpg",
+     "shows": "图片行无紧邻图注，画面内容无法从转写确定，故只登记资产、不硬连知识元。",
+     "linked_uids": []
+    },
+    {
+     "fid": "ch26-s09-f02",
+     "caption_no": "26.13",
+     "caption_line": 201,
+     "caption_quote": "图26.13：格利塔·利萨·亚德霍姆·斯内尔曼，阿拉伯公司，咖啡餐具，1930年。版权信息：Photo:P.J. Bogelund/Design Museum。",
+     "image": "images/90e765c220e2df9545574eadba935ffaca9f927c4237f84717d987ffe3b71a52.jpg",
+     "shows": "咖啡餐具实物，对应正文「亚德霍姆·斯内尔曼……设计自己的作品」与米兰获奖陈述。",
+     "linked_uids": [
+      "ch26-s09-u19",
+      "ch26-s09-u15"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "「德利玛基厂」与「德利玛基花朵系列」同名异指，前者为企业、后者为产品；本节分列，不合并。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "建立于1910年的德利玛基厂（Riihimäki）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "原文「花瓶波形轮廓灵感来源于芬兰的海岸线形状」是器物—地理景观的启发关系，67 条谓词中无精确条目；关系表中以 influenced_by 近似，属谓词缺口候选。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "花瓶波形轮廓灵感来源于芬兰的海岸线形状"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「被称作1993系列」（s01 与本节均有）及「埃尔克·0.W.」中的 0 疑为字母 O 的转写错误，均照抄不改写。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "埃尔克·0.W. 艾斯罗姆"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文「这一成果肯定是由4年前……成功产生的」用「肯定」表达推测性归因；关系照记为 derived_from，但归因强度在边界疑点中说明。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s10",
+   "title": "奥托（Aaltos)和阿尔泰克（Artek）",
+   "heading_line": 217,
+   "span": [
+    217,
+    260
+   ],
+   "read": {
+    "paragraphs_read": 16,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s10-u01",
+     "name": "奥托·布鲁诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：论文作者，批评奥托家具为「贵族创造」。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能满足普通民众的需要"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u02",
+     "name": "《殿堂或者狗窝》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有题名与作者的论文，发表对奥托家具的批评。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "在一篇题名《殿堂或者狗窝》的论文中"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u03",
+     "name": "阿尔瓦·奥托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：家具与建筑设计师，设计三腿凳与拜米欧椅。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "奥托·布鲁诺指出阿尔瓦·奥托的家具产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u04",
+     "name": "艾诺·阿尔托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：阿尔瓦妻子，设计儿童家具与病床。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "他的妻子艾诺也在该领域工作，但她的成就经常被忽视"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u05",
+     "name": "赫尔辛基理工学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "奥托夫妇共同就读的教育机构。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "奥托夫妇都曾在赫尔辛基理工学院学习"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u06",
+     "name": "艾诺的儿童家具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的成组家具，含儿童床、嵌套桌与弯曲木椅。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "艾诺为儿童乐园设计了小型的现代部件一张儿童床、嵌套桌"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u07",
+     "name": "拜米欧疗养院",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、年份与建筑类型陈述的疗养院建筑。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "在结核病疗养院拜米欧（Paimio,19291933）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u08",
+     "name": "维普瑞·莱布瑞",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称与年份的建筑，三腿堆叠凳为其设计。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他为维普瑞·莱布瑞设计了一个三腿堆叠凳"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u09",
+     "name": "托内（Thonet）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与家具风格的厂商，奥托早期偏爱其风格。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "如托内（Thonet）的风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u10",
+     "name": "瓦西里椅子（Wassily）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，由布鲁尔设计，奥托偏爱并订购。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "瓦西里椅子（Wassily）和管状嵌套桌，他也为自己的家订购了"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u11",
+     "name": "威特里斯克",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "工作室兼居所，由林格伦与沙里宁及家人共同工作生活。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "威特里斯克既作为工作室也作为居所"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u12",
+     "name": "奥托·柯霍勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工厂联合创始人兼总经理，协助弯曲凳腿研究。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "奥托·柯霍勒(Otto Korhonen1884—1935)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u13",
+     "name": "三腿堆叠凳",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的凳子，L 形桦木腿与可更换圆顶，图 26.14 有图证。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "采用弯曲的L形桦木腿支撑可更换的圆顶"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u14",
+     "name": "弯曲的膝盖（技术）",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的制作方法：锯槽、粘薄木条并弯曲木材。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "为了使木材更具灵活性，工人在橡树实心的-一端锯槽"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u15",
+     "name": "51 号扶手椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，坐垫靠背由一片弯曲压合木组成。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "最简单的51号扶手椅，坐垫和靠背只由一片弯曲压合木组成"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u16",
+     "name": "拜米欧 41 号扶手椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的椅子，闭合弯曲榉木框架，图 26.15 有图证。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "框架支撑由闭合弯曲榉木构成，其有机形式使曲线形的胶合板更加完美"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u17",
+     "name": "艾诺的油漆钢管病床",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的病床，廉价耐用，对应医院用类型。",
+     "evidence": [
+      {
+       "line": 238,
+       "quote": "她设计的油漆钢管病床和带平板胶合座的三角凳均廉价且耐用"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u18",
+     "name": "莫顿·尚德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国评论家，创造「瑞典恩典」主题并办展。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "英国评论家莫顿·尚德（MortonShand）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u19",
+     "name": "Finmar 公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由尚德与合伙人创办，进口销售奥托家具。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "使得尚德和几个合伙人创办Finmar公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u20",
+     "name": "西格弗里德·吉迪恩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：瑞士评论家，邀请奥托在瑞士分销家具。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "西格弗里德·吉迪恩（Siegfried Giedion）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u21",
+     "name": "奥尔斯特罗姆家族",
+     "type": "家族",
+     "type_id": "family",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认为家族：拥有大量木料收益，其成员参与创办阿尔泰克。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "享有大量木料收益的奥尔斯特罗姆（Ahlström）家族"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u22",
+     "name": "梅尔·古利齐森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：奥尔斯特罗姆家族成员，共同成立阿尔泰克。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "家族的梅尔·古利齐森(Maire Gullichsen"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u23",
+     "name": "尼尔斯-古斯塔夫·哈赫勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术史学家，阿尔泰克首批管理者。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "艺术史学家尼尔斯-古斯塔夫·哈赫勒"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u24",
+     "name": "阿尔泰克公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由奥托夫妇等人成立，有画廊、销售目标与室内委托。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "一起成立阿尔泰克公司，其目的是销售奥托家具，玻璃和纺织品"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u25",
+     "name": "1939 年纽约世界博览会芬兰馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、地点、建筑师与展陈说明的建筑，图 26.16 有图证。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "阿尔瓦设计了纽约展馆，并同艾诺合作设计其室内展区"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s10-u26",
+     "name": "埃尔·利西茨基",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：苏维埃展览设计者，被用作展馆风格比较。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "埃尔·利西茨基（El Lissitzky）的苏维埃展览"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s10-r01",
+     "subject_uid": "ch26-s10-u02",
+     "predicate": "text_author_of",
+     "object_uid": "ch26-s10-u01",
+     "direction_basis": "原文以「在一篇题名……的论文中，奥托·布鲁诺指出」标明作者。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "在一篇题名《殿堂或者狗窝》的论文中"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r02",
+     "subject_uid": "ch26-s10-u02",
+     "predicate": "challenges_claim",
+     "object_uid": "ch26-s10-u03",
+     "direction_basis": "原文「布鲁诺指出……并不能满足普通民众的需要，称其为『贵族创造』」。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "称其为“贵族创造”"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r03",
+     "subject_uid": "ch26-s10-u03",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s10-u05",
+     "direction_basis": "原文「奥托夫妇都曾在赫尔辛基理工学院学习」。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "奥托夫妇都曾在赫尔辛基理工学院学习"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r04",
+     "subject_uid": "ch26-s10-u04",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s10-u06",
+     "direction_basis": "原文「艾诺为儿童乐园设计了小型的现代部件一张儿童床、嵌套桌」。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "艾诺为儿童乐园设计了小型的现代部件一张儿童床、嵌套桌"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r05",
+     "subject_uid": "ch26-s10-u13",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s10-u03",
+     "direction_basis": "原文「他为维普瑞·莱布瑞设计了一个三腿堆叠凳」。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他为维普瑞·莱布瑞设计了一个三腿堆叠凳"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r06",
+     "subject_uid": "ch26-s10-u16",
+     "predicate": "uses_procedure",
+     "object_uid": "ch26-s10-u14",
+     "direction_basis": "原文「这种技术在奥托的拜米欧椅子上很明显……41号扶手椅」。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "这种技术在奥托的拜米欧椅子上很明显"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r07",
+     "subject_uid": "ch26-s10-u17",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s10-u04",
+     "direction_basis": "原文「她设计的油漆钢管病床和带平板胶合座的三角凳均廉价且耐用」。",
+     "evidence": [
+      {
+       "line": 238,
+       "quote": "她设计的油漆钢管病床和带平板胶合座的三角凳均廉价且耐用"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r08",
+     "subject_uid": "ch26-s10-u19",
+     "predicate": "created_by",
+     "object_uid": "ch26-s10-u18",
+     "direction_basis": "原文「使得尚德和几个合伙人创办Finmar公司」。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "使得尚德和几个合伙人创办Finmar公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r09",
+     "subject_uid": "ch26-s10-u24",
+     "predicate": "created_by",
+     "object_uid": "ch26-s10-u22",
+     "direction_basis": "原文「梅尔·古利齐森……一起成立阿尔泰克公司」。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "梅尔·古利齐森(Maire Gullichsen，19071990）"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r10",
+     "subject_uid": "ch26-s10-u24",
+     "predicate": "created_by",
+     "object_uid": "ch26-s10-u23",
+     "direction_basis": "同上句，哈赫勒为共同成立者。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "艺术史学家尼尔斯-古斯塔夫·哈赫勒"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s10-r11",
+     "subject_uid": "ch26-s10-u25",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s10-u03",
+     "direction_basis": "原文「芬兰政府委托奥托为……1939年纽约世界博览会设计展馆」。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "芬兰政府委托奥托为1937年巴黎世界博览会和1939年纽约世界博览会设计展馆"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s10-f01",
+     "caption_no": "26.14",
+     "caption_line": 226,
+     "caption_quote": "图26.14：阿尔瓦·奥托，三腿堆叠凳，1932—1933年。版权信息：V&A 图片/Alamy. © DACS 2014。",
+     "image": "images/c880f61b7a0bac1a5de26c0ab11d3a5d22d848b080710abb13a5474095238b9c.jpg",
+     "shows": "三腿堆叠凳实物，对应「弯曲的L形桦木腿支撑可更换的圆顶」正文描述。",
+     "linked_uids": [
+      "ch26-s10-u13",
+      "ch26-s10-u03"
+     ]
+    },
+    {
+     "fid": "ch26-s10-f02",
+     "caption_no": "26.15",
+     "caption_line": 241,
+     "caption_quote": "图 26.15：阿尔瓦奥托，拜米欧41号扶手椅，1932 年。Saint Louis 艺术博物馆,Missouri, USA/Bridgeman Images. © DACS 2014",
+     "image": "images/3c83d7f7232f5588be9c1defdcc7c6d2735cc608348c8e687df1e6b878bce2fc.jpg",
+     "shows": "拜米欧 41 号扶手椅实物，对应闭合弯曲榉木框架与压合板座靠的描述。",
+     "linked_uids": [
+      "ch26-s10-u16",
+      "ch26-s10-u14"
+     ]
+    },
+    {
+     "fid": "ch26-s10-f03",
+     "caption_no": "26.16",
+     "caption_line": 253,
+     "caption_quote": "图26.16：阿尔瓦和艾诺·阿尔托，1939年，芬兰馆，纽约世界博览会。",
+     "image": "images/db9d8d3bf762b5c52616bfbded664544fcba6ffadf80856d77c9009e61b6e389.jpg",
+     "shows": "纽约世博会芬兰馆影像，主图为嵌入芬兰生活摄影的木板波纹墙。",
+     "linked_uids": [
+      "ch26-s10-u25",
+      "ch26-s10-u03",
+      "ch26-s10-u04"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "标题「奥托（Aaltos)和阿尔泰克（Artek）」与正文「阿尔瓦·奥托」「艾诺·阿尔托」的译名不统一，另有「奥托夫妇」；按正文可指认的自然人分别登记。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "奥托夫妇都曾在赫尔辛基理工学院学习"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "多处年代转写粘连（「19291933」「19301935」「19071990」「1932—1933」图注除外），引文照抄不补连接号。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "在结核病疗养院拜米欧（Paimio,19291933）"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文「这种技术可能是他们对家具设计最重要的贡献」是作者评价，不作为确定性因果；技术仍按工序登记。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "可能是他们对家具设计最重要的贡献"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「阿尔瓦的展馆与利西茨基苏维埃展览风格相似」在 67 条谓词中无相似/比较条目，故不建边，只在正文与疑点中保留。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "在利西茨基和奥托的风格上看到相似之处"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch26-s11",
+   "title": "斯堪的纳维亚平面设计：广告和书籍艺术",
+   "heading_line": 261,
+   "span": [
+    261,
+    308
+   ],
+   "read": {
+    "paragraphs_read": 17,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch26-s11-u01",
+     "name": "《海报》（Das Plakat）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "德国杂志，推广伯恩哈德等人的海报并影响商业艺术。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "通过德国杂志《海报》（Das Plakat）得到推广"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u02",
+     "name": "路西恩·伯恩哈德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：风格（Sachplakat）艺术家，海报经杂志推广。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "路西恩·伯恩哈德(Lucian Bermhard)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u03",
+     "name": "风格（Sachplakat）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文点名的海报风格，影响商业艺术的形成。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "其他风格（Sachplakat）艺术家的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u04",
+     "name": "威廉·科格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：第一个成为艺术家的海报设计师，后转陶瓷。",
+     "evidence": [
+      {
+       "line": 267,
+       "quote": "第一个成为艺术家的海报设计师是威廉·科格"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u05",
+     "name": "瑞典工艺品和设计学会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与提高图形艺术质量目标的组织。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "瑞典工艺品和设计学会也在努力提高图形艺术的质量"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u06",
+     "name": "Norstedt & Sonsto 出版商",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与聘用艺术顾问记录的出版机构。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "出版商聘请艺术家阿克·科穆丽亚(Akke Kumlien"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u07",
+     "name": "阿克·科穆丽亚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1916 年起任全职艺术顾问，设计书籍与字体。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "从1916年他在那工作起很多年里"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u08",
+     "name": "科穆丽亚字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的字体，1943 年由 Stempel 在德国发布。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "由邮票铸造厂(Stempel)于1943年在德国发布"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u09",
+     "name": "卡尔-艾瑞克·福斯贝格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：科穆丽亚继承者，任艺术总监与书籍设计师。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "卡尔-艾瑞克·福斯贝格(Karl-Erik Forsberg"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u10",
+     "name": "Parad 字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的字体，1938 年设计，由 Berling 发布。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "包括1938 年的 Parad 和 1941年的 Lunda"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u11",
+     "name": "《女孩》(fammen)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有编辑与排版风格陈述的杂志。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "早期在杂志《女孩》(fammen）中的现代化排版风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u12",
+     "name": "乔治·保利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：杂志编辑兼画家，瑞典时尚立体主义倡导者。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "乔治·保利（Georg Pauli，1855—1935)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u13",
+     "name": "斯德哥尔摩展览官方海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的海报，主图为印有日期的数字剪影。",
+     "evidence": [
+      {
+       "line": 271,
+       "quote": "展览的官方海报中的主要的图像是印着展览日期的几个数字剪影"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u14",
+     "name": "西格德·莱韦伦兹",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师，设计展览海报与发光板标志。",
+     "evidence": [
+      {
+       "line": 271,
+       "quote": "西格德·莱韦伦兹(Sigurd Lewerentz,1885—1975）设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u15",
+     "name": "安德斯·比罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：受展览影响转向功能主义书籍与图片杂志设计。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "深受这次展览的影响，在他为北欧凹版印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u16",
+     "name": "莫霍利-纳吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国艺术家，声称图片是新的故事讲述方式。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "德国的莫霍利-纳吉（Moholy-Nagy）声称图片是新的故事讲述方式"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u17",
+     "name": "Esselte Reklam",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "瑞典领先广告公司，其海报普遍使用摄影与照片剪辑。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "这在瑞典领先的广告公司 Esselte Reklam 的海报中很普遍"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u18",
+     "name": "安德斯·贝克曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：30 年代现代海报风格领军人物。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "安德斯·贝克曼（AndersBeckman，1907—1967）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u19",
+     "name": "《与 Aero 航空一起飞》海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的海报，有飞机、乘客与大字母 flyg，图 26.17 有图证。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "一张题为“与Aero航空一起飞”的海报使人回想起瑞士赫伯特·马特"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u20",
+     "name": "瑞典海报艺术家协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1936 年由贝克曼等艺术家组成，1937 年展出作品。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "在1936年他与其他艺术家共同组成瑞典海报艺术家协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u21",
+     "name": "戈塔·特拉德加",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：时尚插画和纺织品设计师，创办学校。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "瑞典领先时尚插画和纺织品设计师戈塔·特拉德加"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u22",
+     "name": "托瓦德·宾斯保尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1904 年为嘉士伯设计标识与啤酒标签。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "托瓦德·宾斯保尔（Torvald Bindesbøll，18461908)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u23",
+     "name": "嘉士伯（Carlsberg）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "丹麦大型啤酒厂，有 1904 年标识与标签设计记录。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "为丹麦大型啤酒厂嘉士伯（Carlsberg）设计的标识和啤酒标签"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u24",
+     "name": "克鲁德·V.因格哈特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有时被视为丹麦第一个专业设计师。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "克鲁德·V.因格哈特（Knud V. Engelhardt"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u25",
+     "name": "冈纳尔·比尔曼·彼得森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：曾在因格哈特工作室工作，设计图书标识并任教。",
+     "evidence": [
+      {
+       "line": 289,
+       "quote": "冈纳尔·比尔曼·彼得森(Gunnar BiilmanPetersen"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u26",
+     "name": "凯·弗里斯·莫勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：书籍设计师，偏爱传统印刷方法。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "凯·弗里斯·莫勒（KaiFriis Møller"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u27",
+     "name": "斯特恩·埃勒·阿斯穆森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建筑师，1932 年安排英国应用艺术展并设计目录。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "斯特恩·埃勒·阿斯穆森(Steen Eiler Rasmussen"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u28",
+     "name": "瓦尔德玛尔·安德森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1900 年前后活跃的海报设计师，被誉为丹麦第一。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "瓦尔德玛尔·安德森(Valdemar Andersen,1875—1978）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u29",
+     "name": "斯温·博拉西",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：多产海报设计师和插画家，画电影海报。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "斯温·博拉西(Sven Brasch，1886—1970)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u30",
+     "name": "司福尔·比特森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：挪威装饰艺术家与书籍设计师。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "司福尔·比特森(Sverre Pettersen,1884—1959）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u31",
+     "name": "佩·拉森·克隆格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：有独特描绘风格的海报设计师，客户含啤酒商与报纸。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "佩·拉森·克隆格（PerLasson Krogh, 18891965)"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u32",
+     "name": "“三”（De Tre）广告公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "约 1913 年成立的芬兰本地广告与海报设计公司，有三位创始人。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u33",
+     "name": "托伊沃·维克斯特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：插画师与出版社设计师，1923 年入奥塔瓦。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "托伊沃·维克斯特(Toivo Vikstedt, 18911930）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u34",
+     "name": "奥塔瓦出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有常驻图书设计师与封面设计记录的出版社。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "并于1923年加盟奥塔瓦出版社，成为常驻图书设计师"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u35",
+     "name": "乔尔玛·萨霍勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计海报，包括 1940 年奥运申办海报。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "乔尔玛·萨霍勒（Jorma Suhonen,1911—1987）"
+      }
+     ]
+    },
+    {
+     "uid": "ch26-s11-u36",
+     "name": "“参观芬兰赫尔辛基”海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的海报，为竞争 1940 年奥运会举办权而设计。",
+     "evidence": [
+      {
+       "line": 304,
+       "quote": "萨霍勒设计了海报“参观芬兰赫尔辛基”"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch26-s11-r01",
+     "subject_uid": "ch26-s11-u01",
+     "predicate": "published_by",
+     "object_uid": "ch26-s11-u02",
+     "direction_basis": "原文「伯恩哈德……的海报通过德国杂志《海报》得到推广」，杂志为刊登载体。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "艺术家的海报通过德国杂志《海报》（Das Plakat）得到推广"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r02",
+     "subject_uid": "ch26-s11-u04",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s11-u05",
+     "direction_basis": "原文「协会也鼓励 Norstedt & Sonsto 出版商聘请艺术家」，科格为协会所鼓励的艺术家之一。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r03",
+     "subject_uid": "ch26-s11-u07",
+     "predicate": "commissioned_by",
+     "object_uid": "ch26-s11-u06",
+     "direction_basis": "原文「出版商聘请艺术家阿克·科穆丽亚作为全职艺术顾问」。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "出版商聘请艺术家阿克·科穆丽亚(Akke Kumlien"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r04",
+     "subject_uid": "ch26-s11-u08",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s11-u07",
+     "direction_basis": "原文「他还创造了一种重要的且使用广泛的瑞典字体——科穆丽亚」。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "他还创造了一种重要的且使用广泛的瑞典字体——科穆丽亚"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r05",
+     "subject_uid": "ch26-s11-u10",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s11-u09",
+     "direction_basis": "原文「同科穆丽亚一样他也设计字体，包括1938 年的 Parad」。",
+     "evidence": [
+      {
+       "line": 269,
+       "quote": "同科穆丽亚一样他也设计字体，包括1938 年的 Parad"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r06",
+     "subject_uid": "ch26-s11-u13",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s11-u14",
+     "direction_basis": "原文「展览的官方海报……由早期现代主义建筑师西格德·莱韦伦兹设计」。",
+     "evidence": [
+      {
+       "line": 271,
+       "quote": "西格德·莱韦伦兹(Sigurd Lewerentz,1885—1975）设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r07",
+     "subject_uid": "ch26-s11-u19",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s11-u18",
+     "direction_basis": "原文「贝克曼……一张题为『与Aero航空一起飞』的海报」。",
+     "evidence": [
+      {
+       "line": 277,
+       "quote": "一张题为“与Aero航空一起飞”的海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r08",
+     "subject_uid": "ch26-s11-u20",
+     "predicate": "created_by",
+     "object_uid": "ch26-s11-u18",
+     "direction_basis": "原文「他与其他艺术家共同组成瑞典海报艺术家协会」。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "在1936年他与其他艺术家共同组成瑞典海报艺术家协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r09",
+     "subject_uid": "ch26-s11-u23",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s11-u22",
+     "direction_basis": "原文「宾斯保尔……在1904年为……嘉士伯设计的标识和啤酒标签」。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "为丹麦大型啤酒厂嘉士伯（Carlsberg）设计的标识和啤酒标签"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r10",
+     "subject_uid": "ch26-s11-u25",
+     "predicate": "associated_institution",
+     "object_uid": "ch26-s11-u24",
+     "direction_basis": "原文「彼得森曾在因格哈特工作室工作过一段时间」。",
+     "evidence": [
+      {
+       "line": 289,
+       "quote": "曾在因格哈特工作室工作过一段时间"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r11",
+     "subject_uid": "ch26-s11-u32",
+     "predicate": "created_by",
+     "object_uid": "ch26-s11-u33",
+     "direction_basis": "原文「公司『三』成立于1913年左右，创始人有托伊沃·维克斯特……」。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "创始人有托伊沃·维克斯特(Toivo Vikstedt, 18911930）"
+      }
+     ]
+    },
+    {
+     "rid": "ch26-s11-r12",
+     "subject_uid": "ch26-s11-u36",
+     "predicate": "creator_of",
+     "object_uid": "ch26-s11-u35",
+     "direction_basis": "原文「萨霍勒设计了海报『参观芬兰赫尔辛基』」。",
+     "evidence": [
+      {
+       "line": 304,
+       "quote": "萨霍勒设计了海报“参观芬兰赫尔辛基”"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch26-s11-f01",
+     "caption_no": "26.17",
+     "caption_line": 284,
+     "caption_quote": "图 26.17：安德斯·贝克曼，《与 Aero 航空一起飞》，海报，1934年。瑞典国家图书馆。",
+     "image": "images/249924ba034dc94f5a8615d36b60cec2c7921cfb64bef6a6ead9b039dc6a029b.jpg",
+     "shows": "《与 Aero 航空一起飞》海报，飞机、乘客与大字母 flyg 对应正文对喷枪与字体的说明。",
+     "linked_uids": [
+      "ch26-s11-u19",
+      "ch26-s11-u18"
+     ]
+    },
+    {
+     "fid": "ch26-s11-f02",
+     "caption_no": "26.18",
+     "caption_line": 287,
+     "caption_quote": "图26.18：托瓦德·宾斯保尔，嘉士伯啤酒标志，1904年。嘉士伯档案。",
+     "image": "images/aad22cc149a621ca09b8d0d48e04cf9d40fb42040c66be7e8daed746931e63f2.jpg",
+     "shows": "嘉士伯啤酒标志实物，对应宾斯保尔 1904 年为啤酒厂设计标识的陈述。",
+     "linked_uids": [
+      "ch26-s11-u23",
+      "ch26-s11-u22"
+     ]
+    },
+    {
+     "fid": "ch26-s11-f03",
+     "caption_no": "26.19",
+     "caption_line": 298,
+     "caption_quote": "图 26.19：司福尔·比特森，《神秘女人》，海报，1929年。丹麦设计博物馆 © DACS 2014。",
+     "image": "images/af5705da8537b2e904d0dc565c08be3c1f9731bd398e6104ffab952940a8136c.jpg",
+     "shows": "《神秘女人》海报，对应挪威「司福尔·比特森」条目；与丹麦海报段落相邻，图注归属按工作单照登。",
+     "linked_uids": [
+      "ch26-s11-u30"
+     ]
+    },
+    {
+     "fid": "ch26-s11-f04",
+     "caption_no": "26.20",
+     "caption_line": 307,
+     "caption_quote": "图26.20：托皮·维克斯特，《上帝来了》，封面，1929年。芬兰国家图书馆。",
+     "image": "images/9e303ca331e2b64060fd1f8c57127f299ca8c86ff802f279d6b847d7d5a17789.jpg",
+     "shows": "《上帝来了》封面，对应维克斯特为奥塔瓦设计现代化封面的陈述。",
+     "linked_uids": [
+      "ch26-s11-u33",
+      "ch26-s11-u34"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "图 26.19 图注把《神秘女人》归于「司福尔·比特森」，正文 L295 另指出挪威的比特森以书籍设计著称、而《神秘女人》语境紧接丹麦海报段落；按图注逐字登记，不替原文改归属。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "图 26.19：司福尔·比特森，《神秘女人》，海报，1929年"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「戈塔·特拉德加(GöTATRäDGaRDH，1904—1984)」大小写混乱，且「路线字母 San 线型」疑为 sans serif 的转写错误，均照抄不改写。",
+     "evidence": [
+      {
+       "line": 279,
+       "quote": "戈塔·特拉德加(GöTATRäDGaRDH，1904—1984)"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「莫霍利-纳吉声称图片是新的故事讲述方式」是观念传播而非作品影响，67 条谓词无精确条目，故不建边。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "德国的莫霍利-纳吉（Moholy-Nagy）声称图片是新的故事讲述方式"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文「有时被认为是丹麦的第一个专业设计师」为归属判断，按 claim_boundary 记录，不把「第一个」当作确定事实。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "有时被认为是丹麦的第一个专业设计师"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

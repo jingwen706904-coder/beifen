@@ -1,0 +1,2204 @@
+{
+ "chapter": "ch03",
+ "label": "第3章 古典时期和早期拜占庭",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第3章 古典时期和早期拜占庭/full.md",
+ "source_sha256": "1292a134234c2ca5d3e695d30ba7a07e9926fcd3d73a6f4500bf5ae21e342ae9",
+ "read_mode": "逐小节精读：按工作单 ch03 的 7 个小节逐段读完，逐条抽取知识元与原文明确陈述的关系，图注原样照抄，类型/谓词缺口与转写残缺单列为边界疑点。",
+ "sections": [
+  {
+   "sid": "ch03-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    20
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s01-u01",
+     "name": "希腊文明",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "已进入国家阶段的最大社会文化单位：原文把它与罗马并举为地中海与欧洲「最为先进的文明」，并给了年代跨度。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "希腊和罗马文明一直是地中海地区以及欧洲最为先进的文明"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u02",
+     "name": "罗马文明",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与希腊并举的文明单位，原文以实践精神、工程设计、法律与扩张给它实质陈述。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "罗马人极具实践精神的同时，其工程设计亦远超希腊"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u03",
+     "name": "手艺人（banausoi）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出希腊语名与释义（手工匠人），并界定为「以一项技能为生的体力劳动者」，是被命名的称谓而非单个的人。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "希腊人把他们称为“banausoi”（意，手工匠人）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u04",
+     "name": "器物制造者（makers of things）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出英文名并说它是这一阶层共享的社会身份，属被命名的身份概念，不是某个人。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "共享了同一个社会身份器物制造者(makers of things)"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u05",
+     "name": "柏拉图",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，原文给了他的著作与关于体力劳动者的论断。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "柏拉图在其哲学论著《理想国》中提及体力劳动者时说"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u06",
+     "name": "《理想国》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名，原文明确称其为「哲学论著」，是被写成的文本作品。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "柏拉图在其哲学论著《理想国》中提及体力劳动者时说"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u07",
+     "name": "执矛人（Spear Bearer）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计、可观看的雕像：原文强调它「比例匀称」，属被制作的物。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u08",
+     "name": "波留克列特斯（Polykleitos）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个雕塑家，原文以其设计的执矛人给他定位。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u09",
+     "name": "帕特农神庙(Parthenon)",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被建造、固定于地的建筑物，原文把它与雕像并列为希腊人「创造美好艺术及建筑物的骄傲」。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "或者帕特农神庙(Parthenon)"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u10",
+     "name": "发明",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出定义式陈述（设计新事物而非改进现有事物的思想活动），是被命名的观念而非器物。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "发明作为一种设计新事物而非改进现有事物的独特思想活动出现了"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u11",
+     "name": "工程设计",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "是可执行的设计过程（罗马人实现道路、桥梁、沟渠等大型项目），按工序读；但它同时可读作知识门类／观念，原文「视为发明的一种形式」未给类型判据，故 pending。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "而罗马人把工程设计视为发明的一种形式"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u12",
+     "name": "罗马帝国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有领土范围、扩张行为与行政结构的政治单位，可说「在帝国之内」。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "到公元2世纪，罗马帝国从近东的幼发拉底河扩展至非洲北部"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s01-u13",
+     "name": "罗马法律体系",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "原文给出一整套功能（统一框架、保护契约与财产、裁决纠纷），是制度性体系：机构要求成员资格、观念要求不可执行，两者都不合，暂按术语登记待裁。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "罗马法律体系是市场经济发展的主要组成部分"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s01-r01",
+     "subject_uid": "ch03-s01-u05",
+     "predicate": "author_of",
+     "object_uid": "ch03-s01-u06",
+     "direction_basis": "原文「柏拉图在其哲学论著《理想国》中」，作者—著作的主动表述，故柏拉图指向书。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "柏拉图在其哲学论著《理想国》中提及体力劳动者时说"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s01-r02",
+     "subject_uid": "ch03-s01-u08",
+     "predicate": "creator_of",
+     "object_uid": "ch03-s01-u07",
+     "direction_basis": "原文「波留克列特斯所设计的……执矛人」，设计者在前、作品在后。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s01-r03",
+     "subject_uid": "ch03-s01-u03",
+     "predicate": null,
+     "object_uid": "ch03-s01-u04",
+     "predicate_gap_note": "缺「共享同一社会身份／被归入同一阶层」的谓词：67 条里没有 identity 或 class-membership 类关系，member_of 只适用于组织成员，用它会把阶层写成机构。",
+     "direction_basis": "原文说各种行业手艺人「共享了同一个社会身份器物制造者」，身份由阶层获得，故手艺人指向身份。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "共享了同一个社会身份器物制造者(makers of things)"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s01-r04",
+     "subject_uid": "ch03-s01-u11",
+     "predicate": "variant_of",
+     "object_uid": "ch03-s01-u10",
+     "direction_basis": "原文「把工程设计视为发明的一种形式」，工程设计是下位、发明是上位。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "而罗马人把工程设计视为发明的一种形式"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节 8 段点名两件可图示的作品（执矛人雕像、帕特农神庙），但工作单 figures 为空，雕像比例与神庙设计都无图证，只能靠文字。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "或者帕特农神庙(Parthenon)"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「手艺人」被当作一个统一阶层反复陈述（共同职业认知、共享社会身份），15 类里没有「社会阶层／职业角色」：人物要求单个自然人，机构要求章程与成员资格，术语只能承载称谓本身。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "前者作为一个统一的阶层获得了身份认同"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「罗马法律体系」是制度性安排（提供框架、保护契约、裁决纠纷），既非机构（无成员资格）也非观念（可强制执行），15 类无「制度／体系」一类。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "它给予个体商贩合理的自由，严格保护契约与财产，并可裁决纠纷"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「希腊罗马文明」一名两指：原文先说「这两种文明」，再用括号补「一些学者也把它们看作希腊罗马文明」，合称与分称并存，故按希腊、罗马两个文明单位分别登记，不合并。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "一些学者也把它们看作希腊罗马文明"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch03-s02",
+   "title": "希腊手工艺品及发明",
+   "heading_line": 21,
+   "span": [
+    21,
+    56
+   ],
+   "read": {
+    "paragraphs_read": 12,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s02-u01",
+     "name": "店铺标示牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制作、悬挂、可观看的图像载体，原文称其起「标示商店和最早广告」的作用。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "公共雕像与起着标示商店和最早广告作用的标示牌不同"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u02",
+     "name": "公共雕像",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制作、置于公共空间、可观看，原文说它「以物化的形式来塑造公共价值」。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "雕像是以物化的形式来塑造公共价值"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u03",
+     "name": "双耳瓶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制作的贮存容器，原文给形制：带凸起把手、大体量圆形。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "双耳瓶是一个带有凸起把手的大体量圆形贮存容器"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u04",
+     "name": "基里克斯（kylix）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制作的水杯，原文给形制（颈短面宽）并指向图 3.01 的图证。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "基里克斯（kylix）是一种颈短面宽的水杯（图3.01）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u05",
+     "name": "埃克塞基亚斯（Exekias）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个匠人，原文说他既是陶艺家也是画家，并在容器上署名。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "埃克塞基亚斯（Exekias）既是陶艺家也是画家"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u06",
+     "name": "陶器烧制",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "是可重复的制造过程（烧前看不清图案、烧后才显色），不是器物。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "陶器烧制之前几乎看不清化妆土上绘制的图案"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u07",
+     "name": "克里斯莫斯椅（kismos）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的坐具，原文给用途（居家舒适）与形制（弧形椅背、曲形椅腿、比例精巧）。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）"
+      },
+      {
+       "line": 37,
+       "quote": "克里斯莫斯椅是为了居家舒适和美观需要而设计的，并非仪式所需"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u08",
+     "name": "X型折叠椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的坐具，原文说它与埃及早期椅子相似、造型简单、便于携带。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "X型折叠椅同埃及早期的椅子具有相似之处"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u09",
+     "name": "设计美学",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出内涵（功能与外形相联系、装饰性元素依附于结构性设计），是被命名的观念。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "从克里斯莫斯椅和X型折叠椅上不难发现设计美学的萌芽"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u10",
+     "name": "菲隆（Philon）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个发明家，原文称其为「最为著名的发明家」并给年代。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "拜占庭的菲隆（Philon，约公元前280公元前220年）是其中最为著名的发明家"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u11",
+     "name": "特西比乌斯（Ctesibius）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个发明家，原文给了他的论著与造物（第一台气泵）。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年)撰写了第一本关于压缩空气的论著"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u12",
+     "name": "阿基米德（Archimedes）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个数学家兼发明家，原文说他发现机械原理并造出杠杆秤、滑轮组、蜗杆等模型。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u13",
+     "name": "希罗（Hero）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个理论家与实验者，原文列了他的多部论著与设想装置。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u14",
+     "name": "《力学》(Mechanics)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名，原文说其中描述了螺旋压榨机的用法，是被写成的文本作品。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u15",
+     "name": "汽转球（aeolipile）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的装置，原文给出构造（底部热源的蓄水池、两喷嘴旋转球、直管）并配图 3.03。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "及汽转球（aeolipile，也被称为希罗引擎）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u16",
+     "name": "螺旋压榨机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制造的工具，用途明确：把橄榄油从橄榄中压榨出来、从葡萄中萃取红酒。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u17",
+     "name": "攻城槌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制造的攻城器械，原文给构造：通过绳索悬挂在木框上的大型木桩。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "即一种通过绳索悬挂在木框上的大型木桩"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u18",
+     "name": "三排桨座战船(trireme)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被建造的战船，原文说希腊人对其作了许多革新，也大量借鉴腓尼基人与埃及人的早期设计。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "尤其是三排桨座战船(trireme)"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s02-u19",
+     "name": "腓尼基人",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "族称，以早期船舶设计著称，无固定组织边界，按文化登记。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "但也大量借鉴了腓尼基人和埃及人的早期设计"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s02-r01",
+     "subject_uid": "ch03-s02-u13",
+     "predicate": "author_of",
+     "object_uid": "ch03-s02-u14",
+     "direction_basis": "原文「他的论著包括……《力学》（Mechanics)」，希罗为作者、书为作品。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "《弹弩》(Belopoiica)、《力学》（Mechanics)"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s02-r02",
+     "subject_uid": "ch03-s02-u14",
+     "predicate": "has_subject",
+     "object_uid": "ch03-s02-u16",
+     "direction_basis": "原文「在《力学》一书中，希罗描述了螺旋压榨机」，书以该机器为叙述对象。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "在《力学》一书中，希罗描述了螺旋压榨机"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s02-r03",
+     "subject_uid": "ch03-s02-u13",
+     "predicate": "creator_of",
+     "object_uid": "ch03-s02-u15",
+     "direction_basis": "原文「他设想的其他装置还包括……及汽转球」，图 3.03 图注亦作「最初由希罗设计」，设计者指向装置。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s02-r04",
+     "subject_uid": "ch03-s02-u09",
+     "predicate": "exemplified_by",
+     "object_uid": "ch03-s02-u07",
+     "direction_basis": "原文「从克里斯莫斯椅和X型折叠椅上不难发现设计美学的萌芽」，观念由器物示例。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "从克里斯莫斯椅和X型折叠椅上不难发现设计美学的萌芽"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s02-r05",
+     "subject_uid": "ch03-s02-u18",
+     "predicate": "influenced_by",
+     "object_uid": "ch03-s02-u19",
+     "direction_basis": "原文「他们对……战船和帆船都进行了许多革新，但也大量借鉴了腓尼基人和埃及人的早期设计」，受影响方为战船。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "但也大量借鉴了腓尼基人和埃及人的早期设计"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch03-s02-f01",
+     "caption_no": "3.01",
+     "caption_line": 30,
+     "caption_quote": "图3.01：希腊雅典赤陶基里克斯(水杯)，杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前540年。作者为画家阿玛西斯(Amasis)。",
+     "image": "images/1e55d6c3ea91a0d0cbd7049757edad55894d371f6acdb1dfc579f8e3b3cee808.jpg",
+     "shows": "赤陶基里克斯杯，杯面画马厩内的四匹马与两名骑手；对应正文对基里克斯「颈短面宽的水杯」的形制界定与陶艺画家在容器上作画的陈述。",
+     "linked_uids": [
+      "ch03-s02-u04",
+      "ch03-s02-u06"
+     ]
+    },
+    {
+     "fid": "ch03-s02-f02",
+     "caption_no": "3.02",
+     "caption_line": 42,
+     "caption_quote": "图 3.02：赫格索(Hegeso)石碑上的克里斯莫斯椅浮雕，约公元前420 年。版权信息：DerHexer/Wikimedia Commons",
+     "image": "images/846b94832a01788b7dc52d07816eaa576ca98d44885edbdfb062a84ff3edbb2d.jpg",
+     "shows": "赫格索石碑浮雕中人物所坐的克里斯莫斯椅，可见弧形椅背与曲形椅腿；支撑正文「从弧形椅背到曲形椅腿，所有部分比例精巧」。",
+     "linked_uids": [
+      "ch03-s02-u07"
+     ]
+    },
+    {
+     "fid": "ch03-s02-f03",
+     "caption_no": "3.03",
+     "caption_line": 49,
+     "caption_quote": "图3.03：汽转球，最初由希罗（亚历山大)设计，1世纪。版权信息：NASA",
+     "image": "images/be185611f4afd67064f10ee5d48412ded7e2935b2c60d1a1ea4677f6d267b535.jpg",
+     "shows": "汽转球复原示意：球体、两喷嘴与底部热源；对应正文「蒸汽从喷嘴中喷出，产生助推力并使得球体滚动」。",
+     "linked_uids": [
+      "ch03-s02-u15"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "菲隆年代「约公元前280公元前220年」两个年代之间缺连接号；同章 s07 同一人作「约公元前280—公元前220」，可互证为转写脱字，不代改原文。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "拜占庭的菲隆（Philon，约公元前280公元前220年）是其中最为著名的发明家"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本小节被插图切断：L27 停在「不仅是一名技艺精湛的陶」，L33 才从「器技师，还是一位艺术家」续起；且 L33 行内混入页码「49」（「烧制完49 成的黏土陶坯」）。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "他不仅仅是在烧制完49 成的黏土陶坯上绘制图案"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「陶艺画家／家具设计师／理论型发明家」是本节的核心行动者，但 15 类无职业角色：人物要单个自然人，工序是过程，术语只承载称谓本身，故只能写在描述里不入册。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "除了雕刻家，希腊文化中另一重要的视觉形象创造者是陶艺画家"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「化妆土」是材料（泥土和水的混合物），并被说成决定烧成颜色的关键；15 类无材料类型，无法登记。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "还需要跟化妆土（泥土和水的混合物）打交道"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「许多学者认为希罗的汽转球就是早期蒸汽机」「据一些历史记载推断」均为学者推断，非确定结论，故不建「汽转球—蒸汽机」关系，只记疑点。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "许多学者认为希罗的汽转球就是早期蒸汽机"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「希腊人还采用了……亚述人曾使用过的攻城槌」是跨族技术沿用，67 条里没有「沿用／借用既有器物形制」的谓词，derived_from 要求同源的物，不适用，故不建边。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "希腊人还采用了古代中东文明中亚述人曾使用过的攻城槌"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch03-s03",
+   "title": "希腊文字",
+   "heading_line": 57,
+   "span": [
+    57,
+    65
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s03-u01",
+     "name": "音标字母",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出定义：包含与代表音节或单词结合起来的音标，是被命名的书写系统。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "以高水平的哲学论述为特点的希腊文化依赖于音标字母"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s03-u02",
+     "name": "腓尼基字母",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被命名的文字系统，原文说早期希腊人「采用了」它并传播至周围城邦。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "大约在公元前1000年，早期希腊人采用了腓尼基字母"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s03-u03",
+     "name": "希腊字母表",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的文字系统成品，原文给了编制时间与「在整个希腊成为通用标准」的地位。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "并在公元前400年左右编制了字母表，这在整个希腊成为通用标准"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s03-u04",
+     "name": "安色尔字体（uncials）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的书体（圆形文字），原文给了创造者与载体（莎草纸手稿）。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s03-u05",
+     "name": "莎草纸手稿",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "被制作的书写载体，按作品读；但它同时可读作档案（成批保存的文书）与材料（莎草纸），原文只说「在莎草纸手稿上书写」，未给判据，故 pending。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他们在莎草纸手稿上书写这些文字"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s03-r01",
+     "subject_uid": "ch03-s03-u03",
+     "predicate": "derived_from",
+     "object_uid": "ch03-s03-u02",
+     "direction_basis": "原文先说「采用了腓尼基字母」，后说「编制了字母表」，后者以前者为来源，时间在前者之后。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "早期希腊人采用了腓尼基字母并将它传播至周围的城邦"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s03-r02",
+     "subject_uid": "ch03-s03-u04",
+     "predicate": null,
+     "object_uid": "ch03-s03-u03",
+     "predicate_gap_note": "缺「书体是既有字母系统的变体／演化形态」的谓词：原文只说「创造了更多被称为安色尔字体的圆形文字」，「更多」指增补还是变体未定，variant_of 与 derived_from 都会替原文下判断，故留空。",
+     "direction_basis": "原文把安色尔字体放在希腊字母之后叙述，且以「更多」承接同一书写系统，方向为由字母表到书体。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch03-s03-f01",
+     "caption_no": "3.04",
+     "caption_line": 64,
+     "caption_quote": "图3.04：查士丁尼大帝门楣上雕刻的铭文，大理石，公元前538年。版权信息：PRISMA ARCHIVO/Alamy",
+     "image": "images/531a2162c0ac636b164e71287f1b49e2db3a8cb681e1a5312611aa6f8ca244f4.jpg",
+     "shows": "门楣大理石上的雕刻铭文，可见规整对称的凿刻字母；对应正文「希腊石刻家开发了结构对称的字母」。图注年代与正文人物年代不合，见 boundary_notes。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "图 3.04 图注作「公元前538年」，而正文所述查士丁尼为拜占庭皇帝、铭文属拜占庭时期，「公元前」与人物年代不合，疑为「公元538年」之误；图注不得改写，故只记疑点。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "图3.04：查士丁尼大帝门楣上雕刻的铭文，大理石，公元前538年。版权信息：PRISMA ARCHIVO/Alamy"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "书写材料（莎草纸、木板、蜡板、泥板）在原文被逐一点名并承担「记录希腊思想」的陈述，15 类无材料类型，无法登记。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "而这些字母也可见于木板、蜡板或泥板上"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「音标字母」与「字母表」在原文交替使用（先「依赖于音标字母」，后「编制了字母表」），二者是同一系统的两种称法还是系统与成品的关系未界定。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "以高水平的哲学论述为特点的希腊文化依赖于音标字母"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch03-s04",
+   "title": "罗马工艺品及工程建造",
+   "heading_line": 66,
+   "span": [
+    66,
+    85
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s04-u01",
+     "name": "直轮水磨",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制造、可安装使用的机械装置，原文给了应用时间（2世纪前半叶）与用途（锯木、切割大理石、锻造制铁）。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "直轮水磨开始在罗马帝国被广泛应用"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u02",
+     "name": "亚当·卢卡斯（Adam Lucas）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，原文以「正如……提到的」引述其论断，属被引证的现代研究者。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "正如亚当·卢卡斯（Adam Lucas）提到的"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u03",
+     "name": "装甲工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "有生产组织与军工任务（盾牌、宝剑、头盔），按机构读；但它同时可读作地点（在锡拉库扎、雷焦等城市建造，后迁至矿山附近），原文未给判据，故 pending。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "他们在锡拉库扎（Syracuse)、雷焦（Reggio）及其他城市建造了大规模装甲工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u04",
+     "name": "锡拉库扎（Syracuse）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文说工厂建在该城。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "他们在锡拉库扎（Syracuse)、雷焦（Reggio）及其他城市建造了大规模装甲工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u05",
+     "name": "雷焦（Reggio）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文把它与锡拉库扎并列为建厂城市。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "他们在锡拉库扎（Syracuse)、雷焦（Reggio）及其他城市建造了大规模装甲工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u06",
+     "name": "克罗斯比·加勒特头盔(Crosby Garret Helmet)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被铸造、可佩戴观看的器物，原文给了材质（青铜）、类型（阅兵头盔）与年代。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "克罗斯比·加勒特头盔(Crosby Garret Helmet)是这些装备中的最佳典范"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u07",
+     "name": "床弩炮（ballista）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制造的武器装置，原文给用途：射击远程目标的投射工具。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "包括一种射击远程目标的投射工具床弩炮（ballista）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u08",
+     "name": "蝎式弩（scorpio）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制造的武器，原文给形制与使用特点：小型类似弹弓、可单人操作。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "蝎式弩（scorpio），是一种小型类似弹弓的武器"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u09",
+     "name": "玻璃吹制技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "是可重复的制造过程（由内而外吹胀成型），原文称其发明「彻底改变了这一过程」。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u10",
+     "name": "玻璃切削技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "是可重复的加工过程（把玻璃表层制成浮雕图形），不是器物。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "罗马人还精通玻璃切削，将玻璃表层制成浮雕图形"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u11",
+     "name": "长沙发",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的家具，原文给了装饰做法（青铜雕刻、动物头部或半身像）与使用对象（富人）。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "为富人设计的长沙发采用青铜雕刻装饰"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u12",
+     "name": "克尔利斯椅（sella curulis）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的公务坐具，原文给了使用者（地方法官）与形制（X型折叠椅）。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "如地方法官使用的克尔利斯椅（sella curulis）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s04-u13",
+     "name": "波特兰花瓶（Portland Vase）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的器物：紫罗兰双耳瓶，外层覆白色玻璃并雕刻人物，配图 3.05。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "公元前 1世纪的波特兰花瓶（Portland Vase）就是很好的例子"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s04-r01",
+     "subject_uid": "ch03-s04-u03",
+     "predicate": "located_at",
+     "object_uid": "ch03-s04-u04",
+     "direction_basis": "原文「他们在锡拉库扎、雷焦及其他城市建造了大规模装甲工厂」，工厂为被建之物、城市为所在。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "他们在锡拉库扎（Syracuse)、雷焦（Reggio）及其他城市建造了大规模装甲工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s04-r02",
+     "subject_uid": "ch03-s04-u03",
+     "predicate": "located_at",
+     "object_uid": "ch03-s04-u05",
+     "direction_basis": "同上一句，雷焦与锡拉库扎并列为建厂城市。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "他们在锡拉库扎（Syracuse)、雷焦（Reggio）及其他城市建造了大规模装甲工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s04-r03",
+     "subject_uid": "ch03-s04-u13",
+     "predicate": "uses_procedure",
+     "object_uid": "ch03-s04-u10",
+     "direction_basis": "原文先说「罗马人还精通玻璃切削」，紧接着以波特兰花瓶为「很好的例子」，器物为工序的使用方。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "罗马人还精通玻璃切削，将玻璃表层制成浮雕图形"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch03-s04-f01",
+     "caption_no": "3.05",
+     "caption_line": 82,
+     "caption_quote": "图 3.05：波特兰花瓶，5-25 年。",
+     "image": "images/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+     "shows": "深色玻璃双耳瓶，外层白色玻璃浮雕出人物形象；对应正文「紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面」。",
+     "linked_uids": [
+      "ch03-s04-u13",
+      "ch03-s04-u10"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "field_gap",
+     "note": "图 3.05 图注作「5-25 年」，正文却说波特兰花瓶是「公元前 1世纪」的例子，图注与正文年代口径不一致（图注缺「公元前」），图注不得改写，只记疑点。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "公元前 1世纪的波特兰花瓶（Portland Vase）就是很好的例子"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "版权行与正文粘连：L84 以「版权信息：PRISMA ARCHIVO/Alamy」开头，紧接「虽然这个画面带有神话色彩……」，版权信息侵入了正文段首。",
+     "evidence": [
+      {
+       "line": 84,
+       "quote": "版权信息：PRISMA ARCHIVO/Alamy虽然这个画面带有神话色彩"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「装甲工厂」既可读作机构（有生产组织与军工任务），也可读作地点（在锡拉库扎、雷焦等城市建造，后迁至矿山附近），原文未给判据，故 pending 不代判。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "此后又将工厂转移至距金属矿山较近的地方"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "材料（黄铜、锡、铁）与工具（黏土模具、石头模具）反复出现并承担关键技术陈述，15 类无材料／工具类型。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "罗马工匠常用金属作为制作材料，并注重使用黄铜、锡和铁这三种材料"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「这种风格在1500年前就预示着18世纪下半叶洛可可……的盛行」是作者的跨时代类比判断，不是原文可证的事实陈述，故不据此建「长沙发—洛可可」关系。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "这种风格在1500年前就预示着18世纪下半叶洛可可建筑装饰艺术风格的盛行"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch03-s05",
+   "title": "罗马标识、海报及字体",
+   "heading_line": 86,
+   "span": [
+    86,
+    111
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s05-u01",
+     "name": "罗马标识（象征性标志）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出一套符号规则（灌木表示酒馆、山羊特指奶制品、拉磨的骡子表示面包师），是被命名并可释义的标志系统。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "所有的罗马符号都由特定图形组成"
+      },
+      {
+       "line": 88,
+       "quote": "灌木表示酒馆，山羊特指奶制品，而拉磨的骡子则表示面包师"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u02",
+     "name": "赫库兰尼姆（Herculaneum）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文说在其古城废墟中发现标识。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "赫库兰尼姆（Herculaneum）古城和庞贝(Pompeii）古城的废墟中发现了一些标识"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u03",
+     "name": "庞贝（Pompeii）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文说其废墟中发现标识，房屋与商店墙壁上有公告。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "赫库兰尼姆（Herculaneum）古城和庞贝(Pompeii）古城的废墟中发现了一些标识"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u04",
+     "name": "鞋匠标识",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被绘制、可观看的手绘标识，原文给了画面（带一双鞋的丘比特）与功能（可能是鞋匠的标志）。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "描绘了带着一双鞋的丘比特，一只顶在头上另一只拿在手中，这可能是鞋匠的标志"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u05",
+     "name": "丘比特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被命名的神话形象，在标识中充当叙事主角，原文说他「常将鞋与含情脉脉的氛围联系起来」；神话人物按人物登记。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "持有一双女士鞋的丘比特常将鞋与含情脉脉的氛围联系起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u06",
+     "name": "libelli（罗马海报）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出拉丁名与用途（宣传在售地产、公布潜逃债务人、招领失物），是被命名的传播物类别。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "被称为libelli的罗马海报用于宣传在售地产"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u07",
+     "name": "维苏威火山(Mt. Vesuvius)",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内／于……爆发」：原文给了公元79年爆发这一事件。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "公元79年维苏威火山(Mt. Vesuvius)爆发"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u08",
+     "name": "造字师（ordinator）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出专名与职责（负责文字排布、先用画笔把字母形状画在石头上），是可定义的职衔称谓；角色无专门类型，见 boundary_notes。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "负责文字排布的人员被称为“造字师”（ordinator）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u09",
+     "name": "库迈字母（Cumaean）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的文字系统（罗马字母的旧称），原文给了来源（从希腊文字系统发展而来）。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "罗马字母曾被称为库迈字母（Cumaean）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u10",
+     "name": "伊楚利亚人（Etruscans）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "族称，原文说他们「采用和发展了这一文字系统」并曾为早期罗马统治者，无固定组织边界。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u11",
+     "name": "王室碑文",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被书写并雕刻、可公开观看的铭文，原文给了时段（1—3世纪）、载体（公共古迹）与规格（字母较大、形态优美）。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "在公元1世纪到公元3世纪期间，王室碑文在整个罗马帝国兴起"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u12",
+     "name": "古罗马方块大写字母",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的书体，原文把它与另外两种简略字体对立，是被定义的书体名。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "除了古罗马方块大写字母，罗马人还发明了用于书面文字的其他两种简略字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u13",
+     "name": "方形大写字体(capitalis quadrata)",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的书体（拉丁名 capitalis quadrata），原文给了用途（非正式交流）。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "方形大写字体(capitalis quadrata）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s05-u14",
+     "name": "简写大写字体（capitalis rustica）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的书体，原文给了拉丁名、用途（非正式交流）与图证（图 3.07）。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "及简写大写字体（capitalisrustica，图3.07）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s05-r01",
+     "subject_uid": "ch03-s05-u13",
+     "predicate": "variant_of",
+     "object_uid": "ch03-s05-u12",
+     "direction_basis": "原文把方形大写字体列为「其他两种简略字体」之一，与古罗马方块大写字母相对，前者为后者的简略变体。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "罗马人还发明了用于书面文字的其他两种简略字体：方形大写字体(capitalis quadrata）"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s05-r02",
+     "subject_uid": "ch03-s05-u14",
+     "predicate": "variant_of",
+     "object_uid": "ch03-s05-u12",
+     "direction_basis": "同一句把简写大写字体与方形大写字体并列为「其他两种简略字体」，均相对于方块大写字母。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "及简写大写字体（capitalisrustica，图3.07）"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s05-r03",
+     "subject_uid": "ch03-s05-u04",
+     "predicate": "located_at",
+     "object_uid": "ch03-s05-u02",
+     "direction_basis": "原文「在赫库兰尼姆古城的废墟中，考古学家发现一个手绘标识」，标识为被发现之物、城为所在。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "在赫库兰尼姆古城的废墟中，考古学家发现一个手绘标识"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s05-r04",
+     "subject_uid": "ch03-s05-u09",
+     "predicate": "contributed_by",
+     "object_uid": "ch03-s05-u10",
+     "direction_basis": "原文「伊楚利亚人采用和发展了这一文字系统」，文字系统为被发展者、族群为贡献方。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch03-s05-f01",
+     "caption_no": "3.06",
+     "caption_line": 101,
+     "caption_quote": "图3.06：罗马石刻铭文，圣十字博物馆，法国普瓦图省。",
+     "image": "images/b52a6307bb9aa31f5c9de8727e283bdc2b8c41b4ee2f146256920b6888d1c21e.jpg",
+     "shows": "石刻铭文板，字母大而规整、行列齐整；对应正文「碑文用方形大写字母书写，石匠把这些字母雕刻在石头上」与王室碑文的公开声明性质。",
+     "linked_uids": [
+      "ch03-s05-u11",
+      "ch03-s05-u08"
+     ]
+    },
+    {
+     "fid": "ch03-s05-f02",
+     "caption_no": "3.07",
+     "caption_line": 105,
+     "caption_quote": "图 3.07：维吉尔梵蒂冈抄本上的简写大写字体，约400 年。",
+     "image": "images/ef225574d865a5e6b152f490364a7a32952ba324b675b1c65051a9410c3f9ec9.jpg",
+     "shows": "抄本页面上的简写大写字体，字形窄而略带连写；对应正文「简写大写字体（capitalis rustica）」属非正式交流书体的陈述。",
+     "linked_uids": [
+      "ch03-s05-u14"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "同一族群两种译名：s01 作「伊特鲁亚人（Etruscans）」，本节作「伊楚利亚人（Etruscans）」，英文同名、汉字不同，属译名不统一；按各小节原文分别登记，不合并、不互指。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L98 以分号结尾后接插图，正文在图后由 L108「在中世纪时又添加了三个字母」续起，句子被图注切断，且「由24个缩减至23个；」语义未完。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "他们还将字母表中字母数量由24个缩减至23个；"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「造字师（ordinator）」是职衔（负责字母排布的人），15 类无角色类型；因其有专名与职责定义，暂按术语登记，但类型边界存疑：它更接近职业角色而非概念。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "负责文字排布的人员被称为“造字师”（ordinator）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一系统三层称名易混：「罗马字母」与「库迈字母」是先后称名（「曾被称为」），另有「古罗马方块大写字母」「方形大写字体」「简写大写字体」三个书体名，原文未说明彼此层级。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "罗马字母曾被称为库迈字母（Cumaean）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch03-s06",
+   "title": "欧洲铁器时代及大迁徙时期",
+   "heading_line": 112,
+   "span": [
+    112,
+    123
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s06-u01",
+     "name": "欧洲铁器时代",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "原文给了划分依据（出土工艺品材质与罗马后期有别）与两段分法（前罗马时期／罗马时期），是被命名的分期单位；15 类无「时期」，暂按术语登记，故 pending。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "因此他们把欧洲铁器时代划分为前罗马时期和罗马时期"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u02",
+     "name": "哈尔斯塔特（Hallstatt）遗址",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文说在奥地利上奥地利州的该遗址出土铁剑、匕首等陪葬品。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "尤其是在奥地利的上奥地利州哈尔斯塔特（Hallstatt）遗址中"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u03",
+     "name": "哈尔斯塔特文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以遗址命名的考古学文化，有器物组合（青铜容器、头盔、盾牌、马饰）与纹样特征，无固定组织边界。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "哈尔斯塔特文化中青铜、铁及金制品以青铜容器、头盔、盾牌及马饰为特点"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u04",
+     "name": "拉坦诺(La Tène）文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年代（公元前450年—公元1世纪）、分布区域与族群归属的考古学文化，无固定组织边界。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "哈尔斯塔特文化之外的一个发现是拉坦诺(La Tène）文化"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u05",
+     "name": "凯尔特人（Celts）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "族称，原文说它「属于已知的拉坦诺文化族群」，是可归属的弥散人群。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "凯尔特人（Celts）和高卢人(Gauls）均属于已知的拉坦诺文化族群"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u06",
+     "name": "古讷斯楚普大锅（Gundestrip Cauldron）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的银制器皿，原文给了面板浮雕内容与年代。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u07",
+     "name": "希默兰半岛（Himmerland）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文说该器皿出土于丹麦的这一半岛。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "这件银制器皿出土于丹麦希默兰半岛（Himmerland）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u08",
+     "name": "罗马铁器时代",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的分期单位，原文给了地域所指（斯堪的纳维亚半岛、德国北部及荷兰）与成因（罗马帝国对日耳曼部族的影响）。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u09",
+     "name": "日耳曼铁器时代",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的分期单位，原文以「罗马铁器时代之后是……」给出时序，并说它另有别名。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "罗马铁器时代之后是日耳曼铁器时代"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u10",
+     "name": "欧洲民族大迁徙时期",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的时期，原文给了别名（日耳曼铁器时代）、时段（至公元800年左右）与内容（游牧民族战争、定居、形成政治体系）。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "亦被称为欧洲民族大迁徙时期"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s06-u11",
+     "name": "中世纪",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的历史分期，原文给了起止（从罗马衰落至公元1000年左右）与内部三段划分。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "而中世纪时期对历史学家来说是从罗马衰落开始持续至公元1000年左右"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s06-r01",
+     "subject_uid": "ch03-s06-u03",
+     "predicate": "located_at",
+     "object_uid": "ch03-s06-u02",
+     "direction_basis": "原文「尤其是在奥地利的上奥地利州哈尔斯塔特遗址中……哈尔斯塔特文化中青铜、铁及金制品……」，文化以遗址为所在。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "哈尔斯塔特文化中青铜、铁及金制品以青铜容器、头盔、盾牌及马饰为特点"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s06-r02",
+     "subject_uid": "ch03-s06-u06",
+     "predicate": "located_at",
+     "object_uid": "ch03-s06-u07",
+     "direction_basis": "原文「这件银制器皿出土于丹麦希默兰半岛」，器物为出土物、半岛为出土地。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "这件银制器皿出土于丹麦希默兰半岛（Himmerland）"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s06-r03",
+     "subject_uid": "ch03-s06-u05",
+     "predicate": "member_of",
+     "object_uid": "ch03-s06-u04",
+     "direction_basis": "原文「凯尔特人和高卢人均属于已知的拉坦诺文化族群」，族群为成员、文化为所属。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "凯尔特人（Celts）和高卢人(Gauls）均属于已知的拉坦诺文化族群"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s06-r04",
+     "subject_uid": "ch03-s06-u10",
+     "predicate": "same_as",
+     "object_uid": "ch03-s06-u09",
+     "direction_basis": "原文「日耳曼铁器时代，亦被称为欧洲民族大迁徙时期」，两者为同一分期的两个名字。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "中世纪分期年代缺连接号：「中世纪中期（10001300年）」「中世纪后期（13001453年）」，应为 1000—1300、1300—1453，属转写脱字。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "其后经历了中世纪中期（10001300年）及中世纪后期（13001453年）"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 5 段点名哈尔斯塔特青铜容器、头盔、盾牌与古讷斯楚普大锅等可图示器物，工作单 figures 为空，器物特征全靠文字描述。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "以一系列带有浮雕图形的面板为特点"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「欧洲铁器时代」「罗马铁器时代」「日耳曼铁器时代」「中世纪」都是分期单位，15 类无「时期／时代」，只能按术语登记（其中欧洲铁器时代 pending）。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "因此他们把欧洲铁器时代划分为前罗马时期和罗马时期"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "古讷斯楚普大锅「它的发源地仍极具争议」，原文自己标为未定论，故只登记「出土于希默兰半岛」，不写制作地。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "不过它的发源地仍极具争议"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "分期口径互相嵌套：民族大迁徙时期「持续到公元800年左右」又被说成与「中世纪早期」重合，而中世纪「从罗马衰落开始持续至公元1000年左右」，两套分期边界不一致。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "这一时期与被某些历史学家称为“中世纪早期”的这段时间有所重合"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch03-s07",
+   "title": "拜占庭",
+   "heading_line": 124,
+   "span": [
+    124,
+    133
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch03-s07-u01",
+     "name": "拜占庭",
+     "type": "文明",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文说它「作为罗马帝国的延伸」达到与希腊、罗马相匹敌的发展水平，按文明读；但同一段又用「拜占斯起初是一个贸易城市」「拜占庭帝国首都」指城市与政治体，三读并存，故 pending。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u02",
+     "name": "拜占斯（Byzas）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文先说是「希腊国王」并以其名为城市命名，按人物登记；但同一段又用「拜占斯起初是一个贸易城市」指城，人名与地名同形，故 pending。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "他们以希腊国王“拜占斯”（Byzas）之名为其命名"
+      },
+      {
+       "line": 126,
+       "quote": "由于占据欧洲及亚洲间有利地理位置，拜占斯起初是一个贸易城市"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u03",
+     "name": "君士坦丁堡",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：原文说337年该城由拜占斯更名而来，延续千年至1453年。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "这座城市更名为君士坦丁堡"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u04",
+     "name": "康斯坦丁（Constantine）大帝",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个统治者，原文给了行动（330年在此重建皇宫）与卒年（337年）。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "其绝佳的地理位置吸引了罗马康斯坦丁（Constantine）大帝"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u05",
+     "name": "星月市徽",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "原文说「拜占庭选择将星星和新月作为标志」并追溯其源流，按符号系统（术语）读；但它同时可读作被制作使用的图形作品，原文未给判据，故 pending。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "但拜占庭选择将星星和新月作为标志"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u06",
+     "name": "波斯萨珊王朝（SassanidEmpire）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有疆域与铸币行为的政治单位，原文说它在星月符号用于拜占庭货币之前已把该符号做在硬币上。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "波斯萨珊王朝（SassanidEmpire）就将它做在了硬币上"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u07",
+     "name": "菲隆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个工程师，原文给了身份（拜占庭早期居民、希腊工程师）、年代与著作。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "拜占庭的早期居民希腊工程师菲隆（约公元前280—公元前220）"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u08",
+     "name": "《力学纲要》(Mechanike Syntaxis)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名与拉丁/希腊原名，原文给了宗旨（把力学一般原理用于特定工程）与内容（港口、大炮、堡垒、机械玩具）。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "编撰了大型力学著作《力学纲要》(Mechanike Syntaxis)"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u09",
+     "name": "《气体力学》(Pneumatics)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名与原名，原文说水磨首次出现在该书中。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "如首次出现在他所著的《气体力学》(Pneumatics)一书中的水磨"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u10",
+     "name": "水磨",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的机械装置，原文说它首次出现在《气体力学》一书中。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "如首次出现在他所著的《气体力学》(Pneumatics)一书中的水磨"
+      }
+     ]
+    },
+    {
+     "uid": "ch03-s07-u11",
+     "name": "类人自动装置（持酒壶）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被设计制造的装置，原文给了构造与动作（右手持酒壶，杯放左手即触发倾倒、按比例混水）。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "包括像机器人那样右手持有酒壶的类似人类的自动装置"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch03-s07-r01",
+     "subject_uid": "ch03-s07-u07",
+     "predicate": "author_of",
+     "object_uid": "ch03-s07-u08",
+     "direction_basis": "原文「菲隆……编撰了大型力学著作《力学纲要》」，作者在前、著作为其成果。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "编撰了大型力学著作《力学纲要》(Mechanike Syntaxis)"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s07-r02",
+     "subject_uid": "ch03-s07-u07",
+     "predicate": "author_of",
+     "object_uid": "ch03-s07-u09",
+     "direction_basis": "原文「他所著的《气体力学》」，作者—著作的主动表述。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "如首次出现在他所著的《气体力学》(Pneumatics)一书中的水磨"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s07-r03",
+     "subject_uid": "ch03-s07-u03",
+     "predicate": "renamed_from",
+     "object_uid": "ch03-s07-u02",
+     "direction_basis": "原文「337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡」，新名为君士坦丁堡、旧名为拜占斯。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "这座城市更名为君士坦丁堡"
+      }
+     ]
+    },
+    {
+     "rid": "ch03-s07-r04",
+     "subject_uid": "ch03-s07-u01",
+     "predicate": null,
+     "object_uid": "ch03-s07-u02",
+     "predicate_gap_note": "缺「以某人之名命名」的谓词：67 条里 name_authority_for 指命名权威（谁有权定名），不是「被命名」；renamed_from 只适用于新旧名的更替，用它会把「命名」写成「改名」。",
+     "direction_basis": "原文「他们以希腊国王拜占斯之名为其命名」，被命名者为城，名字来源为人。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "他们以希腊国王“拜占斯”（Byzas）之名为其命名"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节提到基督教建筑与教会艺术、星月市徽、类人自动装置等可图示对象，工作单 figures 为空，无一图证。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "基督教建筑与教会艺术在拜占庭同样盛行"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「拜占庭」三读并存：文明（与希腊、罗马相匹敌的发展水平）、地点（城市，后更名君士坦丁堡）、政治主体（拜占庭帝国），原文一段内混用，故 pending 不代判。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "只有拜占庭达到了能同希腊和罗马相匹敌的发展水平"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「拜占斯」既是希腊国王之名，又被用来指城市（「拜占斯起初是一个贸易城市」），人名与地名同形，指称需靠上下文分辨，故该条 pending。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "由于占据欧洲及亚洲间有利地理位置，拜占斯起初是一个贸易城市"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L126 以「在它矗」戛然而止，句子未完即转入下一段，属转写截断，无法判断原句要说的是建筑、城墙还是延续时间。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "直到1453年奥斯曼土耳其对其发动进攻。在它矗"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「流体动力卡纵装置」一名可疑（「卡纵」不成词，疑为「卡锁」之类），无法据以定名，故未登记为知识元，只记疑点。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "流体动力卡纵装置，可以使得盥洗盆内的水自动流出"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「以希腊国王拜占斯之名为其命名」是命名关系，67 条无 name/named_after 类谓词；name_authority_for 指命名权威、renamed_from 指新旧名更替，都不对应，故 r04 留空。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "他们以希腊国王“拜占斯”（Byzas）之名为其命名"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

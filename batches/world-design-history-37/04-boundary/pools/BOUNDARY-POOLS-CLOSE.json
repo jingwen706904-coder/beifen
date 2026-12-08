@@ -1,0 +1,1626 @@
+[
+ {
+  "kind": "transcription_defect",
+  "count": 442,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s01",
+    "title": "简介",
+    "note": "第 9 行段末停在「就像我」，下一段直接以「术语“史前”…」另起，句意未完，应为转写时截断；本卡不为它补字，证据只取完整可复现的片段。",
+    "evidence": [
+     {
+      "line": 9,
+      "quote": "甚至工业化社会亦采用了大规模生产的技术"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s02",
+    "title": "语言的发端",
+    "note": "第 23 行以「统相区分，从而使听众…」开头，缺前半句，显然承接上页被截断；故本节证据只取该行后半段完整的句子。",
+    "evidence": [
+     {
+      "line": 23,
+      "quote": "书写系统的第一批例证在石器时代之后独立地出现在世界各地"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "图 1.04 图注的年代写作「公元前3500公元前2100年」，两个年份之间缺连接号（应为「至」或「—」）。图注按规范逐字照抄，未补字；缺陷记在此处。",
+    "evidence": [
+     {
+      "line": 66,
+      "quote": "新石器时代，公元前3500公元前2100年"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "第 71 行「新时期时代典型的扁斧是复合型工具」中的「新时期时代」应为「新石器时代」之误（同段前文即作「新石器时代」）。原文不改，引用时照抄其误字，特此记录。",
+    "evidence": [
+     {
+      "line": 71,
+      "quote": "新时期时代典型的扁斧是复合型工具"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s05",
+    "title": "洞穴和岩石绘画",
+    "note": "第 82 行「阿纳姆地（AmhemLand）」的英文应作 Arnhem Land（rn 误作 m）；第 84 行「哥姆洞穴（Font-de-Gaume)」的中英文亦不对应（该洞通译「丰德戈姆洞」，「哥姆」不成词）。两处均按原文照抄，只在此记录。",
+    "evidence": [
+     {
+      "line": 82,
+      "quote": "澳大利亚北部阿纳姆地（AmhemLand）的岩石艺术尤其丰富"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "figure_gap",
+  "count": 295,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s01",
+    "title": "简介",
+    "note": "本节 6 段全为概念与分期讨论，正文未引任何图号，工作单 figures 为空；此处登记为空数组，属「无图可配」而非漏收。",
+    "evidence": [
+     {
+      "line": 13,
+      "quote": "这个系统以石头、青铜、铁三种原材料的使用进行划分"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s02",
+    "title": "语言的发端",
+    "note": "本节 3 段讨论口语起源与书写系统的出现，正文未引图号，工作单 figures 为空；登记为空数组，属无图可配。",
+    "evidence": [
+     {
+      "line": 19,
+      "quote": "口语的起源并不明确"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s03",
+    "title": "石器时代的迁徙",
+    "note": "本节 2 段为迁徙理论与文化传播的论证，正文未引图号，工作单 figures 为空；登记为空数组，属无图可配。",
+    "evidence": [
+     {
+      "line": 27,
+      "quote": "两种理论竞相解释在世界不同地区早期人类的出现"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "本节正文提到的候姆皋弓、独木舟、细石器捆绑结构均无配图，工作单只收了 1.01—1.05 五张；这些对象的形制只能靠文字复原。属「有实物、原书未配图」，非本地资产缺失。",
+    "evidence": [
+     {
+      "line": 59,
+      "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓(Holmgaardbow）"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s05",
+    "title": "洞穴和岩石绘画",
+    "note": "第 86 行正文明确引了「（彩图1）」作为绘画题材的图证，但工作单本节 figures 为空、全书 6 张图资产里也没有这一彩图，属真缺图：有图号引用而无图可登记，需回溯原书彩插页。",
+    "evidence": [
+     {
+      "line": 86,
+      "quote": "基本都是描绘鸟、动物和狩猎场景的（彩图1）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "relation_predicate_gap",
+  "count": 290,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch27",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s01",
+    "title": null,
+    "note": "原文陈述的是「石器时代结束」与「文明社会出现」在时间上大致吻合，属同期／时间吻合关系；67 条正式谓词里没有 concurrent_with、overlaps_in_time 一类，occurred_at 只接地点，故落 null，不挪用 related_to。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": null,
+    "note": "原文是「得名于」——命名上的来源关系；67 条正式谓词只有 name_authority_for（命名权威方）、located_at（位于），前者指授权命名者、后者指空间位置，都不等于「名称取自某地」。故落 null。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s01",
+    "title": null,
+    "note": "「事件—参与者」在 67 条正式谓词里没有条目；受控表只有 legacy_generic_types 里的 involves_person（旧通用谓词，非正式），故不建边、不挪用 related_to。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s01",
+    "title": null,
+    "note": "原文说乌鲁克文化与早期苏美尔文明「有重叠」，受控 73 条无 overlap／contemporary 谓词，不硬塞 related_to。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s05",
+    "title": null,
+    "note": "印章的功能原文明确说「尚未确定」，两种猜测（宗教护身符／辨别商品）都不能写成正式关系；无谓词可用，故不建边。",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "kind": "name_boundary",
+  "count": 275,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s02",
+    "title": "语言的发端",
+    "note": "「符号系统」与「书写系统」是否同一层级，原文未交代：前段说音标符号是「后来出现的符号系统的先驱」，后段说图片为「书写系统」铺路；两者可能同指，也可能前者的范围更大。本卡分为 u04／u06 两条，不合并、不代判。",
+    "evidence": [
+     {
+      "line": 19,
+      "quote": "不仅将其视作后来出现的符号系统的先驱"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "本节两套命名并行：考古学文化名（奥杜韦、阿舍利、莫斯特、奥瑞纳）与编号名（Mode1—Mode5）。原文只说「另一个更具时代感的名称是“Mode1”」，未说明两者是否完全等值（Mode1 对奥杜韦、Mode2 对阿舍利、Mode3 对莫斯特、Mode5 对细石器），本卡按原文字面分别登记，不做等同合并。",
+    "evidence": [
+     {
+      "line": 37,
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode1”"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s05",
+    "title": "洞穴和岩石绘画",
+    "note": "「中央邦礼堂洞穴(Auditorium Cave state of Madhya Pradesh)」把邦名（state of Madhya Pradesh）并入了洞名，且「礼堂」为 Auditorium 的直译；同一遗址的正确称法应是「中央邦的礼堂洞（Auditorium Cave）」。原文如此，本卡照抄不擅改，仅记指称不清。",
+    "evidence": [
+     {
+      "line": 82,
+      "quote": "最古老的岩石文化是中央邦礼堂洞穴(Auditorium Cave state of Madhya Pradesh)的石刻"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s04",
+    "title": "爱琴海文明",
+    "note": "「克里特文明」与「米诺斯文明」在原文中交替使用（«得名于弥诺斯王»、«米诺斯文明的雕刻家»），同指还是上下位未定义，别名未登记。",
+    "evidence": [
+     {
+      "line": 135,
+      "quote": "得名于弥诺斯王（KingMinos）"
+     }
+    ]
+   },
+   {
+    "chapter": "ch03",
+    "section": "ch03-s01",
+    "title": "简介",
+    "note": "「希腊罗马文明」一名两指：原文先说「这两种文明」，再用括号补「一些学者也把它们看作希腊罗马文明」，合称与分称并存，故按希腊、罗马两个文明单位分别登记，不合并。",
+    "evidence": [
+     {
+      "line": 5,
+      "quote": "一些学者也把它们看作希腊罗马文明"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "claim_boundary",
+  "count": 265,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s02",
+    "title": "语言的发端",
+    "note": "语言起源在原文里是两说并存且明言「并不明确」：一说起于肢体动作、先于声音，一说以交谈为基础；本卡只把「肢体动作说」登记为一说（u02），不写成定论，另一说留作待考。",
+    "evidence": [
+     {
+      "line": 19,
+      "quote": "但其他学者认为交谈是语言的基础"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s03",
+    "title": "石器时代的迁徙",
+    "note": "本节的核心是学界对抗：原文用「竞相解释」「得到了最广泛的支持」「与之对抗的理论」写两说，未给出定论；故两说均按「观念」登记，不判断谁成立。",
+    "evidence": [
+     {
+      "line": 27,
+      "quote": "两种理论竞相解释在世界不同地区早期人类的出现"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "手斧用途在原文是明确的推测链：「用途只是一种推测」，多功能说为「目前的观点」，象征目的说与求偶展示说均以「可能」表述。故 u10 按「观念」登记而不作结论，本节不建任何「手斧—用途」的确定关系。",
+    "evidence": [
+     {
+      "line": 43,
+      "quote": "阿舍利工具的用途只是一种推测"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s05",
+    "title": "洞穴和岩石绘画",
+    "note": "岩画意义是公开的学界争议：原文「学者们仍在争论这些图画的意义」，且明确说旧有的魔力说与宗教意义说近年被否定；本卡把三说分别登记为观念，并用 challenges_claim 记否定方向，不代判何者成立。",
+    "evidence": [
+     {
+      "line": 86,
+      "quote": "学者们仍在争论这些图画的意义"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s08",
+    "title": "其他早期文化",
+    "note": "「学界普遍认为非洲直接从石器时代跨越到铁器时代」与「一些考古学家认为…没有受到外部影响／另一些认为从外部传入」并存，属争议陈述，只登记不裁决。",
+    "evidence": [
+     {
+      "line": 222,
+      "quote": "虽然对非洲冶铁的起源还没有形成一致的意见"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "type_gap",
+  "count": 220,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s01",
+    "title": "简介",
+    "note": "「能人」是人类祖先的一个物种（原文亦以「这一物种」自称），15 类里没有「物种／生物分类」；「人物」按手册指可指认的个体自然人，不宜收物种，故暂按「术语」登记并置 pending，待类型表扩充后重判。",
+    "evidence": [
+     {
+      "line": 5,
+      "quote": "被称为“能人”（Homo habilis）"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "「穴居人」「智人」在原文是物种／亚种（「现代人或智人的一个亚种群」），15 类中没有物种或生物分类位；两人种均暂入「术语」并置 pending，待类型表补齐后再判，不用「文化」顶替。",
+    "evidence": [
+     {
+      "line": 55,
+      "quote": "穴居人是现代人或智人的一个亚种群"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s01",
+    "title": "美索不达米亚",
+    "note": "「工匠／铁匠／抄写员／神庙档案管理者」在本小节反复出现且承担关键陈述，但 15 类无「社会角色／职业」类型：人物要求单个自然人，机构要求章程与成员资格，工序是过程不是人。原文「铁器时代又出现了一种新型的工匠」无法落到现有任一类型。",
+    "evidence": [
+     {
+      "line": 68,
+      "quote": "铁器时代又出现了一种新型的工匠"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s02",
+    "title": "腓尼基",
+    "note": "原文判断「船舶设计师和建造者的身份介于工匠和建筑师之间」，这是一个身份/角色判断，15 类无角色类型可承接，只能记在描述里。",
+    "evidence": [
+     {
+      "line": 80,
+      "quote": "船舶设计师和建造者的身份介于工匠和建筑师之间"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s08",
+    "title": "其他早期文化",
+    "note": "「冶铁匠的社会地位」是一段跨文化比较（低地位因巫术/人力，高地位因家族传承），属社会角色评价，15 类无对应类型；原文自己也在做比较判断。",
+    "evidence": [
+     {
+      "line": 224,
+      "quote": "不同的社会中，冶铁匠和铁匠拥有不同的社会地位"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "evidence_boundary",
+  "count": 202,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch20",
+   "ch21",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s03",
+    "title": "石器时代的迁徙",
+    "note": "DNA 研究的结论在原文是转述（「后称」「并总结说」），未给出样本量、出处与发表信息；本卡只把该研究登记为事件，不把其结论升格为事实。",
+    "evidence": [
+     {
+      "line": 27,
+      "quote": "“走出非洲”理论具有真实性"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s05",
+    "title": "洞穴和岩石绘画",
+    "note": "礼堂洞穴石刻的年代是推断而非测定：原文「他们认为…至少有290,000年」「并推断…可能达到700,000年」，两处均为学者推断；故 u02 只登记「有年代推断」这一陈述，不把年数当事实。",
+    "evidence": [
+     {
+      "line": 82,
+      "quote": "他们认为这些石刻至少有290,000年的历史"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s05",
+    "title": "印度河流域文明",
+    "note": "本节关键结论都带「一些学者猜测／另一些人认为」「尚未确定」，属未定论证据；精读只登记为 pending 或缺口，不当已知事实。",
+    "evidence": [
+     {
+      "line": 151,
+      "quote": "一些学者猜测它们可能是被用作宗教护身符"
+     }
+    ]
+   },
+   {
+    "chapter": "ch03",
+    "section": "ch03-s02",
+    "title": "希腊手工艺品及发明",
+    "note": "「许多学者认为希罗的汽转球就是早期蒸汽机」「据一些历史记载推断」均为学者推断，非确定结论，故不建「汽转球—蒸汽机」关系，只记疑点。",
+    "evidence": [
+     {
+      "line": 44,
+      "quote": "许多学者认为希罗的汽转球就是早期蒸汽机"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s03",
+    "title": "手工艺与科技",
+    "note": "「很多学者认为培根是从书本中获得了大量知识，而非通过他所提倡的『科学方法』」是学者推测，原文本身以「很多学者认为」标记不确定性；培根的「预见」不宜读作已实现的发明。",
+    "evidence": [
+     {
+      "line": 78,
+      "quote": "很多学者认为培根是从书本中获得了大量知识"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "predicate_gap",
+  "count": 164,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s01",
+    "title": "简介",
+    "note": "「石器时代的结束…与…文明社会的出现是一致的」是一种时间吻合关系，受控表 67 条内无对应谓词（occurred_at 只接地点、associated_* 只接机构／人／作品），已在 r03 落为 null。",
+    "evidence": [
+     {
+      "line": 13,
+      "quote": "石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的"
+     }
+    ]
+   },
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "「得名于」这一命名来源关系在 67 条正式谓词中无对应项（name_authority_for 指命名权威，located_at 指空间位置），已在 r01 落为 null；同类关系在本章至少出现两处（奥杜韦文化、奥瑞纳文化）。",
+    "evidence": [
+     {
+      "line": 57,
+      "quote": "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s01",
+    "title": "美索不达米亚",
+    "note": "「乌鲁克文化与早期苏美尔文明有重叠」在受控 73 条谓词中无对应（无 overlap／contemporary／coexist）。已记为 predicate=null 并保留谓词缺口，不挪用 related_to 掩盖。",
+    "evidence": [
+     {
+      "line": 26,
+      "quote": "与早期苏美尔文明有重叠之处"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s02",
+    "title": "腓尼基",
+    "note": "「铭文刻于器物表面」这层承载关系无专属谓词（见 r04），只能用 exemplified_by 近似；若后续同类关系累积，属谓词缺口候选。",
+    "evidence": [
+     {
+      "line": 94,
+      "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s03",
+    "title": "埃及",
+    "note": "「工序产出器物」的方向在受控表中没有对应谓词（见 r02），只有 uses_procedure（器物→工序）。",
+    "evidence": [
+     {
+      "line": 120,
+      "quote": "由两个交叉相扣的带有弧形支撑面的木质框架组合而成"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "type_ambiguity",
+  "count": 129,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch18",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch33",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch01",
+    "section": "ch01-s04",
+    "title": "最早的工具",
+    "note": "「手斧」既可读作单件作品，也可读作一类器形（原文说心形斧、锥形斧、卵形斧是「几种类型的手斧」）；本卡按「作品」登记（有图证、可观看的实物），器形分类只作属性描述，不另立类型，故记为两可。",
+    "evidence": [
+     {
+      "line": 39,
+      "quote": "以心形、锥形、卵形等形状划分的几种类型的手斧"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s01",
+    "title": "美索不达米亚",
+    "note": "「城邦」同时满足政治主体（有国王、祭司、边界、贸易）与地点（可说「在城邦之内」）的判定问；P4 的单一判定问题未裁决，故 decision=pending，不代判。",
+    "evidence": [
+     {
+      "line": 26,
+      "quote": "每个城邦都有各自的神庙"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s02",
+    "title": "腓尼基",
+    "note": "「迦太基人（Carthage）」以人群称呼、以城市命名，原文又说其「成为主要的商业力量」；文化（弥散人群）与地点（城）两种读法都成立，故 pending。",
+    "evidence": [
+     {
+      "line": 74,
+      "quote": "其中迦太基人（Carthage）成为主要的商业力量"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s03",
+    "title": "埃及",
+    "note": "「法老」是职位称谓：按人物判需要单个自然人，按政治主体判需要立法/征税等权能陈述，两者原文都不完全满足，故 pending。同类问题会反复出现在「国王／祭司／抄写员」。",
+    "evidence": [
+     {
+      "line": 100,
+      "quote": "其统治者是法老"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s05",
+    "title": "印度河流域文明",
+    "note": "「印模」按作品判（被制作、可移动、可观看）；但它同时是「标记所有权」的符号工具，原文功能未定，是否应按术语（符号系统）处理，需 P4 裁决。",
+    "evidence": [
+     {
+      "line": 151,
+      "quote": "这些印章的功能尚未确定"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "layout_inconsistency",
+  "count": 109,
+  "chapters": [
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch17",
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch22",
+   "ch24",
+   "ch27",
+   "ch30",
+   "ch32",
+   "ch33",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch02",
+    "section": "ch02-s02",
+    "title": "腓尼基",
+    "note": "图 2.05 的图注行（L82）在图片行（L83）之前，与本章其余「先图后注」顺序相反；本节图注与图片是跨行配对，不是同段。",
+    "evidence": [
+     {
+      "line": 82,
+      "quote": "图2.05：雅典三排桨座战船"
+     }
+    ]
+   },
+   {
+    "chapter": "ch03",
+    "section": "ch03-s04",
+    "title": "罗马工艺品及工程建造",
+    "note": "版权行与正文粘连：L84 以「版权信息：PRISMA ARCHIVO/Alamy」开头，紧接「虽然这个画面带有神话色彩……」，版权信息侵入了正文段首。",
+    "evidence": [
+     {
+      "line": 84,
+      "quote": "版权信息：PRISMA ARCHIVO/Alamy虽然这个画面带有神话色彩"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s03",
+    "title": "手工艺与科技",
+    "note": "图 4.03 的图注不是独立行，而是被嵌进正文第 62 行中间——「用于摆放食物的桌子也具有相图 4.03：抛石机，约 15 世纪。……同属性」，句子被图注截断成两半；同时第 62 行末尾「修道院中有一类特殊的」也被截断。图像在第 70 行，与图注相隔 8 行，图注—图片顺序反常。",
+    "evidence": [
+     {
+      "line": 62,
+      "quote": "用于摆放食物的桌子也具有相图 4.03"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s04",
+    "title": "艺术集大成之作———大教堂",
+    "note": "第 96 行以「从图4.04：……」收尾（图注嵌进正文末），第 100 行又只剩「版权信息：Art Gallery Collection/Alamy版权信息：Image Asset Management Ltd/ Alamy」两条版权信息拼在一起，中间夹着图片行，属图注—版权—图片三段错位。",
+    "evidence": [
+     {
+      "line": 96,
+      "quote": "从图4.04"
+     }
+    ]
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s03",
+    "title": "早期系列生产和发明",
+    "note": "图 5.02 的图注被并进正文 L40 开头（「版权信息：De Agostini/Getty Lmages北方五代和南方十国的快速崛起和沉沦」），图号与说明文字被拆散，工作单因此把该图记为无图注；同节图 5.01、5.03 的图注完好，顺序上 5.02 夹在中间，属图注与图片错位。",
+    "evidence": [
+     {
+      "line": 40,
+      "quote": "版权信息：De Agostini/Getty Lmages北方五代和南方十国的快速崛起和沉沦"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "type_boundary",
+  "count": 79,
+  "chapters": [
+   "ch02",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch20",
+   "ch21",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch02",
+    "section": "ch02-s06",
+    "title": "中国",
+    "note": "「二里头文化」是考古学文化（文化类），但它已有围墙宫殿、道路车辙、青铜工坊，接近政治主体；文化与政治主体的边界在本段最模糊。",
+    "evidence": [
+     {
+      "line": 176,
+      "quote": "发掘工作揭示了一个带有围墙的中央宫殿在内的有序城市结构"
+     }
+    ]
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s01",
+    "title": "简介",
+    "note": "「中国／日本／印度」在本节既是文明体（技术传统、制度），又满足地点判定问（可说「在……之内」）。本节按「文明」登记，理由是其陈述落在技术与制度层面而非空间范围；两个读法都成立，不代判。",
+    "evidence": [
+     {
+      "line": 9,
+      "quote": "中国早在公元前2世纪就开始尝试组装线生产技术"
+     }
+    ]
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s07",
+    "title": "印度",
+    "note": "「印度」在本节既是文明体（生产与印刷文化、种姓制度）又是地理范围（「仅次于中国的第二大地理区域」）。本节按「文明」登记，因其陈述重心在制度与技术而非疆域；两读并存。",
+    "evidence": [
+     {
+      "line": 122,
+      "quote": "印度虽然在亚洲是仅次于中国的第二大地理区域"
+     }
+    ]
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s09",
+    "title": "拉丁美洲",
+    "note": "「特奥蒂瓦坎」在原文里两读并存：先是城市（「可能有多达20万居民的大都市」「陶器生产作坊超过150个」），后又称「特奥蒂瓦坎文明」。按地点登记则丢掉文明体陈述，按文明登记则丢掉城市规模；本节取「文明」，两读不裁。",
+    "evidence": [
+     {
+      "line": 178,
+      "quote": "位于今天的墨西哥城不远的特奥蒂瓦坎(Teotihuacán)"
+     }
+    ]
+   },
+   {
+    "chapter": "ch06",
+    "section": "ch06-s13",
+    "title": "后续进展",
+    "note": "「库朗特／新闻周报／伦敦宪报」是具体出版物还是「新闻纸形态名」，取决于是否指某一期；本卡把三者登记为出版物，把「报纸」登记为术语。",
+    "evidence": [
+     {
+      "line": 468,
+      "quote": "小幅新闻传单被称为“库朗特”(coranto)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "field_gap",
+  "count": 57,
+  "chapters": [
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch13",
+   "ch14",
+   "ch17",
+   "ch20",
+   "ch23",
+   "ch24",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch02",
+    "section": "ch02-s01",
+    "title": "美索不达米亚",
+    "note": "本小节给出大量工艺参数（犁的木质框架＋竖直木桩、快轮储能释放、轮子穿轴孔洞），但类型专有字段表未覆盖「结构与工作原理」；现有字段只能记描述，无法结构化比较同类器物。",
+    "evidence": [
+     {
+      "line": 24,
+      "quote": "犁由套在牲口上的木质框架结构组成"
+     }
+    ]
+   },
+   {
+    "chapter": "ch02",
+    "section": "ch02-s03",
+    "title": "埃及",
+    "note": "「具体的设计者尚不明确」——皇室家具之外的设计者缺位，现有 14 项元数据里没有「设计者归属状态」字段，无法区分「无设计者」与「设计者未知」。",
+    "evidence": [
+     {
+      "line": 124,
+      "quote": "具体的设计者尚不明确"
+     }
+    ]
+   },
+   {
+    "chapter": "ch03",
+    "section": "ch03-s04",
+    "title": "罗马工艺品及工程建造",
+    "note": "图 3.05 图注作「5-25 年」，正文却说波特兰花瓶是「公元前 1世纪」的例子，图注与正文年代口径不一致（图注缺「公元前」），图注不得改写，只记疑点。",
+    "evidence": [
+     {
+      "line": 78,
+      "quote": "公元前 1世纪的波特兰花瓶（Portland Vase）就是很好的例子"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s04",
+    "title": "艺术集大成之作———大教堂",
+    "note": "本小节讲教堂建造的组织（建筑师—雕刻家—玻璃匠的等级、绘图室 1:1 放样、木模板翻刻石构件），属「团队结构与工作流」信息，但现有类型字段只能记等级名称，无法结构化登记工序衔接与责任分配。",
+    "evidence": [
+     {
+      "line": 88,
+      "quote": "建筑师在绘图室绘制建筑方案"
+     }
+    ]
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s02",
+    "title": "中国",
+    "note": "工作单的小节切分把「中国」「日本」「印度」「非洲」「拉丁美洲」「北美洲」这类分区标题都切成独立小节，导致 s02 只有标题；若下游按 sid 统计小节字数与知识密度，会把空节计入分母，需要口径说明（本节以 section_kind 记录，不删节、不合并）。",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "kind": "empty_section",
+  "count": 56,
+  "chapters": [
+   "ch08",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch21",
+   "ch22",
+   "ch23",
+   "ch24",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch37"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch08",
+    "section": "ch08-s43",
+    "title": "欧洲大陆",
+    "note": "工作单标为 empty：本节只有「欧洲大陆」标题，span 内没有任何正文行与图，无可精读陈述，故不建知识元或关系。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch08",
+    "section": "ch08-s49",
+    "title": "意大利",
+    "note": "工作单标为 empty：本节只有「意大利」标题，span 内没有正文行，无法建立知识元或关系；后续排版小节另计。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch11",
+    "section": "ch11-s08",
+    "title": "意大利",
+    "note": "工作单标 text_status=empty，span=[197,198] 内没有任何 text 行：本节仅有标题「意大利」，转写中没有正文；不建知识元或关系，正文另见下一节「工业化的开始」。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch12",
+    "section": "ch12-s13",
+    "title": "奥匈帝国",
+    "note": "工作单 text_status=empty，span [353,354] 的转写里只有标题「奥匈帝国」而没有正文，故不建任何知识元或关系；图单也为空。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch13",
+    "section": "ch13-s05",
+    "title": "家具和装饰艺术",
+    "note": "该节在工作单中转写为空：span [143,144] 只有小节标题「家具和装饰艺术」，没有正文行，故不建任何知识元或关系；正文实际从下一节「家具」开始。",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "kind": "figure_asset_gap",
+  "count": 36,
+  "chapters": [
+   "ch02",
+   "ch04",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch15",
+   "ch16",
+   "ch17",
+   "ch18",
+   "ch19",
+   "ch23",
+   "ch24",
+   "ch27",
+   "ch28"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch02",
+    "section": "ch02-s03",
+    "title": "埃及",
+    "note": "本小节正文引用「彩图2」「彩图3」，但彩图插页不在本章 images 目录内（本章 11 张图只覆盖图 2.01—2.11），本地无对应资产；不造图、不补路径。",
+    "evidence": [
+     {
+      "line": 112,
+      "quote": "比如鱼形（彩图2）"
+     },
+     {
+      "line": 118,
+      "quote": "饰以丰富的叙事性绘画（彩图3）"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s05",
+    "title": "泥金手抄本",
+    "note": "正文提到《凯尔经》ChiRhoIota 页并标注「（彩图7）」，但工作单本小节只有图 4.05／4.06 两条，彩图插页未纳入 figures（原书彩图另编，图号跳号）。彩图 7 的画面无法在本章工作单内登记。",
+    "evidence": [
+     {
+      "line": 106,
+      "quote": "这本福音书介绍马太福音的ChiRhoIota"
+     }
+    ]
+   },
+   {
+    "chapter": "ch06",
+    "section": "ch06-s08",
+    "title": "意大利",
+    "note": "图 6.07 在工作单里 asset_exists=false：有图注（line 303）与正文引用（line 305），但本地图片文件不存在，无法核验画面。",
+    "evidence": [
+     {
+      "line": 303,
+      "quote": "图6.07：尼古拉斯·简森，为尤西比乌斯创作的字型，《福音护教论》，1470年。版权信息：The Art Archive/Alamy"
+     }
+    ]
+   },
+   {
+    "chapter": "ch06",
+    "section": "ch06-s09",
+    "title": "法国",
+    "note": "图 6.10 在工作单里 asset_exists=false：图注（line 377）与正文引用（line 381）都在，但本地图片文件不存在。",
+    "evidence": [
+     {
+      "line": 377,
+      "quote": "图6.10：杰弗里·托里，《鲜花遍野》，1529年。"
+     }
+    ]
+   },
+   {
+    "chapter": "ch07",
+    "section": "ch07-s09",
+    "title": "美国殖民地的书籍与报纸",
+    "note": "图 7.11、7.12 在工作单里只有图注行（L177、L257），image_line=None、asset_exists=False：本节 3 条图记录中有 2 条没有图片资产，本地 images 目录也不含对应文件。精读照录图注、不造路径、不补图。",
+    "evidence": [
+     {
+      "line": 177,
+      "quote": "图7.11：史蒂芬·戴印刷厂，《海湾圣诗》，标题页，1640年。版权信息：Library of Congress"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "section_kind",
+  "count": 25,
+  "chapters": [
+   "ch02",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch12",
+   "ch13",
+   "ch17",
+   "ch27",
+   "ch28",
+   "ch30",
+   "ch32"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch02",
+    "section": "ch02-s07",
+    "title": "中国汉字",
+    "note": "本节是插入式专栏（标题无「·」前缀，与其它正文章节不同），篇幅仅 1 段却单列小节；覆盖台账把它当正文小节还是专栏，口径需统一。",
+    "evidence": [
+     {
+      "line": 208,
+      "quote": "## 中国汉字"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s02",
+    "title": "中世纪欧洲",
+    "note": "本节点只有标题（第 7 行）、无正文（工作单 paragraphs=0、chars=0），是章内的大节容器而非可精读小节。按「有标题无正文」处理：不收知识元，不计漏读；正文内容下属于「手工艺与科技」等子节。",
+    "evidence": [
+     {
+      "line": 7,
+      "quote": "## ·中世纪欧洲"
+     }
+    ]
+   },
+   {
+    "chapter": "ch04",
+    "section": "ch04-s07",
+    "title": "伊斯兰世界",
+    "note": "本节点只有标题（第 128 行）、无正文（paragraphs=0、chars=0），是章内大节容器，正文分属「伊斯兰书写艺术、手工艺品和发明」「伊斯兰手工艺品」「伊斯兰的工程建造」等子节。按空标题节点处理，不收知识元。",
+    "evidence": [
+     {
+      "line": 128,
+      "quote": "## ·伊斯兰世界"
+     }
+    ]
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s02",
+    "title": "中国",
+    "note": "本节只有标题「## ·中国」（L15），标题下没有任何正文段落，标题行到下一节标题行之间为空；工作单 paragraphs=0、chars=0。它是章内的分区标题，不是独立内容小节，故 units/relations 均为空，不代正文补写。中国部分的实际内容由 s03「早期系列生产和发明」承接。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch05",
+    "section": "ch05-s10",
+    "title": "北美洲",
+    "note": "本节仅 2 段、253 字，且末句未完，篇幅与其余小节差距悬殊；工作单的 span 到 202 行为止，其后即第 6 章。此处按实际正文登记，不推断缺失内容。",
+    "evidence": [
+     {
+      "line": 199,
+      "quote": "这一时期内的工具生产发展缓慢"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "collection_boundary",
+  "count": 23,
+  "chapters": [
+   "ch02",
+   "ch09",
+   "ch10",
+   "ch12",
+   "ch13",
+   "ch14",
+   "ch16",
+   "ch17",
+   "ch25",
+   "ch26",
+   "ch30",
+   "ch33",
+   "ch35"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch02",
+    "section": "ch02-s08",
+    "title": "其他早期文化",
+    "note": "「青铜器宝库」作为一批器物的集合，现有 15 类没有「集合/窖藏」类型，按单件作品判会丢失整体性（同出、同埋），故 pending。",
+    "evidence": [
+     {
+      "line": 226,
+      "quote": "发现了最大的青铜器宝库"
+     }
+    ]
+   },
+   {
+    "chapter": "ch09",
+    "section": "ch09-s04",
+    "title": "A. W.N. 普金与哥特风格的复兴",
+    "note": "「祭坛布、教堂的彩色玻璃、烛台、圣餐杯」是一组弥撒仪式用具的集合，15 类没有集合/套件类型；拆成四件作品会把原文的一句话切成四个没有各自陈述的对象，故只留疑点。",
+    "evidence": [
+     {
+      "line": 51,
+      "quote": "如祭坛布、教堂的彩色玻璃、烛台、圣餐杯等等"
+     }
+    ]
+   },
+   {
+    "chapter": "ch09",
+    "section": "ch09-s11",
+    "title": "造船与武器",
+    "note": "「从来复镜到 110 吨重战船火炮等多类型的军事装备产品」是一条产品线集合，15 类无「产品系列」类型；不拆成单件，只留疑点。",
+    "evidence": [
+     {
+      "line": 157,
+      "quote": "还推出了从来复枪到110吨重战船火炮等多类型的军事装备产品"
+     }
+    ]
+   },
+   {
+    "chapter": "ch10",
+    "section": "ch10-s04",
+    "title": "艺术运动",
+    "note": "「利兰收藏的中国青花瓷器」是一个收藏集合，15 类没有「收藏／藏品组」类型：作品要求单个可移动物，机构要求章程成员；只作为背景证据，不单独立 unit。",
+    "evidence": [
+     {
+      "line": 145,
+      "quote": "托马斯已经为展示利兰收藏的中国青花瓷器设计了这间房子"
+     }
+    ]
+   },
+   {
+    "chapter": "ch12",
+    "section": "ch12-s01",
+    "title": "比利时",
+    "note": "「非洲部落工艺品」作为展厅中 praise 的一整类物件出现，既非单件作品也非机构，15类无集合类型，故不建知识元。",
+    "evidence": [
+     {
+      "line": 75,
+      "quote": "非洲部落工艺品中的原始纯真"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "ocr_heading",
+  "count": 18,
+  "chapters": [
+   "ch08",
+   "ch09",
+   "ch13",
+   "ch14",
+   "ch27",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch33"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch08",
+    "section": "ch08-s10",
+    "title": "SMALLPICAROMA»NDi.",
+    "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch08",
+    "section": "ch08-s11",
+    "title": "BHASK PACA RoMAM, Mex",
+    "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch08",
+    "section": "ch08-s13",
+    "title": "hthos",
+    "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch08",
+    "section": "ch08-s18",
+    "title": "ima'l Pis drahil. No t.",
+    "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。",
+    "evidence": []
+   },
+   {
+    "chapter": "ch08",
+    "section": "ch08-s19",
+    "title": "\"Smell Pie dialirt. Ma s.",
+    "note": "工作单标为 empty：转写只留下疑似字体名的乱码标题，span 内没有可精读的正文行，无法建立知识元或关系；图单亦为空。",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "kind": "date_inconsistency",
+  "count": 1,
+  "chapters": [
+   "ch09"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch09",
+    "section": "ch09-s03",
+    "title": "费列克斯·萨默利的艺术产品公司",
+    "note": "新增 kind：图 9.01 图注给年代区间「1846—1871年」，正文只说 1846 年为竞赛设计的日用茶具；区间后半（1871）无正文对应，可能是投产或再版年份。照录图注，不代判、不写进知识元年代。",
+    "evidence": [
+     {
+      "line": 32,
+      "quote": "图9.01：亨利·科尔(即费列克斯·萨默利)，茶具，1846—1871年。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "figure_unlinked",
+  "count": 1,
+  "chapters": [
+   "ch19"
+  ],
+  "status": "in_pool",
+  "lifecycle": "in_pool → dormant → revived；不删除",
+  "samples": [
+   {
+    "chapter": "ch19",
+    "section": "ch19-s02",
+    "title": "武器与火炮",
+    "note": "图 19.02 的图版（images/c2a6179c…）在转写里没有独立图注行，精读卡按「有图无注」登记，caption_quote 为 null，不替它编图注。",
+    "evidence": [
+     {
+      "line": 36,
+      "quote": "![](images/c2a6179cbe6899e0add5977f705743a6f06164d4f84fb0919e5b8f51f83bf03d.jpg)"
+     }
+    ]
+   }
+  ]
+ }
+]

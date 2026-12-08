@@ -1,0 +1,3628 @@
+{
+ "chapter": "ch04",
+ "label": "第4章 中世纪欧洲和伊斯兰世界",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第4章 中世纪欧洲和伊斯兰世界/full.md",
+ "source_sha256": "aedaa79cf55ec2c116455c58fa3fc27863a0c1f2b0c0ea2d3211ed08f5e4b433",
+ "read_mode": "逐小节精读：每小节逐段读完，收「有名字且有实质陈述」的对象，收原文明确陈述的关系（无正式谓词时记谓词缺口），逐图登记图注与图证；无正文的空标题节点记 section_kind，不跨章、不跨小节建边。",
+ "sections": [
+  {
+   "sid": "ch04-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    6
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s01-u01",
+     "name": "远途贸易",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被点名并以「已经开始把不同地区联系在一起」陈述其跨区域联结作用；15 类里没有「长时段活动／过程」类，暂归术语并在疑点里登记类型缺口。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "远途贸易已经开始把不同地区联系在一起"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s01-u02",
+     "name": "伊斯兰教",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "弥散共享的信仰与实践，有「在非洲和中东地区所起的作用」的实质陈述，无固定组织章程。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "与伊斯兰教及后来的基督教在非洲和中东地区所起的作用一样"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s01-u03",
+     "name": "基督教",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "与伊斯兰教并列的信仰文化，原文以「后来的基督教」给出时间先后与地域作用。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "与伊斯兰教及后来的基督教在非洲和中东地区所起的作用一样"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s01-u04",
+     "name": "欧洲",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内／在……上」：原文以「这一时期，欧洲并不是……地区」界定其范围与地位。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "这一时期，欧洲并不是世界上科学或技术最为先进的地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s01-u05",
+     "name": "非洲和中东地区",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……地区」：作为伊斯兰教与基督教起作用的地域被点名。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "在非洲和中东地区所起的作用"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s01-r01",
+     "subject_uid": "ch04-s01-u02",
+     "predicate": "located_at",
+     "object_uid": "ch04-s01-u05",
+     "direction_basis": "原文「伊斯兰教……在非洲和中东地区所起的作用」，宗教为行为主体、地区为发生地，方向由「在……地区」确定。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "在非洲和中东地区所起的作用"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s01-r02",
+     "subject_uid": "ch04-s01-u03",
+     "predicate": "located_at",
+     "object_uid": "ch04-s01-u05",
+     "direction_basis": "原文把基督教与伊斯兰教并置为「在非洲和中东地区所起的作用」，主语为宗教、处所为地区。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "与伊斯兰教及后来的基督教在非洲和中东地区"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "本小节的主体是「远途贸易」「技术发明」「军事力量的进步」这类长时段过程：它们有名字也有陈述，但 15 类里没有「活动／过程」类——事件要求一次性、有起止与参与者，工序要求可重复的作业步骤，术语只能勉强承载。此处把「远途贸易」暂归术语并标 admit，类型归属本身仍有缺口。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "远途贸易已经开始把不同地区联系在一起"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 figures 为空：简介为纯论述段，无图注也无 image 行，故 figures 记 []，不虚构图证。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "从全球范围来看，世界各地出现了技术发明"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s02",
+   "title": "中世纪欧洲",
+   "heading_line": 7,
+   "span": [
+    7,
+    8
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "section_kind",
+     "note": "本节点只有标题（第 7 行）、无正文（工作单 paragraphs=0、chars=0），是章内的大节容器而非可精读小节。按「有标题无正文」处理：不收知识元，不计漏读；正文内容下属于「手工艺与科技」等子节。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "## ·中世纪欧洲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s03",
+   "title": "手工艺与科技",
+   "heading_line": 9,
+   "span": [
+    9,
+    83
+   ],
+   "read": {
+    "paragraphs_read": 33,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s03-u01",
+     "name": "维京人（Vikings）",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "族群称 + 活动年代（800—1000）、行为（袭击沿海）与经济形态（造船业为中心），无固定组织边界。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "维京人（Vikings）就处于入侵者之列"
+      },
+      {
+       "line": 13,
+       "quote": "造船业而非农业成为维京经济的中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u02",
+     "name": "维京战船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、可航行、可观看的器物，有桅杆方形帆、船首弯曲与雕刻装饰的结构陈述。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "他们的战船带有桅杆及方形帆"
+      },
+      {
+       "line": 13,
+       "quote": "船首处弯曲度极大"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u03",
+     "name": "封建庄园",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "有领主—农民的权利义务关系（耕种、纳租、换取庇护），像机构；但它同时是可说「在庄园之内」的地域单位，机构与地点两读并存，故 pending。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "西欧农业经济主要在封建领主所有的大型庄园周围得以发展"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u04",
+     "name": "修道院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成员（修道士）、内设工坊（铁匠、锁匠）、财产与租金关系，是可指认的组织。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "修道院工坊中常见铁匠、锁匠及手工具制造者"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u05",
+     "name": "缮写室（scriptoria）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、有职能（抄写与装饰手稿）的特殊工坊，属可指认的制作组织。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u06",
+     "name": "本笃会（Benedictine order）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有会名、有戒律主张（劳作与冥想、诵读相容），属宗教修会组织。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "虽然本笃会（Benedictine order）强调人类劳作同冥想"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u07",
+     "name": "西多会（Cistercian order）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有会名与明确技术取向：「因采用机械装置组合而声名远播」，可指认的组织。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "西多会（Cistercian order）却因采用机械装置组合而声名远播"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u08",
+     "name": "机械钟表",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的装置，有 13 世纪晚期记录与 1370 年巴黎成品的时间陈述。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "13世纪晚期就有了机械钟表的记录"
+      },
+      {
+       "line": 19,
+       "quote": "而现代时钟则于1370年在巴黎制作完成"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u09",
+     "name": "刘易斯·芒福德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：提出「时钟是中世纪后期的重大发明」的学者。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "刘易斯·芒福德认为时钟是中世纪后期的重大发明"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u10",
+     "name": "《技术与文明》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名、有作者归属与所载内容（机械钟表记录），属已刊著作。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "他在《技术与文明》一书中提到"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u11",
+     "name": "亨利·皮雷纳（Henri Pirenne）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：对商人阶级地位提出判断的史家。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "亨利·皮雷纳（HenriPirenne）认为"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u12",
+     "name": "商人阶级",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "有名称、有起源（9 世纪初城镇发展）与转化（成为企业家），是群体而非组织；15 类无「阶层」类，暂归文化并标 pending。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "商人阶级伴随着9世纪初城镇的发展崛起"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u13",
+     "name": "重轮犁",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的农具，有与地中海轻型农具的对比及其开垦厚土的功能陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "农民充分利用了新型农具，特别是重轮犁"
+      },
+      {
+       "line": 23,
+       "quote": "能够开垦欧洲厚实的土壤"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u14",
+     "name": "马匹颈圈",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的马具部件，有工作原理（不扼喉、可用全力）与来源（中国）的陈述。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "而马匹使用的是颈圈"
+      },
+      {
+       "line": 23,
+       "quote": "马匹颈圈最早起源于中国"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u15",
+     "name": "马蹄铁",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、钉于马蹄的承重铁片，有用途（防蹄伤）与普及时间（10 世纪）陈述。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "另一项改善马匹作为役畜效率的发明便是马蹄铁"
+      },
+      {
+       "line": 25,
+       "quote": "但在10世纪左右得到广泛应用"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u16",
+     "name": "马镫",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的悬挂式吊环，有结构（马鞍两侧轻型框架）与军事作用（稳定骑手）陈述。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "马镫是悬挂在马鞍两侧的轻型框架或吊环"
+      },
+      {
+       "line": 25,
+       "quote": "马镫和马具可能也是从中国传入欧洲的"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u17",
+     "name": "小林恩·怀特（Lynn White Jr.）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：就马镫的作战作用提出判断的历史学家。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "历史学家小林恩·怀特（Lynn White Jr.）认为"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u18",
+     "name": "锁子甲",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可穿戴的盔甲，有结构（小铁环相连成网格曲面）与来源（巴比伦人）陈述。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "中世纪士兵最初受锁子甲的保护"
+      },
+      {
+       "line": 27,
+       "quote": "这是一种由小铁环相连形成网格曲面所组成的盔甲"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u19",
+     "name": "板甲",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可穿戴的金属装甲板，有取代关系（替代锁子甲）与失效时间（15 世纪枪支）陈述。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "锁子甲被胸部、腿部的板甲及头盔所取代"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u20",
+     "name": "康拉德·凯泽（Konrad Keyser）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：军事技术手册的作者。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "康拉德·凯泽（KonradKeyser）的《战争防御工事》（Bellifortis）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u21",
+     "name": "《战争防御工事》（Bellifortis）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名、作者与所载内容（攻城锤、大炮、战车、火箭等）的著作。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "它涵盖了广阔的军事技术内容"
+      },
+      {
+       "line": 29,
+       "quote": "并详细描述了战争武器"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u22",
+     "name": "标准化",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名并以「按标准内径及子弹数量分类」具体化的做法；属可定义的作业原则，非一次性事件。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "随着战争的机械化发展，标准化在战争其他领域被应用开来"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u23",
+     "name": "手工业行会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有规章、成员等级（大师—雇佣工—学徒）、选举与管理层，是典型的行会组织。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "城镇内手工业行会成为工业生产的中心"
+      },
+      {
+       "line": 33,
+       "quote": "手工业行会严格管控着中世纪商品生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u24",
+     "name": "踏板梭织机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可操作的织造设备，原文以其取代简单纺织机定位其技术进步。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "用踏板梭织机取代简单的纺织机"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u25",
+     "name": "纺轮",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可旋转的纺织工具，原文以其取代圈线杆／纺纱杆。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "并且用纺轮取代了圈线杆或纺纱杆"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u26",
+     "name": "水力磨坊",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、可运转的动力装置，有用途（收紧增厚布料、锻铁、鼓风）陈述。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "制造商还应用水力磨坊来收紧和增厚布料"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u27",
+     "name": "X形凳子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的家具，作为被保存下来的早期样式出现。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "其中包括X形凳子"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u28",
+     "name": "达戈贝特（Dagobert）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：墨洛温王朝国王，其铁质折叠椅被点名。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "国王达戈贝特（Dagobert）的铁质折叠椅"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u29",
+     "name": "铁质折叠椅（图 4.01）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可折叠搬运、可观看的器物，有年代（7 世纪）、纹饰与动物形椅腿的陈述。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "铁质折叠椅（图4.01）的产生"
+      },
+      {
+       "line": 53,
+       "quote": "这种物件可追溯至7世纪"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u30",
+     "name": "橡木床头柜",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的家具，有材质（橡木）、形制（柜脚、盖）与用途（运输储藏）陈述。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "床头柜是可移动家具的经典之作"
+      },
+      {
+       "line": 60,
+       "quote": "大部分床头柜由橡木制成"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u31",
+     "name": "爱德华·卢西·史密斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：就床头柜形制与社会属性提出判断的学者。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "正如爱德华·卢西·史密斯曾提到的"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u32",
+     "name": "可移动的橱柜（衣橱）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的家具，有与床头柜的差别（表面绘图案、金箔装饰）陈述。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "另一种实用物件是可移动的橱柜或衣橱"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u33",
+     "name": "抛石机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的围攻器械，有工作原理（投掷重石）、来源（中国周朝）与部件更替（重物替代战士）陈述。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "抛石机可能是最为出名的了"
+      },
+      {
+       "line": 66,
+       "quote": "通过投掷重石来摧毁城堡或城墙(图4.03)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u34",
+     "name": "重型投石机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的器械变种，有弹道差异（低轨道高速、摧毁而非越过城墙）陈述。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "重型投石机是抛石机的一个变种"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u35",
+     "name": "弩炮",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的投射器械，有结构（碗形容器）与弹丸方式（一次多枚小弹丸）陈述。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "与投石机不同，弩炮将弹丸置于一个碗形容器内"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u36",
+     "name": "W. H. G. 阿米蒂奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：就农具与攻城器械制造者身份提出推测的学者。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "W. H. G. 阿米蒂奇（W. H.G.Armytage）认为"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u37",
+     "name": "亚当·卢卡斯（Adam Lucas）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：质疑「中世纪水磨＝工业革命早期形式」的学者。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "亚当·卢卡斯（Adam Lucas）等学者曾质疑"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u38",
+     "name": "吉姆·佩尔（Jean Gimpel）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：指出工业化对西欧自然环境破坏性影响的学者。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "吉姆·佩尔（Jean Gimpel）曾明确指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u39",
+     "name": "维拉尔·德·奥内库尔（Villard de Honnecourt）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：13 世纪艺术家，有生卒（约 1200—1250）与绘画集、机械设想等陈述。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "艺术家维拉尔·德·奥内库尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u40",
+     "name": "罗吉尔·培根（Roger Bacon）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：英国哲学家与方济会修士，有生卒与预见未来机器的论述。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "英国哲学家和方济会修士罗吉尔·培根"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u41",
+     "name": "《论艺术和自然界的秘密以及论魔法荒诞的信》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有书名、发表年（1250）与所载内容（未来机器、火药配方）的论著。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "1250年培根发表了他的论著"
+      },
+      {
+       "line": 78,
+       "quote": "他预见了各式各样的未来机器"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u42",
+     "name": "眼镜",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可佩戴的器物，有设计基础（光学）、核心构件（镜架而非镜片）与结构陈述。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "中世纪最重要的一项发明是眼镜，它的设计基础是光学"
+      },
+      {
+       "line": 80,
+       "quote": "两片凸透镜或水晶石都由金属框架包绕"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u43",
+     "name": "罗伯特·格罗斯泰斯特（Robert Grosseteste）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：系统性讨论光学法则的中世纪作家，培根之师。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "罗伯特·格罗斯泰斯特（RobertGrosseteste"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s03-u44",
+     "name": "长柄大镰刀",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可挥割的农具，有用途（切割谷物）与出现次序（镰刀之后）陈述。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "而用于切割谷物的长柄大镰刀随后出现"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s03-r01",
+     "subject_uid": "ch04-s03-u02",
+     "predicate": "created_by",
+     "object_uid": "ch04-s03-u01",
+     "direction_basis": "原文以维京人为造船主体（「造船业……成为维京经济的中心」），船为被造物，故 subject=作品、object=制造者。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "造船业而非农业成为维京经济的中心"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r02",
+     "subject_uid": "ch04-s03-u09",
+     "predicate": "author_of",
+     "object_uid": "ch04-s03-u10",
+     "direction_basis": "原文「他在《技术与文明》一书中提到」，作者为主语、书为作品，方向由「某人在某书中」确定。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "他在《技术与文明》一书中提到"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r03",
+     "subject_uid": "ch04-s03-u34",
+     "predicate": "variant_of",
+     "object_uid": "ch04-s03-u33",
+     "direction_basis": "原文「重型投石机是抛石机的一个变种」，被判为变种者为主语，原型为宾语。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "重型投石机是抛石机的一个变种"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r04",
+     "subject_uid": "ch04-s03-u29",
+     "predicate": "derived_from",
+     "object_uid": "ch04-s03-u27",
+     "direction_basis": "原文「X 形凳子……启发了……铁质折叠椅的产生」，时间在先的凳子为来源，折叠椅为派生。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "它还启发了法国墨洛温王朝"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r05",
+     "subject_uid": "ch04-s03-u19",
+     "predicate": "replaces",
+     "object_uid": "ch04-s03-u18",
+     "direction_basis": "原文「锁子甲被胸部、腿部的板甲及头盔所取代」，被取代者在后、取代者在前，方向由「被……取代」确定。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "锁子甲被胸部、腿部的板甲及头盔所取代"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r06",
+     "subject_uid": "ch04-s03-u40",
+     "predicate": "author_of",
+     "object_uid": "ch04-s03-u41",
+     "direction_basis": "原文「培根发表了他的论著」，发表者为主语、论著为宾语。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "1250年培根发表了他的论著"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r07",
+     "subject_uid": "ch04-s03-u05",
+     "predicate": "part_of",
+     "object_uid": "ch04-s03-u04",
+     "direction_basis": "原文把「创作装饰精美的手稿」归给修道院，又说这些作品全部出自缮写室，缮写室为修道院所辖工坊，部分在前。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r08",
+     "subject_uid": "ch04-s03-u29",
+     "predicate": null,
+     "object_uid": "ch04-s03-u27",
+     "predicate_gap_note": "原文本句是「容易让人回想起罗马的克尔利斯椅」，属形制类比／类型学联想，不是发生学上的来源；受控 67 条无 reminiscent_of／typologically_related 谓词，故不挪用 derived_from。",
+     "direction_basis": "无比可靠方向：原文只说「让人回想起」，未说形制传承或时间先后。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "容易让人回想起罗马的克尔利斯椅"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r09",
+     "subject_uid": "ch04-s03-u08",
+     "predicate": null,
+     "object_uid": "ch04-s03-u09",
+     "predicate_gap_note": "原文是「芒福德认为时钟是……重大发明」，属学者对器物的评价性论断；受控表的 supports_claim／challenges_claim 要求一端为 claim 类知识元，本小节未把「论断」立为知识元，故记缺口而不硬建边。",
+     "direction_basis": "人物为评价者、器物为被评价对象，方向由「认为……是」确定，但无「评价／论断」谓词。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "刘易斯·芒福德认为时钟是中世纪后期的重大发明"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s03-r10",
+     "subject_uid": "ch04-s03-u16",
+     "predicate": null,
+     "object_uid": "ch04-s03-u14",
+     "predicate_gap_note": "原文把马镫、马具、颈圈并列为「从中国传入欧洲」的技术，属技术传播关系；受控 67 条无 diffused_from／transmitted_from 谓词（derived_from 指形制来源，不指地域传播）。",
+     "direction_basis": "传播方向由「从中国传入欧洲」明确，但缺少对应谓词。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "马镫和马具可能也是从中国传入欧洲的"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch04-s03-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/d3fd73f31d804133b73c79d05f2125ebdccfc562f038b6338302ec21ef7d0ee7.jpg",
+     "shows": "深色金属椅：拱形椅背由圆环与细杆构成，椅腿作兽形收束，坐面窄小——即正文第 53 行所说墨洛温王朝达戈贝特的铁质折叠椅（图 4.01），用以佐证「椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿」。",
+     "linked_uids": [
+      "ch04-s03-u29",
+      "ch04-s03-u28"
+     ]
+    },
+    {
+     "fid": "ch04-s03-f02",
+     "caption_no": "4.02",
+     "caption_line": 56,
+     "caption_quote": "图4.02：橡木床头柜，英国，12001300年。版权信息：Victoria and Albert Museum, London",
+     "image": "images/5af5ae8c3f1b5a70162d0789996bd48ec7f2776711e3f55e8156723bf6c00b4b.jpg",
+     "shows": "橡木箱形床头柜：正面分三格，各有一组圆形雕刻纹饰，盖为平板、柜身直接落地无高柜脚，对应正文「大部分床头柜由橡木制成」「有些则拥有精巧的雕刻图案，特别是圆形或复杂的环形纹饰」。",
+     "linked_uids": [
+      "ch04-s03-u30",
+      "ch04-s03-u31"
+     ]
+    },
+    {
+     "fid": "ch04-s03-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/14efedcb8d307423c33ce33d8fa9709fa3a473b3c37d999d99dc2f769f330030.jpg",
+     "shows": "抛石机图：木构架一端为配重箱、另一端抛出石弹，旁有操作者与带棘轮的绞盘，对应正文「通过投掷重石来摧毁城堡或城墙」及「负责拉动绳索的战士被固定的大型重物所取代」。",
+     "linked_uids": [
+      "ch04-s03-u33",
+      "ch04-s03-u34"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "正文第 11 行段落在「在建筑、艺术、科技以及贸易方面取得」处直接断句，下半句缺失；第 37 行「但这并不」与第 39 行「常见。」被拆成两段，属 OCR／排版断行。精读卡只引用能复现的整句，不补字。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "但它在建筑、艺术、科技以及贸易方面取得"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "图 4.02 图注年代区间丢失连接号：「12001300年」应为 1200—1300 年；同类问题见第 2 章图 2.03／2.04。图注按逐字原文照抄，不补「至」。",
+     "evidence": [
+      {
+       "line": 56,
+       "quote": "英国，12001300年"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "图 4.01 在正文被明确指称（「铁质折叠椅（图4.01）的产生」），但工作单该图 image 行存在、无独立图注行（caption_no 为 null），图号与图注只能从正文反推。图注缺失属原书转写问题，不代拟图注。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "铁质折叠椅（图4.01）的产生"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 4.03 的图注不是独立行，而是被嵌进正文第 62 行中间——「用于摆放食物的桌子也具有相图 4.03：抛石机，约 15 世纪。……同属性」，句子被图注截断成两半；同时第 62 行末尾「修道院中有一类特殊的」也被截断。图像在第 70 行，与图注相隔 8 行，图注—图片顺序反常。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "用于摆放食物的桌子也具有相图 4.03"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "本小节的核心社会角色「行会大师／雇佣工／学徒」「标志绘制者」「工程师」反复出现且承担关键陈述，但 15 类无「职业／社会角色」类：人物要求可指认到单个自然人，机构要求章程与成员资格，工序是过程不是人。原文「接下来是雇佣工，他们按日取酬」无法落到任一类型。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "接下来是雇佣工，他们按日取酬"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「中世纪水磨＝工业革命早期形式」是既有科技史观点，原文明确写出卢卡斯的质疑（数量比宣称的少、且希腊罗马中国伊斯兰早已使用），属学界争议而非定论；本卡把卢卡斯记为人物的陈述，不把任一立场写成事实。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "即中世纪水磨的使用被视为工业革命的一种早期形式"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「很多学者认为培根是从书本中获得了大量知识，而非通过他所提倡的『科学方法』」是学者推测，原文本身以「很多学者认为」标记不确定性；培根的「预见」不宜读作已实现的发明。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "很多学者认为培根是从书本中获得了大量知识"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「封建庄园」同时满足机构（领主—农民的权利义务、租役关系）与地点（可说「在庄园周围／庄园之内」）两个判定问；手册未裁决此类「经济—地域复合体」，故 decision=pending，不代判。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "西欧农业经济主要在封建领主所有的大型庄园周围得以发展"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「罗马的克尔利斯椅」是 curule chair 的音译，译名不统一（另有「库鲁尔椅」「象牙椅」等），原文未给拉丁名，指称边界不清；同时「圈线杆／纺纱杆」在句中作同物异名并列（「取代了圈线杆或纺纱杆」），二者是否一种工具无法从原文判定。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "容易让人回想起罗马的克尔利斯椅"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s04",
+   "title": "艺术集大成之作———大教堂",
+   "heading_line": 84,
+   "span": [
+    84,
+    101
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s04-u01",
+     "name": "哥特式教堂",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "不可移动的建造物，有尖塔、外墙圣徒肖像、内部空间等形制陈述，且被列举实例。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "哥特式（Gothic）教堂高耸入云的尖塔"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u02",
+     "name": "教堂的十字军东征（cathedral crusade）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名并给出所指（教堂建筑黄金时代）与时段的说法，属史学用语。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "有时亦称为“教堂的十字军东征”(cathedral crusade)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u03",
+     "name": "巴黎圣母院（Notre-Dame de Paris）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "不可移动的建筑实体，被列为这一时期建造的大教堂之一。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "这一时期建造的大教堂包括巴黎圣母院(Notre-Dame de Paris)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u04",
+     "name": "沙特尔大教堂（Chartres）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "不可移动的建筑实体，与巴黎圣母院、鲁昂大教堂并列。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u05",
+     "name": "鲁昂大教堂（Rouen）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "不可移动的建筑实体，与巴黎圣母院、沙特尔大教堂并列。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u06",
+     "name": "教堂设计团队的等级分工",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的组织流程：建筑师—雕刻家—石匠—玻璃匠—木匠—普通工人的等级序列与绘图室放样步骤。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "教堂的设计团队按等级高低进行组织"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u07",
+     "name": "A. W. N. 普金（Pugin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：从大教堂获得灵感的后世建筑师之一。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "如AW. N.普金"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u08",
+     "name": "威廉·莫里斯（William Morris）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：被列为受大教堂建造启发的后世设计师。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "威廉·莫里斯(William"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u09",
+     "name": "沃尔特·格罗皮乌斯（Walter Gropius）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：包豪斯第一位代表人物，在学院宣言中以教堂为合作典范。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "和沃尔特·格罗皮乌斯(Walter Gropius)等带来灵感"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u10",
+     "name": "包豪斯",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有校名、代表人物与宣言文本的艺术学校，属可指认的组织。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "作为德国包豪斯的第一位代表人物"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u11",
+     "name": "维拉尔·德·奥内库尔绘画集",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可翻阅观看的图册，有题材范围（平面图、立面图、装饰物、机械装置）陈述。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "维拉尔·德·奥内库尔(Villardde Honnecourt）的绘画集"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u12",
+     "name": "维拉尔·德·奥内库尔（Villard de Honnecourt）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：13 世纪艺术家，绘画集的作者，兴趣广泛。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "一个例子是13世纪艺术家维拉尔·德·奥内库尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u13",
+     "name": "机械鹰",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、安装在教堂内的装置，有动作（诵读福音书时头部转向执事）陈述。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "诵读福音书时头部会转向执事的机械鹰"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u14",
+     "name": "永动机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设想的装置，有目的（解放人力）与图证（图 4.04）陈述。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "还设想出解放人力的永动机（图4.04）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u15",
+     "name": "李奥纳多·达·芬奇（Leonardo da Vinci）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：作为「兴趣广泛」的后世对照者出现。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "他和几个世纪后的李奥纳多·达·芬奇(Leonardo da Vinci)一样兴趣广泛"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s04-u16",
+     "name": "建筑草稿",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "有「因特殊绘制过程无法流传」的流传状况陈述，属文献形态；但它同时是设计图纸（作品）的雏形，档案与作品两读并存，故 pending。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "建筑草稿无法流传下来"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s04-r01",
+     "subject_uid": "ch04-s04-u11",
+     "predicate": "created_by",
+     "object_uid": "ch04-s04-u12",
+     "direction_basis": "原文以「13 世纪艺术家维拉尔……的绘画集」把图册归于其人，作品为主语、作者为宾语。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "维拉尔·德·奥内库尔(Villardde Honnecourt）的绘画集"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s04-r02",
+     "subject_uid": "ch04-s04-u14",
+     "predicate": "visualized_in",
+     "object_uid": "ch04-s04-u11",
+     "direction_basis": "原文说他在绘画集语境中「设想出……永动机（图4.04）」，装置被图册所图绘，故 subject=被画物、object=图册。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "还设想出解放人力的永动机（图4.04）"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s04-r03",
+     "subject_uid": "ch04-s04-u13",
+     "predicate": "located_at",
+     "object_uid": "ch04-s04-u01",
+     "direction_basis": "原文「为安装在教堂内的装置绘制图纸，例如……机械鹰」，器物为主语、安装处所为宾语。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "并为安装在教堂内的装置绘制图纸"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s04-r04",
+     "subject_uid": "ch04-s04-u01",
+     "predicate": "influenced",
+     "object_uid": "ch04-s04-u09",
+     "direction_basis": "原文「大教堂的建造为后世建筑师及设计师……带来灵感」，教堂为施影响者、人物为受者；格罗皮乌斯在列举之内。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "和沃尔特·格罗皮乌斯(Walter Gropius)等带来灵感"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s04-r05",
+     "subject_uid": "ch04-s04-u06",
+     "predicate": "part_of",
+     "object_uid": "ch04-s04-u01",
+     "direction_basis": "原文把设计团队的等级组织放在「大教堂的建造」语境中讲述，团队分工为大教堂工程的组成部分，部分在前。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "教堂的设计团队按等级高低进行组织"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s04-r06",
+     "subject_uid": "ch04-s04-u10",
+     "predicate": null,
+     "object_uid": "ch04-s04-u01",
+     "predicate_gap_note": "原文「格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范」是「以……为典范」的援引关系；受控表有 exemplified_by（以实例说明）但方向相反、语义不同，无「援引为典范」谓词。",
+     "direction_basis": "包豪斯宣言为援引方、教堂为被援引的典范，方向由「把……视作」确定，但无对应谓词。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "把教堂视作匠人间为了崇高的目标合作的典范"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch04-s04-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/0d78f9a38c8088c24e062e7c9a5e9de62f8b98e1733eacc3a48e805c51375ac9.jpg",
+     "shows": "维拉尔手稿页上的永动机草图：大轮外缘铰接一串可摆动的重锤／锤臂，借偏心重量驱动轮子自转，正是正文「还设想出解放人力的永动机（图4.04）」的图证。",
+     "linked_uids": [
+      "ch04-s04-u14",
+      "ch04-s04-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "图 4.04 在工作单中无独立图注行（caption_no 为 null）；图注文字实际被嵌在正文第 96 行末尾——「……尽可能塑造世界的想法。从图4.04：维拉尔·德·奥内库尔永动机。」，且句子被截断，图注与图片（第 98 行）分置两处。不代拟图注，仅记缺口。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "维拉尔·德·奥内库尔永动机"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "第 96 行以「从图4.04：……」收尾（图注嵌进正文末），第 100 行又只剩「版权信息：Art Gallery Collection/Alamy版权信息：Image Asset Management Ltd/ Alamy」两条版权信息拼在一起，中间夹着图片行，属图注—版权—图片三段错位。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "从图4.04"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「建筑草稿」既是文献（无法流传下来的档案），又是设计图纸（作品）；档案要求未刊／文献形态，作品要求被制作可观看，两条判定问都成立，故 pending 不代判。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "建筑草稿无法流传下来"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "本小节讲教堂建造的组织（建筑师—雕刻家—玻璃匠的等级、绘图室 1:1 放样、木模板翻刻石构件），属「团队结构与工作流」信息，但现有类型字段只能记等级名称，无法结构化登记工序衔接与责任分配。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "建筑师在绘图室绘制建筑方案"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s05",
+   "title": "泥金手抄本",
+   "heading_line": 102,
+   "span": [
+    102,
+    121
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s05-u01",
+     "name": "泥金手抄本（精装插图本）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可翻阅观看的书籍实物，有书法与插图、装饰工艺等形制陈述，并有图证（图 4.05／4.06）。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "中世纪美学还体现于精装插图本中复杂的书法和插图"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u02",
+     "name": "缮写室（scriptoria）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有地点（修道院内）、人员分工（抄写员、饰稿员、作家）与产出，属制作组织。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "大部分书籍在修道院的写作室或缮写室（scriptoria）中制作"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u03",
+     "name": "《凯尔经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名的福音书抄本，有编撰地点、流传经过与页面特征（ChiRhoIota 页）陈述。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "令人印象最为深刻的一本图书是《凯尔经》"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u04",
+     "name": "爱奥那岛修道院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有地点（苏格兰爱奥那岛）与职能（编撰抄本），属可指认的修道院。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u05",
+     "name": "凯尔斯修道院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有地点（爱尔兰凯尔斯）与受书事实，属可指认的修道院。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "并于一个世纪后传入凯尔斯的爱尔兰修道院"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u06",
+     "name": "《杜若经》（Book of Durrow）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名的凯尔特福音书，与《凯尔经》《林迪斯法恩福音书》并列被评述。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "在《凯尔经》《杜若经》(Bookof Durrow)和《林迪斯法恩福音书》"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u07",
+     "name": "《林迪斯法恩福音书》（Lindisfarne Gospels）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名的凯尔特福音书，被并列为饰稿艺术顶峰的代表。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "在《凯尔经》《杜若经》(Bookof Durrow)和《林迪斯法恩福音书》"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u08",
+     "name": "《祈祷书》（Books of Hours）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、有内容构成（每日诵读文章、祷告词、圣徒日历）与流行时段的书籍类型。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "被称为《祈祷书》（Books ofHours）的私人祷告书变得越来越受欢迎"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u09",
+     "name": "《贝里公爵的豪华时祷书》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名、创作年（1412—1416）、制作者与页面结构（月份插画带天文图表）陈述。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "1412至1416年间他们创作了《贝里公爵的豪华时祷书》"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u10",
+     "name": "贝里公爵（Duc du Berry）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：开办书写室、招募林堡三兄弟的赞助人。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u11",
+     "name": "林堡家（Limbourgs）",
+     "type": "家族",
+     "type_id": "family",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以家族称（三兄弟）出现，有来源地（荷兰）与作品归属，属血亲群体而非机构。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u12",
+     "name": "安色尔字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名并以「随性绘制的大写字母」定义的书体。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "一是希腊人发明的安色尔字体开始复兴"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u13",
+     "name": "半安色尔字体（half-uncial）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有名称与形态特征（基准线上下有升降笔触）的书体。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "二是半安色尔字体（half-uncial）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u14",
+     "name": "卡洛林王朝小草书体（miniscule）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名为「现今小写字母的鼻祖」的书体，有字母分离、减少连写等形态陈述。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体(miniscule)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u15",
+     "name": "查理曼大帝（Charlemagne）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：支持新字体创制、统一中欧的君主。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u16",
+     "name": "威廉·莫里斯（William Morris）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：工艺美术设计师，主管凯姆斯科特出版社并吸取早期手抄本养分。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "如威廉·莫里斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u17",
+     "name": "凯姆斯科特出版社（Kelmscott）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、主持者（莫里斯）与业务（出版），属出版机构。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "他主管的凯姆斯科特（Kelmscott）出版社在19世纪晚期就从早期设计中吸取了大量养分"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u18",
+     "name": "古腾堡版《圣经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有版本名、印刷属性与「首批印制书模板」的地位陈述。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "也像古腾堡版本的《圣经》一样成为首批印制书的模板"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u19",
+     "name": "木刻雕版技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的复制工艺，有对象（装饰物随文本）与用途（批量印刷）陈述。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "后来人们运用木刻雕版技术将这些装饰物随文本起印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u20",
+     "name": "斯瓦比亚女修道院诗集",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被编撰的诗集，有地点（德国斯瓦比亚）、时间（12 世纪晚期）与编撰者身份（女修道院）陈述。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "12世纪晚期德国斯瓦比亚（Swabia）一个女修道院编撰的诗集"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u21",
+     "name": "布鲁斯·罗杰（Bruce Rogers）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：受泥金写本装饰美学启发的书籍设计师与印刷商。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "如布鲁斯·罗杰（BruceRogers）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s05-u22",
+     "name": "波特伦·格罗夫纳·古德休",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：与罗杰并列的书籍设计师与印刷商。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "波特伦·格罗夫纳·古德休"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s05-r01",
+     "subject_uid": "ch04-s05-u03",
+     "predicate": "compiled_by",
+     "object_uid": "ch04-s05-u04",
+     "direction_basis": "原文「《凯尔经》……在……修道院编撰完成」，被编者为书、编撰者为修道院，方向由「被编撰于」确定（原文用「可能」，此处照录不定语气）。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r02",
+     "subject_uid": "ch04-s05-u03",
+     "predicate": "located_at",
+     "object_uid": "ch04-s05-u05",
+     "direction_basis": "原文「并于一个世纪后传入凯尔斯的爱尔兰修道院」，书为主语、所在处所为宾语；时间先后明确（编撰在先、传入在后）。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "并于一个世纪后传入凯尔斯的爱尔兰修道院"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r03",
+     "subject_uid": "ch04-s05-u09",
+     "predicate": "authored_by",
+     "object_uid": "ch04-s05-u11",
+     "direction_basis": "原文「1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》」，他们指林堡三兄弟，作品为主语、创作者为宾语。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "1412至1416年间他们创作了《贝里公爵的豪华时祷书》"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r04",
+     "subject_uid": "ch04-s05-u09",
+     "predicate": "commissioned_by",
+     "object_uid": "ch04-s05-u10",
+     "direction_basis": "原文「贝里公爵……开办的书写室」并「招募……三兄弟在其书写室工作」，公爵为委托方、书为受托成果。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r05",
+     "subject_uid": "ch04-s05-u14",
+     "predicate": "introduced_by",
+     "object_uid": "ch04-s05-u15",
+     "direction_basis": "原文「这一字体是在……查理曼大帝的支持下创造的」，字体为被推行者、君主为推行者；后文「查理曼大帝推动了一种易读新型字体的发展」同向。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r06",
+     "subject_uid": "ch04-s05-u17",
+     "predicate": "influenced_by",
+     "object_uid": "ch04-s05-u01",
+     "direction_basis": "原文「凯姆斯科特出版社在19世纪晚期就从早期设计中吸取了大量养分」，出版社为受影响方、早期手抄本设计为影响来源，方向由「从……吸取」确定。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "凯姆斯科特（Kelmscott）出版社在19世纪晚期就从早期设计中吸取了大量养分"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r07",
+     "subject_uid": "ch04-s05-u09",
+     "predicate": null,
+     "object_uid": "ch04-s05-u18",
+     "predicate_gap_note": "原文「（泥金手绘本）也像古腾堡版本的《圣经》一样成为首批印制书的模板」，是「同为模板」的并列／类比，不是同一物也不互为来源；受控 67 条有 same_as 但要求同一实体，故不用，记缺口。",
+     "direction_basis": "无方向：两者并列，原文用「像……一样」表明类比而非从属或先后。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "也像古腾堡版本的《圣经》一样成为首批印制书的模板"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s05-r08",
+     "subject_uid": "ch04-s05-u20",
+     "predicate": null,
+     "object_uid": "ch04-s05-u02",
+     "predicate_gap_note": "原文说该诗集由「一个女修道院编撰」，写本制作在缮写室完成，但本小节并未直说该诗集出自缮写室；「修道院编撰」与「缮写室制作」之间缺一个中间环节，且无「编撰机构＝缮写室」的正式谓词，故不建边。",
+     "direction_basis": "方向本应为书→编撰机构，但原文只到修道院一层，未及缮写室。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "12世纪晚期德国斯瓦比亚（Swabia）一个女修道院编撰的诗集"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch04-s05-f01",
+     "caption_no": "4.05",
+     "caption_line": 113,
+     "caption_quote": "图4.05：摘自《贝里公爵的豪华时祷书》的福利奥（十月），泥金手抄本，1485—1489年。",
+     "image": "images/6fab2410a49f50eb4f1811cb93b65c2ac830ff793d38b451db1f9361862d7573.jpg",
+     "shows": "《豪华时祷书》十月页：上半为半圆形天文图表（黄道十二宫与月相），中部是卢浮宫城堡，前景农夫播种，对应正文「每个月份的插画中都有一个天文图表，描述星座和月相」与「插画的比重远超文本」。",
+     "linked_uids": [
+      "ch04-s05-u09",
+      "ch04-s05-u10"
+     ]
+    },
+    {
+     "fid": "ch04-s05-f02",
+     "caption_no": "4.06",
+     "caption_line": 120,
+     "caption_quote": "图 4.06：卡洛林王朝手抄本细节，11 世纪。版权信息：PRISMA ARCHIVO/Alamy",
+     "image": "images/4f2a0725f5587c034ca4d94ed8764a09bebaa54f6050bbdc0c710266c1882043.jpg",
+     "shows": "卡洛林小草书体写本页：正文为分离书写的小写字母，起首「INCIPIT」用罗马大写体，首字母作缠结动物纹装饰，对应正文「字母分离开来而不是合在一起」「罗马大写体被用于重要的文本章节的开头」。",
+     "linked_uids": [
+      "ch04-s05-u14",
+      "ch04-s05-u01"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "正文提到《凯尔经》ChiRhoIota 页并标注「（彩图7）」，但工作单本小节只有图 4.05／4.06 两条，彩图插页未纳入 figures（原书彩图另编，图号跳号）。彩图 7 的画面无法在本章工作单内登记。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "这本福音书介绍马太福音的ChiRhoIota"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "《凯尔经》的编撰地点与年代原文用「可能于 8 世纪……编撰完成」，属推断而非定论；本卡照录「可能」，不把它写成确定事实。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "本小节以「抄写员／修士修女／饰稿员（插图师）／作家（scrittore）」的分工开篇，这些是写本生产的核心角色，但 15 类无「职业／工种」类型。原文「第三类工种作家(scrittore)，兼有编辑和书稿制作负责人的职责」无处安放。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "第三类工种作家(scrittore)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "《贝里公爵的豪华时祷书》法文书名在转写中粘连：「Les Très Riches Heuresdu Duc de Berry」缺空格（应为 Heures du）；同段「Books ofHours」「Bookof Durrow」「BruceRogers」等亦为 OCR 粘连，精读卡引用时保持原样，不擅补空格。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "Les Très Riches Heuresdu Duc de Berry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s06",
+   "title": "公共标志和徽章",
+   "heading_line": 122,
+   "span": [
+    122,
+    127
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s06-u01",
+     "name": "公共标志",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名并以「辨别旅馆或手工艺人工坊」定义其功能的符号做法，属可定义的标识类别。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "用公共标志来辨别旅馆或手工艺人工坊"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s06-u02",
+     "name": "徽章（纹章）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名、有社会所指（家族、行会、辖区、教堂、学院）与使用方式（印在盔甲及所有物上）的符号体系；归术语，类型两可在疑点登记。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "中世纪时期，人们用纹章和徽章来代表封建等级制度中地位较高的家族"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s06-u03",
+     "name": "客栈招牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制或雕刻、以铁条附着在建筑上的物件，有制作方式与依附方式陈述。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "这些标志往往是被绘制或雕刻出来的"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s06-u04",
+     "name": "公司公章",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的认证器物，有来源（徽章的新应用）与功能（认证方式）陈述。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "对徽章的新应用促进了公司公章和其他认证方式的发展"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s06-r01",
+     "subject_uid": "ch04-s06-u04",
+     "predicate": "derived_from",
+     "object_uid": "ch04-s06-u02",
+     "direction_basis": "原文「对徽章的新应用促进了公司公章……的发展」，公章为派生方、徽章为来源，方向由「促进了……发展」确定。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "对徽章的新应用促进了公司公章和其他认证方式的发展"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s06-r02",
+     "subject_uid": "ch04-s06-u03",
+     "predicate": "derived_from",
+     "object_uid": "ch04-s06-u02",
+     "direction_basis": "原文「客栈老板参考了名门贵族开设的客栈带有家徽标志的做法」，客栈招牌为摹仿方、家徽为被参考的原型。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "客栈老板参考了名门贵族开设的客栈带有家徽标志的做法"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「徽章（纹章）」既是可绘可雕的实物（作品），又是成套的符号规则（术语：谁能用、如何组合）；原文既说「印在盔甲或其他所有物上」（物），又说「使用范围从私人或家族扩大到机构和协会」（制度）。本卡取术语，两读并存未裁决。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "徽章就像早期的印章一样被印在盔甲或其他所有物上"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「红色狮子／绿色的龙／国王的力量」是客栈名（店招所指），不是建筑名也不是徽章名；原文「有些客栈取名为……」与「这些标志……被用铁条附着在某一建筑上」两句把店名、标志形象与建筑三者分开，但中文表述易混。本卡不把这些店名立为建筑或作品。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "有些客栈取名为红色狮子（theRed Lion)"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 2 段全为论述，无 image 行、无图注，figures 记 []。徽章与店招属「有实物无图」的情形，无法在本节内提供图证。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "并被用铁条附着在某一建筑上"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s07",
+   "title": "伊斯兰世界",
+   "heading_line": 128,
+   "span": [
+    128,
+    129
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "section_kind",
+     "note": "本节点只有标题（第 128 行）、无正文（paragraphs=0、chars=0），是章内大节容器，正文分属「伊斯兰书写艺术、手工艺品和发明」「伊斯兰手工艺品」「伊斯兰的工程建造」等子节。按空标题节点处理，不收知识元。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "## ·伊斯兰世界"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s08",
+   "title": "伊斯兰书写艺术、手工艺品和发明",
+   "heading_line": 130,
+   "span": [
+    130,
+    154
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s08-u01",
+     "name": "伊斯兰教",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有起源（7 世纪）、创始人、经典与扩展地域的信仰文化，无固定单一组织边界。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "世界主要宗教之一的伊斯兰教创始人是先知穆罕默德"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u02",
+     "name": "穆罕默德（Muhammad）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：伊斯兰教创始人，610 年昭示经典。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "他于610年昭示了宗教经典《古兰经》(Koran)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u03",
+     "name": "《古兰经》（Koran）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、语言（阿拉伯语）与成书方式（启示录）的宗教经典。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "他于610年昭示了宗教经典《古兰经》(Koran)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u04",
+     "name": "阿拉伯语",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名并以「视觉丰富的书写体系」「由粗硬直线和曲线组成的字母」描述的语言／书体系统。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "阿拉伯语有着视觉丰富的书写体系"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u05",
+     "name": "阿拉姆语字母表",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "有名称、出现时间（约前 850）与地域（今叙利亚）的字母系统。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "阿拉伯语的书写源自阿拉姆语字母表"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u06",
+     "name": "哈里发（caliph）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被译者注定义为「伊斯兰领袖的称号」，属制度性称号而非具体个人。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "7世纪末期.哈里发(caliph"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u07",
+     "name": "阿卜杜勒·麦利克（Abd-al-Malik）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：哈里发，颁令以阿拉伯语为官方语言并改铸硬币。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "阿卜杜勒·麦利克（Abd-al-Malik)宣布阿拉伯语为伊斯兰教的官方语言"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u08",
+     "name": "阿拉伯书法",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有师承与作业规范（墨与颜料配比、端坐与呼吸、笔尖处理）的书写技艺。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "书法家对穆斯林来说是一种神圣的职业"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u09",
+     "name": "库法体（Kufic）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、词源（库法城）、形态（刚劲棱角）与用途（碑文、最早书写《古兰经》）的书体。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "最初的字体被称为库法体（Kufic，因库法城得名"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u10",
+     "name": "伊本·穆格莱（Ibn Muqlah）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：阿拉伯三大书法家之首，有生卒（约 885—940）与建规立制的陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "作为阿拉伯三大书法家之首的伊本·穆格莱"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u11",
+     "name": "六种笔法（al aqlam al-sitta）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名并说明为六种行草风格书写字体的集合，有编撰者与延续至今的陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "编撰了六种行草风格书写字体，史称“六种笔法”（al aqlamal-sitta）"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u12",
+     "name": "比例书写格式（al-Khatt al-Mansub）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名并以「基于一套几何原理」定义其规则的书写标准。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "其比例书写格式（al-Khatt-al-Mansub）基于一套几何原理"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u13",
+     "name": "伊本·巴瓦卜（Ibn al-Bawwab）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：挑战既有书法规则并发明学者体、雷哈尼体的书法家。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "受到来自伊本·巴瓦卜(Ibn al-Bawwab)的挑战"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u14",
+     "name": "学者体（muhaqqaq）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、发明者（伊本·巴瓦卜）与主要用途（抄写《古兰经》）的书体。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "这要归功于学者体（muhaqqaq）和雷哈尼体（rayhan）的发明"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u15",
+     "name": "雷哈尼体（rayhan）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称与发明者的书体，与学者体并列。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "这要归功于学者体（muhaqqaq）和雷哈尼体（rayhan）的发明"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u16",
+     "name": "雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：有生卒（13 世纪早期—1298），改良笔尖、被称为书法家「苏丹」。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "第三个重要人物便是雅古特·穆斯泰阿绥米"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u17",
+     "name": "盖兰（qalam，书法笔）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可持用的书写工具，有笔尖形制的改良陈述。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "缩短了盖兰（qalam"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u18",
+     "name": "本特·艾巴瑞（Bint al-‘Ibari）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：杰出女性书法家，有生卒（？—1178）与师承关系陈述。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "他师从本特·艾巴瑞"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u19",
+     "name": "艾布·伯克尔（Abu Bakr）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：14 世纪埃及彩饰书稿艺人，称「萨迪克」，生卒不详。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "艾布·伯克尔(AbuBakr，生卒年不详)"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u20",
+     "name": "赫拉特学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有地点（呼罗珊赫拉特）、时段（14 世纪晚期—16 世纪早期）与成员（博扎德）的书法与袖珍画学院。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "一所著名的书法和袖珍画学院在呼罗珊"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u21",
+     "name": "卡马尔·博扎德（Kamal ud-Din Behzad）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：有生卒（1450—1535），在袖珍画中加入现实主义元素。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "赫拉特学院最著名的艺术家是卡马尔·博扎德"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u22",
+     "name": "呼罗珊（Khurasan）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：今伊朗境内的地域，赫拉特学院所在地。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "在呼罗珊（Khurasan，在现今伊朗）的赫拉特建立"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s08-u23",
+     "name": "纸张",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的书写载体，有来源（中国发明）、贸易方式（进口）与性能（比羊皮纸光滑）陈述。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "阿拉伯人开始进口中国发明的纸张"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s08-r01",
+     "subject_uid": "ch04-s08-u03",
+     "predicate": null,
+     "object_uid": "ch04-s08-u02",
+     "predicate_gap_note": "原文「他于 610 年昭示了宗教经典《古兰经》」是「降示／启示」关系；受控 67 条无 revealed_to／revealed_by，也不宜用 authored_by（经典在教义上非人力著作）。记缺口，不硬塞。",
+     "direction_basis": "经典为被昭示者、穆罕默德为受昭示者，方向由「昭示了」确定，但无对应谓词。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "他于610年昭示了宗教经典《古兰经》(Koran)"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r02",
+     "subject_uid": "ch04-s08-u04",
+     "predicate": "derived_from",
+     "object_uid": "ch04-s08-u05",
+     "direction_basis": "原文「阿拉伯语的书写源自阿拉姆语字母表」，前者为派生、后者为来源，方向由「源自」确定。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "阿拉伯语的书写源自阿拉姆语字母表"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r03",
+     "subject_uid": "ch04-s08-u09",
+     "predicate": "part_of",
+     "object_uid": "ch04-s08-u08",
+     "direction_basis": "库法体是「最初的字体」，字体为书法技艺下的书体类别，部分在前、整体在后。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "最初的字体被称为库法体（Kufic，因库法城得名"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r04",
+     "subject_uid": "ch04-s08-u11",
+     "predicate": "created_by",
+     "object_uid": "ch04-s08-u10",
+     "direction_basis": "原文「（伊本·穆格莱）编撰了六种行草风格书写字体」，字体体系为被编撰物、书法家为编撰者。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "编撰了六种行草风格书写字体，史称“六种笔法”（al aqlamal-sitta）"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r05",
+     "subject_uid": "ch04-s08-u10",
+     "predicate": "challenged_by",
+     "object_uid": "ch04-s08-u13",
+     "direction_basis": "原文「这一书法规则……受到来自伊本·巴瓦卜的挑战」，被挑战者为伊本·穆格莱所立规则，挑战者为巴瓦卜。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "受到来自伊本·巴瓦卜(Ibn al-Bawwab)的挑战"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r06",
+     "subject_uid": "ch04-s08-u16",
+     "predicate": "influenced_by",
+     "object_uid": "ch04-s08-u10",
+     "direction_basis": "原文「他在遵循伊本·穆格莱的几何原理……的基础上」，雅古特为受影响方、穆格莱为影响来源。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "他在遵循伊本·穆格莱的几何原理"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r07",
+     "subject_uid": "ch04-s08-u16",
+     "predicate": null,
+     "object_uid": "ch04-s08-u18",
+     "predicate_gap_note": "原文「他师从本特·艾巴瑞」是师生关系；受控 67 条无 taught_by／student_of（influenced_by 过弱且不表师承），记缺口。",
+     "direction_basis": "学生为「师从」的主动方、老师为被师从者，方向明确但无谓词。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "他师从本特·艾巴瑞"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r08",
+     "subject_uid": "ch04-s08-u20",
+     "predicate": "associated_person",
+     "object_uid": "ch04-s08-u21",
+     "direction_basis": "原文「赫拉特学院最著名的艺术家是卡马尔·博扎德」，机构为主语、人物为其成员／代表。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "赫拉特学院最著名的艺术家是卡马尔·博扎德"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r09",
+     "subject_uid": "ch04-s08-u23",
+     "predicate": null,
+     "object_uid": "ch04-s08-u05",
+     "predicate_gap_note": "原文只说纸张「表面比羊皮纸更为光滑」「有助于精致草写体的传播扩散」；待补的真实关系是「纸张—书体载体」，受控表无 medium_of／written_on 谓词，故不建边（不用 related_to 兜底）。",
+     "direction_basis": "无方向：原文只说纸张性能有助于草写体扩散，未把纸张直接连到某一具体书体。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "纸张表面比羊皮纸更为光滑"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s08-r10",
+     "subject_uid": "ch04-s08-u17",
+     "predicate": "part_of",
+     "object_uid": "ch04-s08-u08",
+     "direction_basis": "原文把盖兰（书法笔）作为书写工具放在书法的技艺语境中讲述，工具为技艺的组成部分。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "缩短了盖兰（qalam"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch04-s08-f01",
+     "caption_no": "4.07",
+     "caption_line": 149,
+     "caption_quote": "图 4.07：卡洛林王朝手抄本细节，11 世纪。版权信息：PRISMA ARCHIVO/Alamy",
+     "image": "images/f5da6b28b5d02496ec7239f46a1bb0e52b359db4e57a1cf369476a78be98d994.jpg",
+     "shows": "阿拉伯书法写本页：行笔以圆转与粗细对比的草体写成，页边配有圆形团花与几何纹样；正文以「（图4.07）」把它系于伊本·穆格莱「创建了书写的规则化和装饰性的字体」，而图注文字（「卡洛林王朝手抄本细节」）与画面不符，见图注疑点。",
+     "linked_uids": [
+      "ch04-s08-u10",
+      "ch04-s08-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "图 4.07 的图注与图 4.06 完全相同（「卡洛林王朝手抄本细节，11 世纪。版权信息：PRISMA ARCHIVO/Alamy」），但该图位于伊本·穆格莱书法段落之后、画面为阿拉伯书法页，图注显然串行／复用；同时两张图共用同一版权方。图注按校验要求逐字照抄，不代改，仅在此登记。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "图 4.07：卡洛林王朝手抄本细节"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「他师从本特·艾巴瑞」这一师生关系在 67 条正式谓词中没有对应（无 taught_by／student_of／pupil_of）；已把该关系记为 predicate=null 并保留缺口，不挪用 influenced_by 掩盖。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "他师从本特·艾巴瑞"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 134 行「7世纪末期.哈里发(caliph，译者注伊斯兰领袖的称号）阿卜杜勒·麦利克」中：中文句末用半角句点「.」、前括号为半角「(」而后括号为全角「）」，括号不配对；第 132 行「(Koran)」亦为半角。属 OCR 转写问题，引用时保持原样。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "7世纪末期.哈里发(caliph"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 146 行在「卡马尔·博扎德（Kamal ud-Din」处断行，人名被切断，后半「Behzad，1450—1535年）」出现在第 151 行；第 171／173 行的「奥哈桑·伊本·穆萨伊本·夏奇拉」亦有同类跨行截断。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "赫拉特学院最著名的艺术家是卡马尔·博扎德"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "本特·艾巴瑞「据说其《古兰经》抄写复本达数千卷」以「据说」标记传闻；雅古特「通常被称为书法家『苏丹』」是称号而非职衔。两处均不宜作为确定事实入账。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "据说其《古兰经》抄写复本达数千卷"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s09",
+   "title": "伊斯兰手工艺品",
+   "heading_line": 155,
+   "span": [
+    155,
+    168
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s09-u01",
+     "name": "金属笔盒（13 世纪波斯或阿富汗）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可开合携带的器物，有产地、内部铭文与签名日期陈述。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "例如13世纪出自波斯或阿富汗的金属笔盒"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u02",
+     "name": "沙兹（Shazi）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：在笔盒上签名并注日期，被称为伊斯兰装饰艺术署名第一人，生卒不详。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u03",
+     "name": "塞尔柱王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有统治时段（11—13 世纪）、统治区域（波斯、伊拉克、叙利亚等）与吸引匠人的施政效果，属行使统治的政治体。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "从11世纪到13世纪的塞尔柱（Seljuk）统治时期"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u04",
+     "name": "宽底瓶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的玻璃器型，有瓶身圆形、瓶颈细长的形制陈述。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "其中代表器型是宽底瓶，瓶身呈圆形、瓶颈细长"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u05",
+     "name": "光瓷",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名的釉陶类别，有光学效果（虹彩）与流行时段（9 世纪后）陈述。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u06",
+     "name": "铭文器（epigraphic ware）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名的陶器风格，有装饰特征（阿拉伯铭文）与时段（9—11 世纪）陈述。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "用阿拉伯铭文进行装饰的陶器风格特征鲜明，史称“铭文器”"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u07",
+     "name": "彩釉",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名的新型釉料，有材料构成（覆盖碱釉的硬白膏体）与效果（与亮色协调）陈述。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "引人一种被称为“彩釉”的新型釉料"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u08",
+     "name": "阿拔斯王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有统治时段（750—1258）与对外大量贸易的实质陈述，属政治体。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "750至1258年，包括塞尔柱帝国"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u09",
+     "name": "药罐（albarello）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可盛装的器物，有原型（马略卡陶罐）、用途（装药膏草药）与传播路线陈述。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "其典型作品是药罐（albarello"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u10",
+     "name": "马略卡陶罐（majolica）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的陶器类别／产地样式，作为药罐的原型与意大利样式的来源出现。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "这最初是一种药店用来装药膏和草药的马略卡陶罐"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u11",
+     "name": "佛罗伦萨（Florence）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内／在……生产」：药罐生产地之一。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "从15世纪上半叶开始，这种陶罐逐渐在佛罗伦萨"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u12",
+     "name": "诺曼·鲁宾（Norman A. Rubin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：就金属器制造的家族传统与作坊组织作出陈述的学者。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "正如诺曼·鲁宾(Norman A. Rubin)提到的"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u13",
+     "name": "釉瓷",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被命名的施釉陶瓷大类，光瓷是其产生虹彩效果的一支。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "表面有金属光泽的釉瓷可以产生虹彩效果"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s09-u14",
+     "name": "巴勒莫（Palermo）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：药罐传播所至的西西里岛首府。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "随后又传播至西西里岛首府巴勒莫（Palermo）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s09-r01",
+     "subject_uid": "ch04-s09-u01",
+     "predicate": "created_by",
+     "object_uid": "ch04-s09-u02",
+     "direction_basis": "原文「沙兹……在盒子上签名并注有日期，从而成为伊斯兰装饰艺术署名的第一人」，署名即制作者标记，器物为主语、作者为宾语。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "也在盒子上签名并注有日期"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s09-r02",
+     "subject_uid": "ch04-s09-u05",
+     "predicate": "part_of",
+     "object_uid": "ch04-s09-u13",
+     "direction_basis": "原文「表面有金属光泽的釉瓷……称作『光瓷』」，光瓷是釉瓷中以金属光泽产生虹彩的一支，部分在前。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s09-r03",
+     "subject_uid": "ch04-s09-u09",
+     "predicate": "variant_of",
+     "object_uid": "ch04-s09-u10",
+     "direction_basis": "原文「这最初是一种……马略卡陶罐（majolica）」，药罐被判为马略卡陶罐中的一种形制，变体在前。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "这最初是一种药店用来装药膏和草药的马略卡陶罐"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s09-r04",
+     "subject_uid": "ch04-s09-u09",
+     "predicate": null,
+     "object_uid": "ch04-s09-u11",
+     "predicate_gap_note": "原文「这种陶罐逐渐在佛罗伦萨……生产制造」是「产地」关系；受控表 located_at 指存放／所在而非生产地，occurred_at 要求事件类主语，器类无产地谓词（无 produced_at／manufactured_in）。记缺口。",
+     "direction_basis": "器物为被生产者、城市为产地，方向由「在……生产制造」确定，但无谓词可承载。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "从15世纪上半叶开始，这种陶罐逐渐在佛罗伦萨"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s09-r05",
+     "subject_uid": "ch04-s09-u09",
+     "predicate": null,
+     "object_uid": "ch04-s09-u14",
+     "predicate_gap_note": "原文「随后又传播至西西里岛首府巴勒莫」，是器物／工艺的传播关系；受控 67 条无 spread_to／transmitted_to（derived_from 不表地域传播）。记缺口。",
+     "direction_basis": "传播方向由「传播至」明确，但无对应谓词。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "随后又传播至西西里岛首府巴勒莫（Palermo）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "「伊斯兰陶器发源地仍在探索中」明说学界未定；同段「这毫无疑问使其在一定程度上受到中国陶瓷的影响」则用「毫无疑问」作判断。两处确定性等级不同，不宜一并当定论。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "伊斯兰陶器发源地仍在探索中"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「药罐（albarello）」既可指具体某件陶罐（作品），也可指一类器型（术语）；原文「其典型作品是药罐」偏作品，「这最初是一种……陶罐」偏器型。本卡按作品登记，术语读法保留在疑点。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "其典型作品是药罐（albarello"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "本节出现两类受控表未覆盖的关系：器类的「产地」（在佛罗伦萨生产）与「传播」（传至巴勒莫）。二者都已记 predicate=null 并写明缺口，未用 related_to 或 located_at 硬凑。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "逐渐在佛罗伦萨（Florence）、法恩扎（Faenza）及其他地区生产制造"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节 6 段全为论述，工作单无 image 行与图注，figures 记 []；正文提到的光瓷、铭文器、药罐均属「有实物无图」。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "表面有金属光泽的釉瓷可以产生虹彩效果"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch04-s10",
+   "title": "伊斯兰的工程建造",
+   "heading_line": 169,
+   "span": [
+    169,
+    194
+   ],
+   "read": {
+    "paragraphs_read": 11,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch04-s10-u01",
+     "name": "巴努·穆萨兄弟",
+     "type": "家族",
+     "type_id": "family",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以家族兄弟三人（贾法尔、艾哈迈德、奥哈桑）并列出现，有生卒与合著，属血亲群体。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "9世纪的巴努·穆萨兄弟"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u02",
+     "name": "《精巧装置之书》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名、成书年（850）、委托者与内容（大量插图、机关装置）的著作。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u03",
+     "name": "巴格达哈里发",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以职位＋都城指称（「巴格达哈里发」）而非具体个人，能委任编著，具政治主体性；但 15 类无「职位／官署」，且未给出在位者姓名，故 pending。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "850年，巴格达哈里发委任他们编著"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u04",
+     "name": "锥形阀",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可装配的控制构件，有「人类历史上首次有记载」的地位陈述。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "应用人类历史上首次有记载的锥形阀作为控制装置"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u05",
+     "name": "故障保险系统",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被命名并以「液体流出过多即自动停止」定义其功能的技术概念。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "他们还设计了现今被称为故障保险系统的装置"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u06",
+     "name": "自动喷水器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的喷水装置，有喷流形状交替（盾形／百合花形）与喷头调节陈述。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "《精巧装置之书》描述了许多自动喷水器"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u07",
+     "name": "风力驱动的喷泉",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设想的装置，有动力来源（风力）与「首个」的地位陈述。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "兄弟几人还预想了首个风力驱动的喷泉"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u08",
+     "name": "水力驱动的风琴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的乐器装置，有驱动方式（水力）与发声机构（升起的针脚换气缸）陈述。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "一种是水力驱动的风琴"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u09",
+     "name": "自动长笛",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的乐器装置，有发声原理（蒸汽）与可调音陈述。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "另一种是通过蒸汽产生声音的自动长笛"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u10",
+     "name": "艾尔·加扎利（al-Jazari）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：有生卒（1136—1206）、任职对象（阿尔图格王朝）与著作。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "作者艾尔·加扎利（al-Jazari,1136—1206年）是一位多才多艺的工程师和发明家"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u11",
+     "name": "《精巧机械装置知识》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名、出版年（1206）、作者与六大类装置内容的著作。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "于1206年出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u12",
+     "name": "水钟",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的计时装置，有附属功能（十二宫、日月轨道、指针与暗门）与图证（图 4.08）。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "水钟是最实用的装置之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u13",
+     "name": "城堡时钟",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的水钟类型，有计时之外的附加功能陈述。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "水钟是最实用的装置之一，尤其是城堡时钟"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u14",
+     "name": "自动闸门",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的装置，有驱动方式（水力）与「最早」的地位陈述。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "设计了最早由水力驱动的自动闸门"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u15",
+     "name": "阿尔图格王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有统治时段（11—12 世纪）与统治区域（安纳托利亚东部、叙利亚北部、伊拉克北部）的政治体。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "服务于阿尔图格王朝的三名统治者"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u16",
+     "name": "唐纳德·劳特利奇·希尔（Donald Routledge Hill）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：就故障保险系统作出陈述的历史学家。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "正如历史学家唐纳德·劳特利奇·希尔（DonaldRoutledgeHill）所写的那样"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u17",
+     "name": "马克·E. 罗森海姆（Mark E. Rosheim）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：评价阿拉伯发明家实践取向的研究者。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "正如马克·E.罗森海姆(MarkE.Rosheim)提到的"
+      }
+     ]
+    },
+    {
+     "uid": "ch04-s10-u18",
+     "name": "亚当·卢卡斯（Adam Lucas）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人：本节引其关于水磨最早传入地中海地区（7 世纪）的说法。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "历史学家亚当·卢卡斯曾写道"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch04-s10-r01",
+     "subject_uid": "ch04-s10-u02",
+     "predicate": "compiled_by",
+     "object_uid": "ch04-s10-u01",
+     "direction_basis": "原文「巴格达哈里发委任他们编著了……《精巧装置之书》」，书为被编者、兄弟为编著者。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r02",
+     "subject_uid": "ch04-s10-u02",
+     "predicate": "commissioned_by",
+     "object_uid": "ch04-s10-u03",
+     "direction_basis": "同句的「委任」动作由巴格达哈里发发出，委托方为政治主体、成果为书。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "850年，巴格达哈里发委任他们编著"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r03",
+     "subject_uid": "ch04-s10-u11",
+     "predicate": "authored_by",
+     "object_uid": "ch04-s10-u10",
+     "direction_basis": "原文「……于 1206 年出版，作者艾尔·加扎利」，作者为宾语、书为主语，另有「艾尔·加扎利于 1198 年开始撰写此书」同向。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "作者艾尔·加扎利（al-Jazari,1136—1206年）是一位多才多艺的工程师和发明家"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r04",
+     "subject_uid": "ch04-s10-u12",
+     "predicate": "visualized_in",
+     "object_uid": "ch04-s10-u11",
+     "direction_basis": "图注逐字写明水钟出自《精巧机械装置知识》，装置为被图绘物、书为图绘所在。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "图4.08：艾尔·加扎利，水钟"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r05",
+     "subject_uid": "ch04-s10-u13",
+     "predicate": "variant_of",
+     "object_uid": "ch04-s10-u12",
+     "direction_basis": "原文「水钟是最实用的装置之一，尤其是城堡时钟」，城堡时钟为水钟中的一类，变体在前。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "水钟是最实用的装置之一，尤其是城堡时钟"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r06",
+     "subject_uid": "ch04-s10-u14",
+     "predicate": "created_by",
+     "object_uid": "ch04-s10-u10",
+     "direction_basis": "原文主语为艾尔·加扎利（「他还设计了……」），装置为被设计物，作者为设计者。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "设计了最早由水力驱动的自动闸门"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r07",
+     "subject_uid": "ch04-s10-u05",
+     "predicate": "created_by",
+     "object_uid": "ch04-s10-u01",
+     "direction_basis": "原文「他们还设计了现今被称为故障保险系统的装置」，他们指巴努·穆萨兄弟，装置为被设计物。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "他们还设计了现今被称为故障保险系统的装置"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r08",
+     "subject_uid": "ch04-s10-u04",
+     "predicate": "part_of",
+     "object_uid": "ch04-s10-u02",
+     "direction_basis": "原文把锥形阀作为书中所述出水管装置的「控制装置」提出，构件为书中所载装置的组成部分；方向由「作为控制装置」确定，但整机未单独立元。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "应用人类历史上首次有记载的锥形阀作为控制装置"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r09",
+     "subject_uid": "ch04-s10-u10",
+     "predicate": "associated_institution",
+     "object_uid": "ch04-s10-u15",
+     "direction_basis": "原文「服务于阿尔图格王朝的三名统治者」，人物为服务方、王朝为雇主机构。",
+     "evidence": [
+      {
+       "line": 188,
+       "quote": "服务于阿尔图格王朝的三名统治者"
+      }
+     ]
+    },
+    {
+     "rid": "ch04-s10-r10",
+     "subject_uid": "ch04-s10-u08",
+     "predicate": null,
+     "object_uid": "ch04-s10-u01",
+     "predicate_gap_note": "原文「兄弟几人还构思了一些乐器：一种是水力驱动的风琴」，是「构思／设想」关系；受控表有 created_by 但原文用「构思（预想）」而非造出，需保留「想到」与「做出」的强度差异，故记缺口。",
+     "direction_basis": "兄弟为构思方、乐器为被设想物，方向明确但无「设想／预想」谓词。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "一种是水力驱动的风琴"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch04-s10-f01",
+     "caption_no": "4.08",
+     "caption_line": 184,
+     "caption_quote": "图4.08：艾尔·加扎利，水钟，《精巧机械装置知识》，1206年。版权信息：Universal Images Group/ SuperStock",
+     "image": "images/086abdcc7ff212ae1ef7934a16ace4c42eb45b8de6fce850f21c8e26f923120a.jpg",
+     "shows": "艾尔·加扎利水钟图：上部为半圆拱形盘面（十二宫与日月轨道），中部有新月状指针与闸门、两侧暗门内的人像，下部为驱动机构，对应正文「它显示了十二宫、太阳及月亮的运行轨道」「新月状尖头指针……使暗门每个小时自动开关一次」。",
+     "linked_uids": [
+      "ch04-s10-u12",
+      "ch04-s10-u13",
+      "ch04-s10-u10"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 171—173 行巴努·穆萨三兄弟姓名被跨行切断（「奥哈桑·伊本·穆萨伊本·夏奇拉(al-Hasan ibn Musa ibn」止于第 171 行，第 173 行接「Shakir,810—873年)」）；第 179 行「其他实用性的发明还包括，可在水」断句，第 181 行只有一个「#」，第 186 行才接「下抓取物体的设备」。属 OCR 断行与残留标记。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "其他实用性的发明还包括，可在水"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "图 4.08 图注把书名写作《精巧机械装置知识》，而第 173 行正文作《精巧装置之书》（Book of Ingenious Devices），第 188 行又称《精巧机械装置知识》(Book of Knowledge of Ingenious Mechanical Devices)；二书是否为同一书或前后两书，原文未交代，指称边界不清。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "水钟，《精巧机械装置知识》，1206年"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "本节多次出现「构思／预想」（「兄弟几人还预想了首个风力驱动的喷泉」「还构思了一些乐器」），与「设计／制作」有别；受控 67 条只有 created_by，无法区分「想到」与「做出」。已对风琴记 null 谓词。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "兄弟几人还预想了首个风力驱动的喷泉"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「其对后世的影响堪比阿基米德和巴努·穆萨兄弟」以及「他们对自动装置的理解十分超前」均为作者评价；同段又说这些发明「没有足够的动力去思考社会应用」，评价内部有张力，不作事实入账。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "其对后世的影响堪比阿基米德和巴努·穆萨兄弟"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

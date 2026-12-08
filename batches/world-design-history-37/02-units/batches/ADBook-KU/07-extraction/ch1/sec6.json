@@ -1,0 +1,271 @@
+{
+  "section": "六、“抽象”的点、线、面",
+  "range": "ADB04:400-454",
+  "units": [
+    {
+      "slug": "k-kandinsky",
+      "type": "人物",
+      "title": "康定斯基",
+      "name_en": "Wassily Kandinsky",
+      "desc_zh": "俄裔法国画家、艺术理论家，1866年12月4日生于莫斯科，1944年12月13日卒于法国塞纳河畔。早年在莫斯科学习法律和政治经济学，1896年移居德国慕尼黑开始拜师学习绘画，1909年发起成立“新美术家协会”并任主席，被认为是抽象派美术的奠基性人物。",
+      "desc_en": "Russian-born French painter and art theorist, born in Moscow on 4 December 1866 and died by the Seine in France on 13 December 1944. He first studied law and political economy in Moscow, moved to Munich in 1896 to study painting, founded the Neue Künstlervereinigung München in 1909 and served as its chairman, and is regarded as the founding figure of abstract art.",
+      "desc_cite": [
+        {"line": 404, "contains": "1866年12月4日生于莫斯科"},
+        {"line": 404, "contains": "1944年12月13日卒于法国塞纳河畔"},
+        {"line": 404, "contains": "1896年移居德国慕尼黑开始拜师学习绘画"},
+        {"line": 404, "contains": "1909年发起成立“新美术家协会”并任主席"}
+      ],
+      "body": [
+        {"field": "身份", "text": "俄裔法国画家、艺术理论家。", "cites": [{"line": 404, "contains": "俄裔法国画家、艺术理论家康定斯基"}]},
+        {"field": "早年经历", "text": "早年在莫斯科学习法律和政治经济学，1896年移居慕尼黑拜师学画。", "cites": [{"line": 404, "contains": "他早年在莫斯科学习法律和政治经济学"}]},
+        {"field": "美术史定位", "text": "被认为是抽象派美术的奠基性人物，其理念被视为抽象派的创始来源。", "cites": [{"line": 404, "contains": "抽象派美术的奠基性人物"}, {"line": 402, "contains": "这一派理念的创始人是康定斯基"}]},
+        {"field": "理论主张", "text": "持“内在需要”原则，主张绘画如音乐般以基本色彩与形式规定表现内在感情和精神。", "cites": [{"line": 410, "contains": "“内在需要”原则"}]}
+      ]
+    },
+    {
+      "slug": "abstractionism",
+      "type": "文化",
+      "title": "抽象派",
+      "name_en": "Abstractionism",
+      "desc_zh": "装饰艺术运动的另一个风格来源，理念创始人为康定斯基；其绘画不以对物体的描绘性成分为内容，而以点、线、面与色彩本身构成画面，并在1910年前后由康定斯基的实践与理论共同开启。",
+      "desc_en": "Another stylistic source of the Art Deco movement, founded in its ideas by Kandinsky; its painting dispenses with depictive treatment of objects and builds the image from points, lines, planes and colour, opening around 1910 through Kandinsky's combined practice and theory.",
+      "desc_cite": [
+        {"line": 402, "contains": "抽象派（Abstractionism）"},
+        {"line": 402, "contains": "装饰主义运动的另一个风格来源"}
+      ],
+      "body": [
+        {"field": "来源", "text": "被视为装饰主义运动（装饰艺术运动）的另一个风格来源。", "cites": [{"line": 402, "contains": "装饰主义运动的另一个风格来源"}]},
+        {"field": "创始", "text": "这一派理念的创始人是康定斯基。", "cites": [{"line": 402, "contains": "这一派理念的创始人是康定斯基"}]},
+        {"field": "画面特征", "text": "画面上没有传统绘画中常见的对物体的描绘性成分，取而代之的是跳跃的点、按矢量方向运动的线条以及明暗不同的色彩。", "cites": [{"line": 406, "contains": "画面上没有任何在传统绘画中所常见的对于物体的描绘性成分"}]},
+        {"field": "缘起", "text": "1908年画室中把画放倒观看的偶然事件引发康定斯基持续思考，并最终导致抽象绘画的出现。", "cites": [{"line": 408, "contains": "并最终导致抽象绘画的出现"}]}
+      ]
+    },
+    {
+      "slug": "first-abstract-watercolor-1910",
+      "type": "作品",
+      "title": "1910年第一幅抽象水彩",
+      "name_en": "First Abstract Watercolour (1910)",
+      "desc_zh": "康定斯基1910年创作的抽象水彩画，既是他本人平生第一幅抽象水彩，也是现代绘画史上的第一幅抽象绘画；画面由跳跃的点、沿不同矢量方向运动的线条与明暗色彩构成，不含对物体的描绘性成分。",
+      "desc_en": "An abstract watercolour Kandinsky made in 1910, the first abstract watercolour of his own career and the first abstract painting in the history of modern painting; it consists of leaping points, lines moving along various vectors and light or dark colours, with no depictive treatment of objects.",
+      "desc_cite": [
+        {"line": 406, "contains": "康定斯基创作了一幅抽象水彩画"},
+        {"line": 406, "contains": "现代绘画史上的第一幅抽象绘画"}
+      ],
+      "body": [
+        {"field": "年代与作者", "text": "1910年由康定斯基创作。", "cites": [{"line": 406, "contains": "康定斯基创作了一幅抽象水彩画"}]},
+        {"field": "美术史地位", "text": "是康定斯基本人平生第一幅抽象水彩，也是现代绘画史上的第一幅抽象绘画。", "cites": [{"line": 406, "contains": "也是现代绘画史上的第一幅抽象绘画"}]},
+        {"field": "画面构成", "text": "没有对物体的描绘性成分，代之以大大小小跳跃的点、沿不同矢量方向以某种力度运动的线条，以及或昏暗或鲜明的色彩。", "cites": [{"line": 406, "contains": "以及沿着不同矢量方向以某种力度运动的线条"}]},
+        {"field": "接受效果", "text": "对当时的艺术家和普通观众而言都提供了全新的视觉感受。", "cites": [{"line": 406, "contains": "都提供了一种全新的视觉感受"}]}
+      ]
+    },
+    {
+      "slug": "concerning-the-spiritual-in-art",
+      "type": "出版物",
+      "title": "《论艺术中的精神》",
+      "name_en": "Concerning the Spiritual in Art",
+      "desc_zh": "康定斯基1910年完成的关于抽象绘画理论的著作，与同年创作的抽象水彩一道，使他在实践与理论两个层面开启现代抽象绘画；书中大量以音乐作譬喻论证美术与音乐之间存在普遍性的抽象。",
+      "desc_en": "Kandinsky's 1910 book on the theory of abstract painting; together with the abstract watercolour of the same year it opened modern abstract painting on both the practical and the theoretical level, arguing through musical analogies that a universal abstraction underlies both art and music.",
+      "desc_cite": [
+        {"line": 406, "contains": "《论艺术中的精神》（Concerning the Spiritual in Art）"},
+        {"line": 406, "contains": "关于抽象绘画理论的著作"}
+      ],
+      "body": [
+        {"field": "成书年代", "text": "1910年完成，同年他还创作了第一幅抽象水彩。", "cites": [{"line": 406, "contains": "同样是在1910年"}]},
+        {"field": "性质", "text": "一部关于抽象绘画理论的著作。", "cites": [{"line": 406, "contains": "关于抽象绘画理论的著作"}]},
+        {"field": "论证方式", "text": "书中大量以音乐做譬喻，论证美术与音乐之间存在普遍性的抽象。", "cites": [{"line": 410, "contains": "大量以音乐做譬喻来论证在美术与音乐之间存在普遍性的抽象"}]},
+        {"field": "后续关系", "text": "1926年的《论点线面》是本书的有机延续。", "cites": [{"line": 423, "contains": "是《论艺术中的精神》一书的有机延续"}]}
+      ]
+    },
+    {
+      "slug": "inner-necessity",
+      "type": "观念",
+      "title": "内在需要",
+      "name_en": "Inner Necessity",
+      "desc_zh": "康定斯基所持的基本观点（原则）：认定人内心存在“音乐-绘画”的对应联觉，故绘画应像音乐一样，不通过事物的具体有形表象，而以各种基本色彩及形式的规定来反映和表现人的内在感情与精神。",
+      "desc_en": "The principle Kandinsky held: because a musical-painterly synaesthetic correspondence exists within the human mind, painting should, like music, represent inner feeling and spirit through basic colours and formal rules rather than through concrete, visible appearances of things.",
+      "desc_cite": [
+        {"line": 410, "contains": "“内在需要”原则"},
+        {"line": 410, "contains": "来反映和表现人之内在的感情和精神"}
+      ],
+      "body": [
+        {"field": "提出者", "text": "康定斯基。", "cites": [{"line": 410, "contains": "康定斯基所持的基本观点是所谓的“内在需要”原则"}]},
+        {"field": "内涵", "text": "绘画不通过对于事物的具体、有形的表象，而以各种基本的色彩以及形式的规定，来反映和表现人之内在的感情和精神。", "cites": [{"line": 410, "contains": "不通过对于事物的具体、有形的表象"}]},
+        {"field": "心理学依据", "text": "其主张并非纯粹主观想象，而有心理科学的实验结果作依据——听觉与视觉之间存在丰富的联觉效用。", "cites": [{"line": 410, "contains": "而是有心理科学的实验结果作为依据的"}]},
+        {"field": "经典譬喻", "text": "“色彩犹如键盘，眼睛好似音锤，心灵仿佛绷满着弦的琴，艺术家就是弹琴的手”。", "cites": [{"line": 410, "contains": "色彩犹如键盘,眼睛好似音锤"}]}
+      ]
+    },
+    {
+      "slug": "synesthesia-music-painting",
+      "type": "术语",
+      "title": "联觉（音乐-绘画的对应）",
+      "name_en": "Synaesthesia",
+      "desc_zh": "指人的听觉与视觉之间存在的丰富通感效用：听特定乐曲时可依据音色、音调相对固定地选择颜色，高音区多对应明亮的黄、红，低音区多对应黯淡的蓝色；康定斯基据此认定人内心存在“音乐-绘画”的对应联觉。",
+      "desc_en": "The rich cross-modal effect between hearing and sight: on hearing a given piece one can fairly consistently pick colours according to timbre and pitch—bright yellow and red for the high register, dim blue for the low—on which Kandinsky based his claim of a musical-painterly correspondence in the mind.",
+      "desc_cite": [
+        {"line": 410, "contains": "非常丰富的联觉效用"},
+        {"line": 410, "contains": "对应联觉效用"}
+      ],
+      "body": [
+        {"field": "定义", "text": "人的听觉与视觉之间确实存在着非常丰富的联觉效用。", "cites": [{"line": 410, "contains": "在人的听觉与视觉之间确实存在着非常丰富的联觉效用"}]},
+        {"field": "实验规律", "text": "弹奏高音区时往往选择明亮的黄色和红色，弹奏低音区时则往往选择黯淡的蓝色。", "cites": [{"line": 410, "contains": "当弹奏高音区时往往会选择明亮的黄色和红色"}]},
+        {"field": "在本文中的作用", "text": "为康定斯基“色彩具有音响和旋律效果”的主张提供心理科学依据。", "cites": [{"line": 410, "contains": "认为色彩同样具有音"}]}
+      ]
+    },
+    {
+      "slug": "point-line-to-plane-1926",
+      "type": "出版物",
+      "title": "《论点线面》",
+      "name_en": "Point and Line to Plane",
+      "desc_zh": "康定斯基1926年发表的重要著作，为《论艺术中的精神》的有机延续；书中试图给艺术作品的诸“要素”（点、线、面三类基本元素）及其相互“关系”给出比较确定的定义，并逐一详加阐发。",
+      "desc_en": "Kandinsky's major 1926 book, an organic continuation of Concerning the Spiritual in Art; it seeks to define the elements of an artwork—point, line and plane—and their mutual relations, elaborating each in turn.",
+      "desc_cite": [
+        {"line": 423, "contains": "《论点线面》（Point and Line to Plane）"},
+        {"line": 423, "contains": "是《论艺术中的精神》一书的有机延续"}
+      ],
+      "body": [
+        {"field": "年代", "text": "1926年发表。", "cites": [{"line": 423, "contains": "康定斯基发表了他的另一部重要著作"}]},
+        {"field": "在理论序列中的位置", "text": "是《论艺术中的精神》一书的有机延续。", "cites": [{"line": 423, "contains": "这是《论艺术中的精神》一书的有机延续"}]},
+        {"field": "核心任务", "text": "试图给艺术作品的诸“要素”以及它们之间的相互“关系”给出比较确定的定义。", "cites": [{"line": 423, "contains": "给出一个比较确定的定义"}]},
+        {"field": "要素与关系所指", "text": "“要素”即点、线、面三类基本元素；“关系”指一个要素对另一个要素以及对整体的关系。", "cites": [{"line": 423, "contains": "即是指点、线、面三类基本元素"}]}
+      ]
+    },
+    {
+      "slug": "studio-upside-down-painting-1908",
+      "type": "事件",
+      "title": "1908年画室倒置画事件",
+      "name_en": "The 1908 Studio Incident",
+      "desc_zh": "1908年某日傍晚，康定斯基回到画室，意外发现一幅陌生而异常美丽的画面，事后才知是自己一幅被放倒的普通作品；这次偶然的审美感受引发他持续深入的思考，并最终导致抽象绘画的出现。",
+      "desc_en": "On an evening in 1908 Kandinsky returned to his studio and found an unfamiliar yet remarkably beautiful image, which he later realised was one of his own ordinary paintings placed upside down; this accidental aesthetic experience set off sustained reflection that eventually led to abstract painting.",
+      "desc_cite": [
+        {"line": 408, "contains": "其实早在 1908 年"},
+        {"line": 408, "contains": "只不过这张画被放倒了"}
+      ],
+      "body": [
+        {"field": "时间与场景", "text": "1908年某日傍晚，康定斯基回到画室。", "cites": [{"line": 408, "contains": "当他于傍晚时分回到画室中时"}]},
+        {"field": "所见", "text": "意外发现一幅陌生却异常美丽的画面，缺少任何具体性内容，只描绘无以名状的东西，完全由亮丽的色块构成。", "cites": [{"line": 408, "contains": "“这幅画缺少任何具体性的内容"}]},
+        {"field": "真相", "text": "后来才发现那是自己的一幅普通作品，只是被放倒了。", "cites": [{"line": 408, "contains": "只不过这张画被放倒了"}]},
+        {"field": "意义", "text": "虽是偶然事件，却引发持续深入的思考，并最终导致抽象绘画的出现。", "cites": [{"line": 408, "contains": "并最终导致抽象绘画的出现"}]}
+      ]
+    },
+    {
+      "slug": "point-line-plane-elements",
+      "type": "术语",
+      "title": "点、线、面（抽象绘画的基本要素）",
+      "name_en": "Point, Line and Plane",
+      "desc_zh": "康定斯基在《论点线面》中界定的三类基本要素：“点”是最简洁的装饰元素而可能性最多；“线”由点的连续并置或持续运动形成，具有矢度与指向性；“面”由点与线综合构成，是二者的联合“交响”。",
+      "desc_en": "The three basic elements defined in Point and Line to Plane: the point, the simplest decorative element yet the most fertile in possibility; the line, formed by the successive juxtaposition or continued motion of points, possessing direction and vector; and the plane, composed of point and line together as their joint 'symphony'.",
+      "desc_cite": [
+        {"line": 447, "contains": "是最简洁的装饰元素"},
+        {"line": 449, "contains": "具有明显的矢度特征"},
+        {"line": 451, "contains": "两种元素综合构成的"}
+      ],
+      "body": [
+        {"field": "点", "text": "最简洁的装饰元素，又因简洁而具有最多的可能性，涵义范围可无限大；若干纯粹的“点”即可构成一幅完美作品。", "cites": [{"line": 447, "contains": "但同时又因其简洁性而具有最多的可能性"}]},
+        {"field": "点的音乐类比", "text": "音乐中每个“单音”都可被视作一个“点”，其连续并置构成曲子或旋律。", "cites": [{"line": 447, "contains": "都可以被视作音乐中的一个 “点”"}]},
+        {"field": "线", "text": "由“点”的连续并置或持续运动形成，相对点具有明显的矢度特征与明确指向性，其波动与粗细变化可与音乐旋律关联。", "cites": [{"line": 449, "contains": "的连续并置或持续运动而形成的"}]},
+        {"field": "线的音乐类比", "text": "乐器音高可以“线”的宽度表示：小提琴、长笛、短笛的音是极细线条，中提琴、单簧管略粗，低音乐器粗犷宽厚。", "cites": [{"line": 449, "contains": "小提琴、长笛、短笛等发出的音是极细的线条"}]},
+        {"field": "面", "text": "由“点”和“线”综合构成，即点与线的联合“交响”；如同交响乐强调复杂整体性效果，主题被变换、分解再重新组合展开。", "cites": [{"line": 451, "contains": "的联合 “交响”"}]}
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "subject": "abstractionism",
+      "predicate": "创始于",
+      "object": "k-kandinsky",
+      "evidence": {"line": 402, "contains": "这一派理念的创始人是康定斯基"},
+      "note": "原文表述为“这一派理念的创始人是康定斯基”。"
+    },
+    {
+      "subject": "k-kandinsky",
+      "predicate": "创作",
+      "object": "first-abstract-watercolor-1910",
+      "evidence": {"line": 406, "contains": "康定斯基创作了一幅抽象水彩画"},
+      "note": "1910年，既是其平生第一幅抽象水彩，也是现代绘画史上第一幅抽象绘画。"
+    },
+    {
+      "subject": "k-kandinsky",
+      "predicate": "著有",
+      "object": "concerning-the-spiritual-in-art",
+      "evidence": {"line": 406, "contains": "《论艺术中的精神》（Concerning the Spiritual in Art）"},
+      "note": "1910年完成，与同年抽象水彩共同开启实践与理论两个层面。"
+    },
+    {
+      "subject": "k-kandinsky",
+      "predicate": "提出",
+      "object": "inner-necessity",
+      "evidence": {"line": 410, "contains": "“内在需要”原则"},
+      "note": "原文称“康定斯基所持的基本观点是所谓的‘内在需要’原则”。"
+    },
+    {
+      "subject": "inner-necessity",
+      "predicate": "以……为依据",
+      "object": "synesthesia-music-painting",
+      "evidence": {"line": 410, "contains": "存在着这种“音乐-绘画”的对应联觉效用"},
+      "note": "原文以心理科学实验结果支撑联觉，再以联觉支撑内在需要原则。"
+    },
+    {
+      "subject": "studio-upside-down-painting-1908",
+      "predicate": "促成",
+      "object": "abstractionism",
+      "evidence": {"line": 408, "contains": "并最终导致抽象绘画的出现"},
+      "note": "原文对象表述为“抽象绘画”，此处以其上位对象抽象派指代。"
+    }
+  ],
+  "figures": [
+    {
+      "caption_line": 440,
+      "title": "《施瓦兹形式》(Schwarze Form)",
+      "object": "作品",
+      "shows": "康定斯基1923年的作品，为表达其抽象艺术风格的代表作之一，现由私人收藏。",
+      "card_slug": "k-kandinsky",
+      "note": "无独立知识元，归入康定斯基作品系列；图片文件位于第436行之后，图注见440、444行。"
+    },
+    {
+      "caption_line": 429,
+      "title": "《结构 1925》(Composition 1925)",
+      "object": "作品",
+      "shows": "捷克摄影师迪梯科（František Drtikol，1883—1961）设计的相纸上墨印刷品，表达从新艺术运动传承而来的曲线美，波动起伏又富于装饰艺术的浮夸；现藏布拉格装饰艺术博物馆。",
+      "card_slug": "",
+      "note": "图注标题《结构 1925》与作品英文名 Composition 1925 并置，作者为摄影师而非康定斯基，与本节抽象点线面主题为间接关联。"
+    }
+  ],
+  "boundary_cases": [
+    {
+      "object": "抽象艺术/抽象派",
+      "problem": "类型在“文化”与“观念”之间摇摆：它既指一个流派（抽象派，Abstractionism），也指一套去具象化的创作观念。",
+      "suggest": "本条按“文化”（艺术流派）收录为 abstractionism；若知识库以“观念”统摄艺术运动，可平移但需保留 name_en=Abstractionism。",
+      "evidence": {"line": 402, "contains": "抽象派（Abstractionism）"}
+    },
+    {
+      "object": "康定斯基（Kandinsky）",
+      "problem": "兼具画家与理论家双重身份，且被同时系于“人物”与“创始/奠基”关系两端，易与其著作、作品重复计数。",
+      "suggest": "统一为“人物”类型一条（k-kandinsky），理论与作品另立出版物/作品元。",
+      "evidence": {"line": 404, "contains": "俄裔法国画家、艺术理论家康定斯基"}
+    },
+    {
+      "object": "《论艺术中的精神》《论点线面》",
+      "problem": "二者皆为著作，但原文未给出版者、版次等信息，仅给年份；若按“出版物”严格著录可能缺项。",
+      "suggest": "按“出版物”收录，desc 仅写原文可得信息（书名、英文名、年份、性质），不补出版地/出版社。",
+      "evidence": {"line": 423, "contains": "《论点线面》（Point and Line to Plane）"}
+    },
+    {
+      "object": "内在需要",
+      "problem": "是原则/观念而非可指认的实体对象，与“术语”类（如联觉）易混。",
+      "suggest": "按“观念”收录；联觉因是心理学效用名词，按“术语”收录，二者以 relations 连接而非合并。",
+      "evidence": {"line": 410, "contains": "“内在需要”原则"}
+    },
+    {
+      "object": "第一幅抽象水彩（1910）",
+      "problem": "原文称其为“现代绘画史上的第一幅抽象绘画”，属作品；但作品无题名，仅以“抽象水彩画”指称，标题需自拟。",
+      "suggest": "保留为“作品”，标题采用描述性拟名并标注年份，勿虚构作品名。",
+      "evidence": {"line": 406, "contains": "现代绘画史上的第一幅抽象绘画"}
+    },
+    {
+      "object": "《阳光》(Sunray) 花瓶",
+      "problem": "图注位于本节行范围内（419—420行），但对象是英国陶艺师克里夫（Clarice Cliff, 1899—1972）设计、藏于V&A的陶瓷花瓶，与本节抽象点线面主题无关，疑为跨节插页。",
+      "suggest": "不计入本节 figures/units，交由上节或装饰艺术相关章节处理；若父级要求全量收图，再补录。",
+      "evidence": {"line": 420, "contains": "英国陶艺师克里夫（Clarice Cliff，1899—1972）设计的花瓶"}
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_name": "my-agent.type-spec",
+  "version": "1.0",
+  "purpose": "第一步「知识元类型自动化适配」的产出契约。描述的是类型定义本身，不是任何一张具体知识元卡片。第二步必须按此契约读取 active-types.json 指定的体系。",
+  "authority": "唯一事实源是 registry/<system_id>.json；本文件只解释结构，不新增类型或字段。",
+  "objects": {
+    "TypeSystem": {
+      "system_id": "string，体系标识，对应 source-registry.json",
+      "label": "string，人类可读名称",
+      "origin": "string，来源说明",
+      "documents": "SourceDoc[]，真实文件 + 字节数 + sha256 + 行数",
+      "types": "TypeSpec[]，该体系写出的知识元类型",
+      "structure_nodes": "独立存放的结构节点，禁止并入 types",
+      "deprecated_types": "文档写出的废弃类型映射，不构成对现行体系的改动",
+      "common_fields": "FieldSpec[]，全局公共元数据字段",
+      "conditional_fields": "FieldSpec[]，条件/可选/推荐字段",
+      "type_fields": "map<type_key, FieldSpec[]>，类型专有内容字段",
+      "content_groups": "map<type_key, ContentGroup[]>，来源用中文描述的内容维度；不是机器字段名",
+      "content_sections": "SectionSpec[]，正文节结构",
+      "relation_fields": "FieldSpec[]，关系层记录列（不是内容字段）",
+      "nested_fields": "FieldSpec[]，来源以 a[].b 路径写出的字段",
+      "admission_questions": "RuleSpec[]，准入问",
+      "decision_rules": "RuleSpec[]，判定顺序/子类/命名禁忌/格式差异说明",
+      "type_field_observations": "只记录来源给出的字段数与核心字段，不展开成字段定义",
+      "enum_observations": "来源写出的受控枚举及限制",
+      "sub_type_enums": "来源写出的受控子类值",
+      "unresolved": "未命中/未决抽取项，如实保留，不补齐",
+      "extraction_log": "每个抽取项的行区间与产出条数"
+    },
+    "TypeSpec": {
+      "id": "string|null。文档明确写出的英文 type id；跨文档同现观测到的标 observed_alias_only；都没有则为 null",
+      "id_status": "stated_in_source | observed_alias_only | not_stated_in_source",
+      "label_zh": "string|null，中文名",
+      "question": "string，该类型回答的问题（如有）",
+      "admission_test": "string，判定测试（如有）",
+      "boundary": "string，对象边界（如有）",
+      "directory": "string，固定目录（如有）",
+      "registry_count": "string，来源给出的登记数；仅用于选样，不表示已验收",
+      "source_refs": "SourceRef[]，必填且非空"
+    },
+    "FieldSpec": {
+      "name": "string|null，来源写出的字段名或字段路径；未写出则为 null",
+      "name_status": "stated_in_source | not_stated_in_source",
+      "raw_label": "来源单元格原文，字段名抽取失败时仍保留，便于回查",
+      "definition": "来源对该字段的含义说明；可为空（例如只有 YAML key 的示例）",
+      "requirement": "required | conditional | optional | derived | prohibited | unspecified",
+      "requirement_basis": "为什么这样归类，必须指向来源的原文依据；不得凭模板猜",
+      "layer": "metadata | content | relation | evidence | structure | unspecified",
+      "source_refs": "SourceRef[]，必填且非空",
+      "note_on_unspecified": "requirement=unspecified 表示来源未规定必填性，不等于「可不填」，也不等于「必填」"
+    },
+    "SourceRef": {
+      "path": "相对知识库根目录的真实文件路径",
+      "sha256": "适配时该文件的哈希，用于检测来源漂移",
+      "line 或 line_start/line_end": "真实行号（1-based）",
+      "quote": "该行的逐字原文，可被 validate_types.py 复现"
+    },
+    "ContentGroup": { "group": "中文分组名", "elements": "该组要素原文", "source_refs": "SourceRef[]" },
+    "SectionSpec": { "section": "正文节标题或编号条目原文", "source_refs": "SourceRef[]" },
+    "RuleSpec": { "rule_id": "抽取项 id", "text": "原文", "source_refs": "SourceRef[]" }
+  },
+  "hard_rules": [
+    "一条信息只在一个层：对象自身属性进 content，与他者的联系进 relation，来源定位进 evidence。",
+    "任何类型/字段没有 source_refs 就是编造，validate_types.py 直接判 FAIL。",
+    "不同体系并列保存，不合并、不改名、不把 structure node 或 claim 当成知识元类型。",
+    "示例代码块中的 <占位值> 永远不是字段值；只登记字段名。",
+    "本步不读取设计史章节、不生成任何具体知识元；具体卡属于第二步。",
+    "active-types.json 的 active_system_id 为 null 时，第二步的正式建卡（ingest 模式）不得启动；selftest 语料回读不产出正式卡、不写入 units/，不受此限。"
+  ],
+  "downstream_contract": {
+    "step2": "引擎已实现于 02-units/：读取四套 registry/*.json 做并列精确比对；selftest 用真实语料回读（not_a_formal_card=true），ingest 需 active-types.json 已选定（或显式 --system）且章节已登记，才按选定体系的 FieldSpec 建正式卡；字段缺口进候选池，不擅自新增字段。",
+    "step3": "用户提供章节后，按小节精读提取知识元 / 知识关系 / 示例图，并据实调整工作流；详见 contracts/four-step-contract.md。",
+    "step4": "对无法归类对象、字段缺口、关系缺口做边界审查；按门槛才允许候选类型/字段转正。"
+  }
+}

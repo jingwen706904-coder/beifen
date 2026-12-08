@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-07 20:04:18",
+  "systems": [
+    {
+      "system_id": "kds-15",
+      "types": 15,
+      "common_fields": 14,
+      "conditional_fields": 0,
+      "type_specific_fields": 0,
+      "content_groups": 0,
+      "unresolved": 0
+    },
+    {
+      "system_id": "info-ku-8",
+      "types": 8,
+      "common_fields": 12,
+      "conditional_fields": 37,
+      "type_specific_fields": 161,
+      "content_groups": 0,
+      "unresolved": 0
+    },
+    {
+      "system_id": "pnp-9",
+      "types": 9,
+      "common_fields": 17,
+      "conditional_fields": 13,
+      "type_specific_fields": 0,
+      "content_groups": 111,
+      "unresolved": 0
+    },
+    {
+      "system_id": "wf-v4.0-8",
+      "types": 8,
+      "common_fields": 12,
+      "conditional_fields": 30,
+      "type_specific_fields": 202,
+      "content_groups": 0,
+      "unresolved": 0
+    }
+  ],
+  "alias_pairs": 86
+}

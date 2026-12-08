@@ -1,0 +1,373 @@
+{
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "generated_at": "2026-12-07 19:43:27",
+  "decision_summary": {
+    "admit": 0,
+    "pending": 18,
+    "reject": 0
+  },
+  "why_pending": "脚本不判准入（手册 L202）；active_system_id 未选定；reject 仅在角色不可建卡或断言与端点皆无时由 Agent 判定。",
+  "entries": [
+    {
+      "unit_id": "ex-01-person-L35-558",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 40,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-person-L572-986",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 579,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-family-L1003-1123",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1010,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-family-L1137-1248",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1144,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-institution-L1265-1476",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1272,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-institution-L1490-1638",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1495,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-place-L1655-2354",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 1662,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-place-L2368-2726",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 2375,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-work-L2743-3024",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 2748,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-work-L3038-3316",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3043,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-archive-L3333-4672",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 3340,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-archive-L4686-4855",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 4692,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-term-L4872-5060",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 4879,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-term-L5074-5227",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5081,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-procedure-L5244-5541",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5251,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-procedure-L5555-5693",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5562,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-01-event-L5710-5805",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5717,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    },
+    {
+      "unit_id": "ex-02-event-L5819-5907",
+      "mode": "selftest",
+      "observed_source_status": [
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5824,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "my_agent_decision": "pending",
+      "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+      "not_a_formal_card": true,
+      "mention_table": null
+    }
+  ]
+}

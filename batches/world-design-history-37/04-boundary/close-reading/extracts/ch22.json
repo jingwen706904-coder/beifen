@@ -1,0 +1,7028 @@
+{
+ "chapter": "ch22",
+ "label": "第22章法国",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第22章法国/full.md",
+ "source_sha256": "9ecec7691753e6307e1092bd9414ab069a96ec85683bcc05fc673ca86b368e41",
+ "read_mode": "逐小节精读：按工作单 15 节逐行读完 text:[{line,text}]，不读 full.md；图注照登，关系与疑点限于本节原文。",
+ "sections": [
+  {
+   "sid": "ch22-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    52
+   ],
+   "read": {
+    "paragraphs_read": 18,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "法国政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有明确政策陈述：支持奢侈品、反对大批量制造廉价产品。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "法国政府一直在奢侈品制造方面支持国家至上"
+      },
+      {
+       "line": 11,
+       "quote": "法国政府则支持将奢侈品作为法国制造的首要部分"
+      }
+     ],
+     "uid": "ch22-s01-u01"
+    },
+    {
+     "name": "艺术家-装饰家协会（SAD）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成立年份、成员、年度沙龙与展览计划的组织。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1901年艺术家-装饰家协会（SAD）成立"
+      },
+      {
+       "line": 9,
+       "quote": "SAD的成员创建了自己的年度沙龙"
+      }
+     ],
+     "uid": "ch22-s01-u02"
+    },
+    {
+     "name": "国际装饰艺术展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有筹备年份、延期原因与最终举办年份的一次展览。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "要在巴黎举办国际装饰艺术展"
+      },
+      {
+       "line": 9,
+       "quote": "最终定在1925年举办展览"
+      }
+     ],
+     "uid": "ch22-s01-u03"
+    },
+    {
+     "name": "回归秩序",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "以运动名义提出反对新艺术装饰、提倡古典理性节制。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "这也表现为“回归秩序”运动"
+      },
+      {
+       "line": 11,
+       "quote": "提倡源自古典主义和理性主义的更有节制的品质"
+      }
+     ],
+     "uid": "ch22-s01-u04"
+    },
+    {
+     "name": "路易斯·苏",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人，有团队与低成本家具系列的设计陈述。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "其中就有路易斯·苏(Louis Süe，18751968)的团队"
+      }
+     ],
+     "uid": "ch22-s01-u05"
+    },
+    {
+     "name": "安德烈·米尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人，与苏共同设计廉价家具系列。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "安德烈·米尔(AndreMare1885—1932）的团队"
+      }
+     ],
+     "uid": "ch22-s01-u06"
+    },
+    {
+     "name": "法国艺术品公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成员、产品目录与生产合作方的公司。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "新成立的“法国艺术品公司”产品目录上可供订购的家具"
+      },
+      {
+       "line": 13,
+       "quote": "“法国艺术品公司”的成员学习了萨穆尔·宾的新艺术运动工作室"
+      }
+     ],
+     "uid": "ch22-s01-u07"
+    },
+    {
+     "name": "D.I.M.（现代室内装饰）工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有总监、承接业务类型与飞机内饰设计陈述的私人工作室。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "还有D.I.M.（现代室内装饰）工作室"
+      },
+      {
+       "line": 15,
+       "quote": "这家公司是第一批设计飞机内饰的公司之一"
+      }
+     ],
+     "uid": "ch22-s01-u08"
+    },
+    {
+     "name": "普里马韦拉",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "百货公司下属应用艺术工作室，有创建人与美术总监。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "应用艺术工作室“普里马韦拉”"
+      }
+     ],
+     "uid": "ch22-s01-u09"
+    },
+    {
+     "name": "雷内·吉列尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人：SAD 前会长、普里马韦拉建立者。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "由艺术家-装饰家协会前会长雷内·吉列尔"
+      }
+     ],
+     "uid": "ch22-s01-u10"
+    },
+    {
+     "name": "毛里斯·杜弗莱纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人，领导拉斐德百货商店的工作室。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "毛里斯·杜弗莱纳(Maurice Dufrène，1876—1955)领导了"
+      }
+     ],
+     "uid": "ch22-s01-u11"
+    },
+    {
+     "name": "拉·迈特瑞斯",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "拉斐德百货商店的工作室，有负责人与设计活动陈述。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "工作室“拉·迈特瑞斯”(LaMäitrise）"
+      }
+     ],
+     "uid": "ch22-s01-u12"
+    },
+    {
+     "name": "保罗·福洛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人，负责波莫纳工作室并曾为迈耶-格雷夫设计。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "保罗·福洛（Paul Follot, 1877—1941)负责"
+      }
+     ],
+     "uid": "ch22-s01-u13"
+    },
+    {
+     "name": "波莫纳",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "乐蓬马歇百货公司的工作室，由福洛负责。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "百货公司的工作室“波莫纳”(Pomone)"
+      }
+     ],
+     "uid": "ch22-s01-u14"
+    },
+    {
+     "name": "斯塔迪工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "卢浮尔大型百货商场附属工作室，有两位年轻设计师领导。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "其他一些百货公司的工作室还有“斯塔迪”工作室（Studium）"
+      }
+     ],
+     "uid": "ch22-s01-u15"
+    },
+    {
+     "name": "装饰艺术风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出命名时间与折中来源：历史主义、新艺术、风格派与构成主义。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "一种今天被称为“装饰艺术”风格的风格"
+      },
+      {
+       "line": 21,
+       "quote": "装饰艺术风格从全世界的文化中吸取主题"
+      }
+     ],
+     "uid": "ch22-s01-u16"
+    },
+    {
+     "name": "苏联展厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有设计师、国家身份与展览陈述的临时展馆。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "康斯坦丁·梅尔尼科夫设计的苏联展厅"
+      },
+      {
+       "line": 23,
+       "quote": "这是苏联第一次参加国际展览"
+      }
+     ],
+     "uid": "ch22-s01-u17"
+    },
+    {
+     "name": "法国大使馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "SAD 搭建的 25 个房间组成的展览建筑。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "创建了一间“法国大使馆”"
+      },
+      {
+       "line": 25,
+       "quote": "里面包含25个装饰华丽的房间"
+      }
+     ],
+     "uid": "ch22-s01-u18"
+    },
+    {
+     "name": "瓦德玛·乔治",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到批评家，对展厅作出具体批评陈述。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "批评家瓦德玛·乔治对协会展厅和其他奢侈的展品做出了严厉地批评"
+      }
+     ],
+     "uid": "ch22-s01-u19"
+    },
+    {
+     "name": "安德烈·格鲁特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，为大使夫人设计卧室与五斗橱。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "为大使夫人设计的卧室反映了传统法式的奢侈品位"
+      }
+     ],
+     "uid": "ch22-s01-u20"
+    },
+    {
+     "name": "鲨鱼五斗橱",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看，有鲨鱼皮覆盖与象牙装饰，图 22.01 有图证。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "他为大使夫人卧室设计的五斗橱，覆盖鲨鱼皮"
+      },
+      {
+       "line": 30,
+       "quote": "图 22.01：安德烈·格鲁特，鲨鱼五斗橱"
+      }
+     ],
+     "uid": "ch22-s01-u21"
+    },
+    {
+     "name": "弗朗西斯·茹尔丹",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，设计了吸烟室及其中家具。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "弗朗西斯·茹尔丹设计的吸烟室和其中布置的书柜、壁柜和座椅"
+      }
+     ],
+     "uid": "ch22-s01-u22"
+    },
+    {
+     "name": "让·杜南",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有学习经历、工作室与漆艺工艺陈述。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "让·杜南（JeanDunand,1877—1942)设计的黑色漆艺吸烟室"
+      },
+      {
+       "line": 32,
+       "quote": "瑞士出生的杜南最初学习雕塑"
+      }
+     ],
+     "uid": "ch22-s01-u23"
+    },
+    {
+     "name": "菅原精造",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人：杜南跟随其学习漆艺的日本漆艺师。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "日本漆艺师菅原精造(SugawaraSeizo，1884—1937）学习漆艺"
+      }
+     ],
+     "uid": "ch22-s01-u24"
+    },
+    {
+     "name": "蛋壳漆艺花瓶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看，图 22.02 直接标出器物与工艺。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "将碎蛋壳嵌在漆面上创作装饰图案的工艺"
+      },
+      {
+       "line": 35,
+       "quote": "图 22.02：让·杜南，蛋壳漆艺花瓶"
+      }
+     ],
+     "uid": "ch22-s01-u25"
+    },
+    {
+     "name": "皮埃尔·帕图",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，设计了收藏家之家建筑。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "帕图（Patout，1879—1965）设计的这栋建筑"
+      }
+     ],
+     "uid": "ch22-s01-u26"
+    },
+    {
+     "name": "收藏家之家",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "博览会中的展厅建筑，有设计者、评价与大沙龙陈述。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "设计的“收藏家之家”"
+      },
+      {
+       "line": 37,
+       "quote": "这个展厅是整个博览会上最受好评的展区"
+      }
+     ],
+     "uid": "ch22-s01-u27"
+    },
+    {
+     "name": "雅克-埃米尔·鲁尔曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到家具工艺家，有风格、工艺与公司陈述。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计"
+      },
+      {
+       "line": 42,
+       "quote": "鲁尔曼(Ruhlmann，18791933)一般被认为是法国最伟大的"
+      }
+     ],
+     "uid": "ch22-s01-u28"
+    },
+    {
+     "name": "战车橱柜",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看，图 22.04 标出年份与器名。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "1919年他在“秋季沙龙”展出的餐具柜上体现出来"
+      },
+      {
+       "line": 47,
+       "quote": "图22.04：雅克埃米尔·鲁尔曼，战车橱柜"
+      }
+     ],
+     "uid": "ch22-s01-u29"
+    },
+    {
+     "name": "雅克·杜塞",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到女装设计师，有聘请设计师与收藏转向的陈述。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "女装设计师雅克·杜塞（Jacques Doucet"
+      }
+     ],
+     "uid": "ch22-s01-u30"
+    },
+    {
+     "name": "艾琳·格雷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有委托与漆艺学习经历陈述。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "他聘请了年轻的爱尔兰设计师艾琳·格雷"
+      }
+     ],
+     "uid": "ch22-s01-u31"
+    },
+    {
+     "name": "皮埃尔·勒格林",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有杜塞客户与非洲风格来源陈述。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "杜塞也是皮埃尔·勒格林(Pierre Legrain"
+      }
+     ],
+     "uid": "ch22-s01-u32"
+    },
+    {
+     "name": "塔尔博特公寓室内",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计完成的室内项目，有委托人与四年工期陈述。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "格雷设计了整个塔尔博特公寓的室内"
+      },
+      {
+       "line": 49,
+       "quote": "这个项目大约耗费了四年时间"
+      }
+     ],
+     "uid": "ch22-s01-u33"
+    },
+    {
+     "name": "阿曼德-阿尔伯特·拉托",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有工作室构成与朗文公寓委托陈述。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "阿曼德- 阿尔伯特·拉托(Armand-Albert Rateau"
+      }
+     ],
+     "uid": "ch22-s01-u34"
+    },
+    {
+     "name": "让娜·朗文",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到女裁缝，委托拉托装修公寓并聘任其管理工作室。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "女裁缝让娜·朗文(Jeanne Lanvin,1867—1946）装修了公寓"
+      }
+     ],
+     "uid": "ch22-s01-u35"
+    },
+    {
+     "name": "朗文装饰工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "朗文公司的室内设计部门，有经理任职陈述。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "担任了这家公司的室内设计部门“朗文装饰工作室”的经理"
+      }
+     ],
+     "uid": "ch22-s01-u36"
+    },
+    {
+     "name": "立体主义",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "作为被点名的艺术运动，有色彩与线条影响装饰艺术的陈述。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "特别是野兽派强烈的色彩和立体主义的分析性的线条"
+      },
+      {
+       "line": 32,
+       "quote": "立体主义的影响也可以在让·杜南"
+      }
+     ],
+     "uid": "ch22-s01-u37"
+    },
+    {
+     "name": "非洲凳子和头枕",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被制作的器物类别，被勒格林家具用作灵感来源。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "灵感来自非洲凳子和头枕的家具"
+      }
+     ],
+     "uid": "ch22-s01-u38"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s01-r01",
+     "subject_uid": "ch22-s01-u03",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u02",
+     "direction_basis": "原文「艺术家-装饰家协会就制定了计划」，展览为协会筹备。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "艺术家-装饰家协会就制定了计划"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r02",
+     "subject_uid": "ch22-s01-u18",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u02",
+     "direction_basis": "原文「协会为这次展会创建了一间法国大使馆」，协会为创建者。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "艺术家-装饰家协会为这次展会创建了一间“法国大使馆”"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r03",
+     "subject_uid": "ch22-s01-u09",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u10",
+     "direction_basis": "原文「雷内·吉列尔建立」普里马韦拉，建立者为主语。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "雷内·吉列尔(René Guilleré， 1878—1931)建立"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r04",
+     "subject_uid": "ch22-s01-u14",
+     "predicate": "operated_by",
+     "object_uid": "ch22-s01-u13",
+     "direction_basis": "原文「保罗·福洛负责」波莫纳工作室，负责人为操作方。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "保罗·福洛（Paul Follot, 1877—1941)负责"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r05",
+     "subject_uid": "ch22-s01-u21",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u20",
+     "direction_basis": "原文明确说鲨鱼五斗橱由格鲁特设计。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "为大使夫人卧室设计的五斗橱，覆盖鲨鱼皮"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r06",
+     "subject_uid": "ch22-s01-u23",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s01-u37",
+     "direction_basis": "原文说立体主义影响可在杜南的吸烟室中看到。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "立体主义的影响也可以在让·杜南"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r07",
+     "subject_uid": "ch22-s01-u27",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u26",
+     "direction_basis": "原文明确说收藏家之家由帕图设计。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "帕图（Patout，1879—1965）设计的这栋建筑"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r08",
+     "subject_uid": "ch22-s01-u29",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u28",
+     "direction_basis": "原文说 1919 年鲁尔曼在秋季沙龙展出该餐具柜。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "1919年他在“秋季沙龙”展出的餐具柜上体现出来"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r09",
+     "subject_uid": "ch22-s01-u33",
+     "predicate": "created_by",
+     "object_uid": "ch22-s01-u31",
+     "direction_basis": "原文明确说整个公寓室内由格雷设计。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "格雷设计了整个塔尔博特公寓的室内"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r10",
+     "subject_uid": "ch22-s01-u36",
+     "predicate": "operated_by",
+     "object_uid": "ch22-s01-u34",
+     "direction_basis": "原文说拉托后来担任朗文装饰工作室经理。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "担任了这家公司的室内设计部门“朗文装饰工作室”的经理"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r11",
+     "subject_uid": "ch22-s01-u31",
+     "predicate": "associated_person",
+     "object_uid": "ch22-s01-u30",
+     "direction_basis": "原文说杜塞聘请格雷设计家具，客户与设计师直接关联。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "他聘请了年轻的爱尔兰设计师艾琳·格雷"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r12",
+     "subject_uid": "ch22-s01-u32",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s01-u38",
+     "direction_basis": "原文说勒格林家具灵感来自非洲凳子和头枕。",
+     "evidence": [
+      {
+       "line": 44,
+       "quote": "灵感来自非洲凳子和头枕的家具"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s01-r13",
+     "subject_uid": "ch22-s01-u16",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s01-u37",
+     "direction_basis": "原文说装饰艺术风格受立体主义的分析性线条影响。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "特别是野兽派强烈的色彩和立体主义的分析性的线条"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s01-f01",
+     "caption_no": "22.01",
+     "caption_line": 30,
+     "caption_quote": "图 22.01：安德烈·格鲁特，鲨鱼五斗橱，1925 年。",
+     "image": "images/c3c0f34987b588fcdf2d67bca4292ff2bb7a1ba0d23bc16da7ddf3e705f5fda4.jpg",
+     "shows": "鲨鱼皮覆盖、象牙点缀的五斗橱，支撑格鲁特为大使夫人卧室设计传统法式奢侈家具的陈述。",
+     "linked_uids": [
+      "ch22-s01-u20",
+      "ch22-s01-u21"
+     ]
+    },
+    {
+     "fid": "ch22-s01-f02",
+     "caption_no": "22.02",
+     "caption_line": 35,
+     "caption_quote": "图 22.02：让·杜南，蛋壳漆艺花瓶，1923—1924 年。",
+     "image": "images/2003df01ab630ba881016af8bb2e3011c8402682463a110bc3cd9250c768fce7.jpg",
+     "shows": "蛋壳漆艺花瓶实物，支撑杜南将碎蛋壳嵌在漆面上创作装饰图案的工艺陈述。",
+     "linked_uids": [
+      "ch22-s01-u23",
+      "ch22-s01-u25"
+     ]
+    },
+    {
+     "fid": "ch22-s01-f03",
+     "caption_no": "22.03",
+     "caption_line": 40,
+     "caption_quote": "图22.03：皮埃尔·帕图，收藏家之家，1925年。约瑟夫·伯纳德的雕塑。",
+     "image": "images/544b3867559f85a5e9516801bc3098221164f3e359f152f704ee3b5d88239ed9.jpg",
+     "shows": "收藏家之家展厅建筑，支撑帕图以弧线和直线平衡、以秩序感替代新艺术运动的陈述。",
+     "linked_uids": [
+      "ch22-s01-u26",
+      "ch22-s01-u27"
+     ]
+    },
+    {
+     "fid": "ch22-s01-f04",
+     "caption_no": "22.04",
+     "caption_line": 47,
+     "caption_quote": "图22.04：雅克埃米尔·鲁尔曼，战车橱柜，1919年。",
+     "image": "images/8eeab823976a7058534b018b161fa60ee653ac67fc9cb7c56fea4ee96e2b2814.jpg",
+     "shows": "带象牙镶嵌战车图像的乌木面板橱柜，支撑鲁尔曼以华丽材料与优雅造型著称的陈述。",
+     "linked_uids": [
+      "ch22-s01-u28",
+      "ch22-s01-u29"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「装饰艺术风格」既有风格名称又有历史时期与物件群指向，术语与观念两可；原文没有给出定义条款，只能按可命名的风格术语登记。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "一种今天被称为“装饰艺术”风格的风格"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "安德烈·米尔的生卒年在转写中作「AndreMare1885—1932」，姓名与年份之间缺分隔符；不据外部知识改写，只照录。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "安德烈·米尔(AndreMare1885—1932）的团队"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「一般被认为是法国最伟大的装饰艺术风格的家具工艺家」是原文转述的评价而非可核验事实，知识元仍记为人物，但评价性结论不作为确定陈述。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "鲁尔曼(Ruhlmann，18791933)一般被认为是法国最伟大的"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s02",
+   "title": "法国风格派先锋艺术",
+   "heading_line": 53,
+   "span": [
+    53,
+    54
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单将本节标为 empty：span [53,54] 之间没有转写正文，也没有图条目，因此不建知识元或关系。",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s03",
+   "title": "荷兰风格派",
+   "heading_line": 55,
+   "span": [
+    55,
+    62
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "提奥·凡·杜斯伯格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人，有移居巴黎与项目参与陈述。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "他在1923年移居巴黎"
+      },
+      {
+       "line": 59,
+       "quote": "凡·杜斯伯格负责了这个项目"
+      }
+     ],
+     "uid": "ch22-s03-u01"
+    },
+    {
+     "name": "风格派",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有发起地、展览、期刊声明与法国接受情况的弥散实践陈述。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "在荷兰发起了风格派运动后"
+      },
+      {
+       "line": 57,
+       "quote": "源自荷兰的风格派也被排除在1925年装饰艺术博览会的荷兰展厅之外"
+      }
+     ],
+     "uid": "ch22-s03-u02"
+    },
+    {
+     "name": "莱昂斯·罗斯伯格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术商人，其画廊举办风格派建筑展。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "法国艺术商人莱昂斯·罗斯伯格的巴黎画廊举办的风格派建筑"
+      }
+     ],
+     "uid": "ch22-s03-u03"
+    },
+    {
+     "name": "考·范·伊斯特伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到丹麦建筑师，与凡·杜斯伯格合作设计艺术家之家。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "丹麦建筑师考·范·伊斯特伦(Cor van Eesteren"
+      }
+     ],
+     "uid": "ch22-s03-u04"
+    },
+    {
+     "name": "艺术家之家",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "展览模型中的建筑设计，有交错立方体与原色表面陈述。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "合作设计的“艺术家之家”"
+      },
+      {
+       "line": 57,
+       "quote": "这个模型包括交错的立方体"
+      }
+     ],
+     "uid": "ch22-s03-u05"
+    },
+    {
+     "name": "《曲折》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的荷兰杂志，围绕其聚集表现主义建筑师和设计师。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "围绕在《曲折》（Wendingen)杂志周围的更偏向表现主义的建筑师和设计师"
+      }
+     ],
+     "uid": "ch22-s03-u06"
+    },
+    {
+     "name": "勒·柯布西耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，有观看展览并吸收几何元素的陈述。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "瑞士建筑师勒·柯布西耶注意到了这场在罗森伯格画廊举办的展览"
+      },
+      {
+       "line": 57,
+       "quote": "他很快在自己的设计中吸收了风格派的几何元素"
+      }
+     ],
+     "uid": "ch22-s03-u07"
+    },
+    {
+     "name": "黎明宫咖啡舞蹈厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有地点、项目分工、室内改造结果的建筑项目。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "斯特拉斯堡的黎明宫咖啡舞蹈厅的室内设计"
+      },
+      {
+       "line": 61,
+       "quote": "业主几乎从它刚完工就开始改造它"
+      }
+     ],
+     "uid": "ch22-s03-u08"
+    },
+    {
+     "name": "汉斯·阿尔普",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到达达派艺术家，负责项目并设计地下室酒吧。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "达达派艺术家汉斯·阿尔普设计"
+      },
+      {
+       "line": 61,
+       "quote": "汉斯·阿尔普用自由有机形风格装饰了地下室的美式酒吧"
+      }
+     ],
+     "uid": "ch22-s03-u09"
+    },
+    {
+     "name": "索菲·陶伯-阿尔普",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到合作者，有点心店、茶室与酒吧设计陈述。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "自己的妻子索菲·陶伯-阿尔普共同合作"
+      },
+      {
+       "line": 61,
+       "quote": "索菲·陶伯-阿尔普设计了点心店和茶室"
+      }
+     ],
+     "uid": "ch22-s03-u10"
+    },
+    {
+     "name": "风格派字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的直线型字体，用于标志与陶瓷器皿，可按可观看的设计成品登记。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "字体采用了他1918年到1919年设计的直线型的风格派字体"
+      }
+     ],
+     "uid": "ch22-s03-u11"
+    },
+    {
+     "name": "大会议室壁画",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被创作的巨大壁画，有对角线分隔彩色平面的形式陈述。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他在那里创作了一幅巨大的壁画"
+      },
+      {
+       "line": 61,
+       "quote": "壁画上包含大量被对角线分隔的彩色平面"
+      }
+     ],
+     "uid": "ch22-s03-u12"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s03-r01",
+     "subject_uid": "ch22-s03-u05",
+     "predicate": "created_by",
+     "object_uid": "ch22-s03-u01",
+     "direction_basis": "原文以凡·杜斯伯格与范·伊斯特伦合作设计艺术家之家，后者见 u04。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "合作设计的“艺术家之家”"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s03-r02",
+     "subject_uid": "ch22-s03-u05",
+     "predicate": "created_by",
+     "object_uid": "ch22-s03-u04",
+     "direction_basis": "同上，范·伊斯特伦为共同设计者。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "与丹麦建筑师考·范·伊斯特伦"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s03-r03",
+     "subject_uid": "ch22-s03-u07",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s03-u02",
+     "direction_basis": "原文「吸收了风格派的几何元素」，受影响者为柯布西耶。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "他很快在自己的设计中吸收了风格派的几何元素"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s03-r04",
+     "subject_uid": "ch22-s03-u08",
+     "predicate": "associated_person",
+     "object_uid": "ch22-s03-u01",
+     "direction_basis": "原文「凡·杜斯伯格负责了这个项目」，项目与负责者直接关联。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "凡·杜斯伯格负责了这个项目"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s03-r05",
+     "subject_uid": "ch22-s03-u12",
+     "predicate": "created_by",
+     "object_uid": "ch22-s03-u01",
+     "direction_basis": "原文「他在那里创作了一幅巨大的壁画」，创作者为凡·杜斯伯格。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他在那里创作了一幅巨大的壁画"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节引用「彩图11」但工作单没有对应图条目，无法登记图注与图片，只能留缺口。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "天花板上的矩形面板形成了对比（彩图11）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一画廊在 L57 作「罗斯伯格」、L57 后文作「罗森伯格」，原文写法不一致，不代判同一人名的规范形式。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "罗森伯格画廊举办的展览"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「他最精彩的设计」是叙述者的评价，不是可核验事实；知识元登记作品本身，不把评价升级为属性。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他在用于播放电影和跳舞的“大会议室”里完成了他最精彩的设计"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s04",
+   "title": "新精神和纯粹主义",
+   "heading_line": 63,
+   "span": [
+    63,
+    79
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "纪尧姆·阿波利奈尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自然人，有讲座时间与主张陈述。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座"
+      },
+      {
+       "line": 65,
+       "quote": "新精神首先是指伟大的古典品质—秩序和责任"
+      }
+     ],
+     "uid": "ch22-s04-u01"
+    },
+    {
+     "name": "新精神",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被等同于古典主义「好的感觉」，有秩序与责任的内涵陈述。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "其中他将“新精神”等同于古典主义的“好的感觉”"
+      },
+      {
+       "line": 69,
+       "quote": "《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的"
+      }
+     ],
+     "uid": "ch22-s04-u02"
+    },
+    {
+     "name": "勒·柯布西耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，有创办杂志、著作与住宅设计陈述。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶"
+      },
+      {
+       "line": 69,
+       "quote": "他在1923年出版的著作《走向新建筑》"
+      }
+     ],
+     "uid": "ch22-s04-u03"
+    },
+    {
+     "name": "阿米蒂·奥泽方",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到画家，为《新精神》创办者与《纯粹主义》作者之一。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "画家阿米蒂·奥泽方（AmédéeOzenfant,1886—1966）"
+      }
+     ],
+     "uid": "ch22-s04-u04"
+    },
+    {
+     "name": "保罗·德尔梅",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到诗人，为《新精神》创办者之一。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "一位诗人保罗·德尔梅(Paul Dermée, 1886—1951)"
+      }
+     ],
+     "uid": "ch22-s04-u05"
+    },
+    {
+     "name": "《新精神》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创办年份、创办人与期号内容的杂志。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "创办了一本《新精神》杂志"
+      },
+      {
+       "line": 67,
+       "quote": "在这本杂志的第一期"
+      }
+     ],
+     "uid": "ch22-s04-u06"
+    },
+    {
+     "name": "《纯粹主义》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在《新精神》第四期刊出的文章，有作者与主张陈述。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "刊出了-篇名为《纯粹主义》的文章"
+      }
+     ],
+     "uid": "ch22-s04-u07"
+    },
+    {
+     "name": "纯粹主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有适用范围与绘画呈现方式的哲学主张。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "虽然他们设想的纯粹主义的哲学不仅适用于艺术，也适用于建筑和设计"
+      }
+     ],
+     "uid": "ch22-s04-u08"
+    },
+    {
+     "name": "雪铁龙住宅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在秋季沙龙展出的标准住宅单元，有作者的研发陈述。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "他在1922年秋季沙龙上展出了雪铁龙住宅"
+      }
+     ],
+     "uid": "ch22-s04-u09"
+    },
+    {
+     "name": "当代城市",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有绿地、高速路、成排住宅与人口容量的规划方案。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "他的“当代城市”"
+      },
+      {
+       "line": 67,
+       "quote": "能容纳300万居民的一座城市的规划方案"
+      }
+     ],
+     "uid": "ch22-s04-u10"
+    },
+    {
+     "name": "《走向新建筑》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有出版年份与作者的著作，并载有机器美学论战。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "他在1923年出版的著作《走向新建筑》"
+      }
+     ],
+     "uid": "ch22-s04-u11"
+    },
+    {
+     "name": "机器美学",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以机器为设计模板的明确主张，并以住宅、扶手椅作类比。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "他们所宣称的“机器美学”也是如此"
+      },
+      {
+       "line": 69,
+       "quote": "机器是设计的理想模板"
+      }
+     ],
+     "uid": "ch22-s04-u12"
+    },
+    {
+     "name": "新精神馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925 年博览会中的住宅建筑，有设计者、资助者与展位安排陈述。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "这座住宅叫作“新精神馆”，组织者将它安排在展位的边缘区域"
+      }
+     ],
+     "uid": "ch22-s04-u13"
+    },
+    {
+     "name": "夏布里埃·伏瓦辛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到飞机设计师与制造商，资助别墅并关注大批量住宅。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "这座别墅得到了夏布里埃·伏瓦辛的资助"
+      }
+     ],
+     "uid": "ch22-s04-u14"
+    },
+    {
+     "name": "巴黎伏瓦辛规划",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由当代城市发展而来的规划，并在展厅中展出。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "1922年柯布西埃的“当代城市”规划的发展版“巴黎伏瓦辛规划”"
+      }
+     ],
+     "uid": "ch22-s04-u15"
+    },
+    {
+     "name": "目标-型家具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被陈列于展厅的家具类型，原文视其为理想家具形式。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "他在展厅中陈列“目标-型”的家具"
+      }
+     ],
+     "uid": "ch22-s04-u16"
+    },
+    {
+     "name": "费尔南达·雷格尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到画家，其画作悬挂于展厅墙壁。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "费尔南达·雷格尔的画作"
+      }
+     ],
+     "uid": "ch22-s04-u17"
+    },
+    {
+     "name": "佩萨克工人住宅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名的委托项目，有地点与住宅类型陈述。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "包括波尔多市附近的佩萨克工人住宅"
+      }
+     ],
+     "uid": "ch22-s04-u18"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s04-r01",
+     "subject_uid": "ch22-s04-u06",
+     "predicate": "created_by",
+     "object_uid": "ch22-s04-u03",
+     "direction_basis": "原文以三人并列创办《新精神》，柯布西耶为其中之一。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "创办了一本《新精神》杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s04-r02",
+     "subject_uid": "ch22-s04-u06",
+     "predicate": "created_by",
+     "object_uid": "ch22-s04-u04",
+     "direction_basis": "同上，奥泽方为创办者之一。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "画家阿米蒂·奥泽方"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s04-r03",
+     "subject_uid": "ch22-s04-u06",
+     "predicate": "created_by",
+     "object_uid": "ch22-s04-u05",
+     "direction_basis": "同上，德尔梅为创办者之一。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "保罗·德尔梅(Paul Dermée, 1886—1951)创办了"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s04-r04",
+     "subject_uid": "ch22-s04-u06",
+     "predicate": "contains",
+     "object_uid": "ch22-s04-u07",
+     "direction_basis": "原文说《纯粹主义》刊在杂志第四期，文章属于该刊物。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "在第四期杂志上，勒·柯布西耶和奥泽方刊出了"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s04-r05",
+     "subject_uid": "ch22-s04-u11",
+     "predicate": "authored_by",
+     "object_uid": "ch22-s04-u03",
+     "direction_basis": "原文「他在1923年出版的著作」，作者为柯布西耶。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "他在1923年出版的著作《走向新建筑》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s04-r06",
+     "subject_uid": "ch22-s04-u13",
+     "predicate": "supported_by",
+     "object_uid": "ch22-s04-u14",
+     "direction_basis": "原文「别墅得到了伏瓦辛的资助」，资助者支持建筑项目。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "这座别墅得到了夏布里埃·伏瓦辛的资助"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s04-r07",
+     "subject_uid": "ch22-s04-u15",
+     "predicate": "derived_from",
+     "object_uid": "ch22-s04-u10",
+     "direction_basis": "原文称巴黎伏瓦辛规划为当代城市的发展版。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "“当代城市”规划的发展版“巴黎伏瓦辛规划”"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s04-f01",
+     "caption_no": "22.05",
+     "caption_line": 74,
+     "caption_quote": "图 22.05：勒·柯布西耶，新精神别墅，室内，1925年。",
+     "image": "images/a833ffab4d0702489e05fcb62a922f6cde7f74c129dc433971ae14783ca09b69.jpg",
+     "shows": "新精神别墅室内，支撑勒·柯布西耶以标准元素制造住宅并展出展厅的陈述。",
+     "linked_uids": [
+      "ch22-s04-u13"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「新精神」既指阿波利奈尔讲座中的观念，又作杂志名；两读均可，此处观念与出版物分别登记，不合并。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "其中他将“新精神”等同于古典主义的“好的感觉”"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "奥泽方姓名括注在转写中连写为「AmédéeOzenfant,1886—1966」，缺姓与年份之间的空格；照录不改。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "画家阿米蒂·奥泽方（AmédéeOzenfant,1886—1966）"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「机器是设计的理想模板」是柯布西耶的论战性主张，不是可核验事实；作为观念登记，不升级为设计史定论。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "机器是设计的理想模板"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s05",
+   "title": "达达主义",
+   "heading_line": 80,
+   "span": [
+    80,
+    91
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "纪尧姆·阿波利奈尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到诗人，有去世年份与思想被继承的陈述。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "1918年诗人纪尧姆·阿波利奈尔死于流感传播"
+      }
+     ],
+     "uid": "ch22-s05-u01"
+    },
+    {
+     "name": "安德烈·布莱顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到作家，为文学团体成员并讨论达达主义末日。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "团体成员包括安德烈·布莱顿、波勒·艾吕雅"
+      },
+      {
+       "line": 90,
+       "quote": "布莱顿已经开始讨论达达主义的末日"
+      }
+     ],
+     "uid": "ch22-s05-u02"
+    },
+    {
+     "name": "波勒·艾吕雅",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到年轻作家，有参与团体与攻击查拉的陈述。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡"
+      },
+      {
+       "line": 90,
+       "quote": "波勒·艾吕雅对查拉的身体攻击"
+      }
+     ],
+     "uid": "ch22-s05-u03"
+    },
+    {
+     "name": "菲利普·苏波特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到年轻作家，参与继承阿波利奈尔思想的团体。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "菲利普·苏波特和路易斯·阿拉贡"
+      }
+     ],
+     "uid": "ch22-s05-u04"
+    },
+    {
+     "name": "路易斯·阿拉贡",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到年轻作家，为《文学》杂志编辑之一。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "菲利普·苏波特和路易斯·阿拉贡"
+      },
+      {
+       "line": 82,
+       "quote": "毕卡比亚为阿拉贡、布莱顿和苏波特编辑的杂志"
+      }
+     ],
+     "uid": "ch22-s05-u05"
+    },
+    {
+     "name": "马塞尔·杜尚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到纽约艺术家，为达达主义运动发起者之一。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "他们追随纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚"
+      }
+     ],
+     "uid": "ch22-s05-u06"
+    },
+    {
+     "name": "曼·雷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到纽约艺术家，与达达主义发起相关。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚"
+      }
+     ],
+     "uid": "ch22-s05-u07"
+    },
+    {
+     "name": "弗朗西斯·毕卡比亚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，有出版《391》与为《文学》设计封面的陈述。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "毕卡比亚在此继续出版他的先锋派报纸《391》"
+      }
+     ],
+     "uid": "ch22-s05-u08"
+    },
+    {
+     "name": "特里斯坦·查拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到苏黎世艺术家，发起达达主义并创办期刊。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "苏黎世的特里斯坦·查拉发起的达达主义运动"
+      },
+      {
+       "line": 90,
+       "quote": "查拉试图通过创建一本新期刊《带刺的心灵》"
+      }
+     ],
+     "uid": "ch22-s05-u09"
+    },
+    {
+     "name": "达达主义",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有发起者、巴黎传播、无政治行为与衰落的实质陈述。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "苏黎世的特里斯坦·查拉发起的达达主义运动"
+      },
+      {
+       "line": 90,
+       "quote": "巴黎的达达主义成员没有政治行为"
+      }
+     ],
+     "uid": "ch22-s05-u10"
+    },
+    {
+     "name": "《391》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "毕卡比亚在巴黎继续出版的先锋派报纸。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "毕卡比亚在此继续出版他的先锋派报纸《391》"
+      }
+     ],
+     "uid": "ch22-s05-u11"
+    },
+    {
+     "name": "《达达公报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "查拉指导下出版的新杂志之一。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "出版了两本新杂志：《达达公报》和《达达电话》"
+      }
+     ],
+     "uid": "ch22-s05-u12"
+    },
+    {
+     "name": "《达达电话》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "查拉指导下出版的新杂志之一。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "《达达公报》和《达达电话》"
+      }
+     ],
+     "uid": "ch22-s05-u13"
+    },
+    {
+     "name": "《文学》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由阿拉贡等编辑、毕卡比亚设计封面的杂志。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "为阿拉贡、布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面"
+      }
+     ],
+     "uid": "ch22-s05-u14"
+    },
+    {
+     "name": "《带刺的心灵》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "查拉创建的新期刊，仅出一期并有封面设计陈述。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "查拉试图通过创建一本新期刊《带刺的心灵》"
+      },
+      {
+       "line": 86,
+       "quote": "图22.06：特里斯坦·查拉，《带刺的心灵》，封面"
+      }
+     ],
+     "uid": "ch22-s05-u15"
+    },
+    {
+     "name": "《气心》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "查拉的戏剧作品，在带刺的心灵之夜中演出。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "包括查拉的戏剧《气心》"
+      }
+     ],
+     "uid": "ch22-s05-u16"
+    },
+    {
+     "name": "伊利亚·扎达尼维奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到俄国艺术家，为活动设计海报。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "俄国人伊利亚·扎达尼维奇(Ilia Zdanevich"
+      }
+     ],
+     "uid": "ch22-s05-u17"
+    },
+    {
+     "name": "带刺的心灵之夜",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923 年组织的一次活动，有海报、戏剧与斗殴陈述。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "当他组织“带刺的心灵之夜”活动时"
+      },
+      {
+       "line": 90,
+       "quote": "被斗殴和波勒·艾吕雅对查拉的身体攻击所打乱"
+      }
+     ],
+     "uid": "ch22-s05-u18"
+    },
+    {
+     "name": "超现实主义",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由布莱顿追认的新先锋派运动，有心理与政治意义陈述。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "探索人类行为的心理与政治意义的新先锋派运动"
+      }
+     ],
+     "uid": "ch22-s05-u19"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s05-r01",
+     "subject_uid": "ch22-s05-u10",
+     "predicate": "introduced_by",
+     "object_uid": "ch22-s05-u09",
+     "direction_basis": "原文以查拉等人为达达主义运动的发起者，运动由人引入。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "特里斯坦·查拉发起的达达主义运动"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r02",
+     "subject_uid": "ch22-s05-u11",
+     "predicate": "published_by",
+     "object_uid": "ch22-s05-u08",
+     "direction_basis": "原文「毕卡比亚在此继续出版他的先锋派报纸《391》」。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "毕卡比亚在此继续出版他的先锋派报纸《391》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r03",
+     "subject_uid": "ch22-s05-u12",
+     "predicate": "published_by",
+     "object_uid": "ch22-s05-u09",
+     "direction_basis": "原文说两本新杂志在查拉指导下出版。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "在查拉的指导下，出版了两本新杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r04",
+     "subject_uid": "ch22-s05-u13",
+     "predicate": "published_by",
+     "object_uid": "ch22-s05-u09",
+     "direction_basis": "同上，《达达电话》为查拉指导下出版。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "出版了两本新杂志：《达达公报》和《达达电话》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r05",
+     "subject_uid": "ch22-s05-u15",
+     "predicate": "created_by",
+     "object_uid": "ch22-s05-u09",
+     "direction_basis": "原文「查拉试图通过创建一本新期刊」，期刊由查拉创建。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "查拉试图通过创建一本新期刊《带刺的心灵》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r06",
+     "subject_uid": "ch22-s05-u18",
+     "predicate": "created_by",
+     "object_uid": "ch22-s05-u09",
+     "direction_basis": "原文「当他组织带刺的心灵之夜活动时」，组织者为查拉。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r07",
+     "subject_uid": "ch22-s05-u16",
+     "predicate": "authored_by",
+     "object_uid": "ch22-s05-u09",
+     "direction_basis": "原文称其为「查拉的戏剧」，作者为查拉。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "包括查拉的戏剧《气心》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s05-r08",
+     "subject_uid": "ch22-s05-u17",
+     "predicate": "contributed_by",
+     "object_uid": "ch22-s05-u05",
+     "direction_basis": "原文描述该封面为毕卡比亚的双关语与图画笑料。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "他为标题做了一个双关语"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s05-f01",
+     "caption_no": "22.06",
+     "caption_line": 86,
+     "caption_quote": "图22.06：特里斯坦·查拉，《带刺的心灵》，封面，1922年。",
+     "image": "images/b28a4b16b00c34b7fd7f03f7d88a9ead763bd7ee8afe79cce7e34867724b3e67.jpg",
+     "shows": "《带刺的心灵》封面，支撑查拉以 19 世纪埃及字母与无意义印刷图案组合的封面设计陈述。",
+     "linked_uids": [
+      "ch22-s05-u15",
+      "ch22-s05-u09"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L82 末尾「一只男人的鞋底和」被图注与图版打断，L88 才接续「一只女人的鞋底凑成一对」；按转写分行照录，不拼接成一行。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "一只男人的鞋底和"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「这场第一次超现实主义的表演」是布莱顿事后的命名，原文没有给出客观判定标准，故不把超现实主义的起点当作确定事实。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "这场第一次超现实主义的表演"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s06",
+   "title": "艺术家-装饰家协会和现代艺术联盟",
+   "heading_line": 92,
+   "span": [
+    92,
+    120
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "费尔南达·戴维",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到博览会管理者，有辩护演讲与建议陈述。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "主要管理者费尔南达·戴维进行了辩护"
+      }
+     ],
+     "uid": "ch22-s06-u01"
+    },
+    {
+     "name": "艺术家-装饰家协会（SAD）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成员构成、展览评价与转向问题的组织。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "他敦促SAD的成员在未来的展览中将注意力转向“普通法国人”"
+      }
+     ],
+     "uid": "ch22-s06-u02"
+    },
+    {
+     "name": "保罗·福洛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，继续以手工艺和传统创造奢华家居。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "像保罗·福洛和毛里斯·杜弗莱纳这样的设计师"
+      }
+     ],
+     "uid": "ch22-s06-u03"
+    },
+    {
+     "name": "毛里斯·杜弗莱纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，同上继续传统奢华路线。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "像保罗·福洛和毛里斯·杜弗莱纳这样的设计师"
+      }
+     ],
+     "uid": "ch22-s06-u04"
+    },
+    {
+     "name": "罗伯特·马莱特-史提文斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，有版画集、电影道具与展厅设计陈述。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "建筑师罗伯特·马莱特-史提文斯(Robert Mallet-Stevens"
+      }
+     ],
+     "uid": "ch22-s06-u05"
+    },
+    {
+     "name": "查尔斯·伦尼·麦金托什",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，作为马莱特-史提文斯的灵感来源被点名。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "灵感来自建筑师查尔斯·伦尼·麦金托什和约瑟夫·霍夫曼"
+      }
+     ],
+     "uid": "ch22-s06-u06"
+    },
+    {
+     "name": "约瑟夫·霍夫曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，同上作为灵感来源。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "查尔斯·伦尼·麦金托什和约瑟夫·霍夫曼"
+      }
+     ],
+     "uid": "ch22-s06-u07"
+    },
+    {
+     "name": "《无情的女人》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "电影作品，有道具设计者与年份陈述。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+      }
+     ],
+     "uid": "ch22-s06-u08"
+    },
+    {
+     "name": "乔治·波切-布尔乔亚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有学习经历、材料与家具陈述。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "乔治·波切-布尔乔亚（Georges Djo-Bourgeois"
+      }
+     ],
+     "uid": "ch22-s06-u09"
+    },
+    {
+     "name": "埃莉斯·波切-布尔乔亚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，负责彩色窗帘与地毯。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "他的妻子埃莉斯·波切-布尔乔亚（不详一1986）设计的彩色窗帘和地毯"
+      }
+     ],
+     "uid": "ch22-s06-u10"
+    },
+    {
+     "name": "海伦·亨利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有抽象图案纺织品与人造纤维组合陈述。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "设计师海伦·亨利(Helène Henry，1891—1965)设计的色彩强烈"
+      }
+     ],
+     "uid": "ch22-s06-u11"
+    },
+    {
+     "name": "索妮娅·德劳内",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，有奥弗斯主义绘画与跨媒介应用陈述。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "索妮娅·德劳内（SoniaDelaunay,18851979)曾和她的丈夫"
+      }
+     ],
+     "uid": "ch22-s06-u12"
+    },
+    {
+     "name": "罗伯特·德劳内",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，与索妮娅共同创作彩色抽象画。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "丈夫罗伯特·德劳内(Robert Delaunay,18851941)一起"
+      }
+     ],
+     "uid": "ch22-s06-u13"
+    },
+    {
+     "name": "奥弗斯主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以几何形式创作彩色抽象画的主张，有别名与跨媒介应用。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "被称为“奥弗斯主义”或“同存主义”的几何形式创作彩色抽象画"
+      }
+     ],
+     "uid": "ch22-s06-u14"
+    },
+    {
+     "name": "服装设计和相配的车身",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计并用于汽车宣传的图案，图 22.07 有图证。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "她甚至在一辆汽车上用同样的色彩图案宣传她的服装设计"
+      },
+      {
+       "line": 99,
+       "quote": "图22.07：索妮娅·德劳内，服装设计和相配的车身"
+      }
+     ],
+     "uid": "ch22-s06-u15"
+    },
+    {
+     "name": "让·皮福尔卡",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到银匠与雕塑家，有器皿与比例设计陈述。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "银匠让·皮福尔卡(Jean Puiforcat, 1897—1945)"
+      }
+     ],
+     "uid": "ch22-s06-u16"
+    },
+    {
+     "name": "银质茶具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的器皿，图 22.08 标出器名与年份。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "他将新的几何形态用于水罐、茶和咖啡具以及其他家居器皿中"
+      },
+      {
+       "line": 104,
+       "quote": "图 22.08：让·皮福尔卡，银质茶具"
+      }
+     ],
+     "uid": "ch22-s06-u17"
+    },
+    {
+     "name": "《今日装饰艺术》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925 年出版的《新精神》论文合集，有论点延伸陈述。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "勒·柯布西耶出版了《今日装饰艺术》"
+      }
+     ],
+     "uid": "ch22-s06-u18"
+    },
+    {
+     "name": "艾琳·格雷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有从漆艺转向钢管家具的陈述。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "对法国的一些设计师产生了影响，如艾琳·格雷"
+      }
+     ],
+     "uid": "ch22-s06-u19"
+    },
+    {
+     "name": "钢管家具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的家具类别，有材料、可折叠与批量生产陈述。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "开始大量用钢管、玻璃等现代材料制作家具原型"
+      }
+     ],
+     "uid": "ch22-s06-u20"
+    },
+    {
+     "name": "魏森霍夫展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有地点、展陈对象与对法国设计师影响的展览。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "荷兰和德国包豪斯为魏森霍夫展设计的新钢管家具"
+      }
+     ],
+     "uid": "ch22-s06-u21"
+    },
+    {
+     "name": "米其林宝宝座椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的座椅，有软垫靠枕与商标形象模仿陈述。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "她设计的“米其林宝宝”座椅"
+      }
+     ],
+     "uid": "ch22-s06-u22"
+    },
+    {
+     "name": "现代艺术家联盟（UAM）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1929 年成立的组织，有成员、展览与立场陈述。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "组建了“现代艺术家联盟”(Union of ModernArtists）"
+      }
+     ],
+     "uid": "ch22-s06-u23"
+    },
+    {
+     "name": "国际现代建筑协会（CIAM）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名比较的组织，有年会统一立场陈述。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "他们无法像“国际现代建筑协会”（CIAM）在年会上所做的那样"
+      }
+     ],
+     "uid": "ch22-s06-u24"
+    },
+    {
+     "name": "德意志制造联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "受邀参加 1930 年沙龙展，有总监与展陈陈述。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展"
+      }
+     ],
+     "uid": "ch22-s06-u25"
+    },
+    {
+     "name": "沃尔特·格罗皮乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，被选为德意志制造联盟展览总监。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "被选为德意志制造联盟展览的总监"
+      }
+     ],
+     "uid": "ch22-s06-u26"
+    },
+    {
+     "name": "马塞尔·布劳耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到前包豪斯教员，参与展览团队。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "包括马塞尔·布劳耶、赫伯特·拜耶、拉兹洛·莫霍利纳吉"
+      }
+     ],
+     "uid": "ch22-s06-u27"
+    },
+    {
+     "name": "赫伯特·拜耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到前包豪斯教员，参与展览团队。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "马塞尔·布劳耶、赫伯特·拜耶、拉兹洛·莫霍利纳吉"
+      }
+     ],
+     "uid": "ch22-s06-u28"
+    },
+    {
+     "name": "拉兹洛·莫霍利纳吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到前包豪斯教员，参与展览团队。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "赫伯特·拜耶、拉兹洛·莫霍利纳吉在内的团队一起工作"
+      }
+     ],
+     "uid": "ch22-s06-u29"
+    },
+    {
+     "name": "1930年德意志制造联盟展厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有钢架结构、公共空间与钢管家具展陈的展厅。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "格罗皮乌斯规划了一栋包括5个房间的钢架建筑"
+      },
+      {
+       "line": 119,
+       "quote": "这个展厅几乎专门展示钢管家具"
+      }
+     ],
+     "uid": "ch22-s06-u30"
+    },
+    {
+     "name": "夏洛特·贝里安",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，有学习经历与躺椅设计陈述。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "海伦·亨利、夏洛特·贝里安、艾琳·格雷"
+      }
+     ],
+     "uid": "ch22-s06-u31"
+    },
+    {
+     "name": "躺椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的家具，图 22.09 标出三位设计者与年份。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "这款躺椅很可能是最优雅的一件家具"
+      },
+      {
+       "line": 115,
+       "quote": "图22.09：夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅"
+      }
+     ],
+     "uid": "ch22-s06-u32"
+    },
+    {
+     "name": "勒·柯布西耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，在 1925 年出版著作并参与躺椅设计。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "勒·柯布西耶出版了《今日装饰艺术》"
+      }
+     ],
+     "uid": "ch22-s06-u33"
+    },
+    {
+     "name": "皮埃尔·纳雷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，与贝里安、柯布西耶合作开发家具。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "并在那里与勒·柯布西埃和纳雷合作"
+      }
+     ],
+     "uid": "ch22-s06-u34"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s06-r01",
+     "subject_uid": "ch22-s06-u05",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s06-u06",
+     "direction_basis": "原文「灵感来自建筑师查尔斯·伦尼·麦金托什和约瑟夫·霍夫曼」。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "灵感来自建筑师查尔斯·伦尼·麦金托什"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r02",
+     "subject_uid": "ch22-s06-u05",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s06-u07",
+     "direction_basis": "同上，霍夫曼为另一位灵感来源。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "和约瑟夫·霍夫曼"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r03",
+     "subject_uid": "ch22-s06-u08",
+     "predicate": "contributed_by",
+     "object_uid": "ch22-s06-u05",
+     "direction_basis": "原文说马莱特-史提文斯与其他设计师合作设计电影道具。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "设计现代主义的道具"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r04",
+     "subject_uid": "ch22-s06-u17",
+     "predicate": "created_by",
+     "object_uid": "ch22-s06-u16",
+     "direction_basis": "原文以皮福尔卡为主语将几何形态用于器皿。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "他将新的几何形态用于水罐、茶和咖啡具"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r05",
+     "subject_uid": "ch22-s06-u18",
+     "predicate": "authored_by",
+     "object_uid": "ch22-s06-u33",
+     "direction_basis": "原文「勒·柯布西耶出版了《今日装饰艺术》」，作者为主语。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "勒·柯布西耶出版了《今日装饰艺术》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r06",
+     "subject_uid": "ch22-s06-u19",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s06-u21",
+     "direction_basis": "原文说魏森霍夫展钢管家具对格雷等法国设计师产生影响。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "对法国的一些设计师产生了影响，如艾琳·格雷"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r07",
+     "subject_uid": "ch22-s06-u23",
+     "predicate": "member_of",
+     "object_uid": "ch22-s06-u05",
+     "direction_basis": "原文列马莱特-史提文斯为联盟创始成员。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "包括罗伯特·马莱特-史提文斯"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r08",
+     "subject_uid": "ch22-s06-u23",
+     "predicate": "member_of",
+     "object_uid": "ch22-s06-u19",
+     "direction_basis": "原文列艾琳·格雷为联盟创始成员。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "海伦·亨利、夏洛特·贝里安、艾琳·格雷"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r09",
+     "subject_uid": "ch22-s06-u30",
+     "predicate": "created_by",
+     "object_uid": "ch22-s06-u26",
+     "direction_basis": "原文「格罗皮乌斯规划了一栋包括5个房间的钢架建筑」。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "格罗皮乌斯规划了一栋包括5个房间的钢架建筑"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r10",
+     "subject_uid": "ch22-s06-u30",
+     "predicate": "contains",
+     "object_uid": "ch22-s06-u20",
+     "direction_basis": "原文说该展厅几乎专门展示钢管家具。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "这个展厅几乎专门展示钢管家具"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r11",
+     "subject_uid": "ch22-s06-u32",
+     "predicate": "created_by",
+     "object_uid": "ch22-s06-u31",
+     "direction_basis": "图注列出贝里安为躺椅设计者之一。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "图22.09：夏洛特·贝里安"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r12",
+     "subject_uid": "ch22-s06-u32",
+     "predicate": "created_by",
+     "object_uid": "ch22-s06-u33",
+     "direction_basis": "图注列出勒·柯布西耶为躺椅设计者之一。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "勒·柯布西耶、皮埃尔·纳雷，躺椅"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s06-r13",
+     "subject_uid": "ch22-s06-u32",
+     "predicate": "created_by",
+     "object_uid": "ch22-s06-u34",
+     "direction_basis": "图注列出皮埃尔·纳雷为躺椅设计者之一。",
+     "evidence": [
+      {
+       "line": 115,
+       "quote": "皮埃尔·纳雷，躺椅"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s06-f01",
+     "caption_no": "22.07",
+     "caption_line": 99,
+     "caption_quote": "图22.07：索妮娅·德劳内，服装设计和相配的车身，1925年。",
+     "image": "images/e9f081790606058e53e1b095ef2e6924f75b7ee1f4e188b23f3e022f7b89b47f.jpg",
+     "shows": "服装图案与相配车身，支撑索妮娅·德劳内把彩色抽象画理念用于汽车宣传的陈述。",
+     "linked_uids": [
+      "ch22-s06-u12",
+      "ch22-s06-u15"
+     ]
+    },
+    {
+     "fid": "ch22-s06-f02",
+     "caption_no": "22.08",
+     "caption_line": 104,
+     "caption_quote": "图 22.08：让·皮福尔卡，银质茶具，1925年。",
+     "image": "images/d20011c6f3edc78ceb87173509b2057cb48991da14283e5c428c6819b85267f1.jpg",
+     "shows": "银质茶具实物，支撑皮福尔卡把几何形态与黄金分割用于家居器皿的陈述。",
+     "linked_uids": [
+      "ch22-s06-u16",
+      "ch22-s06-u17"
+     ]
+    },
+    {
+     "fid": "ch22-s06-f03",
+     "caption_no": "22.09",
+     "caption_line": 115,
+     "caption_quote": "图22.09：夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年。",
+     "image": "images/5b4253ede66951020b95455d605af9336fbd29af8a98d31bbb7a73f77cf6c628.jpg",
+     "shows": "躺椅实物，支撑贝里安、柯布西耶与纳雷合作开发可弯曲钢框家具的陈述。",
+     "linked_uids": [
+      "ch22-s06-u31",
+      "ch22-s06-u33",
+      "ch22-s06-u34"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "索妮娅·德劳内生卒年在转写中作「SoniaDelaunay,18851979」，姓名与年份之间缺分隔符；照录不改。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "索妮娅·德劳内（SoniaDelaunay,18851979)"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「这款躺椅很可能是最优雅的一件家具」是评价性措辞，带有「很可能」的不确定语气，不作为可核验属性。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "这款躺椅很可能是最优雅的一件家具"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「奥弗斯主义」既是着色抽象画的风格主张又是相关作品群的名称，观念与文化两可；按可下定义的主张登记为观念。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "被称为“奥弗斯主义”或“同存主义”的几何形式创作彩色抽象画"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s07",
+   "title": "家居艺术沙龙",
+   "heading_line": 121,
+   "span": [
+    121,
+    135
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "家居艺术沙龙",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923 年成立，有大批量制造家居用品的展览宗旨。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1923年年度“家居艺术沙龙”成立"
+      },
+      {
+       "line": 128,
+       "quote": "沙龙通过举办论坛"
+      }
+     ],
+     "uid": "ch22-s07-u01"
+    },
+    {
+     "name": "朱勒斯 - 路易斯·布莱顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到创建者，有办公室任职与办展目的陈述。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "沙龙的创建者是朱勒斯 - 路易斯·布莱顿（Jules-Louis Breton"
+      }
+     ],
+     "uid": "ch22-s07-u02"
+    },
+    {
+     "name": "法国国家科学与工业研究和发明办公室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的国家机构，布莱顿为其创建者和第一任总监。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "他是法国国家科学与工业研究和发明办公室的创建者和第一任总监"
+      }
+     ],
+     "uid": "ch22-s07-u03"
+    },
+    {
+     "name": "马丁·塞加朗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到历史学家，原文引其解释展览对象与厨房改造。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "正如历史学家马丁·塞加朗所指出的"
+      },
+      {
+       "line": 130,
+       "quote": "根据马丁·塞加朗所指出的"
+      }
+     ],
+     "uid": "ch22-s07-u04"
+    },
+    {
+     "name": "波莱特·博尼格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到协会创办者，有创办年份与宗旨陈述。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "波莱特·博尼格（生卒不详）1926年创办的“家庭组织协会”"
+      }
+     ],
+     "uid": "ch22-s07-u05"
+    },
+    {
+     "name": "家庭组织协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1926 年创办的协会，以提高家务劳动效率为目的。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1926年创办的“家庭组织协会”"
+      }
+     ],
+     "uid": "ch22-s07-u06"
+    },
+    {
+     "name": "克里斯汀·弗雷德里克斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到美国对应组织代表人物，被原文作功能类比。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "美国的克里斯汀·弗雷德里克斯和其他地方的相似组织"
+      }
+     ],
+     "uid": "ch22-s07-u07"
+    },
+    {
+     "name": "弗朗西斯·伯纳德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到平面设计师，创作沙龙年度海报与标志。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "弗朗西斯·伯纳德(Francis Bernard，19001979)"
+      },
+      {
+       "line": 132,
+       "quote": "伯纳德为1930年展览的海报创作了沙龙标志"
+      }
+     ],
+     "uid": "ch22-s07-u08"
+    },
+    {
+     "name": "雅克·内森 - 加拉蒙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到创始平面设计师之一。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "雅克·内森 - 加拉蒙(Jacques Nathan-Garamond"
+      }
+     ],
+     "uid": "ch22-s07-u09"
+    },
+    {
+     "name": "让·卡吕",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到创始平面设计师之一。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "或让·卡吕（Jean Carlu， 19001997)"
+      }
+     ],
+     "uid": "ch22-s07-u10"
+    },
+    {
+     "name": "机械玛丽",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被创作的海报标志，含齿轮中的女性形象并有象征陈述。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "这个标志被称为“机械玛丽”"
+      }
+     ],
+     "uid": "ch22-s07-u11"
+    },
+    {
+     "name": "现代艺术联盟（UAM）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由退出 SAD 的设计师组成，在沙龙举办特展。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "许多从SAD退出的设计师组成的“现代艺术联盟”"
+      }
+     ],
+     "uid": "ch22-s07-u12"
+    },
+    {
+     "name": "第七届家居艺术沙龙海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930 年展览海报，图 22.10 标出作者与名称。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "图22.10：弗朗西斯·伯纳德，第七届家居艺术沙龙，海报"
+      }
+     ],
+     "uid": "ch22-s07-u13"
+    },
+    {
+     "name": "家庭住宅装修比赛",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930 年沙龙举办的比赛，有年份与主题陈述。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "1930年的沙龙举办了一场家庭住宅装修比赛"
+      }
+     ],
+     "uid": "ch22-s07-u14"
+    },
+    {
+     "name": "法国厨房",
+     "type": "地点",
+     "type_id": "place",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可说「在厨房之内」的家庭空间，有被改造为分离空间的陈述。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "法国厨房被重新改造为分离的空间"
+      }
+     ],
+     "uid": "ch22-s07-u15"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s07-r01",
+     "subject_uid": "ch22-s07-u01",
+     "predicate": "created_by",
+     "object_uid": "ch22-s07-u02",
+     "direction_basis": "原文「沙龙的创建者是布莱顿」，创建者为主语。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "沙龙的创建者是朱勒斯 - 路易斯·布莱顿"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s07-r02",
+     "subject_uid": "ch22-s07-u03",
+     "predicate": "created_by",
+     "object_uid": "ch22-s07-u02",
+     "direction_basis": "原文说布莱顿是办公室的创建者和第一任总监。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "他是法国国家科学与工业研究和发明办公室的创建者和第一任总监"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s07-r03",
+     "subject_uid": "ch22-s07-u06",
+     "predicate": "created_by",
+     "object_uid": "ch22-s07-u05",
+     "direction_basis": "原文「波莱特·博尼格1926年创办的家庭组织协会」。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1926年创办的“家庭组织协会”"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s07-r04",
+     "subject_uid": "ch22-s07-u13",
+     "predicate": "created_by",
+     "object_uid": "ch22-s07-u08",
+     "direction_basis": "图注直接标明海报作者为伯纳德。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "图22.10：弗朗西斯·伯纳德"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s07-r05",
+     "subject_uid": "ch22-s07-u11",
+     "predicate": "part_of",
+     "object_uid": "ch22-s07-u13",
+     "direction_basis": "原文「为1930年展览的海报创作了沙龙标志」，标志属于海报。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "伯纳德为1930年展览的海报创作了沙龙标志"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s07-r06",
+     "subject_uid": "ch22-s07-u14",
+     "predicate": "hosted_by",
+     "object_uid": "ch22-s07-u01",
+     "direction_basis": "原文「1930年的沙龙举办了一场家庭住宅装修比赛」。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "1930年的沙龙举办了一场家庭住宅装修比赛"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s07-r07",
+     "subject_uid": "ch22-s07-u12",
+     "predicate": "hosted_by",
+     "object_uid": "ch22-s07-u01",
+     "direction_basis": "原文说现代艺术联盟在沙龙举办作品特展。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "在沙龙举办了一次作品特展"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s07-f01",
+     "caption_no": "22.10",
+     "caption_line": 126,
+     "caption_quote": "图22.10：弗朗西斯·伯纳德，第七届家居艺术沙龙，海报，1930年。",
+     "image": "images/1afac08d07118b01a7736d9235f3dd195d0c655124291af240819a4e1eed29d3.jpg",
+     "shows": "第七届家居艺术沙龙海报，支撑伯纳德以齿轮中的女性形象创作沙龙标志的陈述。",
+     "linked_uids": [
+      "ch22-s07-u08",
+      "ch22-s07-u13"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「家庭组织协会」有创办人与宗旨，但成员与组织边界未展开；机构与观念两可，按可指认的组织登记。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1926年创办的“家庭组织协会”"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「作用与德意志制造联盟类似」是比较性判断，原文未给出制度对等的证据，故只作疑点记录。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "作用与德意志制造联盟类似"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s08",
+   "title": "火车、汽车和飞机",
+   "heading_line": 136,
+   "span": [
+    136,
+    179
+   ],
+   "read": {
+    "paragraphs_read": 18,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "拉乌尔·多特里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到火车工程师，有委托与铁路设计项目陈述。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "拉乌尔·多特里(Raoul Dautry, 18801951）"
+      }
+     ],
+     "uid": "ch22-s08-u01"
+    },
+    {
+     "name": "法国国家铁路",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的铁路机构，有多特里与帕孔的设计项目。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "为法国国家铁路所做的火车设计"
+      }
+     ],
+     "uid": "ch22-s08-u02"
+    },
+    {
+     "name": "亨利·帕孔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师和设计师，负责机车、车厢与车站设计。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "委托建筑师和设计师亨利·帕孔（HenrPacon，1882—1946）监督"
+      }
+     ],
+     "uid": "ch22-s08-u03"
+    },
+    {
+     "name": "A.M.卡桑德拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，受聘宣传铁路并创作经典海报。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "聘请了知名海报设计师A.M.卡桑德拉"
+      }
+     ],
+     "uid": "ch22-s08-u04"
+    },
+    {
+     "name": "《北线快车》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卡桑德拉为铁路设计的海报之一，有核心作用陈述。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "如《北线快车》《北部之星》和《蓝鸟》都起到了核心作用"
+      }
+     ],
+     "uid": "ch22-s08-u05"
+    },
+    {
+     "name": "241-101Etat火车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被重新设计的火车，有年份与模板地位陈述。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "帕孔重新设计了1931年到1932年的241-101Etat火车"
+      }
+     ],
+     "uid": "ch22-s08-u06"
+    },
+    {
+     "name": "标致公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "主要汽车制造商，有历史转向、外部设计师与车型陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "主要制造商有标致公司、雷诺和雪铁龙"
+      },
+      {
+       "line": 142,
+       "quote": "1900年标致公司已经成为法国领先的汽车制造商"
+      }
+     ],
+     "uid": "ch22-s08-u07"
+    },
+    {
+     "name": "雷诺",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "主要汽车制造商，有车型、销量与 4CV 原型陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "主要制造商有标致公司、雷诺和雪铁龙"
+      }
+     ],
+     "uid": "ch22-s08-u08"
+    },
+    {
+     "name": "雪铁龙",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "主要汽车制造商，有流水线模式、C 型车与 7 型车陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "主要制造商有标致公司、雷诺和雪铁龙"
+      }
+     ],
+     "uid": "ch22-s08-u09"
+    },
+    {
+     "name": "阿尔芒·标致",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到企业人物，有转向戴姆勒内燃机的陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "阿尔芒·标致积极转向戴姆勒内燃机的制造"
+      }
+     ],
+     "uid": "ch22-s08-u10"
+    },
+    {
+     "name": "埃托雷·布加蒂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到外部设计师，设计「宝贝」汽车第一版。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "意大利的埃托雷·布加蒂（Ettore Bugatti,1881—1947）"
+      }
+     ],
+     "uid": "ch22-s08-u11"
+    },
+    {
+     "name": "“宝贝”汽车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的汽车，有年份、车身与产量陈述。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "布加蒂的设计的“宝贝”汽车的第一版在1905年完成"
+      },
+      {
+       "line": 142,
+       "quote": "在之后的几年中一共生产了10万辆"
+      }
+     ],
+     "uid": "ch22-s08-u12"
+    },
+    {
+     "name": "马塞尔·普尔图",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到车身设计师，设计日食401并参与制造。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "首席设计师马塞尔·普尔图(Marcel Pourtout"
+      }
+     ],
+     "uid": "ch22-s08-u13"
+    },
+    {
+     "name": "标致“日食401”",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的汽车，有可伸缩硬顶与图 22.11 图证。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "具有世界第一款可伸缩的硬质顶棚"
+      },
+      {
+       "line": 147,
+       "quote": "图22.11：马塞尔·普尔图，标致“日食401”"
+      }
+     ],
+     "uid": "ch22-s08-u14"
+    },
+    {
+     "name": "乔治·波林",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到牙科技师与发明者，发明可伸缩顶棚。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "由一位牙科技师乔治·波林（Georges Paulin,1902—1942)发明"
+      }
+     ],
+     "uid": "ch22-s08-u15"
+    },
+    {
+     "name": "约瑟夫·菲戈尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到车身制造商，有设计特征与称号陈述。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "约瑟夫·菲戈尼（Joseph Figoni，1894—不详）"
+      }
+     ],
+     "uid": "ch22-s08-u16"
+    },
+    {
+     "name": "让·安捷尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到法国工程师，参与空气动力学车身设计。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "法国工程师让·安捷尔（Jean Andreau，18901953)"
+      }
+     ],
+     "uid": "ch22-s08-u17"
+    },
+    {
+     "name": "标致402",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的汽车，有流线型、盾牌护罩与索肖火箭系列陈述。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "在“标致402”上推出了它的第一款空气动力学车身设计"
+      },
+      {
+       "line": 151,
+       "quote": "标致402具有流畅的线条和圆润的盾牌形护罩"
+      }
+     ],
+     "uid": "ch22-s08-u18"
+    },
+    {
+     "name": "克莱斯勒“气流”",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被比较的美国车型，有弧形前端与影响陈述。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "深受1934年克莱斯勒的“气流”轿车的影响"
+      }
+     ],
+     "uid": "ch22-s08-u19"
+    },
+    {
+     "name": "路易斯·雷诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到企业人物，有推出车型与参观柏林陈述。",
+     "evidence": [
+      {
+       "line": 155,
+       "quote": "路易斯·雷诺在巴黎车展上推出了他的两款新车"
+      }
+     ],
+     "uid": "ch22-s08-u20"
+    },
+    {
+     "name": "雷诺NN",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的汽车，以弧形引擎盖和不出故障闻名。",
+     "evidence": [
+      {
+       "line": 155,
+       "quote": "带有弧形的引擎盖的雷诺NN作为一款从不出故障的车而闻名"
+      }
+     ],
+     "uid": "ch22-s08-u21"
+    },
+    {
+     "name": "“4CV”",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的小型经济车原型，有年份与投产延迟陈述。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "称之为“4CV”，但这款汽车直到1946年战争结束才投入生产"
+      }
+     ],
+     "uid": "ch22-s08-u22"
+    },
+    {
+     "name": "安德烈·雪铁龙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到机械工程师，参观福特工厂并推出 A 型车。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "机械工程师安德烈·雪铁龙（Andrè Citroēn，1878—1935)"
+      }
+     ],
+     "uid": "ch22-s08-u23"
+    },
+    {
+     "name": "雪铁龙A型车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被推出的汽车，有年份与流水线制造推测陈述。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "1919年他推出了自己的A型车"
+      },
+      {
+       "line": 161,
+       "quote": "雪铁龙A型车可能是欧洲第一辆流水线制造的汽车"
+      }
+     ],
+     "uid": "ch22-s08-u24"
+    },
+    {
+     "name": "雪铁龙C型车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的小型两座车，有设计者、市场与尖尾造型陈述。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "雪铁龙推出了C型车"
+      },
+      {
+       "line": 161,
+       "quote": "因为车身的尖尾部，它也被称为“母鸡的后背”"
+      }
+     ],
+     "uid": "ch22-s08-u25"
+    },
+    {
+     "name": "弗拉米尼奥·贝托尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到意大利设计师，加入雪铁龙并设计车身。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "弗拉米尼奥·贝托尼(Flaminio Bertoni,1903—1964）"
+      }
+     ],
+     "uid": "ch22-s08-u26"
+    },
+    {
+     "name": "雪铁龙7型车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被开发的流线型轿车，有液压制动器与全金属车身陈述。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "开发一款新的更具流线型的7型车"
+      },
+      {
+       "line": 168,
+       "quote": "全金属车身使它比大多数制造商制造的部分木质的汽车更轻"
+      }
+     ],
+     "uid": "ch22-s08-u27"
+    },
+    {
+     "name": "米其林公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "收购雪铁龙并接管管理的轮胎制造商。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "雪铁龙公司被轮胎制造商米其林公司收购"
+      }
+     ],
+     "uid": "ch22-s08-u28"
+    },
+    {
+     "name": "2CV",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的微型车，有竞争对象、设计者与原型状态陈述。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "雪铁龙这款车被称为2CV或“两匹马力”"
+      }
+     ],
+     "uid": "ch22-s08-u29"
+    },
+    {
+     "name": "法国航空",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1933 年由五家航空公司组成的乘用飞机公司。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "五家法国航空公司联合起来组成法国航空"
+      }
+     ],
+     "uid": "ch22-s08-u30"
+    },
+    {
+     "name": "马塞尔·布洛克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到航空工程师，有螺旋桨、飞机与MB系列陈述。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "航空工程师马塞尔·布洛克(Marcel Bloch, 1892—1986)"
+      }
+     ],
+     "uid": "ch22-s08-u31"
+    },
+    {
+     "name": "亨利·波泰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到航空工程师，有合作与公司飞机陈述。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "亨利·波泰（HenriPotez，1891一1981)"
+      }
+     ],
+     "uid": "ch22-s08-u32"
+    },
+    {
+     "name": "路易斯-查尔斯·宝玑",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到电气工程师，有飞机制造与旋翼机实验陈述。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "电气工程师路易斯-查尔斯·宝玑（Louis-CharlesBréguet"
+      }
+     ],
+     "uid": "ch22-s08-u33"
+    },
+    {
+     "name": "旋翼机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的直升机原型，有年份与后来重启的陈述。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "他设计了一款直升机的原型机旋翼机"
+      }
+     ],
+     "uid": "ch22-s08-u34"
+    },
+    {
+     "name": "航空快运公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "宝玑 1919 年成立的商用飞机公司，后成为法国航空一部分。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "成立了一家商用飞机公司“航空快运公司”"
+      }
+     ],
+     "uid": "ch22-s08-u35"
+    },
+    {
+     "name": "“伊莱尔”螺旋桨",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的螺旋桨，有改进、命名与销售成功陈述。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "他称之为“伊莱尔”"
+      }
+     ],
+     "uid": "ch22-s08-u36"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s08-r01",
+     "subject_uid": "ch22-s08-u01",
+     "predicate": "associated_institution",
+     "object_uid": "ch22-s08-u02",
+     "direction_basis": "原文「为法国国家铁路所做的火车设计」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "为法国国家铁路所做的火车设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r02",
+     "subject_uid": "ch22-s08-u03",
+     "predicate": "commissioned_by",
+     "object_uid": "ch22-s08-u01",
+     "direction_basis": "原文「多特里委托建筑师和设计师亨利·帕孔」，受委托者为主语。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "他1926年委托建筑师和设计师亨利·帕孔"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r03",
+     "subject_uid": "ch22-s08-u05",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u04",
+     "direction_basis": "原文「卡桑德拉为某些火车和铁路设计的经典海报」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "卡桑德拉为某些火车和铁路设计的经典海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r04",
+     "subject_uid": "ch22-s08-u06",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u03",
+     "direction_basis": "原文说帕孔重新设计了241-101Etat火车。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "帕孔重新设计了1931年到1932年的241-101Etat火车"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r05",
+     "subject_uid": "ch22-s08-u12",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u11",
+     "direction_basis": "原文「布加蒂的设计的宝贝汽车的第一版」。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "布加蒂的设计的“宝贝”汽车的第一版在1905年完成"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r06",
+     "subject_uid": "ch22-s08-u14",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u13",
+     "direction_basis": "原文说日食401的车身由马塞尔·普尔图设计。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "首席设计师马塞尔·普尔图(Marcel Pourtout"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r07",
+     "subject_uid": "ch22-s08-u14",
+     "predicate": "derived_from",
+     "object_uid": "ch22-s08-u15",
+     "direction_basis": "可伸缩顶棚由波林发明，构成日食401的关键结构。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "这个顶棚由一位牙科技师乔治·波林"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r08",
+     "subject_uid": "ch22-s08-u18",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s08-u19",
+     "direction_basis": "原文说托马斯深受克莱斯勒气流轿车影响。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "托马斯更大可能深受1934年克莱斯勒的“气流”轿车的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r09",
+     "subject_uid": "ch22-s08-u24",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u23",
+     "direction_basis": "原文「1919年他推出了自己的A型车」，主语为安德烈·雪铁龙。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "1919年他推出了自己的A型车"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r10",
+     "subject_uid": "ch22-s08-u25",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u09",
+     "direction_basis": "原文「雪铁龙推出了C型车」，公司为推出方。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "雪铁龙推出了C型车"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r11",
+     "subject_uid": "ch22-s08-u27",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u26",
+     "direction_basis": "原文说这款车的设计师是贝托尼，设计者为贝托尼。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "这款车的设计师是意大利人弗拉米尼奥·贝托尼"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r12",
+     "subject_uid": "ch22-s08-u34",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u33",
+     "direction_basis": "原文「他设计了一款直升机的原型机旋翼机」。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "他设计了一款直升机的原型机旋翼机"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s08-r13",
+     "subject_uid": "ch22-s08-u35",
+     "predicate": "created_by",
+     "object_uid": "ch22-s08-u33",
+     "direction_basis": "原文「1919年他成立了一家商用飞机公司航空快运公司」。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "1919年他成立了一家商用飞机公司“航空快运公司”"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s08-f01",
+     "caption_no": "22.11",
+     "caption_line": 147,
+     "caption_quote": "图22.11：马塞尔·普尔图，标致“日食401”，1934年。版权信息：Peoge of Archives.",
+     "image": "images/e4eaf81af1eb99c493f098b6ab1cf7890b549e4a6f55ffd19ca61dc34620f63e.jpg",
+     "shows": "标致日食401及其可伸缩硬顶，支撑普尔图设计、波林发明顶棚的陈述。",
+     "linked_uids": [
+      "ch22-s08-u13",
+      "ch22-s08-u14"
+     ]
+    },
+    {
+     "fid": "ch22-s08-f02",
+     "caption_no": "22.12",
+     "caption_line": 164,
+     "caption_quote": "图 22.12：雪铁龙 5CV，C 型，跑车，1924 年。版权信息：Shannons Aoctions Ltd.",
+     "image": "images/9d344f6fea7d484b9b6659637175aadaf9f593b4b73d01f5bd8383d0e6e04617.jpg",
+     "shows": "雪铁龙 5CV C 型跑车，支撑 C 型车面向妇女、容易驾驶与尖尾造型的陈述。",
+     "linked_uids": [
+      "ch22-s08-u09",
+      "ch22-s08-u25"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "帕孔姓名括注在转写中作「HenrPacon」，缺姓氏中的空格与转写字符；图注版权行也有「Peoge of Archives」拼写异常，均照录。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "亨利·帕孔（HenrPacon，1882—1946）"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「被誉为最伟大的汽车造型师」是原文引述的声誉评价，不作为可核验的设计事实。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "菲戈尼被誉为“最伟大的汽车造型师”"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「法国航空」在原文既是五家公司联合组成的实体，又承担国家乘用飞机公司职能；机构与政治主体两可，按可指认组织登记为机构。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "五家法国航空公司联合起来组成法国航空"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s09",
+   "title": "国际殖民地展览",
+   "heading_line": 180,
+   "span": [
+    180,
+    192
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "国际殖民地展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931 年在巴黎举办，有展品来源与展示目的陈述。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "1931年“国际殖民地展”举办前"
+      },
+      {
+       "line": 182,
+       "quote": "将整个帝国的代表物品带到巴黎"
+      }
+     ],
+     "uid": "ch22-s09-u01"
+    },
+    {
+     "name": "马赛展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1906 至 1922 年在马赛举办过多次展览，作为前史被点名。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "1906年到1922年曾在马赛举办过其他几次展览"
+      }
+     ],
+     "uid": "ch22-s09-u02"
+    },
+    {
+     "name": "教化使命",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文明示政府目的：把帝国外来人转变为良好的法国人。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "政府的教化使命，即将这个帝国的外来人转变为良好的法国人"
+      }
+     ],
+     "uid": "ch22-s09-u03"
+    },
+    {
+     "name": "让·维克多·德默尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，展览海报由其设计。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "展览海报由艺术家让-维克多·德默尔（生卒不详）设计"
+      }
+     ],
+     "uid": "ch22-s09-u04"
+    },
+    {
+     "name": "国际殖民地展海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的海报，图 22.13 标出作者与年份。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "图 22.13：让·维克多·德默尔，国际殖民地展海报"
+      }
+     ],
+     "uid": "ch22-s09-u05"
+    },
+    {
+     "name": "西非展厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "展览中的展厅，有法国建筑师、木质结构与茅草陈述。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "西非展厅强化了原始风格的刻板形象"
+      },
+      {
+       "line": 189,
+       "quote": "展厅由法国建筑师设计"
+      }
+     ],
+     "uid": "ch22-s09-u06"
+    },
+    {
+     "name": "北非工艺品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被展出的地毯、铜装饰品与手工皮革类别。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "特别是北非的地毯、铜装饰品和手工皮革"
+      }
+     ],
+     "uid": "ch22-s09-u07"
+    },
+    {
+     "name": "柬埔寨吴哥窑的复制品",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "展览中最令人印象深刻的复制建筑，有建造者陈述。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "最令人印象深刻的是柬埔寨吴哥窑的复制品"
+      }
+     ],
+     "uid": "ch22-s09-u08"
+    },
+    {
+     "name": "法国建筑公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由查尔斯和加布里埃尔·布兰奇经营，建造吴哥窑复制品。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的"
+      }
+     ],
+     "uid": "ch22-s09-u09"
+    },
+    {
+     "name": "立体模型",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的展览模型，用于说明法国文化影响与本地生活。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "说明法国文化影响的立体模型"
+      },
+      {
+       "line": 191,
+       "quote": "通过乐观的图表和立体模型"
+      }
+     ],
+     "uid": "ch22-s09-u10"
+    },
+    {
+     "name": "法国公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "控制殖民地农业与原材料提取物的公司集合。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "法国公司控制了这些殖民地的许多农业和原材料提取物"
+      }
+     ],
+     "uid": "ch22-s09-u11"
+    },
+    {
+     "name": "本土建筑",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "展览中展示的非洲、近东、远东与太平洋人民的建筑。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "展示了生活在非洲、近东、远东以及太平洋国家的人民的本土建筑"
+      }
+     ],
+     "uid": "ch22-s09-u12"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s09-r01",
+     "subject_uid": "ch22-s09-u05",
+     "predicate": "created_by",
+     "object_uid": "ch22-s09-u04",
+     "direction_basis": "原文「展览海报由艺术家让-维克多·德默尔设计」。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "展览海报由艺术家让-维克多·德默尔"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s09-r02",
+     "subject_uid": "ch22-s09-u08",
+     "predicate": "created_by",
+     "object_uid": "ch22-s09-u09",
+     "direction_basis": "原文说吴哥窑的复制品由法国建筑公司建造。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "“法国建筑公司”建造的"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s09-r03",
+     "subject_uid": "ch22-s09-u06",
+     "predicate": "part_of",
+     "object_uid": "ch22-s09-u01",
+     "direction_basis": "西非展厅是国际殖民地展中的展厅，整体/部分明确。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "西非展厅强化了原始风格的刻板形象"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s09-r04",
+     "subject_uid": "ch22-s09-u10",
+     "predicate": "visualizes",
+     "object_uid": "ch22-s09-u03",
+     "direction_basis": "原文「试图展现法国的文化教化正在发挥作用」借助图表与立体模型。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "通过乐观的图表和立体模型"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s09-f01",
+     "caption_no": "22.13",
+     "caption_line": 185,
+     "caption_quote": "图 22.13：让·维克多·德默尔，国际殖民地展海报，1931 年。 版权信息:Bibliotheque Historique de la Ville de Paris, France/Archives Charmet/ Bridgeman Images.",
+     "image": "images/2d95dc7c88bbaa0ea2c62d21e6c0b42169332f53274b6babad224737abd9f945.jpg",
+     "shows": "国际殖民地展海报描绘头巾、裸身、苦力帽与美国印第安人形象，支撑异国情调团结效忠法国的陈述。",
+     "linked_uids": [
+      "ch22-s09-u04",
+      "ch22-s09-u05",
+      "ch22-s09-u01"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "「教化使命」是展览组织者的自我叙述，原文同时指出其刻板化展示；不把这种使命当成客观效果。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "政府的教化使命，即将这个帝国的外来人转变为良好的法国人"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「法国建筑公司」既像公司名又像设计团队名，原文只给出建造行为与经营者姓名，机构边界不清。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "查尔斯和加布里埃尔·布兰奇的“法国建筑公司”"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "原文写作「柬埔寨吴哥窑」，与常见遗址名用字不同；不据外部知识改正，只照录并保留疑点。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "柬埔寨吴哥窑的复制品"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s10",
+   "title": "海洋大客轮",
+   "heading_line": 193,
+   "span": [
+    193,
+    212
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "保罗·艾里布",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家和设计师，有文章发表与观点陈述。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "艺术家和设计师保罗·艾里布(PaulIribe, 1883—1935)"
+      }
+     ],
+     "uid": "ch22-s10-u01"
+    },
+    {
+     "name": "《利润与损失》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931 年发表的文章，有机器摧毁装饰艺术的论点。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "发表了一篇文章《利润与损失》"
+      }
+     ],
+     "uid": "ch22-s10-u02"
+    },
+    {
+     "name": "包豪斯宣言",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919 年文件，被艾里布回应并按其主张反对标准化。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "艾里布对1919年的包豪斯宣言做出了一种奇怪的回应"
+      }
+     ],
+     "uid": "ch22-s10-u03"
+    },
+    {
+     "name": "标准化和个性化",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被艾里布用作二选一的表述，有经济成功判断。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "选择在于“标准化和个性化”"
+      }
+     ],
+     "uid": "ch22-s10-u04"
+    },
+    {
+     "name": "德意志制造联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被艾里布批评为毒害法国装饰艺术的德国组织。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "尤其是德意志制造联盟和勒·柯布西耶"
+      }
+     ],
+     "uid": "ch22-s10-u05"
+    },
+    {
+     "name": "跨大西洋总公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "运营法国客轮船队，是装饰艺术主要赞助者。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "装饰艺术的主要赞助者是“跨大西洋总公司”"
+      }
+     ],
+     "uid": "ch22-s10-u06"
+    },
+    {
+     "name": "约翰·达尔·皮亚斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到公司总裁，受博览会影响决定造新船。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "总裁约翰·达尔·皮亚斯受1925年装饰艺术博览会的影响"
+      }
+     ],
+     "uid": "ch22-s10-u07"
+    },
+    {
+     "name": "“法兰西”号",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的轮船，有启用年份、室内材料与参与工作室陈述。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "决定造一艘新船“法兰西”号"
+      },
+      {
+       "line": 199,
+       "quote": "“法兰西”号1927年启用"
+      }
+     ],
+     "uid": "ch22-s10-u08"
+    },
+    {
+     "name": "布鲁诺·保罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到德国设计师，在北德劳埃德等轮船上做过类似尝试。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "如布鲁诺·保罗之类的德国设计师"
+      }
+     ],
+     "uid": "ch22-s10-u09"
+    },
+    {
+     "name": "“诺曼底”号",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的客轮，有结构创新、室内设计与报废陈述。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "跨大西洋总公司建造了“诺曼底”号"
+      },
+      {
+       "line": 207,
+       "quote": "1946年跨大西洋总公司决定报废“诺曼底”号"
+      }
+     ],
+     "uid": "ch22-s10-u10"
+    },
+    {
+     "name": "弗拉迪米尔·亚克维奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到船舶建筑师，设计船体与水下球首。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "设 计 的两端狭窄的船体和水下的球首"
+      }
+     ],
+     "uid": "ch22-s10-u11"
+    },
+    {
+     "name": "“诺曼底”号宣传海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卡桑德拉设计的海报，用于展现轮船造型。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "“诺曼底”号优雅的造型被 A.M. 卡桑德拉设计的宣传海报充分展现出来"
+      }
+     ],
+     "uid": "ch22-s10-u12"
+    },
+    {
+     "name": "工作项目部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "罗斯福的项目部，被用作政府资助艺术的功能类比。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "富兰克林·德拉诺·罗斯福的“工作项目部”"
+      }
+     ],
+     "uid": "ch22-s10-u13"
+    },
+    {
+     "name": "罗杰-亨利·艾斯珀特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，设计“诺曼底”号主沙龙。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "建筑师罗杰-亨利·艾斯珀特(Roger-Henri Expert"
+      }
+     ],
+     "uid": "ch22-s10-u14"
+    },
+    {
+     "name": "主沙龙",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "“诺曼底”号内的设计空间，有挂毯、玻璃板与漆艺面板陈述。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "设计了主沙龙，里面装饰着黑色和金色挂毯"
+      },
+      {
+       "line": 211,
+       "quote": "“诺曼底”号宏伟的主沙龙"
+      }
+     ],
+     "uid": "ch22-s10-u15"
+    },
+    {
+     "name": "尚·杜帕",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，制作主沙龙的镀银玻璃板与装饰面板。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "尚·杜帕制作的镀银玻璃板"
+      }
+     ],
+     "uid": "ch22-s10-u16"
+    },
+    {
+     "name": "皮埃尔·帕图",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到主设计师，与帕孔共同设计等候大厅。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "由法国国家铁路的主设计师皮埃尔·帕图和亨利·帕孔设计"
+      }
+     ],
+     "uid": "ch22-s10-u17"
+    },
+    {
+     "name": "亨利·帕孔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到主设计师，与帕图共同设计等候大厅。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "皮埃尔·帕图和亨利·帕孔设计"
+      }
+     ],
+     "uid": "ch22-s10-u18"
+    },
+    {
+     "name": "晚宴厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "船内巨大空间，有三层甲板高度与玻璃幕墙陈述。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "激动人心的晚宴厅高度等于三层甲板"
+      }
+     ],
+     "uid": "ch22-s10-u19"
+    },
+    {
+     "name": "玻璃幕墙",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "12 面被点亮的幕墙，形成非直射光照。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "12面巨大的玻璃幕墙，它从里面被点亮"
+      }
+     ],
+     "uid": "ch22-s10-u20"
+    },
+    {
+     "name": "美国海军",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1940 年后截获轮船并改为运兵舰的国家军事机构。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "美国海军截获了这艘船，将它改为运兵舰"
+      }
+     ],
+     "uid": "ch22-s10-u21"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s10-r01",
+     "subject_uid": "ch22-s10-u02",
+     "predicate": "authored_by",
+     "object_uid": "ch22-s10-u01",
+     "direction_basis": "原文「保罗·艾里布发表了一篇文章《利润与损失》」。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "发表了一篇文章《利润与损失》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r02",
+     "subject_uid": "ch22-s10-u08",
+     "predicate": "commissioned_by",
+     "object_uid": "ch22-s10-u06",
+     "direction_basis": "原文说跨大西洋总公司决定造一艘新船。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "决定造一艘新船“法兰西”号"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r03",
+     "subject_uid": "ch22-s10-u10",
+     "predicate": "commissioned_by",
+     "object_uid": "ch22-s10-u06",
+     "direction_basis": "原文「跨大西洋总公司建造了诺曼底号」。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "跨大西洋总公司建造了“诺曼底”号"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r04",
+     "subject_uid": "ch22-s10-u10",
+     "predicate": "contributed_by",
+     "object_uid": "ch22-s10-u11",
+     "direction_basis": "原文说亚克维奇设计了船体与水下球首。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "设 计 的两端狭窄的船体和水下的球首"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r05",
+     "subject_uid": "ch22-s10-u12",
+     "predicate": "visualizes",
+     "object_uid": "ch22-s10-u10",
+     "direction_basis": "原文说宣传海报充分展现诺曼底号的优雅造型。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "优雅的造型被 A.M. 卡桑德拉设计的宣传海报充分展现出来"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r06",
+     "subject_uid": "ch22-s10-u15",
+     "predicate": "created_by",
+     "object_uid": "ch22-s10-u14",
+     "direction_basis": "原文「艾斯珀特设计了主沙龙，里面装饰着黑色和金色挂毯」。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "设计了主沙龙，里面装饰着黑色和金色挂毯"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r07",
+     "subject_uid": "ch22-s10-u19",
+     "predicate": "contains",
+     "object_uid": "ch22-s10-u20",
+     "direction_basis": "原文「照亮晚宴厅的是12面巨大的玻璃幕墙」。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "照亮晚宴厅的是12面巨大的玻璃幕墙"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s10-r08",
+     "subject_uid": "ch22-s10-u07",
+     "predicate": "associated_institution",
+     "object_uid": "ch22-s10-u06",
+     "direction_basis": "原文「跨大西洋总公司的总裁约翰·达尔·皮亚斯」。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "总裁约翰·达尔·皮亚斯"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s10-f01",
+     "caption_no": "22.14",
+     "caption_line": 211,
+     "caption_quote": "图 22.14：罗杰-亨利·艾斯珀特，“诺曼底”号宏伟的主沙龙，1935年。© Bettmann/CORBIS.装饰面板由尚·杜帕设计制作，锡质花瓶由毛里斯·多拉设计制作，家具由让·M.罗思柴尔德设计制作。",
+     "image": "images/71528d30c68511e8607f49ffabde1f200619338483a3620e1652bd1874fdb7b1.jpg",
+     "shows": "诺曼底号宏伟主沙龙，支撑艾斯珀特设计、杜帕制作装饰面板与罗思柴尔德制作家具的图注信息。",
+     "linked_uids": [
+      "ch22-s10-u14",
+      "ch22-s10-u15",
+      "ch22-s10-u16"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "「有史以来最豪华的轮船」是原文的评价性总结，不是可比较核验的事实，故只记录为疑点。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "但带来了有史以来最豪华的轮船"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「跨大西洋总公司」既是商业运营主体又承担国家赞助角色，机构与政治主体两可；按可指认公司登记。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "装饰艺术的主要赞助者是“跨大西洋总公司”"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L201 「设 计 的」在转写中被空格拆开，照录不改；不把空格当成分词依据。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "设 计 的两端狭窄的船体和水下的球首"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s11",
+   "title": "1937年巴黎展",
+   "heading_line": 213,
+   "span": [
+    213,
+    218
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "1937年展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1929 年开始筹备，有政府经费与展厅规划陈述。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "当1929年人们开始计划1937年展览时"
+      },
+      {
+       "line": 215,
+       "quote": "这次政府提供了展会的主要经费支持"
+      }
+     ],
+     "uid": "ch22-s11-u01"
+    },
+    {
+     "name": "法国政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "规划展厅并提供主要经费，有展览政策陈述。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "法国政府计划用一排从现代主义风格到纪念式的古典主义风格的展厅"
+      }
+     ],
+     "uid": "ch22-s11-u02"
+    },
+    {
+     "name": "艺术家-装饰家协会（SAD）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "拥有自己的展厅并保持富裕阶层房屋传统。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "艺术家-装饰家协会拥有自己的展厅"
+      }
+     ],
+     "uid": "ch22-s11-u03"
+    },
+    {
+     "name": "现代艺术联盟（UAM）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "第一次拥有独立展厅，但内容以成员分别展出为主。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "现代艺术联盟（UAM）则是第一次有自己的展厅"
+      }
+     ],
+     "uid": "ch22-s11-u04"
+    },
+    {
+     "name": "家居艺术沙龙",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "成功宣传家居工业产品，但仍未使工业设计理念进入法国意识。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "尽管家居艺术沙龙成功地宣传了家居中的工业产品"
+      }
+     ],
+     "uid": "ch22-s11-u05"
+    },
+    {
+     "name": "工业设计",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "作为未被法国意识接纳的理念被点名。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "工业设计的理念仍然不能进入法国人的意识"
+      }
+     ],
+     "uid": "ch22-s11-u06"
+    },
+    {
+     "name": "俄罗斯展厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有建筑师、巨型雕塑与对峙位置的展厅。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan，1891—1976）设计"
+      }
+     ],
+     "uid": "ch22-s11-u07"
+    },
+    {
+     "name": "鲍里斯·艾芬",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，设计俄罗斯展厅。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "由建筑师鲍里斯·艾芬（Boris Iofan，1891—1976）设计"
+      }
+     ],
+     "uid": "ch22-s11-u08"
+    },
+    {
+     "name": "《工人和集体农场的女孩》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "雕塑作品，有作者与位于展厅顶部的陈述。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "巨型雕塑《工人和集体农场的女孩》"
+      }
+     ],
+     "uid": "ch22-s11-u09"
+    },
+    {
+     "name": "拉·穆欣娜",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到雕塑家，创作展厅顶部巨型雕塑。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "拉·穆欣娜(Vera Mukhina)的巨型雕塑"
+      }
+     ],
+     "uid": "ch22-s11-u10"
+    },
+    {
+     "name": "德国展厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有新古典主义立面、鹰与纳粹标志的展厅。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ],
+     "uid": "ch22-s11-u11"
+    },
+    {
+     "name": "阿尔伯特·斯佩尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，设计德国展厅。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ],
+     "uid": "ch22-s11-u12"
+    },
+    {
+     "name": "捷克斯洛伐克",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在该国之内」的国家，1939 年 3 月遭德国入侵。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "德国在1939年3月入侵捷克斯洛伐克"
+      }
+     ],
+     "uid": "ch22-s11-u13"
+    },
+    {
+     "name": "德国入侵捷克斯洛伐克",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有月份与参与方的历史事件。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "德国在1939年3月入侵捷克斯洛伐克"
+      }
+     ],
+     "uid": "ch22-s11-u14"
+    },
+    {
+     "name": "第二次世界大战",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出 1939 年 9 月爆发的事件。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "9月第二次世界大战爆发"
+      }
+     ],
+     "uid": "ch22-s11-u15"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s11-r01",
+     "subject_uid": "ch22-s11-u07",
+     "predicate": "created_by",
+     "object_uid": "ch22-s11-u08",
+     "direction_basis": "原文「俄罗斯展厅由建筑师鲍里斯·艾芬设计」。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s11-r02",
+     "subject_uid": "ch22-s11-u09",
+     "predicate": "created_by",
+     "object_uid": "ch22-s11-u10",
+     "direction_basis": "原文「拉·穆欣娜的巨型雕塑」，作者为穆欣娜。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "拉·穆欣娜(Vera Mukhina)的巨型雕塑"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s11-r03",
+     "subject_uid": "ch22-s11-u09",
+     "predicate": "part_of",
+     "object_uid": "ch22-s11-u07",
+     "direction_basis": "原文说展厅顶部是巨型雕塑，雕塑位于俄罗斯展厅之上。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "顶部是拉·穆欣娜"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s11-r04",
+     "subject_uid": "ch22-s11-u11",
+     "predicate": "created_by",
+     "object_uid": "ch22-s11-u12",
+     "direction_basis": "原文说德国展厅由阿尔伯特·斯佩尔设计。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s11-r05",
+     "subject_uid": "ch22-s11-u14",
+     "predicate": "occurred_at",
+     "object_uid": "ch22-s11-u13",
+     "direction_basis": "原文「德国在1939年3月入侵捷克斯洛伐克」，地点为捷克斯洛伐克。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "德国在1939年3月入侵捷克斯洛伐克"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节描述俄德展厅与雕塑的视觉对峙，但工作单没有登记任何图条目，无法核对画面。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "它们不吉利地面对面"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "德国展厅标志在转写中作纳粹“已”字标志，与常见符号写法不同；不据外部知识改写，只照录。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "纳粹“已”字标志上"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「不吉利地面对面」是叙述者的象征化判断；作为疑点记录，不把它当成建筑师的设计意图。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "它们不吉利地面对面"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s12",
+   "title": "平面设计",
+   "heading_line": 219,
+   "span": [
+    219,
+    220
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单将本节标为 empty：span [219,220] 之间没有转写正文，也没有图条目，因此不建知识元或关系。",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s13",
+   "title": "杂志和广告",
+   "heading_line": 221,
+   "span": [
+    221,
+    267
+   ],
+   "read": {
+    "paragraphs_read": 16,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "Gazette du Bon Ton",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "战前巴黎顶级时尚杂志，战后继续刊行并有停刊年份。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "Gazette du Bon Ton、Jardin desModes"
+      },
+      {
+       "line": 225,
+       "quote": "Gazette du BonTon杂志停刊"
+      }
+     ],
+     "uid": "ch22-s13-u01"
+    },
+    {
+     "name": "Jardin des Modes",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "与 Gazette 并列的战前巴黎时尚杂志。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "Gazette du Bon Ton、Jardin desModes"
+      }
+     ],
+     "uid": "ch22-s13-u02"
+    },
+    {
+     "name": "乔治·巴比尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到插画家，为战前顶级时尚杂志供稿。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "乔治·巴比尔(George Barbier, 1882—1932)"
+      }
+     ],
+     "uid": "ch22-s13-u03"
+    },
+    {
+     "name": "乔治·勒帕普",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到插画家，为法国版《时尚》绘制封面至 1939 年。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "乔治·勒帕普（GeorgeLepape，1887—1971)"
+      },
+      {
+       "line": 225,
+       "quote": "他为法国版绘制封面直到1939年"
+      }
+     ],
+     "uid": "ch22-s13-u04"
+    },
+    {
+     "name": "安德烈·马蒂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到插画家，为战后时尚杂志供稿。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "安德烈·马蒂(André Marty， 18861956)"
+      }
+     ],
+     "uid": "ch22-s13-u05"
+    },
+    {
+     "name": "查尔斯·马丁",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到插画家，其风格受毕加索与莫迪利亚尼影响。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "查尔斯·马丁(Charles Martin， 1884—1934)"
+      },
+      {
+       "line": 223,
+       "quote": "他大量参考了毕加索和莫迪利亚尼的作品"
+      }
+     ],
+     "uid": "ch22-s13-u06"
+    },
+    {
+     "name": "《艺术、品味、美》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "新杂志，以手绘插画闻名。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "新的杂志，如《艺术、品味、美》以手绘插画闻名"
+      }
+     ],
+     "uid": "ch22-s13-u07"
+    },
+    {
+     "name": "《时尚女人》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "为插画家提供机会的新杂志。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "《时尚女人》也为这些插画家提供了机会"
+      }
+     ],
+     "uid": "ch22-s13-u08"
+    },
+    {
+     "name": "《运动和娱乐》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923 年出版的钢琴曲珍藏本，有插图委托陈述。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》"
+      }
+     ],
+     "uid": "ch22-s13-u09"
+    },
+    {
+     "name": "埃里克·萨蒂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到作曲家，其钢琴曲珍藏本由马丁插图。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "作曲家埃里克·萨蒂1923年出版的钢琴曲"
+      }
+     ],
+     "uid": "ch22-s13-u10"
+    },
+    {
+     "name": "康泰纳仕",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "美国出版商，收购杂志并推出法国版《时尚》。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "美国出版商康泰纳仕收购了这本杂志"
+      },
+      {
+       "line": 225,
+       "quote": "康泰纳仕在1920年推出了法国版《时尚》杂志"
+      }
+     ],
+     "uid": "ch22-s13-u11"
+    },
+    {
+     "name": "《时尚》法国版",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1920 年推出，有封面画家与摄影师陈述。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "康泰纳仕在1920年推出了法国版《时尚》杂志"
+      }
+     ],
+     "uid": "ch22-s13-u12"
+    },
+    {
+     "name": "可可·香奈儿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被勒帕普描绘的新锐法国女性设计师之一。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "包括可可·香奈儿、让娜·朗文和玛德琳·维奥"
+      }
+     ],
+     "uid": "ch22-s13-u13"
+    },
+    {
+     "name": "埃尔特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "摄影兴起后仍被时尚编辑使用的插画家。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "还继续使用埃尔特(Erté，1892—1990)"
+      }
+     ],
+     "uid": "ch22-s13-u14"
+    },
+    {
+     "name": "曼·雷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "顶级时尚摄影师，曾与马塞尔·杜尚合作。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "与马塞尔·杜尚合作过的曼·雷（ManRay, 18901976）"
+      }
+     ],
+     "uid": "ch22-s13-u15"
+    },
+    {
+     "name": "霍斯特·P. 霍斯特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "法国达达主义艺术家，作为顶级时尚摄影师被点名。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "霍斯特·P. 霍斯特（Horst P. Horst, 1906—1999）"
+      }
+     ],
+     "uid": "ch22-s13-u16"
+    },
+    {
+     "name": "乔治·霍宁根-霍恩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "顶级时尚摄影师之一。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "乔治·霍宁根- 霍恩（George Hoyningen-Heune"
+      }
+     ],
+     "uid": "ch22-s13-u17"
+    },
+    {
+     "name": "新排版设计",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以在商业美术中使用照片为基本宗旨的设计原则。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "这里在所有形式的商业美术中使用照片成为“新排版设计”的基本宗旨"
+      }
+     ],
+     "uid": "ch22-s13-u18"
+    },
+    {
+     "name": "《柏林插画杂志》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "德国插图杂志，被视为观察世界新方式的典范。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "德国的插图杂志，如《柏林插画杂志》《慕尼黑插画杂志》"
+      }
+     ],
+     "uid": "ch22-s13-u19"
+    },
+    {
+     "name": "u杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928 年创办的新闻周刊，几乎全依赖照片。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "创办了一本新的新闻周刊u杂志，它几乎全部依赖照片"
+      }
+     ],
+     "uid": "ch22-s13-u20"
+    },
+    {
+     "name": "吕西安·沃格尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到出版人，委托插图并创办 u 杂志。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "吕西安·沃格尔创办了一本新的新闻周刊u杂志"
+      }
+     ],
+     "uid": "ch22-s13-u21"
+    },
+    {
+     "name": "雷内·朱伯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到摄影家，从德国连续照片转向报道。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "雷内·朱伯（RenéZuber,1902—1979）最初着迷于"
+      }
+     ],
+     "uid": "ch22-s13-u22"
+    },
+    {
+     "name": "皮埃尔·布歇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到摄影家，与朱伯搭档并做摄影封面。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "他与皮埃尔·布歇(Pierre Boucher, 1908—2000)成为搭档"
+      }
+     ],
+     "uid": "ch22-s13-u23"
+    },
+    {
+     "name": "《工艺美术图形》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "平面设计杂志，布歇为其创作摄影封面。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "他为平面设计杂志《工艺美术图形》创作了一些摄影封面"
+      }
+     ],
+     "uid": "ch22-s13-u24"
+    },
+    {
+     "name": "弗朗索瓦·科勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到商业与工业摄影家，有客户与拍摄对象陈述。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "弗朗索瓦·科勒(François Kollar, 1904—1979）和布歇相似"
+      }
+     ],
+     "uid": "ch22-s13-u25"
+    },
+    {
+     "name": "安德烈·维哥诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到广告摄影家，有佩鲁贾鞋广告陈述。",
+     "evidence": [
+      {
+       "line": 241,
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告"
+      }
+     ],
+     "uid": "ch22-s13-u26"
+    },
+    {
+     "name": "Vu封面「他胜利了！」",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1933 年 Vu 杂志封面，图版与文字分行嵌入正文。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "图 22.15：他胜利了！Vu杂志封面，1933 年。"
+      }
+     ],
+     "uid": "ch22-s13-u27"
+    },
+    {
+     "name": "莱奥内托·卡皮耶罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，以单一人物动作表现产品影响后人。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "莱奥内托·卡皮耶罗生动活泼的海报"
+      }
+     ],
+     "uid": "ch22-s13-u28"
+    },
+    {
+     "name": "立体主义",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "作为影响海报设计的运动被点名。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "立体主义影响更深"
+      }
+     ],
+     "uid": "ch22-s13-u29"
+    },
+    {
+     "name": "A.M.卡桑德拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，有《不妥协者》与铁路海报陈述。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "A.M. 卡桑德拉(A. M. Cassandre, 1901—1968)"
+      }
+     ],
+     "uid": "ch22-s13-u30"
+    },
+    {
+     "name": "《不妥协者》海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925 年为巴黎报纸制作的海报，图 22.16 有图证。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "为巴黎报纸《不妥协者》(L'Intransigeant）制作的海报"
+      },
+      {
+       "line": 250,
+       "quote": "图 22.16：A.M.卡桑德拉，《不妥协者》海报"
+      }
+     ],
+     "uid": "ch22-s13-u31"
+    },
+    {
+     "name": "《北部之星》海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卡桑德拉为法国铁路设计的海报，图 22.17 有图证。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "《北部之星》描绘了轨迹的动态线条和角度"
+      },
+      {
+       "line": 259,
+       "quote": "图22.17：A.M.卡桑德拉，《北部之星》，海报"
+      }
+     ],
+     "uid": "ch22-s13-u32"
+    },
+    {
+     "name": "圣·拉斐尔奎宁水海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卢波为奎宁水生产商设计的系列海报，图 22.18 有图证。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "他为奎宁水生产商圣·拉斐尔制作的系列海报"
+      },
+      {
+       "line": 262,
+       "quote": "图22.18：查尔斯·卢波，圣·拉斐尔奎宁水"
+      }
+     ],
+     "uid": "ch22-s13-u33"
+    },
+    {
+     "name": "查尔斯·卢波",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，设计圣·拉斐尔系列海报。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "查尔斯·卢波（Charles Loupot, 1892—1962)"
+      }
+     ],
+     "uid": "ch22-s13-u34"
+    },
+    {
+     "name": "约瑟芬·贝克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可指认到黑人舞蹈家和歌手，是柯林海报的描绘对象。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "黑人舞蹈家和歌手约瑟芬·贝克的表演"
+      }
+     ],
+     "uid": "ch22-s13-u35"
+    },
+    {
+     "name": "查尔斯·盖斯曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报作者，描绘蜜丝婷瑰并设计道具礼服。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "查尔斯·盖斯曼(Charles Gesmar,1900—1928)的许多海报"
+      }
+     ],
+     "uid": "ch22-s13-u36"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s13-r01",
+     "subject_uid": "ch22-s13-u01",
+     "predicate": "illustrated_by",
+     "object_uid": "ch22-s13-u03",
+     "direction_basis": "原文列巴比尔等人为该杂志插画家。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "继续成为乔治·巴比尔"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r02",
+     "subject_uid": "ch22-s13-u01",
+     "predicate": "illustrated_by",
+     "object_uid": "ch22-s13-u04",
+     "direction_basis": "同上，勒帕普为 Gazette 插画家。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "乔治·勒帕普（GeorgeLepape，1887—1971)"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r03",
+     "subject_uid": "ch22-s13-u09",
+     "predicate": "illustrated_by",
+     "object_uid": "ch22-s13-u06",
+     "direction_basis": "原文说马丁的风格可在珍藏本插图中看到。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "他的风格可以在吕西安·沃格尔委托"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r04",
+     "subject_uid": "ch22-s13-u09",
+     "predicate": "authored_by",
+     "object_uid": "ch22-s13-u10",
+     "direction_basis": "原文说作曲家埃里克·萨蒂创作了钢琴曲，作者为萨蒂。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "作曲家埃里克·萨蒂1923年出版的钢琴曲"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r05",
+     "subject_uid": "ch22-s13-u12",
+     "predicate": "illustrated_by",
+     "object_uid": "ch22-s13-u04",
+     "direction_basis": "原文「他为法国版绘制封面直到1939年」。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "他为法国版绘制封面直到1939年"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r06",
+     "subject_uid": "ch22-s13-u20",
+     "predicate": "created_by",
+     "object_uid": "ch22-s13-u21",
+     "direction_basis": "原文「吕西安·沃格尔创办了一本新的新闻周刊u杂志」。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "吕西安·沃格尔创办了一本新的新闻周刊u杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r07",
+     "subject_uid": "ch22-s13-u24",
+     "predicate": "illustrated_by",
+     "object_uid": "ch22-s13-u23",
+     "direction_basis": "原文「他为平面设计杂志《工艺美术图形》创作了一些摄影封面」。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "他为平面设计杂志《工艺美术图形》创作了一些摄影封面"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r08",
+     "subject_uid": "ch22-s13-u31",
+     "predicate": "created_by",
+     "object_uid": "ch22-s13-u30",
+     "direction_basis": "原文「卡桑德拉1925年为巴黎报纸制作的海报」。",
+     "evidence": [
+      {
+       "line": 245,
+       "quote": "卡桑德拉1925年为巴黎报纸《不妥协者》"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r09",
+     "subject_uid": "ch22-s13-u32",
+     "predicate": "created_by",
+     "object_uid": "ch22-s13-u30",
+     "direction_basis": "图注直接标明《北部之星》海报作者为卡桑德拉。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "图22.17：A.M.卡桑德拉，《北部之星》，海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r10",
+     "subject_uid": "ch22-s13-u33",
+     "predicate": "created_by",
+     "object_uid": "ch22-s13-u34",
+     "direction_basis": "原文说查尔斯·卢波为圣·拉斐尔制作系列海报。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "他为奎宁水生产商圣·拉斐尔制作的系列海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s13-r11",
+     "subject_uid": "ch22-s13-u30",
+     "predicate": "influenced_by",
+     "object_uid": "ch22-s13-u29",
+     "direction_basis": "原文「立体主义影响更深」。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "立体主义影响更深"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s13-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/3125246ec27846052ce5514034b848e2d71d3c57744a62aea224ed06ee81bc4e.jpg",
+     "shows": "Vu杂志封面「他胜利了！」的图版，支撑 1933 年封面被嵌入正文的版式记录。",
+     "linked_uids": []
+    },
+    {
+     "fid": "ch22-s13-f02",
+     "caption_no": "22.16",
+     "caption_line": 250,
+     "caption_quote": "图 22.16：A.M.卡桑德拉，《不妥协者》海报，1925年。版权信息：© MOURON. CASSANDRE. Lic 2014—31-07-04 wuw.cassandre.fr",
+     "image": "images/3fcf10744bcc09a41ff36face3a0b252836bcf82d630040df4cc8d376e07d8c1.jpg",
+     "shows": "《不妥协者》海报，支撑卡桑德拉以电报线连接耳朵表现报纸传递新闻速度的陈述。",
+     "linked_uids": [
+      "ch22-s13-u31"
+     ]
+    },
+    {
+     "fid": "ch22-s13-f03",
+     "caption_no": "22.17",
+     "caption_line": 259,
+     "caption_quote": "图22.17：A.M.卡桑德拉，《北部之星》，海报，1927年。版权信息：© MOURON. CASSANDRE. Lic 2014--31-07-04www.cassandre.fr",
+     "image": "images/2da32c5253e4806448967dddc5de1c7aba3808ced3d8cc9499c676008a3efc41.jpg",
+     "shows": "《北部之星》海报，支撑卡桑德拉以动态线条和角度收敛到消失点表现速度的陈述。",
+     "linked_uids": [
+      "ch22-s13-u32"
+     ]
+    },
+    {
+     "fid": "ch22-s13-f04",
+     "caption_no": "22.18",
+     "caption_line": 262,
+     "caption_quote": "图22.18：查尔斯·卢波，圣·拉斐尔奎宁水，1937年。版权 信息：© 2014. BI, ADAGP, Paris/Scala, Florence. © ADAGP, Paris andDACS, London 2014.",
+     "image": "images/2ee2a3f18577cd3d1deb51b425817123035623e4f6ca16929ca1558412773f1a.jpg",
+     "shows": "圣·拉斐尔奎宁水海报，支撑卢波以红白侍者商标创作系列海报的陈述。",
+     "linked_uids": [
+      "ch22-s13-u34"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 22.15 没有独立图注字段，图注文字嵌在 L233 「图 22.15：他胜利了！Vu杂志封面，1933 年。」处，版权信息另在 L237，与其余先图后注的条目不同。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "图 22.15：他胜利了！Vu杂志封面，1933 年。"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L233 在安德烈·维哥诺生卒年括注中直接插入图注文字「1892—图 22.15」，属于转写串行，不据此补全生卒年。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "安德烈·维哥诺(André Vigneau，1892—图 22.15"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一本杂志在 L229 作「u杂志」、L231 作「Vu杂志」，大小写与冠字写法不一致，不代判规范形式。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "也在Vu杂志发表摄影图片"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s14",
+   "title": "商标和标志",
+   "heading_line": 268,
+   "span": [
+    268,
+    278
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "米其林人",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的产品形象商标，有轮胎身体与幽默人物先驱陈述。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "身体像一堆轮胎的“米其林人”是最早的法国商标之一"
+      }
+     ],
+     "uid": "ch22-s14-u01"
+    },
+    {
+     "name": "威廉·德夫克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到德国商标与标志设计理论家，用于对照法国缺口。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "法国没有德国的威廉·德夫克这样的商标或标志设计理论家"
+      }
+     ],
+     "uid": "ch22-s14-u02"
+    },
+    {
+     "name": "微笑奶牛",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1921 年起使用的奶酪公司商标，有设计者与图形陈述。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "一只戴着小奶酪制成的耳坠的微笑的奶牛成为一家奶酪公司的商标"
+      }
+     ],
+     "uid": "ch22-s14-u03"
+    },
+    {
+     "name": "本杰明·拉比耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到插图画家，设计微笑奶牛与鲸鱼盐标志。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "这个商标的设计者是本杰明·拉比耶(Benjamin Rabier"
+      }
+     ],
+     "uid": "ch22-s14-u04"
+    },
+    {
+     "name": "鲸鱼盐",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以鲸鱼设计的标志，有设计者与声誉陈述。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "以生动的鲸鱼设计的“鲸鱼盐”标志可能最为著名"
+      }
+     ],
+     "uid": "ch22-s14-u05"
+    },
+    {
+     "name": "阿拉伯咖啡商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以大胡子阿拉伯人为形象的商标类别，被原文列举。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "宣传阿拉伯咖啡的大胡子阿拉伯人"
+      }
+     ],
+     "uid": "ch22-s14-u06"
+    },
+    {
+     "name": "谢尔特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，其形象与特定商品建立长期联系。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "这些由谢尔特、卡皮耶罗和其他设计师设计的著名形象"
+      }
+     ],
+     "uid": "ch22-s14-u07"
+    },
+    {
+     "name": "卡皮耶罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，与谢尔特并列被点名。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "由谢尔特、卡皮耶罗和其他设计师设计的著名形象"
+      }
+     ],
+     "uid": "ch22-s14-u08"
+    },
+    {
+     "name": "黑色土著人商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "以贬抑性人物形象作为商品标识，类型上属作品，但原文对其伦理定位存疑。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "充当许多从殖民地进口的商品标识的黑色土著人"
+      }
+     ],
+     "uid": "ch22-s14-u09"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s14-r01",
+     "subject_uid": "ch22-s14-u03",
+     "predicate": "created_by",
+     "object_uid": "ch22-s14-u04",
+     "direction_basis": "原文「这个商标的设计者是本杰明·拉比耶」。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "这个商标的设计者是本杰明·拉比耶"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s14-r02",
+     "subject_uid": "ch22-s14-u05",
+     "predicate": "created_by",
+     "object_uid": "ch22-s14-u04",
+     "direction_basis": "原文说鲸鱼盐标志在拉比耶的其他商标中最著名。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "在拉比耶的其他许多商标中"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s14-r03",
+     "subject_uid": "ch22-s14-u01",
+     "predicate": "predecessor_of",
+     "object_uid": "ch22-s14-u03",
+     "direction_basis": "原文称米其林人为人物商标的先驱，时间在先。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "成为具有一种幽默感的人物商标的先驱"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch22-s14-f01",
+     "caption_no": "22.19",
+     "caption_line": 277,
+     "caption_quote": "图22.19：本杰明·拉比耶，微笑的奶牛，带商标的海报，1921年。",
+     "image": "images/1e233a0aa7c7ab2408df978785ca37288ec04b4f67d5b4eedaa4654da5996bb5.jpg",
+     "shows": "带微笑奶牛商标的海报，支撑 1921 年起该形象成为奶酪公司商标的陈述。",
+     "linked_uids": [
+      "ch22-s14-u03",
+      "ch22-s14-u04"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「米其林人」是产品形象、商标图形与拟人角色三合一；作品与人物两可，按可制作的图形商标登记为作品。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "身体像一堆轮胎的“米其林人”"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「法国似乎对经常出现的贬低性的有色人种人物形象漠不关心」是叙述者的总体判断，原文未给出系统证据。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "法国似乎对经常出现的贬低性的有色人种人物形象漠不关心"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "本节作「谢尔特」而 s13 相关段落作「谢列特」，同一设计师的译名写法不一致，不合并为规范人名。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "由谢尔特、卡皮耶罗和其他设计师设计的著名形象"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch22-s15",
+   "title": "平面设计和排版",
+   "heading_line": 279,
+   "span": [
+    279,
+    300
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "name": "德贝尔尼和佩尼奥公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923 年由两家字体公司合并组成，有字体与经营陈述。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司"
+      }
+     ],
+     "uid": "ch22-s15-u01"
+    },
+    {
+     "name": "佩尼奥造字厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "19 世纪 90 年代生产新艺术字体，后参与合并。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "更早的19世纪90年代，佩尼奥造字厂"
+      }
+     ],
+     "uid": "ch22-s15-u02"
+    },
+    {
+     "name": "乔治·佩尼奥",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到造字厂领导者，任期内生产著名字体。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "乔治·佩尼奥（Georges Peignot,1872—1915）的领导下"
+      }
+     ],
+     "uid": "ch22-s15-u03"
+    },
+    {
+     "name": "“格拉塞”字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产的新艺术风格字体，有名字与风格陈述。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "生产了包括“格拉塞”(Grasset）"
+      }
+     ],
+     "uid": "ch22-s15-u04"
+    },
+    {
+     "name": "“奥里奥尔”字体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产的新艺术风格字体，与格拉塞并列。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "和“奥里奥尔”（Auriol）在内的最著名的新艺术风格的字体"
+      }
+     ],
+     "uid": "ch22-s15-u05"
+    },
+    {
+     "name": "查尔斯·佩尼奥",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到新造字厂领导者，委托设计师并推出实验字体。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "查尔斯·佩尼奥(Charles Peignot， 1897—1983)"
+      }
+     ],
+     "uid": "ch22-s15-u06"
+    },
+    {
+     "name": "“斯芬克斯”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被推出的实验性字体，有罗马粗黑体与花体特征陈述。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "他推出了自己的实验性的字体“斯芬克斯”(Sphinx)"
+      }
+     ],
+     "uid": "ch22-s15-u07"
+    },
+    {
+     "name": "A.M.卡桑德拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，与佩尼奥合作设计多款字体。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "他开始与A.M.卡桑德拉合作"
+      }
+     ],
+     "uid": "ch22-s15-u08"
+    },
+    {
+     "name": "Au Boucheron",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卡桑德拉的第一张海报，在博览会获奖。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "卡桑德拉的第一张海报是为家具公司设计的Au Boucheron"
+      }
+     ],
+     "uid": "ch22-s15-u09"
+    },
+    {
+     "name": "“毕弗”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1929 年发布的字体，有几何形状、粗细线条与广告用途陈述。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "最激进的一种字体“毕弗”体（Bifur）"
+      }
+     ],
+     "uid": "ch22-s15-u10"
+    },
+    {
+     "name": "“钢铁”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930 年设计的字体，有粗壮无衬线与黑白灰配色陈述。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "设计了第二款字体“钢铁”体（Acier）"
+      }
+     ],
+     "uid": "ch22-s15-u11"
+    },
+    {
+     "name": "“佩尼奥”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1937 年发布的字体，有仿安色尔特征与官方采用陈述。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "1937年发布时称为“佩尼奥”体（Peignot)"
+      }
+     ],
+     "uid": "ch22-s15-u12"
+    },
+    {
+     "name": "巴黎国际展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1937 年选择“佩尼奥”体为官方字体的展览。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "1937年“佩尼奥”体被巴黎国际展选为官方字体"
+      }
+     ],
+     "uid": "ch22-s15-u13"
+    },
+    {
+     "name": "“班卓琴”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932 年推出的字体，有纤细大写字母与间距陈述。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "公司1932年推出的“班卓琴”体（Banjo）"
+      }
+     ],
+     "uid": "ch22-s15-u14"
+    },
+    {
+     "name": "“泡芙”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "新奇字体，把锯齿线加到罗马体上。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "推出了字体“泡芙”体（Éclair）"
+      }
+     ],
+     "uid": "ch22-s15-u15"
+    },
+    {
+     "name": "“电影”体",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934 年字体，由三维字母组成。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "比较成功的是1934年的字体“电影”体（Film）"
+      }
+     ],
+     "uid": "ch22-s15-u16"
+    },
+    {
+     "name": "马塞尔·贾诺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到平面设计师，设计“电影”体三维字母。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "平面设计师马塞尔·贾诺(Marcel Jacno, 1904—1989)"
+      }
+     ],
+     "uid": "ch22-s15-u17"
+    },
+    {
+     "name": "“未来体”（Futura）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被购买法国版权的现代主义无衬线字体。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "购买了“未来体”的法国版权"
+      }
+     ],
+     "uid": "ch22-s15-u18"
+    },
+    {
+     "name": "《工艺美术图形》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927 至 1939 年出版的设计杂志，有编辑取向陈述。",
+     "evidence": [
+      {
+       "line": 289,
+       "quote": "1927年他出版了一本新的设计杂志《工艺美术图形》"
+      },
+      {
+       "line": 289,
+       "quote": "并且持续出版到1939年"
+      }
+     ],
+     "uid": "ch22-s15-u19"
+    },
+    {
+     "name": "《工艺美术工作者》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "德国前辈刊物，可能影响《工艺美术图形》。",
+     "evidence": [
+      {
+       "line": 289,
+       "quote": "它的德国前辈《工艺美术工作者》(Gebrauchsgraphik)"
+      }
+     ],
+     "uid": "ch22-s15-u20"
+    },
+    {
+     "name": "马西米兰·沃克斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到排版师、美术总监和批评家，合作制作样本书。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "马西米兰·沃克斯(Maximilian Vox，1894—1974)"
+      }
+     ],
+     "uid": "ch22-s15-u21"
+    },
+    {
+     "name": "《布局的理论与实践》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931 年出版的著作，有作者与现代排版主张陈述。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "出版了一本重要的著作《布局的理论与实践》"
+      }
+     ],
+     "uid": "ch22-s15-u22"
+    },
+    {
+     "name": "亚历山大·托尔梅",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到印刷商和设计批评家，著作主张历史知识丰富排版。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "法国印刷商和设计批评家亚历山大·托尔梅"
+      }
+     ],
+     "uid": "ch22-s15-u23"
+    },
+    {
+     "name": "扬·奇肖尔德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到德国新排版代表，与托尔梅方法被对照。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "他的方法完全与扬·奇肖尔德"
+      }
+     ],
+     "uid": "ch22-s15-u24"
+    },
+    {
+     "name": "穆罕默德·费迈·阿迦博士",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到移民设计师，改造《时尚》法国版广告部分。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "穆罕默德·费迈·阿迦博士(Mehemed Fehmy Agha"
+      }
+     ],
+     "uid": "ch22-s15-u25"
+    },
+    {
+     "name": "阿列克谢·布罗多维奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到俄国难民设计师，有获奖与项目陈述。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "还有一名是布尔什维克革命造成的俄国难民阿列克谢·布罗多维奇"
+      }
+     ],
+     "uid": "ch22-s15-u26"
+    },
+    {
+     "name": "“阿瑟利亚”工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1928 年新建的设计工作室，业务范围有陈述。",
+     "evidence": [
+      {
+       "line": 297,
+       "quote": "新建的设计工作室“阿瑟利亚”（Athélia）"
+      }
+     ],
+     "uid": "ch22-s15-u27"
+    },
+    {
+     "name": "奥克斯第三区",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "巴黎百货公司，聘请布罗多维奇为工作室工作。",
+     "evidence": [
+      {
+       "line": 297,
+       "quote": "巴黎百货公司“奥克斯第三区”（Aux Trois Quartiers)"
+      }
+     ],
+     "uid": "ch22-s15-u28"
+    },
+    {
+     "name": "马迪里奥斯目录封面",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928 年设计的目录封面，有教堂立面与几何分割陈述。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "1928年他为“马迪里奥斯”商店设计的目录封面"
+      }
+     ],
+     "uid": "ch22-s15-u29"
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch22-s15-r01",
+     "subject_uid": "ch22-s15-u02",
+     "predicate": "merged_into",
+     "object_uid": "ch22-s15-u01",
+     "direction_basis": "原文「两个重要的字体公司合并组成了德贝尔尼和佩尼奥公司」，佩尼奥造字厂为其一。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "两个重要的字体公司合并组成了"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r02",
+     "subject_uid": "ch22-s15-u02",
+     "predicate": "operated_by",
+     "object_uid": "ch22-s15-u03",
+     "direction_basis": "原文「佩尼奥造字厂在乔治·佩尼奥的领导下」。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "佩尼奥造字厂在乔治·佩尼奥"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r03",
+     "subject_uid": "ch22-s15-u01",
+     "predicate": "operated_by",
+     "object_uid": "ch22-s15-u06",
+     "direction_basis": "原文「查尔斯·佩尼奥在合并后领导了新的造字厂」。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "在合并后领导了新的造字厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r04",
+     "subject_uid": "ch22-s15-u07",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u06",
+     "direction_basis": "原文「他推出了自己的实验性的字体斯芬克斯」。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "他推出了自己的实验性的字体“斯芬克斯”"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r05",
+     "subject_uid": "ch22-s15-u09",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u08",
+     "direction_basis": "原文「卡桑德拉的第一张海报是为家具公司设计的Au Boucheron」。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "卡桑德拉的第一张海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r06",
+     "subject_uid": "ch22-s15-u11",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u08",
+     "direction_basis": "原文说卡桑德拉设计了第二款字体钢铁体。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "卡桑德拉为“德贝尔尼和佩尼奥”公司设计了第二款字体"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r07",
+     "subject_uid": "ch22-s15-u12",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u08",
+     "direction_basis": "原文「卡桑德拉开始为这家造字厂设计第三种字体」。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "卡桑德拉开始为这家造字厂设计第三种字体"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r08",
+     "subject_uid": "ch22-s15-u12",
+     "predicate": null,
+     "object_uid": "ch22-s15-u13",
+     "direction_basis": "原文「1937年佩尼奥体被巴黎国际展选为官方字体」，方向为字体被展会选定，但 67 条谓词没有「官方采用」条目。",
+     "predicate_gap_note": "「字体—展会官方采用」在受控表中无对应谓词；不挪用 uses_procedure 或 associated_institution。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "被巴黎国际展选为官方字体"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r09",
+     "subject_uid": "ch22-s15-u16",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u17",
+     "direction_basis": "原文「以平面设计师马塞尔·贾诺设计的三维字母组成」。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "平面设计师马塞尔·贾诺"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r10",
+     "subject_uid": "ch22-s15-u19",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u06",
+     "direction_basis": "原文「1927年他出版了一本新的设计杂志《工艺美术图形》」。",
+     "evidence": [
+      {
+       "line": 289,
+       "quote": "1927年他出版了一本新的设计杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r11",
+     "subject_uid": "ch22-s15-u22",
+     "predicate": "authored_by",
+     "object_uid": "ch22-s15-u23",
+     "direction_basis": "原文「法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作」。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "亚历山大·托尔梅出版了一本重要的著作"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r12",
+     "subject_uid": "ch22-s15-u29",
+     "predicate": "created_by",
+     "object_uid": "ch22-s15-u26",
+     "direction_basis": "原文「1928年他为马迪里奥斯商店设计的目录封面」。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "1928年他为“马迪里奥斯”商店设计的目录封面"
+      }
+     ]
+    },
+    {
+     "rid": "ch22-s15-r13",
+     "subject_uid": "ch22-s15-u27",
+     "predicate": "associated_institution",
+     "object_uid": "ch22-s15-u28",
+     "direction_basis": "原文「巴黎百货公司奥克斯第三区聘请布罗多维奇为他们新建的设计工作室工作」。",
+     "evidence": [
+      {
+       "line": 297,
+       "quote": "聘请布罗多维奇为他们新建的设计工作室"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节引用「彩图15」作为“毕弗”体图证，但工作单无图条目，无法登记图注与图片。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "成为一种重要的装饰艺术风格的字体（彩图15）"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "字体名称既是可交付的排版成品又是术语性专名，作品与术语两可；按被设计并可展示的字形成品登记为作品。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "最激进的一种字体“毕弗”体（Bifur）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「1937年佩尼奥体被巴黎国际展选为官方字体」缺少正式谓词承载，见 r08；不硬塞为 uses_procedure。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "被巴黎国际展选为官方字体"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

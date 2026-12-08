@@ -1,0 +1,56 @@
+{
+  "contract_id": "my-agent-workflow-adaptation-v0.1",
+  "note": "第三步产出结构契约。不是知识断言，只是机器可读的形状与硬规则。所有 path 相对知识库根目录。",
+  "source_ref_shape": {
+    "required": ["path", "sha256", "line", "quote"],
+    "rule": "path 必须指向磁盘真实文件；sha256 必须等于该文件当前内容；line 必须存在；quote 必须等于该行逐字原文（不截断、不改写）。"
+  },
+  "adjustment_classes": {
+    "A_mechanical_auto_adaptable": {
+      "risk_level": "L0",
+      "may_auto_apply": true,
+      "basis": ["B04"],
+      "requirements": ["必须有真实结构观测证据", "必须记录 before / after / rollback_to", "必须可回滚且不覆盖历史版本", "不得改变类型、字段、谓词、准入、关系判读等语义内容"]
+    },
+    "B_semantic_proposal_only": {
+      "risk_level": "L2 或 L3",
+      "may_auto_apply": false,
+      "basis": ["B06", "B07", "B03", "B12", "B13", "A17", "A18"],
+      "requirements": ["必须绑定调整信号与规则锚定", "必须写明 8.5 门槛及是否达成", "默认状态只能是候选态，不得为 applied", "applied 必须存在显式授权记录"]
+    },
+    "C_locked_by_spec_or_user": {
+      "may_auto_apply": false,
+      "requirements": ["规范绑定值或用户硬约束；引擎不得调整，只能报告"]
+    }
+  },
+  "candidate_states_allowed": ["candidate", "needs_evidence", "ready_for_review", "approved", "applied", "no_delta", "deferred", "rejected", "blocked"],
+  "candidate_state_basis": "wf-router .agents/pipeline.md 第三节「统一候选边界」；不得新造状态词。",
+  "outputs": {
+    "versions/workflow-v0.1.json": "基线快照：配置 + 解析后的规则 SourceRef + 配置 sha256",
+    "observations/signals.json": "从第一/二步真实产物派生的调整信号（逐条可回查）",
+    "observations/SIGNALS.md": "人可读信号报告",
+    "proposals/CHANGE-PROPOSALS.json": "B 类调整提案（不自动生效）",
+    "proposals/CHANGE-PROPOSALS.md": "人可读提案报告",
+    "reports/mechanical-adaptations.json": "A 类机械适配记录",
+    "reports/adaptation-log.md": "工作流调整记录（A 类留痕 + B 类状态）",
+    "chapters/COVERAGE-LEDGER.md": "章 → 节 → 小节覆盖台账（每小节一行，三类产出）",
+    "chapters/ledger.json": "覆盖台账机器可读版",
+    "chapters/TASK-QUEUE.md": "逐小节精读任务单",
+    "reports/run-status.json": "本次运行状态"
+  },
+  "hard_rules": [
+    "章节未交付（chapter-inventory.json file_count = 0）时，覆盖台账必须为 0 行，不得写出任何章名或小节名。",
+    "示例「第 2 章 美索不达米亚」只作为用户给出的粒度说明，不得登记为已存在的章节行。",
+    "B 类提案未经 --approve 显式授权不得置为 applied；门槛未达不得授权通过。",
+    "A 类调整只改机械参数；任何类型/字段/谓词/准入/关系语义改动一律进 B 类提案。",
+    "selftest 语料回读不计入 8.5 的正式门槛统计（gaps.json note 已声明）。",
+    "pending 不是 admit；机械 PASS 不等于语义成立（B08、B10）。",
+    "版本快照不覆盖历史：v0.1 保留，后续版本另存新文件（P8 进池不删除）。",
+    "所有规则行号由磁盘实时解析，禁止硬编码行号；anchor 找不到即报错。"
+  ],
+  "downstream_contract": {
+    "step4": "B 类提案中门槛已达且获用户采纳的条目，连同 02-units/corpus/gaps.json 一起进入第四步边界审查；第四步若改类型注册表，必须回到第一步重跑适配与校验。",
+    "step2": "章节到位 + 基线确认后，用 02-units/scripts/adapt_units.py --mode ingest 按本台账逐小节建卡。",
+    "step1": "本步不修改 01-types/registry/*；发现的类型边界问题只入池、不裁决。"
+  }
+}

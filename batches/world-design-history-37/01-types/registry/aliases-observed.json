@@ -1,0 +1,1040 @@
+{
+  "note": "仅从登记文档中的中英同现抽取，用于跨体系对齐；不是人工映射表，不构成对新类型 id 的推断。",
+  "pair_count": 86,
+  "zh_to_en": {
+    "子类": [
+      "sub_type"
+    ],
+    "认识论角色": [
+      "role"
+    ],
+    "标题": [
+      "title"
+    ],
+    "英文名": [
+      "name_en"
+    ],
+    "类型": [
+      "type"
+    ],
+    "来源": [
+      "sources"
+    ],
+    "每条含": [
+      "citation"
+    ],
+    "创建": [
+      "created"
+    ],
+    "更新": [
+      "updated"
+    ],
+    "别名": [
+      "aliases"
+    ],
+    "状态": [
+      "status"
+    ],
+    "争议": [
+      "conflicts"
+    ],
+    "证据状态": [
+      "evidence_status"
+    ],
+    "置信度": [
+      "confidence"
+    ],
+    "外部链接": [
+      "links"
+    ],
+    "所在地": [
+      "location"
+    ],
+    "单源一律封顶": [
+      "source_backed"
+    ],
+    "证据不足保持": [
+      "pending"
+    ],
+    "同一著作不同章节共用": [
+      "work_id"
+    ],
+    "原书来源": [
+      "original_quote"
+    ],
+    "列出每个成员支持哪一部分": [
+      "member_roles"
+    ],
+    "更新证据": [
+      "original_quote"
+    ],
+    "人物": [
+      "person"
+    ],
+    "机构": [
+      "institution"
+    ],
+    "地点": [
+      "place"
+    ],
+    "作品": [
+      "work"
+    ],
+    "出版物": [
+      "publication"
+    ],
+    "术语": [
+      "term"
+    ],
+    "规程": [
+      "procedure"
+    ],
+    "事件": [
+      "event"
+    ],
+    "须与": [
+      "sources"
+    ],
+    "多来源对象以": [
+      "sources"
+    ],
+    "本次示范中的": [
+      "tentative"
+    ],
+    "本示范将其内容保留为": [
+      "chapter_contributor"
+    ],
+    "示范中的空": [
+      "relations"
+    ],
+    "新版": [
+      "medium"
+    ],
+    "与旧": [
+      "material_medium"
+    ],
+    "对照": [
+      "process_steps",
+      "publication_year"
+    ],
+    "的受控值为": [
+      "unverified"
+    ],
+    "本说明不新增": [
+      "title_zh"
+    ],
+    "示意的": [
+      "unverified"
+    ],
+    "家族": [
+      "family"
+    ],
+    "机构与政治实体": [
+      "institution"
+    ],
+    "地点及建筑空间": [
+      "place"
+    ],
+    "艺术作品与设计对象": [
+      "work"
+    ],
+    "文献与档案": [
+      "archive"
+    ],
+    "概念与术语": [
+      "term"
+    ],
+    "机制与惯例": [
+      "procedure"
+    ],
+    "当前表采用": [
+      "formal"
+    ],
+    "其核心记录包含": [
+      "enrichment_id"
+    ],
+    "必要的": [
+      "dispute"
+    ],
+    "现有渲染记录还包含": [
+      "occurrence_id"
+    ],
+    "推荐字段为": [
+      "sub_type"
+    ],
+    "并在": [
+      "translation_note"
+    ],
+    "不得直接写为": [
+      "confirmed"
+    ],
+    "证据不足时保留": [
+      "needs_evidence"
+    ],
+    "禁止将": [
+      "related"
+    ]
+  },
+  "pairs": [
+    {
+      "zh": "子类",
+      "en": "sub_type",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 255,
+        "quote": "### 4.3 子类（sub_type）"
+      }
+    },
+    {
+      "zh": "认识论角色",
+      "en": "role",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 261,
+        "quote": "### 4.4 认识论角色（role）"
+      }
+    },
+    {
+      "zh": "标题",
+      "en": "title",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 309,
+        "quote": "| 1 | 标题 `title` | 是 | `中文名（English name）` |"
+      }
+    },
+    {
+      "zh": "英文名",
+      "en": "name_en",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 310,
+        "quote": "| 2 | 英文名 `name_en` | 是 | |"
+      }
+    },
+    {
+      "zh": "类型",
+      "en": "type",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 311,
+        "quote": "| 3 | 类型 `type` | 是 | 15 类之一 |"
+      }
+    },
+    {
+      "zh": "来源",
+      "en": "sources",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 312,
+        "quote": "| 4 | 来源 `sources` | 是 | 每条含 `citation`、`location`、`doc_id` |"
+      }
+    },
+    {
+      "zh": "每条含",
+      "en": "citation",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 312,
+        "quote": "| 4 | 来源 `sources` | 是 | 每条含 `citation`、`location`、`doc_id` |"
+      }
+    },
+    {
+      "zh": "创建",
+      "en": "created",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 313,
+        "quote": "| 5 | 创建 `created` | 是 | |"
+      }
+    },
+    {
+      "zh": "更新",
+      "en": "updated",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 314,
+        "quote": "| 6 | 更新 `updated` | 是 | 每次实质更新一行：日期 + 摘要 |"
+      }
+    },
+    {
+      "zh": "别名",
+      "en": "aliases",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 315,
+        "quote": "| 7 | 别名 `aliases` | 否 | 显示名之外的一切名称形式 |"
+      }
+    },
+    {
+      "zh": "子类",
+      "en": "sub_type",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 316,
+        "quote": "| 8 | 子类 `sub_type` | 否 | 受控子类 |"
+      }
+    },
+    {
+      "zh": "状态",
+      "en": "status",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 317,
+        "quote": "| 9 | 状态 `status` | 否 | `active / superseded` |"
+      }
+    },
+    {
+      "zh": "争议",
+      "en": "conflicts",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 318,
+        "quote": "| 10 | 争议 `conflicts` | 否 | 异文与各自依据 |"
+      }
+    },
+    {
+      "zh": "证据状态",
+      "en": "evidence_status",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 319,
+        "quote": "| 11 | 证据状态 `evidence_status` | **派生** | 不手填 |"
+      }
+    },
+    {
+      "zh": "置信度",
+      "en": "confidence",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 320,
+        "quote": "| 12 | 置信度 `confidence` | **派生** | 不手填 |"
+      }
+    },
+    {
+      "zh": "外部链接",
+      "en": "links",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 321,
+        "quote": "| 13 | 外部链接 `links` | 否 | Wikidata／Wikipedia／权威库 |"
+      }
+    },
+    {
+      "zh": "所在地",
+      "en": "location",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 322,
+        "quote": "| 14 | 所在地 `location` | 否 | 粗粒度所在地 |"
+      }
+    },
+    {
+      "zh": "单源一律封顶",
+      "en": "source_backed",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 399,
+        "quote": "**单源一律封顶 `source_backed`**，不能越级。"
+      }
+    },
+    {
+      "zh": "证据不足保持",
+      "en": "pending",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 473,
+        "quote": "- 证据不足保持 `pending`，不因带引注自动转正。"
+      }
+    },
+    {
+      "zh": "同一著作不同章节共用",
+      "en": "work_id",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 600,
+        "quote": "**检查点**：`source_id` 全库唯一；同一著作不同章节共用 `work_id` 与独立性组。"
+      }
+    },
+    {
+      "zh": "原书来源",
+      "en": "original_quote",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 625,
+        "quote": "**检查点**：原书来源 `original_quote` 逐字必填；外部来源按需摘引；`claim_scope` 不越级。"
+      }
+    },
+    {
+      "zh": "列出每个成员支持哪一部分",
+      "en": "member_roles",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 774,
+        "quote": "1. 列出每个成员支持哪一部分（member_roles）。"
+      }
+    },
+    {
+      "zh": "更新证据",
+      "en": "original_quote",
+      "source_ref": {
+        "path": "知识蒸馏系统搭建手册(1).md",
+        "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+        "line": 1008,
+        "quote": "| `引文与定位原文不符` | 改了 full.md 未同步证据 | 更新证据 `original_quote` |"
+      }
+    },
+    {
+      "zh": "人物",
+      "en": "person",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 13,
+        "quote": "| 人物 `person` | [格奥尔基·沃罗诺伊（Georgy Voronoy）](<examples/person--georgy-voronoy.md>) | 58 | 21 | 218 |"
+      }
+    },
+    {
+      "zh": "机构",
+      "en": "institution",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 14,
+        "quote": "| 机构 `institution` | [霍顿图书馆（Houghton Library, Harvard University）](<examples/institution--houghton-library-harvard.md>) | 53 | 19 | 213 |"
+      }
+    },
+    {
+      "zh": "地点",
+      "en": "place",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 15,
+        "quote": "| 地点 `place` | [美国南部（Southern United States）](<examples/place--southern-united-states.md>) | 50 | 16 | 171 |"
+      }
+    },
+    {
+      "zh": "作品",
+      "en": "work",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 16,
+        "quote": "| 作品 `work` | [先锋号金属信息板（Pioneer Plaques，1972—1973）](<examples/work--pioneer-plaques.md>) | 58 | 22 | 181 |"
+      }
+    },
+    {
+      "zh": "出版物",
+      "en": "publication",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 17,
+        "quote": "| 出版物 `publication` | [《统计图形集》出版系列（Albums de statistique graphique）](<examples/publication--albums-statistique-graphique.md>) | 62 | 26 | 234 |"
+      }
+    },
+    {
+      "zh": "术语",
+      "en": "term",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 18,
+        "quote": "| 术语 `term` | [统计图集（Statistical Atlas）](<examples/term--statistical-atlas.md>) | 57 | 21 | 221 |"
+      }
+    },
+    {
+      "zh": "规程",
+      "en": "procedure",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 19,
+        "quote": "| 规程 `procedure` | [木口木刻（Wood Engraving）](<examples/procedure--wood-engraving.md>) | 52 | 19 | 201 |"
+      }
+    },
+    {
+      "zh": "事件",
+      "en": "event",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 20,
+        "quote": "| 事件 `event` | [克里米亚战争期间及战后的军队卫生改革（Crimean War Sanitary Reform）](<examples/event--crimean-war-sanitary-reform.md>) | 51 | 17 | 198 |"
+      }
+    },
+    {
+      "zh": "须与",
+      "en": "sources",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 85,
+        "quote": "| `source_count` | 去重后来源绑定记录数，须与 `sources` 一致；不是独立证据来源数量。 |"
+      }
+    },
+    {
+      "zh": "多来源对象以",
+      "en": "sources",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 97,
+        "quote": "| `doc_id` | 历史来源入口标识；多来源对象以 `sources` 逐项绑定为准，不能误挂别的书。 |"
+      }
+    },
+    {
+      "zh": "本次示范中的",
+      "en": "tentative",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 125,
+        "quote": "本次示范中的 `tentative` 和部分验证状态属于新示范稿，**不是对原库已确认记录的统一降级**。原验证文本另列保留。"
+      }
+    },
+    {
+      "zh": "本示范将其内容保留为",
+      "en": "chapter_contributor",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 159,
+        "quote": "作者贡献说明不是独立来源。旧《统计图形集》将仅有 `contributor / contribution` 的说明计入 sources；本示范将其内容保留为 `chapter_contributor`，由该章来源支持，不额外增加来源数。"
+      }
+    },
+    {
+      "zh": "示范中的空",
+      "en": "relations",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 182,
+        "quote": "八份示范只展示本轮已读材料足以支持的关系，不宣称包含原文件所有关系。原文件完整保留，可逐项比较。示范中的空 `relations` 不等于对象没有联系；正文关联和弱联系仍有内容。本包未重建正式图谱，也未自动写入目标的逆向关系。"
+      }
+    },
+    {
+      "zh": "人物",
+      "en": "person",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 215,
+        "quote": "### 6.1 人物（person）"
+      }
+    },
+    {
+      "zh": "机构",
+      "en": "institution",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 245,
+        "quote": "### 6.2 机构（institution）"
+      }
+    },
+    {
+      "zh": "地点",
+      "en": "place",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 273,
+        "quote": "### 6.3 地点（place）"
+      }
+    },
+    {
+      "zh": "作品",
+      "en": "work",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 298,
+        "quote": "### 6.4 作品（work）"
+      }
+    },
+    {
+      "zh": "新版",
+      "en": "medium",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 327,
+        "quote": "补充条件字段：新版 `medium` 与旧 `material_medium` 同义对照；`year` 与 `date` 记录不同粒度时应一致。作品图像如已存在，`image_assets` 应保留路径、图注、版本与来源，不能因新模板没写而移除。"
+      }
+    },
+    {
+      "zh": "与旧",
+      "en": "material_medium",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 327,
+        "quote": "补充条件字段：新版 `medium` 与旧 `material_medium` 同义对照；`year` 与 `date` 记录不同粒度时应一致。作品图像如已存在，`image_assets` 应保留路径、图注、版本与来源，不能因新模板没写而移除。"
+      }
+    },
+    {
+      "zh": "出版物",
+      "en": "publication",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 329,
+        "quote": "### 6.5 出版物（publication）"
+      }
+    },
+    {
+      "zh": "对照",
+      "en": "publication_year",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 362,
+        "quote": "补充条件字段：`journal` 适用于论文所属期刊，本系列不适用；`year` 对照 `publication_year`；`doi / isbn / worldcat` 只填确有标识。没有标识不妨碍完整介绍出版物内容和影响。"
+      }
+    },
+    {
+      "zh": "术语",
+      "en": "term",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 364,
+        "quote": "### 6.6 术语（term）"
+      }
+    },
+    {
+      "zh": "规程",
+      "en": "procedure",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 394,
+        "quote": "### 6.7 规程（procedure）"
+      }
+    },
+    {
+      "zh": "对照",
+      "en": "process_steps",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 420,
+        "quote": "别名：`steps` 对照 `process_steps`，`predecessor_techniques / successor_techniques` 对照现行 `predecessor_procedures / successor_procedures`。结构化步骤可含 `step / description / tools`。迁移字段名必须保留材料、动作、顺序、工具与约束。"
+      }
+    },
+    {
+      "zh": "事件",
+      "en": "event",
+      "source_ref": {
+        "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+        "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+        "line": 422,
+        "quote": "### 6.8 事件（event）"
+      }
+    },
+    {
+      "zh": "的受控值为",
+      "en": "unverified",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 61,
+        "quote": "`evidence_status` 的受控值为 `unverified`、`source_backed`、`partially_verified`、`externally_verified`、`model_supported`。`source_backed` 不能作为一切新对象的默认值，模型判断也不能冒充独立来源。当前状态由事实、证据与核验范围决定，不是“字段填满后自动晋级”。"
+      }
+    },
+    {
+      "zh": "本说明不新增",
+      "en": "title_zh",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 63,
+        "quote": "原语名、别名等主要在类型正文中逐项表达。本说明不新增 `title_zh`、`title_en`、`description` 等与现行字段重复的表头；个别旧卡出现的顶层定位或合并字段也不自动进入最小契约。"
+      }
+    },
+    {
+      "zh": "示意的",
+      "en": "unverified",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 67,
+        "quote": "这是结构占位稿，尖括号内容必须换成真实资料，不能直接作为一张成稿登记。示意的 `unverified` 不替代实际证据判断。"
+      }
+    },
+    {
+      "zh": "人物",
+      "en": "person",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 160,
+        "quote": "| `person`（人物） | 1,262 | `04-knowledge/units/persons/` | 具体人物；亲缘、师承、职务和称号分别表达 |"
+      }
+    },
+    {
+      "zh": "家族",
+      "en": "family",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 161,
+        "quote": "| `family`（家族） | 98 | `04-knowledge/units/families/` | 有据家族／支系；不以同姓或受雇推定成员 |"
+      }
+    },
+    {
+      "zh": "机构与政治实体",
+      "en": "institution",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 162,
+        "quote": "| `institution`（机构与政治实体） | 208 | `04-knowledge/units/institutions/` | 组织及政治实体；不同于同名建筑和城市 |"
+      }
+    },
+    {
+      "zh": "地点及建筑空间",
+      "en": "place",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 163,
+        "quote": "| `place`（地点及建筑空间） | 328 | `04-knowledge/units/places/` | 地理与建筑空间；不与政治行动主体或内部作品合并 |"
+      }
+    },
+    {
+      "zh": "艺术作品与设计对象",
+      "en": "work",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 164,
+        "quote": "| `work`（艺术作品与设计对象） | 537 | `04-knowledge/units/works/` | 独立艺术／设计对象；区分原作、复制、草图、方案及构件 |"
+      }
+    },
+    {
+      "zh": "文献与档案",
+      "en": "archive",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 165,
+        "quote": "| `archive`（文献与档案） | 584 | `04-knowledge/units/archives/` | 档案及学术文献；区分原件、抄本、版本、刊录及转引 |"
+      }
+    },
+    {
+      "zh": "概念与术语",
+      "en": "term",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 166,
+        "quote": "| `term`（概念与术语） | 196 | `04-knowledge/units/terms/` | 概念、词义和用法；不同于具体实例或一次事件 |"
+      }
+    },
+    {
+      "zh": "事件",
+      "en": "event",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 168,
+        "quote": "| `event`（事件） | 114 | `04-knowledge/units/events/` | 一次具体发生及其阶段；区分计划、尝试、取消与实际发生 |"
+      }
+    },
+    {
+      "zh": "人物",
+      "en": "person",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 172,
+        "quote": "### 4.1 人物 `person`"
+      }
+    },
+    {
+      "zh": "家族",
+      "en": "family",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 205,
+        "quote": "### 4.2 家族 `family`"
+      }
+    },
+    {
+      "zh": "机构与政治实体",
+      "en": "institution",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 236,
+        "quote": "### 4.3 机构与政治实体 `institution`"
+      }
+    },
+    {
+      "zh": "地点及建筑空间",
+      "en": "place",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 266,
+        "quote": "### 4.4 地点及建筑空间 `place`"
+      }
+    },
+    {
+      "zh": "艺术作品与设计对象",
+      "en": "work",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 309,
+        "quote": "### 4.5 艺术作品与设计对象 `work`"
+      }
+    },
+    {
+      "zh": "文献与档案",
+      "en": "archive",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 342,
+        "quote": "### 4.6 文献与档案 `archive`"
+      }
+    },
+    {
+      "zh": "概念与术语",
+      "en": "term",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 373,
+        "quote": "### 4.7 概念与术语 `term`"
+      }
+    },
+    {
+      "zh": "机制与惯例",
+      "en": "procedure",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 401,
+        "quote": "### 4.8 程序、机制与惯例 `procedure`"
+      }
+    },
+    {
+      "zh": "事件",
+      "en": "event",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 430,
+        "quote": "### 4.9 事件 `event`"
+      }
+    },
+    {
+      "zh": "人物",
+      "en": "person",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 469,
+        "quote": "| 人物 `person` | [卡拉瓦乔](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/persons/caravaggio.md) | 10,789／412 | [科雷乔](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/persons/correggio.md) | 6,067／162 |"
+      }
+    },
+    {
+      "zh": "家族",
+      "en": "family",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 470,
+        "quote": "| 家族 `family` | [阿尔多布兰迪尼家族](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/families/aldobrandini-family.md) | 2,645／118 | [佩雷蒂家族](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/families/peretti-family.md) | 2,396／99 |"
+      }
+    },
+    {
+      "zh": "机构与政治实体",
+      "en": "institution",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 471,
+        "quote": "| 机构与政治实体 `institution` | [西班牙政治实体](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/institutions/spain-polity.md) | 4,448／120 | [多明我会](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/institutions/dominicans.md) | 4,384／115 |"
+      }
+    },
+    {
+      "zh": "地点及建筑空间",
+      "en": "place",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 472,
+        "quote": "| 地点及建筑空间 `place` | [威尼斯](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/places/venice.md) | 4,427／356 | [罗马](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/places/rome.md) | 4,269／697 |"
+      }
+    },
+    {
+      "zh": "艺术作品与设计对象",
+      "en": "work",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 473,
+        "quote": "| 艺术作品与设计对象 `work` | [耶稣堂穹顶与拱顶装饰委托](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/works/gaulli-gesu-dome-and-vault-decoration-commission.md) | 3,617／137 | [麦克斯温尼英国名人寓意墓葬绘画组](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/works/mcswiny-allegorical-tomb-paintings-british-worthies.md) | 3,500／130 |"
+      }
+    },
+    {
+      "zh": "文献与档案",
+      "en": "archive",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 474,
+        "quote": "| 文献与档案 `archive` | [《马萨林宫珍藏》](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/archives/les-richesses-du-palais-mazarin-1885.md) | 4,039／82 | [1661年马萨林身后清单](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/archives/mazarin-inventory-1661-de-cosnac-item-1240.md) | 3,069／80 |"
+      }
+    },
+    {
+      "zh": "概念与术语",
+      "en": "term",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 475,
+        "quote": "| 概念与术语 `term` | [威尼斯绘画传统](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/terms/venetian-painting-tradition.md) | 3,511／131 | [圣马可 Procuratore 职位](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/terms/procuratore-di-san-marco-office.md) | 2,769／88 |"
+      }
+    },
+    {
+      "zh": "机制与惯例",
+      "en": "procedure",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 476,
+        "quote": "| 程序、机制与惯例 `procedure` | [展览售画与自我宣传](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/procedures/exhibition-self-promotion.md) | 1,550／106 | [保护与职业引介程序](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/procedures/patronage-introduction.md) | 1,444／111 |"
+      }
+    },
+    {
+      "zh": "事件",
+      "en": "event",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 477,
+        "quote": "| 事件 `event` | [奎里纳尔山圣安德烈初学院教堂重建工程](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/events/s-andrea-al-quirinale-rebuilding-project.md) | 2,595／78 | [圣萨尔瓦托雷因劳罗教堂常规画展](C:/Users/001/Desktop/PNP-Final-DATA/04-knowledge/units/events/s-salvatore-in-lauro-picture-exhibition-series.md) | 2,280／73 |"
+      }
+    },
+    {
+      "zh": "当前表采用",
+      "en": "formal",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 499,
+        "quote": "| `status` | 当前表采用 `formal`、`pending`、`rejected`；待证或被否定项不能按正式事实展示 |"
+      }
+    },
+    {
+      "zh": "其核心记录包含",
+      "en": "enrichment_id",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 509,
+        "quote": "`enrichment.jsonl` 保存表行及证据，其核心记录包含 `enrichment_id`、`ku_id`、`field`、`value`、`origin`、来源标识／引用与定位、`evidence`、`evidence_status`、必要的 `dispute`。现有渲染记录还包含 `occurrence_id`、`table_id`、`table_section`、`has_header`、`table_header`、`row_index`、`cells`、`unit_evidence_status` 等定位信息。这些是辅助保存与渲染的机器字段，不是要在每类卡片正文再新增同名小节。"
+      }
+    },
+    {
+      "zh": "必要的",
+      "en": "dispute",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 509,
+        "quote": "`enrichment.jsonl` 保存表行及证据，其核心记录包含 `enrichment_id`、`ku_id`、`field`、`value`、`origin`、来源标识／引用与定位、`evidence`、`evidence_status`、必要的 `dispute`。现有渲染记录还包含 `occurrence_id`、`table_id`、`table_section`、`has_header`、`table_header`、`row_index`、`cells`、`unit_evidence_status` 等定位信息。这些是辅助保存与渲染的机器字段，不是要在每类卡片正文再新增同名小节。"
+      }
+    },
+    {
+      "zh": "现有渲染记录还包含",
+      "en": "occurrence_id",
+      "source_ref": {
+        "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+        "sha256": "79965bd191c224c5d6d2ea117ec2f216628ddf9540707dde5e61468494de9f7f",
+        "line": 509,
+        "quote": "`enrichment.jsonl` 保存表行及证据，其核心记录包含 `enrichment_id`、`ku_id`、`field`、`value`、`origin`、来源标识／引用与定位、`evidence`、`evidence_status`、必要的 `dispute`。现有渲染记录还包含 `occurrence_id`、`table_id`、`table_section`、`has_header`、`table_header`、`row_index`、`cells`、`unit_evidence_status` 等定位信息。这些是辅助保存与渲染的机器字段，不是要在每类卡片正文再新增同名小节。"
+      }
+    },
+    {
+      "zh": "推荐字段为",
+      "en": "sub_type",
+      "source_ref": {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+        "sha256": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128",
+        "line": 25,
+        "quote": "推荐字段为 `sub_type`、`tags` 和 `evidence_status`。`verification_level` 在 `consensus != tentative` 时必须存在。`primary_domain`、`primary_dimension`、`primary_theme` 与 `topic_memberships` 是五级层级的目标字段，但历史未回填属于研究债务，不冒充 P0 schema error。"
+      }
+    },
+    {
+      "zh": "并在",
+      "en": "translation_note",
+      "source_ref": {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+        "sha256": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128",
+        "line": 93,
+        "quote": "- 来源确无英文名时，可由 Agent 明确转写，并在 `translation_note` 或工作包 decision 中记录依据与不确定性。"
+      }
+    },
+    {
+      "zh": "不得直接写为",
+      "en": "confirmed",
+      "source_ref": {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+        "sha256": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128",
+        "line": 122,
+        "quote": "无人工工作流下，新建 KU 不得直接写为 `confirmed` 或 `externally_verified`。推荐初始状态为 `confidence: medium`、`consensus: tentative`、`evidence_status: source_backed`；证据不足时保留 `needs_evidence`、`external_not_found`、`unresolved` 或 `deferred`。单一来源、QID 或脚本分数不得自动晋级。"
+      }
+    },
+    {
+      "zh": "证据不足时保留",
+      "en": "needs_evidence",
+      "source_ref": {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+        "sha256": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128",
+        "line": 122,
+        "quote": "无人工工作流下，新建 KU 不得直接写为 `confirmed` 或 `externally_verified`。推荐初始状态为 `confidence: medium`、`consensus: tentative`、`evidence_status: source_backed`；证据不足时保留 `needs_evidence`、`external_not_found`、`unresolved` 或 `deferred`。单一来源、QID 或脚本分数不得自动晋级。"
+      }
+    },
+    {
+      "zh": "禁止将",
+      "en": "related",
+      "source_ref": {
+        "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/body-template.md",
+        "sha256": "0bd9114797c0238a4f5a4878f95696764ec7a7e88a141dbd60291bc0a8e248c3",
+        "line": 191,
+        "quote": "4. 禁止将 `related` 当作正式关系证据。"
+      }
+    }
+  ]
+}

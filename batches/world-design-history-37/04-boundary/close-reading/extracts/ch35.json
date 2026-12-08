@@ -1,0 +1,7348 @@
+{
+ "chapter": "ch35",
+ "label": "第35章亚洲：中国和暹罗",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第35章亚洲：中国和暹罗/full.md",
+ "source_sha256": "86f9c46e26a4514c90187f2dbf196d75f36ebf6424794890788b5233ff359871",
+ "read_mode": "逐小节精读：按工作单 16 节逐行读 text:[{line,text}]，不读 full.md；每节先建知识元、再建节内关系、逐条登记图与疑点。",
+ "sections": [
+  {
+   "sid": "ch35-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    22
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s01-u01",
+     "name": "上海",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：通商口岸之一，贸易、生产与现代化特征最明显。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "上海的现代化特征最为明显"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u02",
+     "name": "通商口岸",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：海外公司开设、 later 外国企业活动的外贸城市。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "开设于通商口岸的海外公司"
+      },
+      {
+       "line": 13,
+       "quote": "在中国的通商口岸提供了相当大的自由"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u03",
+     "name": "清王朝",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有统治者与改革态度，并被革命推翻的政权。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "清王朝统治者反对改革的态度"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u04",
+     "name": "孙中山",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：领导革命、任临时总统、后为国民党领导者。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "由孙中山（SunYat-sen）领导的革命运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u05",
+     "name": "革命运动（孙中山领导）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性政治事件，有明确领导者并处决清王朝。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "清王朝由此覆灭"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u06",
+     "name": "袁世凯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：军队领导人、继任总统、1916年去世。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "在军队领导人袁世凯（Yuan Shikai）之前"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u07",
+     "name": "国民党",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有领导者、政治斗争与执政时期的政党。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "孙中山便成为了全新的政治党派—国民党的领导者"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u08",
+     "name": "日本",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "国家行为体：对德宣战、占领胶州、提出条约、发动侵华战争。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1914年，日本对德国宣战并占领了"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u09",
+     "name": "胶州",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：德国在中国山东省的租借地。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "在中国山东省的租借地——胶州"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u10",
+     "name": "二十一条",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为对华条约文书被提出且未获批准，但是否应算档案而非事件存疑。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "日本提出了对华“二十一条”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u11",
+     "name": "凡尔赛条约",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名国际条约文书，确认日本在胶州的权力。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "一战之后的《凡尔赛条约》也确认了"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u12",
+     "name": "五四运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919年发生、有学生与知识分子参与的政治文化运动。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "这也成为1919年中国五四运动的导火索"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u13",
+     "name": "新刊物",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被计数为数以百计、有抨击与赞美内容的出版物。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "数以百计的新刊物抨击了中国的传统"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u14",
+     "name": "中国共产党",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1921年成立、建立政权并进行武装斗争的政党。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "1921年，中国共产党正式成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u15",
+     "name": "华盛顿会议",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1921—1922年由外国势力召开、签署条约的国际会议。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "一群外国势力召开了华盛顿会议"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u16",
+     "name": "门户开放政策",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被条约肯定的政策原则，影响通商口岸与外企活动。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "同时也肯定了“门户开放政策”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u17",
+     "name": "三民主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有明确名目（民族、民权、民生）并被国民党接受的政治主张。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "国民党接受了孙中山的三民主义"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u18",
+     "name": "北伐战争",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由蒋介石领导、掌控南方及中部地区的军事行动。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "曾领导军队发起北伐战争掌控中国南方"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u19",
+     "name": "蒋介石",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：接管国民党、定都南京、发动新生活运动。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "蒋介石（Chiang Kai-shek）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u20",
+     "name": "新生活运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由蒋介石号召、有宗旨与推行方式的政治社会运动。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "由蒋介石号召的“新生活运动”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u21",
+     "name": "万里长征",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年起离开江西、前往延安的军事转移。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "离开这里开始万里长征"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u22",
+     "name": "毛泽东",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：共产党主要领导人。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "毛泽东（Mao Zedong）是共产党的主要领导人"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u23",
+     "name": "日伪政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1932年日本在东北扶植的政权。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "并在次年在东北建立了“日伪政府”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u24",
+     "name": "大东亚共荣圈",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本据以企图掌控整个亚洲的政治构想。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "大东亚共荣圈"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u25",
+     "name": "暹罗",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：东南亚独立王国，1949年前用此名。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "除了在1949年永久性改名为“泰国”的暹罗"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u26",
+     "name": "泰国",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "暹罗1949年永久改名后的国名。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "除了在1949年永久性改名为“泰国”的暹罗"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u27",
+     "name": "法属印度支那",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "殖民地集合体，既有政治归属又是地域；原文只说老挝等是其部分，类型两可。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "老挝、柬埔寨和越南都是法属印度支那的部分"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u28",
+     "name": "荷兰东印度群岛",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：现为印度尼西亚、属于荷兰的殖民地。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "现为印度尼西亚的荷兰东印度群岛则属于荷兰"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u29",
+     "name": "菲律宾",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：美国统治下逐步迈向独立的群岛国家。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "在美国的统治下，菲律宾通过一系列努力逐步迈向独立"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s01-u30",
+     "name": "柚木和锡",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "有出口陈述但属原料商品，是否算被制作的「作品」存疑。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "它依然主要依赖出口柚木和锡"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s01-r01",
+     "subject_uid": "ch35-s01-u05",
+     "predicate": null,
+     "object_uid": "ch35-s01-u03",
+     "direction_basis": "原文以革命运动为主语、清王朝为覆灭对象，是「推翻」关系；受控表无对应谓词。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "清王朝由此覆灭"
+      }
+     ],
+     "predicate_gap_note": "受控 67 条谓词无「推翻／导致覆灭」，legacy 的 involves_person 不适用，保留谓词缺口。"
+    },
+    {
+     "rid": "ch35-s01-r02",
+     "subject_uid": "ch35-s01-u05",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s01-u04",
+     "direction_basis": "原文「由孙中山领导的革命运动」，领导者为引入方。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "由孙中山（SunYat-sen）领导的革命运动"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s01-r03",
+     "subject_uid": "ch35-s01-u07",
+     "predicate": "associated_person",
+     "object_uid": "ch35-s01-u04",
+     "direction_basis": "原文以国民党为主语说明孙中山是其领导者。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "孙中山便成为了全新的政治党派—国民党的领导者"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s01-r04",
+     "subject_uid": "ch35-s01-u12",
+     "predicate": null,
+     "object_uid": "ch35-s01-u11",
+     "direction_basis": "原文「《凡尔赛条约》…成为五四运动的导火索」，条约为诱因，非人物或文献引用。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "这也成为1919年中国五四运动的导火索"
+      }
+     ],
+     "predicate_gap_note": "受控表无「导火索／起因于」谓词，cites／influenced 均不精确，保留缺口。"
+    },
+    {
+     "rid": "ch35-s01-r05",
+     "subject_uid": "ch35-s01-u16",
+     "predicate": null,
+     "object_uid": "ch35-s01-u02",
+     "direction_basis": "原文说该政策为通商口岸提供自由，是政策对空间的作用，受控表无合适谓词。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "在中国的通商口岸提供了相当大的自由"
+      }
+     ],
+     "predicate_gap_note": "缺「政策作用于地点」谓词；located_at 方向相反，故不硬塞。"
+    },
+    {
+     "rid": "ch35-s01-r06",
+     "subject_uid": "ch35-s01-u07",
+     "predicate": null,
+     "object_uid": "ch35-s01-u17",
+     "direction_basis": "原文「国民党接受了孙中山的三民主义」，是接受／信奉关系。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "国民党接受了孙中山的三民主义"
+      }
+     ],
+     "predicate_gap_note": "受控表无「接受主张」谓词，supported_by 会误作证据支持，保留缺口。"
+    },
+    {
+     "rid": "ch35-s01-r07",
+     "subject_uid": "ch35-s01-u07",
+     "predicate": "associated_person",
+     "object_uid": "ch35-s01-u19",
+     "direction_basis": "原文以国民党为主语说明领导权移交给蒋介石。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "政党的领导权被移交给"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s01-r08",
+     "subject_uid": "ch35-s01-u20",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s01-u19",
+     "direction_basis": "原文「由蒋介石号召的『新生活运动』」，号召者为发起方。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "由蒋介石号召的“新生活运动”"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s01-r09",
+     "subject_uid": "ch35-s01-u22",
+     "predicate": "associated_institution",
+     "object_uid": "ch35-s01-u14",
+     "direction_basis": "原文以毛泽东为主语说他是共产党的主要领导人。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "毛泽东（Mao Zedong）是共产党的主要领导人"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s01-r10",
+     "subject_uid": "ch35-s01-u26",
+     "predicate": "renamed_from",
+     "object_uid": "ch35-s01-u25",
+     "direction_basis": "原文「暹罗…改名为『泰国』」，后者为改名后名称。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "永久性改名为“泰国”的暹罗"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「二十一条」与「凡尔赛条约」都是条约文书，15 类只有「档案」可近似；它们同时是外交事件，单一类型无法同时承接文书与事件两个读法。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "日本提出了对华“二十一条”"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「法属印度支那」既可说「在……之内」（地点）又指法属殖民政治单位（政治主体）；原文只说老挝等是其部分，不代判，故 pending。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "老挝、柬埔寨和越南都是法属印度支那的部分"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "凡尔赛条约与五四运动之间是「导火索」关系，受控 67 条不含因果／触发谓词；保留 r04 的 predicate=null，不用 related_to 掩盖。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "这也成为1919年中国五四运动的导火索"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "原文「大东亚共荣圈『(Greater East Asia Co-Prosperity Sphere)』」的中英文引号不匹配，且「新民主共和国」表述独特；引文照抄不校改。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "大东亚共荣圈"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s02",
+   "title": "中国",
+   "heading_line": 23,
+   "span": [
+    23,
+    24
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "本小节在工作单中转写为空：span [23,24] 只有标题行『中国』，无正文 text 行，因此不建知识元、不建关系、不登记图。"
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s03",
+   "title": "手工艺、早期工业化及早期设计",
+   "heading_line": 25,
+   "span": [
+    25,
+    55
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s03-u01",
+     "name": "通商口岸",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：1842 年后确立、1895 年向外商开放的口岸。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "西方工业给中国带来的最初影响表现在通商口岸"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u02",
+     "name": "南京条约",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名条约文书，签订后通商口岸相继确立。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "《南京条约》(the Treaty ofNanjing）签订后"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u03",
+     "name": "手工业",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的生产方式，有产出比例与从业者陈述。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "手工业仍然是占有主导地位的生产方式"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u04",
+     "name": "阿尔伯特·费惟恺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：提出共和时期手工业占比判断的学者。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "阿尔伯特·费惟恺(Albert Feuerwerker)指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u05",
+     "name": "纺织品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产的消费品，是早期工业化粗制滥造的代表。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "即纺织品"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u06",
+     "name": "中国企业家",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "有群体性经营决策陈述，但「企业家」是职业角色，15 类无对应类型。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "中国的企业家们将注意力集中到那些无须复杂技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u07",
+     "name": "机械维修",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复、有角色与场所：小工坊最初从事的业务。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "许多小工坊都是为了进行机械维修而成立的"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u08",
+     "name": "大隆铁工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创办年、业主、部门、员工数与产品线的企业组织。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "大隆铁工厂（Talung Machinery Works)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u09",
+     "name": "严裕棠",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：创办并独营大隆铁工厂。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "由严裕棠（YanYutang"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u10",
+     "name": "纺织机器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的机器，改良英国机型以满足中国需求。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "开始生产自己的纺织机器"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u11",
+     "name": "托马斯·罗斯基",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：提出工程业地理分布与机器竞争力判断。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "托马斯·罗斯基（Tomas Rawski）认为"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u12",
+     "name": "上海",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：萌芽 engineering 业聚集地、机械工厂超过300家。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "这类正处于萌芽的工程业几乎都位于上海"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u13",
+     "name": "次级工业中心（无锡、杭州、重庆）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "三城集合体可说「在……之内」，但原文以集合举例，是否算单个地点存疑。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "一些次级工业中心如无锡、杭州及重庆"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u14",
+     "name": "机械工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有数量统计与运营状态的工厂组织。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "上海有超过300家机械工厂正处于运营状态"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u15",
+     "name": "和田搪瓷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创建者国籍、所有权变更的搪瓷生产企业。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "和田搪瓷厂(Wada Enamel Factory）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u16",
+     "name": "自行车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产、可移动、可观看的交通工具，有材料改良陈述。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "中国早期自行车的原型生产于"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u17",
+     "name": "罗利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文称「英国人罗利(Raleigh）」，Raleigh 亦可能是厂牌，指称两可。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "由英国人罗利(Raleigh）于1903年引进的"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u18",
+     "name": "胜家缝纫机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被仿制的美国机器产品。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "以美国胜家（Singer）缝纫机为基础"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u19",
+     "name": "国产缝纫机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "中国工厂生产的第一台机器产品。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "生产出了第一台国产缝纫机"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u20",
+     "name": "三大件",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有明确定义：自行车、缝纫机和手表，用于彩礼清单。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "自行车、缝纫机和手表被称为“三大件”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u21",
+     "name": "兵工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "军阀兴建、生产枪支弹药乃至飞机装甲火车的生产组织。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "他们开始兴建自己的兵工厂生产枪支弹药"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u22",
+     "name": "人力车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的交通工具，有铁框改轻质材料与辐条车轮的改良陈述。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "使用最为广泛的交通工具是人力车"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u23",
+     "name": "人力车夫",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以职业群体出现且有北京人数统计，但「职业」在 15 类中无对应类型。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "人力车夫的数量便已超过20000人"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u24",
+     "name": "北京电车公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称、引进行为与年份的城市交通企业。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "北京电车公司（Beijing StreetcarCompany）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u25",
+     "name": "电车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "法国生产、被引入北京的交通工具。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "引进了法国生产的电车"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u26",
+     "name": "平底帆船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "中国产、由中小工坊按传统形态制作的水上运输工具。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "中国产平底帆船或是舢版"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s03-u27",
+     "name": "舢版",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与平底帆船并列、承担国内商贸的传统船型。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "中国产平底帆船或是舢版"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s03-r01",
+     "subject_uid": "ch35-s03-u01",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s03-u02",
+     "direction_basis": "原文「《南京条约》签订后，这些口岸相继确立」，口岸为被确立方、条约为前提。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "《南京条约》(the Treaty ofNanjing）签订后"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r02",
+     "subject_uid": "ch35-s03-u08",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s03-u09",
+     "direction_basis": "原文「由严裕棠等人在1902年创办」，创办人为引入方。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "等人在1902年创办的"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r03",
+     "subject_uid": "ch35-s03-u08",
+     "predicate": "uses_procedure",
+     "object_uid": "ch35-s03-u07",
+     "direction_basis": "原文说小工坊起于机械维修，大隆厂早期主要业务也是维修蒸汽轮船。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "公司最初的主要业务是维修蒸汽轮船"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r04",
+     "subject_uid": "ch35-s03-u10",
+     "predicate": null,
+     "object_uid": "ch35-s03-u18",
+     "direction_basis": "原文只说大隆改良英国纺织机械、国产缝纫机以胜家为基础，两条仿制路径之间没有直接关系。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他们开始改良英国纺织机械以满足中国的需求"
+      }
+     ],
+     "predicate_gap_note": "受控表无「同类仿制路径」谓词；英国纺织机械未单列为本节知识元，故保留 null。"
+    },
+    {
+     "rid": "ch35-s03-r05",
+     "subject_uid": "ch35-s03-u19",
+     "predicate": "derived_from",
+     "object_uid": "ch35-s03-u18",
+     "direction_basis": "原文「以美国胜家缝纫机为基础，生产出了第一台国产缝纫机」。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "以美国胜家（Singer）缝纫机为基础"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r06",
+     "subject_uid": "ch35-s03-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s03-u17",
+     "direction_basis": "原文「中国早期自行车…是由英国人罗利…引进的」。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "由英国人罗利(Raleigh）于1903年引进的"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r07",
+     "subject_uid": "ch35-s03-u25",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s03-u24",
+     "direction_basis": "原文以北京电车公司为主语说其引进法国生产的电车。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "引进了法国生产的电车"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r08",
+     "subject_uid": "ch35-s03-u25",
+     "predicate": "replaces",
+     "object_uid": "ch35-s03-u22",
+     "direction_basis": "原文「这虽然令人力车及车夫的数量锐减，却并未能完全替代他们」，替代关系方向明确但不完全。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "却并未能完全替代他们"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s03-r09",
+     "subject_uid": "ch35-s03-u03",
+     "predicate": "procedure_used_by",
+     "object_uid": "ch35-s03-u06",
+     "direction_basis": "原文「中国的企业家们…集中到那些无须复杂技术…的项目上」，生产者为工序使用方。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "中国的企业家们将注意力集中到那些无须复杂技术"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s03-f01",
+     "caption_no": "35.01",
+     "caption_line": 52,
+     "caption_quote": "图35.01：有辐条车轮的人力车，日期不详。盖蒂供图。",
+     "image": "images/10c71099d0c8cf69809ffca38dbcbfb5b9d6e5e2cff4ae25e315ca6998a34abd.jpg",
+     "shows": "有辐条车轮的人力车，对应正文所说中国设计师和工匠用轻质材料替换铁质框架并添加辐条车轮的改良。",
+     "linked_uids": [
+      "ch35-s03-u22"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「中国企业家」「人力车夫」「工程师及技师」都是承担关键陈述的职业群体，但 15 类的人物要求单个自然人、机构要求章程与成员资格，故只能 pending 记在文化类。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "阿尔伯特·费惟恺(Albert Feuerwerker)指出"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「无锡、杭州及重庆」被原文作为「一些次级工业中心」的列举集合，既可作三个地点，也可作一个集合名称，故 pending 不拆成独立知识元。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "一些次级工业中心如无锡、杭州及重庆"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "本小节 L54 明说「平底帆船和舢版（图35.02）」，但图35.02 的图注与图片登记在下一小节 L60—L61，图注文字为「中国的舶舶」；跨节错位且疑有错字。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "平底船通常由船夫撑篙推进"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「中国机器质量不如国外但以低价获市场优势」是托马斯·罗斯基的判断，原文用「根据罗斯基所说」标注归属，不写为确定结论。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "中国的机器虽然在质量上不如国外产品"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s04",
+   "title": "艺术教育及1925年国际装饰艺术博览会",
+   "heading_line": 56,
+   "span": [
+    56,
+    72
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s04-u01",
+     "name": "清代军工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有生产活动场所与功能陈述的官办生产组织。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "主要的生产活动都发生于军工厂内"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u02",
+     "name": "设计训练",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被明确评价为「并未引起重视」的教育主张。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "设计训练也并未引起重视"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u03",
+     "name": "孙中山",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1911年执政后现代化艺术教育开始出现。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "直到1911年孙中山执政后"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u04",
+     "name": "蔡元培",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：教育部长、北大校长、美育倡导者。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "蔡元培(Cai Yuanpei，1868—1940）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u05",
+     "name": "美育",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被倡导的教育方针之一，试图取代宗教表达精神情感价值。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "积极地倡导艺术训练与美育"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u06",
+     "name": "北京大学",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有校长、任职年份的可指认教育机构。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "1917年，蔡元培出任北京大学校长"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u07",
+     "name": "新文化运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有起止年份（1917—1923）与中坚人物的文化运动。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "1917年至1923年新文化运动的中坚力量"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u08",
+     "name": "斯特拉斯堡中国艺术、书法及手工艺展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年举办、蔡元培任名誉主席的展览。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "斯特拉斯堡中国艺术、书法及手工艺展的名誉主席"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u09",
+     "name": "中国专题展（1925年装饰艺术博览会）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在装饰艺术博览会上举办、由巴黎中国艺术家协会组织的展出。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "在装饰艺术博览会上举办的中国专题展"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u10",
+     "name": "中国艺术家协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "巴黎的两个协会，有组织展览的行为。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "巴黎的两个中国艺术家协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u11",
+     "name": "中国第一所国立美术学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年创办于杭州，有课程设置的学院。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "创办了中国第一所国立美术学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u12",
+     "name": "林风眠",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：学院首任校长、法国留学背景。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "有西方教育背景的中国画家林风眠"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u13",
+     "name": "装饰艺术风格",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "通过教授课程引入，并出现在学生漆器与上海刊物设计中的风格。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "通过课程向学生介绍了装饰艺术风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u14",
+     "name": "上海美术专科学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由刘海粟学校发展而来，设手工艺与商业美术课程。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "这所学校已发展成为上海美术专科学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u15",
+     "name": "刘海粟",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1912年开办小型艺术学校。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "画家刘海粟（Liu Haisu"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u16",
+     "name": "洪青",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：上海美专设计系负责人、留法建筑师。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "设计系负责人洪青（Hong Qing"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u17",
+     "name": "高剑父",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被孙中山任命负责广东工业美术委员会与学校。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "画家高剑父（Gao Jianfu"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u18",
+     "name": "广东省工业美术委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有管辖区域与负责人的委员会。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "负责广东省工业美术委员会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s04-u19",
+     "name": "工业美术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "高剑父任校长的教育机构。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "并担任工业美术学校"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s04-r01",
+     "subject_uid": "ch35-s04-u04",
+     "predicate": "associated_institution",
+     "object_uid": "ch35-s04-u06",
+     "direction_basis": "原文「蔡元培出任北京大学校长」，人物与机构关系明确。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "1917年，蔡元培出任北京大学校长"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s04-r02",
+     "subject_uid": "ch35-s04-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s04-u05",
+     "direction_basis": "原文「他积极地倡导艺术训练与美育」，倡导者为美育的引入方。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "他积极地倡导艺术训练与美育"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s04-r03",
+     "subject_uid": "ch35-s04-u10",
+     "predicate": "host_of",
+     "object_uid": "ch35-s04-u09",
+     "direction_basis": "原文「巴黎的两个中国艺术家协会还是为博览会组织了一场展览」，协会为展览组织方。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "巴黎的两个中国艺术家协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s04-r04",
+     "subject_uid": "ch35-s04-u11",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s04-u12",
+     "direction_basis": "原文「他与…林风眠一起创办了…学院」，二人共同为创办方。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "与有西方教育背景的中国画家林风眠"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s04-r05",
+     "subject_uid": "ch35-s04-u12",
+     "predicate": "operated_by",
+     "object_uid": "ch35-s04-u11",
+     "direction_basis": "原文「林风眠是学校的第一任校长」，人物运营机构。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "林风眠是学校的第一任校长"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s04-r06",
+     "subject_uid": "ch35-s04-u11",
+     "predicate": null,
+     "object_uid": "ch35-s04-u13",
+     "direction_basis": "原文「设计系的一些教授都曾在法国学习，他们通过课程向学生介绍了装饰艺术风格」，是课程内容的传递关系。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "通过课程向学生介绍了装饰艺术风格"
+      }
+     ],
+     "predicate_gap_note": "受控表无「课程教授某风格」谓词；associated_institution 只用于人物与组织，故不硬塞。"
+    },
+    {
+     "rid": "ch35-s04-r07",
+     "subject_uid": "ch35-s04-u14",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s04-u15",
+     "direction_basis": "原文「他在1912年开办了一家小型艺术学校…发展成上海美专」。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "他在1912年开办了一家小型艺术学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s04-r08",
+     "subject_uid": "ch35-s04-u19",
+     "predicate": "operated_by",
+     "object_uid": "ch35-s04-u17",
+     "direction_basis": "原文「高剑父…担任工业美术学校校长」。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "并担任工业美术学校"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s04-f01",
+     "caption_no": "35.02",
+     "caption_line": 61,
+     "caption_quote": "图35.02：中国的舶舶，美国国会图书馆，LC-USZ62-118501。",
+     "image": "images/e0be48b8ff160942c1abe8539e170623a18eb5aaecf0e1b6c2bd8a1b214f4ee2.jpg",
+     "shows": "中国船舶图像，图注出自美国国会图书馆，对应上一小节所述平底帆船与舢版承担国内商贸的陈述；本节正文无船舶论述。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "图35.02 图注写作「中国的舶舶」，与正文 L54 的「船舶」不一致；精读卡照抄图注，不替作者改字。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "图35.02：中国的舶舶"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图35.02 的图注说的是中国船舶，但本节正文讨论艺术教育与博览会，船只内容在上一小节；图片与所属论述跨节错位。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "图35.02：中国的舶舶"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「蔡元培任教育部长／北大校长」这类任职关系，受控表只有 member_of／associated_person 可近似，不能精确表达「执掌」；r01 用 associated_institution 是近似。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "1917年，蔡元培出任北京大学校长"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s05",
+   "title": "摩登上海",
+   "heading_line": 73,
+   "span": [
+    73,
+    92
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s05-u01",
+     "name": "上海",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：被称为「东方巴黎」、西方商品入华门户。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "被称为“东方巴黎”的上海"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u02",
+     "name": "进口汽车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被进口、可见的商品，数量庞大并反映中产消费。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "这里已经拥有数量极为庞大的进口汽车"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u03",
+     "name": "《工艺美术》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "大批量发行的杂志，文章回应国外竞争者并表明民族身份。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "《工艺美术》(gongyi meishu)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u04",
+     "name": "《美术生活》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "研究上海小型工厂装饰艺术风格产品的杂志。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "另一本杂志《美术生活》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u05",
+     "name": "热水瓶、茶杯和茶托",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "上海小型工厂生产的装饰艺术风格产品。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "如热水瓶、茶杯和茶托"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u06",
+     "name": "上海塑料制品公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "生产高脚杯的企业，有可指认名称。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "上海塑料制品公司(Shanghai Bakelite ProductsCompany）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u07",
+     "name": "中兴赛璐珞厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "生产装饰镜及化妆箱的企业。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "中兴赛璐珞厂(Zhongxing Celluloid factory)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u08",
+     "name": "装饰艺术风格",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在上海随处可见、进入家具配饰与月份牌场景的风格。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "在上海，装饰艺术风格随处可见"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u09",
+     "name": "张光宇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：商业设计师、家具设计者、1932年出版著作。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "商业设计师张光宇"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u10",
+     "name": "《近代工艺美术》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年出版的著作，提出柏林、巴黎、维也纳为发源地。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "一本名为《近代工艺美术》(Modern Applied Arts)的著作"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u11",
+     "name": "月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制、可观看的图像商品，时髦女性常置于装饰艺术风格场景。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "月份牌中的时髦女性也常常被绘制于装饰艺术风格的场景内"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u12",
+     "name": "四大百货公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由先施、永安、新新、大新组成，中国商人投资并采用先进技术。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "中国商人在四大百货公司中均有投资"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u13",
+     "name": "新新百货",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被称为「尖塔商店」的百货大楼，由匈牙利建筑师设计。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "被称为“尖塔商店”(The Store with the NeedleTower）的新新百货"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u14",
+     "name": "C. H. 贡达",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：匈牙利籍建筑师，设计新新百货。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "匈牙利籍建筑师C. H.贡达"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u15",
+     "name": "永安百货商场",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "四大百货之一，有高耸装饰外墙，图35.04有图证。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "而之前便已建成的永安及先施大楼均设有高耸的装饰外墙"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u16",
+     "name": "无线电台",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "新新百货所设、由知名歌手参与表演的传播装置。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "新新百货商场还设有一个由知名歌手参与表演的无线电台"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u17",
+     "name": "三友实业社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "小商场，设有名为「桃花源」的陈列室。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "其中三友实业社（Sanyoucompany）的陈列室"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u18",
+     "name": "桃花源陈列室",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：模仿城市家庭、家具摆脱传统规范的展示空间。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "其中的家居陈设模仿城市家庭"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u19",
+     "name": "舍曼·科克伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：提出中西结合与「全新中国身份」判断的学者。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "支持了舍曼·科克伦（ShermanCochran）的观点"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s05-u20",
+     "name": "旗袍",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "高领短袖紧身连衣裙，由电影明星与月份牌仕女推动风尚。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "最具代表性的当属旗袍的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s05-r01",
+     "subject_uid": "ch35-s05-u04",
+     "predicate": "has_subject",
+     "object_uid": "ch35-s05-u05",
+     "direction_basis": "原文「《美术生活》研究了…装饰艺术风格产品，如热水瓶…」，杂志以这些产品为研究对象。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "研究了上海小型工厂内生产出来的装饰艺术风格产品"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s05-r02",
+     "subject_uid": "ch35-s05-u08",
+     "predicate": "instantiates",
+     "object_uid": "ch35-s05-u05",
+     "direction_basis": "原文「《美术生活》研究了上海小型工厂内生产出来的装饰艺术风格产品，如热水瓶、茶杯和茶托」。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "如热水瓶、茶杯和茶托"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s05-r03",
+     "subject_uid": "ch35-s05-u06",
+     "predicate": null,
+     "object_uid": "ch35-s05-u07",
+     "direction_basis": "原文分别列出上海塑料制品公司的高脚杯与中兴赛璐珞厂的装饰镜、化妆箱，两家企业之间没有直接关系。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "中兴赛璐珞厂(Zhongxing Celluloid factory)"
+      }
+     ],
+     "predicate_gap_note": "受控表无「同类型竞争厂商」谓词；原文只并列列举，不建竞争边。"
+    },
+    {
+     "rid": "ch35-s05-r04",
+     "subject_uid": "ch35-s05-u09",
+     "predicate": "author_of",
+     "object_uid": "ch35-s05-u10",
+     "direction_basis": "原文「1932年，他出版了一本名为《近代工艺美术》的著作」。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "他出版了一本名为《近代工艺美术》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s05-r05",
+     "subject_uid": "ch35-s05-u11",
+     "predicate": "visualizes",
+     "object_uid": "ch35-s05-u08",
+     "direction_basis": "原文「月份牌中的时髦女性也常常被绘制于装饰艺术风格的场景内」。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "月份牌中的时髦女性也常常被绘制于装饰艺术风格的场景内"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s05-r06",
+     "subject_uid": "ch35-s05-u13",
+     "predicate": "created_by",
+     "object_uid": "ch35-s05-u14",
+     "direction_basis": "原文「新新百货由匈牙利籍建筑师C. H.贡达设计」。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "由匈牙利籍建筑师C. H.贡达（C. H. Gonda"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s05-r07",
+     "subject_uid": "ch35-s05-u12",
+     "predicate": "contains",
+     "object_uid": "ch35-s05-u13",
+     "direction_basis": "原文「四大百货公司分别是先施、永安、新新及大新」，整体包含新新百货。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "这四家百货公司分别是先施"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s05-r08",
+     "subject_uid": "ch35-s05-u19",
+     "predicate": "commentator_on",
+     "object_uid": "ch35-s05-u18",
+     "direction_basis": "原文「这种融合…探索支持了舍曼·科克伦的观点」。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "这种融合了中国传统意象与现代营销的探索"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s05-f01",
+     "caption_no": "35.03",
+     "caption_line": 80,
+     "caption_quote": "图35.03：张光宇，家具设计，20世纪30年代，百雅轩收藏。",
+     "image": "images/1a7d3120961a037b8d6ef9a4358dfde35667f128888f5be88fd3dc6483bd758a.jpg",
+     "shows": "张光宇的家具设计图，用于说明上海商业设计师把中国传统元素与外来装饰艺术风格融合。",
+     "linked_uids": [
+      "ch35-s05-u09"
+     ]
+    },
+    {
+     "fid": "ch35-s05-f02",
+     "caption_no": "35.04",
+     "caption_line": 85,
+     "caption_quote": "图35.04：永安百货商场，拍摄日期未知，私人收藏。",
+     "image": "images/b04cb9f0c611794a466d7fbf66598c60066acb741cdd38ac9705ae6519ecfdd3.jpg",
+     "shows": "永安百货商场外观，有高耸装饰外墙，对应四大百货公司以独特建筑元素吸引顾客的陈述。",
+     "linked_uids": [
+      "ch35-s05-u15"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "「东方巴黎」是上海的别称而非独立地点，原文用于强调现代化程度；本节不另建知识元。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "被称为“东方巴黎”的上海"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「引进西方商品和生活方式…发现全新的中国身份」是舍曼·科克伦的观点，原文用「支持了…观点」标注归属。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "应当试图去发现一种全新的中国身份"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "L89 正文写「图 35.05」，但图35.05 的图注与图片登记在下一小节 L99—L100，且图注为先施百货而非开张当天的商品；跨节错位。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "其中绝大部分都来白海外(图 35.05)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s06",
+   "title": "国货运动",
+   "heading_line": 93,
+   "span": [
+    93,
+    111
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s06-u01",
+     "name": "卡尔·格特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，描述旗袍与国货运动关系并命名「国货之镜」。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "历史学家卡尔·格特（Kar1 Gerth）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u02",
+     "name": "旗袍",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被穿着的紧身连衣裙，摩登女性穿着成为国货运动范例。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "那些穿着旗袍努力令自己变得摩登的中国女性"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u03",
+     "name": "国货运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "一战时期兴起、有组织与标准的群众运动；作为持续社会进程，事件与观念两可。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "大规模国货运动中的一个范例"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u04",
+     "name": "中华国货维持会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1911年创办，传播保护自身产业主张的组织。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "中华国货维持会也于1911年创办起来"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u05",
+     "name": "二十一条",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "引发抵制日货浪潮的条约文书。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "针对“二十一条”而掀起的抵制日货浪潮"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u06",
+     "name": "国货标准",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年确立、解决国货定义问题的标准。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "1928年，“国货标准”(National Products Standards)的确立"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u07",
+     "name": "国货之镜",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卡尔·格特命名的专题展形式，用于强化国货标准。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "国货之镜”（nationalcommodity spectacles）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u08",
+     "name": "商贸部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "指导陈列馆开业、发起国货展与巡回展的政府部门。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "在商贸部的指导下"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u09",
+     "name": "上海市国货陈列馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年开业，展出国产货品并展示用法。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "上海市国货陈列馆于1928年开业"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u10",
+     "name": "永安百货商场",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "与约70家国内供应商签约并派出技术人员的百货公司。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "永安百货商场与约70家国内供应商签约"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u11",
+     "name": "国内供应商",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "签约对象为供应企业群体，缺少章程与成员资格陈述。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "约70家国内供应商签约"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u12",
+     "name": "国货展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年商贸部在上海发起、蒋介石演讲的展览。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "在上海发起了一场声势浩大的国货展"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u13",
+     "name": "巡回展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "商贸部计划举办、鼓励东南亚中国人购买国货的展览计划。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "计划举办一场巡回展"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u14",
+     "name": "新生活运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年开始、获中央与地方政府支持的社会运动。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "当新生活运动开始时"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u15",
+     "name": "蒋介石",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：国货展演讲者、新生活运动发起者。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "蒋介石在为此发表的演讲中"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u16",
+     "name": "小红书",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "毛泽东20世纪60年代出版的册子，出现简化标语。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "毛泽东出版于 20世纪 60年代的“小红书”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u17",
+     "name": "上海",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：全国商业美术中心，拥有画家、出版社、广告代理商与艺术学校。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "上海也是全国商业美术的中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u18",
+     "name": "商业美术",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在书籍装帧、杂志插图、包装中呈现中西交融的视觉实践。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "在书籍装帧、杂志插图以及包装这类广告图像中"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u19",
+     "name": "月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以西方绘制技法表现中国早期视觉传统的商业图像。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "月份牌所采用的西方绘制技法总是用以表现中国早期的视觉传统"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s06-u20",
+     "name": "版画协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "五四后兴起、重拾本土复制技法并受德国苏联影响的团体。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "五四运动后兴起的版画协会"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s06-r01",
+     "subject_uid": "ch35-s06-u04",
+     "predicate": null,
+     "object_uid": "ch35-s06-u03",
+     "direction_basis": "原文「中华国货维持会也于1911年创办起来，在它传播的观点中认为…」，组织是运动的推动机构而非被运动引入。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "中华国货维持会也于1911年创办起来"
+      }
+     ],
+     "predicate_gap_note": "受控表无「组织属于／推动某社会运动」谓词；part_of 会误作正式隶属，故保留 null。"
+    },
+    {
+     "rid": "ch35-s06-r02",
+     "subject_uid": "ch35-s06-u03",
+     "predicate": null,
+     "object_uid": "ch35-s06-u05",
+     "direction_basis": "原文「针对『二十一条』而掀起的抵制日货浪潮也推动了…工作」，是外交事件引发社会运动。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "针对“二十一条”而掀起的抵制日货浪潮"
+      }
+     ],
+     "predicate_gap_note": "受控表无「抵制／由外交事件引发」谓词；introduced_by 只用于明确引入方，保留缺口。"
+    },
+    {
+     "rid": "ch35-s06-r03",
+     "subject_uid": "ch35-s06-u06",
+     "predicate": null,
+     "object_uid": "ch35-s06-u03",
+     "direction_basis": "原文「国货标准的确立解决了国货定义的问题」，被定义的是「国货」商品，不是「国货运动」本身。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "国货标准”(National Products Standards)的确立"
+      }
+     ],
+     "predicate_gap_note": "「国货」这一判定对象未单列为本节知识元；disambiguates 需要明确的被辨析对象，故保留 null。"
+    },
+    {
+     "rid": "ch35-s06-r04",
+     "subject_uid": "ch35-s06-u08",
+     "predicate": "operated_by",
+     "object_uid": "ch35-s06-u09",
+     "direction_basis": "原文「在商贸部的指导下，上海市国货陈列馆于1928年开业」。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "在商贸部的指导下"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s06-r05",
+     "subject_uid": "ch35-s06-u10",
+     "predicate": "associated_institution",
+     "object_uid": "ch35-s06-u11",
+     "direction_basis": "原文「永安百货商场与约70家国内供应商签约」。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "永安百货商场与约70家国内供应商签约"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s06-r06",
+     "subject_uid": "ch35-s06-u08",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s06-u12",
+     "direction_basis": "原文「国民党的商贸部在上海发起了一场…国货展」。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "在上海发起了一场声势浩大的国货展"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s06-r07",
+     "subject_uid": "ch35-s06-u14",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s06-u15",
+     "direction_basis": "原文「蒋介石的『新生活运动』也敦促人们『购买国货』」。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "蒋介石的“新生活运动”也敦促人们"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s06-r08",
+     "subject_uid": "ch35-s06-u19",
+     "predicate": "instantiates",
+     "object_uid": "ch35-s06-u18",
+     "direction_basis": "原文「月份牌所采用的西方绘制技法总是用以表现中国早期的视觉传统」，月份牌是中西交融的实例。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "月份牌所采用的西方绘制技法"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s06-f01",
+     "caption_no": "35.05",
+     "caption_line": 100,
+     "caption_quote": "图35.05：先施百货公司，家居用品部，拍摄日期未知，私人收藏。",
+     "image": "images/bbdfca12e09166cbafbb198a687b8cafad0159e87e2834f77eeee0e8a145f7f8.jpg",
+     "shows": "先施百货公司家居用品部陈列，展示百货公司以西方促销手段组织商品陈列的场景。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「国货运动」既有明确起源年份与组织，又是持续几十年的社会进程；事件强调一次性、观念强调主张，两者都不能独占，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "大规模国货运动中的一个范例"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "译者注说明「小红书」即当时所说的「红宝书」；中文名称与出版年代在原文中并列出现，精读卡按工作单逐字登记，不代判书名。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "“小红书”（Little RedBook"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「国内供应商」是签约企业的集合角色，原文未给章程与成员资格，不能算机构；15 类无「供应商」类，暂记文化并 pending。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "约70家国内供应商签约"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s07",
+   "title": "广告",
+   "heading_line": 112,
+   "span": [
+    112,
+    176
+   ],
+   "read": {
+    "paragraphs_read": 27,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s07-u01",
+     "name": "月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制、可观看的日历海报广告媒体，有美女肖像与赞助商陈述。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "被称为“月份牌”的日历海报是最为主要的广告媒体"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u02",
+     "name": "香烟公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "最早赞助月份牌的广告客户类型。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "香烟公司是此类海报的唯一赞助商"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u03",
+     "name": "英美烟草公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "创建艺术部与学校、聘请中国艺术家的广告客户。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "来自海外的英美烟草公司是第一家采用月份牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u04",
+     "name": "英美烟草艺术部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年创建，有分工、任务范围与学校的内设组织。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "英美烟草公司（BAT）于1915年创建了艺术部"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u05",
+     "name": "梁庄爱伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出艺术部分工专业化的学者。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "梁庄爱伦（EllenLaing）指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u06",
+     "name": "周慕桥",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：月份牌画家，线描勾边手工填彩。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "艺术家周慕桥(Zhou Muqiao,1868—1922）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u07",
+     "name": "吴友如",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《飞影阁画报》的关联画家。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "他为吴友如（WuYouru）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u08",
+     "name": "《飞影阁画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "19世纪80年代已刊行、有迷人女郎插画的画报。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "《飞影阁画报》（Feiyinggehuabao）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u09",
+     "name": "纽约标准石油公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "周慕桥的商业客户之一。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "纽约标准石油公司(Standard Oil of New York)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u10",
+     "name": "协和贸易公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1914年委托周慕桥绘制海报的商业客户。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "协和贸易公司（XieheTrading Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u11",
+     "name": "金马",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "中国香烟品牌，为国货运动成功做出贡献。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "如金马（Golden Horse）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u12",
+     "name": "爱国者",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与金马并列的中国香烟品牌。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "爱国者（Patriot）这类中国香烟品牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u13",
+     "name": "国货运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有抵制日货背景、企业营销策略受益的社会运动。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "也为国货运动的成功做出了贡献"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u14",
+     "name": "南洋兄弟烟草公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "20世纪初成立于香港、1913年迁沪并设艺术部的竞争企业。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "南洋兄弟烟草公司(Nanyang Brothers Tobacco Company)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u15",
+     "name": "潘达微",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：南洋兄弟艺术部核心成员、政治活动家。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "潘达微（Pan Dawei,1881—1929）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u16",
+     "name": "周柏生",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：报纸杂志时装女性画家。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "周柏生(Zhou Bosheng，1887—1955)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u17",
+     "name": "郑曼陀",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：改革月份牌技法与形式的画家。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "郑曼陀(ZhengMantuo,1888—1961）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u18",
+     "name": "擦笔水彩画",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有明确步骤：炭精粉做明暗层次再覆水彩。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "将传统的“擦笔水彩画”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u19",
+     "name": "电话女郎",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "郑曼陀描绘的现代生活女性肖像类型。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "郑曼陀还描绘了电话女郎这类正在享受现代生活的女性肖像"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u20",
+     "name": "大昌烟草公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1919年委托郑曼陀绘制海报的客户。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "大昌烟草公司（DachangTobacco Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u21",
+     "name": "贵妃出浴图",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "郑曼陀绘制的半裸女性海报图像，有衣领滑落的具体描述。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "贵妃出浴图"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u22",
+     "name": "无锡茂伦丝缎厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1927年左右委托郑曼陀绘制月份牌的工厂。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "无锡茂伦丝缎厂(Wuxi Maolun Silk and Satin Factory)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u23",
+     "name": "商务印书馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1897年成立于上海，兼营出版、商业簿记与广告印刷。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "商务印书馆(Commercial Press)也是十分重要的月份牌及广告生产者"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u24",
+     "name": "中国宣传公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1918年由商务印书馆成立，提供艺术及版权服务。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "中国宣传公司的广告代理机构"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u25",
+     "name": "徐咏青",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文行在此截断，仅见生年1880；可指认为艺术学校校长但生卒信息残缺。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "画家徐咏青（Xu Yongqing, 1880"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u26",
+     "name": "杭穉英",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：商务印书馆出身、1922年自办工作室的画家。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "非杭穉英（Hang Zhiying, 1900—1947）莫属"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u27",
+     "name": "杭穉英工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有助手、学徒、年产量与客户范围的商业美术工作室。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "杭穉英工作室内就聚集了这样一个画家团队"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u28",
+     "name": "李慕白",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：杭穉英工作室助手。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "助手李慕白（LiMubai，1913—1991)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u29",
+     "name": "金雪尘",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：杭穉英工作室助手。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "金雪尘(Jin Xuechen， 19041997）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u30",
+     "name": "中法大药房",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "委托杭穉英工作室绘制月份牌的药房。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "上海中法大药房(the Great EasternDispensary Ltd）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u31",
+     "name": "黄楚九",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：医药先驱，设广告部、委托顶级画家。",
+     "evidence": [
+      {
+       "line": 155,
+       "quote": "黄楚九（Huang Chiuju）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u32",
+     "name": "金丹",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本药品，在中国广告牌上广泛推广，商标为留八字胡戴海军帽的男性胸像。",
+     "evidence": [
+      {
+       "line": 155,
+       "quote": "模仿日本“金丹”（Jintan）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u33",
+     "name": "仁丹",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "黄楚九制药厂最初仿制的日本药品名称。",
+     "evidence": [
+      {
+       "line": 155,
+       "quote": "或称“仁丹”（HumaneElixir）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u34",
+     "name": "人丹",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "黄楚九在抵制日货运动中改名的民族产品。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "改名为“人丹”（HumanElixir）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u35",
+     "name": "龙虎公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "黄楚九改名后的公司，取传奇与民间美术中的龙虎为名。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "公司改名为“龙虎”(Dragon and Tiger Company)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u36",
+     "name": "大世界",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1917年开办于上海法租界，墙壁与外墙张贴巨幅药品广告的娱乐建筑。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "开办了“大世界”（GreatWorld）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u37",
+     "name": "维罗广告公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1909年创办，被称为上海第一家广告公司。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "创办的“维罗广告公司”(Weiluo Advertising Agency)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u38",
+     "name": "王梓濂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文行在姓名拼音处截断，但明确其为维罗广告公司创办人。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "1909年由王梓濂（Wang"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u39",
+     "name": "卡尔·克劳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1918年创办广告公司并引入美国代理理念。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "卡尔·克劳(Carl Crow,1884—1945)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u40",
+     "name": "克劳广告公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有客户、艺术部、广告牌与黑白广告专长的广告代理企业。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "创办了“克劳广告公司”（Carl Crow Inc.）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u41",
+     "name": "卷尾猴（乔治·斯巴乔科夫）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄裔漫画家，笔名卷尾猴，为克劳公司工作。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "笔名为“卷尾猴”(Sapajou)的俄罗斯人"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u42",
+     "name": "华北新闻日报",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "卷尾猴以绘制漫画而闻名的报纸。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "《华北新闻日报》（North-China Daily News)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u43",
+     "name": "谢之光",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：克劳公司关键中国画家，罗马名 T. K.Zia。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "谢之光(Xie Zhiguang, 1900—1976)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u44",
+     "name": "上海湘雅公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "雪花膏和花露水生产商，委托谢之光设计报纸广告。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "上海湘雅公司（ShanghaiXiangya Gongsi）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u45",
+     "name": "美丽牌香烟",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年广告中由谢之光绘制横躺吸烟裸体女郎的香烟品牌。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "“美丽牌香烟”（My Dearcigarettes）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u46",
+     "name": "《如何做广告》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "商务印书馆翻译出版的广告技术书籍。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "《如何做广告》（Howto Advertise)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u47",
+     "name": "《广告心理学》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "美国心理学家斯科特撰写的开创性广告著作，由商务印书馆译介。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "《广告心理学》（Psychology ofAdvertising)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s07-u48",
+     "name": "沃尔特·迪尔·斯科特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：美国心理学家和广告理论家。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "沃尔特·迪尔·斯科特（Walter Dill Scott)"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s07-r01",
+     "subject_uid": "ch35-s07-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s07-u03",
+     "direction_basis": "原文「英美烟草公司（BAT）于1915年创建了艺术部」。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "英美烟草公司（BAT）于1915年创建了艺术部"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r02",
+     "subject_uid": "ch35-s07-u04",
+     "predicate": "commentary_by",
+     "object_uid": "ch35-s07-u05",
+     "direction_basis": "原文「梁庄爱伦指出，这些任务都非常专业」，学者评论艺术部分工。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "梁庄爱伦（EllenLaing）指出"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r03",
+     "subject_uid": "ch35-s07-u01",
+     "predicate": "created_by",
+     "object_uid": "ch35-s07-u06",
+     "direction_basis": "原文「艺术家周慕桥…至迟在1908年开始为之设计月份牌」。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "至迟在1908年开始为之设计月份牌"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r04",
+     "subject_uid": "ch35-s07-u08",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s07-u06",
+     "direction_basis": "原文「自19世纪80年代开始，他为吴友如的《飞影阁画报》设计了…插画」，画报为被插图物。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "《飞影阁画报》（Feiyinggehuabao）"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r05",
+     "subject_uid": "ch35-s07-u21",
+     "predicate": "instantiates",
+     "object_uid": "ch35-s07-u01",
+     "direction_basis": "原文「他甚至大胆地以半裸的女性形象绘制了一幅贵妃出浴图」，该图是月份牌的图像实例。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "贵妃出浴图"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r06",
+     "subject_uid": "ch35-s07-u18",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s07-u17",
+     "direction_basis": "原文「郑曼陀…将传统的『擦笔水彩画』技法引入到海报的设计中」，技法为被引入方。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "将传统的“擦笔水彩画”"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r07",
+     "subject_uid": "ch35-s07-u16",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s07-u17",
+     "direction_basis": "原文「周柏生的画风受到郑曼陀的影响」。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "周柏生的画风受到郑曼陀"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r08",
+     "subject_uid": "ch35-s07-u27",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s07-u26",
+     "direction_basis": "原文「1922年离开后创办了自己的工作室」。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "直到1922年离开后创办了自己的工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r09",
+     "subject_uid": "ch35-s07-u27",
+     "predicate": "contains",
+     "object_uid": "ch35-s07-u28",
+     "direction_basis": "原文「杭穉英工作室中，除了助手李慕白…还有7至8位艺术学徒」。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "助手李慕白（LiMubai，1913—1991)"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r10",
+     "subject_uid": "ch35-s07-u34",
+     "predicate": "renamed_from",
+     "object_uid": "ch35-s07-u33",
+     "direction_basis": "原文「他将原有的『仁丹』改名为『人丹』」。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "改名为“人丹”（HumanElixir）"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r11",
+     "subject_uid": "ch35-s07-u35",
+     "predicate": null,
+     "object_uid": "ch35-s07-u31",
+     "direction_basis": "原文「他还将公司改名为『龙虎』」，改名者为黄楚九，但公司原名未单列为本节知识元。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "公司改名为“龙虎”(Dragon and Tiger Company)"
+      }
+     ],
+     "predicate_gap_note": "受控表的 renamed_from 需要两个同名实体前后承接；此处公司原名缺失，不把人物当旧名，故保留 null。"
+    },
+    {
+     "rid": "ch35-s07-r12",
+     "subject_uid": "ch35-s07-u40",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s07-u39",
+     "direction_basis": "原文「卡尔·克劳…创办了『克劳广告公司』」。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "创办了“克劳广告公司”（Carl Crow Inc.）"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r13",
+     "subject_uid": "ch35-s07-u41",
+     "predicate": "associated_institution",
+     "object_uid": "ch35-s07-u40",
+     "direction_basis": "原文「为克劳工作的漫画家包括…『卷尾猴』」。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "为克劳工作的漫画家包括"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r14",
+     "subject_uid": "ch35-s07-u01",
+     "predicate": "created_by",
+     "object_uid": "ch35-s07-u43",
+     "direction_basis": "原文「谢之光也绘制月份牌和杂志广告」。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "谢之光也绘制月份牌和杂志广告"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r15",
+     "subject_uid": "ch35-s07-u46",
+     "predicate": "published_by",
+     "object_uid": "ch35-s07-u23",
+     "direction_basis": "原文「商务印书馆通过出版书籍促进了广告技术的发展，其中包括译自美国出版物的《如何做广告》」。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "商务印书馆通过出版书籍促进了广告技术的发展"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s07-r16",
+     "subject_uid": "ch35-s07-u47",
+     "predicate": "text_author_of",
+     "object_uid": "ch35-s07-u48",
+     "direction_basis": "原文「由美国心理学家和广告理论家沃尔特·迪尔·斯科特撰写的开创性著作《广告心理学》」。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "沃尔特·迪尔·斯科特（Walter Dill Scott)"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s07-f01",
+     "caption_no": "35.06",
+     "caption_line": 135,
+     "caption_quote": "图35.06：郑曼陀，“天津益昌洋行经理永保水火保险公司”月份牌，高建中收藏。",
+     "image": "images/72d284ca001a71003d380f932afe059c8a29fcf75a342e16c9950b5784da3553.jpg",
+     "shows": "郑曼陀绘制的月份牌，用于说明他记录的西方服饰与生活方式在上海接受度提高。",
+     "linked_uids": [
+      "ch35-s07-u17"
+     ]
+    },
+    {
+     "fid": "ch35-s07-f02",
+     "caption_no": "35.07",
+     "caption_line": 146,
+     "caption_quote": "图35.07：郑曼陀，上海汇明电筒电池制造厂，月份牌，私人收藏。",
+     "image": "images/9d9003041abfd6de792e850b0193ffd3438a6809eaab51d86474d8baf00da3ec.jpg",
+     "shows": "郑曼陀为上海汇明电筒电池制造厂绘制的月份牌，对应其现代女性肖像与情色元素陈述。",
+     "linked_uids": [
+      "ch35-s07-u17"
+     ]
+    },
+    {
+     "fid": "ch35-s07-f03",
+     "caption_no": "35.08",
+     "caption_line": 153,
+     "caption_quote": "图35.08：穉英工作室，广生行化妆品有限公司，月份牌，1937年，私人收藏。",
+     "image": "images/82dc74a11b8db2f5344337d1806c4963262307210b63160cb3af8c86f08705fa.jpg",
+     "shows": "穉英工作室为广生行化妆品有限公司绘制的月份牌，对应工作室灿烂的笑容与婀娜身姿风格。",
+     "linked_uids": [
+      "ch35-s07-u27"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L139 正文在「画家徐咏青（Xu Yongqing, 1880」处截断，生卒年残缺；L167「由王梓濂（Wang」同样截断，均照抄不补。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "画家徐咏青（Xu Yongqing, 1880"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "正文两处引用「彩图74」「彩图75」，但工作单本节 figures 只有图35.06—35.08，没有彩图资产登记。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "1914年，他为协和贸易公司"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「周慕桥应该是第一位月份牌艺术家」是「一些学者认为」的归属判断，不能写成确定结论。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "一些学者认为，周慕桥应该是第一位月份牌艺术家"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「金丹」「仁丹」「人丹」在同一段中跨行出现改名链条，原文 L157 末尾与 L159 开头分行，故分别登记为三个作品并以 renamed_from 连接。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "改名为“人丹”（HumanElixir）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s08",
+   "title": "出版业",
+   "heading_line": 177,
+   "span": [
+    177,
+    180
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s08-u01",
+     "name": "上海",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：中国的出版中心，出版活动上翻6倍。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "上海不仅是中国的广告业枢纽，也是国家的出版中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s08-u02",
+     "name": "商务印书馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "最大出版商，涵盖字体设计、编辑、设计与期刊印刷。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "其中最大的出版商当属商务印书馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s08-u03",
+     "name": "中华书局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与商务印书馆竞争的大型出版社。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "中华书局（ZonghuaBooks)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s08-u04",
+     "name": "世界书局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与商务印书馆竞争的大型出版社。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "世界书局（World Books)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s08-u05",
+     "name": "大东书局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与商务印书馆竞争的大型出版社。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "大东书局(Great Eastern Book Company)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s08-u06",
+     "name": "小型出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "原文以「许多小型的出版社以及出版量仅为一本杂志或期刊的书店」并称，机构与书店边界不清。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "还有许多小型的出版社"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s08-r01",
+     "subject_uid": "ch35-s08-u02",
+     "predicate": "located_at",
+     "object_uid": "ch35-s08-u01",
+     "direction_basis": "原文「上海…也是国家的出版中心…其中最大的出版商当属商务印书馆」。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "这座城市中的出版活动上翻了6倍"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s08-r02",
+     "subject_uid": "ch35-s08-u02",
+     "predicate": null,
+     "object_uid": "ch35-s08-u03",
+     "direction_basis": "原文「它最主要的竞争对手是另一些大型出版社——中华书局…」。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "它最主要的竞争对手是另一些大型出版社"
+      }
+     ],
+     "predicate_gap_note": "受控 67 条谓词没有「竞争对手」条目；competed_by 不在受控表，故保留 null。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「出版量仅为一本杂志或期刊的书店」究竟是出版社还是书店，原文并列未裁决；机构类型可容纳两者，但业态不同，故 pending。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "出版量仅为一本杂志或期刊的书店"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s09",
+   "title": "期刊杂志",
+   "heading_line": 181,
+   "span": [
+    181,
+    211
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s09-u01",
+     "name": "照片与摄影",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的图像生产方法，从偶尔使用到30年代几乎占满流行杂志。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "他们开始广泛地采用单独的照片或摄影"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u02",
+     "name": "《东方杂志》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1904年由商务印书馆推出，含政治、文化、译文与学术论文。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "《东方杂志》(Dongfang zazhi)，由商务印书馆推出"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u03",
+     "name": "《真相画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1912年上海出版、每十日一册、强调视觉元素并首开画报先河。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "《真相画报》(The True Record)在上海出版发行"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u04",
+     "name": "商务印书馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "《东方杂志》的推出者。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "由商务印书馆推出"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u05",
+     "name": "高奇峰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《真相画报》编辑、创办者、封面设计者。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "编辑高奇峰(Gao Qifeng, 1889—1933)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u06",
+     "name": "高剑父",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与高奇峰共同创办《真相画报》。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "与其兄高剑父共同创办了《真相画报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u07",
+     "name": "袁世凯政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被画报发表尖锐批判性文章的对象。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "曾针对袁世凯政府发表过尖锐的批判性文章"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u08",
+     "name": "《上海画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "20年代后期讽刺杂志，从《真相画报》获得大量漫画。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "如《上海画报》（Shanghai Sketch）这类讽刺杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u09",
+     "name": "《良友画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年创办的生活杂志，大量照片展现上海当代生活。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "《良友画报》（Liangyou huabao）则是一本生活杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u10",
+     "name": "伍联德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：曾任商务印书馆、创办《良友画报》。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "曾经任职于商务印书馆的伍联德创办"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u11",
+     "name": "李欧梵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：称1927年起封面女性为「梦幻」女郎。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "被李欧梵(Leo Ou-fan Lee)称为“梦幻”女郎"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u12",
+     "name": "《妇女杂志》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "受《良友画报》推动、使用女性照片作封面的出版物。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "如《妇女杂志》(The LadiesJournal)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u13",
+     "name": "《紫罗兰》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "展示杭穉英工作室月份牌人物像等内容的杂志。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "《紫罗兰》(Violet)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u14",
+     "name": "《妇人画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "刊登装饰艺术风格绘画与女性照片的展示媒介。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "《妇人画报》(TheWoman's Pictorial)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u15",
+     "name": "《时尚品味杂志》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "巴黎杂志，其装饰艺术风格绘画被中国杂志采用。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "巴黎《时尚品味杂志》(Gazette du Bon Ton)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u16",
+     "name": "醉上海",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "《良友画报》以坐着的女人、摩天大楼、赛马和爵士酒吧照片组合命名的蒙太奇图像。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "这种组合排列被命名为“醉上海”(Intoxicated Shanghai)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u17",
+     "name": "蒙太奇技法",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的排版方法，用照片组合传达共同含义。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "他们便已懂得使用现代视觉系统中最具代表性的蒙太奇技法"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u18",
+     "name": "新生活运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1934年年初开展、影响众多流行杂志编辑计划的政治运动。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "这项在1934年年初开展起来的活动"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u19",
+     "name": "《美术生活》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "小型印刷公司出版，推广艺术之美并刊载郎静山裸体照片。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "既有发表裸体女性艺术照片的《美术生活》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u20",
+     "name": "郎静山",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：中国现代摄影先锋，拍摄《美术生活》裸体照片。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "郎静山(Lang Jingshan， 1892—1995）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u21",
+     "name": "《华中月报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以社会和政治主题为重心、受新生活运动影响的杂志。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "以社会和政治主题为重心的《华中月报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u22",
+     "name": "中国摄影协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "出版《画报周刊》的摄影组织。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "中国摄影协会的《画报周刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u23",
+     "name": "《画报周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "向俄罗斯学习构成主义排版与拍摄光源分布的刊物。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "《画报周刊》（Pictorial Weekly）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u24",
+     "name": "亚历山大·罗德琴科",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄罗斯构成主义艺术家，作品影响中国设计师与摄影家。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "亚历山大·罗德琴科（AlexanderRodchenko)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u25",
+     "name": "《方舟》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年出现、1937年停刊，报头采用德国新字体的民族出版物。",
+     "evidence": [
+      {
+       "line": 206,
+       "quote": "《方舟》（The Ark）也许是其中最生动有趣的民族出版物"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s09-u26",
+     "name": "柳小沫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以「也许是…所绘」标注，作者归属未定，生卒不详。",
+     "evidence": [
+      {
+       "line": 210,
+       "quote": "这也许是上海设计师柳小沫"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s09-r01",
+     "subject_uid": "ch35-s09-u02",
+     "predicate": "published_by",
+     "object_uid": "ch35-s09-u04",
+     "direction_basis": "原文「《东方杂志》(Dongfang zazhi)，由商务印书馆推出」。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "《东方杂志》(Dongfang zazhi)，由商务印书馆推出"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r02",
+     "subject_uid": "ch35-s09-u03",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s09-u05",
+     "direction_basis": "原文「编辑高奇峰…与其兄高剑父共同创办了《真相画报》」。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "与其兄高剑父共同创办了《真相画报》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r03",
+     "subject_uid": "ch35-s09-u03",
+     "predicate": null,
+     "object_uid": "ch35-s09-u07",
+     "direction_basis": "原文「曾针对袁世凯政府发表过尖锐的批判性文章」，是刊物对政府的批判。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "曾针对袁世凯政府发表过尖锐的批判性文章"
+      }
+     ],
+     "predicate_gap_note": "challenges_claim 的对象应是主张而非政府；受控表无「批判政权」谓词，故保留 null。"
+    },
+    {
+     "rid": "ch35-s09-r04",
+     "subject_uid": "ch35-s09-u08",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s09-u03",
+     "direction_basis": "原文「它为20世纪20年代后期如《上海画报》这类讽刺杂志提供了大量的漫画」。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "提供了大量的漫画"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r05",
+     "subject_uid": "ch35-s09-u09",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s09-u10",
+     "direction_basis": "原文「伍联德创办的《良友画报》」。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "伍联德创办"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r06",
+     "subject_uid": "ch35-s09-u09",
+     "predicate": "commentary_by",
+     "object_uid": "ch35-s09-u11",
+     "direction_basis": "原文「每一期杂志封面都是一幅美女照片…被李欧梵称为『梦幻』女郎」。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "被李欧梵(Leo Ou-fan Lee)称为“梦幻”女郎"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r07",
+     "subject_uid": "ch35-s09-u16",
+     "predicate": "instantiates",
+     "object_uid": "ch35-s09-u17",
+     "direction_basis": "原文「他们会使用包含有坐着的女人、摩天大楼…的照片来展现充满活力的城市生活」。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "这种组合排列被命名为“醉上海”"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r08",
+     "subject_uid": "ch35-s09-u19",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s09-u20",
+     "direction_basis": "原文「杂志上所用的裸体照片都由中国的现代摄影先锋郎静山拍摄」。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "杂志上所用的裸体照片都由"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r09",
+     "subject_uid": "ch35-s09-u23",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s09-u24",
+     "direction_basis": "原文「中国摄影协会的《画报周刊》更是向俄罗斯学习了…」，且前文点名罗德琴科。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "向俄罗斯学习了构成主义风格的排版"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s09-r10",
+     "subject_uid": "ch35-s09-u25",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s09-u26",
+     "direction_basis": "原文「也许是上海设计师柳小沫所绘」，作者归属为推测。",
+     "evidence": [
+      {
+       "line": 210,
+       "quote": "这也许是上海设计师柳小沫"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s09-f01",
+     "caption_no": "35.09",
+     "caption_line": 192,
+     "caption_quote": "图35.09：高奇峰，《真相画报》封面，1912年。上海图书馆藏，Zhang Fumei 供图。",
+     "image": "images/0dffb0c5643095ad24a014984825e6d0ad88712c299c35c6e0259c6b6fd296d2.jpg",
+     "shows": "高奇峰绘制的《真相画报》封面，对应杂志混合中西图案风格并以手写「真相」强化视觉身份的陈述。",
+     "linked_uids": [
+      "ch35-s09-u05"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L200 以「日渐稳固，西方奢侈生活…」起句，缺上文，显系跨页转写断句；引文不补不接。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "《良友画报》对西方文化所持矛盾心理"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "《方舟》第一年封面「也许是上海设计师柳小沫所绘」，原文用「也许」，作者归属未定，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 210,
+       "quote": "这也许是上海设计师柳小沫"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "《良友画报》「用图片隐喻地批判大都会生活」是图像对观念的评论，受控表 commentator_on 要求评论者，无法精确表达，故未建该边。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "他们用图片隐喻地批判了大都会生活"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s10",
+   "title": "出版业和五四运动",
+   "heading_line": 212,
+   "span": [
+    212,
+    244
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s10-u01",
+     "name": "五四运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "出版业井喷的背景事件，为平面设计带来新契机。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "五四运动后井喷的出版业为平面设计带来了新的契机"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u02",
+     "name": "《新青年》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年创刊，传播海外思想、后推广马克思主义并支持共产党。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "由1915年创刊的极富影响力的《新青年》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u03",
+     "name": "新文化运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "由《新青年》最初发起、影响书籍物质形态的文化运动。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "其中许多出版物也催生了新文化运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u04",
+     "name": "白话文",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有明确所指：对清代八股文的改良，推动文学与书籍形态改变。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "主要集中于白话文的使用"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u05",
+     "name": "八股文",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被白话文改良的清代文体。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "白话的出现是对清代八股文的一种改良"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u06",
+     "name": "鸳鸯蝴蝶派",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有流派名称并与「新文化」作家形成对比的畅销文学流派。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "最广为人知的畅销文学流派当属“鸳鸯蝴蝶派”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u07",
+     "name": "文学社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1920年成立、参与《短篇小说杂志》编辑的文学团体。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "1920年成立的“文学社”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u08",
+     "name": "创造社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1921年成立、出版《创造月刊》的文学团体。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "次年成立的“创造社”"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u09",
+     "name": "《短篇小说杂志》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "商务印书馆出版物，封面采用醒目图形，是中国现代文学主要平台。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "商务印书馆出版物《短篇小说杂志》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u10",
+     "name": "夏志清",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出该杂志为现代文学主要平台的学者。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "文学家夏志清（C. T. Hsia）指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u11",
+     "name": "《创造月刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "创造社的刊物，封面采用醒目图形并介绍比亚兹莱。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "如同竞争对手创造社的《创造月刊》(Creation Monthly)一样"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u12",
+     "name": "奥伯利·比亚兹莱",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国插画家，作品第一次被介绍给中国文学家。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "奥伯利·比亚兹莱(Aubrey Beardsley)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u13",
+     "name": "叶灵凤",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：把比亚兹莱装饰风格带入中国的作家。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "叶灵凤(Ye Lingfeng，1905—1975)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u14",
+     "name": "鲁迅",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：作家、学者、封面设计参与者，收藏古代印章与木刻插画。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "最具影响力的作家鲁迅（Lu Xun，1881—1936)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u15",
+     "name": "陶元庆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1924年起与鲁迅合作的封面画家。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "画家陶元庆自1924年与鲁迅合作"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u16",
+     "name": "陈之佛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：纺织设计师出身的封面设计者与商业美术教师。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "陈之佛(ChenZhifo, 1896—1929)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u17",
+     "name": "《桃色的云》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年神话译著，封面用汉代装饰纹样与鲁迅书法手迹。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "为神话译著《桃色的云》(Peach Colored Cloud)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u18",
+     "name": "《苦闷的象征》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "鲁迅译著，陶元庆绘制周身围绕花朵的裸体女性速写。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "为鲁迅的译著《苦闷的象征》(Symbols of Depression)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u19",
+     "name": "《彷徨》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年鲁迅短篇小说集，陶元庆封面绘三个简化平面坐姿人物。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "为鲁迅短篇小说集《彷徨》(Wandering）设计的"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u20",
+     "name": "钱君匋",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：平面设计师，1925年受雇于开明书店。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "钱君匋（QiarJuntao，1907—1998）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u21",
+     "name": "丰子恺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：漫画家、钱君匋在上海艺术师范学校的老师。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "漫画家丰子恺（Feng Zikai,1898—1975)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u22",
+     "name": "李叔同",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：丰子恺之师，留日学习油画并介绍平面插画。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "丰子恺的老师李叔同(Li Shutong, 1880—1942）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u23",
+     "name": "开明书店",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "上海专业出版社，1925年雇用钱君匋，丰子恺任董事。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "钱君匋于1925年受雇于开明书店"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u24",
+     "name": "《旁妻》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "钱君匋设计封面，绘有立体主义风格女性裸体画像。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "在《旁妻》（AnotherWife)的封面上"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u25",
+     "name": "《大爱》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "钱君匋设计封面，绘有一男一女面对面形象。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "或是在《大爱》(A Great Love)的封面上"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u26",
+     "name": "《文艺月报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年第一期封面体现钱君匋转向俄罗斯构成派的设计。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "为1935年出版的第一期《文艺月报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u27",
+     "name": "《现代学生》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年陈之佛设计封面的期刊，包含欧洲插画痕迹。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "1931年为《现代学生》（Modern Student）设计的封面"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s10-u28",
+     "name": "上海风格（海派）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "装饰艺术风格融入中国传统图案格式后形成的杂交形式名称。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "这种杂交组合的形式被称作“上海风格”，或称“海派”"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s10-r01",
+     "subject_uid": "ch35-s10-u03",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s10-u02",
+     "direction_basis": "原文「其中许多出版物也催生了新文化运动，这最初是由…《新青年》杂志发起的」。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "这最初是由1915年创刊的极富影响力的《新青年》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r02",
+     "subject_uid": "ch35-s10-u07",
+     "predicate": null,
+     "object_uid": "ch35-s10-u09",
+     "direction_basis": "原文「文学社参与了商务印书馆出版物《短篇小说杂志》的编辑工作」。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "文学社参与了商务印书馆出版物"
+      }
+     ],
+     "predicate_gap_note": "受控表无「参与编辑」谓词；contributed_by 的对象应是作品而非团体，故保留 null。"
+    },
+    {
+     "rid": "ch35-s10-r03",
+     "subject_uid": "ch35-s10-u11",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s10-u08",
+     "direction_basis": "原文「在《创造月刊》中…比亚兹莱第一次被介绍给了中国的文学家们」。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "第一次被介绍给了中国的文学家们"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r04",
+     "subject_uid": "ch35-s10-u13",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s10-u12",
+     "direction_basis": "原文「比亚兹莱的装饰风格是由创造社一位年轻的成员叶灵凤带入中国的」。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "叶灵凤(Ye Lingfeng，1905—1975)带入中国的"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r05",
+     "subject_uid": "ch35-s10-u14",
+     "predicate": null,
+     "object_uid": "ch35-s10-u13",
+     "direction_basis": "原文「叶灵凤对比亚兹莱的模仿激怒了…鲁迅」。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "叶灵凤对比亚兹莱的模仿激怒了"
+      }
+     ],
+     "predicate_gap_note": "「激怒」是情绪反应，受控表无对应谓词；challenged_by 会误作观点挑战，故保留 null。"
+    },
+    {
+     "rid": "ch35-s10-r06",
+     "subject_uid": "ch35-s10-u15",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s10-u18",
+     "direction_basis": "原文「他为鲁迅的译著《苦闷的象征》绘制了一幅…裸体女性速写画」。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "为鲁迅的译著《苦闷的象征》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r07",
+     "subject_uid": "ch35-s10-u19",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s10-u15",
+     "direction_basis": "原文「一些学者认为他最好的封面应当是1926年为鲁迅短篇小说集《彷徨》设计的」。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "为鲁迅短篇小说集《彷徨》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r08",
+     "subject_uid": "ch35-s10-u17",
+     "predicate": "created_by",
+     "object_uid": "ch35-s10-u14",
+     "direction_basis": "原文「他在1923年为神话译著《桃色的云》所做的设计」。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "他在1923年为神话译著《桃色的云》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r09",
+     "subject_uid": "ch35-s10-u20",
+     "predicate": "associated_institution",
+     "object_uid": "ch35-s10-u23",
+     "direction_basis": "原文「钱君匋于1925年受雇于开明书店」。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "钱君匋于1925年受雇于开明书店"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r10",
+     "subject_uid": "ch35-s10-u20",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s10-u21",
+     "direction_basis": "原文「他在上海艺术师范学校学习期间受教于漫画家丰子恺…受到了深刻的影响」。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "受教于漫画家丰子恺"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r11",
+     "subject_uid": "ch35-s10-u21",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s10-u22",
+     "direction_basis": "原文「丰子恺的老师李叔同…曾在东京艺术大学追随黑田清辉学习西方油画」。",
+     "evidence": [
+      {
+       "line": 232,
+       "quote": "丰子恺的老师李叔同"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r12",
+     "subject_uid": "ch35-s10-u24",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s10-u20",
+     "direction_basis": "原文「在《旁妻》的封面上绘制着一幅立体主义风格的女性裸体画像」。",
+     "evidence": [
+      {
+       "line": 234,
+       "quote": "在《旁妻》（AnotherWife)的封面上"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s10-r13",
+     "subject_uid": "ch35-s10-u20",
+     "predicate": null,
+     "object_uid": "ch35-s10-u27",
+     "direction_basis": "原文「1930年左右，钱君萄的设计风格开始转向俄罗斯构成派…模仿亚历山大·罗德琴科…」；罗德琴科等人未单列为本节知识元。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "钱君萄的设计风格开始转向俄罗斯构成派"
+      }
+     ],
+     "predicate_gap_note": "受控表无「风格转向某流派」谓词，且所模仿的艺术家不在本节 uid 内，故保留 null。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s10-f01",
+     "caption_no": "35.10",
+     "caption_line": 239,
+     "caption_quote": "图 35.10：仿宋体，1916 年，周波(Zhou Bo)收藏。",
+     "image": "images/646e0ae82b186777ac37334f8b34ee5ccbeeedd5b5a98e7dfdc454845e6edd02.jpg",
+     "shows": "仿宋体的字样图，对应正文所说「由个人创造的仿宋体（1916）成为中华书局购买使用的最重要字体」。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "L236 句子在「有着强烈的」处断开，图35.10 的图注与图片插入 L238—L239，L241 才接「直觉。」；正文被图示打断。",
+     "evidence": [
+      {
+       "line": 241,
+       "quote": "直觉。"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「一些学者认为他最好的封面应当是…《彷徨》」是学者评价，原文标明归属，不写成确定结论。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "一些学者认为他最好的封面应当是"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一段落先称《短篇小说杂志》，后文又写《短篇杂志小说》；原文词序不一，精读卡不代改。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "为《短篇杂志小说》所做的一期封面"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "钱君匋的姓名在 L236 写作「钱君萄」，与 L232「钱君匋」不同；疑为转写或排印差异，照抄不改。",
+     "evidence": [
+      {
+       "line": 236,
+       "quote": "钱君萄的设计风格开始转向俄罗斯构成派"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s11",
+   "title": "版式与字体",
+   "heading_line": 245,
+   "span": [
+    245,
+    250
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s11-u01",
+     "name": "传教士出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "19世纪开发最广泛使用中文字体的出版机构。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "传教士出版社在19世纪开发了最为广泛使用的中文字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u02",
+     "name": "商务印书馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "民国时期三家掌控出版贸易的上海大型出版商之一。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "三家上海的大型出版商商务印书馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u03",
+     "name": "中华书局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "掌控出版贸易的上海出版商，购买使用仿宋体。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "中华书局和世界书局掌控了出版贸易"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u04",
+     "name": "世界书局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "掌控出版贸易的上海出版商之一。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "中华书局和世界书局掌控了出版贸易"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u05",
+     "name": "威廉·姜别利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文称「英国人威廉·姜别利发明宋体」，译者注纠正为电镀法与七种宋体铅字，发明者身份需保留歧义。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "英国人威廉·姜别利（William Gamble"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u06",
+     "name": "宋体（美华体）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有别名、发明者、字种与常用程度的字体系统。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "发明的宋体"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u07",
+     "name": "排印工人",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "为商务印书馆等工作、尝试创造新字体的人群，职业角色在 15 类中无对应。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "为商务印书馆及其他出版商工作的排印工人"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u08",
+     "name": "仿宋体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1916年由个人创造，作为对早期宋体的模仿成果。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "由个人创造的仿宋体（1916）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u09",
+     "name": "黑体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由粗细两种线条分列或组合而成的字体，保留楷书特征并含几何结构。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "例如“黑体”就由粗细两种线条"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u10",
+     "name": "楷书",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "作为黑体保留的传统书法特征被点名。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "这种字体也保留了传统“楷书”的特征"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s11-u11",
+     "name": "构成派（先锋派）",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "影响黑体几何结构的艺术流派。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "源于构成派或先锋派的几何结构"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s11-r01",
+     "subject_uid": "ch35-s11-u06",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s11-u05",
+     "direction_basis": "原文「英国人威廉·姜别利…发明的宋体」，发明者为引入方；译者注限定了发明含义。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "发明的宋体"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s11-r02",
+     "subject_uid": "ch35-s11-u08",
+     "predicate": "derived_from",
+     "object_uid": "ch35-s11-u06",
+     "direction_basis": "原文「作为对早期宋体字的模仿成果，由个人创造的仿宋体（1916）」。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "作为对早期宋体字的模仿成果"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s11-r03",
+     "subject_uid": "ch35-s11-u08",
+     "predicate": null,
+     "object_uid": "ch35-s11-u03",
+     "direction_basis": "原文「仿宋体（1916）成为中华书局购买使用的最为重要的字体」。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "成为中华书局购买使用的最为重要的字体"
+      }
+     ],
+     "predicate_gap_note": "受控表无「机构采用某字体」谓词；associated_institution 的主语应是人物，故保留 null。"
+    },
+    {
+     "rid": "ch35-s11-r04",
+     "subject_uid": "ch35-s11-u09",
+     "predicate": "instantiates",
+     "object_uid": "ch35-s11-u10",
+     "direction_basis": "原文「黑体…保留了传统『楷书』的特征」。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "这种字体也保留了传统“楷书”的特征"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "宋体、仿宋体、黑体既可视为可下定义的文字系统（术语），又可视为被制作、可复制的铅字实物（作品）；按原文定义功能归术语，但保留两可。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "发明的宋体"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "译者注指出「发明」应指姜别利发明电镀法及以该法制成的7种宋体铅字，与正文措辞不同；精读卡保留原文动词，并把发明者标 pending。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "威廉·姜别利（William Gamble，18301866）"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "原文给出字体线条粗细、楷书特征、构成派几何结构等设计参数，但类型专有字段没有「字体结构」栏，只能写入 type_basis 与描述。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "源于构成派或先锋派的几何结构"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s12",
+   "title": "漫画和讽刺期刊",
+   "heading_line": 251,
+   "span": [
+    251,
+    267
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s12-u01",
+     "name": "漫画",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "借自日语「漫画（manga）」的词，指卡通并由郑振铎首次用于丰子恺作品。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "中国的“漫画”一词借用自日语"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u02",
+     "name": "郑振铎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1925年首次用「漫画」一词描述丰子恺作品。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "学者郑振铎在1925年首次用这个词语"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u03",
+     "name": "丰子恺",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：以简单水墨画幽默评论日常生活的漫画家。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "丰子恺发表于当年《文学周刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u04",
+     "name": "《文学周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1925年刊载丰子恺漫画作品的刊物。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "丰子恺发表于当年《文学周刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u05",
+     "name": "《子恺漫画》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年出版的漫画集，收编丰子恺日渐流行的绘画作品。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "1926年出版的《子恺漫画》(Zikaimanhua）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u06",
+     "name": "上海漫画会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1927年由年轻漫画家创办、有创办者与周刊的团体。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "1927年创办了上海漫画会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u07",
+     "name": "叶浅予",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：漫画会创办者、《上海漫画》编者、连环漫画作者。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "叶浅予(Ye Qianyu, 1907—1995)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u08",
+     "name": "张光宇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：漫画会创办者、商业艺术家、《上海漫画》编辑。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "张光宇(ZhangGuangyu,1900—1964"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u09",
+     "name": "鲁少飞",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：漫画会创办者、后任《时代漫画》编辑。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "鲁少飞（Lu Shaofei,1903—1995）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u10",
+     "name": "《上海漫画》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年创办、1930年停刊的讽刺周刊，含漫画、照片、绘画与散文。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "这本创办于1928年的杂志最终于1930年停刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u11",
+     "name": "叶灵凤",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文此处生年标1904并译者注称前文1905当为正确，生卒信息冲突但身份明确。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "《上海漫画》的另一位编辑是作家和艺术家叶灵凤"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u12",
+     "name": "《王先生》（Mr.Wu）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由中国第一篇连环漫画呈现，由叶浅予绘制。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "由叶浅予绘制的《王先生》（Mr.Wu）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u13",
+     "name": "郎静山",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为《上海漫画》提供形象工作的当代摄影师。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "当代摄影师郎静山和胡伯翔"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u14",
+     "name": "胡伯翔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与郎静山共同承担《上海漫画》形象工作。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "当代摄影师郎静山和胡伯翔"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u15",
+     "name": "蒋介石",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：封面漫画以小脑袋大拳头暗示其独裁方式。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "有一个小小的脑袋和一个巨大的拳头"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u16",
+     "name": "《时代漫画》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "《上海画报》影响下出现的讽刺期刊，刊登漫画会成员作品。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "《时代漫画》(Modern Sketch)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u17",
+     "name": "《世界知识》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "30年代中期出现的讽刺期刊之一。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "《世界知识》(World Knowledge)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u18",
+     "name": "《漫画生活》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "30年代中期出现的讽刺期刊之一。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "《漫画生活》(Manhua Shenghuo)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u19",
+     "name": "《中国漫画》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "30年代中期出现的讽刺期刊之一。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "《中国漫画》（Zhongguomanhua）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s12-u20",
+     "name": "1927年上海共产党员大屠杀事件",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "原文以「可能是用来暗示」描述封面所指，事件以委婉描述出现而非正式命名。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "1927年发生在上海的共产党员大屠杀事件"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s12-r01",
+     "subject_uid": "ch35-s12-u03",
+     "predicate": "author_of",
+     "object_uid": "ch35-s12-u05",
+     "direction_basis": "原文「这些日渐流行的绘画作品随后也被整理收集于1926年出版的《子恺漫画》中」。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "随后也被整理收集于1926年出版的《子恺漫画》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s12-r02",
+     "subject_uid": "ch35-s12-u01",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s12-u02",
+     "direction_basis": "原文「郑振铎在1925年首次用这个词语来描绘丰子恺…漫画作品」。",
+     "evidence": [
+      {
+       "line": 253,
+       "quote": "学者郑振铎在1925年首次用这个词语"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s12-r03",
+     "subject_uid": "ch35-s12-u06",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s12-u07",
+     "direction_basis": "原文「漫画会的创办者包括叶浅予…」。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "漫画会的创办者包括叶浅予"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s12-r04",
+     "subject_uid": "ch35-s12-u10",
+     "predicate": null,
+     "object_uid": "ch35-s12-u08",
+     "direction_basis": "原文「前二人曾编辑了协会的讽刺周刊《上海漫画》」。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "前二人曾编辑了协会的讽刺周刊《上海漫画》"
+      }
+     ],
+     "predicate_gap_note": "受控表无「编辑刊物」谓词；illustrated_by 会误作绘画，故保留 null。"
+    },
+    {
+     "rid": "ch35-s12-r05",
+     "subject_uid": "ch35-s12-u10",
+     "predicate": null,
+     "object_uid": "ch35-s12-u11",
+     "direction_basis": "原文「《上海漫画》的另一位编辑是作家和艺术家叶灵凤」。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "《上海漫画》的另一位编辑是作家和艺术家叶灵凤"
+      }
+     ],
+     "predicate_gap_note": "同上，「编辑」关系无正式谓词，保留 null。"
+    },
+    {
+     "rid": "ch35-s12-r06",
+     "subject_uid": "ch35-s12-u10",
+     "predicate": "influenced_by",
+     "object_uid": "ch35-s12-u03",
+     "direction_basis": "原文「对于在1927年创办了上海漫画会的年轻漫画家团体而言，丰子恺产生了更为直接的影响」。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "丰子恺产生了更为直接的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s12-r07",
+     "subject_uid": "ch35-s12-u10",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s12-u13",
+     "direction_basis": "原文「杂志的其他形象工作由当代摄影师郎静山和胡伯翔完成」。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "当代摄影师郎静山和胡伯翔"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s12-r08",
+     "subject_uid": "ch35-s12-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s12-u09",
+     "direction_basis": "原文「鲁少飞也是《上海漫画》的创办人之一…这本杂志的编辑」。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "这本杂志的编辑，插画家和漫画家鲁少飞"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s12-f01",
+     "caption_no": "35.11",
+     "caption_line": 264,
+     "caption_quote": "图35.11：叶灵凤，《上海漫画》封面，1928年，私人收藏。",
+     "image": "images/0e88f25f54b4046e830abca10fe6ff84db8a543a687d6667c75a53bb45ccc462.jpg",
+     "shows": "叶灵凤绘制的《上海漫画》封面，对应其画作受立体主义和比亚兹莱影响的陈述。",
+     "linked_uids": [
+      "ch35-s12-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "连环漫画中文名《王先生》，英文名却在原文写作 Mr.Wu；同一人物的姓氏中英不一，不代判。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "由叶浅予绘制的《王先生》（Mr.Wu）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "封面「拿着血腥刺刀的国民党士兵」被原文说成「可能是用来暗示1927年…大屠杀事件」，是推测性读法。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "可能是用来暗示1927年发生在上海"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「丰子恺可被视作中国漫画的创始人」是作者的判断句，紧接着又说在他之前已有政治漫画家，故不写成确定结论。",
+     "evidence": [
+      {
+       "line": 255,
+       "quote": "虽然丰子恺可被视作中国漫画的创始人"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L257 写作「从南阳兄弟公司离开后」，与本节其余「南洋兄弟烟草公司」不一致；疑为转写错字，照抄不改。",
+     "evidence": [
+      {
+       "line": 257,
+       "quote": "从南阳兄弟公司离开后"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s13",
+   "title": "新兴版画运动和宣传画",
+   "heading_line": 268,
+   "span": [
+    268,
+    279
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s13-u01",
+     "name": "教育部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由蔡元培主管、向鲁迅提供资金支持的政府部门。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "由蔡元培主管的教育部向鲁迅提供了资金支持"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u02",
+     "name": "鲁迅",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：收藏版画、出版木刻集、倡导木刻为政治媒介。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "鲁迅所倡导的木刻版画"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u03",
+     "name": "国外木刻集（五册）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年年底出版，其中一册为苏联专辑。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "1928年年底出版了五册国外木刻集"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u04",
+     "name": "木刻版画",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被鲁迅倡导为描绘社会生活和传输政治主题的理想媒介。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "鲁迅所倡导的木刻版画成为了描绘社会生活和传输政治主题的理想媒介"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u05",
+     "name": "李叔同",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "作者称其20多年前已把木刻版画发展为现代艺术形式，译者注又指出生年信息在前文已有，指称有重复。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "李叔同（LiShutong，生卒不详"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u06",
+     "name": "苏联版画、漫画及海报展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930年鲁迅在上海协助组织的展览。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "一场苏联版画、漫画及海报展"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u07",
+     "name": "左翼作家联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "激进作家组织，鲁迅为其支持者并作艺术演讲。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "激进左翼作家联盟的支持者"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u08",
+     "name": "让- 弗朗索瓦·米勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：19世纪法国艺术家，《拾穗者》作者。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "让- 弗朗索瓦·米勒"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u09",
+     "name": "《拾穗者》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "米勒的写实主义绘画，被鲁迅在演讲中赞扬。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "《拾穗者》（The Gleaners)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u10",
+     "name": "上海月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被鲁迅评价为「丑陋艺术的典型」，与《拾穗者》形成对比。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "被他评价为丑陋艺术的典型—上海月份牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u11",
+     "name": "郭沫若",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：主张艺术首先应当是宣传手段的作家。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "艺术首先应当是一种宣传的手段"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u12",
+     "name": "凯绥·珂勒惠支",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国版画家，其营养不良妇女儿童形象启发中国艺术家。",
+     "evidence": [
+      {
+       "line": 274,
+       "quote": "凯绥·珂勒惠支（Käthe Kollwitz）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u13",
+     "name": "李桦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1934年组织现代版画会的版画家。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "版画家李桦(Li Hua，1907—1994)组织了现代版画会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u14",
+     "name": "现代版画会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1934年成立、出版会刊并创办新杂志的版画团体。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "组织了现代版画会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u15",
+     "name": "《现代版画》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934—1936年会刊，空白页粘贴版画原作。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "《现代版画》（ModernWoodcut）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u16",
+     "name": "《木刻界》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年创办的新杂志，唐英伟任主编。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "《木刻界》（WoodcutWorld）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u17",
+     "name": "唐英伟",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《木刻界》主编，封面表现示威人群。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "唐英伟（Tang Yingwei,1915—？）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u18",
+     "name": "鲁迅艺术文学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "延安成立的学校，美术系开设宣传画、漫画与版画课程。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "鲁迅艺术文学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s13-u19",
+     "name": "移动的版画团体",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由学校涌现、游走乡间记录日军罪行与农民斗争的团体。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "学校中还涌现了一批移动的版画团体"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s13-r01",
+     "subject_uid": "ch35-s13-u03",
+     "predicate": "published_by",
+     "object_uid": "ch35-s13-u02",
+     "direction_basis": "原文「他开始大量收藏…并于1928年年底出版了五册国外木刻集」，出版者为鲁迅。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "1928年年底出版了五册国外木刻集"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r02",
+     "subject_uid": "ch35-s13-u02",
+     "predicate": "supported_by",
+     "object_uid": "ch35-s13-u01",
+     "direction_basis": "原文「教育部向鲁迅提供了资金支持」，鲁迅为受支持方。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "由蔡元培主管的教育部向鲁迅提供了资金支持"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r03",
+     "subject_uid": "ch35-s13-u02",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s13-u06",
+     "direction_basis": "原文「鲁迅在上海协助组织了一场苏联版画、漫画及海报展」。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "鲁迅在上海协助组织"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r04",
+     "subject_uid": "ch35-s13-u09",
+     "predicate": "created_by",
+     "object_uid": "ch35-s13-u08",
+     "direction_basis": "原文「米勒的写实主义绘画《拾穗者》」，作品由米勒创作。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "写实主义绘画《拾穗者》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r05",
+     "subject_uid": "ch35-s13-u09",
+     "predicate": null,
+     "object_uid": "ch35-s13-u10",
+     "direction_basis": "原文「以之对比被他评价为丑陋艺术的典型—上海月份牌」。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "被他评价为丑陋艺术的典型—上海月份牌"
+      }
+     ],
+     "predicate_gap_note": "受控表无「以作品作对比／贬抑」谓词；challenges_claim 需要明确主张，故保留 null。"
+    },
+    {
+     "rid": "ch35-s13-r06",
+     "subject_uid": "ch35-s13-u14",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s13-u13",
+     "direction_basis": "原文「版画家李桦…组织了现代版画会」。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "版画家李桦(Li Hua，1907—1994)组织了现代版画会"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r07",
+     "subject_uid": "ch35-s13-u14",
+     "predicate": "published_by",
+     "object_uid": "ch35-s13-u15",
+     "direction_basis": "原文「自1934年至1936年，这里出版了一本名为《现代版画》的会刊」。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "这里出版了一本名为《现代版画》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r08",
+     "subject_uid": "ch35-s13-u16",
+     "predicate": "published_by",
+     "object_uid": "ch35-s13-u14",
+     "direction_basis": "原文「1936年，现代版画会创办了一本新杂志《木刻界》」。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "现代版画会创办了一本新杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s13-r09",
+     "subject_uid": "ch35-s13-u16",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s13-u17",
+     "direction_basis": "原文「唐英伟…担任主编」，且图注标明其为《木刻界》封面作者。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "唐英伟（Tang Yingwei,1915—？）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本小节讨论唐英伟为《木刻界》第四期所作封面，但图35.12 的图注与图片登记在下一小节 L290—L291，本节 figures 为空。",
+     "evidence": [
+      {
+       "line": 278,
+       "quote": "他为第四期杂志所做的封面表现了一群"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「木刻版画」既是可制作、可观看的作品类别，又被原文当作「理想媒介」的观念；本节按媒介观念登记，保留作品读法。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "木刻版画成为了描绘社会生活和传输政治主题的理想媒介"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "李叔同的木刻先驱地位由作者断言且译者注指出其生卒信息在前文已提及；为避免重复指认，标 pending 并保留歧义。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "李叔同（LiShutong，生卒不详"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s14",
+   "title": "暹罗",
+   "heading_line": 280,
+   "span": [
+    280,
+    281
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "本小节在工作单中只有标题『暹罗』（span [280,281]），转写没有正文 text 行，故不建知识元、不建关系、不登记图。"
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s15",
+   "title": "手工艺与经济",
+   "heading_line": 282,
+   "span": [
+    282,
+    296
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s15-u01",
+     "name": "朱拉隆功国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：19世纪起推动现代化改革、统治至1910年。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "暹罗的现代化改革开始于19世纪朱拉隆功国王"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u02",
+     "name": "暹罗",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：保持独立、1949年改名泰国的王国。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "在1949年永久性地更名为泰国"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u03",
+     "name": "泰国",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "暹罗1949年永久改名后的国名。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "在1949年永久性地更名为泰国"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u04",
+     "name": "拉玛六世国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：继位后创办艺术部、推动展览与自主经济。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "拉玛六世国王(King Vajiravudh）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u05",
+     "name": "艺术部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1912年创办、负责重振艺术与手工艺的政府部门。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "1912年创办了艺术部"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u06",
+     "name": "艺术及手工艺学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1913年启动，保留传统做法并引进海外新技术。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "次年便启动了艺术及手工艺学校计划"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u07",
+     "name": "《觉醒，暹罗》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年文章，反对进口并呼吁回到自给自足时代。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "在1915年一篇名为《觉醒，暹罗》(Wake Up, Siam）的文章里"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u08",
+     "name": "明治变革",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "日本政府与军队扮演强势角色的改革事件，被拉玛六世明确拒绝作为范本。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "明治变革中，日本政府及军队扮演了极为强势的角色"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u09",
+     "name": "日本政府及军队",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "在明治变革中扮演强势角色的国家机器，被作为暹罗不愿仿效的范本。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "日本政府及军队扮演了极为强势的角色"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u10",
+     "name": "年度艺术与手工艺展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "自1913年起设立，发现最佳艺术品并鼓励购买本地产品。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "自1913年起，他设立了一系列年度艺术与手工艺展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u11",
+     "name": "图灵博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1911年国外展览会，暹罗参展推广艺术与手工艺。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "1911年的图灵博览会（Turin Exhibition）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u12",
+     "name": "莱比锡国际博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1914年国外展览会，暹罗展馆以传统风格建造。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "1914年的莱比锡国际博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u13",
+     "name": "巴拿马国际博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1915年旧金山展览会，暹罗参展之一。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "1915年旧金山的巴拿马国际博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u14",
+     "name": "暹罗展馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在国外展览中均以传统风格建造的展馆。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "所有的暹罗展馆都以传统风格建造"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u15",
+     "name": "1925年暹罗王国展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "拉玛六世策划、邀请各国参加并展示农用机械与国产商品的展览会。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "他策划的1925年暹罗王国展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u16",
+     "name": "拉玛七世国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：继任后以削减开支为由终止展览会，统治至1935年。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "拉玛七世国王(KingPrajadhipok)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u17",
+     "name": "1932年政变",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "使暹罗由君主专制转为君主立宪的政治事件。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "在1932年的政变之后"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u18",
+     "name": "教育部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "政变后成立，1933年创办新艺术学校。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "政变之后成立的教育部"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u19",
+     "name": "新艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1933年创办，课程焦点从传统转为西方科技。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "在1933年创办了一所新的艺术学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s15-u20",
+     "name": "商业艺术家",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "因学校转向西方科技而成为许多毕业生的职业选择，职业群体无对应类型。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "将商业艺术家视作成功的职业选择"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s15-r01",
+     "subject_uid": "ch35-s15-u03",
+     "predicate": "renamed_from",
+     "object_uid": "ch35-s15-u02",
+     "direction_basis": "原文「暹罗…在1949年永久性地更名为泰国」。",
+     "evidence": [
+      {
+       "line": 284,
+       "quote": "在1949年永久性地更名为泰国"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r02",
+     "subject_uid": "ch35-s15-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s15-u05",
+     "direction_basis": "原文「为了重振艺术及手工业，拉玛六世国王在1912年创办了艺术部」。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "1912年创办了艺术部"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r03",
+     "subject_uid": "ch35-s15-u05",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s15-u06",
+     "direction_basis": "原文「次年便启动了艺术及手工艺学校计划」。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "次年便启动了艺术及手工艺学校计划"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r04",
+     "subject_uid": "ch35-s15-u04",
+     "predicate": "author_of",
+     "object_uid": "ch35-s15-u07",
+     "direction_basis": "原文「在1915年一篇名为《觉醒，暹罗》的文章里，他反对…」。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "在1915年一篇名为《觉醒，暹罗》"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r05",
+     "subject_uid": "ch35-s15-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s15-u10",
+     "direction_basis": "原文「自1913年起，他设立了一系列年度艺术与手工艺展览会」。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "自1913年起，他设立了一系列"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r06",
+     "subject_uid": "ch35-s15-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s15-u15",
+     "direction_basis": "原文「最大的影响是他策划的1925年暹罗王国展览会」。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "他策划的1925年暹罗王国展览会"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r07",
+     "subject_uid": "ch35-s15-u16",
+     "predicate": "successor_of",
+     "object_uid": "ch35-s15-u04",
+     "direction_basis": "原文「他的继任者拉玛七世国王」，拉玛七世接续拉玛六世。",
+     "evidence": [
+      {
+       "line": 293,
+       "quote": "他的继任者拉玛七世国王"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r08",
+     "subject_uid": "ch35-s15-u17",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s15-u18",
+     "direction_basis": "原文「政变之后成立的教育部在1933年创办了一所新的艺术学校」。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "政变之后成立的教育部"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s15-r09",
+     "subject_uid": "ch35-s15-u18",
+     "predicate": "introduced_by",
+     "object_uid": "ch35-s15-u19",
+     "direction_basis": "原文「教育部在1933年创办了一所新的艺术学校」。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "在1933年创办了一所新的艺术学校"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch35-s15-f01",
+     "caption_no": "35.12",
+     "caption_line": 291,
+     "caption_quote": "图35.12：唐英伟，《木刻界》封面，1936年，中央美术学院图书馆收藏，周波(ZhouBo)供图。",
+     "image": "images/4ad0397ef6681406fe7df216def14811144e6dd77439a4dde757514804c81b97.jpg",
+     "shows": "唐英伟绘制的《木刻界》封面，图注指向1936年杂志，对应上一小节所说《木刻界》由唐英伟任主编并绘制封面。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图35.12 的图注为唐英伟《木刻界》封面（1936），内容属于上一小节的新兴版画运动，却登记在本小节；本节正文无对应图证。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "图35.12：唐英伟"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文说「所有的暹罗展馆都以传统风格建造」，但未给展馆具体形制；本节只按图注与陈述登记，不补形式细节。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "所有的暹罗展馆都以传统风格建造"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「商业艺术家」是学校毕业后的职业选择，原文未给具体人名或机构章程，15 类中只能暂记文化并 pending。",
+     "evidence": [
+      {
+       "line": 295,
+       "quote": "将商业艺术家视作成功的职业选择"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch35-s16",
+   "title": "平面设计",
+   "heading_line": 297,
+   "span": [
+    297,
+    310
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch35-s16-u01",
+     "name": "暹罗",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：独立王国，自主设计官方文件、货币和邮票。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "所有官方文件、货币和邮票都由它自主设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u02",
+     "name": "万国邮政联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "暹罗加入两年后英文国名进入联盟系统，信件可寄往海外。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "加入万国邮政联盟（Universal Postal Union）两年之后"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u03",
+     "name": "第一枚邮票",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1883年发行，设计国王及继承者肖像与装饰框。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "1883年，这个国家不仅出现了邮政服务，还发行了第一枚邮票"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u04",
+     "name": "邮政服务",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1883年出现的国家通信服务。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "1883年，这个国家不仅出现了邮政服务"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u05",
+     "name": "皇室印刷品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为皇室生产的国宴菜单、邀请卡、印章和文具等印刷物。",
+     "evidence": [
+      {
+       "line": 301,
+       "quote": "从国宴菜单到邀请卡、印章和文具"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u06",
+     "name": "暹罗字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "商人们信纸、账单和收据上最有有趣的图形特征。",
+     "evidence": [
+      {
+       "line": 301,
+       "quote": "它们所采用的暹罗字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u07",
+     "name": "英美烟草公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "为本地市场设计绝大多数香烟广告的企业。",
+     "evidence": [
+      {
+       "line": 301,
+       "quote": "绝大多数香烟广告都由英美烟草公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u08",
+     "name": "拉玛六世国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：多产作家，提出罗马字母转写方案并关注出版。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "拉玛六世国王通过他的小说、戏剧和散文"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u09",
+     "name": "罗马字母转写方案",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "把暹罗连体字符转译为罗马字母的激进改革设想，从未落实。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "将暹罗的连体字符转译为罗马字母"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u10",
+     "name": "暹罗连体书写体系",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被 monarchy 试图改变以简化语言、便于国外读者阅读的书写系统。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "改变暹罗的连体书写体系以简化语言"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u11",
+     "name": "拉利斯王子",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：朱拉隆功同父异母兄弟，设计刊物与官服臂章。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "拉利斯王子(Prince Naris，1863—1947)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u12",
+     "name": "官服臂章",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由拉利斯设计、后按国王要求删减神灵形象的官方服装标志。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "他绘制了官方服装的臂章"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u13",
+     "name": "迦楼罗、纳迦和毗湿奴",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "臂章封闭圆环内最初描绘的三个印度教和佛教神灵。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "三个印度教和佛教中的神灵迦楼罗（Garuda)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u14",
+     "name": "金翅鸟标志",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "删去纳迦与毗湿奴后唯一留下的暹罗标志。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "仅留下神话中的金翅鸟（Garudabird）作为暹罗的标志"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u15",
+     "name": "亨利·莱特·哈葛德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：西方流行小说作家，20世纪初作品被译成缅甸文。",
+     "evidence": [
+      {
+       "line": 305,
+       "quote": "亨利·莱特·哈葛德（H.RiderHaggard)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u16",
+     "name": "阿瑟·柯南·道尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：西方流行小说作家，作品在20世纪初被翻译。",
+     "evidence": [
+      {
+       "line": 305,
+       "quote": "阿瑟·柯南·道尔（Arthur ConanDoyle）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u17",
+     "name": "亨·维察孔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：绘制数千幅书刊插画的小说封面插画家。",
+     "evidence": [
+      {
+       "line": 305,
+       "quote": "亨·维察孔（HemWetchakon，1903—1969)"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u18",
+     "name": "国防部教科书",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年左右由亨·维察孔绘制的教科书。",
+     "evidence": [
+      {
+       "line": 305,
+       "quote": "他为国防部绘制了一些教科书"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u19",
+     "name": "女性杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "拉玛六世时期及之后迅速增多、吸引商业艺术家的刊物类别。",
+     "evidence": [
+      {
+       "line": 307,
+       "quote": "女性杂志在拉玛六世时期及之后迅速增多"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u20",
+     "name": "萨尼赫·克莱克鲁安",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：女性杂志封面插画领军者、广告艺术家。",
+     "evidence": [
+      {
+       "line": 307,
+       "quote": "萨尼赫·克莱克鲁安(Saneh Khlaikhlu'an"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u21",
+     "name": "《纳特·奈瑞》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "萨尼赫绘制封面的女性杂志，封面有明显西方特征或源自中国月份牌。",
+     "evidence": [
+      {
+       "line": 307,
+       "quote": "他为《纳特·奈瑞》（Nat Nari）绘制的封面"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u22",
+     "name": "天赐劳德啤酒厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "生产山嘎啤酒的企业，其广告以红色狮子为标志。",
+     "evidence": [
+      {
+       "line": 309,
+       "quote": "由天赐劳德啤酒厂(BoonRawd Brewery）"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u23",
+     "name": "山嘎啤酒",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有红色狮子商标与瓶身高光变化的啤酒产品。",
+     "evidence": [
+      {
+       "line": 309,
+       "quote": "山嘎啤酒上的红色狮子"
+      }
+     ]
+    },
+    {
+     "uid": "ch35-s16-u24",
+     "name": "中国月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "全用中文和暹罗文，向旅暹中国人推广中国制造商品。",
+     "evidence": [
+      {
+       "line": 309,
+       "quote": "全部以中文和暹罗文写成的中国月份牌广为流传"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch35-s16-r01",
+     "subject_uid": "ch35-s16-u03",
+     "predicate": "created_by",
+     "object_uid": "ch35-s16-u01",
+     "direction_basis": "原文「所有官方文件、货币和邮票都由它自主设计」，暹罗为设计主体。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "所有官方文件、货币和邮票都由它自主设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r02",
+     "subject_uid": "ch35-s16-u02",
+     "predicate": null,
+     "object_uid": "ch35-s16-u03",
+     "direction_basis": "原文「加入万国邮政联盟两年之后…英文名『暹罗』也已被添加至联盟系统内，信件便能够被寄送至海外」，联盟使邮件通达而非发行邮票。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "加入万国邮政联盟（Universal Postal Union）两年之后"
+      }
+     ],
+     "predicate_gap_note": "受控表无「加入组织后获得通信能力」谓词；introduced_by 的对象应为引入方，故保留 null。"
+    },
+    {
+     "rid": "ch35-s16-r03",
+     "subject_uid": "ch35-s16-u07",
+     "predicate": null,
+     "object_uid": "ch35-s16-u01",
+     "direction_basis": "原文「绝大多数香烟广告都由英美烟草公司专门为本地市场设计，很有可能是由他们在上海的办公室完成的」。",
+     "evidence": [
+      {
+       "line": 301,
+       "quote": "很有可能是由他们在上海的办公室完成的"
+      }
+     ],
+     "predicate_gap_note": "上海的办公室未单列为本节知识元，受控表也无「本地分部」谓词，故保留 null。"
+    },
+    {
+     "rid": "ch35-s16-r04",
+     "subject_uid": "ch35-s16-u08",
+     "predicate": "author_of",
+     "object_uid": "ch35-s16-u09",
+     "direction_basis": "原文「他提出了一些激进的改革措施将暹罗的连体字符转译为罗马字母」。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "他提出了一些激进的改革措施"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r05",
+     "subject_uid": "ch35-s16-u09",
+     "predicate": null,
+     "object_uid": "ch35-s16-u10",
+     "direction_basis": "原文「希望改变暹罗的连体书写体系以简化语言，因为后者需要返回到早期的书写体系」。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "改变暹罗的连体书写体系以简化语言"
+      }
+     ],
+     "predicate_gap_note": "受控表无「改革方案针对某系统」谓词；intended_for 不在 67 条正式谓词内，故保留 null。"
+    },
+    {
+     "rid": "ch35-s16-r06",
+     "subject_uid": "ch35-s16-u21",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s16-u11",
+     "direction_basis": "原文「这些刊物的设计和插画都由暹罗的艺术领军者…拉利斯王子设计完成」。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "这些刊物的设计和插画都由暹罗的艺术领军者"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r07",
+     "subject_uid": "ch35-s16-u12",
+     "predicate": "created_by",
+     "object_uid": "ch35-s16-u11",
+     "direction_basis": "原文「在国王的要求下，他绘制了官方服装的臂章」。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "他绘制了官方服装的臂章"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r08",
+     "subject_uid": "ch35-s16-u14",
+     "predicate": "derived_from",
+     "object_uid": "ch35-s16-u13",
+     "direction_basis": "原文「要求他将纳迦和毗湿奴的形象删除，仅留下神话中的金翅鸟作为暹罗的标志」。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "仅留下神话中的金翅鸟（Garudabird）作为暹罗的标志"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r09",
+     "subject_uid": "ch35-s16-u17",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s16-u18",
+     "direction_basis": "原文「1924年左右，他为国防部绘制了一些教科书」。",
+     "evidence": [
+      {
+       "line": 305,
+       "quote": "他为国防部绘制了一些教科书"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r10",
+     "subject_uid": "ch35-s16-u20",
+     "predicate": "illustrated_by",
+     "object_uid": "ch35-s16-u21",
+     "direction_basis": "原文「他为《纳特·奈瑞》绘制的封面有着极为明显的西方特征」。",
+     "evidence": [
+      {
+       "line": 307,
+       "quote": "他为《纳特·奈瑞》（Nat Nari）绘制的封面"
+      }
+     ]
+    },
+    {
+     "rid": "ch35-s16-r11",
+     "subject_uid": "ch35-s16-u23",
+     "predicate": "created_by",
+     "object_uid": "ch35-s16-u22",
+     "direction_basis": "原文「山嘎啤酒上的红色狮子」由天赐劳德啤酒厂生产。",
+     "evidence": [
+      {
+       "line": 309,
+       "quote": "由天赐劳德啤酒厂(BoonRawd Brewery）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "香烟广告「很有可能是由他们在上海的办公室完成的」是推测，原文用「很有可能」，不写成确定结论。",
+     "evidence": [
+      {
+       "line": 301,
+       "quote": "很有可能是由他们在上海的办公室完成的"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "罗马字母转写方案「从未被落实」，是作者对改革结果的明确否定判断，故不把方案当成已实施制度。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "然而，这一想法从未被落实"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「迦楼罗（Garuda）」与「金翅鸟（Garuda bird）」在原文中同指，先为三神之一、后为唯一标志；按原文两种称呼分别登记作品并记派生关系。",
+     "evidence": [
+      {
+       "line": 303,
+       "quote": "仅留下神话中的金翅鸟"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节讨论邮票、书刊封面与月份牌等大量图像，但工作单 figures 为空，无本地图资产可对照。",
+     "evidence": [
+      {
+       "line": 299,
+       "quote": "邮票上设计着国王及其继承者的肖像"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

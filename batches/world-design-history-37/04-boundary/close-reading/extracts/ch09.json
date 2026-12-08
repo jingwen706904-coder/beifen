@@ -1,0 +1,4528 @@
+{
+ "chapter": "ch09",
+ "label": "第9章博览会时代：英国",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第9章博览会时代：英国/full.md",
+ "source_sha256": "ed7bd97ec023218c5017f2b11e5af5b281efb93faf83fa9297e645bb71a7f3bd",
+ "read_mode": "逐小节精读：14 个小节逐段读完（含章末报纸影印子节），收「有名字且有实质陈述」的对象，只收原文明确陈述的关系，逐图登记图注与图证；不收纯数字与纯名单，不给 null 类型补英文 id，不补原文没有的谓词与图注，推测一律落 pending 或 boundary_notes。",
+ "sections": [
+  {
+   "sid": "ch09-s01",
+   "title": "简介",
+   "heading_line": 5,
+   "span": [
+    5,
+    12
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s01-u01",
+     "name": "万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名称、时间（1851 年 5 月）、地点（水晶宫）与策划主体，是一次有起止的集会。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "1851年5月，万国工业博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u02",
+     "name": "水晶宫",
+     "type": "建筑",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被建造、可进入的展馆：原文述其玻璃与钢铁材质、伦敦选址与设计者。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "“水晶宫”是第一届世界博览会的主场馆"
+      },
+      {
+       "line": 7,
+       "quote": "在位于伦敦的水晶宫开幕"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u03",
+     "name": "英国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有政府、出口政策与全球产量份额的国家实体，原文以「英国」为主体陈述经济与环保状况。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "英国已经成为世界领先的工业强国"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u04",
+     "name": "约瑟夫·帕克斯顿（Joseph Paxton）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，有设计行为（水晶宫方案）。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u05",
+     "name": "亨利·科尔（Henry Cole）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，英国官员，为博览会策划的领头人。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "领头人是英国官员亨利·科尔（Henry Cole）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u06",
+     "name": "阿尔伯特亲王（Albert）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，维多利亚女王丈夫，参与博览会策划。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "以及维多利亚女王的丈夫阿尔伯特（Albert）亲王"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u07",
+     "name": "《Punch》（英国幽默杂志）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "定期出版的刊物，其编辑的评论被原文引为「水晶宫」得名来源。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "英国幽默杂志《Punch》的一位编辑"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u08",
+     "name": "乔治·史蒂芬孙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，英国工程师，在海外建铁路。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "其中的代表是乔治·史蒂芬孙和伊桑巴德·金德姆·布鲁内尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u09",
+     "name": "伊桑巴德·金德姆·布鲁内尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，英国工程师，为多国建造第一条铁路。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "为欧洲及其他大陆上的许多国家建造了当地的第一条铁路"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s01-u10",
+     "name": "蒸汽动力",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被原文当作可计量的技术范畴使用（占世界总消耗量三分之一），有定义性陈述。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "英国的蒸汽动力消耗就已经占据世界总消耗量的三分之一"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s01-r01",
+     "subject_uid": "ch09-s01-u02",
+     "predicate": "scene_of",
+     "object_uid": "ch09-s01-u01",
+     "direction_basis": "原文「在位于伦敦的水晶宫开幕」，建筑为事件发生的场景，故建筑作主语。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "在位于伦敦的水晶宫开幕"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s01-r02",
+     "subject_uid": "ch09-s01-u04",
+     "predicate": "creator_of",
+     "object_uid": "ch09-s01-u02",
+     "direction_basis": "原文「帕克斯顿……所设计的这座怪异工业建筑」，设计者为动作主动方。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s01-r03",
+     "subject_uid": "ch09-s01-u01",
+     "predicate": "hosted_by",
+     "object_uid": "ch09-s01-u05",
+     "direction_basis": "原文「这次博览会由一批……改革者策划组织，领头人是……亨利·科尔」，事件为主语、被动语态指向主办者。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "这次博览会由一批设计学科领域的改革者策划组织，领头人是英国官员亨利·科尔"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s01-r04",
+     "subject_uid": "ch09-s01-u01",
+     "predicate": "hosted_by",
+     "object_uid": "ch09-s01-u06",
+     "direction_basis": "同句「领头人是……以及……阿尔伯特亲王」，两位领头人并列，方向同 r03。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "以及维多利亚女王的丈夫阿尔伯特（Albert）亲王"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "正文以「（彩图25）」指代水晶宫的彩图，但本小节 figures 为空：彩图未被纳入工作单图列，故有图证而无登记位。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "采用玻璃和钢铁材质建成的建筑（彩图25）"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "本小节的核心陈述是一组产量份额（三分之二煤炭、半数铁、多半钢材、约半数棉布、四成五金）与能耗比例，类型字段表没有「份额/比例」位，只能落成自由描述，无法与其他国家的同类数据比较。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "就消耗了世界三分之二的煤炭、半数的铁、多半的钢材"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「煤烟污染」在 15 类里无位置：事件要求有起止与参与者，污染是持续状态；观念要求是可主张的命题，污染是物质后果。故不登记为知识元，只留疑点。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "从而引发了严重污染"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「水晶宫」不是正式馆名：原文说明它得名于《Punch》编辑对帕克斯顿方案的讽刺评论，同一建筑又被称作「第一届世界博览会的主场馆」。名称的讽刺来源与正式指称是两回事，登记时按建筑处理、不把评论当作命名依据。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "它的名字源于英国幽默杂志《Punch》的一位编辑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s02",
+   "title": "1835—1836年特选委员会与设计学校",
+   "heading_line": 13,
+   "span": [
+    13,
+    24
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s02-u01",
+     "name": "艺术与制造特选委员会（Select Committee on Arts and Manufactures）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由政府设立、有调查与建议职能的委员会，有创立宗旨与调查成果。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "成立了艺术与制造特选委员会"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u02",
+     "name": "设计（design）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文讨论该词在英国的启用时间与所指（后与「装饰品艺术」并置），是可定义的术语。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "“设计”（design）一词在英国何时开始使用并不明确"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u03",
+     "name": "行会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有成员与行业管理职能的组织，原文述其「没落」造成产业管理真空。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "18世纪中叶，行会的没落给英国产业管理留下了一片真空"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u04",
+     "name": "约书亚·威治伍德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，企业与精美设计的设计者。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "如约书亚·威治伍德和马修·博尔顿的企业"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u05",
+     "name": "马修·博尔顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，与威治伍德并列为例外企业的经营者。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "两人优秀的判断力使他们创造出史无前例的精美设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u06",
+     "name": "设计学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创办目的、课程与管理，1837 年建成开班，后设分校。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u07",
+     "name": "装饰规则（grammar of ornament）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出定义：一系列可用于产品设计的装饰性元素的合集，是概念而非实物。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "这场辩论中产生了“装饰规则”(grammar of ornament)的概念"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u08",
+     "name": "装饰品艺术（ornamental art）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "学院派对设计的命名，原文讨论它如何与「传统的室内艺术」区分。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "关于如何将“装饰品艺术”（ornamental art）这一学院派对于设计的命名"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u09",
+     "name": "威廉·戴斯（William Dyce，1806—1864 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，教师与艺术家，主持伦敦学校并主张装饰设计。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "威廉·戴斯(William Dyce，1806—1864年)是一位著名教师和艺术家"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u10",
+     "name": "女子设计学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "政府下设、有校长与学生的学校，1843 年在伦敦开学。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "一所政府下设的女子设计学校于1843年在伦敦开学"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s02-u11",
+     "name": "范尼·麦克兰（Fanny Mclan，1814—1897 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，艺术家、女子设计学校校长。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "校长是艺术家范尼·麦克兰(Fanny Mclan, 1814—1897年）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s02-r01",
+     "subject_uid": "ch09-s02-u06",
+     "predicate": "created_by",
+     "object_uid": "ch09-s02-u01",
+     "direction_basis": "原文以「设计学校的成立」为结果、以特选委员会的调查与建议为来源，故学校是被创建方。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s02-r02",
+     "subject_uid": "ch09-s02-u06",
+     "predicate": "associated_person",
+     "object_uid": "ch09-s02-u09",
+     "direction_basis": "原文「他明确强调其位于伦敦的学校」，机构为主语、人物为其主持者。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "他明确强调其位于伦敦的学校把重点放在装饰设计上"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s02-r03",
+     "subject_uid": "ch09-s02-u10",
+     "predicate": "operated_by",
+     "object_uid": "ch09-s02-u11",
+     "direction_basis": "原文「校长是艺术家范尼·麦克兰」，机构由校长主持，方向为机构→人物。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "校长是艺术家范尼·麦克兰(Fanny Mclan, 1814—1897年）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「装饰设计师」「男性绘画教师」「夜校工人」在本小节承担关键陈述，但 15 类没有「职业/社会角色」：人物要求单个自然人，机构要求组织章程与成员资格，工序是过程不是人。故这类身份只能散落在正文，无法登记。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "那么就会被称作装饰设计师"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "原文作「Fanny Mclan」，通行拼写为 McIan；本节内无第二种写法可对照，按「同名异写存疑」记录，照录不改。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "校长是艺术家范尼·麦克兰(Fanny Mclan"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文「直到1857年疑似被迫离职之前」用「疑似」，离职是否被迫属未定结论；登记时只记「担任校长至 1857 年」，不写成被迫去职。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "直到1857年疑似被迫离职之前"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "分校的建校统计（1842—1852 年间 21 家、城市清单、学生构成的性别差异）没有对应字段，只能落成叙述，无法按城市或年份结构化。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "总共有21家公办分校在曼彻斯特"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s03",
+   "title": "费列克斯·萨默利的艺术产品公司",
+   "heading_line": 25,
+   "span": [
+    25,
+    42
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s03-u01",
+     "name": "亨利·科尔（1808—1882 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，公务员出身的设计改革者，有任职与作品。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "英国公务员亨利·科尔（1808—1882年）曾就职于档案局"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u02",
+     "name": "费列克斯·萨默利（Felix Summerly）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "科尔的化名而非另一自然人；原文「他化名费列克斯·萨默利」既是署名也是作者身份。按人物登记，但与亨利·科尔同一人，指称边界存疑，故 pending。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "他化名费列克斯·萨默利(Felix Summerly)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u03",
+     "name": "日用茶具（1846 年设计）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可移动、可观看的日用骨瓷器具，图 9.01 有图证。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具（图9.01）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u04",
+     "name": "艺术协会（Society of Arts）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "举办竞赛与展览的组织，有主办行为。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "为参加艺术协会（Society of Arts）举办的竞赛"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u05",
+     "name": "明顿（Minton）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "瓷器制造企业，有生产行为（以科尔为名生产茶具）。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "科尔说服了著名的瓷器制造商明顿（Minton）以他为名生产这套茶具"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u06",
+     "name": "萨默利艺术产品公司（Summerly's Art Manufactures）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有创建者、经营方式与产品线的设计公司，被原文称为「英国最早的设计公司之一」。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "科尔创建了英国最早的设计公司之一——萨默利艺术产品公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u07",
+     "name": "约翰·考克特·霍斯利（John Callcott Horsley，1817—1903 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，艺术家，为贺卡绘制插图。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "由艺术家约翰·考克特·霍斯利(John Callcott Horsley，1817—1903 年)设计插图"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u08",
+     "name": "第一张圣诞节贺卡",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可复制与观看的印刷品，有插图作者与题材争议。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "他还制作了第一张圣诞节贺卡"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u09",
+     "name": "理查德·瑞德格瑞福（Richard Redgrave，1804—1888 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，学院派画家，为公司绘原创图纸。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "理查德·瑞德格瑞福（RichardRedgrave，1804—1888年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u10",
+     "name": "威廉·戴斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，被公司约请的学院派画家之一。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "联系了一批广受尊敬的学院派画家和雕塑家，如威廉·戴斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u11",
+     "name": "银质洗礼仪式杯具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的银器，有明确的产出方式（艺术家与工匠共同创作）。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "艺术家和工匠们在银质的洗礼仪式杯具项目上共同创作"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u12",
+     "name": "约翰·贝尔（John Bell，生卒年不详）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "reject",
+     "type_basis": "只在「如威廉·戴斯、瑞德格瑞福以及约翰·贝尔」的约请名单里出现，随后即注「生卒年不详」，无关于他的实质陈述。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "以及约翰·贝尔(John"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s03-u13",
+     "name": "约书亚·威治伍德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人，本节作为「联合创作形式」的先例被引述（与亚当、弗拉克斯曼合作）。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他很可能借鉴了约书亚·威治伍德早先与罗伯特·亚当和约翰·弗拉克斯曼的联合创作形式"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s03-r01",
+     "subject_uid": "ch09-s03-u03",
+     "predicate": "created_by",
+     "object_uid": "ch09-s03-u01",
+     "direction_basis": "原文「科尔唯一的作品是……的日用茶具」，器物是被创作方。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "科尔唯一的作品是他在1846年为参加艺术协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s03-r02",
+     "subject_uid": "ch09-s03-u03",
+     "predicate": null,
+     "object_uid": "ch09-s03-u05",
+     "predicate_gap_note": "「器物—制造（批量生产）者」在 67 条里没有 manufactured_by / produced_by：created_by 指创作行为，published_by 指出版发行，都不覆盖「以设计师为名由厂商生产」这层。",
+     "direction_basis": "原文「明顿……以他为名生产这套茶具」，器物为被生产方、企业为生产方。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "以他为名生产这套茶具"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s03-r03",
+     "subject_uid": "ch09-s03-u06",
+     "predicate": "created_by",
+     "object_uid": "ch09-s03-u01",
+     "direction_basis": "原文「科尔创建了……公司」，机构为被创建方。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "科尔创建了英国最早的设计公司之一——萨默利艺术产品公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s03-r04",
+     "subject_uid": "ch09-s03-u08",
+     "predicate": "illustrated_by",
+     "object_uid": "ch09-s03-u07",
+     "direction_basis": "原文「由艺术家……设计插图」为被动句，贺卡为主语、插图作者为施事。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "由艺术家约翰·考克特·霍斯利(John Callcott Horsley，1817—1903 年)设计插图"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s03-r05",
+     "subject_uid": "ch09-s03-u11",
+     "predicate": "illustrated_by",
+     "object_uid": "ch09-s03-u09",
+     "direction_basis": "原文「理查德·瑞德格瑞福负责原创图纸的绘制」，器物为主语、绘图者为施事。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "理查德·瑞德格瑞福负责原创图纸的绘制"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s03-r06",
+     "subject_uid": "ch09-s03-u06",
+     "predicate": "associated_institution",
+     "object_uid": "ch09-s03-u04",
+     "direction_basis": "原文「艺术产品公司一直在艺术协会的展览上展出作品」，公司为主语、协会为展出所属机构。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "费列克斯·萨默利的艺术产品公司一直在艺术协会的展览上展出作品"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s03-f01",
+     "caption_no": "9.01",
+     "caption_line": 32,
+     "caption_quote": "图9.01：亨利·科尔(即费列克斯·萨默利)，茶具，1846—1871年。",
+     "image": "images/50a985c78b610606a7adc9ac69c6e17a3f67e3712ab70e255e9d1f9461fd1429.jpg",
+     "shows": "一组素白色骨瓷茶具（茶壶、碗、杯、碟、奶壶），茶壶把手作公羊头、壶嘴作另一动物头，器身几乎无彩绘，对应正文「它们没有外在装饰」与「公羊羊头造型」的陈述。",
+     "linked_uids": [
+      "ch09-s03-u03",
+      "ch09-s03-u01"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "费列克斯·萨默利是亨利·科尔的化名，本节正文以「他」混指两人身份，图 9.01 图注则写「亨利·科尔(即费列克斯·萨默利)」。登记为两个对象并标 pending，不擅自合并，也不把化名当作独立作者。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "他化名费列克斯·萨默利(Felix Summerly)"
+      }
+     ]
+    },
+    {
+     "kind": "date_inconsistency",
+     "note": "新增 kind：图 9.01 图注给年代区间「1846—1871年」，正文只说 1846 年为竞赛设计的日用茶具；区间后半（1871）无正文对应，可能是投产或再版年份。照录图注，不代判、不写进知识元年代。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "图9.01：亨利·科尔(即费列克斯·萨默利)，茶具，1846—1871年。"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文「他很可能借鉴了约书亚·威治伍德早先……的联合创作形式」带「很可能」，属推测；故只登记威治伍德为背景人物，不建 influenced_by 关系。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他很可能借鉴了约书亚·威治伍德早先与罗伯特·亚当和约翰·弗拉克斯曼的联合创作形式"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "器物与制造商的关系（明顿「以他为名生产」）无正式谓词承载，已记为 predicate=null（见 r02）；这是本节最需要补的谓词：批量生产 ≠ 创作 ≠ 出版。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "以他为名生产这套茶具"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s04",
+   "title": "A. W.N. 普金与哥特风格的复兴",
+   "heading_line": 43,
+   "span": [
+    43,
+    58
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s04-u01",
+     "name": "奥古斯塔斯·威尔比·诺斯摩尔·普金（A.W.N. Pugin，1812—1852 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，建筑师，有明确的出版、设计与合伙经营行为。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金(Augustus Welby Northmore Pugin, 1812—1852年）却提倡哥特风格的整体回归"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u02",
+     "name": "哥特风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "是一种可被主张、可被仿制或整体回归的建筑与装饰样式，原文围绕「形式与精神内涵的联系」立论。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "提倡哥特风格的整体回归"
+      },
+      {
+       "line": 51,
+       "quote": "并且主张装饰应被用来丰富结构而不是简单充当装饰的功能"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u03",
+     "name": "《对照》（Contrasts，1836 年）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "蚀刻版画合集，有出版年、作者与图像对照的编排目的。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "普金出版了一本蚀刻版画合集《对照》（Contrasts）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u04",
+     "name": "《尖顶或基督教建筑的真正原理》（1841 年）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "有出版年与明确主张（以中世纪形式为当代建筑与装饰艺术源泉）的著作。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u05",
+     "name": "贺瑞斯·沃普尔（Horace Walpole）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，有宅邸与早期观点被原文引作对照。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "这与贺瑞斯·沃普尔(Horace Walpole)早期的观点相左"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u06",
+     "name": "草莓山庄（Strawberry Hill）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被建造、可居住的宅邸，原文述其「充斥着对哥特样式的仿制」。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u07",
+     "name": "约翰·哈德曼（John Hardman）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，与普金合伙开办金属工艺品加工厂。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "他与约翰·哈德曼（JohnHardman）合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u08",
+     "name": "金属工艺品加工厂（普金与哈德曼合伙）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有合伙人与销售对象（普通大众）的生产组织。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u09",
+     "name": "J.G. 克瑞斯（J.G. Crace）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，与普金共同设计墙纸、纺织品与家具并合作装潢生意。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "与J.G. 克瑞斯（J.G.Crace）共同设计墙纸、纺织品和家具等产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u10",
+     "name": "议会大厦（Houses of Parliament）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、可进入的哥特复兴建筑，有起建与完工年代、内外装饰的实质陈述。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u11",
+     "name": "查尔斯·巴里爵士（Sir Charles Barry）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，建筑师，与普金合作设计议会大厦。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "查尔斯·巴里爵士(Sir Charles Barry)与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s04-u12",
+     "name": "约翰·拉斯金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "reject",
+     "type_basis": "只在「如约翰·拉斯金、查尔斯·伊斯特莱克和威廉·莫里斯」的支持者名单中出现，本节无关于他的实质陈述。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "如约翰·拉斯金、查尔斯·伊斯特莱克(CharlesEastlake）和威廉·莫里斯"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s04-r01",
+     "subject_uid": "ch09-s04-u01",
+     "predicate": "author_of",
+     "object_uid": "ch09-s04-u03",
+     "direction_basis": "原文「普金出版了……合集《对照》」，作者为主动方、出版物为被作者。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "普金出版了一本蚀刻版画合集《对照》（Contrasts）"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s04-r02",
+     "subject_uid": "ch09-s04-u01",
+     "predicate": "author_of",
+     "object_uid": "ch09-s04-u04",
+     "direction_basis": "原文「在普金1841年出版的《尖顶……》中」，出版者与作者同为普金，方向同 r01。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s04-r03",
+     "subject_uid": "ch09-s04-u10",
+     "predicate": "created_by",
+     "object_uid": "ch09-s04-u01",
+     "direction_basis": "原文「（巴里）与普金合作设计了……议会大厦」，建筑为被设计方、普金为设计者之一。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s04-r04",
+     "subject_uid": "ch09-s04-u10",
+     "predicate": "created_by",
+     "object_uid": "ch09-s04-u11",
+     "direction_basis": "同句主语为「查尔斯·巴里爵士」，与普金并列为设计者。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "查尔斯·巴里爵士(Sir Charles Barry)与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s04-r05",
+     "subject_uid": "ch09-s04-u06",
+     "predicate": "instantiates",
+     "object_uid": "ch09-s04-u02",
+     "direction_basis": "原文「宅邸……充斥着对哥特样式的仿制」，建筑为主语、样式为被仿制的概念。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s04-r06",
+     "subject_uid": "ch09-s04-u01",
+     "predicate": "challenges_claim",
+     "object_uid": "ch09-s04-u05",
+     "direction_basis": "原文「这与贺瑞斯·沃普尔早期的观点相左」，普金的主张为主动方、沃普尔的观点为被反驳方。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "这与贺瑞斯·沃普尔(Horace Walpole)早期的观点相左"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s04-r07",
+     "subject_uid": "ch09-s04-u08",
+     "predicate": "associated_person",
+     "object_uid": "ch09-s04-u07",
+     "direction_basis": "原文「他与约翰·哈德曼合伙开办了……加工厂」，机构为主语、人物为合伙人。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "他与约翰·哈德曼（JohnHardman）合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s04-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/8555d5dde63c880e5536967f1584e2c019094b96de613c173971824d67a77190.jpg",
+     "shows": "《对照》中的对置画面（中世纪建筑与 19 世纪工业城镇并列），用于支撑正文「将现代教堂、门庭、圣坛的缺陷与中世纪作品的优势进行对比」的陈述；本图无独立图注，图注文字被排进正文行内。",
+     "linked_uids": [
+      "ch09-s04-u03",
+      "ch09-s04-u01"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 9.02 的图注被排进正文句子中间（「对于普金来说，哥特图 9.02：A. W.N. 普金，《对照》，1836年。」），图片另占一行。工作单因此把这张图登记为 caption_no=null 的无图注图片，图注文字留在 L45 正文里。按规范照抄 null 三字段，图注内容在此说明，不写回 figure 字段。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "哥特图 9.02：A. W.N. 普金，《对照》，1836年。"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「祭坛布、教堂的彩色玻璃、烛台、圣餐杯」是一组弥撒仪式用具的集合，15 类没有集合/套件类型；拆成四件作品会把原文的一句话切成四个没有各自陈述的对象，故只留疑点。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "如祭坛布、教堂的彩色玻璃、烛台、圣餐杯等等"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文「当年普金所负责的部分很可能是建筑正面的哥特式装潢」，带「很可能」，属推测；不写进议会大厦的知识元陈述，只作背景。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "当年普金所负责的部分很可能是建筑正面的哥特式装潢"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「锁、铰链和钉子」这类建筑构件在 15 类里两不属：建筑指整体房屋，作品指可移动可观看的成品，构件介于两者之间。普金设计它们这件事实无法登记。",
+     "evidence": [
+      {
+       "line": 55,
+       "quote": "比如锁、铰链和钉子"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s05",
+   "title": "水晶宫展览",
+   "heading_line": 59,
+   "span": [
+    59,
+    77
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s05-u01",
+     "name": "《设计与制造学报》（Journal of Design and Manufactures）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "定期出版的设计评论期刊，有创办年、主编与发行期。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他在1849年创办了一份设计杂志《设计与制造学报》(Journal of Design and Manufactures)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u02",
+     "name": "水晶宫",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、可进入的展馆，原文述其铁与玻璃材质、设计师与九个月工期。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "博览会在一幢铁与玻璃制造的建筑中举行（图9.03）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u03",
+     "name": "约瑟夫·帕克斯顿（1801—1865 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，造园师，提出并实施铁与玻璃建筑方案。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "由曾经设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u04",
+     "name": "展览委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成员名单与方案否决/采纳职权的组织。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "展览委员会的成员包括有：设计了议会大厦的建筑师查尔斯·巴里"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u05",
+     "name": "查尔斯·巴里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，建筑师，展览委员会成员。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "展览委员会的成员包括有：设计了议会大厦的建筑师查尔斯·巴里"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u06",
+     "name": "罗伯特·史蒂芬孙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，发明家之子，展览委员会成员。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "蒸汽机车发明家的儿子罗伯特·史蒂芬孙"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u07",
+     "name": "伊桑巴德·金德姆·布鲁内尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，工程师，展览委员会成员。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "以及工程师伊桑巴德·金德姆·布鲁内尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u08",
+     "name": "海德公园（Hyde Park）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：伦敦的公园，水晶宫工地所在。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "被运往伦敦海德公园（Hyde Park）内的建筑工地"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u09",
+     "name": "科尼利厄斯燃气水晶吊灯（Gas Chandelier）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的灯具，原文述其承重柱与基座向外延伸装饰件的结构做法。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "科尼利厄斯（Cornelius）的燃气水晶吊灯（Gas Chandelier）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u10",
+     "name": "艾哈德公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有产品（伊丽莎白风格立式钢琴）的制造企业。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "对仿古风格的滥用在艾哈德公司的产品中体现得尤为明显"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u11",
+     "name": "「空想家」（Daydreamer）扶手椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动可观看的家具，有材料（按压成模的纸浆混凝纸）与首次用于大型产品的陈述。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "为詹宁和贝特里奇(Jennens & Bettridge）公司设计的“空想家”（Daydreamer）扶手椅"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u12",
+     "name": "加拉德公司（Garrard）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "为俄国沙皇制作器物的珠宝商行，有委托对象与产品。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "加拉德公司(Garrard，译者注：英国著名的王室珠宝商）为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u13",
+     "name": "敞口水壶（刻绘赫拉克勒斯第八项任务）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的银/金属器皿，原文述其刻绘题材与微型人物动物形象。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "上面刻绘着大力神赫拉克勒斯（Hercules）的第八项任务的故事"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u14",
+     "name": "萨缪尔·柯尔特的左轮手枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可观看的机械产品，属美国制造体系的代表作之一。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "萨缪尔·柯尔特的左轮手枪以及赛勒斯·麦克尔米克的收割机"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u15",
+     "name": "赛勒斯·麦克尔米克的收割机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的大型农业机械，原文记其被报纸先嘲后赞的舆论转折。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "但是随后这份报纸改称这架收割机是一件了不起的产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u16",
+     "name": "《泰晤士报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "日报，本节作为评论主体出现（对收割机的评价转向）。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "起初它被《泰晤士报》嘲弄为"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u17",
+     "name": "美国制造体系",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文以「美国接纳所有工业技术，包括机械化的产品制造」界定的一种生产取向，是可讨论的概念。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "欧洲第一次关注到来自美国制造体系的一系列产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s05-u18",
+     "name": "亨利·科尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，创办期刊、提议年度国家展览并推动展会策划。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他在1849年创办了一份设计杂志"
+      },
+      {
+       "line": 70,
+       "quote": "科尔在创办《设计与制造学报》的同年提出举办年度国家展览的倡议"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s05-r01",
+     "subject_uid": "ch09-s05-u02",
+     "predicate": "created_by",
+     "object_uid": "ch09-s05-u03",
+     "direction_basis": "原文「由曾经设计过温室的造园师约瑟夫·帕克斯顿……设计」，建筑为被设计方。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "由曾经设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s05-r02",
+     "subject_uid": "ch09-s05-u02",
+     "predicate": "located_at",
+     "object_uid": "ch09-s05-u08",
+     "direction_basis": "原文「运往伦敦海德公园……内的建筑工地」，场馆建于园内，建筑→地点。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "被运往伦敦海德公园（Hyde Park）内的建筑工地"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s05-r03",
+     "subject_uid": "ch09-s05-u04",
+     "predicate": "associated_person",
+     "object_uid": "ch09-s05-u05",
+     "direction_basis": "原文「展览委员会的成员包括有……查尔斯·巴里」，机构为主语、人物为成员。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "展览委员会的成员包括有：设计了议会大厦的建筑师查尔斯·巴里"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s05-r04",
+     "subject_uid": "ch09-s05-u01",
+     "predicate": "created_by",
+     "object_uid": "ch09-s05-u18",
+     "direction_basis": "原文「他在1849年创办了一份设计杂志」，刊物为被创办方。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "他在1849年创办了一份设计杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s05-r05",
+     "subject_uid": "ch09-s05-u16",
+     "predicate": "commentator_on",
+     "object_uid": "ch09-s05-u15",
+     "direction_basis": "原文「它被《泰晤士报》嘲弄」，报纸为评论者、收割机为被评对象。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "起初它被《泰晤士报》嘲弄为"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s05-r06",
+     "subject_uid": "ch09-s05-u13",
+     "predicate": "created_by",
+     "object_uid": "ch09-s05-u12",
+     "direction_basis": "原文「加拉德公司……为俄国沙皇制作的敞口水壶」，公司为制作方、壶为被制物。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "加拉德公司(Garrard，译者注：英国著名的王室珠宝商）为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s05-r07",
+     "subject_uid": "ch09-s05-u11",
+     "predicate": null,
+     "object_uid": "ch09-s05-u10",
+     "predicate_gap_note": "原句把「空想家」扶手椅归在「艾哈德公司的产品」语境之下，但企业与单件器物的从属关系在 67 条里只有 created_by（创作）与 includes_unit（集合→成员），「企业出品单件产品」没有谓词。",
+     "direction_basis": "原文先总说「滥用在艾哈德公司的产品中」，再分述各件展品；企业与器物为出品关系，方向企业→器物，但无谓词可承载。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "对仿古风格的滥用在艾哈德公司的产品中体现得尤为明显"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s05-f01",
+     "caption_no": "9.03",
+     "caption_line": 66,
+     "caption_quote": "图 9.03：约瑟夫·帕克斯顿，水晶宫，伦敦，1851年。版权信息：Image Asset Management Ltd/Alamy",
+     "image": "images/3fc6e12e3db993d764fce1d9f6b03d2d1d268ea94567463375985cd9a7a20213.jpg",
+     "shows": "水晶宫外观：铁与玻璃构成的预制装配式展馆长向立面，支撑正文「铁与玻璃制造的建筑」「建造历时九个月」的陈述。",
+     "linked_uids": [
+      "ch09-s05-u02",
+      "ch09-s05-u03"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "正文以「（彩图26）」指代会场内景的彩图（八英里会场、十万多件展品），本节 figures 只登记了图 9.03，彩图 26 未纳入工作单图列。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "在长达八英里的会场上展出了十万多件独立展品（彩图26）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「混凝纸」（按压成模的纸浆）是材料，15 类无材料类型；而原文的关键陈述正是「这种材料首次被用于椅子这类大型产品」，材料缺席导致这条工艺史要点无处安放。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "它采用一种按压成模的纸浆混凝纸制作而成"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "展会规模（约 14,000 家参展商、半数来自外国、八英里会场、十万多件展品）没有计量字段，只能落成叙述。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "本次展览约有14,000名参展商"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰……」是编者的评价性判断，不是可核事实；故不据此给展品贴类型标签，只在正文引用。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s06",
+   "title": "水晶宫展览之后",
+   "heading_line": 78,
+   "span": [
+    78,
+    87
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s06-u01",
+     "name": "亨利·科尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，设计改革者，主导博物馆与设计教育改革，任职至 1873 年。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "亨利·科尔和组织委员会的其他成员们清楚地认识到"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u02",
+     "name": "组织委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "博览会的组织团体，有成员与集体判断。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "亨利·科尔和组织委员会的其他成员们清楚地认识到"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u03",
+     "name": "南肯辛顿博物馆（后改称维多利亚和阿尔伯特博物馆）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有藏品、展览目的与向制造商/公众施加影响的职能，非单纯馆舍。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "1857年改称为南肯辛顿博物馆（译者注：后改称“维多利亚和阿尔伯特博物馆”）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u04",
+     "name": "应用艺术学院（College of Applied Art）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由设计学校改建成的教学机构，有明确的办学定位。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "将设计学校改建为应用艺术学院（College of AppliedArt）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u05",
+     "name": "设计学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "已有建制的教学机构，本节作为被改建对象出现。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "将设计学校改建为应用艺术学院（College of AppliedArt）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u06",
+     "name": "实用艺术系",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "科尔新组建的行政系，一年后改名，有隶属与职能。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "致力于组建一个新的实用艺术系"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u07",
+     "name": "科学与艺术系",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由实用艺术系改称而来的行政系，同一实体的新名。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "一年之后改称为科学与艺术系"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u08",
+     "name": "产品博物馆（Museum of Manufactures）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由科尔建成的博物馆，有展出内容与改善制造业的目标。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "科尔建成了产品博物馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u09",
+     "name": "南肯辛顿（South Kensington）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：伦敦的一块土地，博物馆选址。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "购入南肯辛顿(SouthKensington)的一块土地"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u10",
+     "name": "贸易委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "政府委员会，有权委派科尔接管艺术学校行政。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "科尔就受到贸易委员会主席的委派接管艺术学校的行政工作"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u11",
+     "name": "阿尔伯特亲王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，与科尔商讨博物馆与学院计划。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "科尔与阿尔伯特亲王商讨"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s06-u12",
+     "name": "特选委员会（1864 年）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "科尔出席作证的委员会，有听证职能。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "当他出席1864年的特选委员会时"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s06-r01",
+     "subject_uid": "ch09-s06-u08",
+     "predicate": "created_by",
+     "object_uid": "ch09-s06-u01",
+     "direction_basis": "原文「科尔建成了产品博物馆」，博物馆为被创建方。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "科尔建成了产品博物馆"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s06-r02",
+     "subject_uid": "ch09-s06-u07",
+     "predicate": "renamed_from",
+     "object_uid": "ch09-s06-u06",
+     "direction_basis": "原文「一年之后改称为科学与艺术系」，「改称」说明同一机构换名，新名为 renamed_from 旧名。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "一年之后改称为科学与艺术系"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s06-r03",
+     "subject_uid": "ch09-s06-u04",
+     "predicate": "successor_of",
+     "object_uid": "ch09-s06-u05",
+     "direction_basis": "原文「将设计学校改建为应用艺术学院」，「改建为」表明学院接替学校，学院为后继者。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "将设计学校改建为应用艺术学院（College of AppliedArt）"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s06-r04",
+     "subject_uid": "ch09-s06-u03",
+     "predicate": "located_at",
+     "object_uid": "ch09-s06-u09",
+     "direction_basis": "原文「购入南肯辛顿的一块土地、建造一座产品博物馆」，土地为馆址，机构→地点。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "购入南肯辛顿(SouthKensington)的一块土地"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "南肯辛顿博物馆同时满足机构（有藏品政策、教育职能、向制造商施压）与建筑（原文说「建造一座产品博物馆」）两个判定问；本卡登记为机构，但两者皆通，不代判。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "博物馆希望通过展示历史上各个时期的产品设计来改善英国的"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一实体三个名字依次出现：产品博物馆 → 南肯辛顿博物馆 → 维多利亚和阿尔伯特博物馆（译者注），且产品博物馆与南肯辛顿博物馆在原文中像是先后两座。本节按「同一机构的改名链」处理，但原文未明说二者是同一实体，登记为同一 uid 属判断。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "在那里，科尔建成了产品博物馆，1857年改称为南肯辛顿博物馆"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节没有任何图片：博物馆建筑、展厅与 1857 年改建后的校舍都只有文字描述，无图证。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "科尔建成了产品博物馆"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "教育规模（90 所艺术学校、约 16,000 名学生、70,000 名儿童）只有数字陈述，无字段承载，无法与前一节 21 所分校的数据衔接比较。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "艺术学校的规模已经达到90所，培养约16,000名学生"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s07",
+   "title": "戈特弗里德·森佩尔的理论",
+   "heading_line": 88,
+   "span": [
+    88,
+    95
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s07-u01",
+     "name": "戈特弗里德·森佩尔（Gottfried Semper，1803—1879 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，德国建筑师与理论家，有著作、任教与流亡经历。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879 年）为他提供了帮助"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u02",
+     "name": "《科学、工业与艺术》（Wissenschaft Industrie und Kunst，1852 年）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "有语言、出版年与批评对象（水晶宫风格的杂乱混合）的小册子。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》(WissenschaftIndustrie und Kunst)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u03",
+     "name": "《设计与制造学报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "期刊，本节作为森佩尔的发表园地出现。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "他在《设计与制造学报》上发表过文章"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u04",
+     "name": "欧文·琼斯（Owen Jones）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，被科尔雇为教师的圈中好友。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "雇用了圈中好友森佩尔和欧文·琼斯（OwenJones）等人做教师"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u05",
+     "name": "弗兰克·劳埃德·赖特（Frank Lloyd Wright）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人，作为「机器应用的正确与错误方法」观点的对照者出现。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "建筑大师弗兰克·劳埃德·赖特(Frank Lloyd Wright)不谋而合"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u06",
+     "name": "苏黎世联邦理工学院（Zurich Polytechnic）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有院系与主任职位的教育机构，森佩尔 1855 年到此任职。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u07",
+     "name": "克里斯托弗·德雷瑟（Christopher Dresser）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，森佩尔设计学校的学生，后成为英国设计实践者。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "森佩尔设计学校的学生—克里斯托弗·德雷瑟(Christopher Dresser）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u08",
+     "name": "艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有行政权与教职聘用的教育机构，科尔接管后雇森佩尔、琼斯任教。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "科尔在世博会后接管艺术学校的行政权力，随即雇用了圈中好友森佩尔和欧文·琼斯（OwenJones）等人做教师"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s07-u09",
+     "name": "艺术制造（art manufactures）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文以它界定一个概念边界：森佩尔把设计概念从「艺术制造」延伸到更广领域。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "将设计概念从“艺术制造”（artmanufactures)延伸到更广领域的人"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s07-r01",
+     "subject_uid": "ch09-s07-u01",
+     "predicate": "author_of",
+     "object_uid": "ch09-s07-u02",
+     "direction_basis": "原文「森佩尔用德语出版了一本小书」，作者与出版者均为主动方。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s07-r02",
+     "subject_uid": "ch09-s07-u03",
+     "predicate": "contributed_by",
+     "object_uid": "ch09-s07-u01",
+     "direction_basis": "原文「他在《设计与制造学报》上发表过文章」，刊物为受稿方、森佩尔为供稿人，方向改为刊物→人物。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "他在《设计与制造学报》上发表过文章"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s07-r03",
+     "subject_uid": "ch09-s07-u01",
+     "predicate": "associated_institution",
+     "object_uid": "ch09-s07-u06",
+     "direction_basis": "原文「到苏黎世联邦理工学院建筑学系任主任一职」，人物为主语、机构为任职处。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s07-r04",
+     "subject_uid": "ch09-s07-u07",
+     "predicate": null,
+     "object_uid": "ch09-s07-u01",
+     "predicate_gap_note": "「学生—老师」的师承关系在 67 条里没有 student_of / teacher_of / taught_by；influenced_by 只表示影响，不能替代受业关系。",
+     "direction_basis": "原文「森佩尔设计学校的学生—克里斯托弗·德雷瑟」，破折号前为老师、后为学生，方向学生→老师。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "森佩尔设计学校的学生—克里斯托弗·德雷瑟(Christopher Dresser）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "predicate_gap",
+     "note": "师承关系（本节「森佩尔设计学校的学生」、前后文「做教师」）在受控 67 条里完全没有位置：既无 teacher_of/student_of，也不能用 influenced_by 冒充（影响不等于受业）。已记为 predicate=null（r04）。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "雇用了圈中好友森佩尔和欧文·琼斯（OwenJones）等人做教师"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「不谋而合」「相得益彰」这类观点相合关系无谓词：same_as 指同一实体，influenced 指单向影响，都不覆盖「两人民各自独立得出相同看法」。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "建筑大师弗兰克·劳埃德·赖特(Frank Lloyd Wright)不谋而合"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "本节两处带「可能」：「这本书的最初目标可能源于阿尔伯特亲王的要求」「这很可能是促使亨利·科尔建立产品博物馆……的原因」。均为推测，故不建 influence 关系、不写入知识元陈述。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "这本书的最初目标可能源于阿尔伯特亲王的要求"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "德文书名在原文排作「WissenschaftIndustrie und Kunst」：词间缺空格、书名内部无逗号。照录不改，也不擅自补成「Wissenschaft, Industrie und Kunst」。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "《科学、工业与艺术》(WissenschaftIndustrie und Kunst)"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「车间教学」是一种教学法/制度安排，15 类无教育制度类型：工序指制造过程，机构指组织，观念指可主张的命题。森佩尔「教育应扎根于车间」的主张因此只能留在正文。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "他建议设计师的教育应当扎根于车间"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s08",
+   "title": "欧文·琼斯与《装饰法则》",
+   "heading_line": 96,
+   "span": [
+    96,
+    107
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s08-u01",
+     "name": "欧文·琼斯（Owen Jones，1809—1874 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，建筑师、设计师与理论家，有著述与讲学。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "建筑师、设计师和理论家欧文·琼斯(1809一1874年）也是科尔的圈中好友"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u02",
+     "name": "《装饰法则》（The Grammar of Ornament，1856 年）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有出版年、112 幅平版彩页与 37 项原则的装饰理论著作。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "他在1856年《装饰法则》（TheGrammar of Ornament)中的论述则更为温和"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u03",
+     "name": "《阿尔汉布拉宫的平面、立面、截面与细节》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "合著书籍，分十二个部分，涵盖摩尔王宫的灰泥板与装饰。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "他参与合著过一本重要书籍《阿尔汉布拉宫的平面、立面、截面与细节》"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u04",
+     "name": "阿尔汉布拉宫（格拉纳达摩尔王宫）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被建造、可进入的宫殿，原文述其精致彩色灰泥板与装饰。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "西班牙格拉纳达（Granada）摩尔（Moorish）王宫（译者注：即阿尔汉布拉宫）的精致彩色灰泥板和装饰"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u05",
+     "name": "沃尔特·格罗皮乌斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，建筑师，1919 年提出与琼斯相同的主张。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "得到了建筑师沃尔特·格罗皮乌斯的赞同"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u06",
+     "name": "包豪斯",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有创建宣言与建筑学派的学校，1919 年成立。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u07",
+     "name": "37 项设计原则",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "书内成组的原则条目（放在彩色插图之前），是可列举的概念集合。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "你必须先读完书中的37项设计原则"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u08",
+     "name": "「野蛮部落」（Savage Tribes）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "是 19 世纪的分类标签而非文化实体名；原文以引号标出并称其「武断」。若按「文化」登记会把标签当实体，故按术语登记并标 pending。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "包括琼斯曾经武断地称之为“野蛮部落”(SavageTribes)的太平洋岛屿原住民设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u09",
+     "name": "首届世界博览会（1851 年）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有年份与影响对象（琼斯的理念）的展会事件。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "他的理念无疑受到过首届世博会展现的世界文化全景的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s08-u10",
+     "name": "复古主义",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "被原文用作历史分期概念（《装饰法则》是从复古主义过渡到现代设计的著作）。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "是从复古主义过渡到现代设计的一本重要著作"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s08-r01",
+     "subject_uid": "ch09-s08-u02",
+     "predicate": "authored_by",
+     "object_uid": "ch09-s08-u01",
+     "direction_basis": "原文以琼斯为主语、以《装饰法则》为「他的论述」载体，方向为著作→作者。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "他在1856年《装饰法则》（TheGrammar of Ornament)中的论述则更为温和"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s08-r02",
+     "subject_uid": "ch09-s08-u03",
+     "predicate": "authored_by",
+     "object_uid": "ch09-s08-u01",
+     "direction_basis": "原文「他参与合著过一本重要书籍」，著作→作者方向明确。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "他参与合著过一本重要书籍《阿尔汉布拉宫的平面、立面、截面与细节》"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s08-r03",
+     "subject_uid": "ch09-s08-u02",
+     "predicate": "includes_unit",
+     "object_uid": "ch09-s08-u07",
+     "direction_basis": "原文「书中的37项设计原则」，著作为主体、原则为组成部分。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "你必须先读完书中的37项设计原则"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s08-r04",
+     "subject_uid": "ch09-s08-u01",
+     "predicate": "supported_by",
+     "object_uid": "ch09-s08-u05",
+     "direction_basis": "原文「（这一主张）得到了……格罗皮乌斯的赞同」为被动句，琼斯为主张方、格罗皮乌斯为赞同方。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "得到了建筑师沃尔特·格罗皮乌斯的赞同"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s08-r05",
+     "subject_uid": "ch09-s08-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch09-s08-u09",
+     "direction_basis": "原文「他的理念无疑受到过首届世博会……的影响」，「受到……影响」使琼斯为受者。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "他的理念无疑受到过首届世博会展现的世界文化全景的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s08-r06",
+     "subject_uid": "ch09-s08-u05",
+     "predicate": "associated_institution",
+     "object_uid": "ch09-s08-u06",
+     "direction_basis": "原文「他在1919年包豪斯建筑学派的创建宣言中」，人物为主语、学派为所属机构。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "正文以「（彩图27）」指代《装饰法则》的彩色平版页，本节 figures 为空：这本以图版著称的著作在本章没有任何图证。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "它是维多利亚时代彩色印刷的一本奇妙之作（彩图27）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「野蛮部落」是殖民时代的分类标签，不是任何人群的自称；原文自己加了引号并称「武断地称之为」。按术语 pending 登记，不升级为「文化」类型。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "琼斯曾经武断地称之为“野蛮部落”(SavageTribes)"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「他仍然是第一位从这些设计中发现价值的学者」是史学评价（「第一位」无法在本节材料内核验），不写入知识元陈述。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "他仍然是第一位从这些设计中发现价值的学者"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "图版与案例规模（112 幅平版彩页、超过 2,400 幅装饰设计案例、十二个部分）无计量字段，无法与其他装饰图集比较。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "其中有超过2,400幅装饰设计案例"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "生卒年排作「1809一1874年」，连接号被转写成汉字「一」；图注与正文同形，照录不改。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "欧文·琼斯(1809一1874年）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s09",
+   "title": "克里斯托弗·德雷瑟的艺术",
+   "heading_line": 108,
+   "span": [
+    108,
+    126
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s09-u01",
+     "name": "克里斯托弗·德雷瑟（Christopher Dresser，1834—1904 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，植物学图绘出身的设计师，有著作、任职与大量产品设计。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "不过仍会时不时地成就一位如克里斯托弗·德雷瑟（1834—1904年）那样成功的实践者"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u02",
+     "name": "《装饰艺术》（The Art of Decoration，1862 年）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "有出版年与引文的第一本装饰理论书籍。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "在1862年他出版的第一本装饰理论书籍《装饰艺术》（TheArtof Decoration）中"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u03",
+     "name": "《现代装饰品》（Modern Ornamentation，1886 年）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "有出版年与写作缘起（日本之行的认识）的著作。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "直到1886年，他才将此写于《现代装饰品》（ModernOrnamentation)中"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u04",
+     "name": "耶拿大学（Jena）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有学位授予行为的教育机构，授德雷瑟荣誉博士。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "获得德国耶拿（Jena）大学颁发的荣誉博士学位"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u05",
+     "name": "老艺术学校（伦敦）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有入学年龄与学制的学校，1847 年招收 13 岁的德雷瑟。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "1847年，13岁的德雷瑟进入伦敦的老艺术学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u06",
+     "name": "休金和希思公司（Hukin & Heath）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "伯明翰玻璃制品生产商，委托德雷瑟设计酒壶。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "他为伯明翰玻璃制品生产商休金和希思公司(Hukin&Heath）设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u07",
+     "name": "詹姆斯·迪克森公司（James Dixon & Sons）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "谢菲尔德的金属制品企业，设实验室做镀银与合金试验，有量产行为。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "德雷瑟还为谢菲尔德的詹姆斯·迪克森公司(James Dixon & Sons)工作过"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u08",
+     "name": "电镀茶具（1880 年，图 9.04）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的量产器具，有构组（茶壶、奶壶、糖碗）与形制变体的陈述。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "1880年，他们生产出一套电镀茶具（图9.04）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u09",
+     "name": "敞口葡萄酒壶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可观看的玻璃与金属复合器皿，有材质与部件结合的陈述。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "酒壶将玻璃容器的优雅弧线与电镀处理的金属壶嘴、手柄托和乌木手柄完美结合为一体"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u10",
+     "name": "历史陶器公司（Old Hall Earthenware Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "陶器企业，1884 年出品「上海」「波斯」品牌盘子。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1884年为历史陶器公司（Old Hall Earthenware Company）设计的“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u11",
+     "name": "奥特尔陶器公司（Ault Pottery）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "陶器企业，1890 年出品彩色花瓶。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1890年为奥特尔陶器公司(Ault Pottery)设计的彩色花瓶"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s09-u12",
+     "name": "「上海」与「波斯」品牌盘子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的成组盘类产品，以文化风格命名，有年代与出品企业。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "设计的“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s09-r01",
+     "subject_uid": "ch09-s09-u01",
+     "predicate": "author_of",
+     "object_uid": "ch09-s09-u02",
+     "direction_basis": "原文「他出版的第一本装饰理论书籍」，作者为主动方。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "在1862年他出版的第一本装饰理论书籍《装饰艺术》（TheArtof Decoration）中"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s09-r02",
+     "subject_uid": "ch09-s09-u01",
+     "predicate": "author_of",
+     "object_uid": "ch09-s09-u03",
+     "direction_basis": "原文「他才将此写于《现代装饰品》中」，「写于」指向作者行为。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "直到1886年，他才将此写于《现代装饰品》"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s09-r03",
+     "subject_uid": "ch09-s09-u09",
+     "predicate": "created_by",
+     "object_uid": "ch09-s09-u01",
+     "direction_basis": "原文「他为……公司设计了敞口葡萄酒壶」，器物为被设计方。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "他为伯明翰玻璃制品生产商休金和希思公司(Hukin&Heath）设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s09-r04",
+     "subject_uid": "ch09-s09-u12",
+     "predicate": "created_by",
+     "object_uid": "ch09-s09-u01",
+     "direction_basis": "原文「1884年为历史陶器公司……设计的『上海』与『波斯』品牌的盘子」，器物为被设计方。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "1884年为历史陶器公司（Old Hall Earthenware Company）设计的“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s09-r05",
+     "subject_uid": "ch09-s09-u01",
+     "predicate": "associated_institution",
+     "object_uid": "ch09-s09-u07",
+     "direction_basis": "原文「德雷瑟还为……詹姆斯·迪克森公司工作过」，人物为主语、企业为其服务对象。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "德雷瑟还为谢菲尔德的詹姆斯·迪克森公司(James Dixon & Sons)工作过"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s09-r06",
+     "subject_uid": "ch09-s09-u08",
+     "predicate": null,
+     "object_uid": "ch09-s09-u07",
+     "predicate_gap_note": "同上：企业量产器物缺少 produced_by/manufactured_by，created_by 只能指向设计者，无法同时表达「公司生产」。",
+     "direction_basis": "原文「他们生产出一套电镀茶具」，他们指前文的迪克森等公司，器物为被生产方。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "1880年，他们生产出一套电镀茶具（图9.04）"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s09-f01",
+     "caption_no": "9.04",
+     "caption_line": 119,
+     "caption_quote": "图9.04：克里斯托弗·德雷瑟，镀镍银茶具，1880年。版权信息： Victoria and Albert Museum， London",
+     "image": "images/81985a91b53226c6e5cb8d184c7b75317bfa93b21dbdb677db4c3ab023656499.jpg",
+     "shows": "一套镀镍/电镀茶具：圆润壶身、细金属把手与壶嘴、素面无纹饰，支撑正文「造型圆润」「从使用功能出发对把手角度做出周全考虑」与「顺应性理论」的陈述。",
+     "linked_uids": [
+      "ch09-s09-u08",
+      "ch09-s09-u01"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "原文「他对日本艺术、建筑和手工艺的深入研究很可能影响了他后来简洁设计风格的形成」带「很可能」，且德雷瑟本人把成就归因于多种民族风格的影响；故不建 influenced_by，只记 1876 年出访日本这一事实。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "他对日本艺术、建筑和手工艺的深入研究很可能影响了他后来简洁设计风格的形成"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文先引「常被誉为现代风格的鼻祖」，后又说这些设计「并不能算做新设计风格的先驱」，两说自相抵牾：一个说他是先驱，一个说不是。本卡按后说登记，前说保留为评价。",
+     "evidence": [
+      {
+       "line": 125,
+       "quote": "但它们并不能算做新设计风格的先驱"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「电镀」「镀镍」在两处分别指材料（银的替代）与工艺（降低成本的镀银试验）：作工艺可登记为工序，作材料则 15 类无位置。故只登记器物，不登记材料。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "这种工艺相比银质材料降低了产品价格"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "图 9.04 图注称「镀镍银茶具」，正文称「电镀茶具」，指同一套 1880 年产品；两种称法并存，登记为一个 uid，名称取正文。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "图9.04：克里斯托弗·德雷瑟，镀镍银茶具，1880年。版权信息： Victoria and Albert Museum， London"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "产品的型号与配置（型号大小不一、不同样式的壶嘴壶盖把手可选）无字段承载，无法表达「同一设计的系列变体」这种关系。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "型号大小不一，且提供不同样式的壶嘴、壶盖和把手以供选择"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s10",
+   "title": "自行车革命",
+   "heading_line": 127,
+   "span": [
+    127,
+    144
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s10-u01",
+     "name": "约翰·肯普·斯塔里（John Kemp Starley，1854—1901 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，设计「漫游者」并推动安全型自行车。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "由约翰·肯普·斯塔里(John Kemp Starley, 1854—1901 年)设计的“漫游者”(the Rover)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u02",
+     "name": "「漫游者」（the Rover）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可骑行的两轮车，原文称其为现代自行车的原型。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "设计的“漫游者”(the Rover)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u03",
+     "name": "约翰·斯塔里（John Starley，生卒年不详）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，纺织机械制造商，1876 年申请三轮车专利并投产。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "他的叔叔约翰·斯塔里(John Starley，生卒年不详)是一位纺织机械制造商"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u04",
+     "name": "高轮车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被制造、可骑行的车辆，原文述其大前轮与高座椅造成的不安全。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "由于高轮车巨大的前轮和高座椅使得骑行非常不安全"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u05",
+     "name": "便士法辛车（penny-farthing）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的两轮车，得名于两枚硬币并列，脚踏板焊在前轮。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "这就是人们所知的“便士法辛车”（pennyfarthing）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u06",
+     "name": "斯塔里与萨顿公司（Starley & Sutton）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "位于考文垂的制造企业，1885 年推出新车型。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "坐落在考文垂的斯塔里与萨顿公司（Starley& Sutton）在1885年推出“安全漫游者”自行车"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u07",
+     "name": "「安全漫游者」自行车（the Rover Safety）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的两轮车，原文列出前后相似轮、靠背座椅、车把与铰链四项特征。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "在1885年推出“安全漫游者”自行车(the Rover Safety)取代了“便士法辛车”"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u08",
+     "name": "J.J. 拉尔森（J.J. Larson，生卒年不详）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，发明第一辆链传动自行车但未获普及。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "第一辆连接前后轮的链传动自行车由另一位英国人J.J. 拉尔森(J.J. Larson，生卒年不详）发明"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u09",
+     "name": "链传动自行车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的两轮车，以链条连接前后轮为识别特征。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "第一辆连接前后轮的链传动自行车由另一位英国人J.J. 拉尔森"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u10",
+     "name": "雷利公司（Raleigh Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "诺丁汉的自行车企业，有车架设计的沿革。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "诺丁汉的一家竞争公司现在的雷利公司（Raleigh Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u11",
+     "name": "J.B. 邓禄普（J.B. Dunlop）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，1888 年发明充气轮胎。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "J.B.邓禄普（J.B. Dunlop，18401921年）发明的充气轮胎"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u12",
+     "name": "充气轮胎",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被发明、可装配的车辆部件，是后期改进之一。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "1888年贝尔法斯特（Belfast）的J.B.邓禄普（J.B. Dunlop，18401921年）发明的充气轮胎"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s10-u13",
+     "name": "考文垂（Coventry）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：企业所在城市。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "坐落在考文垂的斯塔里与萨顿公司"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s10-r01",
+     "subject_uid": "ch09-s10-u02",
+     "predicate": "created_by",
+     "object_uid": "ch09-s10-u01",
+     "direction_basis": "原文「由约翰·肯普·斯塔里……设计的『漫游者』」，器物为被设计方。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "由约翰·肯普·斯塔里(John Kemp Starley, 1854—1901 年)设计的“漫游者”(the Rover)"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s10-r02",
+     "subject_uid": "ch09-s10-u07",
+     "predicate": "replaces",
+     "object_uid": "ch09-s10-u05",
+     "direction_basis": "原文「推出『安全漫游者』……取代了『便士法辛车』」，新车型接替旧车型。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "在1885年推出“安全漫游者”自行车(the Rover Safety)取代了“便士法辛车”"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s10-r03",
+     "subject_uid": "ch09-s10-u05",
+     "predicate": "derived_from",
+     "object_uid": "ch09-s10-u04",
+     "direction_basis": "原文「他开始制造一种比高轮车更安全的两轮车……这就是……『便士法辛车』」，后出者由前型演化。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "他开始制造一种比高轮车更安全的两轮车"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s10-r04",
+     "subject_uid": "ch09-s10-u09",
+     "predicate": "created_by",
+     "object_uid": "ch09-s10-u08",
+     "direction_basis": "原文「链传动自行车由……拉尔森发明」，器物为被发明方。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "第一辆连接前后轮的链传动自行车由另一位英国人J.J. 拉尔森(J.J. Larson，生卒年不详）发明"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s10-r05",
+     "subject_uid": "ch09-s10-u12",
+     "predicate": "created_by",
+     "object_uid": "ch09-s10-u11",
+     "direction_basis": "原文「邓禄普……发明的充气轮胎」，部件为被发明方。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "J.B.邓禄普（J.B. Dunlop，18401921年）发明的充气轮胎"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s10-r06",
+     "subject_uid": "ch09-s10-u06",
+     "predicate": "located_at",
+     "object_uid": "ch09-s10-u13",
+     "direction_basis": "原文「坐落在考文垂的斯塔里与萨顿公司」，企业→地点。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "坐落在考文垂的斯塔里与萨顿公司"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s10-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/6810cb8acf33c8b940a0e842ef9ed1d70dd8351ab58977aa2332861f62eb38d1.jpg",
+     "shows": "「安全漫游者」的英文广告页（含广告文案与厂商信息），用于佐证 1885 年前后该车型的商业推广；本图无独立图注，图注被登记在另一条（9.05）上。",
+     "linked_uids": [
+      "ch09-s10-u07",
+      "ch09-s10-u06"
+     ]
+    },
+    {
+     "fid": "ch09-s10-f02",
+     "caption_no": "9.05",
+     "caption_line": 141,
+     "caption_quote": "图9.05：“安全漫游者”自行车，广告，1885年。",
+     "image": null,
+     "shows": "图注指向「安全漫游者」自行车广告（1885 年），但工作单该条无图片资产，无法核对画面内容。",
+     "linked_uids": [
+      "ch09-s10-u07"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "图 9.05 的图注在 L141（1885 年广告），但工作单该条 image=null、asset_exists=false：图注有、资产缺。另有一条 L131 的广告图片有资产却无图注。图注与图片的配对在本节是错位的，两条分别照抄，不硬拼。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "图9.05：“安全漫游者”自行车，广告，1885年。"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "本小节首句从「的标准，小型工坊中独立的机械师……」开始，缺主语与上文，疑为上页接排；广告原文为英文 OCR，残损严重（「Safer thas aay Tricyck」「hill-elimber」），无法逐句复原。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "Safer thas aay Tricyck, faster and easier than aay Bicycle ever made."
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "邓禄普的生卒年排作「18401921年」，缺失连接号；照录不改，也不推断为 1840—1921。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "J.B.邓禄普（J.B. Dunlop，18401921年）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「漫游者」（the Rover）与「安全漫游者」（the Rover Safety）是两个先后型号，中文名都含「漫游者」；原文以 1885 年为界（新款「取代」旧款）。本卡分为两个 uid，不合并。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "在1885年推出“安全漫游者”自行车(the Rover Safety)取代了“便士法辛车”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s11",
+   "title": "造船与武器",
+   "heading_line": 145,
+   "span": [
+    145,
+    158
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s11-u01",
+     "name": "伊桑巴德·金德姆·布鲁内尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，工程师，成功设计蒸汽船并带动造船业。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "工程师伊桑巴德·金德姆·布鲁内尔成功设计了蒸汽船之后"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u02",
+     "name": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1857 年成立、有部门分工与多国订单的造船企业。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "泰晤士钢铁与造船公司(Thames Ironworksand Ship Building Company)成立于1857 年"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u03",
+     "name": "英国海军部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "向造船厂下达生产任务的政府机构。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMSWarrior）"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u04",
+     "name": "皇家海军",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有航线护卫职责的军种，负责保护海上航线。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "皇家海军则负责保护海上航线的安全"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u05",
+     "name": "“勇士号”（HMS Warrior）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的铁制船身三桅帆船，有下水年与委托方。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "这是一艘铁制船身的三桅帆船"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u06",
+     "name": "“牛头人号”（HMS Minotaur）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的军舰，有长度与后膛装填加农炮的装备陈述。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "紧接着的是1863年的英国皇家海军舰艇“牛头人号”（HMS Minotaur)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u07",
+     "name": "“绝伦号”（Sans Pareil）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1890 年完工的军舰，有火炮规格与口径纪录的陈述。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "造船厂还为皇家海军建造了1890年完工的“绝伦号”(Sans Pareil)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u08",
+     "name": "“敷岛号”（Shikishima）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为日本海军建造的战列舰，1898 年下水，是日本第一艘战列舰。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "“敷岛号”(Shikishima）是日本的第一艘战列舰，于1898年下水"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u09",
+     "name": "W. G. 阿姆斯特朗公司（W. G. Armstrong）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1847 年成立、由液压机械厂转为军备生产的企业，有产品与弹道研究。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "W. G. 阿姆斯特朗公司（W. G. Armstrong）是泰晤士钢铁公司的竞争对手"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u10",
+     "name": "后膛装填野战加农炮（1859 年，图 9.06）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的火炮，有装填方式、弹种与销售范围（从日本到美国）的陈述。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s11-u11",
+     "name": "日本海军",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "向他国船厂订购军舰的海军机构。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "泰晤士钢铁公司还为日本海军建造了多艘战船"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s11-r01",
+     "subject_uid": "ch09-s11-u05",
+     "predicate": "commissioned_by",
+     "object_uid": "ch09-s11-u03",
+     "direction_basis": "原文「海军部对造船厂下达的第一项生产任务是……『勇士号』」，军舰的委托方为海军部。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMSWarrior）"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s11-r02",
+     "subject_uid": "ch09-s11-u07",
+     "predicate": "created_by",
+     "object_uid": "ch09-s11-u02",
+     "direction_basis": "原文「造船厂还为皇家海军建造了……『绝伦号』」，本节造船厂即泰晤士钢铁与造船公司。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "造船厂还为皇家海军建造了1890年完工的“绝伦号”(Sans Pareil)"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s11-r03",
+     "subject_uid": "ch09-s11-u08",
+     "predicate": "created_by",
+     "object_uid": "ch09-s11-u02",
+     "direction_basis": "原文「泰晤士钢铁公司还为日本海军建造了多艘战船」，公司为建造方。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "泰晤士钢铁公司还为日本海军建造了多艘战船"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s11-r04",
+     "subject_uid": "ch09-s11-u10",
+     "predicate": "created_by",
+     "object_uid": "ch09-s11-u09",
+     "direction_basis": "原文「阿姆斯特朗公司成功生产出一门……加农炮」，公司为生产方。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s11-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/55d7f40486efb0105e058ec5da0c2396d2f21908011c4ce661d74505359d5836.jpg",
+     "shows": "阿姆斯特朗后膛装填火炮（1862 年），炮身与炮架结构可见，用于支撑正文「从钢制炮筒发射榴霰弹、霰弹或开花弹」的陈述；图注被排进正文行内，无独立图注字段。",
+     "linked_uids": [
+      "ch09-s11-u10",
+      "ch09-s11-u09"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 9.06 的图注被排进正文句子中间（「成立不久即受到英国军队委托改图 9.06：阿姆斯特朗火炮，1862年。版权信息：SSPL via Getty Images」），图片另占一行；工作单因此登记为 caption_no=null。照抄 null，图注文字在此说明。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "成立不久即受到英国军队委托改图 9.06：阿姆斯特朗火炮，1862年。"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "舰炮技术参数（两门 111 吨 16.25 英寸炮、110 吨重战船火炮、四百英尺舰长）没有参数字段，只能作叙述，无法按口径或吨位排序比较。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "“绝伦号”装载了两门111吨16.25英寸炮"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「从来复镜到 110 吨重战船火炮等多类型的军事装备产品」是一条产品线集合，15 类无「产品系列」类型；不拆成单件，只留疑点。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "还推出了从来复枪到110吨重战船火炮等多类型的军事装备产品"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "木工、接合工、铁匠、画工、船帆索具装配工等工种承担「船只如何被制造」的关键陈述，但 15 类无职业/工种类型，工序又指流程而非人。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "由大批的木工、接合工、铁匠、画工和船帆索具装配工相互配合将船只制造出来"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「泰晤士钢铁与造船公司」与后文「泰晤士钢铁公司」是同一企业的全称与简称；本节按同一 uid 处理，建边时以 u02 为准。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "泰晤士钢铁公司还为日本海军建造了多艘战船"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s12",
+   "title": "大众传媒的成长",
+   "heading_line": 159,
+   "span": [
+    159,
+    190
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s12-u01",
+     "name": "《泰晤士报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日报，有技术与排版取向（拒用图片）的实质陈述。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "在所有报纸中，《泰晤士报》持续领跑整个行业"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u02",
+     "name": "《伦敦新闻画报》（The Illustrated London News）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "周刊，有创刊年、发行方式、图版技术与内容演变的陈述。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "《伦敦新闻画报》(The Illustrated London News)采用了一种更为激进的大规模发行方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u03",
+     "name": "《便士杂志》（Penny Magazine）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有发行区间（1832—1846）的周刊，被原文列为伦敦第一份周刊出版物。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "发行于1832年至1846年的《便士杂志》(Penny Magazine)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u04",
+     "name": "卡斯隆铸造厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "字型铸造企业，1881 年出品纹章字型。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型即借鉴了中世纪的字型设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u05",
+     "name": "威廉·皮克林（William Pickering，1796—1854 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，出版商，策动卡斯隆古体字复兴。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "出版商威廉·皮克林（WilliamPickering，1796—1854年）策动了卡斯隆古体字的复兴运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u06",
+     "name": "卡斯隆古体字",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被排印复制的字型设计，有使用范围（宗教书籍、篇章开头与标题）。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "策动了卡斯隆古体字的复兴运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u07",
+     "name": "米勒和理查德公司（Miller & Richard）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "字型铸造企业，出品古都铎黑体字。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "米勒和理查德（Miller&Richard)的古都铎黑体字(Old Tudor Black)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u08",
+     "name": "古都铎黑体字（Old Tudor Black）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被铸造排印的字型，原文述其传统样式唤起对手工印刷的记忆。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "古都铎黑体字(Old Tudor Black)呈现的传统样式唤起了人们对手工印刷的记忆"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u09",
+     "name": "纹章（Heraldic）字型",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被铸造的字型，有出品年与借鉴中世纪字型的设计来源。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "生产的纹章（Heraldic）字型即借鉴了中世纪的字型设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u10",
+     "name": "马修·迪格比·怀亚特（Matthew Digby Wyatt）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，编著博览会图集并总管生产流程。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "马修·迪格比·怀亚特(Matthew Digby Wyatt)的《十九世纪工业艺术》"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u11",
+     "name": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "两卷作品集，有出版方式（分部分发行）、收录内容与制版工艺。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "这是一套两卷的作品集，收录了水晶宫博览会的产品图片"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u12",
+     "name": "艺术总监（Art Director）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "是职位名称而非机构或人；15 类无职业类型，按术语登记并标 pending，因为它的所指在原文里本身还未确定。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "这就引出了艺术总监这一需要负责整个出版流程的新职位"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u13",
+     "name": "柯尼希（Koenig）蒸汽平版印刷机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被发明的印刷设备，有发明团队与技术类型。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "特别是斯坦霍普印刷机以及后来柯尼希（Koenig）团队发明的蒸汽平版印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u14",
+     "name": "木刻雕版制作组装线",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可分解的协作流程（绘画与雕刻分工、多工种接续），有诞生动因。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "这推动了木刻雕版制作组装线的诞生"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s12-u15",
+     "name": "托马斯·比威克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人，木刻工，被引为「一人控制全部工序」的旧例。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "木刻工再不能像托马斯·比威克当时那样控制整个绘画与雕刻工序"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s12-r01",
+     "subject_uid": "ch09-s12-u06",
+     "predicate": "popularized_by",
+     "object_uid": "ch09-s12-u05",
+     "direction_basis": "原文「皮克林……策动了卡斯隆古体字的复兴运动」，字型为被推广方、出版商为推动者。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "策动了卡斯隆古体字的复兴运动"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s12-r02",
+     "subject_uid": "ch09-s12-u08",
+     "predicate": "created_by",
+     "object_uid": "ch09-s12-u07",
+     "direction_basis": "原文「米勒和理查德的古都铎黑体字」，字型归企业出品，方向字型→企业。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "米勒和理查德（Miller&Richard)的古都铎黑体字(Old Tudor Black)"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s12-r03",
+     "subject_uid": "ch09-s12-u09",
+     "predicate": "created_by",
+     "object_uid": "ch09-s12-u04",
+     "direction_basis": "原文「1881年卡斯隆铸造厂生产的纹章字型」，字型为被生产方。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型即借鉴了中世纪的字型设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s12-r04",
+     "subject_uid": "ch09-s12-u11",
+     "predicate": "authored_by",
+     "object_uid": "ch09-s12-u10",
+     "direction_basis": "原文「马修·迪格比·怀亚特的《十九世纪工业艺术》」，著作→作者。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "马修·迪格比·怀亚特(Matthew Digby Wyatt)的《十九世纪工业艺术》"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s12-r05",
+     "subject_uid": "ch09-s12-u02",
+     "predicate": "influenced",
+     "object_uid": "ch09-s12-u14",
+     "direction_basis": "原文「由于《伦敦新闻画报》和其他类似的杂志刺激图片需求……这推动了木刻雕版制作组装线的诞生」，刊物为动因、工序为结果。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "这推动了木刻雕版制作组装线的诞生"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s12-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/480fc068f83c13a97e41b61700ea660d2a4cfda7b9cc0e81ad0fc1782e821162.jpg",
+     "shows": "《伦敦新闻画报》创刊号报头：刊名横排、日期「FOR THE WEEK ENDING SATURDAY, MAY 11, 1842」与期号「No. 1.」，对应正文「1842 年开始实现每周发行」的陈述。本图无独立图注，图号 9.07 的图注排在后一小节 L219。",
+     "linked_uids": [
+      "ch09-s12-u02"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "section_kind",
+     "note": "本节在工作单里是 level 3「子节」，parent 指向 ch09-s11「造船与武器」，但内容是印刷设备、字体与报刊业，与造船、军备没有承接关系。疑为章末专题插页被并入上一大节。口径按正文小节处理（照常登记知识元），层级归属存疑。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "与英国所有的贸易一样，印刷业也深受工业革命的影响"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "正文以「（图9.07）」指代《伦敦新闻画报》创刊号，本节 figures 里却只有一张 caption_no=null 的报头图片；图 9.07 的图注被排在下一个小节 L219，图号与图片分属两节。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "自1842年开始实现每周发行（图9.07）"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L179—L189 是报头与版面的 OCR 残片（「# THE ILLUSTRATED」「[SIXPENCR.」「|w'are i.}」），不成句，不能当正文段落读；工作单仍按段落计入 paragraphs。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "[SIXPENCR."
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「艺术总监」与「艺术编辑」（Art Editor）两名并用，原文明说其工作内容「还未可知」，说明当时职位本身尚未定型；登记为术语 pending，不当成稳定的职业类型。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "相当数量的杂志将“艺术编辑”（ArtEditor）一职放置在发行人一栏"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "艺术总监、木刻工、排版工、排字工、出版人等职业在 15 类里没有位置；而本节的核心论点正是「新职位因分工而生」，职业类型的缺失使这条论点无法落到知识元上。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "这就引出了艺术总监这一需要负责整个出版流程的新职位"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s13",
+   "title": "OUR ADDRESS",
+   "heading_line": 191,
+   "span": [
+    191,
+    212
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s13-u01",
+     "name": "《伦敦新闻画报》创刊社论（OUR ADDRESS）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "是一篇有标题的可读文本（发刊词），按出版物登记；但正文为严重残损的英文 OCR，除标题外无法确认其内容，证据只够支撑「这是一份插图报纸的发刊词」，故 pending。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "e do nat prodoc tbis lnetrated weapaper"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s13-u02",
+     "name": "《伦敦新闻画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "报头刊名在残文中可辨（「the Edtore of the luatarateo Luneoy News」），且已在前一节确立为周刊出版物。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "the Edtore of the luatarateo Luneoy News!"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s13-r01",
+     "subject_uid": "ch09-s13-u01",
+     "predicate": "part_of",
+     "object_uid": "ch09-s13-u02",
+     "direction_basis": "社论载于该报创刊号，发刊词是报纸的组成部分，方向部分→整体。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "the Edtore of the luatarateo Luneoy News!"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "section_kind",
+     "note": "本节标题为英文「OUR ADDRESS」，10 段正文全是《伦敦新闻画报》1842 年创刊号社论的影印页 OCR，没有中文译文，也没有本书作者的叙述。它不是正文小节，而是文献插页；工作单把它列为 level 3 子节并挂在「造船与武器」下，层级归属可疑。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "Iu preentieg te find nbt of e Jaatazaavee Lowpn None to th Itritid J'ullie."
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "全节 OCR 残损率极高：冠词、介词、词尾普遍错认（「we do nat prodoc tbis lnetrated weapaper」「mt dlesign」「tho doh of tbe etre」），句子无法复原。任何从中提取的对象都会变成猜读，故只登记标题与载体，不登记正文内容。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "we do nat prodoc tbis lnetrated weapaper"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「创刊社论／发刊词」是一种文体，15 类没有文体类型：出版物指整份刊物，术语指概念，档案指文书集合。故只能把这篇社论登记为一条出版物，文体信息丢失。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "Here we make our bow, deiermined to purse our greal ex peridrat wit boldaeas"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "该影印页的版面信息（期号、日期、售价、栏数）在 OCR 中只剩残片，且分散在前一节的 L183—L187 与本节的残句里，字段无处记录「这一页是什么」。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "For the pad ten j'eare o have watelerd with adhnitatio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch09-s14",
+   "title": "DESTRUTION OF THR CITY OF HAMBUBOD DY FIRE",
+   "heading_line": 213,
+   "span": [
+    213,
+    243
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch09-s14-u01",
+     "name": "《伦敦新闻画报》创刊号（1842年5月14日，星期六）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有确切期号与出版日期的可读刊物单期，图 9.07 图注直接标明；L215 的英文火灾报道即该期内容。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "《伦敦新闻画报》，第一期，1842年5月14日"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u02",
+     "name": "1842 年汉堡大火（英文报道所述城市火灾）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "英文报道陈述一场造成千余栋房屋焚毁的城市大火，属有时间的事件；但标题 HAMBUBOD 与正文 Iansburgh 均为 OCR 错字，城市与事件名只能据语境暂拟，故 pending。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "ve imueaae coutagralias wbich tauk plar"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u03",
+     "name": "汉堡（OCR 作 HAMBUBOD / Iansburgh）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "报道称某教堂为该城最美建筑，可说「在……之内」，故属地点；但两种拼法都是 OCR 错字，不据错字另建真实专名，仅 pending 记录。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "tbe bandmonsest io Iansburgh"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u04",
+     "name": "木刻版、木刻雕版与平版印刷广告海报",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "指一类印刷工艺与海报样式，原文概括其制作与张贴方式，是可定义的排印术语而非单件作品。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "木刻版、木刻雕版或平版印刷的广告海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u05",
+     "name": "城市建筑的墙体（公共展示空间）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在墙体上张贴海报」，原文明确称其成为新的公共展示空间，是承载广告的物理地点。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "城市建筑的墙体成为新的公共展示空间"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u06",
+     "name": "剧场海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被印制、可张贴、可观看的印刷品，原文述其用多种字型印出各种字体。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "剧场海报尤其如此，它们使用多种字型印制出各种字体"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u07",
+     "name": "弗雷德里克·沃克（Frederick Walker，1840—1875 年）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，为《白衣女郎》改编剧绘制宣传画，并被视为海报新艺术形式的例外。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "克·沃克（Frederick Walker，1840—1875 年)是一个例外"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u08",
+     "name": "《白衣女郎》改编剧宣传画（图 9.09）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "沃克绘制、后经他人制作木刻雕版的宣传画，被制作、可观看，图 9.09 有图证。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "《白衣女郎》(TheWoman in White)改编剧绘制的宣传画"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u09",
+     "name": "皇家学院（Royal Academy）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文以「皇家学院艺术家」指称创作者所属的艺术机构，机构身份明确。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "这是第一份由皇家学院（Royal Academy）艺术家创作的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u10",
+     "name": "皮尔斯肥皂（PearsSoap）公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "购置绘画、制作并登载广告的商业企业，有公司名与明确行为陈述。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "皮尔斯肥皂（PearsSoap）公司就是这种保守做法的典型代表"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u11",
+     "name": "约翰·埃弗雷特·米莱斯爵士（Sir JohnEverett Millais）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，皮尔斯公司从其处购得绘画，图 9.10 图注亦把海报归于其名下。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "约翰·埃弗雷特·米莱斯爵士(Sir JohnEverett Millais)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u12",
+     "name": "《泡泡》（Bubbles）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有标题的绘画，画小男孩吹肥皂泡，被购买并加上公司名制成海报。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "绘画《泡泡》（Bubbles)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u13",
+     "name": "《伦敦新闻画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "刊名明确，是刊登皮尔斯广告的周刊出版物；图注记其第一期日期。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "登载于《伦敦新闻画报》上"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u14",
+     "name": "W.P. 弗里斯（WP. Frith）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，学院派画家，《新连衣裙》为其所作。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "W.P. 弗里斯（WP. Frith)的学院派画作"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u15",
+     "name": "《新连衣裙》(The NewFrock)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有标题的学院派绘画，描绘女孩炫耀新衣，后被改作香皂广告。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "《新连衣裙》(The NewFrock)，它展示了一位年轻女孩"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u16",
+     "name": "沃特·凯恩（Walter Crane）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，活跃图书插画师，原文引述其对海报的贬评。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "沃特·凯恩（Walter Crane）是一名活跃的图书插画师"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u17",
+     "name": "贝格斯塔夫兄弟（Beggarstaff Brothers）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "两位学院派画家共用的署名，不是单一自然人；15 类无「创作组合」类，暂按人物登记并留边界疑点，故 pending。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "虽然贝格斯塔夫兄弟的设计并不是都能付诸印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u18",
+     "name": "威廉·尼古尔森（WilliamNicholson,1872—1949年)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，与内弟共同剪贴彩色形状创立简约海报风格。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "威廉·尼古尔森（WilliamNicholson,1872—1949年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u19",
+     "name": "詹姆斯·普莱德（James Pryde，1866—1941年)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "单个自然人，威廉·尼古尔森的内弟，与其共同创作海报。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "和他的内弟詹姆斯·普莱德(（James Pryde，1866—1941年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u20",
+     "name": "朗特里可可公司（Rowntree Cocoa)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1895 年有署名海报作品的公司，原文以「为……设计的海报」把它记为设计服务的客户方。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa)设计的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u21",
+     "name": "达德利·哈迪(Dudley Hardy, 1866—1922年)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人，其海报在伦敦街头更为常见，有明确比较陈述。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "达德利·哈迪(Dudley Hardy, 1866—1922年)设计的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch09-s14-u22",
+     "name": "朱尔斯·谢雷（Jules Chéret）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "单个自然人，法国海报设计师，原文称其设计更为流行。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "法国海报设计师朱尔斯·谢雷（Jules Chéret）的整脚设计"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch09-s14-r01",
+     "subject_uid": "ch09-s14-u01",
+     "predicate": "part_of",
+     "object_uid": "ch09-s14-u13",
+     "direction_basis": "「第一期」是刊物的单期，图注把期号与刊名并置，方向单期→刊物。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "《伦敦新闻画报》，第一期，1842年5月14日"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s14-r02",
+     "subject_uid": "ch09-s14-u04",
+     "predicate": "located_at",
+     "object_uid": "ch09-s14-u05",
+     "direction_basis": "原文「墙体成为新的公共展示空间上面放置了……广告海报」，海报是被放置物，方向海报→墙体。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "上面放置了木刻版、木刻雕版或平版印刷的广告海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s14-r03",
+     "subject_uid": "ch09-s14-u08",
+     "predicate": "illustrated_by",
+     "object_uid": "ch09-s14-u07",
+     "direction_basis": "原文「为……《白衣女郎》改编剧绘制的宣传画」，画为被绘制方，绘画者为沃克。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "《白衣女郎》(TheWoman in White)改编剧绘制的宣传画"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s14-r04",
+     "subject_uid": "ch09-s14-u15",
+     "predicate": "created_by",
+     "object_uid": "ch09-s14-u14",
+     "direction_basis": "原文「W.P. 弗里斯的学院派画作《新连衣裙》」，画作归于画家名下，方向作品→作者。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "W.P. 弗里斯（WP. Frith)的学院派画作"
+      }
+     ]
+    },
+    {
+     "rid": "ch09-s14-r05",
+     "subject_uid": "ch09-s14-u12",
+     "predicate": null,
+     "object_uid": "ch09-s14-u11",
+     "direction_basis": "原文「从……米莱斯……那里购买了-幅……绘画《泡泡》」，米莱斯是画作来源方，方向来源→画作。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "那里购买了-幅内容感性的绘画《泡泡》"
+      }
+     ],
+     "predicate_gap_note": "原文只说皮尔斯公司「从米莱斯那里购买了」《泡泡》，受控表无「购自／来源」谓词；不硬塞 created_by（购买不等于创作），故留空谓词。"
+    },
+    {
+     "rid": "ch09-s14-r06",
+     "subject_uid": "ch09-s14-u18",
+     "predicate": "associated_person",
+     "object_uid": "ch09-s14-u19",
+     "direction_basis": "原文以威廉·尼古尔森为主语，续称「和他的内弟詹姆斯·普莱德」，方向前者的关联指向后者。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "威廉·尼古尔森（WilliamNicholson,1872—1949年)"
+      },
+      {
+       "line": 239,
+       "quote": "和他的内弟詹姆斯·普莱德"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch09-s14-f01",
+     "caption_no": "9.07",
+     "caption_line": 219,
+     "caption_quote": "图9.07：《伦敦新闻画报》，第一期，1842年5月14日，星期六。",
+     "image": "images/f61d43ddffc502cc456f41ef31479894eb52c82af761a2fb6ad8bdb8afd3bb01.jpg",
+     "shows": "图注指明这是《伦敦新闻画报》1842 年 5 月 14 日第一期；L215 的英文城市火灾报道即该期内容，图证支撑创刊号与火灾报道的登记。",
+     "linked_uids": [
+      "ch09-s14-u01",
+      "ch09-s14-u13"
+     ]
+    },
+    {
+     "fid": "ch09-s14-f02",
+     "caption_no": "9.08",
+     "caption_line": 226,
+     "caption_quote": "图 9.08：皇家木偶剧院，海报，1854 年。版权信息：Victoria and Albert Museum， London",
+     "image": "images/c85c9f1b4b5d0b1c9b9e41b2267efafd61d60e54fc9f96bf8ca29f77231a5c9a.jpg",
+     "shows": "皇家木偶剧院海报（1854 年），图证支撑 L223「剧场海报尤其如此，它们使用多种字型印制出各种字体」的陈述。",
+     "linked_uids": [
+      "ch09-s14-u06"
+     ]
+    },
+    {
+     "fid": "ch09-s14-f03",
+     "caption_no": "9.09",
+     "caption_line": 230,
+     "caption_quote": "图9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871年。",
+     "image": "images/d738e007dd15018330f98c6a1cc53180cb4eed3a0c8f028ca59ca942c0345dc0.jpg",
+     "shows": "沃克为《白衣女郎》改编剧绘制的木刻雕版海报（1871 年），图证支撑 L233「第一份由皇家学院艺术家创作的海报」。",
+     "linked_uids": [
+      "ch09-s14-u07",
+      "ch09-s14-u08",
+      "ch09-s14-u09"
+     ]
+    },
+    {
+     "fid": "ch09-s14-f04",
+     "caption_no": "9.10",
+     "caption_line": 242,
+     "caption_quote": "图9.10：约翰·埃弗雷特·米莱斯，《皮尔斯公司的肥皂》，海报，1888 年。版权信息：Victoria and Albert Museum， London",
+     "image": "images/ce555d5ac3fbdb1f8be2f3fb74c4dc3b490c63e8600371d2198205e98d00d89e.jpg",
+     "shows": "米莱斯《泡泡》被皮尔斯肥皂公司加上公司名制成的海报（1888 年），图证支撑 L235「将公司名添加上去制成宣传海报」。",
+     "linked_uids": [
+      "ch09-s14-u10",
+      "ch09-s14-u11",
+      "ch09-s14-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "ocr_heading",
+     "note": "标题「DESTRUTION OF THR CITY OF HAMBUBOD DY FIRE」是 OCR 乱码（DESTRUTION／THR／HAMBUBOD／DY 均为错认），但 L215 英文报道虽残损仍可辨为一场城市大火的报道；故不据错字建真实专名，火灾与城市只作 pending 记录。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "ve imueaae coutagralias wbich tauk plar"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "标题与 L215 英文火灾报道相合，但 L221—L239 五段讲的都是海报、广告与艺术家，正文主体与标题不符，疑为影印页与正文子节串行或错划；按工作单 span 照读，不重排。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "城市建筑的墙体成为新的公共展示空间"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L215 英文 OCR 错字满篇（Goneral Steao Narigation、nemed Cahco、Iansburgh、Si. Nicholas Churob），人名地名不可据以建真实专名；中文段亦有 L223→L233 断句「弗雷德里／克·沃克」与「购买了-幅」等残损。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "nemed Cahco, s eigar Diemufseheer"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "皮尔斯公司购画一事的原文只写「从……那里购买了」，没有「创作／绘制」断言；受控表无「购自」谓词，故 r05 用 null 并说明，不把来源硬塞成 created_by。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "那里购买了-幅内容感性的绘画《泡泡》"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「贝格斯塔夫兄弟」是威廉·尼古尔森与詹姆斯·普莱德两人共用的创作署名，并非单一自然人或公司；15 类里没有「创作组合」类，暂按人物登记为 pending，不拆成两个同名对象。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "虽然贝格斯塔夫兄弟的设计并不是都能付诸印刷"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

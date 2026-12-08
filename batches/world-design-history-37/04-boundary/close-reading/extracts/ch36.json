@@ -1,0 +1,8426 @@
+{
+ "chapter": "ch36",
+ "label": "第36章亚洲：日本",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第36章亚洲：日本/full.md",
+ "source_sha256": "8441e1febde3807bcfc374610949e45c976964154ff83310b9a10d789751c417",
+ "read_mode": "逐小节精读：按工作单 14 个小节逐字读完 text 每一行，逐节建立知识元、节内关系、图证与边界疑点；不读 full.md，不跨节建边。",
+ "sections": [
+  {
+   "sid": "ch36-s01",
+   "title": "简介",
+   "heading_line": 5,
+   "span": [
+    5,
+    18
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s01-u01",
+     "name": "明治时代",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文给出起止年代（1868—1912）与所指时代。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "从1868年到1912年明治天皇逝世的明治时代"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u02",
+     "name": "甲午中日战争",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性战争，有起止年代1894—1895与交战方。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "1894年至1895年的甲午中日战争"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u03",
+     "name": "日俄战争",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性战争，有起止年代1904—1905。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "1904年至1905年的日俄战争"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u04",
+     "name": "日本",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有国家政策与对外战争陈述的政治实体。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "日本都是唯一拥有工业化政策的亚洲国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u05",
+     "name": "大正时代",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文给出1912—1926的起止年代。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "大正时代（The Taisho era）从1912年开始到1926年结束"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u06",
+     "name": "现代男孩（mobo）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "社会群体称谓，原文给出定义式描述；15类无社会角色类，暂按术语。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "被称为现代男孩（mobo）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u07",
+     "name": "现代女孩（moga）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由「他们的女朋友」定义的社会称谓，类型边界同现代男孩。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "他们的女朋友被称为现代女孩（moga）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u08",
+     "name": "关东大地震",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份1923与灾难后果的一次性事件。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1923年的关东大地震"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u09",
+     "name": "日本共产党",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有成立年份1922、被解散与受革命刺激的政党机构。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1922年日本共产党的成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u10",
+     "name": "布尔什维克革命",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份1917并产生刺激的国外政治事件。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1917年的布尔什维克革命刺激了1922年日本共产党的成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u11",
+     "name": "财阀",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有成员企业、控制领域与垂直整合组织的商业集团。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "他们带领着财阀或者家族式大企业"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u12",
+     "name": "四大财阀（三井、三菱、住友、安田）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文点名四家具体集团，是财阀的具名实例。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "最初的“四大”财阀为三井、三菱、住友和安田"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u13",
+     "name": "欧美电器大公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "通用电气、西屋、西门子、AEG等具名企业，有消费市场陈述。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "诸如通用电气（GeneralElectric）、美国西屋（Westinghouse）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u14",
+     "name": "二十一条",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年日本对中国提出的具体外交要求。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "日本对中国提出了“二十一条”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u15",
+     "name": "昭和时代",
+     "type": "术语",
+     "type_id": "term",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文给出1926年年底起始与登基典礼。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "始于 1926 年年底裕仁天皇的登基典礼"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u16",
+     "name": "裕仁天皇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，有登基典礼陈述。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "裕仁天皇的登基典礼"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u17",
+     "name": "九一八事变",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年由日军制造并夺取中国东北控制权。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "1931年，日军制造了九一八事变"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u18",
+     "name": "日伪政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文称「建立」并赋予资源与市场角色，政权性质需谨慎。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "日本建立了“日伪政府”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u19",
+     "name": "大东亚共荣圈",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "1940年被「制定」的扩张构想，非实体机构。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "日本制定了“大东亚共荣圈”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u20",
+     "name": "珍珠港偷袭",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1941年一次性军事袭击事件。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "1941年偷袭了美国的珍珠港"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u21",
+     "name": "现代化重建计划",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "震后制定的道路、交通、公园与新住房计划。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "包括道路、交通、公园和新住房等方面的现代化重建计划"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s01-u22",
+     "name": "珍珠港",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可被袭击的具体地点，可说「在珍珠港」。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "1941年偷袭了美国的珍珠港"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s01-r01",
+     "subject_uid": "ch36-s01-u10",
+     "predicate": "influenced",
+     "object_uid": "ch36-s01-u09",
+     "direction_basis": "原文「布尔什维克革命刺激了1922年日本共产党的成立」，革命为施加影响方。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1917年的布尔什维克革命刺激了1922年日本共产党的成立"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s01-r02",
+     "subject_uid": "ch36-s01-u08",
+     "predicate": "influenced",
+     "object_uid": "ch36-s01-u21",
+     "direction_basis": "原文「迫使日本制定」，地震为原因方。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "也迫使日本制定了包括道路、交通、公园和新住房等方面的现代化重建计划"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s01-r03",
+     "subject_uid": "ch36-s01-u12",
+     "predicate": "instantiates",
+     "object_uid": "ch36-s01-u11",
+     "direction_basis": "「最初的四大财阀」列举具体集团，是财阀的实例。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "最初的“四大”财阀为三井、三菱、住友和安田"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s01-r04",
+     "subject_uid": "ch36-s01-u15",
+     "predicate": "successor_of",
+     "object_uid": "ch36-s01-u05",
+     "direction_basis": "昭和始于1926年年底，晚于大正1926年结束。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "昭和时代（The Showa era）始于 1926 年年底"
+      },
+      {
+       "line": 9,
+       "quote": "大正时代（The Taisho era）从1912年开始到1926年结束"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s01-r05",
+     "subject_uid": "ch36-s01-u17",
+     "predicate": null,
+     "object_uid": "ch36-s01-u18",
+     "direction_basis": "事变在1931年、政府次年建立；原文给出时间先后但无正式谓词。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "第二年，日本建立了“日伪政府”"
+      }
+     ],
+     "predicate_gap_note": "「事件之后建立政权」在67条正式谓词中无对应条目，不挪用 caused/related_to。"
+    },
+    {
+     "rid": "ch36-s01-r06",
+     "subject_uid": "ch36-s01-u02",
+     "predicate": "predecessor_of",
+     "object_uid": "ch36-s01-u03",
+     "direction_basis": "甲午战争1894—1895早于日俄战争1904—1905。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "1894年至1895年的甲午中日战争和1904年至1905年的日俄战争"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s01-r07",
+     "subject_uid": "ch36-s01-u20",
+     "predicate": "occurred_at",
+     "object_uid": "ch36-s01-u22",
+     "direction_basis": "原文「偷袭了美国的珍珠港」，袭击发生在珍珠港。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "1941年偷袭了美国的珍珠港"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「财阀或者家族式大企业」同时可作机构（有成员企业与整合结构）与家族（家族控制）读法，原文未裁决，故不代判。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "他们带领着财阀或者家族式大企业"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「现代男孩／现代女孩」是承担实质陈述的社会群体称谓，15类无「社会角色／群体」类型，只能按术语处理。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "被称为现代男孩（mobo）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "九一八事变后建立日伪政府，只有时间先后与掠夺延续，无 caused_by／founded_after 等正式谓词，故记缺口。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "第二年，日本建立了“日伪政府”"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L15 句末「大正时」与 L17 开头「783 代改革」跨页断开，页码「783」插入句中，精读卡保留原文不补字。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "783 代改革与西化的开明风气"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空；明治—昭和的战争、地震、财阀等均无图证，图像层信息缺失。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "1941年偷袭了美国的珍珠港"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s02",
+   "title": "发展设计的策略",
+   "heading_line": 19,
+   "span": [
+    19,
+    28
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s02-u01",
+     "name": "提高出口产品质量战略",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文明确为向工业化国家转变的战略。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "以提高出口产品的质量来作为向工业化国家转变的战略"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u02",
+     "name": "农业部和商业部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1881年成立、制定出口策略并发起展览的政府部门。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "1881年成立的农业部和商业部"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u03",
+     "name": "E. W.戈德温",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国设计师，在日本出口品中发现复古装饰。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "英国设计师E. W.戈德温(E. W.Godwin)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u04",
+     "name": "克里斯多佛·德雷瑟",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可与戈德温并列的具名英国设计师。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "克里斯多佛·德雷瑟（Christopher Dresser）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u05",
+     "name": "日本馆（1893芝加哥、1900巴黎）",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "以展馆形式出现，兼有展览活动含义；物理展馆读法取建筑。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "1893年芝加哥世界博览会和1900年的巴黎世界博览会上的日本馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u06",
+     "name": "日本传统工艺品（漆器、陶瓷）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的工艺品，有市场下行陈述。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "诸如漆器和陶瓷这类的日本传统工艺品市场开始走下坡路"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u07",
+     "name": "MakinoNobuaki",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：部长，提出市场化提案。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "农业部和商业部部长MakinoNobuaki（1861—1949）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u08",
+     "name": "东京高等工艺美院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "两教授提交提案的教育机构。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "东京高等工艺美院的两位教授提交了提案"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u09",
+     "name": "加快日本工业品市场化的提案",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名提案，含多项建议，属文献形态。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "提出了一项加快日本工业品市场化的提案"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u10",
+     "name": "外交部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被建议设立工艺品局的既有政府部门。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在外交部设立一个官方工艺品局"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u11",
+     "name": "官方工艺品局",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "提案建议在外交部设立的机构。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在外交部设立一个官方工艺品局"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u12",
+     "name": "工艺品展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "提案建议开设的展览活动。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "开设工艺品展览并设立优秀设计奖"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u13",
+     "name": "优秀设计奖",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "提案建议设立的奖项活动。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "开设工艺品展览并设立优秀设计奖"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u14",
+     "name": "工艺品博物馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "提案建议建立、展出日本与世界工艺品的机构。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "建立工艺品博物馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u15",
+     "name": "诺滕（Noten）年度展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1913年创办、多次改名并办到1939年的年度展览。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "创办了一个简称为诺滕（Noten）的年度展览"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u16",
+     "name": "欧洲复兴时期的复古装饰",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被日本出口商品采用的设计风格观念。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "一种很受欢迎的欧洲复兴时期的复古装饰"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u17",
+     "name": "重工业与军事产品优先政策",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "明治管理者的关注重点陈述。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "将关注重点放在重工业制造和军事产品及军事辅助产品的创造上"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u18",
+     "name": "新兴中产阶级",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "以阶层称谓出现，15类无社会阶层类型，暂按弥散人群处理。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "一个新兴的中产阶级开始探索"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s02-u19",
+     "name": "新型生活方式",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由西方与日本文化来源构成、被中产阶级探索的生活方式。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "一种潜在的新型生活方式"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s02-r01",
+     "subject_uid": "ch36-s02-u09",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s02-u07",
+     "direction_basis": "原文以部长为主语「提出」，提案为被提出对象。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "提出了一项加快日本工业品市场化的提案"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s02-r02",
+     "subject_uid": "ch36-s02-u11",
+     "predicate": "part_of",
+     "object_uid": "ch36-s02-u10",
+     "direction_basis": "原文「在外交部设立」，局隶属于外交部。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "在外交部设立一个官方工艺品局"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s02-r03",
+     "subject_uid": "ch36-s02-u05",
+     "predicate": "instantiates",
+     "object_uid": "ch36-s02-u16",
+     "direction_basis": "日本馆以该复古装饰形式显示东方形象。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "日本馆都是以这种形式作为设计风格来显示日本的东方形象"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s02-r04",
+     "subject_uid": "ch36-s02-u15",
+     "predicate": "operated_by",
+     "object_uid": "ch36-s02-u02",
+     "direction_basis": "展览由农业部和商业部创办。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "农业部和商业部创办了一个简称为诺滕（Noten）的年度展览"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s02-r05",
+     "subject_uid": "ch36-s02-u09",
+     "predicate": "contains",
+     "object_uid": "ch36-s02-u11",
+     "direction_basis": "提案建议中明确列出设立工艺品局。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "其中包含了一系列有效建议，包括：在外交部设立一个官方工艺品局"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s02-r06",
+     "subject_uid": "ch36-s02-u09",
+     "predicate": "contains",
+     "object_uid": "ch36-s02-u12",
+     "direction_basis": "同上，展览为提案建议内容之一。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "开设工艺品展览并设立优秀设计奖"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s02-r07",
+     "subject_uid": "ch36-s02-u09",
+     "predicate": "contains",
+     "object_uid": "ch36-s02-u14",
+     "direction_basis": "同上，博物馆为提案建议内容之一。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "建立工艺品博物馆，展出日本和世界其他地区的工艺品"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「许多官员和商人，特别是中小型企业的经营者，都以自己的设计来替代专业设计」属职业身份判断，15类无角色类可承接。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "都以自己的设计来替代专业设计"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「日本馆」既可指物理展馆（建筑）又可指参展活动（事件）；原文未指明，取展馆读法并记疑点。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "世界博览会上的日本馆"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「中产阶级探索新型生活方式」是探索／追寻关系，67条谓词无对应条目，不硬塞 related_to。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "一个新兴的中产阶级开始探索"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「初期，它们最成功的战略就是将西方消费市场定位为商业目标」是作者评价，未给出衡量口径，保留原文不断言为事实。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "初期，它们最成功的战略就是将西方消费市场定位为商业目标"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空；世博会日本馆、诺滕展览与工艺品均无图证。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "诺滕（Noten）的年度展览"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s03",
+   "title": "法国的影响",
+   "heading_line": 29,
+   "span": [
+    29,
+    40
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s03-u01",
+     "name": "板古波山（Itaya Hazan）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个工艺师，有生卒年与借用新式艺术风格的陈述。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "板古波山(Itaya Hazan，1872—1963)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u02",
+     "name": "福田正一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到评论家、编辑、设计教育者，组织展览。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "福田正一(Fukuchi Mataichi,1862—1909)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u03",
+     "name": "新式艺术风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文作为艺术风格名反复出现并被展览、展出。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "使用了一些新式艺术风格元素"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u04",
+     "name": "新式艺术风格的日本展览（1901）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1901年由福田正一组织的一次性展览。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "组织了新式艺术风格的日本展览"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u05",
+     "name": "大阪第五届全国工业展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1903年具名展览，有展品类别陈述。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "大阪第五届全国工业展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u06",
+     "name": "菅原（SugawaraSeizo）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到漆器工艺师，有移居巴黎与创作陈述。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "漆器工艺师菅原(SugawaraSeizo)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u07",
+     "name": "艾琳·格瑞",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到具名教授，参与漆技术用于法国家具。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "艾琳·格瑞(Eileen Gray)教授"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u08",
+     "name": "让·杜南",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到法国装饰艺术家，与山崎结识。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "让·杜南（Jean Dunand）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u09",
+     "name": "1925年艺术博览会日本馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有展馆设计描述（木质房子、竹与喷漆家具）。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "1925年艺术博览会上的日本馆展馆设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u10",
+     "name": "巴黎新现代风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文作为风格名称，被日本馆设计诠释。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "巴黎新现代风格的设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u11",
+     "name": "津田信夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到东京美术学校教授，成立无相并推广现代主义。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "津田信夫(Tsuda Shinobu, 1875—1946)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u12",
+     "name": "东京美术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "津田信夫任教授的具名学校。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "东京美术学校（Bijutsu Gakko）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u13",
+     "name": "无相（Mukei）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "1926年成立的团体，兼有风格运动含义；取团体读法。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "在1926年成立了一个团体称之为无相（Mukei）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u14",
+     "name": "高村丰周",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到金属工艺师，为无相主要成员。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "高村丰周（Takamura Toyochika,18901972)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u15",
+     "name": "内藤春治",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到金属工艺师，有青铜挂钟作品。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "内藤春治(Naito Haruji，18951979)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u16",
+     "name": "山崎（Yamazaki Kakutaro）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到漆器艺术家，有巴黎学习与木盒作品。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "漆器艺术家山崎(Yamazaki Kakutaro,18991984)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u17",
+     "name": "松田冈",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到工艺师，后任并木艺术总监。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "松田冈(Matsuda Gonroku， 1896—1986)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u18",
+     "name": "山崎木盒（1934）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看，有风格化树叶与森林色彩陈述。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "1934年山崎的木盒作品"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u19",
+     "name": "插花建筑（高村金属花瓶）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名金属花瓶，被艺术家称为「插花建筑」。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "该作品被艺术家们称为“插花建筑”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u20",
+     "name": "内藤青铜挂钟（1927）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927年制造的具名器物，有形状组合陈述。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "1927年内藤春治制造的青铜挂钟"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u21",
+     "name": "照国丸、靖国丸海轮装饰",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为两艘日本海轮制作的喷漆装饰。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "大型日本海轮装饰—照国丸（Terukuni-maru）和靖国丸（Yasukuni-maru）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u22",
+     "name": "并木（Namiki）制造公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1918年成立、生产漆艺钢笔的公司。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "并木（Namiki）制造公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u23",
+     "name": "南野之郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到工程师，研发金笔尖与钛合金笔体。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "创立者南野之郎（19981954)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u24",
+     "name": "莳绘技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的具体装饰工序：湿漆上撒金属粉后晾干。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "特点是采用了莳绘技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u25",
+     "name": "并木漆艺钢笔",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看，1926—1949仅产400支。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "他开发了一系列漆艺钢笔"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u26",
+     "name": "艾尔弗雷德·登喜路公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "伦敦具名公司，与并木签署分销协议。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "伦敦的艾尔弗雷德·登喜路公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u27",
+     "name": "飞行员制笔公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1938年并木改名后的公司名。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "并木更改了公司名称为飞行员制笔公司（Pilot Pen Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u28",
+     "name": "三越百货公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "引入法国艺术展并销售装饰风格家具的百货公司。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "以三越百货公司为例"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u29",
+     "name": "法国艺术展（1928）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年三越举办的一次性展览。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "1928年在那里举办了法国艺术展（FuransuBijutsu Tenrankai）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u30",
+     "name": "梶田惠",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，其桌椅设计受法国装饰启发。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "设计师梶田惠（Kajita Megumi，1890—1948）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s03-u31",
+     "name": "《日本建筑师》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名期刊，刊载桌椅照片。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "1982年发行的《日本建筑师》（Nippon Architect）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s03-r01",
+     "subject_uid": "ch36-s03-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s03-u02",
+     "direction_basis": "原文以福田为主语「组织了」展览。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "组织了新式艺术风格的日本展览"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r02",
+     "subject_uid": "ch36-s03-u09",
+     "predicate": "instantiates",
+     "object_uid": "ch36-s03-u10",
+     "direction_basis": "日本馆设计「处处诠释着」巴黎新现代风格。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r03",
+     "subject_uid": "ch36-s03-u13",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s03-u11",
+     "direction_basis": "原文「在1926年成立了一个团体称之为无相」，津田为发起人。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "返回日本后，他开始推广现代主义风格"
+      },
+      {
+       "line": 35,
+       "quote": "在1926年成立了一个团体称之为无相（Mukei）"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r04",
+     "subject_uid": "ch36-s03-u14",
+     "predicate": "member_of",
+     "object_uid": "ch36-s03-u13",
+     "direction_basis": "原文「其中的主要成员是高村丰周」。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "其中的主要成员是高村丰周"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r05",
+     "subject_uid": "ch36-s03-u18",
+     "predicate": "created_by",
+     "object_uid": "ch36-s03-u16",
+     "direction_basis": "「1934年山崎的木盒作品」，创作者在先。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "1934年山崎的木盒作品"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r06",
+     "subject_uid": "ch36-s03-u19",
+     "predicate": "created_by",
+     "object_uid": "ch36-s03-u14",
+     "direction_basis": "「高村丰周的金属花瓶的设计」。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "高村丰周的金属花瓶的设计中很明显地得到体现"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r07",
+     "subject_uid": "ch36-s03-u20",
+     "predicate": "created_by",
+     "object_uid": "ch36-s03-u15",
+     "direction_basis": "「内藤春治制造的青铜挂钟」。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "1927年内藤春治制造的青铜挂钟"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r08",
+     "subject_uid": "ch36-s03-u25",
+     "predicate": "uses_procedure",
+     "object_uid": "ch36-s03-u24",
+     "direction_basis": "并木钢笔「采用了莳绘技术」，笔为工序使用方。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "特点是采用了莳绘技术"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r09",
+     "subject_uid": "ch36-s03-u29",
+     "predicate": "hosted_by",
+     "object_uid": "ch36-s03-u28",
+     "direction_basis": "展览在三越百货举办。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "1928年在那里举办了法国艺术展（FuransuBijutsu Tenrankai）"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s03-r10",
+     "subject_uid": "ch36-s03-u31",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s03-u10",
+     "direction_basis": "原文说梶田惠的设计「从法国装饰中得到的启发」。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "体现设计师梶田惠（Kajita Megumi，1890—1948）从法国装饰中得到的启发"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「无相」既是有成员、有成立年份的团体（机构），又是主张现代风格的群体（文化）；原文未裁决，故 pending。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "在1926年成立了一个团体称之为无相（Mukei）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「艺术总监」是关键身份陈述，15类无职业／角色类型，只能落在描述与关系里。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "并成为并木（Namiki）制造公司的艺术总监"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "多位工艺师生卒年缺连接号（如「18901972」「18951979」「19981954」），转写残缺，不补字。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "高村丰周（Takamura Toyochika,18901972)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "《日本建筑师》发行年写作「1982年」，与所叙1928年展览语境不合，照录原文不代改。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "1982年发行的《日本建筑师》（Nippon Architect）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「山崎确实在巴黎学习过欧洲设计，在那里他结识了让·杜南」为 retrospect 叙述，未给出材料来源。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "在那里他结识了让·杜南（Jean Dunand）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s04",
+   "title": "工业合理化运动",
+   "heading_line": 41,
+   "span": [
+    41,
+    84
+   ],
+   "read": {
+    "paragraphs_read": 19,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s04-u01",
+     "name": "农林部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1925年农商部拆分后承接农业职务的新部门。",
+     "evidence": [
+      {
+       "line": 43,
+       "quote": "新成立的农林部"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u02",
+     "name": "商工部（MCI）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "承接商业事务、设立多个委员会与研究所的部门。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "交给了商工部（MCI）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u03",
+     "name": "吉野信次",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到官员，主管工业航空局并推动合理化。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "吉野信次（YoshinoShinji，1888—1971）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u04",
+     "name": "国内产品促进委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年成立，意在进口替代。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "商工部成立了国内产品促进委员会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u05",
+     "name": "商工部评议委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "吉野推动成立，为经济问题提供建议。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "吉野信次推进了商工部评议委员会的成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u06",
+     "name": "工业合理化",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由国外效率战略引进的概念，有来源陈述。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "为日本丁业引进了工业合理化的概念"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u07",
+     "name": "弗雷德里克·温斯洛·泰勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到美国效率战略来源人物。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "美国弗雷德里克·温斯洛·泰勒"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u08",
+     "name": "亨利·福特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到美国高效战略来源人物。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "亨利·福特的高效战略"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u09",
+     "name": "工业艺术研究所（LARI）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年成立，有材料、活动、出版与迁移陈述。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "商工部成立了工业艺术研究所（LARI）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u10",
+     "name": "仙台市",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "研究所最初所在地，可说「在仙台市之内」。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "工业艺术研究所最初成立于日本北部城市仙台市"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u11",
+     "name": "国井喜太郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到研究所部长，提出「工业艺术」命名。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "机构部长国井喜太郎（KunniKitaro，1883—1967）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u12",
+     "name": "《工业艺术指南》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年出版的具名出版物，后改月刊。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "1932年，研究所出版了名为《工业艺术指南》的出版物"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u13",
+     "name": "《工业艺术新闻》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由《工业艺术指南》改名的月刊杂志。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "后改为《工业艺术新闻》的月刊杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u14",
+     "name": "《皇家工艺》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "皇家工艺协会组织出版的具名刊物。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "皇家工艺协会组织出版的《皇家工艺》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u15",
+     "name": "东京高等艺术与技术大学",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1922年成立、培养设计师的具名学校。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "该学校成立于1922年，由政府出资赞助"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u16",
+     "name": "布鲁诺·陶特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到德国建筑师，1933年任研究所设计顾问。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "德国建筑师布鲁诺·陶特"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u17",
+     "name": "《高山建筑》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "陶特1919年描述空想主义社区的著作。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "正如1919年他在《高山建筑》中所描述的一样"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u18",
+     "name": "桂离宫",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "17世纪建筑，被陶特称为日本设计敏锐视觉的象征。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "称赞17世纪的桂离宫是日本设计敏锐视觉的象征"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u19",
+     "name": "《日本的居所与人》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "陶特1937年发表的文章/著作。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "1937年，他在日本建筑学上发表《日本的居所与人》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u20",
+     "name": "井上福一郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到工坊主，陶特为其进行大量创作。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "井上福一郎（Inoue Fusaichiro,18981993）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u21",
+     "name": "陶特设计的台灯",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看，复刻包豪斯金属工坊台灯。",
+     "evidence": [
+      {
+       "line": 59,
+       "quote": "其中有一架台灯高度复刻了1924年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u22",
+     "name": "小暮穰一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到教授，参与工业合理化并著书。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "小暮穰一（1882—1943）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u23",
+     "name": "森谷延雄",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到教授，游历欧美并成立工作室。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "森谷延雄（1893—1927）教授"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u24",
+     "name": "《家具设计与制造》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "小暮编著的具名出版物，提出家具设计革新。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "小暮编著的《家具设计与制造》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u25",
+     "name": "生活促进同盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由内务委员会推广、承担住宅与室内革新使命的组织。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "生活促进同盟肩负着对住宅设计和室内设计革新的使命"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u26",
+     "name": "克里斯丁·弗雷德雷克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到美国改革家，其家务共享主张被引用。",
+     "evidence": [
+      {
+       "line": 63,
+       "quote": "美国改革家克里斯丁·弗雷德雷克"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u27",
+     "name": "基诺美莎（Kinome-sha）工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927年由森谷与三名搭档成立，设计中价位量产家具。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "成立了基诺美莎（Kinome-sha）工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u28",
+     "name": "藏田周忠",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到室内设计教授，成立形而工坊。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "室内设计教授藏田周忠（Kurata Chitata，1895—1966）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u29",
+     "name": "形而工坊（KeijiKobo）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年成立、1940年解散的设计工作室。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "成立了一个新的设计工作室，名为形而工坊（KeijiKobo）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u30",
+     "name": "《主妇手册》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名畅销女性杂志，用于推广邮购标准化家具。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u31",
+     "name": "丰口克平",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，形而工坊成员，设计亚麻座椅。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "学生丰口克平（Katsuhei）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u32",
+     "name": "伊娃（Eva）椅子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "布鲁诺·马特森设计的具名椅子，被用作影响参照。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "布鲁诺·马特森（Bruno Matthson）设计的伊娃(Eva）椅子"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u33",
+     "name": "中田真之介",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家和批评家，在《米佐》发表文章。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "艺术家和批判家中田真之介（NakataSadanosuke，1888—1970）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u34",
+     "name": "《米佐》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名艺术杂志，发表包豪斯相关文章。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "在艺术杂志《米佐》发表了一系列文章"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u35",
+     "name": "山胁岩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，图中蒙太奇照片的作者署名相关。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "建筑师兼三岛由纪夫的学生山胁岩（1898—1987）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u36",
+     "name": "山胁道子",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到纺织设计师，1930—1933加入包豪斯项目。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "纺织设计师山胁道子（19102000）夫妇"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u37",
+     "name": "新建筑工业艺术大学",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年川喜田开办的短期私人学校，1936年倒闭。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "名为新建筑工业艺术大学(Shin-kenchiku-Kogei-Gakuin)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u38",
+     "name": "川喜田七郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，基于包豪斯创校原则办学。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "设计师川喜田七郎（1902—1975）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u39",
+     "name": "野田佳一郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文中文名与括号内罗马字对应关系未说明，暂记 pending。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "野田佳一郎(Kamekura Yusaku， 1915—1997)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u40",
+     "name": "川本优子",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师记者，1954年开办桑泽设计研究所。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "川本优子(Kuwasawa Yoko，191C—1977）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u41",
+     "name": "桑泽设计研究所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "川本优子以包豪斯为模型开办的具名机构。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "开办了桑泽设计研究所"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u42",
+     "name": "《基础设计教育》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年出版的艺术与设计教育书籍，含包豪斯介绍。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "名为《基础设计教育》(KoseiKyoku Taikei)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u43",
+     "name": "竹由川",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到小学教师，与川喜田合著并将思想引入小学。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "小学教师竹由川(Takei Katsuo）（生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u44",
+     "name": "坂仓准三",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，受委派设计1937年日本馆。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "同年便委派建筑师坂仓准三"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u45",
+     "name": "1937年日本展馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为法国艺术与科技展设计的日本馆，有构造陈述。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "为在法国现代生活馆举行的艺术与科技展设计日本展馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u46",
+     "name": "勒·柯布西耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到建筑师，坂仓曾在其工作室任助手。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "勒·柯布西耶工作室担任助手"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s04-u47",
+     "name": "《德绍包豪斯的结束》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "蒙太奇照片，1932年，图36.01有图证。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "《德绍包豪斯的结束》，蒙太奇照片"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s04-r01",
+     "subject_uid": "ch36-s04-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u02",
+     "direction_basis": "原文「吉野信次推进了商工部评议委员会的成立」，人为推动方。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "吉野信次推进了商工部评议委员会的成立"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r02",
+     "subject_uid": "ch36-s04-u05",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u02",
+     "direction_basis": "评议委员会为商工部引进概念。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "该委员会建设性地为日本丁业引进了工业合理化的概念"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r03",
+     "subject_uid": "ch36-s04-u06",
+     "predicate": "derived_from",
+     "object_uid": "ch36-s04-u07",
+     "direction_basis": "「概念来自泰勒和福特的高效战略」，后者为来源。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "这个概念来自美国弗雷德里克·温斯洛·泰勒和亨利·福特的高效战略"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r04",
+     "subject_uid": "ch36-s04-u09",
+     "predicate": "located_at",
+     "object_uid": "ch36-s04-u10",
+     "direction_basis": "研究所最初成立于仙台市。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "工业艺术研究所最初成立于日本北部城市仙台市"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r05",
+     "subject_uid": "ch36-s04-u13",
+     "predicate": "successor_of",
+     "object_uid": "ch36-s04-u12",
+     "direction_basis": "《工业艺术新闻》为《工业艺术指南》改名后的月刊。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "后改为《工业艺术新闻》的月刊杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r06",
+     "subject_uid": "ch36-s04-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u09",
+     "direction_basis": "原文「工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问」。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r07",
+     "subject_uid": "ch36-s04-u18",
+     "predicate": null,
+     "object_uid": "ch36-s04-u16",
+     "direction_basis": "陶特称赞桂离宫，建筑为被称赞对象；无正式谓词。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "称赞17世纪的桂离宫是日本设计敏锐视觉的象征"
+      }
+     ],
+     "predicate_gap_note": "「称赞／评价」关系在67条谓词中无对应条目。"
+    },
+    {
+     "rid": "ch36-s04-r08",
+     "subject_uid": "ch36-s04-u27",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u23",
+     "direction_basis": "「成立了基诺美莎工作室」，森谷为发起人。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "1927年，他和三个搭档共同成立了基诺美莎（Kinome-sha）工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r09",
+     "subject_uid": "ch36-s04-u29",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u28",
+     "direction_basis": "「藏田周忠便成立了一个新的设计工作室」。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r10",
+     "subject_uid": "ch36-s04-u31",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s04-u32",
+     "direction_basis": "原文说丰口设计的亚麻座椅结合同年伊娃椅子的斯堪的纳维亚现代设计。",
+     "evidence": [
+      {
+       "line": 71,
+       "quote": "尤其是同年瑞典设计师布鲁诺·马特森（Bruno Matthson）设计的伊娃(Eva）椅子"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r11",
+     "subject_uid": "ch36-s04-u34",
+     "predicate": "contributed_by",
+     "object_uid": "ch36-s04-u33",
+     "direction_basis": "中田在《米佐》发表系列文章。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "在艺术杂志《米佐》发表了一系列文章"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r12",
+     "subject_uid": "ch36-s04-u37",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u38",
+     "direction_basis": "「设计师川喜田七郎在东京开办了个短期的私人学校」。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "设计师川喜田七郎（1902—1975）在东京开办了个短期的私人学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r13",
+     "subject_uid": "ch36-s04-u41",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s04-u40",
+     "direction_basis": "川本优子开办桑泽设计研究所。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "开办了桑泽设计研究所"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r14",
+     "subject_uid": "ch36-s04-u42",
+     "predicate": "authored_by",
+     "object_uid": "ch36-s04-u38",
+     "direction_basis": "川喜田与竹由川出版该书。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "川喜田七郎和小学教师竹由川(Takei Katsuo）（生卒不详）出版了艺术与设计教育的相关书籍"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s04-r15",
+     "subject_uid": "ch36-s04-u45",
+     "predicate": "created_by",
+     "object_uid": "ch36-s04-u44",
+     "direction_basis": "坂仓受委派设计日本展馆。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "同年便委派建筑师坂仓准三"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s04-f01",
+     "caption_no": "36.01",
+     "caption_line": 78,
+     "caption_quote": "图 36.01：山崎(Yamawaki Iwao)，《德绍包豪斯的结束》，蒙太奇照片，1932年。",
+     "image": "images/fa329ad9c73287aa7392f717fe1e96926888213d5c2a6926e6c29e30e5fcdf9f.jpg",
+     "shows": "德绍包豪斯结束的蒙太奇照片，对应山胁夫妇与包豪斯关联的正文陈述。",
+     "linked_uids": [
+      "ch36-s04-u35",
+      "ch36-s04-u36",
+      "ch36-s04-u47"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "图注写「山崎(Yamawaki Iwao)」，正文写「山胁岩（1898—1987）」与「山胁道子」；同一罗马字对应不同中文译名，不代判。",
+     "evidence": [
+      {
+       "line": 78,
+       "quote": "图 36.01：山崎(Yamawaki Iwao)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「川本优子(Kuwasawa Yoko，191C—1977）」生年出现字母 C，属转写残缺。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "191C—1977"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「野田佳一郎(Kamekura Yusaku， 1915—1997)」中文名与括号罗马字对应关系本节未说明，故 pending。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "野田佳一郎(Kamekura Yusaku， 1915—1997)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「为日本丁业引进了工业合理化的概念」中「丁业」疑为「工业」误转，照录不补改。",
+     "evidence": [
+      {
+       "line": 47,
+       "quote": "为日本丁业引进了工业合理化的概念"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文明说「并没有明确的证据表明包豪斯对该工作室的具体影响」，故不建立包豪斯→形而工坊的直接影响边。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "并没有明确的证据表明包豪斯对该工作室的具体影响"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「设计顾问」「教授」「部长」等身份在本节承担关键陈述，15类无职业角色类型可承接。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "担任了数月的设计顾问"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s05",
+   "title": "生活方式改革和西式产品",
+   "heading_line": 85,
+   "span": [
+    85,
+    114
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s05-u01",
+     "name": "三越百货",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1673年成立的和服零售商，后发展成百货商场。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "东京的三越百货成立于1673年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u02",
+     "name": "巴黎好商佳（Bon Marche）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "巴黎具名商场，作为文化与商业融合的西方模式。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "巴黎好商佳(Bon Marche in Paris)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u03",
+     "name": "乔丹·桑迪",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到提出建议并作出解读的学者。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "根据乔丹·桑迪（Jordan Sand）的提议"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u04",
+     "name": "草井由一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到三越首位室内设计师，有任务与风格陈述。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "三越百货聘请草井由一（HayashiKohei，生卒不详）为其室内设计师"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u05",
+     "name": "驻巴黎日本大使馆室内设计",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计完成的室内项目，有「以日本风格设计」陈述。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "为驻巴黎的日本大使馆进行室内设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u06",
+     "name": "三越自主品牌家具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1910年起生产、以组合方式销售的家具。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "1910年，三越百货开始生产自主品牌的家具"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u07",
+     "name": "分裂主义风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "源自澳洲与德国、风靡年轻设计师的风格名称。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "一种基于澳洲和德国设计的分裂主义风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u08",
+     "name": "三越藤椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被销售、物美价廉的热销椅。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "三越百货销售的藤椅"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u09",
+     "name": "东京电灯公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "隶属通用电气、生产家居台灯的公司。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "隶属于美国通用电气公司的东京电灯公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u10",
+     "name": "通用电气",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "美国具名公司，其钨丝台灯专利到期影响市场。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "当通用电气于1927钨丝台灯专利到期后"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u11",
+     "name": "钨丝台灯专利",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名专利文献，1927年到期后市场进入者增加。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "钨丝台灯专利到期后"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u12",
+     "name": "东京燃气公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "推广燃气电饭锅与煤气炉的具名公司。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "东京燃气公司便开始推广燃气电饭锅"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u13",
+     "name": "燃气电饭锅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被推广销售的小家电，高效可负担。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "推广燃气电饭锅以及单烧嘴煤气炉"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u14",
+     "name": "克里斯丁·弗雷德里克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到美国效率改革倡导者。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "克里斯丁·弗雷德里克(Christine Frederick）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u15",
+     "name": "羽仁元子",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到日本女性效率倡导者与杂志出版商。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "羽仁元子(Hani Motoko, 1873—1957)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u16",
+     "name": "《女性指南》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名女性杂志，设邮购部门并提供工作台。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "著名女性畅读杂志《女性指南》的出版商"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u17",
+     "name": "“高效”活动（1917）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1917年由《女性指南》出台计划的一次性活动。",
+     "evidence": [
+      {
+       "line": 107,
+       "quote": "在1917年的“高效”活动中"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u18",
+     "name": "早川德次",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到收音机制造者，有生卒年与发明陈述。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "早川德次（1894—1980）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u19",
+     "name": "夏普-达因矿石收音机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "收音机为作品，但「夏普-达因」同时成为品牌名，指称边界不清。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "生产并出售了日本第一批矿石收音机"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u20",
+     "name": "夏普-达因33",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年具名收音机，有外壳与扬声器结构陈述。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "夏普-达因33则是早川德次的第一个具有艺术外观的收音机"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u21",
+     "name": "教育部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "政府主导力量，赞助展览并成立同盟。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "教育部作为政府的主导力量"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u22",
+     "name": "促进生活方式展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919年由教育部赞助的具名展览。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "教育部赞助了促进生活方式展（Seikatsu Kaizen-ten）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u23",
+     "name": "生活方式促进同盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919年成立、涉及住房服饰食物社交的组织。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "它成立了生活方式促进同盟"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u24",
+     "name": "“居家家具改革”报道",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年委员会发布的具名报道，含六大主题。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "委员会发布“居家家具改革”报道"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s05-u25",
+     "name": "藤原浩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文中文名与括号内罗马字对应关系未说明。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "历史学家藤原浩(Kashiwagi Hiroshi)指出"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s05-r01",
+     "subject_uid": "ch36-s05-u02",
+     "predicate": "influenced",
+     "object_uid": "ch36-s05-u01",
+     "direction_basis": "原文说三越受西方商场模式影响而发展。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "受到开创百货商场等西方商场模式的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r02",
+     "subject_uid": "ch36-s05-u04",
+     "predicate": "member_of",
+     "object_uid": "ch36-s05-u01",
+     "direction_basis": "三越聘请草井为其室内设计师。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "三越百货聘请草井由一（HayashiKohei，生卒不详）为其室内设计师"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r03",
+     "subject_uid": "ch36-s05-u05",
+     "predicate": "created_by",
+     "object_uid": "ch36-s05-u04",
+     "direction_basis": "「他以日本风格来设计大使馆」。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "他以日本风格来设计大使馆"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r04",
+     "subject_uid": "ch36-s05-u06",
+     "predicate": "created_by",
+     "object_uid": "ch36-s05-u01",
+     "direction_basis": "三越开始生产自主品牌家具。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "1910年，三越百货开始生产自主品牌的家具"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r05",
+     "subject_uid": "ch36-s05-u06",
+     "predicate": "instantiates",
+     "object_uid": "ch36-s05-u07",
+     "direction_basis": "家具竞赛中出现分裂主义风格摆件。",
+     "evidence": [
+      {
+       "line": 95,
+       "quote": "分裂主义风格的家具摆件出现了"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r06",
+     "subject_uid": "ch36-s05-u13",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s05-u12",
+     "direction_basis": "燃气公司推广燃气电饭锅，产品为被推广对象。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "东京燃气公司便开始推广燃气电饭锅"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r07",
+     "subject_uid": "ch36-s05-u16",
+     "predicate": "published_by",
+     "object_uid": "ch36-s05-u15",
+     "direction_basis": "羽仁元子是《女性指南》的出版商。",
+     "evidence": [
+      {
+       "line": 105,
+       "quote": "著名女性畅读杂志《女性指南》的出版商"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r08",
+     "subject_uid": "ch36-s05-u20",
+     "predicate": "created_by",
+     "object_uid": "ch36-s05-u18",
+     "direction_basis": "夏普-达因33为早川德次具名收音机。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "夏普-达因33则是早川德次的第一个具有艺术外观的收音机"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r09",
+     "subject_uid": "ch36-s05-u22",
+     "predicate": "supported_by",
+     "object_uid": "ch36-s05-u21",
+     "direction_basis": "展览受教育部赞助。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "教育部赞助了促进生活方式展（Seikatsu Kaizen-ten）"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s05-r10",
+     "subject_uid": "ch36-s05-u24",
+     "predicate": "published_by",
+     "object_uid": "ch36-s05-u23",
+     "direction_basis": "报道由生活方式促进同盟的委员会发布。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "委员会发布“居家家具改革”报道"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「夏普-达因」既指第一批矿石收音机，又成为「旗下产品的品牌名」；作品与品牌指称不清，故 pending。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "很快，夏普便成为其旗下产品的品牌名"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「正如桑迪所言，它们孕育了一个新的消费阶级」是学者的解释性判断，不是转写中可直接观察的事实。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "正如桑迪所言，它们孕育了一个新的消费阶级"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L97 末尾「尽管这些家」句子截断，后文另起新段；照录残句不补写。",
+     "evidence": [
+      {
+       "line": 97,
+       "quote": "尽管这些家"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「藤原浩(Kashiwagi Hiroshi)」中文名与罗马字对应本节未说明，故 pending。",
+     "evidence": [
+      {
+       "line": 113,
+       "quote": "历史学家藤原浩(Kashiwagi Hiroshi)指出"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空；三越家具、燃气电饭锅、夏普收音机等均无图证。",
+     "evidence": [
+      {
+       "line": 109,
+       "quote": "夏普-达因33则是早川德次的第一个具有艺术外观的收音机"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s06",
+   "title": "民间艺术和新兴民间艺术",
+   "heading_line": 115,
+   "span": [
+    115,
+    130
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s06-u01",
+     "name": "柳宗悦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到民间艺术理论倡导者，有收藏与定义陈述。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "由柳宗悦为首以及其他设计师"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u02",
+     "name": "民间艺术",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文解释构词并给出严格定义。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "日语中民间艺术是由两个汉字以及日语词缩写构成的"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u03",
+     "name": "威廉·莫里斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到英国思想家，被反复作为参照。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "类似于威廉·莫里斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u04",
+     "name": "约翰·拉斯金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到影响柳宗悦的英国思想家。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "莫里斯和约翰·拉斯金对柳宗悦"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u05",
+     "name": "佛学",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被柳宗悦与英国思想融合的价值观来源。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "将英国思想家的思想和价值观与佛学融合为一体"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u06",
+     "name": "韩国传统工艺",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "柳宗悦发展理论的初始研究对象。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "柳宗悦最初通过研究韩国传统工艺"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u07",
+     "name": "《乌有乡的消息》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名乌托邦小说，被用来类比前工业工艺品的美的享受。",
+     "evidence": [
+      {
+       "line": 119,
+       "quote": "莫里斯的乌托邦小说《乌有乡的消息》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u08",
+     "name": "松本健一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到陶工，出版传记并成立设计工作室。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "日本的陶工松本健一（1886—1963）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u09",
+     "name": "滨田庄司",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到陶工，参与早期民间艺术倡导。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "滨田庄司（1894—1978）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u10",
+     "name": "河井宽次郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到陶工，早期倡导者之一。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "河井宽次郎（1890—1966）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u11",
+     "name": "伯纳德·里奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到英国陶工，生卒年写作1997—1979需存疑。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "英国陶工伯纳德·里奇（1997—1979）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u12",
+     "name": "松本健一设计工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1914年依莫里斯公司模型在东京成立的具名工作室。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "松本健一在东京成立了自己的设计工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u13",
+     "name": "《工艺品工艺》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927年起发布文章后收录的具名书籍。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "并收录于书籍《工艺品工艺》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u14",
+     "name": "帝国博览会民间艺术展馆",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年为国内促进委员会设计的展馆，有建筑元素陈述。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "柳宗悦为博览会设计了一个民间艺术的展馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u15",
+     "name": "民间艺术工会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "京都成立、仿阿什比与罗斯金工会的组织。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "名为民间艺术工会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u16",
+     "name": "黑田龙秋",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到工会成员，设计桌椅。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "工会成员黑田龙秋（1904—1982）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u17",
+     "name": "新兴民间艺术",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年前后获支持的批量生产新手工制品观念。",
+     "evidence": [
+      {
+       "line": 127,
+       "quote": "新兴民间艺术品或批量生产新手工制品"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u18",
+     "name": "基姆·勃兰特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到呼吁关注阶级与性别基础的评论者。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "基姆·勃兰特呼吁公众"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u19",
+     "name": "大东亚共荣圈",
+     "type": "观念",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "本节作为军事凝聚力目标被提及，非实体机构。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "构建日本操控的统一亚洲或大东亚共荣圈"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s06-u20",
+     "name": "宅美、密苏泽、米纳托亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "东京新兴民间艺术销售的商场地点。",
+     "evidence": [
+      {
+       "line": 127,
+       "quote": "东京的宅美、密苏泽和米纳托亚"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s06-r01",
+     "subject_uid": "ch36-s06-u02",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s06-u01",
+     "direction_basis": "原文以柳宗悦为首推广民间艺术理论。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "由柳宗悦为首以及其他设计师则大力发展民间艺术理论"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s06-r02",
+     "subject_uid": "ch36-s06-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s06-u03",
+     "direction_basis": "原文说柳宗悦的兴趣类似于莫里斯。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "柳宗悦对民间艺术的兴趣在某种程度上类似于威廉·莫里斯"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s06-r03",
+     "subject_uid": "ch36-s06-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s06-u04",
+     "direction_basis": "原文「莫里斯和约翰·拉斯金对柳宗悦和日本的其他艺术家产生了深远的影响」。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "莫里斯和约翰·拉斯金对柳宗悦和日本的其他艺术家产生了深远的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s06-r04",
+     "subject_uid": "ch36-s06-u12",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s06-u08",
+     "direction_basis": "松本成立自己的工作坊。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "松本健一在东京成立了自己的设计工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s06-r05",
+     "subject_uid": "ch36-s06-u14",
+     "predicate": "created_by",
+     "object_uid": "ch36-s06-u01",
+     "direction_basis": "柳宗悦为博览会设计民间艺术展馆。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "柳宗悦为博览会设计了一个民间艺术的展馆"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s06-r06",
+     "subject_uid": "ch36-s06-u16",
+     "predicate": "member_of",
+     "object_uid": "ch36-s06-u15",
+     "direction_basis": "原文「工会成员黑田龙秋」。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "工会成员黑田龙秋（1904—1982）"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s06-r07",
+     "subject_uid": "ch36-s06-u17",
+     "predicate": null,
+     "object_uid": "ch36-s06-u19",
+     "direction_basis": "民间艺术被用作增强民族凝聚力、服务政治目标，67条谓词无「工具化于」条目。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "而是用于增强民族的凝聚力"
+      }
+     ],
+     "predicate_gap_note": "「观念被政治目标利用」没有正式谓词，不借用 related_to。"
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「民间艺术」既是被定义的术语，又指手工艺品整体（作品／文化）；原文以构词与定义为主，取术语并记两可。",
+     "evidence": [
+      {
+       "line": 117,
+       "quote": "日语中民间艺术是由两个汉字以及日语词缩写构成的"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「伯纳德·里奇（1997—1979）」生卒年倒置，转写疑误，照录不代改。",
+     "evidence": [
+      {
+       "line": 121,
+       "quote": "伯纳德·里奇（1997—1979）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「滨田庄司之所以采用瓷砖装饰客厅的墙壁，可能是受到莫里斯红房子的启迪」是作者的推测。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "可能是受到莫里斯红房子的启迪"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "新兴民间艺术被用于增强民族凝聚力并构建大东亚共荣圈，缺少「服务于政治目标」的正式谓词。",
+     "evidence": [
+      {
+       "line": 129,
+       "quote": "它不再是向特权阶级宣传一种新的城市生活方式"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空；民艺展馆、工会家具与新兴民艺品均无图证。",
+     "evidence": [
+      {
+       "line": 123,
+       "quote": "民间艺术的展馆"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s07",
+   "title": "重工业和交通",
+   "heading_line": 131,
+   "span": [
+    131,
+    186
+   ],
+   "read": {
+    "paragraphs_read": 27,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s07-u01",
+     "name": "东京大学",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "工程师主要受训于此，另有航空实验室。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "这些工程师主要受训于东京大学"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u02",
+     "name": "爱德华·里德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到英国海军建筑师，监管第一艘军舰构造。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "英国最著名的海军建筑师爱德华·里德（183C—1906）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u03",
+     "name": "吴市和长崎的海军造船业",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名造船地点，可说「在吴市和长崎之内」。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "位于吴市和长崎的海军造船业"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u04",
+     "name": "三菱集团",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "四大财阀之一，拥有造船业并设计战机。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "隶属于日本四大财阀之一的三菱集团"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u05",
+     "name": "日本邮船会社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1885年成立、垄断海洋班轮并建造浅间丸与龙田丸。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "于1885年成立的日本邮船会社合并了两大现存的船业公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u06",
+     "name": "浅间丸",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "世界级海洋班轮，1929年服役，有舱室与游泳池陈述。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "两大世界级的海洋班轮浅间丸，1929年开始服役"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u07",
+     "name": "龙田丸",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930年建成的海洋班轮。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "这两艘班轮均由三菱造船打造"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u08",
+     "name": "华林与吉洛（Waring & Gillow）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "伦敦家具制造商，为浅间丸打造餐厅和书室。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "华林与吉洛（Waring & Gillow）作为伦敦家具制造商"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u09",
+     "name": "川岛奥利莫诺",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "日本纺织企业，参与头等舱设计。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "川岛奥利莫诺（Kawashima Orimono）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u10",
+     "name": "中村顺平",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，为西石丸号打造现代艺术风味船舱。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "设计师中村顺平（1887—1997）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u11",
+     "name": "西石丸号",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年建成的客船，有混搭装饰陈述。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "1934年建成的客船西石丸号(Nishiki Maru）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u12",
+     "name": "《铁路国有法案》",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1906年出台的具名法案，改变铁路 ownership。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "1906年，日本出台《铁路国有法案》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u13",
+     "name": "理查德·弗朗西斯·特里维希克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到赴英籍车辆生产者，负责蒸汽火车生产。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "理查德·弗朗西斯·特里维希克（1850—1931）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u14",
+     "name": "“太平洋C51”引擎",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919—1928生产300多台，有锅炉与烟囱结构陈述。",
+     "evidence": [
+      {
+       "line": 151,
+       "quote": "“太平洋C51”作为当时最广泛运用的引擎"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u15",
+     "name": "亚洲特快列车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "满洲铁路的精简现代化列车设计。",
+     "evidence": [
+      {
+       "line": 153,
+       "quote": "在满洲选择精简的现代化亚洲特快列车设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u16",
+     "name": "北山冈介",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自行车技术员，设计第一辆汽车与田栗号。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "北山冈介（Uchiyama Komanosuke，生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u17",
+     "name": "田栗号",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被公认为日本第一辆汽油引擎汽车。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "1907年，他发明了田栗号"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u18",
+     "name": "桥本增治郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到发明家，发明DAT并在补助法下批量生产。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "桥本增治郎（18751944）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u19",
+     "name": "DAT",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名汽车型号，名称源于三位初创人员首字母。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "发明了双缸引擎汽车并命名为DAT"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u20",
+     "name": "军用车辆补助法",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1918年出台的具名法律，资助军用汽车和卡车。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "政府出台了军用车辆补助法"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u21",
+     "name": "威廉·R.戈勒姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到美国机械工程师，改造三轮汽车并任尼桑顾问。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "威廉·R.戈勒姆(WilliamR.Gorham，1888—1949)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u22",
+     "name": "达特之子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年面世的小型汽车，尼桑前身之一。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "1931年，“达特之子”在日本面世"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u23",
+     "name": "日本福特和日本通用汽车",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年在日本开办的美国分公司，引入流水线。",
+     "evidence": [
+      {
+       "line": 163,
+       "quote": "福特和通用汽车在日本开办了分公司日本福特和日本通用汽车"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u24",
+     "name": "汽车产业调查委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年商工部成立，提议卡车与中型车量产。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "日本商工部成立了汽车产业调查委员会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u25",
+     "name": "五十铃、尼桑和丰田",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "三大具名领军企业，有卡车/中型车分工陈述。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "三大企业五十铃、尼桑和丰田成为该领域的领军人物"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u26",
+     "name": "丰田喜一郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到丰田汽车部创立者，有生卒年。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "丰田喜一郎（1894—1952）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u27",
+     "name": "克劳斯勒“气流”",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被丰田喜一郎模仿的具名车型。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "他模仿克劳斯勒“气流”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u28",
+     "name": "丰田AA",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年为大众市场设计的车型，生产1400辆。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "为大众市场设计的第一辆汽车丰田AA"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u29",
+     "name": "《汽车制造企业法》",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年通过的具名法律，影响生产份额。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "在1936年通过了《汽车制造企业法》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u30",
+     "name": "二宫忠八",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计飞行器草图和模型的日本公民。",
+     "evidence": [
+      {
+       "line": 173,
+       "quote": "日本公民二宫忠八(1866—1936)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u31",
+     "name": "东京大学航空实验室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1918年建立，培养航空工程师。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "东京大学建立了航空实验室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u32",
+     "name": "中岛航空公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名航空企业，生产许可飞机。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "中岛航空公司和爱知飞机制造公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u33",
+     "name": "A5M克劳德战机与G3M内尔远程轰炸机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年三菱设计、1936年投产的两款具名飞机。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "1935年，三菱集团设计出了A5M克劳德战机和G3M内尔远程轰炸机"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u34",
+     "name": "日本航空运输公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年合并成立，后被培育为国家航空公司。",
+     "evidence": [
+      {
+       "line": 181,
+       "quote": "1928年，这些小公司合并成为一个新公司，名为日本航空运输公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u35",
+     "name": "道格拉斯DC2（AT-2）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年进口的具名商用飞机，后用于战争。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "开始从美国进口道格拉斯DC2"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u36",
+     "name": "尼桑",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1933年成立，由达特之子制造商与另一公司升级而来。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "成立于1933年的尼桑"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s07-u37",
+     "name": "第一辆蒸汽火车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1893年在神户设计制造，外形仿英国蒸汽火车。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "1893年，日本在神户设计并制造了第一辆蒸汽火车"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s07-r01",
+     "subject_uid": "ch36-s07-u03",
+     "predicate": "part_of",
+     "object_uid": "ch36-s07-u04",
+     "direction_basis": "「隶属于日本四大财阀之一的三菱集团」。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "隶属于日本四大财阀之一的三菱集团"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r02",
+     "subject_uid": "ch36-s07-u06",
+     "predicate": "created_by",
+     "object_uid": "ch36-s07-u05",
+     "direction_basis": "邮船会社着手设计建造浅间丸。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "公司着手于设计和建造两大世界级的海洋班轮浅间丸"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r03",
+     "subject_uid": "ch36-s07-u07",
+     "predicate": "created_by",
+     "object_uid": "ch36-s07-u04",
+     "direction_basis": "龙田丸由三菱造船打造、邮船会社建造。",
+     "evidence": [
+      {
+       "line": 143,
+       "quote": "这两艘班轮均由三菱造船打造"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r04",
+     "subject_uid": "ch36-s07-u06",
+     "predicate": "contributed_by",
+     "object_uid": "ch36-s07-u08",
+     "direction_basis": "伦敦家具制造商为浅间丸打造餐厅和书室。",
+     "evidence": [
+      {
+       "line": 145,
+       "quote": "以英国贵族风格为浅间丸号打造了一流的餐厅和书室"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r05",
+     "subject_uid": "ch36-s07-u11",
+     "predicate": "contributed_by",
+     "object_uid": "ch36-s07-u10",
+     "direction_basis": "中村为西石丸号打造船舱。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "打造了充满现代艺术风味的奢华船舱"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r06",
+     "subject_uid": "ch36-s07-u37",
+     "predicate": "created_by",
+     "object_uid": "ch36-s07-u13",
+     "direction_basis": "理查德负责包括蒸汽火车在内的车辆生产。",
+     "evidence": [
+      {
+       "line": 149,
+       "quote": "负责所有车辆的生产，其中也包括该蒸汽火车的生产"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r07",
+     "subject_uid": "ch36-s07-u17",
+     "predicate": "created_by",
+     "object_uid": "ch36-s07-u16",
+     "direction_basis": "北山冈介发明田栗号。",
+     "evidence": [
+      {
+       "line": 157,
+       "quote": "1907年，他发明了田栗号"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r08",
+     "subject_uid": "ch36-s07-u19",
+     "predicate": "created_by",
+     "object_uid": "ch36-s07-u18",
+     "direction_basis": "桥本发明双缸引擎汽车DAT。",
+     "evidence": [
+      {
+       "line": 159,
+       "quote": "发明了双缸引擎汽车并命名为DAT"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r09",
+     "subject_uid": "ch36-s07-u36",
+     "predicate": "derived_from",
+     "object_uid": "ch36-s07-u22",
+     "direction_basis": "原文说尼桑是达特之子制造商和另一公司的升级版。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "成立于1933年的尼桑，是达特之子制造商和另一个公司的升级版"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r10",
+     "subject_uid": "ch36-s07-u28",
+     "predicate": "derived_from",
+     "object_uid": "ch36-s07-u27",
+     "direction_basis": "丰田AA以模仿克莱斯勒气流的A-1为模型。",
+     "evidence": [
+      {
+       "line": 169,
+       "quote": "他模仿克劳斯勒“气流”，设计了第一个模型丰田A-1"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r11",
+     "subject_uid": "ch36-s07-u33",
+     "predicate": "created_by",
+     "object_uid": "ch36-s07-u04",
+     "direction_basis": "三菱集团设计两款飞机。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "1935年，三菱集团设计出了A5M克劳德战机和G3M内尔远程轰炸机"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s07-r12",
+     "subject_uid": "ch36-s07-u35",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s07-u34",
+     "direction_basis": "日本航空运输公司从美国进口DC2。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "开始从美国进口道格拉斯DC2"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「爱德华·里德（183C—1906）」生年中出现字母 C，属转写残缺。",
+     "evidence": [
+      {
+       "line": 137,
+       "quote": "爱德华·里德（183C—1906）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "正文先写「丰田喜一郎（1894—1952）」，后写「丰田章一郎创立了丰田」，同名人物译名不清。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "丰田章一郎创立了丰田"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「日本航空业感受到他们不仅赶上了世界飞机制造标准，更是赶超了世界水平」为强烈判断，未给量化口径。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "更是赶超了世界水平"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「也许是从法国的诺曼底获得启迪」是作者对中村顺平设计来源的推测。",
+     "evidence": [
+      {
+       "line": 147,
+       "quote": "也许是从法国的诺曼底获得启迪"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「海军建筑师」「航空工程师」等职业身份在重工业叙述中承担关键陈述，15类无角色类型。",
+     "evidence": [
+      {
+       "line": 133,
+       "quote": "工程师学会了管控需要复杂技术的大型项目"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空；军舰、班轮、火车、汽车与飞机均无图证。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "A5M克劳德战机和G3M内尔远程轰炸机"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s08",
+   "title": "平面设计",
+   "heading_line": 187,
+   "span": [
+    187,
+    204
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s08-u01",
+     "name": "浮世绘",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文「彩色木刻版画即浮世绘」给出定义。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "彩色木刻版画即浮世绘"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u02",
+     "name": "麒麟啤酒宣传海报（1903）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1903年的石版印刷海报，有「诞生」陈述。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "石版印刷麒麟啤酒宣传海报诞生了"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u03",
+     "name": "《东京小精灵》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1905年创刊的插画幽默杂志，发行广泛。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "插画幽默杂志《东京小精灵》开始发行"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u04",
+     "name": "北泽乐天",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到日本最早的专业漫画师，创作该杂志。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "《东京小精灵》由北泽乐天（1876—1955）创作"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u05",
+     "name": "弗兰克·南基维尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到澳大利亚艺术家，来日画卡通并提携北泽。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "澳大利亚艺术家弗兰克·南基维尔(Frank Nankivell)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u06",
+     "name": "《古玩盒》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名英文杂志，北泽在此成为第一位日本雇员。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "英文杂志《古玩盒》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u07",
+     "name": "《东京莫库贝观光》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1902年创作的日本第一部连环画。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "日本第一部连环画《东京莫库贝观光》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u08",
+     "name": "《黄孩子》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名为启迪来源的美国连环画。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "受《黄孩子》和其他美国连环画的启迪"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u09",
+     "name": "平版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1906年引进的可重复印刷技术，有原理陈述。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "1906年由美国发明的平版印刷引进日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u10",
+     "name": "轮转凹版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "同年引进的印刷技术，以凹雕方式雕刻金属圆柱。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "轮转凹版印刷引进日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u11",
+     "name": "明朝体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "起源于14世纪明朝书法的字体名，有变体陈述。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "起源于14世纪的明朝书法的明朝体"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u12",
+     "name": "哥特体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "1916年出现的「替代字体」，与明朝体的替代/并存边界未定。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "1916年，日本出现了明朝体的替代字体即哥特体"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u13",
+     "name": "矢岛周一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计者，发表《字体指南》。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "矢岛周一（Yajima Shuichi，生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u14",
+     "name": "《字体指南》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年发表的具名书籍，介绍明朝体与哥特体。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "发表了《字体指南》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u15",
+     "name": "武田五一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到京都技术大学项目负责人，为书写简介。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "武田五一（1872—1938）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u16",
+     "name": "杉本京太",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到发明家，发明可输出2400汉字的打字机。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "发明家杉本京太（1882—1971）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u17",
+     "name": "日文打字机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的机器，有滑动架与输出汉字数陈述。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "该打字机配备了一个可前后左右移动的圆柱形滑动架"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s08-u18",
+     "name": "理查德·阿米蒂奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到指出水平阅读规定的学者。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "理查德·阿米蒂奇指出"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s08-r01",
+     "subject_uid": "ch36-s08-u03",
+     "predicate": "created_by",
+     "object_uid": "ch36-s08-u01",
+     "direction_basis": "北泽创作《东京小精灵》。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "《东京小精灵》由北泽乐天（1876—1955）创作"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s08-r02",
+     "subject_uid": "ch36-s08-u07",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s08-u08",
+     "direction_basis": "原文「受《黄孩子》和其他美国连环画的启迪」。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "受《黄孩子》和其他美国连环画的启迪"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s08-r03",
+     "subject_uid": "ch36-s08-u12",
+     "predicate": null,
+     "object_uid": "ch36-s08-u11",
+     "direction_basis": "原文仅称哥特体为明朝体的「替代字体」，未说取代、派生或并存。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "明朝体的替代字体即哥特体"
+      }
+     ],
+     "predicate_gap_note": "「替代字体」关系在67条谓词中无精确对应，不硬塞 replaces。"
+    },
+    {
+     "rid": "ch36-s08-r04",
+     "subject_uid": "ch36-s08-u14",
+     "predicate": "authored_by",
+     "object_uid": "ch36-s08-u13",
+     "direction_basis": "矢岛周一发表《字体指南》。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "矢岛周一（Yajima Shuichi，生卒不详）发表了《字体指南》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s08-r05",
+     "subject_uid": "ch36-s08-u14",
+     "predicate": "commentary_by",
+     "object_uid": "ch36-s08-u15",
+     "direction_basis": "武田五一为该书撰写简介。",
+     "evidence": [
+      {
+       "line": 199,
+       "quote": "武田五一（1872—1938）为该书撰写了简介"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s08-r06",
+     "subject_uid": "ch36-s08-u17",
+     "predicate": "created_by",
+     "object_uid": "ch36-s08-u16",
+     "direction_basis": "杉本京太发明打字机。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "发明家杉本京太（1882—1971）发明了打字机"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「日本第--幅石版印刷麒麟啤酒宣传海报」序数处出现双连接号，转写残缺。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "日本第--幅石版印刷"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「杂志名字源自美国早期的杂志」未给出美国杂志名，指称来源不清。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "该杂志名字源自美国早期的杂志"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "哥特体被称为明朝体的「替代字体」，但原文未给出取代、派生或并存的明确方向，故记谓词缺口。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "明朝体的替代字体即哥特体"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「浮世绘」既指彩色木刻版画这一类作品，也指艺术风格术语；原文以「即」作定义，取术语并记两可。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "彩色木刻版画即浮世绘"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空；麒麟啤酒海报、《东京小精灵》与字体样本均无图证。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "石版印刷麒麟啤酒宣传海报诞生了"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s09",
+   "title": "平面设计的诞生",
+   "heading_line": 205,
+   "span": [
+    205,
+    230
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s09-u01",
+     "name": "《晨星》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1900—1908年发行的小杂志，有封面设计陈述。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "1900年到1908年《晨星》创立到结束期间"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u02",
+     "name": "《白桦》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1910年起发布出版物的具名小杂志。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "《晨星》和《白桦》等小杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u03",
+     "name": "藤岛武二",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，设计《晨星》与《纠缠的头发》封面。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "藤岛武二（FujishimaTakeji,1867—1943）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u04",
+     "name": "阿尔丰斯·穆夏",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到被借鉴的西方艺术家，有专文与影响陈述。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u05",
+     "name": "北野（Tsunetomi Kitano）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到画家兼版画家，其平版海报受穆夏影响。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "画家兼版画家的北野(Tsunetomi Kitano, 1880—1947）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u06",
+     "name": "谢野晶子",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到女性诗人，藤岛为其诗集设计封面。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "女性诗人谢野晶子（YosanoAkiko）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u07",
+     "name": "《纠缠的头发》封面",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1901年具名书籍封面，图36.03有图证。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "《纠缠的头发》封面"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u08",
+     "name": "浅井忠",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到书籍封面设计艺术家。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "浅井忠（Asai Chu，1874—1964)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u09",
+     "name": "中川弘（Wada Eisaku）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "中文名与括号罗马字对应关系未说明。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "中川弘（Wada Eisaku，1874—1959)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u10",
+     "name": "森田永作（Nakazawa Hiromitsu）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "中文名与括号罗马字对应关系未说明。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "森田永作(Nakazawa Hiromitsu，1874—1964)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u11",
+     "name": "竹久梦二",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到自学成才的艺术家，设计商业插画与乐谱封面。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "竹久梦二(Yumeji Takehisa,1884—1934)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u12",
+     "name": "《请爱我》乐谱封面",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名乐谱封面，图36.04图片有证但图注串入正文。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "竹久梦二，《请爱我》，乐谱封面"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u13",
+     "name": "恩地孝四郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到书籍设计师，设计1000多本书籍。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "恩地孝四郎（OnchiKoshiro,1891—1955）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u14",
+     "name": "Arusu",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "专业出版商，委托恩地设计高级读物。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "专业出版商Arusu"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u15",
+     "name": "《飞行官能》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年出版的摄影书籍，有抽象封面与哥特体文本。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "发表了自己的一本摄影书籍《飞行官能》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u16",
+     "name": "《书籍之窗》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年创立的书籍设计月刊，1943年停刊。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "取名为《书籍之窗》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u17",
+     "name": "岛井芋",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到与恩地共同创立月刊者。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "恩地孝四郎和岛井芋"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s09-u18",
+     "name": "新艺术风格明信片（1906）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1906年具名明信片，图36.02有图证。",
+     "evidence": [
+      {
+       "line": 210,
+       "quote": "新艺术风格明信片 Muse and Musical Score"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s09-r01",
+     "subject_uid": "ch36-s09-u01",
+     "predicate": "has_subject",
+     "object_uid": "ch36-s09-u04",
+     "direction_basis": "《晨星》发表关于穆夏的文章，刊物为主题载体。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "《晨星》发表了一篇关于穆夏的文章"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s09-r02",
+     "subject_uid": "ch36-s09-u07",
+     "predicate": "created_by",
+     "object_uid": "ch36-s09-u03",
+     "direction_basis": "图注「藤岛，《纠缠的头发》封面」。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "图36.03：藤岛，《纠缠的头发》封面"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s09-r03",
+     "subject_uid": "ch36-s09-u03",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s09-u04",
+     "direction_basis": "封面设计「表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴」。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s09-r04",
+     "subject_uid": "ch36-s09-u05",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s09-u04",
+     "direction_basis": "原文「穆夏对画家兼版画家的北野的平版海报设计产生了显著的影响」。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "穆夏对画家兼版画家的北野(Tsunetomi Kitano, 1880—1947）的平版海报设计产生了显著的影响"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s09-r05",
+     "subject_uid": "ch36-s09-u15",
+     "predicate": "created_by",
+     "object_uid": "ch36-s09-u13",
+     "direction_basis": "恩地发表自己的摄影书籍。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "发表了自己的一本摄影书籍《飞行官能》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s09-r06",
+     "subject_uid": "ch36-s09-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s09-u13",
+     "direction_basis": "恩地与岛井芋创立该月刊。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "恩地孝四郎和岛井芋"
+      },
+      {
+       "line": 229,
+       "quote": "创立了新的书籍设计月刊"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s09-f01",
+     "caption_no": "36.02",
+     "caption_line": 210,
+     "caption_quote": "图 36.02：新艺术风格明信片 Muse and Musical Score inCommemoration of the Goni Fair, 1906年。",
+     "image": "images/0633cb95b617f497df6871bc1777302fc7af86f2dd29645fbcf3fca064bed797.jpg",
+     "shows": "新艺术风格明信片实物，对应「新艺术仍然是明信片和其他流行媒体的设计源泉」。",
+     "linked_uids": [
+      "ch36-s09-u18"
+     ]
+    },
+    {
+     "fid": "ch36-s09-f02",
+     "caption_no": "36.03",
+     "caption_line": 216,
+     "caption_quote": "图36.03：藤岛，《纠缠的头发》封面，1901年。版权信息：CPA Media Co. Ltd. 历史图片。",
+     "image": "images/954ddce24f7c646c5a44d9b3eecaf368e19c93959324e2cca0a3f1a1c348589e.jpg",
+     "shows": "藤岛武二为谢野晶子诗集所绘封面，支撑其借鉴西方艺术与表现诗激情的陈述。",
+     "linked_uids": [
+      "ch36-s09-u03",
+      "ch36-s09-u06",
+      "ch36-s09-u07"
+     ]
+    },
+    {
+     "fid": "ch36-s09-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/20046f7635f2f217fdff3655a9cab31fe6fb892dc5cd8a1fa860a7b144e14606.jpg",
+     "shows": "Wolfsonian 藏图对应正文中竹久梦二的乐谱封面段落，图片有证而图注字段缺失。",
+     "linked_uids": [
+      "ch36-s09-u11",
+      "ch36-s09-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "L213 把「图36.04：竹久梦二，《请爱我》，乐谱封面」串入正文，未作为独立图注行；照录不代改。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "竹久梦二，《请爱我》，乐谱封面"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「中川弘（Wada Eisaku）」「森田永作（Nakazawa Hiromitsu）」中文名与括号罗马字不能在本节互证，故 pending。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "中川弘（Wada Eisaku，1874—1959)"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "工作单第 3 张图有图片行 L218 与版权行 L220，但 caption_no／caption_line／caption_quote 均为 null，图号与图注缺失。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "images/20046f7635f2f217fdff3655a"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「一些人称他是『现代的喜多川哥磨』和日本的图卢兹-劳特累克」为无出处的称谓，不转为确定分类。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "一些人称他是“现代的喜多川哥磨”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s10",
+   "title": "美人画海报",
+   "heading_line": 231,
+   "span": [
+    231,
+    261
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s10-u01",
+     "name": "Bijin-ga（美人画）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出词义、来源与20世纪广告用途。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "Bijin-ga意为“美人”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u02",
+     "name": "三越百货",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "利用美人画海报宣传和服的领军百货商场。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "东京三越百货商场是利用美人画海报宣传和服的领军者"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u03",
+     "name": "冈田三郎助",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到西洋画家，有《贵妇画像》与任教陈述。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "冈田三郎助（18691939)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u04",
+     "name": "《贵妇画像》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被三越重新设计并彩色平版印刷的具名画作。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "冈田三郎助（18691939)的《贵妇画像》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u05",
+     "name": "东京大学西洋画学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1897年创立、冈田任教的机构。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "东京大学创立西洋画学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u06",
+     "name": "美人画海报比赛（1911）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1911年举办、300多人参赛的具名比赛。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "1911年举办了美人画海报比赛"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u07",
+     "name": "桥口五叶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到比赛获胜者，书籍设计师和插画家。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "获胜者是桥口五叶（18801921）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u08",
+     "name": "《我是猫》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "夏目漱石讽刺小说，桥口为其设计排版插画。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "夏目漱石的讽刺小说《我是猫》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u09",
+     "name": "平冈（HiraokaGompachiro）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报设计师，1913年沿用桥口方式。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "平冈（HiraokaGompachiro）（生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u10",
+     "name": "杉浦非水",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，1910年加入三越艺术部。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "杉浦非水（1876—1965）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u11",
+     "name": "三越艺术部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1909年创立、杉浦任首席设计师的部门。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "三越1909年创立的艺术部"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u12",
+     "name": "多田北乌",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到海报专家，为麒麟啤酒绘画海报。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "多田北乌（1889—1948）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u13",
+     "name": "阳光工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1922年多田成立的具名设计工作室。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "多田成立了自己的设计工作室阳光工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u14",
+     "name": "麒麟啤酒海报（1937）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1937年具名海报，图36.05有图证。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "多田北乌，麒麟啤酒，海报，1937年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u15",
+     "name": "寿屋白酒公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1899年鸟井信治郎创立的具名公司。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "鸟井信治郎创立寿屋白酒公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u16",
+     "name": "鸟井信治郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到公司创立者。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "鸟井信治郎创立寿屋白酒公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u17",
+     "name": "赤玉波特酒海报（1922）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1922年具名海报，图36.06有图证。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "赤玉波特酒(Akadama Port)，海报，1922年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u18",
+     "name": "坂田俊雄",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术总监，主导赤玉波特酒海报。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "坂田俊雄（Kataoka Toshiro,1882—1946）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u19",
+     "name": "井上茂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，参与赤玉海报设计。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "设计师井上茂(Inoue Mokuda)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u20",
+     "name": "川口照相工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "为赤玉海报拍摄照片的具名工作室。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "川口照相工作室拍摄"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u21",
+     "name": "凹版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复印刷技术，日本首张用于该海报。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "日本首张运用了凹版印刷技术的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s10-u22",
+     "name": "田丁田琉球",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到画和服与西式服装女性的美人画专家。",
+     "evidence": [
+      {
+       "line": 243,
+       "quote": "田丁田琉球(Machida Ryuyo，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s10-r01",
+     "subject_uid": "ch36-s10-u04",
+     "predicate": "created_by",
+     "object_uid": "ch36-s10-u03",
+     "direction_basis": "「冈田三郎助的《贵妇画像》」。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "冈田三郎助（18691939)的《贵妇画像》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s10-r02",
+     "subject_uid": "ch36-s10-u08",
+     "predicate": "illustrated_by",
+     "object_uid": "ch36-s10-u07",
+     "direction_basis": "桥口为《我是猫》设计排版和插画。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "他以为夏目漱石的讽刺小说《我是猫》设计排版和插画而声名大噪"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s10-r03",
+     "subject_uid": "ch36-s10-u06",
+     "predicate": "hosted_by",
+     "object_uid": "ch36-s10-u02",
+     "direction_basis": "三越举办美人画海报比赛。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "三越百货公司便在1911年举办了美人画海报比赛"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s10-r04",
+     "subject_uid": "ch36-s10-u10",
+     "predicate": "member_of",
+     "object_uid": "ch36-s10-u11",
+     "direction_basis": "杉浦非水加入三越艺术部。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "杉浦非水于1910年加入了三越1909年创立的艺术部"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s10-r05",
+     "subject_uid": "ch36-s10-u14",
+     "predicate": "created_by",
+     "object_uid": "ch36-s10-u12",
+     "direction_basis": "多田创作麒麟啤酒海报。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "图36.05：多田北乌，麒麟啤酒，海报，1937年"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s10-r06",
+     "subject_uid": "ch36-s10-u17",
+     "predicate": "created_by",
+     "object_uid": "ch36-s10-u18",
+     "direction_basis": "坂田主导赤玉波特酒海报。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "由坂田俊雄（Kataoka Toshiro,1882—1946）主导"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s10-r07",
+     "subject_uid": "ch36-s10-u17",
+     "predicate": "uses_procedure",
+     "object_uid": "ch36-s10-u21",
+     "direction_basis": "该海报运用凹版印刷技术。",
+     "evidence": [
+      {
+       "line": 256,
+       "quote": "日本首张运用了凹版印刷技术的海报"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s10-f01",
+     "caption_no": "36.05",
+     "caption_line": 247,
+     "caption_quote": "图36.05：多田北乌，麒麟啤酒，海报，1937年。版权信息： CPA Media Co. Ltd. / Pictures From History更加现代化的广告技术，这种技术也在当时的美国风靡一时，描绘社交场景中女性或男性对于产品进行宣传的绘画。在多田的海报中，一名年轻女性手持一杯麒麟啤酒，被一群男人包围，隐含这麒麟啤酒造就了她的光彩夺目（图36.05）。1922年，多田成立了自己的设计工作室阳光工作室。20年间，他培养了一批学生和年轻的同事。从他的海报来看，多田似乎受到意大利的赛博和法国的让·卡吕等很多著名欧洲海报艺术家风格的感染。",
+     "image": "images/1b88965cbda83ba9a85db057015fe7b737f871a047299cc3c43faa99412e88fe.jpg",
+     "shows": "多田北乌1937年麒麟啤酒海报，女子手持啤酒被男性包围，对应正文「更加现代化的广告技术」段。",
+     "linked_uids": [
+      "ch36-s10-u12",
+      "ch36-s10-u14"
+     ]
+    },
+    {
+     "fid": "ch36-s10-f02",
+     "caption_no": "36.06",
+     "caption_line": 252,
+     "caption_quote": "图 36.06：艺术总监坂田俊雄(Kataoka Toshiro) 和设计师井上茂(Inoue Mokuda)，赤玉波特酒(Akadama Port)，海报，1922年。",
+     "image": "images/b7a3af05e70900e47ddf45577ccd30cfa93ea77163ea26da39a2ac924ff55252.jpg",
+     "shows": "赤玉波特酒1922年海报，半裸女性手持波特酒，对应正文首张凹版印刷海报的陈述。",
+     "linked_uids": [
+      "ch36-s10-u17",
+      "ch36-s10-u18",
+      "ch36-s10-u19",
+      "ch36-s10-u21"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「冈田三郎助（18691939)」「桥口五叶（18801921）」生卒年缺连接号，照录原文。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "桥口五叶（18801921）"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图36.05 的 caption_quote 把正文续句「更加现代化的广告技术」并入图注，图注与正文串行。",
+     "evidence": [
+      {
+       "line": 247,
+       "quote": "图36.05：多田北乌，麒麟啤酒，海报，1937年"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「三越艺术部」可视为部门（机构）也可视为公司内设计职能；原文未界定其章程与成员，取机构并记疑点。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "三越1909年创立的艺术部"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「尽管这是日本首次有意暴露女性身体的海报」为「首次」判断，本节未给出判定依据。",
+     "evidence": [
+      {
+       "line": 249,
+       "quote": "尽管这是日本首次有意暴露女性"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s11",
+   "title": "美术设计的成熟期",
+   "heading_line": 262,
+   "span": [
+    262,
+    307
+   ],
+   "read": {
+    "paragraphs_read": 19,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s11-u01",
+     "name": "杉浦非水",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师领军人物，成立七人帮。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "设计师杉浦非水"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u02",
+     "name": "滨田益二",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "L264/266 作滨田益二，L270 作滨田增治，指称需谨慎。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "理论家滨田益二（1892—"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u03",
+     "name": "七人帮",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年成立的设计师协会，办杂志与展览。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "杉浦成立了设计师协会并命名为“七人帮”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u04",
+     "name": "《海报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927—1930年发行的杂志，展示日本与国外设计师作品。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "七人帮发行杂志《海报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u05",
+     "name": "商业艺术家协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年由滨田创办，每年举行展览。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "滨田也在同年创办了商业艺术家协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u06",
+     "name": "《商业艺术》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930年创刊的日本第一本美术设计杂志。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "日本的第一本美术设计杂志《商业艺术》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u07",
+     "name": "《彻底的商业艺术家》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "24册商业艺术集，有销量与用途陈述。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "24册商业艺术集《彻底的商业艺术家》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u08",
+     "name": "珍妮弗·威森菲尔德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到作出评价的历史学家。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "历史学家珍妮弗·威森菲尔德评论道"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u09",
+     "name": "室田库造",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到《广告世界》编辑与作品集出版者。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "室田库造（Murota Kuraza，生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u10",
+     "name": "《广告世界》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924—1941年发行的具名杂志。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "1924年到1941年发行的杂志《广告世界》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u11",
+     "name": "《商店设计选择》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "室田出版的具名作品集。",
+     "evidence": [
+      {
+       "line": 276,
+       "quote": "出版了一系列的作品集《商店设计选择》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u12",
+     "name": "资生堂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "化妆品制造商，有标志、创意部与杂志等陈述。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "著名的化妆品制造商资生堂"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u13",
+     "name": "福原信三",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "正文作福原信三，又作福原三信(1883一1948)，指称需谨慎。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "福原三信(1883一1948）成为了资生堂的社长"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u14",
+     "name": "资生堂标志",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年设计的具名标志，有山茶花与罗马字体陈述。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "1915年设计了资生堂的标志"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u15",
+     "name": "资生堂创意部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1916年设立，负责包装、广告与橱窗设计。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "1916年，他在公司设立了创意部"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u16",
+     "name": "《资生堂月刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年创办、1933年改名的具名室内杂志。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "1924年，资生堂还创办了室内杂志《资生堂月刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u17",
+     "name": "矢部季",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到资生堂首位聘用设计师。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "艺术家矢部季(Yabe Sue，生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u18",
+     "name": "泽令花",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到创意部早期成员与海报设计师。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "泽令花(SawaReika，1896—1970）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u19",
+     "name": "前田贡",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到20世纪20年代后期主要设计师。",
+     "evidence": [
+      {
+       "line": 285,
+       "quote": "主要设计师前田贡（1903—1967）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u20",
+     "name": "山明清贵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到1929年聘用的设计师，形成独特品牌形象。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "资生堂公司聘用山明清贵（1897—1980）后"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u21",
+     "name": "山明清贵资生堂广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名广告作品，图36.07有图证。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "图 36.07：山明清贵，资生堂广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u22",
+     "name": "山本武",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到绘图员，作品引领时尚行业。",
+     "evidence": [
+      {
+       "line": 287,
+       "quote": "山本武（YamamotoTakeo,1910？)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u23",
+     "name": "冈山（Okuyama Gihachiro）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到版画家，成立商业艺术工作室。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "版画家冈山（Okuyama Gihachiro,1907—1981）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u24",
+     "name": "东京广告艺术协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年成立的具名商业艺术工作室。",
+     "evidence": [
+      {
+       "line": 291,
+       "quote": "命名为东京广告艺术协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u25",
+     "name": "冈山羊毛产品海报（1937）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1937年具名海报，图36.08有图证。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "图36.08：冈山，日经(Nikke)羊毛产品，海报，1937年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u26",
+     "name": "LM工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文以 LM 指电影工作室，未解释缩写，指称边界不清。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "坐落于东京和京都的LM工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u27",
+     "name": "山田信一",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到为松竹戏剧设计海报的设计师。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "山田信一（YamadaShinkichi,1904—1982）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u28",
+     "name": "河野贵至",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到松竹创意部部长，革新电影海报媒介。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "河野贵至(Kono Takashi,1906—1999)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u29",
+     "name": "《女人和胡子》海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年具名海报，采用双重视角与加粗字体。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "河野贵至为小津安二郎设计的海报《女人和胡子》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u30",
+     "name": "小津安二郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到电影导演，其影片由松竹生产。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "为小津安二郎设计的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u31",
+     "name": "日本政府铁路旅游海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为国家海外销售设计的一系列具名用途海报。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "设计师为国家的海外销售设计了一系列旅游海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s11-u32",
+     "name": "伊藤君佐",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到为南满洲铁道设计海报的设计师。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "伊藤君佐（生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s11-r01",
+     "subject_uid": "ch36-s11-u03",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s11-u01",
+     "direction_basis": "杉浦成立设计师协会并命名七人帮。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "杉浦成立了设计师协会并命名为“七人帮”"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r02",
+     "subject_uid": "ch36-s11-u04",
+     "predicate": "published_by",
+     "object_uid": "ch36-s11-u03",
+     "direction_basis": "七人帮发行《海报》。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "七人帮发行杂志《海报》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r03",
+     "subject_uid": "ch36-s11-u06",
+     "predicate": "published_by",
+     "object_uid": "ch36-s11-u05",
+     "direction_basis": "商业艺术家协会发表《商业艺术》。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "他们开始发表日本的第一本美术设计杂志《商业艺术》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r04",
+     "subject_uid": "ch36-s11-u07",
+     "predicate": "authored_by",
+     "object_uid": "ch36-s11-u02",
+     "direction_basis": "滨田发表24册商业艺术集。",
+     "evidence": [
+      {
+       "line": 272,
+       "quote": "滨田发表的24册商业艺术集《彻底的商业艺术家》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r05",
+     "subject_uid": "ch36-s11-u14",
+     "predicate": "created_by",
+     "object_uid": "ch36-s11-u13",
+     "direction_basis": "福原设计资生堂标志。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "1915年设计了资生堂的标志"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r06",
+     "subject_uid": "ch36-s11-u16",
+     "predicate": "published_by",
+     "object_uid": "ch36-s11-u12",
+     "direction_basis": "资生堂创办《资生堂月刊》。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "资生堂还创办了室内杂志《资生堂月刊》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r07",
+     "subject_uid": "ch36-s11-u21",
+     "predicate": "created_by",
+     "object_uid": "ch36-s11-u20",
+     "direction_basis": "图注「山明清贵，资生堂广告」。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "图 36.07：山明清贵，资生堂广告"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r08",
+     "subject_uid": "ch36-s11-u25",
+     "predicate": "created_by",
+     "object_uid": "ch36-s11-u23",
+     "direction_basis": "图注「冈山，日经羊毛产品，海报」。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "图36.08：冈山，日经(Nikke)羊毛产品，海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r09",
+     "subject_uid": "ch36-s11-u29",
+     "predicate": "created_by",
+     "object_uid": "ch36-s11-u28",
+     "direction_basis": "河野为小津设计《女人和胡子》。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "河野贵至为小津安二郎设计的海报《女人和胡子》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s11-r10",
+     "subject_uid": "ch36-s11-u31",
+     "predicate": "created_by",
+     "object_uid": "ch36-s11-u32",
+     "direction_basis": "伊藤君佐等为南满洲铁道设计海报。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "伊藤君佐（生卒不详）和其他设计师为南满洲铁道设计的海报"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s11-f01",
+     "caption_no": "36.07",
+     "caption_line": 283,
+     "caption_quote": "图 36.07：山明清贵，资生堂广告。",
+     "image": "images/bcc267257d74b3270a09709764e0d6a132e8e69bce55be956f84d715997ddda1.jpg",
+     "shows": "山明清贵为资生堂所绘广告，对应其形成独具特色品牌形象的正文段落。",
+     "linked_uids": [
+      "ch36-s11-u13",
+      "ch36-s11-u20",
+      "ch36-s11-u21"
+     ]
+    },
+    {
+     "fid": "ch36-s11-f02",
+     "caption_no": "36.08",
+     "caption_line": 294,
+     "caption_quote": "图36.08：冈山，日经(Nikke)羊毛产品，海报，1937年。版权信息：CPA Media Co. Ltd./Pictures From History。",
+     "image": "images/d5345bc9faa7e3fb52dd369685ac68493bb21df34e4589d5680a819707c67347.jpg",
+     "shows": "冈山1937年日经羊毛产品海报，对应其将哥特体放大于木版画视觉效果的陈述。",
+     "linked_uids": [
+      "ch36-s11-u23",
+      "ch36-s11-u24"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "L264/266 作「滨田益二（1892—1938）」，L270 作「滨田增治（Hamafa Masuji）」，本节未说明是否同一人，故 pending。",
+     "evidence": [
+      {
+       "line": 270,
+       "quote": "滨田增治（Hamafa Masuji）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同段先作「福原信三」后作「福原三信(1883一1948）」，中文名次序不同，不代判。",
+     "evidence": [
+      {
+       "line": 280,
+       "quote": "福原三信(1883一1948）成为了资生堂的社长"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「滨田益二（1892—」跨 L264/L266 断开，年份残缺；照录不补。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "理论家滨田益二（1892—"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「LM工作室」缩写本节未解释，且可指电影公司/工作室，15类下机构与地点边界不清。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "坐落于东京和京都的LM工作室"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "图36.07 图注只有「山明清贵，资生堂广告」，缺年代、载体与版权字段。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "图 36.07：山明清贵，资生堂广告。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s12",
+   "title": "前卫和无产阶级美术",
+   "heading_line": 308,
+   "span": [
+    308,
+    334
+   ],
+   "read": {
+    "paragraphs_read": 11,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s12-u01",
+     "name": "村山知义",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到多面派艺术家，成立马沃并参与无产阶级联盟。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "多面派艺术家村山知义（1901—1977）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u02",
+     "name": "马沃（Mavo）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "既是小组，又是短期日报报名；取团体读法并记两可。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "他便成立了马沃（Mavo）小组"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u03",
+     "name": "柳濑正梦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到艺术家，马沃成员并成为无产阶级美术设计师。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "柳濑正梦（Yanase Masamu， 1900—1945)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u04",
+     "name": "尾形龟之助",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到马沃成员。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "尾形龟之助（Ogata Kamenosuke， 1900—1942)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u05",
+     "name": "大浦周造",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到马沃原创成员，任丸善广告艺术家。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "大浦周造（Oura Shuzo，1890—1928)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u06",
+     "name": "冈田达夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到马沃成员，曾为《死刑宣告》设计封面。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "冈田达夫(Okada Tatsuo， 1900—1937)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u07",
+     "name": "萩原恭次郎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "L310 作萩原，L314 作秋原，同一人名写法不一。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "诗人萩原恭次郎（Hagiwara Kyojiro, 1899—1938）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u08",
+     "name": "马沃日报（1923—1925）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名短期日报，其报名成为小组名。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "该小组于1923年到1925年出版的短期日报的报名"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u09",
+     "name": "《马沃1》封面（1924）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年具名封面，图36.09有图证。",
+     "evidence": [
+      {
+       "line": 317,
+       "quote": "《马沃1》，封面，1924年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u10",
+     "name": "“意识流结构主义”理论",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "村山的理论名，有「包罗万象的艺术定义」陈述。",
+     "evidence": [
+      {
+       "line": 312,
+       "quote": "村山的“意识流结构主义”理论"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u11",
+     "name": "《死刑宣告》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "马沃集体创作的具名书籍。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "书籍《死刑宣告》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u12",
+     "name": "三卡（Sanka）艺术小组",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为展会设计海报与实验戏剧的小组。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "三卡（Sanka）艺术小组"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u13",
+     "name": "丸善雄松堂株式会社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "东京著名出版社，大浦任广告艺术家与橱窗设计师。",
+     "evidence": [
+      {
+       "line": 323,
+       "quote": "东京著名出版社“丸善雄松堂株式会社”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u14",
+     "name": "《我们，我们自己》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名政治期刊，柳濑任插画编辑。",
+     "evidence": [
+      {
+       "line": 325,
+       "quote": "政治期刊《我们，我们自己》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u15",
+     "name": "日本社会民主党",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1901年建立、1917年革命后恢复生机的政党。",
+     "evidence": [
+      {
+       "line": 327,
+       "quote": "日本社会民主党建立于1901年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u16",
+     "name": "日本共产党",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1922年成立并转入地下活动的政党。",
+     "evidence": [
+      {
+       "line": 327,
+       "quote": "1922年，日本共产党在成立不久后就被宣布为不合法"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u17",
+     "name": "无产阶级文学艺术联盟",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年成立，村山与柳濑为首批成员。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "1925年，无产阶级文学艺术联盟成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u18",
+     "name": "首次无产阶级艺术展（1928）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1928年11月在东京举行的一次性展览。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "1928年11月，东京举行首次无产阶级艺术展"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u19",
+     "name": "《无产阶级报纸》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "新成立的报纸，有50000读者群。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "宣传新成立的《无产阶级报纸》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u20",
+     "name": "日本教育合作协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "创办合作学校，柳濑为其绘制宣传海报。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "日本教育合作协会曾为工人和城市工人创办了新型合作学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u21",
+     "name": "《战斗的旗帜》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "革命期刊，柳濑1928—1931设计封面与插画。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "革命期刊《战斗的旗帜》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u22",
+     "name": "冈本土岐",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到受苏联结构主义影响的运动设计师。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "冈本土岐（1903—1986）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s12-u23",
+     "name": "东京",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "首次无产阶级艺术展举办地，可说「在东京之内」。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "东京举行首次无产阶级艺术展"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s12-r01",
+     "subject_uid": "ch36-s12-u02",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s12-u01",
+     "direction_basis": "村山返回日本后成立马沃。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "返回日本后，他便成立了马沃（Mavo）小组"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s12-r02",
+     "subject_uid": "ch36-s12-u03",
+     "predicate": "member_of",
+     "object_uid": "ch36-s12-u02",
+     "direction_basis": "原文「成员主要有艺术家柳濑正梦」。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "成员主要有艺术家柳濑正梦"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s12-r03",
+     "subject_uid": "ch36-s12-u08",
+     "predicate": "published_by",
+     "object_uid": "ch36-s12-u02",
+     "direction_basis": "马沃小组出版短期日报。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "该小组于1923年到1925年出版的短期日报的报名"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s12-r04",
+     "subject_uid": "ch36-s12-u11",
+     "predicate": "created_by",
+     "object_uid": "ch36-s12-u02",
+     "direction_basis": "马沃为《死刑宣告》集体创造。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "书籍《死刑宣告》集体创造"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s12-r05",
+     "subject_uid": "ch36-s12-u01",
+     "predicate": "member_of",
+     "object_uid": "ch36-s12-u17",
+     "direction_basis": "村山与柳濑成为联盟第一批成员。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "村山和柳濑正梦成为这个联盟的第一批成员"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s12-r06",
+     "subject_uid": "ch36-s12-u18",
+     "predicate": "occurred_at",
+     "object_uid": "ch36-s12-u23",
+     "direction_basis": "展览在东京举行。",
+     "evidence": [
+      {
+       "line": 329,
+       "quote": "1928年11月，东京举行首次无产阶级艺术展"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s12-r07",
+     "subject_uid": "ch36-s12-u19",
+     "predicate": "illustrated_by",
+     "object_uid": "ch36-s12-u03",
+     "direction_basis": "柳濑在《无产阶级报纸》上画红色手掌。",
+     "evidence": [
+      {
+       "line": 331,
+       "quote": "柳濑正梦在报纸上绘画了一个大大的红色手掌"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s12-f01",
+     "caption_no": "36.09",
+     "caption_line": 317,
+     "caption_quote": "图36.09：《马沃1》，封面，1924年。版权信息： Spencer Collection, The New York Public Library,Astor, Lenox and Tilden Foundations.",
+     "image": "images/6e8a0db2ea721b985d1a17304bd8c19c0eac0ab1ee96249f34f734d622170137.jpg",
+     "shows": "《马沃1》1924年封面，罗马字体与片假名并置，对应期刊排版陈述。",
+     "linked_uids": [
+      "ch36-s12-u02",
+      "ch36-s12-u08",
+      "ch36-s12-u09"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "「萩原恭次郎」与「秋原恭次郎」在相邻段落交替出现，本节未说明是否同一人，故 pending。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "秋原恭次郎的书籍《死刑宣告》"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「日本前卫派艺术家设计的达达主义或结构主义风格海报完完全全地原创日本视觉文化」为争议性判断。",
+     "evidence": [
+      {
+       "line": 321,
+       "quote": "而是完完全全地原创日本视觉文化"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "日本共产党可落政治主体（政党）或机构（有成员与组织）；原文突出地下活动与政治压制，取政治主体并记两可。",
+     "evidence": [
+      {
+       "line": 327,
+       "quote": "1922年，日本共产党在成立不久后就被宣布为不合法"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「马沃是—个自创词」中的破折号字形异常，属转写残缺。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "马沃是—个自创词"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s13",
+   "title": "广告和出版物中的摄影",
+   "heading_line": 335,
+   "span": [
+    335,
+    377
+   ],
+   "read": {
+    "paragraphs_read": 17,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s13-u01",
+     "name": "德国新摄影术",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出与画意摄影不同及画面/角度/城市印象特征。",
+     "evidence": [
+      {
+       "line": 337,
+       "quote": "德国新摄影术814将重心放在画面"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u02",
+     "name": "《柏林画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名报道摄影画刊，受日本读者欢迎。",
+     "evidence": [
+      {
+       "line": 337,
+       "quote": "画刊中的报道摄影如《柏林画报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u03",
+     "name": "《新线》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名生活杂志，其摄影作品受欢迎。",
+     "evidence": [
+      {
+       "line": 337,
+       "quote": "生活杂志中的摄影作品如《新线》和《新女性》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u04",
+     "name": "《摄影时报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年开刊的日本摄影杂志，大量介绍德国摄影。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "《摄影时报》于1924年开刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u05",
+     "name": "莫霍里·纳之",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到德国新摄影代表，理论被译介。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "莫霍里·纳之的摄影作品"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u06",
+     "name": "掘野正雄",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到受纳之理论影响的日本摄影家。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "掘野正雄（1907—2000）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u07",
+     "name": "《东京特色-动力之城》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1931年掘野发表于《中央周刊》的具名文章。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "名为《东京特色-动力之城》（图36.10)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u08",
+     "name": "《摄影机，眼睛和钢铁构造》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "掘野次年出版的具名摄影书。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "掘野出版了《摄影机，眼睛和钢铁构造》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u09",
+     "name": "《初夏神经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文年份写作1993年，与1930年代语境不合，存疑收录。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "1993年出版的《初夏神经》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u10",
+     "name": "小石清志",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到摄影集编写者，受纳之与超现实主义影响。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "由小石清志编写的摄影集"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u11",
+     "name": "金丸",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到摄影家，与杉浦康平成立商业摄影工作室。",
+     "evidence": [
+      {
+       "line": 345,
+       "quote": "摄影家金丸（1900—1977）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u12",
+     "name": "杉浦康平",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "本节仅作金丸合伙人出现，与其他杉浦氏关系未说明。",
+     "evidence": [
+      {
+       "line": 345,
+       "quote": "与杉浦康平—起成立了日本第一家商业摄影工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u13",
+     "name": "金瑞沙",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年成立的日本第一家商业摄影工作室。",
+     "evidence": [
+      {
+       "line": 345,
+       "quote": "成立了日本第一家商业摄影工作室“金瑞沙”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u14",
+     "name": "广告摄影协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930年由一群摄影家成立。",
+     "evidence": [
+      {
+       "line": 347,
+       "quote": "一群摄影家成立了广告摄影协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u15",
+     "name": "第一届国际广告摄影展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1930年东京举办的一次性展览。",
+     "evidence": [
+      {
+       "line": 347,
+       "quote": "东京举办了第一届国际广告摄影展览"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u16",
+     "name": "花王肥皂公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本第一家拍摄广告的公司，有新月标志与广告运动。",
+     "evidence": [
+      {
+       "line": 349,
+       "quote": "花王肥皂公司是日本第一家拍摄广告的公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u17",
+     "name": "长濑",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到1890年创立花王的人。",
+     "evidence": [
+      {
+       "line": 349,
+       "quote": "1890年，长濑创立了这家肥皂公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u18",
+     "name": "伊藤",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到基督教社会主义者与广告导演。",
+     "evidence": [
+      {
+       "line": 351,
+       "quote": "基督教社会主义者伊藤是这条广告的导演"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u19",
+     "name": "木村伊兵卫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到被伊藤聘请的摄影家。",
+     "evidence": [
+      {
+       "line": 353,
+       "quote": "聘请了木村伊兵卫加入他的团队"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u20",
+     "name": "《古贺》摄影周刊",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年成立的具名摄影周刊。",
+     "evidence": [
+      {
+       "line": 357,
+       "quote": "成立了《古贺》摄影周刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u21",
+     "name": "原村弘",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到摄影家，1931年发表小册子并设计海报。",
+     "evidence": [
+      {
+       "line": 359,
+       "quote": "原村弘（1903—1986）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u22",
+     "name": "人体模特展海报（1935）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年具名海报，图36.11有图证。",
+     "evidence": [
+      {
+       "line": 364,
+       "quote": "原村弘(Hara Hiromu)，人体模特展海报，1935 年"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u23",
+     "name": "日本工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文称「多用途的设计小组」，机构与项目小组边界不清。",
+     "evidence": [
+      {
+       "line": 366,
+       "quote": "成立了一家多用途的设计小组—日本工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u24",
+     "name": "名取之助",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到新闻摄影记者，成立并重建日本工作室。",
+     "evidence": [
+      {
+       "line": 366,
+       "quote": "新闻摄影记者名取之助（19101962）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u25",
+     "name": "《日本》杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年创刊、面向外国人的季刊，有宣传目的。",
+     "evidence": [
+      {
+       "line": 370,
+       "quote": "1934年，《日本》杂志开始进入大众视野"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s13-u26",
+     "name": "龟仓雄策",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到设计师，曾在日本工作室工作。",
+     "evidence": [
+      {
+       "line": 368,
+       "quote": "曾在新建筑与工业美术学院学习的龟仓雄策"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s13-r01",
+     "subject_uid": "ch36-s13-u04",
+     "predicate": "has_subject",
+     "object_uid": "ch36-s13-u05",
+     "direction_basis": "《摄影时报》大量记载纳之的摄影作品。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "《摄影时报》中大量地记载了莫霍里·纳之的摄影作品"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r02",
+     "subject_uid": "ch36-s13-u07",
+     "predicate": "created_by",
+     "object_uid": "ch36-s13-u06",
+     "direction_basis": "掘野发表个人版本的纳之摄影风格文章。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "他在杂志《中央周刊》中发表了一篇他个人版本的关于纳之摄影风格的文章"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r03",
+     "subject_uid": "ch36-s13-u08",
+     "predicate": "authored_by",
+     "object_uid": "ch36-s13-u06",
+     "direction_basis": "掘野出版该书。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "掘野出版了《摄影机，眼睛和钢铁构造》"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r04",
+     "subject_uid": "ch36-s13-u13",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s13-u11",
+     "direction_basis": "金丸与杉浦共同成立工作室。",
+     "evidence": [
+      {
+       "line": 345,
+       "quote": "金丸（1900—1977）与杉浦康平—起成立了日本第一家商业摄影工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r05",
+     "subject_uid": "ch36-s13-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s13-u17",
+     "direction_basis": "长濑创立花王肥皂公司。",
+     "evidence": [
+      {
+       "line": 349,
+       "quote": "1890年，长濑创立了这家肥皂公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r06",
+     "subject_uid": "ch36-s13-u19",
+     "predicate": "member_of",
+     "object_uid": "ch36-s13-u16",
+     "direction_basis": "木村加入伊藤在花王的团队。",
+     "evidence": [
+      {
+       "line": 353,
+       "quote": "聘请了木村伊兵卫加入他的团队"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r07",
+     "subject_uid": "ch36-s13-u22",
+     "predicate": "created_by",
+     "object_uid": "ch36-s13-u21",
+     "direction_basis": "图注标明原村弘为海报作者。",
+     "evidence": [
+      {
+       "line": 364,
+       "quote": "图 36.11：原村弘(Hara Hiromu)，人体模特展海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s13-r08",
+     "subject_uid": "ch36-s13-u25",
+     "predicate": "compiled_by",
+     "object_uid": "ch36-s13-u24",
+     "direction_basis": "名取担任《日本》杂志编辑。",
+     "evidence": [
+      {
+       "line": 374,
+       "quote": "名取担任杂志的编辑"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s13-f01",
+     "caption_no": "36.10",
+     "caption_line": 340,
+     "caption_quote": "图 36.10: 大野正雄（Horino Masao)，《大东京品质》，传播资料，中央评论，1932年。",
+     "image": "images/ff2df246d685078bd20dea878cb2979f45f9dcf9158364b0c209acbd611d6232.jpg",
+     "shows": "掘野正雄1932年《大东京品质》传播资料，对应其发表东京特色文章与钢铁构造摄影的段落。",
+     "linked_uids": [
+      "ch36-s13-u06",
+      "ch36-s13-u07",
+      "ch36-s13-u08"
+     ]
+    },
+    {
+     "fid": "ch36-s13-f02",
+     "caption_no": "36.11",
+     "caption_line": 364,
+     "caption_quote": "图 36.11：原村弘(Hara Hiromu)，人体模特展海报，1935 年。版权信息： CPA Media Co. Ltd./Pictures From History。",
+     "image": "images/6ce51315d5db7fb5351de46a92e2bcd5a215cf9ec54f003add8c8ef18a1d1f07.jpg",
+     "shows": "原村弘1935年人体模特展海报，使用木村伊兵卫照片并加手绘围巾，对应其诗意元素陈述。",
+     "linked_uids": [
+      "ch36-s13-u19",
+      "ch36-s13-u21"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「德国新摄影术814」中 814 混入正文，疑为脚注号串入。",
+     "evidence": [
+      {
+       "line": 337,
+       "quote": "德国新摄影术814"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「名取之助（19101962）」生卒年缺连接号，照录原文。",
+     "evidence": [
+      {
+       "line": 366,
+       "quote": "名取之助（19101962）"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「1993年出版的《初夏神经》」与前后1930年代语境不合，年份疑误，不代改。",
+     "evidence": [
+      {
+       "line": 343,
+       "quote": "1993年出版的《初夏神经》"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「花王肥皂公司是日本第一家拍摄广告的公司」为「第一」判断，本节未提供判定依据。",
+     "evidence": [
+      {
+       "line": 349,
+       "quote": "花王肥皂公司是日本第一家拍摄广告的公司"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「日本工作室」既称「多用途的设计小组」又承担出版与广告业务，机构边界不清，故 pending。",
+     "evidence": [
+      {
+       "line": 366,
+       "quote": "成立了一家多用途的设计小组—日本工作室"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch36-s14",
+   "title": "海外的日本人",
+   "heading_line": 378,
+   "span": [
+    378,
+    483
+   ],
+   "read": {
+    "paragraphs_read": 44,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch36-s14-u01",
+     "name": "《马关条约》",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1895年具名条约，涉及割让与独立承认。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "与中国签订了《马关条约》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u02",
+     "name": "中国台湾",
+     "type": "地点",
+     "type_id": "place",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1895年后受日本殖民统治，可说「在中国台湾之内」。",
+     "evidence": [
+      {
+       "line": 380,
+       "quote": "中国台湾及其附属岛屿给日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u03",
+     "name": "中国东北",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "日本控制铁路、侵占三省并建立傀儡政权的地域。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "日本强行夺取了对中国东北地区的掌控权"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u04",
+     "name": "铁路株式会社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由长春至大连段铁路建设而成的具名公司。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "将其建设成为众人皆知的铁路株式会社"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u05",
+     "name": "日伪政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年建立的傀儡政权。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "次年，建立了“日伪政府”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u06",
+     "name": "重工业发展总公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年末尼桑在中国东北成立，旗下有多家子公司。",
+     "evidence": [
+      {
+       "line": 393,
+       "quote": "尼桑在中国东北成立了“重工业发展总公司”"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u07",
+     "name": "亚洲列车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "流线型火车，有速度、油漆与室内设计陈述。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "流线型火车亚洲列车的速度及舒适度"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u08",
+     "name": "原敬",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到日本首相，反对儿玉源太郎的统治思路。",
+     "evidence": [
+      {
+       "line": 399,
+       "quote": "1918年日本新任首相原敬上台后"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u09",
+     "name": "同化政策",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919年正式提出并施行20年的政策。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "日本政府于1919年正式提出该政策"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u10",
+     "name": "教育体制（中国台湾）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本政府视为同化思想途径的案例。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "改变教育体制是同化台湾居民思想的途径之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u11",
+     "name": "轻车轨道",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文「其中一项技术」，有平台与拉杆结构陈述。",
+     "evidence": [
+      {
+       "line": 409,
+       "quote": "日本政府引入的其中一项技术是轻车轨道"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u12",
+     "name": "泰雅族原始纺织",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1903年大阪工业展中被追捧的部落工艺品类。",
+     "evidence": [
+      {
+       "line": 411,
+       "quote": "部落泰雅族创作的原始纺织"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u13",
+     "name": "台湾民艺运动",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "受柳宗悦影响兴起的具名运动。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "台湾的民艺运动也开始兴起"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u14",
+     "name": "柳宗悦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到1943年赴台考察民艺的日本学者。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "1943年，柳宗悦曾在台湾停留一个月"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u15",
+     "name": "金関丈夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到药学专家与《台湾民俗》创办者。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "药学专家金関丈夫(Kanaseki Takeo，1897—1983)"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u16",
+     "name": "《台湾民俗》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1941—1945出版的民俗与工艺期刊。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "《台湾民俗》期刊在1941年至1945年一直都在出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u17",
+     "name": "颜水龙",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到画家、设计师，创办南亚手工艺品协会。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "日本画家、设计师颜水龙（1903—1997）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u18",
+     "name": "力石铁臣",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "L413 作「铁臣（Tetsuomi）」，L428 作「力石铁臣」，指称需谨慎。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "日本艺术家铁臣（Tetsuomi,1905—1980）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u19",
+     "name": "南亚手工艺品协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "颜水龙创办的具名协会，设计并销售手工品。",
+     "evidence": [
+      {
+       "line": 415,
+       "quote": "他创办了南亚手工艺品协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u20",
+     "name": "山本鼎",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到日本画家与木刻版画家，1924年赴台建议。",
+     "evidence": [
+      {
+       "line": 417,
+       "quote": "山本鼎（1882—1946）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u21",
+     "name": "竹制品工艺中心",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本政府建立的推动竹制品出口的具名中心。",
+     "evidence": [
+      {
+       "line": 426,
+       "quote": "建立起了竹浆中心和竹制品工艺中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u22",
+     "name": "商品艺术展（1932）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年在台湾举行的大规模展会。",
+     "evidence": [
+      {
+       "line": 436,
+       "quote": "1932年举行的商品艺术展"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u23",
+     "name": "台湾展会（1935）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年举行两个月，为侵占台湾40年的纪念展会。",
+     "evidence": [
+      {
+       "line": 438,
+       "quote": "此次展会是日本总督为了纪念日本侵占台湾40年而举行的纪念展会"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u24",
+     "name": "家本觉治",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到为台湾展会设计海报的日本设计师。",
+     "evidence": [
+      {
+       "line": 440,
+       "quote": "日本设计师家本觉治（生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u25",
+     "name": "殖民地商业主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "日本在韩国采取的政策，重基础设施建设与原料出口。",
+     "evidence": [
+      {
+       "line": 444,
+       "quote": "日本当时采取了“殖民地商业主义”的政策"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u26",
+     "name": "高丽纺织公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1897年安敬苏成立的纺织公司。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "安敬苏成立了高丽纺织公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u27",
+     "name": "安敬苏",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到高丽纺织公司创立者。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "安敬苏成立了高丽纺织公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u28",
+     "name": "《通亚日报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "金宋苏创办的报纸，表达韩国公众观点。",
+     "evidence": [
+      {
+       "line": 464,
+       "quote": "他也是韩国《通亚日报》的创办者"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u29",
+     "name": "华生百货公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "20世纪20—30年代汉城唯一韩国人所有的企业。",
+     "evidence": [
+      {
+       "line": 466,
+       "quote": "华生百货公司在韩国的各种类型的企业中占据了特殊地位"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u30",
+     "name": "朴熏世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到华生百货公司拥有者。",
+     "evidence": [
+      {
+       "line": 466,
+       "quote": "它的拥有者是朴熏世"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u31",
+     "name": "韩语字符",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "诞生于15世纪，1894年首次用于公文。",
+     "evidence": [
+      {
+       "line": 470,
+       "quote": "用于韩语书写的韩语字符诞生于15世纪"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u32",
+     "name": "《韩国日报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1905年由贝瑟尔与韩国同事刊发的双语报纸。",
+     "evidence": [
+      {
+       "line": 478,
+       "quote": "于1905年刊发了双语版的《韩国日报》"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u33",
+     "name": "欧内斯特·贝瑟尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到英国记者，参与创办《韩国日报》。",
+     "evidence": [
+      {
+       "line": 478,
+       "quote": "一名英国记者欧内斯特·贝瑟尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u34",
+     "name": "五一运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1919年爆发的韩国反日运动，有200多万人游行。",
+     "evidence": [
+      {
+       "line": 462,
+       "quote": "1919年五一运动后"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u35",
+     "name": "韩文版《圣经》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1885年韩英版出版，1910年完整韩语版出版。",
+     "evidence": [
+      {
+       "line": 482,
+       "quote": "1885年，韩文及英文版《圣经》出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u36",
+     "name": "金宋苏",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到汉阳纺织公司成立者与《通亚日报》创办者。",
+     "evidence": [
+      {
+       "line": 464,
+       "quote": "1919年由金宋苏成立的汉阳纺织公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch36-s14-u37",
+     "name": "尼桑",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "中国东北重工业发展总公司的设立者。",
+     "evidence": [
+      {
+       "line": 393,
+       "quote": "日本最早开始的汽车品牌之一尼桑在中国东北成立了"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch36-s14-r01",
+     "subject_uid": "ch36-s14-u04",
+     "predicate": "located_at",
+     "object_uid": "ch36-s14-u03",
+     "direction_basis": "铁路株式会社由东北长春至大连段铁路建设而成。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "日本控制了东北长春至大连段铁路"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r02",
+     "subject_uid": "ch36-s14-u06",
+     "predicate": "created_by",
+     "object_uid": "ch36-s14-u37",
+     "direction_basis": "该总公司由尼桑成立。",
+     "evidence": [
+      {
+       "line": 393,
+       "quote": "尼桑在中国东北成立了“重工业发展总公司”"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r03",
+     "subject_uid": "ch36-s14-u07",
+     "predicate": "created_by",
+     "object_uid": "ch36-s14-u04",
+     "direction_basis": "铁路公司建造宾馆等设施并设计列车。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "铁路公司专门为日本游客沿铁路站点建造了宾馆等设施"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r04",
+     "subject_uid": "ch36-s14-u09",
+     "predicate": null,
+     "object_uid": "ch36-s14-u08",
+     "direction_basis": "原文只说同化政策在原敬上台后遭到反对，无正式谓词承载「反对」。",
+     "evidence": [
+      {
+       "line": 399,
+       "quote": "而此政策在1918年日本新任首相原敬上台后遭到反对"
+      }
+     ],
+     "predicate_gap_note": "「政策被政治人物反对」在67条谓词中无对应条目。"
+    },
+    {
+     "rid": "ch36-s14-r05",
+     "subject_uid": "ch36-s14-u13",
+     "predicate": "influenced_by",
+     "object_uid": "ch36-s14-u14",
+     "direction_basis": "「在柳宗悦的影响下，台湾的民艺运动也开始兴起」。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "在柳宗悦的影响下，台湾的民艺运动也开始兴起"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r06",
+     "subject_uid": "ch36-s14-u13",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s14-u15",
+     "direction_basis": "金関丈夫为该运动发起者。",
+     "evidence": [
+      {
+       "line": 413,
+       "quote": "台湾民艺运动是由台湾民俗与工艺期刊《台湾民俗》的创立者，药学专家金関丈夫"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r07",
+     "subject_uid": "ch36-s14-u19",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s14-u17",
+     "direction_basis": "颜水龙创办南亚手工艺品协会。",
+     "evidence": [
+      {
+       "line": 415,
+       "quote": "他创办了南亚手工艺品协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r08",
+     "subject_uid": "ch36-s14-u26",
+     "predicate": "introduced_by",
+     "object_uid": "ch36-s14-u27",
+     "direction_basis": "安敬苏成立高丽纺织公司。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "安敬苏成立了高丽纺织公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r09",
+     "subject_uid": "ch36-s14-u28",
+     "predicate": "published_by",
+     "object_uid": "ch36-s14-u36",
+     "direction_basis": "《通亚日报》由金宋苏创办。",
+     "evidence": [
+      {
+       "line": 464,
+       "quote": "他也是韩国《通亚日报》的创办者"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r10",
+     "subject_uid": "ch36-s14-u29",
+     "predicate": "operated_by",
+     "object_uid": "ch36-s14-u30",
+     "direction_basis": "华生百货由朴熏世拥有。",
+     "evidence": [
+      {
+       "line": 466,
+       "quote": "它的拥有者是朴熏世"
+      }
+     ]
+    },
+    {
+     "rid": "ch36-s14-r11",
+     "subject_uid": "ch36-s14-u32",
+     "predicate": "published_by",
+     "object_uid": "ch36-s14-u33",
+     "direction_basis": "贝瑟尔与同事刊发《韩国日报》。",
+     "evidence": [
+      {
+       "line": 478,
+       "quote": "于1905年刊发了双语版的《韩国日报》"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch36-s14-f01",
+     "caption_no": "36.12",
+     "caption_line": 388,
+     "caption_quote": "图 36.12：亚洲快递，1934—1943。",
+     "image": "images/db04c5c6c846af1ed3a90932eca80985b960580b538872a72a36cbae0af4027e.jpg",
+     "shows": "亚洲快递1934—1943流线型列车图，对应正文「流线型火车亚洲列车」的速度与舒适度陈述。",
+     "linked_uids": [
+      "ch36-s14-u07"
+     ]
+    },
+    {
+     "fid": "ch36-s14-f02",
+     "caption_no": "36.13",
+     "caption_line": 420,
+     "caption_quote": "图 36.13：台湾推车，20世纪20年代。",
+     "image": "images/faf5da2d36593ed65d54831c2912645aaaddcb160178e6397688fa15cb932cf8.jpg",
+     "shows": "台湾推车照片，展示人力轻车轨道这一技术，对应轻车与轻轨货车结构陈述。",
+     "linked_uids": [
+      "ch36-s14-u11"
+     ]
+    },
+    {
+     "fid": "ch36-s14-f03",
+     "caption_no": "36.14",
+     "caption_line": 458,
+     "caption_quote": "图36.14：汉城的路面电车，20世纪初。",
+     "image": "images/3ad004583fccedeef67c121a1cbbcd966c6aca76bf13626e6717e057a5113a81.jpg",
+     "shows": "汉城路面电车照片，对应韩国汉城早期电力、汽车和电报系统的陈述。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "L413 作「日本艺术家铁臣（Tetsuomi,1905—1980）」，L428 作「力石铁臣」，本节未说明是否同一人。",
+     "evidence": [
+      {
+       "line": 428,
+       "quote": "还有石川钦一郎(1871一1945）以及力石铁臣"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图36.12 图注在 L388、图片在 L391，图注先于图片，与本章多数「先图后注」顺序相反。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "图 36.12：亚洲快递，1934—1943。"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「日本对韩国工业发展的推动在殖民历史上是前所未有的」是经济学家艾图·克里的判断，非本节自证事实。",
+     "evidence": [
+      {
+       "line": 448,
+       "quote": "在殖民历史上是前所未有的"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「台湾展会」既是一次性纪念展览（事件），又设四个展馆40多个战区（近似机构）；取事件并记两可。",
+     "evidence": [
+      {
+       "line": 438,
+       "quote": "此次展会是日本总督为了纪念日本侵占台湾40年而举行的纪念展会"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「1871一1945」使用汉字「一」作连接号，转写不一致；照录不代改。",
+     "evidence": [
+      {
+       "line": 428,
+       "quote": "石川钦一郎(1871一1945）"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

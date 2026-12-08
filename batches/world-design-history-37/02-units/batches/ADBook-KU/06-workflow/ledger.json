@@ -1,0 +1,77 @@
+{
+ "batch_id": "ADBook-KU",
+ "rows": [
+  {
+   "source_id": "ADB01",
+   "title": "装饰艺术运动 ART DECO",
+   "figures": 3,
+   "cards": 0,
+   "status": "不适用（非正文）"
+  },
+  {
+   "source_id": "ADB02",
+   "title": "序 趣味与时间",
+   "figures": 7,
+   "cards": 2,
+   "status": "部分（首批）"
+  },
+  {
+   "source_id": "ADB03",
+   "title": "目录",
+   "figures": 0,
+   "cards": 0,
+   "status": "不适用（非正文）"
+  },
+  {
+   "source_id": "ADB04",
+   "title": "1 装饰艺术运动的前缘要素",
+   "figures": 57,
+   "cards": 80,
+   "status": "已完成（逐节精读）"
+  },
+  {
+   "source_id": "ADB05",
+   "title": "2 开端：巴黎国际博览会·1925",
+   "figures": 36,
+   "cards": 2,
+   "status": "部分（首批）"
+  },
+  {
+   "source_id": "ADB06",
+   "title": "③ 装饰艺术运动的地域展开（上）",
+   "figures": 96,
+   "cards": 8,
+   "status": "部分（首批）"
+  },
+  {
+   "source_id": "ADB07",
+   "title": "4 装饰艺术运动的地域展开（下）——美国：装饰艺术的高峰",
+   "figures": 44,
+   "cards": 5,
+   "status": "部分（首批）"
+  },
+  {
+   "source_id": "ADB08",
+   "title": "⑤ 名人与名作: 装饰艺术运动的几许经典",
+   "figures": 64,
+   "cards": 7,
+   "status": "部分（首批）"
+  },
+  {
+   "source_id": "ADB09",
+   "title": "结语 装饰的现代之维",
+   "figures": 3,
+   "cards": 1,
+   "status": "部分（首批）"
+  },
+  {
+   "source_id": "ADB10",
+   "title": "后记",
+   "figures": 187,
+   "cards": 0,
+   "status": "不适用（非正文）"
+  }
+ ],
+ "figures_total": 497,
+ "cards_total": 105
+}

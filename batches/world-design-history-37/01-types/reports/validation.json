@@ -1,0 +1,45 @@
+{
+  "result": "PASS",
+  "scope": "只校验可追溯性与格式合法性；不证明语义正确、不证明字段必填、不证明类型划分合理",
+  "checked_items": 742,
+  "checked_refs": 828,
+  "error_count": 0,
+  "warning_count": 1,
+  "systems": [
+    {
+      "system_id": "info-ku-8",
+      "types": 8,
+      "fields": 210,
+      "documents": 1,
+      "unresolved": 0
+    },
+    {
+      "system_id": "kds-15",
+      "types": 15,
+      "fields": 14,
+      "documents": 1,
+      "unresolved": 0
+    },
+    {
+      "system_id": "pnp-9",
+      "types": 9,
+      "fields": 30,
+      "documents": 2,
+      "unresolved": 0
+    },
+    {
+      "system_id": "wf-v4.0-8",
+      "types": 8,
+      "fields": 244,
+      "documents": 4,
+      "unresolved": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "where": "active-types.json",
+      "message": "生效基线尚未选定（UNSELECTED）。这是待用户确认项，不是机械错误。"
+    }
+  ]
+}

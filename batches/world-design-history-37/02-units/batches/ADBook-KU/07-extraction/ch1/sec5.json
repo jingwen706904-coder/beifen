@@ -1,0 +1,382 @@
+{
+  "section": "五、“立体”的思维",
+  "range": "ADB04:303-399",
+  "units": [
+    {
+      "slug": "cubism",
+      "type": "文化",
+      "title": "立体主义",
+      "name_en": "Cubism",
+      "desc_zh": "20世纪最重要的先锋运动之一，也是现代装饰艺术风格的另一个源头；作为一种艺术风潮集中发生于1907—1914年之间，正值装饰艺术运动的酝酿、发端期，发起人主要有毕加索与布拉克。",
+      "desc_en": "One of the most important avant-garde movements of the 20th century and another source of the Art Deco style. As an artistic current it was concentrated between 1907 and 1914, exactly the period in which Art Deco was brewing and taking shape; its initiators were above all Picasso and Braque.",
+      "desc_cite": [
+        {"line": 305, "contains": "现代装饰艺术风格的另一个源头"},
+        {"line": 307, "contains": "立体主义是20世纪最重要的先锋运动之一"},
+        {"line": 311, "contains": "立体主义作为一种艺术风潮"}
+      ],
+      "body": [
+        {"field": "思想背景", "text": "立体主义的出现不是艺术家头脑中空想的结果：20世纪时空相对论、原子射线、生物细胞学等新科技的进展，使“空间”“时间”“质量”等基本概念面临挑战；摄影摄像技术又使真实记录外部世界的功能脱离美术领域，画家转而以更新的视角与观念表现人对自然和人生的理解。", "cites": [{"line": 307, "contains": "随着摄影摄像技术的出现"}, {"line": 307, "contains": "传统的“空间”、“时间”、“质量”等基本概念的有效性都面临着新的挑战"}]},
+        {"field": "发起人", "text": "发起人主要有两位：西班牙画家毕加索，以及毕加索的朋友及同行布拉克；两人中发挥最主要作用的是毕加索，但“立体主义”这一名称的出现却首先由布拉克引发。", "cites": [{"line": 311, "contains": "一位是著名的西班牙画家毕加索"}, {"line": 311, "contains": "“立体主义”这一名称的出现，却首先是由布拉克引发的"}]},
+        {"field": "空间与形式", "text": "在毕加索和布拉克的作品面前，人们关于“空间”与“形式”的基本观念开始发生变化：虽仍能分辨人或物的独立形象，但形象已不再那么清晰，前景中的人与物越来越消融到作为背景的画面之中。", "cites": [{"line": 334, "contains": "人们关于“空间”与“形式”的基本观念开始发生变化"}, {"line": 361, "contains": "前景中的人与物已越来越消融到作为背景的画面之中去了"}]},
+        {"field": "命名机制", "text": "为这些画家贴上“立体主义者”标签的其实是艺术评论者；艺术家在创作之初往往是无意识或下意识的，标签多由观众和批评家赋予。", "cites": [{"line": 313, "contains": "赋予艺术家们这样或那样的标签的，往往不是艺术家本人，而是观众和批评家"}]},
+        {"field": "理论态度", "text": "毕加索和布拉克没有留下与立体主义美学观念有关的理论著作，也不打算作理论归纳；他们认为理论总结会给本来属于开放性艺术形态的立体主义戴上框框。", "cites": [{"line": 398, "contains": "但是他们却没有留下与立体主义美学观念有关的理论著作"}, {"line": 398, "contains": "为本来属于开放性艺术形态的立体主义戴上了框框"}]}
+      ]
+    },
+    {
+      "slug": "k-picasso",
+      "type": "人物",
+      "title": "毕加索",
+      "name_en": "Pablo Picasso",
+      "desc_zh": "西班牙艺术家（1881—1973），立体主义的主要发起人与首要创始人；1907年创作《亚威农的少女》，1909年又开启立体主义雕塑时代，是本节所述“立体”思维的核心实践者。",
+      "desc_en": "Spanish artist (1881–1973), principal initiator and foremost founder of Cubism; he painted Les Demoiselles d'Avignon in 1907 and in 1909 opened the era of Cubist sculpture, making him the central practitioner of the “cubic” thinking discussed in this section.",
+      "desc_cite": [
+        {"line": 326, "contains": "Pablo Picasso, 1881—1973"},
+        {"line": 311, "contains": "一位是著名的西班牙画家毕加索"},
+        {"line": 330, "contains": "他是立体主义的主要代表"}
+      ],
+      "body": [
+        {"field": "地位", "text": "立体主义派发起人之一，两人之中发挥了最主要作用的还是毕加索。", "cites": [{"line": 311, "contains": "两人之中发挥了最主要作用的还是毕加索"}]},
+        {"field": "观念来源", "text": "立体主义观念的产生受两个具体因素促动：一是1906年塞尚的大规模个人回顾展，展出大批“几何化”静物、风景和浴女作品，使毕加索大受启发；二是巴黎自然博物馆的人类学展览会，会上展出非洲土著部落的木雕面具等原始艺术作品，其近乎抽象的形态处理为毕加索提供了丰富养料。", "cites": [{"line": 315, "contains": "1906年，塞尚举行了大规模个人回顾展"}, {"line": 332, "contains": "木雕面具等原始艺术作品"}]},
+        {"field": "雕塑实践", "text": "1909年遵从分析立体主义的原则，同时参照非洲土著原始雕刻的风格，创作一尊妇女头像雕塑作品，从而开启了立体主义雕塑时代。", "cites": [{"line": 378, "contains": "从而开启了立体主义雕塑时代"}]},
+        {"field": "对理论的态度", "text": "与布拉克一样不构造任何理论，也反对别人越俎代庖，并以“严禁与驾驶员闲谈”这一简洁到位的譬喻表明态度。", "cites": [{"line": 398, "contains": "严禁与驾驶员闲谈"}]}
+      ]
+    },
+    {
+      "slug": "k-braque",
+      "type": "人物",
+      "title": "布拉克",
+      "name_en": "Georges Braque",
+      "desc_zh": "法国画家、雕塑家（1881—1973），立体主义发起人之一；1908年按立体主义方法与原则创作《埃斯塔克的房子》，批评家对小立方体的评语使“立体主义”之名由此而来。",
+      "desc_en": "French painter and sculptor (1881–1973), one of the initiators of Cubism; in 1908 he painted House at L'estaque following Cubist method, and a critic's remark about its little cubes gave the name “Cubism” its origin.",
+      "desc_cite": [
+        {"line": 339, "contains": "Georges Braque, 1881—1973"},
+        {"line": 311, "contains": "另一位则是毕加索的朋友及同行布拉克"},
+        {"line": 343, "contains": "1908年所创作的《埃斯塔克的房子》成为立体主义的代表作"}
+      ],
+      "body": [
+        {"field": "身份与起点", "text": "法国画家、雕塑家；年轻时在勒阿弗尔当过房子油漆工和装饰师，1897—1899年在美术学校夜校读艺术与绘画，1903年入巴黎胡伯特学院学习绘画。", "cites": [{"line": 341, "contains": "年轻时在勒阿弗尔（Le Havre）当过房子油漆工和装饰师"}]},
+        {"field": "与毕加索的关系", "text": "1907年结识毕加索并成为终身至交；初见《亚威农的少女》时深受震撼，但震撼之余又理解这幅画及其怪异的结构，并勇敢地将其作为自己毕生的艺术取向。", "cites": [{"line": 343, "contains": "也是这年结识毕加索，并成为终身至交"}, {"line": 313, "contains": "并且勇敢地将其作为自己毕生的艺术取向"}]},
+        {"field": "技法实践", "text": "1911—1914年间制作拼贴画，实践立体主义的绘画技法，把布、木头、报纸等诸多材料拼贴在绘画里。", "cites": [{"line": 343, "contains": "1911—1914年间制作拼贴画"}]},
+        {"field": "命名作用", "text": "“立体主义”这一名称的出现首先由布拉克引发，其《埃斯塔克的房子》被批评家称为由“小立方体组成”。", "cites": [{"line": 311, "contains": "却首先是由布拉克引发的"}, {"line": 313, "contains": "纯粹是由“小立方体组成的”"}]}
+      ]
+    },
+    {
+      "slug": "les-demoiselles-d-avignon",
+      "type": "作品",
+      "title": "《亚威农的少女》",
+      "name_en": "Les Demoiselles d'Avignon",
+      "desc_zh": "毕加索1907年的油画，立体主义的发轫之作，现藏于美国纽约现代艺术博物馆（MoMA）；作品突破传统西方绘画的透视技法，创造“异质”空间透视与组合技法。",
+      "desc_en": "A 1907 oil painting by Picasso and the inaugural work of Cubism, now in the Museum of Modern Art (MoMA) in New York; it breaks with the perspective technique long used in Western painting and creates a “heterogeneous” spatial perspective and compositional technique.",
+      "desc_cite": [
+        {"line": 313, "contains": "立体主义的发轫之作"},
+        {"line": 317, "contains": "《亚威农的少女》（Les Demoiselles d'Avignon）"},
+        {"line": 318, "contains": "现藏于美国纽约现代艺术博物馆"}
+      ],
+      "body": [
+        {"field": "年代与作者", "text": "毕加索创作于1907年的绘画作品，被视为立体主义的发轫之作。", "cites": [{"line": 313, "contains": "是毕加索创作于1907年的绘画作品《亚威农的少女》"}]},
+        {"field": "形式突破", "text": "明确突破了传统西方绘画一贯使用的透视技法，转而创造一种“异质”空间透视与组合技法。", "cites": [{"line": 313, "contains": "转而创造了一种“异质”空间透视与组合技法"}]},
+        {"field": "画面构成", "text": "画面中的人与物不再是平面维度上的组合与排列，而成了立体维度上的另类想象与建构；从侧面角度所画的鼻子与从正面角度所画的面庞被硬性组合为同一个画面。", "cites": [{"line": 313, "contains": "被硬性组合为同一个画面"}]},
+        {"field": "接受与影响", "text": "对不具备“立体思维”的人来说，画面中的人与物都成了形态各异的“怪物”；布拉克初见即深受震撼，并将其作为自己毕生的艺术取向。", "cites": [{"line": 313, "contains": "都成了形态各异的“怪物”"}]},
+        {"field": "收藏", "text": "现藏于美国纽约现代艺术博物馆（MoMA）。", "cites": [{"line": 318, "contains": "现藏于美国纽约现代艺术博物馆"}]}
+      ]
+    },
+    {
+      "slug": "house-at-lestague",
+      "type": "作品",
+      "title": "《埃斯塔克的房子》",
+      "name_en": "House at L'estaque",
+      "desc_zh": "布拉克1908年按照立体主义的方法和原则创作的风景画，画面充满具有鲜明立体感的大小色块，被艺术批评家称为纯粹由“小立方体组成”，“立体主义”一名由此而来，该作成为立体主义的代表作。",
+      "desc_en": "A landscape Braque painted in 1908 according to Cubist method and principles; filled with strongly three-dimensional blocks of colour, it was described by a critic as made purely of “little cubes”, from which the name “Cubism” arose, and it became a representative work of the movement.",
+      "desc_cite": [
+        {"line": 313, "contains": "《埃斯塔克的房子》（House at L'estaque）"},
+        {"line": 313, "contains": "“立体主义”一名由此而来"},
+        {"line": 343, "contains": "成为立体主义的代表作"}
+      ],
+      "body": [
+        {"field": "创作", "text": "1908年，布拉克按照立体主义的方法和原则创作。", "cites": [{"line": 313, "contains": "1908年，布拉克按照立体主义的方法和原则"}]},
+        {"field": "画面", "text": "画面中充满了具有鲜明立体感的大小色块，因此被批评家形容为纯粹由“小立方体组成的”风景画。", "cites": [{"line": 313, "contains": "具有鲜明立体感的大小色块"}]},
+        {"field": "命名意义", "text": "“立体主义”一名由此而来，形成“首要创始人一般被视为毕加索、名称却由布拉克作品引出”的有趣对照。", "cites": [{"line": 313, "contains": "“立体主义”一名由此而来"}, {"line": 313, "contains": "但立体主义这个名称却是由布拉克的作品引出的"}]}
+      ]
+    },
+    {
+      "slug": "k-cezanne",
+      "type": "人物",
+      "title": "塞尚",
+      "name_en": "Paul Cézanne",
+      "desc_zh": "法国画家（1839—1906），被誉为“现代绘画之父”；认为绘画的目的是对形、色、节奏和空间的探索，因关注物体结构与实体感而成为立体主义者追随的鼻祖，1906年的回顾展直接启发了毕加索。",
+      "desc_en": "French painter (1839–1906) hailed as the “father of modern painting”; he held that the aim of painting is the exploration of form, colour, rhythm and space, and his concern for structure and solidity made him the ancestor whom the Cubists followed. His 1906 retrospective directly inspired Picasso.",
+      "desc_cite": [
+        {"line": 348, "contains": "Paul Cézanne, 1839—1906"},
+        {"line": 352, "contains": "被誉为“现代绘画之父”"},
+        {"line": 315, "contains": "1906年，塞尚举行了大规模个人回顾展"}
+      ],
+      "body": [
+        {"field": "绘画主张", "text": "认为绘画的目的是对形、色、节奏和空间的探索，企图借助色彩的配合而不依赖明暗效果来表现体积。", "cites": [{"line": 352, "contains": "企图借助色彩的配合而不依赖明暗效果来表现体积"}]},
+        {"field": "对立体主义的影响", "text": "因对物体结构和实体感的关注而放弃印象主义，成为立体主义者追随的鼻祖。", "cites": [{"line": 352, "contains": "也因此成为立体主义者追随的鼻祖"}]},
+        {"field": "回顾展", "text": "1906年举行大规模个人回顾展，展出大批创作于20世纪初期的“几何化”静物、风景和浴女作品，使毕加索大受启发；同年去世。", "cites": [{"line": 315, "contains": "使毕加索大受启发"}, {"line": 352, "contains": "1906年举办回顾展，同年去世"}]},
+        {"field": "色彩观", "text": "对色彩的主观运用和强调色彩的造型意义，是他有别于传统观念的地方。", "cites": [{"line": 352, "contains": "他对色彩的主观运用和强调色彩的造型意义"}]}
+      ]
+    },
+    {
+      "slug": "analytic-synthetic",
+      "type": "术语",
+      "title": "分析性与综合性",
+      "name_en": "Analytic and Synthetic (Cubist spatial method)",
+      "desc_zh": "立体主义空间审视方法的两个特征：分析性强调对人或物的形体做多视点、多局域的分解处理；综合性强调将分析所得的多样性局域空间或平面重新联合为连续性的整体。",
+      "desc_en": "The two features of the Cubist way of examining space: the analytic one stresses breaking the form of persons or things into multiple viewpoints and multiple local zones; the synthetic one stresses reuniting the diverse local spaces or planes obtained through analysis into a continuous whole.",
+      "desc_cite": [
+        {"line": 361, "contains": "一方面具有“分析性”的特征"},
+        {"line": 361, "contains": "同时也带有明显的“综合性”倾向"}
+      ],
+      "body": [
+        {"field": "分析性", "text": "强调对人或物的形体做多视点、多局域的分解处理。", "cites": [{"line": 361, "contains": "强调对人或物的形体做多视点、多局域的分解处理"}]},
+        {"field": "综合性", "text": "强调将经由分析环节所获得的多样性局域空间或平面重新联合为连续性的整体。", "cites": [{"line": 361, "contains": "强调将经由分析环节所获得的多样性局域空间或平面重新联合为连续性的整体"}]},
+        {"field": "效果", "text": "经由上述转换，原本苍白死板的空间被赋予鲜活的色彩感、肌理感和实体感；“空间性”成为美术绘画中最基本最重要的构成要素，空间不再是惰性、消极的“虚无”，而成了积极、充实的“实在”。", "cites": [{"line": 361, "contains": "空间已不再是惰性的、消极的“虚无”了"}]},
+        {"field": "在雕塑中的延伸", "text": "毕加索1909年的妇女头像雕塑即遵从分析立体主义的原则。", "cites": [{"line": 378, "contains": "遵从分析立体主义的原则"}]}
+      ]
+    },
+    {
+      "slug": "k-leger",
+      "type": "人物",
+      "title": "莱热",
+      "name_en": "Fernand Léger",
+      "desc_zh": "早期立体主义运动的代表人物之一（1881—1954），更关心当代人的具体生活景象，尤其机械、建筑、电影、戏剧和广告等与工艺美术设计紧密关联的领域；其风格有时被直接称为“机械立体主义”。",
+      "desc_en": "One of the representative figures of the early Cubist movement (1881–1954); more concerned with the concrete life of contemporary people, especially machinery, architecture, film, theatre and advertising — fields closely tied to craft and design. His style is sometimes called directly “mechanical Cubism”.",
+      "desc_cite": [
+        {"line": 363, "contains": "早期立体主义运动的代表人物还有莱热"},
+        {"line": 372, "contains": "“机械立体主义”"}
+      ],
+      "body": [
+        {"field": "题材取向", "text": "毕加索和布拉克都喜欢以人物和自然景象入画，而莱热更关心当代人的具体生活景象，尤其是机械、建筑、电影、戏剧和广告等与工艺美术设计紧密关联的领域。", "cites": [{"line": 363, "contains": "而莱热更关心当代人的具体生活景象"}]},
+        {"field": "机械化观念", "text": "认为“机械化”不仅从实用功能上是近代人类文明最具突破性的创造，从艺术设计角度也是富有深厚审美价值的创新。", "cites": [{"line": 363, "contains": "也是富有深厚审美价值的创新"}]},
+        {"field": "形式探索", "text": "1910年之前花费数年时间以“林中裸体”为主题进行繁复的技术探索，人体往往被简化成机械性的圆管形态，在视觉层面应和了拉美特利“人是机器”的观念。", "cites": [{"line": 363, "contains": "以“林中裸体”为主题"}, {"line": 372, "contains": "“人是机器”的观念"}]},
+        {"field": "风格定名", "text": "另一幅以“城市”为主题的作品遵循同样的思维路径，以至于人们有时直接将他的风格称为“机械立体主义”。", "cites": [{"line": 372, "contains": "以“城市”为主题的作品遵循了同样的思维路径"}, {"line": 372, "contains": "直接将他的风格称为“机械立体主义”"}]}
+      ]
+    },
+    {
+      "slug": "k-delaunay",
+      "type": "人物",
+      "title": "德劳涅",
+      "name_en": "Robert Delaunay",
+      "desc_zh": "画家（1885—1941），作品不仅在形式上掺入机械性元素，还直接以机械性事物作为画面的核心表现内容，最具代表性的题材是巴黎埃菲尔铁塔；他注重对光的构成进行解析，突破了毕加索、布拉克对单调色彩的固守。",
+      "desc_en": "Painter (1885–1941) whose works not only mix mechanical elements into their form but take mechanical things as the core subject of the picture, the Eiffel Tower in Paris being the most representative motif; he analysed the composition of light and broke with the adherence to muted colour common in Picasso and Braque.",
+      "desc_cite": [
+        {"line": 374, "contains": "德劳涅（Robert Delaunay，1885—1941）"},
+        {"line": 374, "contains": "其中最具代表性的题材就是法国巴黎的埃菲尔铁塔"}
+      ],
+      "body": [
+        {"field": "机械性题材", "text": "相对于莱热显得更为直接：作品不仅在形式上掺入机械性元素，而且还直接以机械性事物作为画面的核心表现内容。", "cites": [{"line": 374, "contains": "而且还直接以机械性事物作为其画面的核心表现内容"}]},
+        {"field": "埃菲尔铁塔", "text": "以巴黎埃菲尔铁塔为最具代表性的题材，甚至就是以绘画埃菲尔铁塔而成就声名；铁塔并非客观描摹，而只是一个“依托”、一个“镜像”、一个“折射源”，从中可折射出巴黎不同地区、不同时间的天光景象。", "cites": [{"line": 374, "contains": "铁塔在他这里只是一个“依托”"}, {"line": 374, "contains": "从铁塔的身上可以折射出巴黎不同地区、不同时间的天光景象"}]},
+        {"field": "光与色彩", "text": "认为光是一切生命与能量的源泉，同时也是色彩的源泉，因而在作品中更加注重对光的构成进行解析。", "cites": [{"line": 374, "contains": "他认为光是一切生命与能量的源泉"}]},
+        {"field": "与毕加索、布拉克的差异", "text": "突破了在毕加索和布拉克那里所常见的对于单调色彩的固守。", "cites": [{"line": 374, "contains": "突破了在毕加索和布拉克那里所常见的对于单调色彩的固守"}]}
+      ]
+    },
+    {
+      "slug": "false-space-and-anti-space",
+      "type": "术语",
+      "title": "假空间与反空间",
+      "name_en": "False space and anti-space",
+      "desc_zh": "立体主义雕塑家为彰显立体主义雕塑与非立体主义雕塑之别而发明的新型造型技术，本质涵义是“以虚为实”，在正反关系、明暗关系等高度对比性问题上采用逆向型思维原则，以获出人意料又在情理之中的效果。",
+      "desc_en": "New modelling techniques invented by Cubist sculptors to distinguish Cubist sculpture from non-Cubist sculpture; their essential meaning is “treating the void as solid”, applying a reversed mode of thinking to highly contrastive issues such as positive/negative and light/dark relations, so as to obtain effects that are unexpected yet plausible.",
+      "desc_cite": [
+        {"line": 396, "contains": "立体主义雕塑家发明了“假空间”与“反空间”等新型造型技术"},
+        {"line": 396, "contains": "其本质涵义是“以虚为实”"}
+      ],
+      "body": [
+        {"field": "问题背景", "text": "立体主义派在雕塑领域所面临的问题与架上绘画不同：雕塑本身就是立体的，无需刻意在二维画面上重新创造立体意象；也正因如此，更需要绞尽脑汁彰显立体主义雕塑与非立体主义雕塑的差别。", "cites": [{"line": 378, "contains": "因为雕塑本身就是立体的"}, {"line": 396, "contains": "就更需要设计师和艺术家绞尽脑汁"}]},
+        {"field": "技术内容", "text": "立体主义雕塑家发明了“假空间”与“反空间”等新型造型技术。", "cites": [{"line": 396, "contains": "立体主义雕塑家发明了“假空间”与“反空间”等新型造型技术"}]},
+        {"field": "本质", "text": "本质涵义是“以虚为实”，在正反关系、明暗关系等具有高度对比性的问题上，采用逆向型思维原则。", "cites": [{"line": 396, "contains": "其本质涵义是“以虚为实”"}, {"line": 396, "contains": "采用逆向型思维原则"}]},
+        {"field": "参照", "text": "这一技法与英国雕塑家摩尔的路数有异曲同工之妙。", "cites": [{"line": 396, "contains": "与英国雕塑家摩尔的路数有异曲同工之妙"}]}
+      ]
+    },
+    {
+      "slug": "congo-textile",
+      "type": "作品",
+      "title": "织毯",
+      "name_en": "Congo textile (plate)",
+      "desc_zh": "20世纪早期在非洲刚果地区发掘出来的丝织品，其几何形构图与色彩构成都是装饰艺术模仿和推崇的风格元素；现藏于法国非洲和大洋洲艺术博物馆。",
+      "desc_en": "A silk textile excavated in the Congo region of Africa in the early 20th century; its geometric composition and colour scheme are stylistic elements that Art Deco imitated and prized. It is now in the Musée des Arts d'Afrique et d'Océanie in France.",
+      "desc_cite": [
+        {"line": 356, "contains": "20世纪早期在非洲刚果地区发掘出来的丝织品"},
+        {"line": 356, "contains": "都是装饰艺术模仿和推崇的风格元素"},
+        {"line": 356, "contains": "现藏于法国非洲和大洋洲艺术博物馆"}
+      ],
+      "body": [
+        {"field": "形制与来源", "text": "20世纪早期在非洲刚果地区发掘出来的丝织品。", "cites": [{"line": 356, "contains": "20世纪早期在非洲刚果地区发掘出来的丝织品"}]},
+        {"field": "装饰艺术价值", "text": "其几何形构图与色彩构成，都是装饰艺术模仿和推崇的风格元素。", "cites": [{"line": 356, "contains": "其几何形构图与色彩构成"}]},
+        {"field": "收藏", "text": "现藏于法国非洲和大洋洲艺术博物馆（Musée des Arts d'Afrique et d'Océanie）。", "cites": [{"line": 356, "contains": "Musée des Arts d'Afrique et d'Océanie"}]}
+      ]
+    },
+    {
+      "slug": "african-mask",
+      "type": "作品",
+      "title": "面具",
+      "name_en": "African bionic mask (plate)",
+      "desc_zh": "一款古代仿生面具，木质，20世纪早期出土于非洲西海岸地区；非洲古典艺术是装饰艺术的另一个重要风格来源，现藏于法国非洲和大洋洲艺术博物馆。",
+      "desc_en": "An ancient bionic-style wooden mask unearthed in the early 20th century in the coastal region of West Africa; classical African art is another important stylistic source of Art Deco. It is now in the Musée des Arts d'Afrique et d'Océanie in France.",
+      "desc_cite": [
+        {"line": 370, "contains": "这是一款古代仿生面具，木质"},
+        {"line": 370, "contains": "非洲古典艺术是装饰艺术的另一个重要的风格来源"},
+        {"line": 370, "contains": "现藏于法国非洲和大洋洲艺术博物馆"}
+      ],
+      "body": [
+        {"field": "形制", "text": "一款古代仿生面具，木质，20世纪早期出土于非洲西海岸地区。", "cites": [{"line": 370, "contains": "20世纪早期出土于非洲西海岸地区"}]},
+        {"field": "风格来源地位", "text": "非洲古典艺术是装饰艺术的另一个重要的风格来源。", "cites": [{"line": 370, "contains": "非洲古典艺术是装饰艺术的另一个重要的风格来源"}]},
+        {"field": "对立体主义的意义", "text": "人类学家在非洲加蓬、刚果和尼日利亚等地土著部落搜集的木雕面具等原始艺术作品，共同特点是都以近乎抽象的方法处理物体形态、以概念化的几何式分割手法处理人体，为毕加索提供了丰富养料。", "cites": [{"line": 332, "contains": "以近乎抽象的方法来处理物体的形态"}, {"line": 332, "contains": "这也为毕加索提供了丰富的养料"}]},
+        {"field": "收藏", "text": "现藏于法国非洲和大洋洲艺术博物馆（Musée des Arts d'Afrique et d'Océanie）。", "cites": [{"line": 370, "contains": "现藏于法国非洲和大洋洲艺术博物馆"}]}
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "subject": "cubism",
+      "predicate": "发轫于",
+      "object": "les-demoiselles-d-avignon",
+      "evidence": {"line": 313, "contains": "立体主义的发轫之作"},
+      "note": "原文以《亚威农的少女》（毕加索，1907）为立体主义的发轫之作。"
+    },
+    {
+      "subject": "house-at-lestague",
+      "predicate": "催生名称",
+      "object": "cubism",
+      "evidence": {"line": 313, "contains": "“立体主义”一名由此而来"},
+      "note": "批评家称布拉克此画由“小立方体组成”，“立体主义”之名由此而来；而名称的出现首先由布拉克引发（311行）。"
+    },
+    {
+      "subject": "k-cezanne",
+      "predicate": "启发",
+      "object": "k-picasso",
+      "evidence": {"line": 315, "contains": "使毕加索大受启发"},
+      "note": "1906年塞尚大规模个人回顾展展出“几何化”静物、风景和浴女作品，是促动毕加索立体主义观念的第一个因素。"
+    },
+    {
+      "subject": "african-mask",
+      "predicate": "提供形式养料",
+      "object": "k-picasso",
+      "evidence": {"line": 332, "contains": "这也为毕加索提供了丰富的养料"},
+      "note": "非洲土著部落木雕面具以近乎抽象的方法处理形态、以几何式分割处理人体。"
+    },
+    {
+      "subject": "k-leger",
+      "predicate": "被称",
+      "object": "cubism",
+      "evidence": {"line": 372, "contains": "直接将他的风格称为“机械立体主义”"},
+      "note": "因以机械化题材与圆管形态入画，其风格被视为立体主义的一个变体称谓。"
+    },
+    {
+      "subject": "k-delaunay",
+      "predicate": "突破",
+      "object": "cubism",
+      "evidence": {"line": 374, "contains": "突破了在毕加索和布拉克那里所常见的对于单调色彩的固守"},
+      "note": "以光为色彩与能量之源解析光的构成，打破毕加索、布拉克对单调色彩的固守。"
+    },
+    {
+      "subject": "false-space-and-anti-space",
+      "predicate": "用于",
+      "object": "cubism",
+      "evidence": {"line": 396, "contains": "立体主义雕塑家发明了“假空间”与“反空间”等新型造型技术"},
+      "note": "1909年毕加索的妇女头像雕塑开启立体主义雕塑时代（378行），此类技术即为回应雕塑领域特殊问题而发明。"
+    },
+    {
+      "subject": "k-picasso",
+      "predicate": "反对理论总结（“严禁与驾驶员闲谈”）",
+      "object": "cubism",
+      "evidence": {"line": 398, "contains": "严禁与驾驶员闲谈"},
+      "note": "毕加索与布拉克不构造理论也不许他人代庖，认为理论总结会给开放性的立体主义戴上框框。"
+    }
+  ],
+  "figures": [
+    {
+      "caption_line": 354,
+      "title": "织毯",
+      "object": "作品",
+      "shows": "20世纪早期在非洲刚果地区发掘出来的丝织品，其几何形构图与色彩构成被装饰艺术模仿和推崇；现藏于法国非洲和大洋洲艺术博物馆（Musée des Arts d'Afrique et d'Océanie）。",
+      "card_slug": "congo-textile",
+      "note": "图片文件见358行；图注为独立小节标题式图注（354行），归属单元 congo-textile。"
+    },
+    {
+      "caption_line": 368,
+      "title": "面具",
+      "object": "作品",
+      "shows": "一款古代仿生面具，木质，20世纪早期出土于非洲西海岸地区；非洲古典艺术是装饰艺术的另一个重要风格来源，现藏于法国非洲和大洋洲艺术博物馆。",
+      "card_slug": "african-mask",
+      "note": "图注为独立小节标题式图注（368行），说明文字见370行，归属单元 african-mask；本节图片文件位于365—367行区间。"
+    },
+    {
+      "caption_line": 380,
+      "title": "招贴画",
+      "object": "作品",
+      "shows": "英国摄影师德梅耶约1927年为美国化妆品公司“伊丽莎白·雅顿”（Elizabeth Arden）拍摄的广告人像作品，银盐感光照片，画面中的人像富有装饰艺术之美；原作现藏于堪培拉澳大利亚国家画廊。",
+      "card_slug": "",
+      "note": "图片文件见384、387行；图注标题作“招贴画”，实为德梅耶的广告人像摄影，与本节“立体”思维主题无直接文本关联，故不单立知识元（人物德梅耶小传见390—394行）。"
+    }
+  ],
+  "boundary_cases": [
+    {
+      "object": "立体主义（Cubism）",
+      "problem": "类型在“文化”“观念”“术语”之间摇摆：它既是艺术流派/文化风潮，又指一套空间与形式观念，还是批评家赐名的标签性术语。",
+      "suggest": "本条按“文化”（艺术流派）收录为 cubism；若知识库以“观念”统摄艺术运动，可平移但须保留 name_en=Cubism，并把“分析性/综合性”“假空间/反空间”留在“术语”层。",
+      "evidence": {"line": 305, "contains": "即指立体主义(Cubism)"}
+    },
+    {
+      "object": "《亚威农的少女》（Les Demoiselles d'Avignon）",
+      "problem": "原文既把它当作作品，又用它标记“立体主义的发轫”这一历史事件，易与“事件”类混淆；作品名与年代、收藏地散布在313、317、318三行。",
+      "suggest": "按“作品”收录一条，年代（1907）、作者（毕加索）、收藏（MoMA）写进 body 与 desc，不另立事件元。",
+      "evidence": {"line": 313, "contains": "《亚威农的少女》"}
+    },
+    {
+      "object": "毕加索、布拉克、塞尚、莱热、德劳涅",
+      "problem": "毕加索、布拉克、塞尚以人物小传框形式出现（326、339、348行），莱热、德劳涅仅在正文中被提及并附生卒年（363、374行）；小传内容部分跨出本节主题（如布拉克的拼贴、塞尚的师承），生卒年与出生地等信息来自框文而非正文。",
+      "suggest": "统一按“人物”各收一条，只采用本节行范围内的框文信息，不外推到其他章节；人物与作品、术语的关系放入 relations。",
+      "evidence": {"line": 326, "contains": "Pablo Picasso, 1881—1973"}
+    },
+    {
+      "object": "假空间 / 反空间",
+      "problem": "二者在原文以并列引号形式出现，像是技术手段（近“工序”）又像空间观念（近“观念”），且未给出各自定义。",
+      "suggest": "合并为一条“术语”（false-space-and-anti-space），不拆分、不臆造各自定义，仅保留原文“以虚为实”“逆向型思维原则”的表述。",
+      "evidence": {"line": 396, "contains": "“假空间”与“反空间”"}
+    },
+    {
+      "object": "分析性 / 综合性",
+      "problem": "原文作为立体主义空间审视方法的两种“特征/倾向”提出，既可视为术语，也可视为方法论观念；且“分析立体主义”在378行又作为既有流派名出现。",
+      "suggest": "合并为一条“术语”收录；378行“分析立体主义”仅在 body 中作为延伸引用，不另立流派元。",
+      "evidence": {"line": 361, "contains": "“分析性”的特征"}
+    },
+    {
+      "object": "织毯",
+      "problem": "图注标题为“织毯”，正文却称其为“丝织品”，且“20世纪早期发掘”与“古代/古典”的时间定位存在张力；作为“作品”时缺作者、缺专名。",
+      "suggest": "按“作品”收录，标题沿用图注“织毯”，描述严格照抄“丝织品”与“20世纪早期在非洲刚果地区发掘”，不补作者与专名。",
+      "evidence": {"line": 356, "contains": "丝织品"}
+    },
+    {
+      "object": "面具",
+      "problem": "图注称“古代仿生面具”，332行正文又称“木雕面具等原始艺术作品”来自加蓬、刚果、尼日利亚，而图注说出土于“非洲西海岸地区”，地域口径不完全一致；类型上也可归“文化”器物。",
+      "suggest": "按“作品”收录，地域表述分引两处原文（图注西海岸／正文加蓬、刚果、尼日利亚），不做统一改写。",
+      "evidence": {"line": 370, "contains": "古代仿生面具"}
+    },
+    {
+      "object": "招贴画（德梅耶摄“伊丽莎白·雅顿”广告人像）",
+      "problem": "图注标题作“招贴画”，但正文说明是银盐感光照片的广告人像摄影，且内容属装饰艺术摄影，与本小节“立体”思维无文本关联，疑为跨节插页。",
+      "suggest": "仅作 figures 收录（card_slug 留空），不单立知识元；如需著录，应转交装饰艺术摄影/招贴相关章节，类型取“作品”而非“出版物”。",
+      "evidence": {"line": 382, "contains": "银盐感光照片"}
+    },
+    {
+      "object": "埃菲尔铁塔",
+      "problem": "在374行以“题材/折射源”身份出现，可归“建筑”“地点”或“作品”，但本节仅将其作为德劳涅绘画的母题，未提供建造信息。",
+      "suggest": "暂不立知识元，只在 k-delaunay 的 body 与 relations 中作为对象提及；若需立元，建议取“建筑”，desc 仅写“法国巴黎的埃菲尔铁塔”。",
+      "evidence": {"line": 374, "contains": "法国巴黎的埃菲尔铁塔"}
+    },
+    {
+      "object": "“严禁与驾驶员闲谈”",
+      "problem": "是毕加索的一句譬喻式表态，介于“观念”（对理论总结的否定态度）与“术语”（引语式提法）之间，且不含人名年代等实体信息。",
+      "suggest": "不单立知识元，作为 k-picasso 的 body 字段与 relations 谓词保留；若知识库收“名言/观念”，可按“观念”补录并沿用398行引文。",
+      "evidence": {"line": 398, "contains": "严禁与驾驶员闲谈"}
+    },
+    {
+      "object": "摩尔（英国雕塑家）",
+      "problem": "396行仅以“英国雕塑家摩尔”一笔带过，无生卒年与作品，若立“人物”元则信息严重不足。",
+      "suggest": "暂不立元，仅在 false-space-and-anti-space 的 body 中作为参照对象保留；待他节出现完整小传时再合并。",
+      "evidence": {"line": 396, "contains": "英国雕塑家摩尔"}
+    }
+  ]
+}

@@ -1,0 +1,5123 @@
+{
+ "chapter": "ch16",
+ "label": "第16章亚非地区及前工业化国家",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第16章亚非地区及前工业化国家/full.md",
+ "source_sha256": "c2fd00c5a56a1df0ce2081bae5335e956b3db64d91c82b5085851940009c1f20",
+ "read_mode": "逐小节精读：13 个小节逐段读完，收「有名字且有实质陈述」的对象，只记原文明确陈述的关系（无合适谓词则留 predicate_gap_note），逐图照抄工作单图注与图片路径；空节只留 empty_section 疑点，不建知识元，不跨节建边，不补原文没有的类型、谓词与图注。",
+ "sections": [
+  {
+   "sid": "ch16-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    14
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s01-u01",
+     "name": "西方列强",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "复合国家集合而非单一主权主体；原文以其为主语陈述制造业、运输业和商业贸易的持续发展，15 类无「国家集团」类型。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "西方列强通过制造业、运输业和商业贸易的持续发展"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u02",
+     "name": "英国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认为主权国家，原文给出其在欧洲诸国中经济实力最强及海外殖民行为。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "英国、德国和法国的经济实力最为强劲"
+      },
+      {
+       "line": 7,
+       "quote": "英国对印度的侵袭亦是如此"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u03",
+     "name": "美国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认为主权国家，有 19 世纪下半叶后来居上、1914 年制造业总产值的实质陈述。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "美国因其发明和生产的急速发展而后来居上"
+      },
+      {
+       "line": 5,
+       "quote": "美国制造业总产值超过了英国、德国和法国的总和"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u04",
+     "name": "帝国主义",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文以「这一术语」引出历史学家的说法，但定义句在转写中被截断，只能确认术语名称。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "“帝国主义”这一术语之所"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u05",
+     "name": "艾瑞克·霍布斯本（EricHobsbawm）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，原文引述其对「帝国主义」术语的界说。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "历史学家艾瑞克·霍布斯本（EricHobsbawm）所言"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u06",
+     "name": "美西战争",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有明确年份（1898）与交战方；原文称美国胜利后接管菲律宾。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "美国在1898年美西战争胜利启从西班牙手中接管了菲律宾"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u07",
+     "name": "菲律宾",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的岛屿地域，原文陈述 1898 年由美国从西班牙手中接管。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "从西班牙手中接管了菲律宾"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u08",
+     "name": "非洲",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的大陆地域，原文陈述其被欧洲主要列强瓜分。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "被欧洲主要列强瓜分得四分五裂的非洲"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u09",
+     "name": "世界博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有举办地（伦敦水晶宫）与届次（首届）的一次性展会事件。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "首届世界博览会即为这种畸形的展示拉开了序幕"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u10",
+     "name": "水晶宫",
+     "type": "建筑",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被建造、不可移动的展馆建筑，原文明确其为首届世界博览会的举办地。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "英国伦敦水晶宫举办的首届世界博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u11",
+     "name": "拟制差异",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出可下定义的分类观念：文明的西方人与蒙昧的原住民之间的差别，并在展会中被强化。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在文明的西方人和蒙昧的原住民之间的拟制差异"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s01-u12",
+     "name": "工业设计",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义并被西方社会用作认可标准；原文说明系统外生产不被其承认。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "不能被西方社会定义的工业设计所认可"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s01-r01",
+     "subject_uid": "ch16-s01-u10",
+     "predicate": "host_of",
+     "object_uid": "ch16-s01-u09",
+     "direction_basis": "原文「英国伦敦水晶宫举办的首届世界博览会」，展馆为主办承载方。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "英国伦敦水晶宫举办的首届世界博览会"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s01-r02",
+     "subject_uid": "ch16-s01-u05",
+     "predicate": "commentary_by",
+     "object_uid": "ch16-s01-u04",
+     "direction_basis": "原文「正如历史学家……所言」，术语由该历史学家加以界说，术语为被评说方。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "历史学家艾瑞克·霍布斯本（EricHobsbawm）所言"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s01-r03",
+     "subject_uid": "ch16-s01-u09",
+     "predicate": null,
+     "object_uid": "ch16-s01-u11",
+     "direction_basis": "原文说拟制差异「在……展会中不断被强化」，展会为发生场所，方向明确。",
+     "predicate_gap_note": "「展会强化观念」缺正式谓词；受控表无 reinforce／mediate 类条目，不挪用 influenced 硬塞。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "拟制差异在19世纪世界各大展会中不断被强化"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s01-r04",
+     "subject_uid": "ch16-s01-u06",
+     "predicate": null,
+     "object_uid": "ch16-s01-u07",
+     "direction_basis": "原文「美西战争胜利启从西班牙手中接管了菲律宾」，战争先于接管，方向清楚。",
+     "predicate_gap_note": "「战争导致领土接管」的因果—归属关系无正式谓词；occurred_at 只接地点事件，不适用。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "美国在1898年美西战争胜利启从西班牙手中接管了菲律宾"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L7 在「“帝国主义”这一术语之所」处中断，历史学家的定义句未转录完；不对缺失部分补字、不作确定结论。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "“帝国主义”这一术语之所"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「西方列强」是复数国家集团，既非单个自然人，也非有章程与成员资格单一机构，更不是单个主权主体；15 类无集合层级，故 pending。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "西方列强通过制造业、运输业和商业贸易的持续发展"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「展会强化拟制差异」在 67 条谓词中无对应条目，已记为 predicate=null；不以 related_to 或 influenced 掩盖缺口。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "拟制差异在19世纪世界各大展会中不断被强化"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "工作单本节 figures 为空，没有任何图示可登记；展厅与原住民的展示只有文字陈述，不据文字臆造图像。"
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s02",
+   "title": "印度",
+   "heading_line": 15,
+   "span": [
+    15,
+    55
+   ],
+   "read": {
+    "paragraphs_read": 15,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s02-u01",
+     "name": "1851年英国伦敦水晶宫博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有明确年份、地点与展示计划的一次性展会。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "在1851年英国伦敦水晶宫博览会上"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u02",
+     "name": "亨利·科尔（Henry Cole）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：原文称其计划把殖民地展示成英国自然资源贮藏库。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "亨利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u03",
+     "name": "约瑟夫·帕克斯顿（Joseph Paxton)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：水晶宫建筑的设计者，并在设计中居中展示殖民成果。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "约瑟夫·帕克斯顿（Joseph Paxton)在水晶宫建筑的设计中"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u04",
+     "name": "水晶宫",
+     "type": "建筑",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被建造、不可移动的展馆，原文明确其设计及展示布局。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "在水晶宫建筑的设计中将殖民成果居中展示"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u05",
+     "name": "东印度公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成立/侵占等组织行为与雇员，符合机构判定。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "一名东印度公司雇佣的植物学家"
+      },
+      {
+       "line": 23,
+       "quote": "英国通过东印度公司实现对孟加拉国的侵占"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u06",
+     "name": "约翰·福布斯·罗耶尔（JohnForbes Royale）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：植物学家，负责协调国际展览中的印度展区与整体组织。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "约翰·福布斯·罗耶尔（JohnForbes Royale，1799—1858年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u07",
+     "name": "维多利亚女王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：接受印度当权者厚礼，使帝国形象提升。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "印度一名当权者献给了维多利亚女王一份厚礼"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u08",
+     "name": "实心大象（金银饰品礼物）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的礼品，含象鞍、骑乘座位与金银饰品。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "一个堆满金银饰品的实心大象"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u09",
+     "name": "印度会场",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "展览空间可说「在会场之内」，但不是固定地理地点，也不是独立建筑。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "皇宫展区的中心是印度会场"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u10",
+     "name": "孟加拉国",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的地区，原文陈述其于 1765 年被英国侵占。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "英国通过东印度公司实现对孟加拉国的侵占"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u11",
+     "name": "1857年印度兵变",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有年份的武装反抗，原文称其使英国侵占面临挑战。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "印度在1857年发生的兵变"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u12",
+     "name": "达尔豪西勋爵（Lord Dalhousie）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：总督，其任期内英国参与印度铁路建设。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "总督达尔豪西勋爵（Lord Dalhousie）的整个任期"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u13",
+     "name": "东孟加拉铁路公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成立年份并接受工程咨询的组织。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "成立于1857年的东孟加拉铁路公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u14",
+     "name": "艾萨姆博·垦丁·布鲁诺（Isambard Kingdom Brunel)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：铁路系统先驱，为公司提供咨询服务。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "艾萨姆博·垦丁·布鲁诺(Isambard Kingdom Brunel)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u15",
+     "name": "印度铁路",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "固定轨道工程，可说「在铁路沿线」；但既非单体建筑，也不满足作品的可移动判定，故类型两可。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "铁路是必不可少的运输工具"
+      },
+      {
+       "line": 33,
+       "quote": "印度铁路业的发展非常快速"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u16",
+     "name": "双层三等车厢",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动、可观看的车辆，有两侧可打开、遮阳篷、悬挂式顶檐等结构陈述。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "印度本土双层火车的设计研发"
+      },
+      {
+       "line": 35,
+       "quote": "车厢两侧都可以完全打开"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u17",
+     "name": "孟买、巴罗达、印度中央铁路公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "具名的企业组织，于 1863 年建成双层车厢。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "由孟买、巴罗达、印度中央铁路公司在1863年生产建成"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u18",
+     "name": "去工业化（de-industrialization）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出术语与所指：铁路带来的手工业衰落现象。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "这一现象带来了印度的“去工业化”（de-industrialization）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u19",
+     "name": "欧文·琼斯(Owen Jones)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "reject",
+     "type_basis": "仅在接替印度装饰美学促进职责的名单中出现，无独立陈述。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "还有欧文·琼斯(Owen Jones)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s02-u20",
+     "name": "理查德·德雷夫斯（RichardRedgrave)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "reject",
+     "type_basis": "仅列名于接替职责的人群，原文未陈述其具体作为。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "亨利·戴斯(Henry Dyce)以及理查德·德雷夫斯"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s02-r01",
+     "subject_uid": "ch16-s02-u02",
+     "predicate": null,
+     "object_uid": "ch16-s02-u01",
+     "direction_basis": "原文「亨利·科尔计划把……展示成」，策划行为方向明确但无对应正式谓词。",
+     "predicate_gap_note": "「策划展览」在 67 条谓词里没有条目；created_by 指向成品创作，不承接活动策划。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "亨利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s02-r02",
+     "subject_uid": "ch16-s02-u04",
+     "predicate": "created_by",
+     "object_uid": "ch16-s02-u03",
+     "direction_basis": "原文「约瑟夫·帕克斯顿在水晶宫建筑的设计中」，建筑为被设计方。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "约瑟夫·帕克斯顿（Joseph Paxton)在水晶宫建筑的设计中"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s02-r03",
+     "subject_uid": "ch16-s02-u06",
+     "predicate": "associated_institution",
+     "object_uid": "ch16-s02-u05",
+     "direction_basis": "原文「东印度公司雇佣的植物学家」，人以雇佣机构为归属方。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "一名东印度公司雇佣的植物学家"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s02-r04",
+     "subject_uid": "ch16-s02-u14",
+     "predicate": "associated_institution",
+     "object_uid": "ch16-s02-u13",
+     "direction_basis": "原文「为成立于1857年的东孟加拉铁路公司提供工程建设的咨询服务」。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "为成立于1857年的东孟加拉铁路公司提供工程建设的咨询服务"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s02-r05",
+     "subject_uid": "ch16-s02-u16",
+     "predicate": "created_by",
+     "object_uid": "ch16-s02-u17",
+     "direction_basis": "原文「最终由……铁路公司在1863年生产建成」，车厢为被制造方。",
+     "evidence": [
+      {
+       "line": 35,
+       "quote": "最终由孟买、巴罗达、印度中央铁路公司在1863年生产建成"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s02-r06",
+     "subject_uid": "ch16-s02-u18",
+     "predicate": null,
+     "object_uid": "ch16-s02-u15",
+     "direction_basis": "原文「通过把……相连接，铁路加速了……」并以「这一现象带来了印度的去工业化」承接，因果方向明确。",
+     "predicate_gap_note": "「现象／基础设施导致术语所指的社会变化」无正式谓词，不硬塞 influenced。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "这一现象带来了印度的“去工业化”（de-industrialization）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s02-r07",
+     "subject_uid": "ch16-s02-u08",
+     "predicate": null,
+     "object_uid": "ch16-s02-u07",
+     "direction_basis": "原文「献给了维多利亚女王一份厚礼」，礼品由赠予方流向女王，方向清楚。",
+     "predicate_gap_note": "「赠予／进献」关系在受控表无对应条目，commissioned_by 表委托制作，含义不同。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "印度一名当权者献给了维多利亚女王一份厚礼"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s02-f01",
+     "caption_no": "16.01",
+     "caption_line": 27,
+     "caption_quote": "图16.01：约瑟夫·纳什，博览会印度会场，1854年。",
+     "image": "images/d44bcd6411fbda882d1d8c3ed01140e3ad089ce471ca77931ce0889ed4e88dac.jpg",
+     "shows": "工作单图 16.01 的图注指向约瑟夫·纳什所绘博览会印度会场，对应正文「皇宫展区的中心是印度会场」及印度展品陈列。",
+     "linked_uids": [
+      "ch16-s02-u09",
+      "ch16-s02-u01"
+     ]
+    },
+    {
+     "fid": "ch16-s02-f02",
+     "caption_no": "16.02",
+     "caption_line": 50,
+     "caption_quote": "图16.02：孟买、巴罗达、印度中央铁路公司，双层三等车厢，插图，约1860年。版权信息：Mary Evans Picture Library",
+     "image": "images/2e59d2710cbf3cbfbf2954b116f4d28f5825f09f84be885043f5dce63dbbaa4c.jpg",
+     "shows": "工作单图 16.02 为孟买、巴罗达、印度中央铁路公司双层三等车厢插图，对应正文两侧可打开、遮阳与悬挂式顶檐的结构陈述。",
+     "linked_uids": [
+      "ch16-s02-u16",
+      "ch16-s02-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「印度铁路」是固定轨道工程：按建筑可说「在铁路沿线」，按作品却不可移动、不可整体观看，两类判定问各有一半成立，故 pending 不代判。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "印度铁路业的发展非常快速"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "铁路「加速了从印度榨取原料的步伐」并「带来了去工业化」的因果链在 67 条谓词中无条目，已记 predicate=null。",
+     "evidence": [
+      {
+       "line": 39,
+       "quote": "铁路加速了从印度榨取原料的步伐"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L41 句子在「印」处中断，中间插入英文图版标题与图片行，L52 才以「度装饰美学」续接；保留分段原样，不拼接改写。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "随着约翰·福布斯·罗耶尔在1858年去世，印"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文称本土工厂产量「可能已经在一定程度上超过了」英国技术支持时的产量，结论为推测而非确定统计。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "可能已经在一定程度上超过了由英国人做技术支持时的产量"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「实心大象」在原文是包括象鞍、骑乘座位与金银饰品的整套礼物，究竟按一件作品还是一组器物登记并不明确，此处按整体礼品登记。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "包括一个象鞍、一个骑乘座位和一个堆满金银饰品的实心大象"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s03",
+   "title": "印度的设计教育",
+   "heading_line": 56,
+   "span": [
+    56,
+    80
+   ],
+   "read": {
+    "paragraphs_read": 10,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s03-u01",
+     "name": "东印度公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有明确解散年份与承诺引进西方实践性知识的行为。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "东印度公司于1858年解散"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u02",
+     "name": "加尔各答力学研究所和艺术学校（Calcutta Mechanics’Institutionand School of Arts)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名机构，有创办人、年份与培养学生工作习惯的宗旨。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "佛德瑞克·柯本（FrederickCorbyn，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u03",
+     "name": "佛德瑞克·柯本（FrederickCorbyn）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1839 年成立加尔各答力学研究所和艺术学校。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "佛德瑞克·柯本（FrederickCorbyn，生卒年不详）成立了"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u04",
+     "name": "亚历山大·亨特博士(Alexander Hunter)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1850 年创办艺术学校、次年创办工业学校并自费经营。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "亚历山大·亨特博士(Alexander Hunter, 1816–卒年不详)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u05",
+     "name": "亨特博士的学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以手工艺教学为核心，成为瓦片、砖块与赤陶装饰物供应商，并开设实验力学课程。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "亨特博士的学校以手工艺教学为核心"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u06",
+     "name": "工业学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文只说「新创立了一所工业学校」，未给专名，是否独立机构亦可推为艺术学校附设部门。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "次年，他新创立了一所工业学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u07",
+     "name": "《适合英国制造业需要的印度原材料》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名与公开出版年份 1859 的书籍。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "1859年，亨特博士公开出版了书籍《适合英国制造业需要的印度原材料》"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u08",
+     "name": "吉吉先生艺术与工业学校（Sir J.J.School of Art and Industry)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名院校，有资助人、创办年份、课程大纲与 1873 年改名。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "孟买的吉吉先生艺术与工业学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u09",
+     "name": "贾舍吉·吉吉拜(Jamshedji Jijibhai)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度实业家、学校资助创办人、水晶宫博览会印度会场筛选组成员。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "印度实业家贾舍吉·吉吉拜(Jamshedji Jijibhai"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u10",
+     "name": "理查德·瑞德戈瑞(Richard Redgrave)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其制图教学大纲被多所印度艺术学校采用。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "理查德·瑞德戈瑞(Richard Redgrave)和其他英国设计学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u11",
+     "name": "约翰·洛克伍德·吉卜林(John Lockwood Kipling)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：加入吉吉学校教学，后主持梅奥艺术学院工艺化改革。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "约翰·洛克伍德·吉卜林(John Lockwood Kipling"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u12",
+     "name": "卢亚德·吉卜林（RudyardKipling）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国作家，提出「白人的负担」说法，为文中父亲身份的参照。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "英国著名作家卢亚德·吉卜林（RudyardKipling）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u13",
+     "name": "白人的负担",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出命题内容及主张者，是可下定义的殖民主义观念。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "英国参与殖民地的建设是“白人的负担”"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u14",
+     "name": "南肯辛顿哲学教育法",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文陈述其内容（临摹石膏与哥特式模型）及吉卜林的质疑，属可定义的教育主张。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "对南肯辛顿哲学教育法提出质疑"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u15",
+     "name": "拉合尔梅奥艺术学院（MayoSchool of Arts in Lahore）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名院校，有加入年份、工作室设置与校长任期陈述。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "拉合尔梅奥艺术学院（MayoSchool of Arts in Lahore）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u16",
+     "name": "拜·朗姆·孙(Bhai Ram Singh)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：吉卜林的学生、木雕工作者、奥斯本庄园工程参与者与梅奥艺术学院校长。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "拜·朗姆·孙(Bhai Ram Singh，1858—1916年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u17",
+     "name": "奥斯本庄园官方接待处",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、不可移动、可进入并接受装饰工程的建筑。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "受到奥斯本庄园官方接待处和维多利亚女王在怀特岛居住地的装饰工作邀约"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u18",
+     "name": "《印度艺术与工业周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有刊名、创刊人、编辑、出版年份及专刊定位。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "《印度艺术与工业周刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u19",
+     "name": "乔治·伯德伍德(George Birdwood)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：博物馆馆长、「工业艺术」权威与著作作者。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "乔治·伯德伍德(George Birdwood,1832—1917年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u20",
+     "name": "印度工业制造博物馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1857 年建于孟买的具名博物馆，伯德伍德任馆长。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "1857年建于孟买的印度工业制造博物馆的馆长"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u21",
+     "name": "《印度的工业艺术》(The Industrial Arts of India)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名、出版年份 1880、内容立场与设计制作陈述的著作。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "《印度的工业艺术》(The Industrial Arts of India)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u22",
+     "name": "贾师德·N.塔塔（Jamshedji N.Tata)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度实业家，经营帝国磨坊并与兰开夏郡竞争。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "印度实业家贾师德·N.塔塔（Jamshedji N.Tata"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u23",
+     "name": "帝国磨坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名企业，位于那格浦尔并参与印度纺织品市场竞争。",
+     "evidence": [
+      {
+       "line": 75,
+       "quote": "在那格浦尔经营的帝国磨坊"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u24",
+     "name": "拉斯金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：帝国主义拥趸，对印度匠人色彩欣赏但贬低印度文明。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "帝国主义的坚决拥趸者拉斯金"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u25",
+     "name": "威廉·莫里斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1879 年伯明翰讲座中力挺印度工艺品。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "与其相对的是，威廉·莫里斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u26",
+     "name": "斋浦尔",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "原文称「相对独立国家」，可视为政治主体；但又说未直接受英国统治，主权边界不明，兼有地点读法。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "斋浦尔是一个没有直接由英国统治的相对独立国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u27",
+     "name": "沙哇依·玛德侯·辛格王公二世(Maharaja Sawai Madho Singh Ⅱ)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：当地统治者，建立公共事业部并创办斋浦尔艺术学校。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "沙哇依·玛德侯·辛格王公二世"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u28",
+     "name": "公共事业部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1860 年由孙成立的具名部门。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "1860年，孙成立了公共事业部"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u29",
+     "name": "斋浦尔艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名院校，1866 年创办，有招生对象与课程清单。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "在六年后创办了斋浦尔艺术学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s03-u30",
+     "name": "柯夫塔加莉（koft gari）工艺",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复、有材料与操作步骤的技术：在钢铁上镶金。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "柯夫塔加莉（koft gari）工艺，这是一种在钢铁上镶金的技术"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s03-r01",
+     "subject_uid": "ch16-s03-u02",
+     "predicate": "created_by",
+     "object_uid": "ch16-s03-u03",
+     "direction_basis": "原文「佛德瑞克·柯本……成立了加尔各答力学研究所和艺术学校」，机构为被成立方。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "佛德瑞克·柯本（FrederickCorbyn，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r02",
+     "subject_uid": "ch16-s03-u05",
+     "predicate": "created_by",
+     "object_uid": "ch16-s03-u04",
+     "direction_basis": "原文「亚历山大·亨特博士……于1850年创办了一所艺术学校」，学校为被创办方。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "亚历山大·亨特博士(Alexander Hunter, 1816"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r03",
+     "subject_uid": "ch16-s03-u06",
+     "predicate": "created_by",
+     "object_uid": "ch16-s03-u04",
+     "direction_basis": "原文「次年，他新创立了一所工业学校」，学校为被创办方。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "次年，他新创立了一所工业学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r04",
+     "subject_uid": "ch16-s03-u07",
+     "predicate": "published_by",
+     "object_uid": "ch16-s03-u04",
+     "direction_basis": "原文「亨特博士公开出版了书籍……」，书籍为被出版方。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "亨特博士公开出版了书籍《适合英国制造业需要的印度原材料》"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r05",
+     "subject_uid": "ch16-s03-u08",
+     "predicate": "created_by",
+     "object_uid": "ch16-s03-u09",
+     "direction_basis": "原文「由印度实业家贾舍吉·吉吉拜……资助创办于1857年」，学校为被创办方。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "由印度实业家贾舍吉·吉吉拜(Jamshedji Jijibhai"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r06",
+     "subject_uid": "ch16-s03-u08",
+     "predicate": "operated_by",
+     "object_uid": "ch16-s03-u11",
+     "direction_basis": "原文「加入了吉吉先生学校的教学工作」，学校由该教师参与运作。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "加入了吉吉先生学校的教学工作"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r07",
+     "subject_uid": "ch16-s03-u11",
+     "predicate": "associated_institution",
+     "object_uid": "ch16-s03-u15",
+     "direction_basis": "原文「当他在1880年加入拉合尔梅奥艺术学院后」，人以机构为加入对象。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "当他在1880年加入拉合尔梅奥艺术学院"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r08",
+     "subject_uid": "ch16-s03-u16",
+     "predicate": null,
+     "object_uid": "ch16-s03-u11",
+     "direction_basis": "原文「拜·朗姆·孙……是吉卜林较为杰出的学生之一」，师生方向明确。",
+     "predicate_gap_note": "67 条谓词无 student_of／teacher_of；member_of 指组织成员，不承接个人师生关系。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "拜·朗姆·孙(Bhai Ram Singh"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r09",
+     "subject_uid": "ch16-s03-u17",
+     "predicate": "contributed_by",
+     "object_uid": "ch16-s03-u16",
+     "direction_basis": "原文说孙受奥斯本庄园官方接待处的装饰工程邀约，建筑为接受技艺贡献方。",
+     "predicate_gap_note": "原文只说受邀约且「可能涉及石膏制作工艺」，contributed_by 为近似，实际参与程度不明。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "并可能涉及石膏制作工艺（图16.03）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r10",
+     "subject_uid": "ch16-s03-u15",
+     "predicate": "operated_by",
+     "object_uid": "ch16-s03-u11",
+     "direction_basis": "原文「他带领梅奥学校沿着一所工艺学校的路线发展」，学校为被带领运作方。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "他带领梅奥学校沿着一所工艺学校的路线发展"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r11",
+     "subject_uid": "ch16-s03-u18",
+     "predicate": "created_by",
+     "object_uid": "ch16-s03-u11",
+     "direction_basis": "原文「吉卜林是《印度艺术与工业周刊》的创刊人和编辑」，刊物为被创刊方。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "吉卜林是《印度艺术与工业周刊》"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r12",
+     "subject_uid": "ch16-s03-u20",
+     "predicate": "associated_institution",
+     "object_uid": "ch16-s03-u19",
+     "direction_basis": "原文「伯德伍德也是……印度工业制造博物馆的馆长」，人以机构为任职对象。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "伯德伍德也是1857年建于孟买的印度工业制造博物馆的馆长"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r13",
+     "subject_uid": "ch16-s03-u21",
+     "predicate": null,
+     "object_uid": "ch16-s03-u19",
+     "direction_basis": "原文「在一本关于这个问题的权威著作《印度的工业艺术》中，伯德伍德称赞了印度手工艺」，作者与著作相关。",
+     "predicate_gap_note": "原文未直说「撰写」，虽称其权威著作，text_author_of 仍属推定，宁记谓词缺口。",
+     "evidence": [
+      {
+       "line": 73,
+       "quote": "权威著作《印度的工业艺术》"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r14",
+     "subject_uid": "ch16-s03-u29",
+     "predicate": "created_by",
+     "object_uid": "ch16-s03-u27",
+     "direction_basis": "原文「由当地统治者沙哇依·玛德侯·辛格王公二世……建立的」，学校为被建立方。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "政策不是由英国行政人员强制的，而是由当地统治者沙哇依·玛德侯·辛格王公二世"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s03-r15",
+     "subject_uid": "ch16-s03-u30",
+     "predicate": "uses_procedure",
+     "object_uid": "ch16-s03-u29",
+     "direction_basis": "原文「其中较为特别的是柯夫塔加莉……工艺」列入学校教授课程，学校为工序使用方。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "其中较为特别的是柯夫塔加莉（koft gari）工艺"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s03-f01",
+     "caption_no": "16.03",
+     "caption_line": 71,
+     "caption_quote": "图16.03：拜·朗姆·孙，奥斯本庄园官方接待处，1890—1891年。版权信息：UIG via Getty Images",
+     "image": "images/11c7c194ab74bd1e2e30955c0585de8a11b39f2370a51a25183e23af66b17ad7.jpg",
+     "shows": "工作单图 16.03 题名为拜·朗姆·孙主持的奥斯本庄园官方接待处，对应正文其受装饰工程邀约并应用密集印度传统图案的天花板。",
+     "linked_uids": [
+      "ch16-s03-u16",
+      "ch16-s03-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「斋浦尔」既被称作「相对独立国家」（政治主体），又是可说「在斋浦尔之内」的地域（地点）；原文同时提到英国间接支配，主权边界不明，故 pending。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "斋浦尔是一个没有直接由英国统治的相对独立国家"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「学生—老师」关系在 67 条谓词里没有条目，已记 predicate=null；不把 member_of 当作师生关系使用。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "拜·朗姆·孙(Bhai Ram Singh"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文说孙的木刻工程「可能涉及石膏制作工艺」，参与方式与材料均为推测，未写成确定结论。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "并可能涉及石膏制作工艺（图16.03）"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「工业学校」仅以「新创立了一所工业学校」出现，无专名，可能是独立机构或亨特艺术学校内的系科，机构边界不清。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "次年，他新创立了一所工业学校"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "原文反复评价「本土品位」「浪漫观念」等审美判断，15 类无「审美标准／风格」类型，只能落在观念或描述中。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "吉吉拜认为向学生灌输对西方艺术的鉴赏是提高本土品位最好的方式"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s04",
+   "title": "会展",
+   "heading_line": 81,
+   "span": [
+    81,
+    93
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s04-u01",
+     "name": "斋浦尔展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由斋浦尔王公出资筹划、1883 年举办并持续两个月的一次性展会。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u02",
+     "name": "托马斯·霍尔本·亨得利(Thomas Holbein Hendley)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：展览负责人，医生出身，主张保留印度手工业真实性。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "展览负责人是英国人托马斯·霍尔本·亨得利"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u03",
+     "name": "斋浦尔王公",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "统治者称谓而非具名自然人；原文既称其出资筹划，又与亨得利合办博物馆。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "亨得利和斋浦尔王公在1887年合办了"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u04",
+     "name": "1887年合办的博物馆",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "向公众开放、持续吸引各阶层民众的具名功能机构，原文未给专名。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u05",
+     "name": "吉而斯·提洛森（Giles Tillotson）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，原文引述其对展会与博物馆本地发起性质的判断。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "历史学家吉而斯·提洛森（Giles Tillotson）指出的那样"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u06",
+     "name": "殖民文化与印度文明展会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1886 年在伦敦召开、有 550 万参观者的一次性展会。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "殖民文化与印度文明展会的宣传"
+      },
+      {
+       "line": 85,
+       "quote": "这一展会于1886年在伦敦成功召开并且吸引了550万参观者"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u07",
+     "name": "瓜廖尔大门石刻",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可装船运输、可观看的石刻，被用作展会入口。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "展会的标志是瓜廖尔大门石刻"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u08",
+     "name": "J.B.基思（J. B. Keith）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：中心纪念馆馆长，提出大门项目想法并说服王公赞助。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "这个大门的想法来自J.B.基思"
+      },
+      {
+       "line": 90,
+       "quote": "他成功地说服了瓜廖尔的王公赞助这一项目"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u09",
+     "name": "杰弗瑞·L.斯皮尔（Jeffrey L. Spear）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：原文引述其对大门混合印度教与穆斯林教义的评价。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "正如杰弗瑞·L.斯皮尔（Jeffrey L. Spear）所说"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u10",
+     "name": "本土村庄的模型",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的展会模型，内有成排商店与真人大小商人形象。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "展会区设置了一个本土村庄的模型"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u11",
+     "name": "《伦敦时报》(London Times）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "具名报刊，原文引述其对本届展会展览的赞扬。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "《伦敦时报》(London Times）对这些展览大加赞扬"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u12",
+     "name": "木雕屏风",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的展陈构件，用于装饰印度展区。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "使用木雕屏风和取材于印度不同地方的建筑材料作为装饰"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s04-u13",
+     "name": "印度织工",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以职业群体而非单个自然人出现，「文化」只在弥散共享实践意义上近似，15 类无「匠人群体」类型。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "印度织工、制陶工、木雕工、冶金工、漂染工和其他手工匠人"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s04-r01",
+     "subject_uid": "ch16-s04-u01",
+     "predicate": "operated_by",
+     "object_uid": "ch16-s04-u02",
+     "direction_basis": "原文「展览负责人是英国人……亨得利」，展会由该负责人主持。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "展览负责人是英国人托马斯·霍尔本·亨得利"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s04-r02",
+     "subject_uid": "ch16-s04-u04",
+     "predicate": "created_by",
+     "object_uid": "ch16-s04-u02",
+     "direction_basis": "原文「亨得利和斋浦尔王公在1887年合办了一个博物馆」，博物馆为被创办方；王公 contribution 见 direction_basis。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s04-r03",
+     "subject_uid": "ch16-s04-u07",
+     "predicate": "source_of",
+     "object_uid": "ch16-s04-u08",
+     "direction_basis": "原文「这个大门的想法来自J.B.基思」，人为想法的来源方。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "这个大门的想法来自J.B.基思"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s04-r04",
+     "subject_uid": "ch16-s04-u12",
+     "predicate": null,
+     "object_uid": "ch16-s04-u11",
+     "direction_basis": "原文「约翰·洛克伍德·吉卜林召集了一个团队来完成这部分的工作」，所指即木雕屏风等装饰，召集关系方向清楚。",
+     "predicate_gap_note": "「召集团队完成装饰」在受控表中无对应谓词；commissioned_by 需明确委托制作，原文只说召集。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "约翰·洛克伍德·吉卜林召集了一个团队来完成这部分的工作"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s04-r05",
+     "subject_uid": "ch16-s04-u06",
+     "predicate": "commentary_by",
+     "object_uid": "ch16-s04-u11",
+     "direction_basis": "原文「《伦敦时报》对这些展览大加赞扬」，展会为被评论方。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "《伦敦时报》(London Times）对这些展览大加赞扬"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s04-f01",
+     "caption_no": "16.04",
+     "caption_line": 88,
+     "caption_quote": "图16.04：在地毯织机工作的印度织工，殖民文化与印度文明展会，伦敦，1886年7月。",
+     "image": "images/7f50768933d2e1ff3e8bf3af71919ed03b92240c9f6290ae27d491aa19e860d4.jpg",
+     "shows": "工作单图 16.04 题为在地毯织机工作的印度织工，对应正文印度织工等匠人把工艺技巧带到英国展会分别呈现的陈述。",
+     "linked_uids": [
+      "ch16-s04-u06",
+      "ch16-s04-u13"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「印度织工、制陶工、木雕工……」是职业群体，既不满足人物（单个自然人），也不满足机构（章程与成员资格）；15 类无「匠人群体」，故 pending。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "印度织工、制陶工、木雕工、冶金工、漂染工和其他手工匠人"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L85 句子在「印度」处断开，中间夹入图片行、图注行与版权行，L90 才以「中心纪念馆馆长」续接；按转写原样保留，不拼接。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "这个大门的想法来自J.B.基思（J. B. Keith，生卒年不详），印度"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "提洛森关于展会由当地人民主动发起、斯皮尔关于大门混合教义的说法均为历史学家的解释性判断，非展会自身的陈述。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "混合了印度教和穆斯林在不同时期的教义"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "展会与木雕屏风之间的「召集团队完成装饰」缺正式谓词，已记 predicate=null；不挪用 related_to。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "约翰·洛克伍德·吉卜林召集了一个团队来完成这部分的工作"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s05",
+   "title": "对工业化的兴趣",
+   "heading_line": 94,
+   "span": [
+    94,
+    107
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s05-u01",
+     "name": "印度中产阶级",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以社会阶层而非族称出现，原文陈述其 1850 年后出现、从事股票经纪与英国企业中层管理；15 类无「社会阶层」。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "新的印度中产阶级在1850年后开始出现"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u02",
+     "name": "工业化",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出可定义的诉求与争论：当地人民兴趣增长、领导人呼吁工业化而英国抵制。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "当地人民对工业化兴趣的增长"
+      },
+      {
+       "line": 106,
+       "quote": "更多国家领导人呼吁印度工业化进程"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u03",
+     "name": "宗教聚会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有起止年代（约 1867—1880）、地点与展示内容的系列集会。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "从1867年开始一直持续到1880年左右的宗教聚会"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u04",
+     "name": "斯瓦黛西（swadeshi）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出定义：坚持购买本土产品，即使更贵或质量更差。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "提出了“斯瓦黛西”（swadeshi）的观念"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u05",
+     "name": "加斯提斯·买哈德·歌韦德·拉内德(JusticeMahadev Govind Ranade)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度改革者、国会更久创立者，1872 年在浦那发表经济演说。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "加斯提斯·买哈德·歌韦德·拉内德"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u06",
+     "name": "G. V. 乔什（G. V. Joshi)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国经济剥削的主要批评家，自行纺纱织线。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "G. V. 乔什（G. V. Joshi, 1851—1911 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u07",
+     "name": "穆罕默德·甘地（Mohandas Gandhi）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：原文以其 20 世纪 20 年代早期做法作为对照。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "穆罕默德·甘地（Mohandas Gandhi）在 20世纪 20年代早期"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u08",
+     "name": "德希提拉（DeshiTirjat)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1881 年创建、以协助抵制外国货与销售本土产品为目标的协会。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "如创建于1881年的德希提拉（DeshiTirjat)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u09",
+     "name": "帕拉马森纳·博斯(Pramathanath Bose)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：孟加拉地质学家，1886 年出版小册子并提出术语。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "孟加拉地质学家帕拉马森纳·博斯(Pramathanath Bose"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u10",
+     "name": "科学工业（science-industries）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出术语名称与涵盖范围（纺织、制革、玻璃制造和冶金）。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "提出了“科学工业”（science-industries）这一术语"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u11",
+     "name": "1891年工业会议",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由博斯倡议引发、有明确年份的会议，其影响是印度工业协会成立。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "博斯的倡议引发了1891年工业会议的召开"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u12",
+     "name": "印度工业协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有成立时间、活动（公益讲座、新流程试验、会展）与 1905 年重要性减弱的陈述。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "印度工业协会就此成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u13",
+     "name": "印度国民大会党（INC）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1885 年成立的组织，为抵抗政策提供改革创新的支持，1901 年将工业化提上议程。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "1885年成立的印度国民大会党（INC）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s05-u14",
+     "name": "达达拜·那鲁吉（Dadabhai Naroji)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：国会创始人，提出印度贫困问题并成为独立运动领袖。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "达达拜·那鲁吉（Dadabhai Naroji,1825—1917年）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s05-r01",
+     "subject_uid": "ch16-s05-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch16-s05-u05",
+     "direction_basis": "原文「他提出了‘斯瓦黛西’……的观念」，观念由拉内德提出。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "提出了“斯瓦黛西”（swadeshi）的观念"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s05-r02",
+     "subject_uid": "ch16-s05-u10",
+     "predicate": "introduced_by",
+     "object_uid": "ch16-s05-u09",
+     "direction_basis": "原文「他提出了‘科学工业’这一术语」，术语由博斯提出。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "提出了“科学工业”（science-industries）这一术语"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s05-r03",
+     "subject_uid": "ch16-s05-u12",
+     "predicate": null,
+     "object_uid": "ch16-s05-u11",
+     "direction_basis": "原文「这次会议举行的主要的影响是印度工业协会就此成立」，因果与先后方向明确。",
+     "predicate_gap_note": "「会议催生协会」在 67 条谓词里无对应条目；created_by 要求明确创作者，此处不用。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "博斯的倡议引发了1891年工业会议的召开"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s05-r04",
+     "subject_uid": "ch16-s05-u13",
+     "predicate": "created_by",
+     "object_uid": "ch16-s05-u14",
+     "direction_basis": "原文「达达拜·那鲁吉……是国会的创始人」，组织为被创建方。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "达达拜·那鲁吉（Dadabhai Naroji"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s05-r05",
+     "subject_uid": "ch16-s05-u14",
+     "predicate": "member_of",
+     "object_uid": "ch16-s05-u13",
+     "direction_basis": "原文「国会的创始人」，其身份归属于该组织。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "达达拜·那鲁吉是国会的创始人"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「新的印度中产阶级」是社会阶层，既非族称共享实践（文化），也非有章程的组织（机构），15 类无对应类型，故 pending。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "新的印度中产阶级在1850年后开始出现"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「1891 年工业会议的影响是印度工业协会成立」在受控谓词中无条目，已记 predicate=null 并保留缺口。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "印度工业协会就此成立"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "原文称「工业化不是导致1947年印度独立运动的驱动因素」，是对因果重要性的争议性排序判断，非可直接核验的单一事实。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "工业化不是导致1947年印度独立运动的驱动因素"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "工作单本节 figures 为空，抵制英货、纺纱织线等实践没有图示可登记，不据文字臆造图像。"
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s06",
+   "title": "出版和广告",
+   "heading_line": 108,
+   "span": [
+    108,
+    151
+   ],
+   "read": {
+    "paragraphs_read": 12,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s06-u01",
+     "name": "《孟加拉公报》(Bengal Gazette)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "有刊名与「一些人认为是印度第一份报刊」的说法，但第一性归属存疑。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "《孟加拉公报》(Bengal Gazette)，就被一些人认为是印度的第一份报刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u02",
+     "name": "《加尔各答公报》（CalcuttaGazette)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "reject",
+     "type_basis": "仅与其他报刊并列列出，无独立陈述。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "《加尔各答公报》（CalcuttaGazette)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u03",
+     "name": "查理斯·威尔肯（CharlesWilkins）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印刷商兼作家、东印度公司雇员，铅字模版排版铸刻与出版社负责人。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "查理斯·威尔肯（CharlesWilkins"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u04",
+     "name": "潘产南·卡玛卡（Panchanan Karmakar）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度锻造工，协助铸刻并继承铅字铸刻厂经营。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "潘产南·卡玛卡（Panchanan Karmakar，约1730—1804年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u05",
+     "name": "内森尼尔·布拉西·哈尔海德(Nathaniel BrasseyHalhed)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：第一部孟加拉语印刷书籍的作者。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "内森尼尔·布拉西·哈尔海德(Nathaniel BrasseyHalhed)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u06",
+     "name": "《孟加拉语语法》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名、作者、1778 年出版年份与孟加拉活字手写文本构成的实质陈述。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "《孟加拉语语法》"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u07",
+     "name": "东印度公司出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1781 年成立的出版机构，有负责人任命与铸刻厂建设。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "同年，东印度公司成立了自己的出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u08",
+     "name": "《梵语语法》(A Grammar of the SanskritLanguage)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名、作者、1786 年完成年份与梵文字母表设计铸刻陈述。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "他完成了《梵语语法》"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u09",
+     "name": "赛兰普·米申出版社(Serampore MissionPress)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由威廉·克里创立、能出版多种语言书籍与课本的具名出版社。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "赛兰普·米申出版社(Serampore MissionPress)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u10",
+     "name": "威廉·克里（WilliamCarey）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：浸礼会传教士，赛兰普·米申出版社创立者。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "浸礼会传教士威廉·克里（WilliamCarey，1761—1834年）创立"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u11",
+     "name": "《马太福音》(Book of Matthew)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由凯里翻译、出版社出版圣经文学作品中的具体书名。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "最早是凯里(Carey)翻译的《马太福音》(Book of Matthew)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u12",
+     "name": "马纳哈（Manahar）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：卡玛卡的女婿，继承铸刻厂事业。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "他的女婿马纳哈（Manahar）继承了他的事业"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u13",
+     "name": "克斯纳什·米斯特里(Kashinash Mistry)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为加尔各答学校图书协会科学课本制作铜版画的雕刻师。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "米斯特里为加尔各答学校图书协会出版的一部科学课本制作了铜版画"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u14",
+     "name": "加尔各答艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名学校，制图与绘画培训广泛，书籍插图为第二受欢迎科目。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "加尔各答成为视觉艺术中心的盛名源自加尔各答艺术学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u15",
+     "name": "《德里速写集》(Delhi Sketchbook)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名幽默杂志，封面与插图参照伦敦模式。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "《德里速写集》(Delhi Sketchbook)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u16",
+     "name": "Basantak",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名印度版木偶戏出版物，1874 年有插图本。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "印地木偶、奥德木偶和Basantak"
+      },
+      {
+       "line": 137,
+       "quote": "图 16.06: Basantak，插图，1874年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u17",
+     "name": "安纳达·普拉萨·巴各吉（AnnadaPrasad Bagchi)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：加尔各答艺术学院毕业生、教授，成立艺术工作室。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "安纳达·普拉萨·巴各吉（AnnadaPrasad Bagchi"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u18",
+     "name": "加尔各答艺术工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由巴各吉与学生成立的具名工作室，专注廉价神话主题绘画。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "成立了加尔各答艺术工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u19",
+     "name": "平版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复的印刷过程，因色彩丰富替代木版与金属雕刻成为流行图像主要媒介。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "平版印刷因其画面色彩丰富，已替代了木版和金属雕刻"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u20",
+     "name": "木版和金属雕刻",
+     "type": "工序",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可重复的刻版工艺，原文陈述其被平版印刷替代。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "已替代了木版和金属雕刻"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u21",
+     "name": "拉亚·拉维·瓦尔玛(Raja Ravi Varma)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：神话绘画名家，成立出版社并将画作作为大众消费品销售。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u22",
+     "name": "Ravi Varma 出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1894 年成立于孟买、以复制绘画销售为业的具名出版社。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "1894年，他在孟买成立了打印工作室即 Ravi Varma 出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u23",
+     "name": "《沙坤塔拉的诞生》（Birth of Shakuntala）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被绘制、可移动、可观看的绘画，有史诗人物来源与海报版改造。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "他的绘画作品《沙坤塔拉的诞生》（Birth of Shakuntala）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u24",
+     "name": "《摩诃婆罗多》（Mahabharata)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名印度史诗，为《沙坤塔拉的诞生》女性形象来源。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "来自于印度史诗《摩诃婆罗多》（Mahabharata)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u25",
+     "name": "皮尔斯肥皂公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "具名企业，购买肖像画使用权做肥皂广告。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "皮尔斯肥皂公司购买了约翰·埃弗里特·米莱斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u26",
+     "name": "约翰·埃弗里特·米莱斯（JohnEverett Millais）爵士",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其肖像画使用权被皮尔斯肥皂公司购买。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "约翰·埃弗里特·米莱斯（JohnEverett Millais）爵士"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s06-u27",
+     "name": "梅林牌婴儿食品海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的广告海报，含婴儿食品与奶瓶等新增元素。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "图16.08：拉亚·拉维·瓦尔玛，梅林牌婴儿食品的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s06-r01",
+     "subject_uid": "ch16-s06-u03",
+     "predicate": null,
+     "object_uid": "ch16-s06-u04",
+     "direction_basis": "原文「他培训了一个叫潘产南·卡玛卡的印度锻造工以协助他的工作」，威尔肯为培训方。",
+     "predicate_gap_note": "「培训／协助」关系不在 67 条谓词表中；associated_person 只表示笼统关联，不足以承接明确的师徒培训。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "他培训了一个叫潘产南·卡玛卡"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r02",
+     "subject_uid": "ch16-s06-u06",
+     "predicate": "author_of",
+     "object_uid": "ch16-s06-u05",
+     "direction_basis": "原文「第一部用孟加拉语印刷的书籍是……哈尔海德的《孟加拉语语法》」，作者在前。",
+     "evidence": [
+      {
+       "line": 112,
+       "quote": "内森尼尔·布拉西·哈尔海德"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r03",
+     "subject_uid": "ch16-s06-u07",
+     "predicate": "operated_by",
+     "object_uid": "ch16-s06-u03",
+     "direction_basis": "原文「1781年，威尔肯被委任为出版社负责人」，出版社由他负责。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "1781年，威尔肯被委任为出版社负责人"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r04",
+     "subject_uid": "ch16-s06-u09",
+     "predicate": "created_by",
+     "object_uid": "ch16-s06-u10",
+     "direction_basis": "原文「由一位来自英国的浸礼会传教士威廉·克里……创立」，出版社为被创立方。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "浸礼会传教士威廉·克里（WilliamCarey，1761—1834年）创立"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r05",
+     "subject_uid": "ch16-s06-u08",
+     "predicate": null,
+     "object_uid": "ch16-s06-u04",
+     "direction_basis": "原文「1803年，卡玛卡为凯里出版的《梵文语法》设计和铸刻了他自己的梵文字母铅字」，贡献方向明确。",
+     "predicate_gap_note": "「为某书铸刻铅字」不在 67 条谓词内；illustrated_by 指插图，不承接铅字制作贡献。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "卡玛卡为凯里出版的《梵文语法》设计和铸刻了他自己的梵文字母铅字"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r06",
+     "subject_uid": "ch16-s06-u18",
+     "predicate": "created_by",
+     "object_uid": "ch16-s06-u17",
+     "direction_basis": "原文「巴各同他的几名学生一起成立了加尔各答艺术工作室」，工作室为被成立方。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "成立了加尔各答艺术工作室"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r07",
+     "subject_uid": "ch16-s06-u22",
+     "predicate": "created_by",
+     "object_uid": "ch16-s06-u21",
+     "direction_basis": "原文「他在孟买成立了打印工作室即 Ravi Varma 出版社」，出版社为被成立方。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "他在孟买成立了打印工作室即 Ravi Varma 出版社"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r08",
+     "subject_uid": "ch16-s06-u23",
+     "predicate": "created_by",
+     "object_uid": "ch16-s06-u21",
+     "direction_basis": "原文「他的绘画作品《沙坤塔拉的诞生》」，作品归画家所作。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "他的绘画作品《沙坤塔拉的诞生》（Birth of Shakuntala）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r09",
+     "subject_uid": "ch16-s06-u23",
+     "predicate": "derived_from",
+     "object_uid": "ch16-s06-u24",
+     "direction_basis": "原文「女性人物形象来自于印度史诗《摩诃婆罗多》」，史诗为形象来源。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "来自于印度史诗《摩诃婆罗多》（Mahabharata)"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r10",
+     "subject_uid": "ch16-s06-u19",
+     "predicate": "replaces",
+     "object_uid": "ch16-s06-u20",
+     "direction_basis": "原文「平版印刷……已替代了木版和金属雕刻」，替代方向明确。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "已替代了木版和金属雕刻"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s06-r11",
+     "subject_uid": "ch16-s06-u27",
+     "predicate": "derived_from",
+     "object_uid": "ch16-s06-u23",
+     "direction_basis": "原文「在这幅绘画作品的海报版中……」及图 16.08 题名，海报版由绘画复制而来。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "在这幅绘画作品的海报版中"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s06-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/d457688aab7aebad130cc61038a9838f3874a3fc4ecdae7da41021c3e5db9a18.jpg",
+     "shows": "工作单在 L126 登记的图片资产无图注字段，紧随其后正文转入加尔各答艺术工作室的叙述；仅登记图片存在，不指认画面内容。",
+     "linked_uids": []
+    },
+    {
+     "fid": "ch16-s06-f02",
+     "caption_no": "16.05",
+     "caption_line": 132,
+     "caption_quote": "图 16.05： 德里速写集，1850—1854 年。",
+     "image": "images/1e528a4575095d3a104fe96e3040098ee9be9f2749e89a0ca2eaf7feb88a6b33.jpg",
+     "shows": "工作单图 16.05 题名《德里速写集》，对应正文模仿英国木偶戏、封面与插图参照伦敦模式的幽默杂志。",
+     "linked_uids": [
+      "ch16-s06-u15"
+     ]
+    },
+    {
+     "fid": "ch16-s06-f03",
+     "caption_no": "16.06",
+     "caption_line": 137,
+     "caption_quote": "图 16.06: Basantak，插图，1874年。",
+     "image": "images/1df99aec75a5fb0555c2f3297945f9f8f973bc2af5e427c2e4b00236a7fdac7a.jpg",
+     "shows": "工作单图 16.06 题名 Basantak 插图 1874 年，对应正文为回应英国殖民论调而出现的印度版木偶戏。",
+     "linked_uids": [
+      "ch16-s06-u16"
+     ]
+    },
+    {
+     "fid": "ch16-s06-f04",
+     "caption_no": "16.07",
+     "caption_line": 144,
+     "caption_quote": "图16.07：拉亚·拉维·瓦尔玛，《沙坤塔拉的诞生》，绘画，约 1900 年。",
+     "image": "images/b62cb206e55d53bb90d6ca16b43d8c1f6017baeccbf9c5f8ab5f6d0faf44d369.jpg",
+     "shows": "工作单图 16.07 为瓦尔玛《沙坤塔拉的诞生》绘画，画面中女性形象取自《摩诃婆罗多》。",
+     "linked_uids": [
+      "ch16-s06-u21",
+      "ch16-s06-u23"
+     ]
+    },
+    {
+     "fid": "ch16-s06-f05",
+     "caption_no": "16.08",
+     "caption_line": 148,
+     "caption_quote": "图16.08：拉亚·拉维·瓦尔玛，梅林牌婴儿食品的海报。版权信息：Jim Masselos Archive, Art Gallery of NSW ResearchLibrary and Archive, Sydney",
+     "image": "images/c9dea9e3fd53c09ca30d1ca9be8979df2bdd22ddfb294d3848641d330881e281.jpg",
+     "shows": "工作单图 16.08 为瓦尔玛梅林牌婴儿食品海报，对应正文把绘画复制到商品广告的做法。",
+     "linked_uids": [
+      "ch16-s06-u27",
+      "ch16-s06-u21"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "工作单在 L126 登记了一张图片但 caption_no／caption_line／caption_quote 均为 null，图注信息缺失，无法把画面与具体作品对号入座。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "d457688aab7aebad130cc61038a9838f3874"
+      }
+     ]
+    },
+    {
+     "kind": "figure_asset_gap",
+     "note": "正文提到「彩图55」（加尔各答艺术学校制作的肖像画等），本章工作单 figures 不收录彩图插页，本地无对应资产，不造图不补路径。",
+     "evidence": [
+      {
+       "line": 139,
+       "quote": "临摹书（彩图55）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "《孟加拉公报》被称为印度第一份报刊前有「被一些人认为」限定，属于归属存疑的判断，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "就被一些人认为是印度的第一份报刊"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L141 句子在「在沙坤塔拉妈」处中断，中间插入图片行、图注与版权行，L150 才以「妈的后面还画了一头奶牛」续接；按原样保留。",
+     "evidence": [
+      {
+       "line": 141,
+       "quote": "两个奶瓶，在沙坤塔拉妈"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「为某书铸刻铅字」这一制作贡献在 67 条谓词里无条目，已记 predicate=null；不以 illustrated_by 或 created_by 近似替代。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "卡玛卡为凯里出版的《梵文语法》设计和铸刻了他自己的梵文字母铅字"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s07",
+   "title": "非洲",
+   "heading_line": 152,
+   "span": [
+    152,
+    172
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s07-u01",
+     "name": "加特林机枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动、可观看的武器，有枪管数、转动支架与射速的实质陈述。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "加特林机枪在转动支架上安装了6支枪管"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u02",
+     "name": "理查德·乔丹·加特林(Richard JordanGatling)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：美国人，1862 年获得加特林机枪专利权。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "理查德·乔丹·加特林(Richard JordanGatling"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u03",
+     "name": "马克沁机枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动、可观看的自动武器，有反冲力退壳装填与每分钟发射数的结构陈述。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "马克沁机枪依靠每一发子弹的反冲力来弹出弹壳"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u04",
+     "name": "海勒姆·马克沁（Hiram Maxim）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：美国发明家，1885 年向英国军队示范自动便携式机枪。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "海勒姆·马克沁（Hiram Maxim，1840—1916年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u05",
+     "name": "1898年英国占领苏丹的战役",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有年份与交战方的战役，马克沁机枪在其中扮演角色。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "1898年英国军队占领苏丹的战役"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u06",
+     "name": "托钵僧军",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "有 50,000 人的武装力量，但不是国家政权；15 类无「军队」类型。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "拥有50,000人的托钵僧军"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u07",
+     "name": "非洲殖民地",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的地域集合，原文陈述 1870—1900 年间被瓜分成 20 多个殖民地。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "这些国家将非洲次大陆瓜分成20多个殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u08",
+     "name": "埃塞俄比亚",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "原文明确其在殖民瓜分时期保持独立，具备政治主体地位。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "埃塞俄比亚和利比亚是例外"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u09",
+     "name": "利比亚",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "原文明确其在殖民瓜分时期保持独立，具备政治主体地位。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "埃塞俄比亚和利比亚是例外"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u10",
+     "name": "戴恩枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可使用的长枪管燧石火枪，有当地名称与狩猎战争用途。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "被当地人称作戴恩枪的武器"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u11",
+     "name": "Marawe居民",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有族称与实质陈述：19 世纪 30 年代津巴布韦居民自产生活必需品并掌握农耕技术。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "津巴布韦的Marawe居民情况"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u12",
+     "name": "学徒制",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有角色与传接步骤的技艺传授过程：父亲传儿子、叔叔传侄子。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "技艺传授通常是通过学徒的方式进行"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s07-u13",
+     "name": "亨利·莫顿·斯坦利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "reject",
+     "type_basis": "只在图 16.09 的图注中与马克沁机枪并列出现，正文无任何独立陈述。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "图16.09：亨利·莫顿·斯坦利与马克沁机枪"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s07-r01",
+     "subject_uid": "ch16-s07-u01",
+     "predicate": "created_by",
+     "object_uid": "ch16-s07-u02",
+     "direction_basis": "原文「理查德·乔丹·加特林……在1862年获得其专利权」，武器为被发明方。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "理查德·乔丹·加特林(Richard JordanGatling"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s07-r02",
+     "subject_uid": "ch16-s07-u03",
+     "predicate": "created_by",
+     "object_uid": "ch16-s07-u04",
+     "direction_basis": "原文「其发明的自动便携式机枪」，机枪为发明家所创。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "其发明的自动便携式机枪"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s07-r03",
+     "subject_uid": "ch16-s07-u03",
+     "predicate": null,
+     "object_uid": "ch16-s07-u01",
+     "direction_basis": "原文「这支枪的销售量下滑了」，指马克沁示范后加特林机枪销量变化，方向由时间先后确定。",
+     "predicate_gap_note": "「新型号冲击旧型号销量」在 67 条谓词中无对应条目；replaces 需要明确取代陈述。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "这支枪的销售量下滑了"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s07-r04",
+     "subject_uid": "ch16-s07-u05",
+     "predicate": "occurred_at",
+     "object_uid": "ch16-s07-u07",
+     "direction_basis": "原文「1898年英国军队占领苏丹的战役」，战役发生在非洲殖民地范围内。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "1898年英国军队占领苏丹的战役"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s07-r05",
+     "subject_uid": "ch16-s07-u05",
+     "predicate": null,
+     "object_uid": "ch16-s07-u06",
+     "direction_basis": "原文「却打败了人数远远多于他们、拥有50,000人的托钵僧军」，英军胜、托钵僧军败。",
+     "predicate_gap_note": "「击败／交战」在受控表中无对应谓词，challenged_by 属于观点辩驳，不借用。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "却打败了人数远远多于他们"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s07-r06",
+     "subject_uid": "ch16-s07-u11",
+     "predicate": "uses_procedure",
+     "object_uid": "ch16-s07-u12",
+     "direction_basis": "原文「技艺传授通常是通过学徒的方式进行」，Marawe 居民为传授实践方。",
+     "evidence": [
+      {
+       "line": 167,
+       "quote": "技艺传授通常是通过学徒的方式进行"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s07-f01",
+     "caption_no": "16.09",
+     "caption_line": 161,
+     "caption_quote": "图16.09：亨利·莫顿·斯坦利与马克沁机枪，非洲，1887年。版权信息：Imagestate Media Partners Limited-Impact Photos/Alamy",
+     "image": "images/bc8cfefb757b972419d618e1ff9ee771a24456289b2b8116e032e51ce5dfdc33.jpg",
+     "shows": "工作单图 16.09 题名「亨利·莫顿·斯坦利与马克沁机枪，非洲，1887年」，对应正文马克沁机枪由英国军队示范并用于非洲殖民战争。",
+     "linked_uids": [
+      "ch16-s07-u03"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "图注把「亨利·莫顿·斯坦利与马克沁机枪」并列，正文却只陈述马克沁的发明与战功，斯坦利是否持枪、是否为发明者均不明，故仅登记为 reject 不建陈述。",
+     "evidence": [
+      {
+       "line": 161,
+       "quote": "图16.09：亨利·莫顿·斯坦利与马克沁机枪"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「托钵僧军」是有 50,000 人的武装力量，不是国家政权，不满足政治主体的完整判定，15 类也没有「军队」类型。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "拥有50,000人的托钵僧军"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「马克沁机枪在战役中扮演重要角色」在 67 条谓词中无对应条目，occurred_at 只接事件与地点，不接武器。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "在1898年英国军队占领苏丹的战役中扮演了重要的角色"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文对非洲人是否消费欧洲商品只说「可能也消费这些商品，尽管对于这部分新增的市场我们所知甚少」，不写成确定结论。",
+     "evidence": [
+      {
+       "line": 165,
+       "quote": "非洲人可能也消费这些商品"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「非洲殖民地」是 20 多个殖民地的集合，按地点可说「在……之内」，但边界随列强划分变动，单一地点读法有限。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "这些国家将非洲次大陆瓜分成20多个殖民地"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s08",
+   "title": "南非",
+   "heading_line": 173,
+   "span": [
+    173,
+    180
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s08-u01",
+     "name": "荷兰殖民者",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以族称出现并有定居、交换牲畜、迁移与掠夺土地的实质陈述。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "荷兰殖民者早在1657年就居住在南非"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s08-u02",
+     "name": "跋涉的波尔人（trekboers）",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出专名与行为：向内陆迁移、用烟草交换牲畜、掠夺土地。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "他们被称作“跋涉的波尔人”（trekboers）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s08-u03",
+     "name": "英国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认为主权国家，原文陈述其 1806 年占领开普敦殖民地及建立南非联邦。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "1806年，英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s08-u04",
+     "name": "开普敦殖民地",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的殖民地域，有占领时间与农业出口陈述。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s08-u05",
+     "name": "塞西尔·罗兹(CecilRhodes)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国人，戴比尔斯联合矿业有限公司联合创始人。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "英国人塞西尔·罗兹(CecilRhodes,1853—1902年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s08-u06",
+     "name": "戴比尔斯联合矿业有限公司(De Beers Consolidated Mines Ltd.)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名企业，有联合创始人、1891 年钻石产量占比的实质陈述。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "戴比尔斯联合矿业有限公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s08-u07",
+     "name": "南非联邦",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1910 年由英国国会建立的作为独立州的政治实体。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "直到1910年英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s08-r01",
+     "subject_uid": "ch16-s08-u06",
+     "predicate": "created_by",
+     "object_uid": "ch16-s08-u05",
+     "direction_basis": "原文「他是戴比尔斯联合矿业有限公司……的联合创始人」，公司为被创立方。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "他是戴比尔斯联合矿业有限公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s08-r02",
+     "subject_uid": "ch16-s08-u07",
+     "predicate": "created_by",
+     "object_uid": "ch16-s08-u03",
+     "direction_basis": "原文「直到1910年英国国会建立作为独立州的南非联邦」，联邦为被建立方。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "直到1910年英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s08-r03",
+     "subject_uid": "ch16-s08-u03",
+     "predicate": null,
+     "object_uid": "ch16-s08-u04",
+     "direction_basis": "原文「1806年，英国占领了南非最南端的开普敦殖民地」，占领方向明确。",
+     "predicate_gap_note": "「军事占领／取得殖民地」在受控 67 条谓词中无对应条目，不挪用 located_at。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "1806年，英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s08-r04",
+     "subject_uid": "ch16-s08-u05",
+     "predicate": null,
+     "object_uid": "ch16-s08-u07",
+     "direction_basis": "原文说如罗兹般靠钻石黄金致富的企业家对建立中产阶级的创新性经济「并没有帮助」，人物为施动方。",
+     "predicate_gap_note": "「财富未带来中产阶级」是否定性的社会因果判断，67 条谓词无对应条目。",
+     "evidence": [
+      {
+       "line": 179,
+       "quote": "这对在南非建立拥有受过良好教育并极具生产力的中产阶级的创新性经济并没有帮助"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "工作单本节 figures 为空，钻石与黄金开采、木制马车与铁路建设都没有图示可登记，不据文字臆造图像。"
+    },
+    {
+     "kind": "type_gap",
+     "note": "「钻石和黄金」是天然矿产物而非被制作的器物，不满足作品判定，15 类也没有「自然资源／矿藏」类型，故不建知识元。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "探矿者发现了钻石和黄金"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "英国「占领」开普敦殖民地在 67 条谓词里无对应条目，已记 predicate=null 并保留缺口说明。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "1806年，英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「南非联邦」既是 1910 年建立的独立州（政治主体），也可说「在南非联邦之内」（地点）；此处按建国陈述取政治主体。",
+     "evidence": [
+      {
+       "line": 177,
+       "quote": "直到1910年英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s09",
+   "title": "殖民地图形",
+   "heading_line": 181,
+   "span": [
+    181,
+    196
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s09-u01",
+     "name": "皮尔斯肥皂广告（1887年）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的广告图像，有刊载媒体、年份与画面内容陈述。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "1887年，皮尔斯肥皂在《伦敦新闻画报》上刊登了一则广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u02",
+     "name": "皮尔斯肥皂",
+     "type": "作品",
+     "type_id": "work",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被制作、可购买、可观看的商品，广告中作为教化象征出现。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "皮尔斯肥皂是最好的"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u03",
+     "name": "《伦敦新闻画报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "具名报刊，1887 年刊载皮尔斯肥皂广告。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "在《伦敦新闻画报》上刊登了一则广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u04",
+     "name": "苏丹居民",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有族群称呼与画面陈述：拜倒在漆有广告语的岩石前。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "广告内容展现了一群苏丹居民拜倒在岩石前"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u05",
+     "name": "托马斯·理查德斯（ThomasRichards）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，原文引述其对英国商品价值散播的判断。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "历史学家托马斯·理查德斯（ThomasRichards）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u06",
+     "name": "邦布拉鞋油海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的广告海报，画面为黑人仆人为靴子上油。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "邦布拉鞋油海报展现了一个黑人仆人正在为靴子上油"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u07",
+     "name": "迪地昂汽车画报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的广告画报，画面为法国女人与制服仆人。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "另一则迪地昂汽车画报则描绘了驾驶汽车的法国女人"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u08",
+     "name": "朱尔斯·谢雷特（Jules Chéret）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1878 年为女神游乐厅设计海报的艺术家。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "朱尔斯·谢雷特（Jules Chéret）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u09",
+     "name": "女神游乐厅",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "演出场所，可说「在女神游乐厅之内」，有 1878 年海报设计陈述。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "在1878年为女神游乐厅设计的海报上"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u10",
+     "name": "祖鲁战士剧团",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以族称命名的演出团体，有缠腰布、羽毛头巾、挥舞长矛盾牌的表演陈述。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "它描绘了祖鲁战士剧团的演出"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u11",
+     "name": "祖鲁战士剧团演出海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的海报，对应正文 1878 年谢雷特为女神游乐厅所做设计。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "在1878年为女神游乐厅设计的海报上所呈现的那样"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s09-u12",
+     "name": "文明的诞生，来自海洋的一条讯息",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出可引用的广告命题，把购买肥皂等同于文明与纯洁。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "文明的诞生，来自海洋的一条讯息"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s09-r01",
+     "subject_uid": "ch16-s09-u01",
+     "predicate": "visualizes",
+     "object_uid": "ch16-s09-u04",
+     "direction_basis": "原文「广告内容展现了一群苏丹居民拜倒在岩石前」，广告为图像载体。",
+     "evidence": [
+      {
+       "line": 183,
+       "quote": "广告内容展现了一群苏丹居民拜倒在岩石前"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s09-r02",
+     "subject_uid": "ch16-s09-u11",
+     "predicate": "created_by",
+     "object_uid": "ch16-s09-u08",
+     "direction_basis": "原文「朱尔斯·谢雷特……在1878年为女神游乐厅设计的海报」，海报为被设计方。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "在1878年为女神游乐厅设计的海报上所呈现的那样"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s09-r03",
+     "subject_uid": "ch16-s09-u10",
+     "predicate": "occurred_at",
+     "object_uid": "ch16-s09-u09",
+     "direction_basis": "原文「他们出现在歌舞厅的事实」，演出发生在女神游乐厅。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "他们出现在歌舞厅的事实"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s09-r04",
+     "subject_uid": "ch16-s09-u12",
+     "predicate": null,
+     "object_uid": "ch16-s09-u01",
+     "direction_basis": "原文「这样的一句话被刻在图像的边框上」，广告语依附于该广告画面。",
+     "predicate_gap_note": "「文字刻于图像边框」在受控表中无对应谓词；visualized_in 表示画面呈现，不承接铭刻承载。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "这样的一句话被刻在图像的边框上"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s09-r05",
+     "subject_uid": "ch16-s09-u05",
+     "predicate": "commentary_by",
+     "object_uid": "ch16-s09-u02",
+     "direction_basis": "原文「正如历史学家托马斯·理查德斯所指出的那样」，商品是被评说对象。",
+     "evidence": [
+      {
+       "line": 193,
+       "quote": "历史学家托马斯·理查德斯（ThomasRichards）"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s09-f01",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/a5c908e19558e675e51d6024854922692f2dda8f74f69050efe0e5e68404e909.jpg",
+     "shows": "工作单在 L185 登记了一张图片但 caption 字段全为 null；紧接其后正文转录海报标语「PEARS' SOAP IS THE BEST.」，仅登记图片存在，不指认画面细节。",
+     "linked_uids": [
+      "ch16-s09-u01"
+     ]
+    },
+    {
+     "fid": "ch16-s09-f02",
+     "caption_no": "16.10",
+     "caption_line": 191,
+     "caption_quote": "图 16.10：皮尔斯肥皂广告，1887年。",
+     "image": null,
+     "shows": "工作单图 16.10 题名「皮尔斯肥皂广告，1887年」，对应正文苏丹居民拜倒在漆有肥皂标语的岩石前的画面。",
+     "linked_uids": [
+      "ch16-s09-u01",
+      "ch16-s09-u04"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_asset_gap",
+     "note": "工作单图 16.10 的 image 与 image_line 均为 null、asset_exists=false，只有图注没有本地图片资产，不补路径也不造图。",
+     "evidence": [
+      {
+       "line": 191,
+       "quote": "图 16.10：皮尔斯肥皂广告，1887年。"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L189 的图片文字转写为无法辨读的连续字符串（如「inurid in  witesharacrs」），与 L187 的海报标语无法拼成完整引文，保留原样不改写。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "inurid in  witesharacrs on thi mck"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「祖鲁战士剧团」是有组织的演出群体，不是单个自然人，也不满足机构（章程与成员资格）；15 类无「剧团／团体」类型。",
+     "evidence": [
+      {
+       "line": 195,
+       "quote": "它描绘了祖鲁战士剧团的演出"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "工作单 L185 的图片缺少图注编号与图注原文，无法与正文所述两则皮尔斯肥皂广告中的哪一则精确对应。",
+     "evidence": [
+      {
+       "line": 185,
+       "quote": "a5c908e19558e675e51d6024854922692f2dda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s10",
+   "title": "越南和荷属东印度群岛",
+   "heading_line": 197,
+   "span": [
+    197,
+    198
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单把本节标为 text_status=empty，span [197,198] 只有「越南和荷属东印度群岛」这一大节标题的转写，没有任何正文行；无可指认且有实质陈述的对象，也无原文明确陈述的关系，故不建知识元与关系，图单照登为空。",
+     "evidence": [
+      {
+       "line": 197,
+       "quote": "越南和荷属东印度群岛"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s11",
+   "title": "越南",
+   "heading_line": 199,
+   "span": [
+    199,
+    206
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s11-u01",
+     "name": "法国传教士",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以族称＋职业出现，有 18 世纪起传教、19 世纪中叶被驱逐与被害的陈述。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国传教士自18世纪起开始在越南传教"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u02",
+     "name": "法国海军",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "有组织武装力量并实施炮击，但不是国家政权；15 类无「军队」类型。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国海军在1847年对越南岘港开火"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u03",
+     "name": "1847年岘港炮击",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有年份、地点与施动方的军事事件。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国海军在1847年对越南岘港开火"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u04",
+     "name": "拿破仑三世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：下令对越南大举入侵。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "拿破仑三世下令对越南进行大举入侵"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u05",
+     "name": "岘港",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的港口地域，1847 年遭法国海军炮击。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国海军在1847年对越南岘港开火"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u06",
+     "name": "1883年让渡控制权条约",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "文献形态的条约，有年份、签约方与控制权让渡内容。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "1883年被迫签署了一系列将国家控制权让渡法国的条约"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u07",
+     "name": "印度支那联邦",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由法国将柬埔寨、老挝与越南纳入的殖民政治实体。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "并将它们纳入印度支那联邦"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u08",
+     "name": "保罗·杜梅(Paul Doumer)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1897—1902 年任印度支那总督，征收重税并引入工程师。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "保罗·杜梅(Paul Doumer, 1837—1932年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u09",
+     "name": "南定市纺织工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "最大的法国工厂，建于南定市并雇用 5,000 名越南工人。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "最大的法国工厂是生产纺织品的"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u10",
+     "name": "河内博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1902 年 11 月举办的一次性博览会，原文称其「在各种意义上来说是一个殖民计划」。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "河内博览会在各种意义上来说是一个殖民计划"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u11",
+     "name": "1900年巴黎博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有明确年份与展示内容的新艺术运动博览会，被用作河内博览会的比较对象。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "最近举办的1900年巴黎博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u12",
+     "name": "克莱芒蒂娜·埃莱娜·杜芙(Clémentine-Helène Dufau)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：画家及海报艺术家，制作河内博览会海报。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "克莱芒蒂娜·埃莱娜·杜芙"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u13",
+     "name": "河内博览会海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的海报，描绘新艺术运动风格女神。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "博览会的海报是由画家及海报艺术家"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s11-u14",
+     "name": "新艺术运动",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "艺术风格运动，不是族称共享实践或国家政权；15 类无「风格／运动」类型。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "新艺术运动中的新视觉语言"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s11-r01",
+     "subject_uid": "ch16-s11-u03",
+     "predicate": "occurred_at",
+     "object_uid": "ch16-s11-u05",
+     "direction_basis": "原文「法国海军在1847年对越南岘港开火」，炮击发生于岘港。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国海军在1847年对越南岘港开火"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s11-r02",
+     "subject_uid": "ch16-s11-u13",
+     "predicate": "created_by",
+     "object_uid": "ch16-s11-u12",
+     "direction_basis": "原文「博览会的海报是由画家及海报艺术家……制作」，海报为被制作方。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "博览会的海报是由画家及海报艺术家"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s11-r03",
+     "subject_uid": "ch16-s11-u10",
+     "predicate": null,
+     "object_uid": "ch16-s11-u11",
+     "direction_basis": "原文「它是自1855年起，法国举办世界博览会的传统的传承」，并以 1900 年巴黎博览会作比较，先后与传承方向明确。",
+     "predicate_gap_note": "「博览会传统传承」在 67 条谓词中无对应条目；predecessor_of 只适用同类实体先后，不能直接承接「传统」。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "它是自1855年起，法国举办世界博览会的传统的传承"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s11-r04",
+     "subject_uid": "ch16-s11-u08",
+     "predicate": "associated_institution",
+     "object_uid": "ch16-s11-u07",
+     "direction_basis": "原文「1897至1902年间任印度支那总督」，人以殖民地联邦为任职对象。",
+     "evidence": [
+      {
+       "line": 203,
+       "quote": "1897至1902年间任印度支那总督"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s11-r05",
+     "subject_uid": "ch16-s11-u06",
+     "predicate": null,
+     "object_uid": "ch16-s11-u07",
+     "direction_basis": "原文「法国陆续吞并了柬埔寨和老挝，并将它们纳入印度支那联邦」，吞并者与被吞并地区方向清楚。",
+     "predicate_gap_note": "「吞并／纳入」不在受控谓词表内，merged_into 需要两个组织合并的明确陈述。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国陆续吞并了柬埔寨和老挝"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "正文提到河内博览会海报「东方幻想艺术（彩图57）」，但工作单本节 figures 为空，彩图插页不在本章图示清单，不据文字造图。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "东方幻想艺术（彩图57）"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「法国海军」是武装力量而非国家政权，不满足政治主体的完整判定；15 类没有「军队」类型，故 pending。",
+     "evidence": [
+      {
+       "line": 201,
+       "quote": "法国海军在1847年对越南岘港开火"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "河内博览会与法国博览会传统之间的「传承／比较」关系在 67 条谓词里无条目，已记 predicate=null。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "它是自1855年起，法国举办世界博览会的传统的传承"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文称河内博览会「可能是首次在非工业化国家举办的博览会」，用「可能」限定，未写成确定结论。",
+     "evidence": [
+      {
+       "line": 205,
+       "quote": "这可能是首次在非工业化国家举办的博览会"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s12",
+   "title": "荷属东印度群岛",
+   "heading_line": 207,
+   "span": [
+    207,
+    219
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s12-u01",
+     "name": "荷兰东印度公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有特许执照、贸易垄断意图与多个贸易伙伴的实质陈述。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "荷兰东印度公司获得了该地区的特许执照"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u02",
+     "name": "荷属东印度群岛",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的群岛地域，有 1815 年重获控制权与资源开采陈述。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "荷兰在拿破仑战争后重获荷属东印度群岛的控制权"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u03",
+     "name": "耕作制度（CultivationSystem）",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可重复、有角色与步骤的机制：村庄划地种出口作物、交付当局抵税。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "要求村庄专门划分出一部分土地来种植出口作物"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u04",
+     "name": "爪哇岛",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的岛屿地域，是资源开采与耕作制度实施的核心区域。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "荷兰在印度群岛开采资源的方式，尤其在爪哇岛"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u05",
+     "name": "苏门答腊岛",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的岛屿地域，有公路铁路建设与米南加保人住宅陈述。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "促成了爪哇岛和苏门答腊岛的公路和铁路建设"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u06",
+     "name": "公共住宅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、不可移动的住居类型，原文称由米南加保人设计。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "有强烈迹象表明公共住宅是经过设计的"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u07",
+     "name": "米南加保人",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有族称与设计公共住宅的实质陈述。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "这些住宅是由苏门答腊岛的米南加保人设计的"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u08",
+     "name": "婆罗浮屠寺庙",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造、不可移动、可进入的寺庙，有精美建筑与雕刻陈述。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "从爪哇岛的婆罗浮屠寺庙精美的建筑和雕刻中"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u09",
+     "name": "蜡染棉布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的织物，由反复浸润染料的工序制成。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "如蜡染棉布、克里斯匕首、木制或黄铜甘美兰中窥见一二"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u10",
+     "name": "克里斯匕首",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的武器，列为爪哇手工艺品。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "如蜡染棉布、克里斯匕首、木制或黄铜甘美兰中窥见一二"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u11",
+     "name": "甘美兰",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的乐器组，有木制或黄铜材质的陈述。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "如蜡染棉布、克里斯匕首、木制或黄铜甘美兰中窥见一二"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u12",
+     "name": "皮影",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的皮制演出道具，原文称展现最高水平的手工艺。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "而扬戏剧院中皮制的皮影则展现了最高水平的手工艺"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u13",
+     "name": "苏丹王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "统治者称谓而非具名自然人；原文只说手工艺人受其补贴资助。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "并受苏丹王的补贴资助"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u14",
+     "name": "1914年殖民地博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份与地点的一次性博览会，以教授美好品德为重要目的。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "1914年于爪哇岛三宝垄市举办的殖民地博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u15",
+     "name": "三宝垄市",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的城市，为 1914 年殖民地博览会举办地。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "于爪哇岛三宝垄市举办的殖民地博览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u16",
+     "name": "乔斯特·科特（Joost Coté）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，称该博览会为「殖民地主题公园」。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "历史学家乔斯特·科特（Joost Coté）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u17",
+     "name": "艾伯特·彼特·哈恩(Albert Pieter HahnSr.)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：展览会海报的设计者。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "艾伯特·彼特·哈恩(Albert Pieter HahnSr."
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s12-u18",
+     "name": "殖民地博览会海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的海报，描绘蜡染拱门下的当地女人。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "展览会的海报由艾伯特·彼特·哈恩"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s12-r01",
+     "subject_uid": "ch16-s12-u03",
+     "predicate": "located_at",
+     "object_uid": "ch16-s12-u04",
+     "direction_basis": "原文「荷兰在印度群岛开采资源的方式，尤其在爪哇岛」，制度实施以爪哇岛为核心。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "荷兰在印度群岛开采资源的方式，尤其在爪哇岛"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s12-r02",
+     "subject_uid": "ch16-s12-u06",
+     "predicate": "created_by",
+     "object_uid": "ch16-s12-u07",
+     "direction_basis": "原文「这些住宅是由苏门答腊岛的米南加保人设计的」，住宅为被设计方。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "这些住宅是由苏门答腊岛的米南加保人设计的"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s12-r03",
+     "subject_uid": "ch16-s12-u08",
+     "predicate": "located_at",
+     "object_uid": "ch16-s12-u04",
+     "direction_basis": "原文「从爪哇岛的婆罗浮屠寺庙……」，寺庙位于爪哇岛。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "从爪哇岛的婆罗浮屠寺庙精美的建筑和雕刻中"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s12-r04",
+     "subject_uid": "ch16-s12-u18",
+     "predicate": "created_by",
+     "object_uid": "ch16-s12-u17",
+     "direction_basis": "原文「展览会的海报由艾伯特·彼特·哈恩……设计」，海报为被设计方。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "展览会的海报由艾伯特·彼特·哈恩"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s12-r05",
+     "subject_uid": "ch16-s12-u14",
+     "predicate": "commentary_by",
+     "object_uid": "ch16-s12-u16",
+     "direction_basis": "原文「历史学家乔斯特·科特称该博览会为‘殖民地主题公园’」，博览会为被评说对象。",
+     "evidence": [
+      {
+       "line": 215,
+       "quote": "历史学家乔斯特·科特（Joost Coté）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s12-r06",
+     "subject_uid": "ch16-s12-u01",
+     "predicate": null,
+     "object_uid": "ch16-s12-u02",
+     "direction_basis": "原文「荷兰在拿破仑战争后重获荷属东印度群岛的控制权」，公司取得特许执照并建立贸易垄断，方向由时间先后确定。",
+     "predicate_gap_note": "「重获控制权／建立贸易垄断」在 67 条谓词中无对应条目，operates 需要明确运营行为陈述。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "荷兰东印度公司获得了该地区的特许执照"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s12-f01",
+     "caption_no": "16.11",
+     "caption_line": 218,
+     "caption_quote": "图16.11：艾伯特·彼特·哈恩，殖民地博览会，三宝垄市，1914年。版权信息： The Wolfsonian – Florida International University, Miami Beach,Florida, The Mitchell Wolfson, Jr. Collection, TD1989.317.60, Photo: LyntonGardiner",
+     "image": "images/5266c11e120144a1e4ec3551826f9cce2d68842692d81fc8b1ca4038d37ca3c6.jpg",
+     "shows": "工作单图 16.11 题名「艾伯特·彼特·哈恩，殖民地博览会，三宝垄市，1914年」，画面为蜡染拱门下赤裸肩膀的当地女人，对应正文海报叙述。",
+     "linked_uids": [
+      "ch16-s12-u18",
+      "ch16-s12-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「耕作制度」按可重复的划地—种植—抵税步骤可判工序，按名称与被引号标注又可判术语；两读各有依据，不作单一代判。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "一种被称作“耕作制度”（CultivationSystem）的机制"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文用「有强烈迹象表明」限定公共住宅的设计归属，属推测性判断，知识元只记该限定下的陈述。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "有强烈迹象表明公共住宅是经过设计的"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「重获控制权／建立经贸垄断」在受控谓词中无对应条目，已记 predicate=null；不挪用 operates。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "荷兰东印度公司获得了该地区的特许执照"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "同一段先称「甘美兰」，后称「佳美兰交响乐队」，两种译名所指是否完全相同原文未明说，按原文分别保留不合并。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "用以满足佳美兰交响乐队的需求"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「苏丹王」是统治者称谓而非具名自然人，不满足人物判定；若按政治主体又缺立法征税等权能陈述，故 pending。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "并受苏丹王的补贴资助"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch16-s13",
+   "title": "暹罗",
+   "heading_line": 220,
+   "span": [
+    220,
+    234
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch16-s13-u01",
+     "name": "暹罗",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "原文称其为东南亚唯一未被欧洲殖民统治的国家，具备独立政治主体地位。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "它是东南亚唯一没有被欧洲人殖民统治的国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u02",
+     "name": "泰国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出 1939 年改名这一时间节点。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "直至1939年，暹罗才成为泰国"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u03",
+     "name": "曼谷",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」的城市，有由小村庄发展为 40 多万人口都市的陈述。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "暹罗首都曼谷由一个小村庄发展成一个拥有40多万人口的繁荣都市"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u04",
+     "name": "中国商人和手工艺人",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "以职业群体而非单个自然人出现，「文化」只在定居与商业活动意义上近似；15 类无「移民群体」类型。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "鼓励中国的商人和手工艺人定居在此"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u05",
+     "name": "运河系统",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "为运输目的建成的固定工程系统，可说「在运河沿线」；但非单体建筑。",
+     "evidence": [
+      {
+       "line": 224,
+       "quote": "促成了以运输为目的的运河系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u06",
+     "name": "《泰式语法》(A Grammar of the Thai)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名书籍，有出版年份、发行者、出品出版社与字体来源。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "《泰式语法》(A Grammar of the Thai)"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u07",
+     "name": "詹姆士·娄（James Low）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国人，1828 年发行《泰式语法》。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "由英国人詹姆士·娄（James Low）发行"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u08",
+     "name": "加尔各答的浸会出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "具名出版社，出品《泰式语法》并后来售出出版社与暹罗字体。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "在印度加尔各答的浸会出版社出品的"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u09",
+     "name": "美国公理会差会（ABCFM）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "具名差会，购买加尔各答出版社与暹罗字体并派传教士带回暹罗。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "美国公理会差会（ABCFM）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u10",
+     "name": "丹·比奇·布莱德利（Dr. Dan Beach Bradley）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：传教士，引入暹罗字母印刷并经营出版企业。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "丹·比奇·布莱德利（Dr. Dan Beach Bradley"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u11",
+     "name": "暹罗的第一份周报",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有「第一份」定位与持续发行一年陈述的刊物。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "再至暹罗的第一份周报"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u12",
+     "name": "《曼谷记录者》(Bangkok Recorder)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "具名双周刊，1844 年创办、1845 年开始刊登广告。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "双周刊《曼谷记录者》(Bangkok Recorder)替代"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u13",
+     "name": "蒙固王（KingMongkut）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：拉玛四世，1851—1868 年在位，鼓励书籍与官方文件出版。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "国王拉玛四世，也被称为蒙固王（KingMongkut）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u14",
+     "name": "暹罗修道院平版印刷出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "蒙固王登位前为暹罗修道院组织的印刷机构。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "为暹罗修道院组织了一个平版印刷出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u15",
+     "name": "皇室出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在大皇宫建立的具名出版机构。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他在大皇宫建立了一个皇室出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u16",
+     "name": "《皇家公报》（Royal Gazette）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1858 年开始出版的公报，向大众发布官方新闻。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "于1858年开始出版《皇家公报》（Royal Gazette）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u17",
+     "name": "暹罗第一版纸币",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的印刷品，由国王下令印制。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他还下令印刷暹罗第一版纸币"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u18",
+     "name": "朱拉隆功国王(Chulalongkom）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在位期间封面朴实、插画黑白木版的书籍设计。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "在朱拉隆功国王(Chulalongkom）统治期间"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u19",
+     "name": "佛教",
+     "type": "文化",
+     "type_id": null,
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "共享信仰与实践，原文称暹罗官方宗教；作为制度性宗教也接近机构，15 类边界两可。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "佛教是暹罗的官方宗教"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u20",
+     "name": "佛像彩色平版印刷画",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的印刷图像，19 世纪 90 年代广泛流通。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "描绘佛像的彩色平版印刷画在19世纪90年代广泛流通"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u21",
+     "name": "普兰巧克力公司（ChocolatPoulain）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "具名外国公司，以尊重暹罗文化的方式制作交易卡广告。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "法国的普兰巧克力公司（ChocolatPoulain）"
+      }
+     ]
+    },
+    {
+     "uid": "ch16-s13-u22",
+     "name": "以朱拉隆功国王为主题的巧克力广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的交易卡广告，把公司产品与国王一家关联。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "图16.12:以朱拉隆功国王为主题的巧克力广告，约1868年。"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch16-s13-r01",
+     "subject_uid": "ch16-s13-u02",
+     "predicate": "renamed_from",
+     "object_uid": "ch16-s13-u01",
+     "direction_basis": "原文「直至1939年，暹罗才成为泰国」，泰国为改名后的名称。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "直至1939年，暹罗才成为泰国"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r02",
+     "subject_uid": "ch16-s13-u06",
+     "predicate": "published_by",
+     "object_uid": "ch16-s13-u07",
+     "direction_basis": "原文「1828年由英国人詹姆士·娄……发行」，书籍为被发行方。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "由英国人詹姆士·娄（James Low）发行"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r03",
+     "subject_uid": "ch16-s13-u06",
+     "predicate": "published_by",
+     "object_uid": "ch16-s13-u08",
+     "direction_basis": "原文「这本书实际上是在印度加尔各答的浸会出版社出品的」，书籍为被出品方。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "在印度加尔各答的浸会出版社出品的"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r04",
+     "subject_uid": "ch16-s13-u10",
+     "predicate": "associated_institution",
+     "object_uid": "ch16-s13-u09",
+     "direction_basis": "原文「代表公理会于1835年带回暹罗」，传教士以差会代表身份行动。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "代表公理会于1835年带回暹罗"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r05",
+     "subject_uid": "ch16-s13-u12",
+     "predicate": "successor_of",
+     "object_uid": "ch16-s13-u11",
+     "direction_basis": "原文「周报持续发行一年，后来被双周刊《曼谷记录者》替代」，后者在后。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "双周刊《曼谷记录者》(Bangkok Recorder)替代"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r06",
+     "subject_uid": "ch16-s13-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch16-s13-u13",
+     "direction_basis": "原文「于1858年开始出版《皇家公报》」，公报由国王发起出版。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "于1858年开始出版《皇家公报》（Royal Gazette）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r07",
+     "subject_uid": "ch16-s13-u15",
+     "predicate": "created_by",
+     "object_uid": "ch16-s13-u13",
+     "direction_basis": "原文「他在大皇宫建立了一个皇室出版社」，出版社为被建立方。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "他在大皇宫建立了一个皇室出版社"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r08",
+     "subject_uid": "ch16-s13-u22",
+     "predicate": "created_by",
+     "object_uid": "ch16-s13-u21",
+     "direction_basis": "原文「法国的普兰巧克力公司……采用了一种更尊重暹罗文化的方式」，广告由该公司制作。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "法国的普兰巧克力公司（ChocolatPoulain）"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r09",
+     "subject_uid": "ch16-s13-u22",
+     "predicate": "has_subject",
+     "object_uid": "ch16-s13-u18",
+     "direction_basis": "原文「它将公司产品与朱拉隆功国王及他的家人联系在一起」，国王为广告题材。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "它将公司产品与朱拉隆功国王及他的家人联系在一起"
+      }
+     ]
+    },
+    {
+     "rid": "ch16-s13-r10",
+     "subject_uid": "ch16-s13-u20",
+     "predicate": "derived_from",
+     "object_uid": "ch16-s13-u13",
+     "direction_basis": "原文「这些平版印刷画……由暹罗艺术家绘出，然后在海外印刷」，图像依绘画复制而来。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "一些早期的佛像是由暹罗艺术家绘出"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch16-s13-f01",
+     "caption_no": "16.12",
+     "caption_line": 233,
+     "caption_quote": "图16.12:以朱拉隆功国王为主题的巧克力广告，约1868年。版权信息：Look and Learn",
+     "image": "images/8a5f4942ba99135192b64b3468326d586fefe8efe2b4f631a114bf97f53f112a.jpg",
+     "shows": "工作单图 16.12 题名「以朱拉隆功国王为主题的巧克力广告，约1868年」，对应正文普兰巧克力公司把产品与国王一家关联的做法。",
+     "linked_uids": [
+      "ch16-s13-u22",
+      "ch16-s13-u18"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "原文一方面称暹罗是东南亚唯一未被欧洲殖民统治的国家，另一方面承认外交协定「在某种程度上使暹罗丧失部分主权」，主权判断并非绝对。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "在某种程度上使暹罗丧失部分主权"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「佛教」按共享信仰实践可判文化，按官方宗教的组织性又接近机构，15 类无「宗教」类型，故 pending 不代判。",
+     "evidence": [
+      {
+       "line": 230,
+       "quote": "佛教是暹罗的官方宗教"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "原文人名括注写作「Chulalongkom」，与通行拼写不一致；按转写逐字保留，不擅自订正。",
+     "evidence": [
+      {
+       "line": 228,
+       "quote": "在朱拉隆功国王(Chulalongkom）统治期间"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「字体被卖给差会并被带回暹罗」的流转关系在 67 条谓词里无对应条目，没有为出版社与差会之间强行建边。",
+     "evidence": [
+      {
+       "line": 226,
+       "quote": "加尔各答出版社和暹罗字体随后被卖给美国公理会差会"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "doc": "AD02",
+    "start": 5,
+    "end": 8,
+    "text_sha256": "f9188705f5806f595319d6e8b659e959ef43518f80eb86600d53bd98d9a217a4",
+    "input_sha256": "3b1e23d9bbb444f3bc423c63da445abe59f99cbe9c00341c81060fbabbff3121",
+    "outcomes": {
+      "knowledge_unit": {
+        "result": "observed",
+        "reason": "已有“纳皮尔”卡可回查此段。摘要还给出义肢式怀旧的定义，可作为既有术语卡的补充出处。",
+        "witnesses": [
+          {
+            "line": 7,
+            "quote": "The New Zealand city of Napier is a major international destination for visitors interested in art deco architecture and the 1930s era."
+          },
+          {
+            "line": 7,
+            "quote": "This is a nostalgic longing for a period or place that the individual experiencing it has no personal memory of"
+          }
+        ]
+      },
+      "relation": {
+        "result": "none_in_scope",
+        "reason": "摘要讨论旅游、怀旧与遗产商品化，仅据此段不提交两个已消歧对象之间的正式关系。",
+        "witnesses": []
+      },
+      "figure_evidence": {
+        "result": "none_in_scope",
+        "reason": "L5–8 为摘要标题及正文，段内未出现插图、图号或图注。",
+        "witnesses": []
+      }
+    }
+  },
+  {
+    "doc": "AD17",
+    "start": 1860,
+    "end": 1877,
+    "text_sha256": "bafbe1378ef56be7f34ac7b0ff268a913f136998e171ae46cd4143c90c6b565a",
+    "input_sha256": "a823a25a764e6c217c548ef6bb23f37a93be2bc469f3f55170a0779a92111ddf",
+    "outcomes": {
+      "knowledge_unit": {
+        "result": "observed",
+        "reason": "图 5.1.1 的图注给出鲁尔曼、柜作、1926 年及所列材料，可作为本批柜作卡的图注证据。",
+        "witnesses": [
+          {
+            "line": 1875,
+            "quote": "Emile-Jacques Ruhlmann, Kabin (1926), Abanoz ve fildişi Malzeme"
+          }
+        ]
+      },
+      "relation": {
+        "result": "observed",
+        "reason": "图注将鲁尔曼与这件柜作并列，保留第二步“创作（图注署名）”候选。单靠署名无法区分设计、制作等角色。",
+        "witnesses": [
+          {
+            "line": 1875,
+            "quote": "Emile-Jacques Ruhlmann, Kabin (1926)"
+          }
+        ]
+      },
+      "figure_evidence": {
+        "result": "observed",
+        "reason": "PDF 物理页 89 的文字转写含图 5.1.1 的编号、图名及材料。本项登记图注，形态与纹样须另对原图判断。",
+        "witnesses": [
+          {
+            "line": 1875,
+            "quote": "Şekil 5.1.1. Emile-Jacques Ruhlmann, Kabin (1926), Abanoz ve fildişi Malzeme"
+          }
+        ]
+      }
+    }
+  }
+]

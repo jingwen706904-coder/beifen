@@ -1,0 +1,1988 @@
+{
+ "chapter": "ch19",
+ "label": "第19章第一次世界大战",
+ "source_path": "../世界设计史/世界设计史I_解析结果/第19章第一次世界大战/full.md",
+ "source_sha256": "2e3a3a88e036c0d2c941c637d150dd12beec93dd50786d22c7c7680410e746b0",
+ "read_mode": "逐小节精读；本章转写破损集中（图注嵌入正文、版权信息与正文粘连、句子被图截断），一律保留逐字原文并记 boundary_notes，不改写、不拼接。",
+ "sections": [
+  {
+   "sid": "ch19-s01",
+   "title": "简介",
+   "heading_line": 5,
+   "span": [
+    5,
+    12
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch19-s01-u01",
+     "name": "第一次世界大战",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有起止时间（1914—1918）与交战双方。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "1914年8月，第一次世界大战爆发了"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u02",
+     "name": "萨拉热窝刺杀事件",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有地点（萨拉热窝）、参与者（塞尔维亚民族主义者）与对象（斐迪南大公）。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "塞尔维亚民族主义者在萨拉热窝刺杀了奥匈帝国的王位继承人斐迪南大公"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u03",
+     "name": "斐迪南大公",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：奥匈帝国王位继承人，被刺。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "奥匈帝国的王位继承人斐迪南大公"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u04",
+     "name": "萨拉热窝",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……发生」，刺杀事件的地点。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "在萨拉热窝刺杀了"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u05",
+     "name": "奥匈帝国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可外交结盟、可宣战、有王位继承制度。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "奥匈帝国和奥斯曼帝国"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u06",
+     "name": "德国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "交战主要对抗者，可组织军队与军工生产。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "主要对抗者是德国与另两个同盟国"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u07",
+     "name": "协约国",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "有成员名单与时序（美国 1917 加入），但「成员资格由条约决定」原文未明说，机构与政治联盟的边界存疑。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "协约国包括法国、俄国、意大利和日本"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u08",
+     "name": "机枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动、可操作的武器。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "机枪、坦克、潜艇或者∪型潜水艇、飞机和空中气球"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u09",
+     "name": "坦克",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的装甲车辆。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "机枪、坦克、潜艇或者∪型潜水艇"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u10",
+     "name": "U型潜水艇",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的潜艇；原文写作「∪型」（转写误字），按上下文仍指 U 型艇。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "潜艇或者∪型潜水艇"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u11",
+     "name": "堑壕战",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有角色（双方士兵）与步骤（蹲战壕、铁丝网、发射）。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "双方都蹲在被铁丝网包围的战壕中"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u12",
+     "name": "埃里希·玛丽亚·雷马克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国作家，著《西线无战事》。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "德国作家埃里希·玛丽亚·雷马克(Erich Maria Remarque)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s01-u13",
+     "name": "《西线无战事》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source_document",
+     "decision": "admit",
+     "type_basis": "有书名、有作者、经刊行的小说。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "在小说《西线无战事》(All Quiet on the Western Front)中"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch19-s01-r01",
+     "subject_uid": "ch19-s01-u02",
+     "predicate": "occurred_at",
+     "object_uid": "ch19-s01-u04",
+     "direction_basis": "事件发生在地点；原文「在萨拉热窝刺杀了」。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "在萨拉热窝刺杀了"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s01-r02",
+     "subject_uid": "ch19-s01-u12",
+     "predicate": "author_of",
+     "object_uid": "ch19-s01-u13",
+     "direction_basis": "原文「德国作家雷马克在小说《西线无战事》中回忆」，作者写书。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "德国作家埃里希·玛丽亚·雷马克(Erich Maria Remarque)在小说《西线无战事》"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s01-r03",
+     "subject_uid": "ch19-s01-u13",
+     "predicate": "has_subject",
+     "object_uid": "ch19-s01-u11",
+     "direction_basis": "小说以堑壕战经历为叙述对象。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "回忆了第一次世界大战中堑壕战的经历"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s01-r04",
+     "subject_uid": "ch19-s01-u01",
+     "predicate": null,
+     "object_uid": "ch19-s01-u02",
+     "predicate_gap_note": "「导火索/引发」这类因果关系在 67 条正式谓词中没有对应（无 caused／triggered／preceded_by），不建边。",
+     "direction_basis": "原文说大战「是由一很小的事件所引起的」，因果方向明确，但无正式谓词。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "它是由一很小的事件所引起的"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "predicate_gap",
+     "note": "本章核心叙事是因果与对抗（引发、导致崩溃、击沉、摧毁、反制），67 条正式谓词里没有因果与暴力对抗类谓词，只能反复记缺口。这不是个别句子的问题，是谓词表对「战争」这一题材的系统性缺口。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "这场战争导致了德国、俄罗斯、匈牙利和奥斯曼四大帝国的崩溃"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "简介小节 0 图，但叙述的是全新武器体系（机枪、坦克、潜艇、飞机、飞艇），是最需要图证的段落。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "机枪、坦克、潜艇或者∪型潜水艇、飞机和空中气球"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「U型潜水艇」被转写成「∪型潜水艇」（并集符号），正文另一处又写作「U型潜水艇」，同一器物两种字符。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "潜艇或者∪型潜水艇"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch19-s02",
+   "title": "武器与火炮",
+   "heading_line": 13,
+   "span": [
+    13,
+    22
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch19-s02-u01",
+     "name": "维克斯父子公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "公司，可收购、可生产、可被军队采用为标准装备。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "维克斯父子公司收购了一家公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u02",
+     "name": "马克沁机枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的武器，19 世纪广泛使用。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "该公司生产制造了19世纪广泛使用的马克沁机枪"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u03",
+     "name": "维氏机枪",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的改型机枪，1912 年被英军采用为标准机枪。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "1912年，英国军队采用维氏枪为标准机枪"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u04",
+     "name": "机枪08（Maschinengewehr 08）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的德方型号，有型号名与仿制关系。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "德国生产的马克沁机枪的一个型号被称为“机枪08”"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u05",
+     "name": "克虏伯",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "军工企业，有工程师、产品线与全球供应地位。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "特别是克虏伯工程师设计的大炮"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u06",
+     "name": "贝尔莎大炮（Big Bertha）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的榴弹炮，有射程与弹重参数。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "“贝尔莎大炮”（BigBertha），这是一种会移动的榴弹炮"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u07",
+     "name": "长马克斯（Long Max）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的大炮，有炮管长度、重量、操作人数，图 19.01 有图证。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "克虏伯还生产了名为“长马克斯”（LongMax）的大炮"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u08",
+     "name": "小威利（Little Willie）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的第一辆实验坦克。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "第一个实验坦克叫作“小威利”（Little Willie）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u09",
+     "name": "马克I型坦克",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的坦克型号，有结构（旋转炮塔、顶部机枪）与首次作战时间，图 19.02 有图版。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "随后第二个版本“马克I”（MarkI）型坦克被研发"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u10",
+     "name": "惠比特型坦克（Whippet）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的更轻更快坦克型号。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "“惠比特型”（Whippet）坦克"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u11",
+     "name": "马克V型坦克",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的坦克型号，用圆形支撑框架解决越壕问题。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "英国通过一个圆形支撑框架成功地解决了“马克V”型坦克的这一问题"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u12",
+     "name": "施耐德公司（Schneider et Cie）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "法国军火制造商，可自产坦克型号。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "法国军火制造商施耐德公司(Schneider et Cie)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s02-u13",
+     "name": "焦施耐德坦克（Char Schneider）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的坦克型号，有引进年份与实战评价。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "生产了他们自己的“焦施耐德”(Char Schneider)型坦克"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch19-s02-r01",
+     "subject_uid": "ch19-s02-u03",
+     "predicate": "variant_of",
+     "object_uid": "ch19-s02-u02",
+     "direction_basis": "原文说在对马克沁机枪的基础上「改进设计」，是同一谱系的改型。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "通过减轻重量、引人由高强度金属合金制成的组件来改进设计"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s02-r02",
+     "subject_uid": "ch19-s02-u04",
+     "predicate": "variant_of",
+     "object_uid": "ch19-s02-u02",
+     "direction_basis": "原文「几乎是对之前武器的直接复制」，型号属于马克沁谱系。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "这几乎是对之前武器的直接复制"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s02-r03",
+     "subject_uid": "ch19-s02-u09",
+     "predicate": "successor_of",
+     "object_uid": "ch19-s02-u08",
+     "direction_basis": "原文「随后第二个版本」，先小威利后马克I。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "第一个实验坦克叫作“小威利”（Little Willie），随后第二个版本"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s02-r04",
+     "subject_uid": "ch19-s02-u06",
+     "predicate": "created_by",
+     "object_uid": "ch19-s02-u05",
+     "direction_basis": "原文「克虏伯工程师设计的大炮」，设计方为克虏伯。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "特别是克虏伯工程师设计的大炮"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s02-r05",
+     "subject_uid": "ch19-s02-u07",
+     "predicate": "created_by",
+     "object_uid": "ch19-s02-u05",
+     "direction_basis": "原文「克虏伯还生产了名为长马克斯的大炮」。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "克虏伯还生产了名为“长马克斯”（LongMax）的大炮"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s02-r06",
+     "subject_uid": "ch19-s02-u13",
+     "predicate": "created_by",
+     "object_uid": "ch19-s02-u12",
+     "direction_basis": "原文「施耐德公司也生产了他们自己的焦施耐德型坦克」。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "施耐德公司(Schneider et Cie)也生产了他们自己的"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s02-r07",
+     "subject_uid": "ch19-s02-u01",
+     "predicate": null,
+     "object_uid": "ch19-s02-u02",
+     "predicate_gap_note": "「企业收购/持有生产线」在 67 条正式谓词里没有对应（无 acquired／owned／produced_by 的反向），只能记缺口。",
+     "direction_basis": "原文「维克斯父子公司收购了一家公司，该公司生产制造了马克沁机枪」，收购关系无正式谓词。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "维克斯父子公司收购了一家公司"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "本小节有 4 张图，但转写只保留 1 条图注行；图 19.02 的图注被嵌进 L31 的句子中间（「…1880—1955 年)、图19.02：在索姆河战役中的“马克I”型坦克，1916年9月。」），导致图片行无法与图注机械配对。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "图19.02：在索姆河战役中的“马克I”型坦克，1916年9月。"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "图 19.01 的图片行（L33）在 19.02 的图注（L31）之后，出现「注—图—注」交错；图 19.03 的图注（L46）又在其图片行（L44）之后夹着版权信息行（L48 开头）。",
+     "evidence": [
+      {
+       "line": 34,
+       "quote": "图19.01：巴波姆附近的“长马克斯”大炮"
+      }
+     ]
+    },
+    {
+     "kind": "figure_unlinked",
+     "note": "图 19.02 的图版（images/c2a6179c…）在转写里没有独立图注行，精读卡按「有图无注」登记，caption_quote 为 null，不替它编图注。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "![](images/c2a6179cbe6899e0add5977f705743a6f06164d4f84fb0919e5b8f51f83bf03d.jpg)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch19-s03",
+   "title": "海上战争",
+   "heading_line": 23,
+   "span": [
+    23,
+    26
+   ],
+   "read": {
+    "paragraphs_read": 1,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch19-s03-u01",
+     "name": "卢西塔尼亚号（Lusitania）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的游轮，有载客量与沉没事件。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "德国军队又击沉了英国游轮卢西塔尼亚号（Lusitania）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s03-u02",
+     "name": "U型潜水艇",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的潜艇，德军用以挑战英国战舰。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s03-u03",
+     "name": "UA潜艇",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的后继型号，有甲板枪、19 枚鱼雷等参数。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "德国设计师生产了更大、行驶距离更远的UA潜艇"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s03-u04",
+     "name": "深水炸弹",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的反潜武器。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "包括深水炸弹和地雷"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s03-u05",
+     "name": "水雷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的反潜／封锁武器（原文作「地雷」，海上语境为水雷，按原文词保留）。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "包括深水炸弹和地雷"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch19-s03-r01",
+     "subject_uid": "ch19-s03-u03",
+     "predicate": "derived_from",
+     "object_uid": "ch19-s03-u02",
+     "direction_basis": "UA 是 U 型艇的后续型号，原文以「更大、行驶距离更远」描述其改进。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "生产了更大、行驶距离更远的UA潜艇"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s03-r02",
+     "subject_uid": "ch19-s03-u01",
+     "predicate": null,
+     "object_uid": "ch19-s03-u02",
+     "predicate_gap_note": "「击沉」这一暴力对抗关系在 67 条正式谓词中无对应；不能用 related_to 掩盖。",
+     "direction_basis": "原文「德国军队又击沉了英国游轮」，攻击方为德军潜艇，受害方为游轮，方向明确但无谓词。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "德国军队又击沉了英国游轮卢西塔尼亚号"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本节 0 图：卢西塔尼亚号沉没、UA 潜艇、深水炸弹全部无图。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "船上有近2,000名乘客和工作人员"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「地雷」在海上语境实为水雷，原文用词与所指不一致；精读按原文词登记，但器物类别判断依赖语境，属名称边界问题。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "包括深水炸弹和地雷"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch19-s04",
+   "title": "空中战争",
+   "heading_line": 27,
+   "span": [
+    27,
+    59
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch19-s04-u01",
+     "name": "杰弗里·德·哈维兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1882—1965），英国飞机设计先驱。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "如英国的杰弗里·德·哈维兰(Geoffrey De Havilland,1882—1965年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u02",
+     "name": "路易斯-夏尔乐·布雷盖",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1880—1955），法国飞机设计师。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "法国的路易斯-夏尔乐·布雷盖(Louis-Charles Breguet, 1880—1955 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u03",
+     "name": "安东尼·福克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1890—1939），在德国建战斗机制造厂。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "德国的安东尼·福克(Anthony Fokker, 1890—1939年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u04",
+     "name": "雨果·容克斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，在德绍创办飞机制造厂。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "雨果·容克斯的一项重大创新是在德绍创立了自己的飞机制造厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u05",
+     "name": "BE2型飞机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的军用飞机，成为英国陆军航空队标准机。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "他设计的第三架BE2型飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u06",
+     "name": "DH4双翼飞机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的轰炸机，有长方形机身、产量近 5000 台，图 19.03 有图证。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "他设计的DH4双翼飞机，是一个机身为长方形的双座轰炸机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u07",
+     "name": "索普维斯骆驼（Sopwith Camel）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的战斗机，有击落战绩的比较性陈述。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "英国的“索普维斯骆驼”（SopwithCamel）型飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u08",
+     "name": "宝玑14（Breguet 14）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的多用途飞机，主体材料为硬铝与铝合金。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "他设计和制造的“宝玑14”（Breguet 14）型飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u09",
+     "name": "纽波特11（Nieuport 11）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的军用飞机，因体小被称为「宝宝」。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "法国军用“纽波特11”（Nieuport11）型号飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u10",
+     "name": "纽波特17（Nieuport 17）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的接替型号，体积略大。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "接替“纽波特11”型号飞机的“纽波特17”型飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u11",
+     "name": "射击电动协调装置（Interrupter gear）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计制造的机械装置，使机枪与螺旋桨同步。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "这个系统被称为射击电动协调装置（Interrupter gear）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u12",
+     "name": "福克E1（Fokker E1）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的单翼机，首次安装协调装置。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "第一次被安装在“福克E1”(FokkerE1）型飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u13",
+     "name": "容克斯J1（Junkers J1）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的单翼机，1916 年底完成，有硬铝机身与装甲。",
+     "evidence": [
+      {
+       "line": 50,
+       "quote": "在1916年底完成"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u14",
+     "name": "齐柏林飞艇",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的飞艇，有桁架结构、内燃机动力与轰炸用途，图 19.04 有图证。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "也可称为飞船或飞艇，这是一个有顶的巨大的桁架"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u15",
+     "name": "斐迪南·冯·齐柏林",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，飞艇以他命名，设计思路来自普法战争观察气球。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "斐迪南·冯·齐柏林（Count Ferdinandvon Zeppelin， 18381917 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u16",
+     "name": "巴恩斯·沃利斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1887—1979），专事飞艇设计。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "巴恩斯·沃利斯（Barnes Neville Wallis,1887一1979年）专门从事飞艇设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s04-u17",
+     "name": "R80飞艇",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的飞艇，有子弹头与超薄气动外形。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "最终设计出“R80”飞艇"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch19-s04-r01",
+     "subject_uid": "ch19-s04-u01",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s04-u06",
+     "direction_basis": "原文「他设计的DH4双翼飞机」，设计者为主语。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "他设计的DH4双翼飞机"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r02",
+     "subject_uid": "ch19-s04-u02",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s04-u08",
+     "direction_basis": "原文「他设计和制造的宝玑14型飞机」。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "他设计和制造的“宝玑14”（Breguet 14）型飞机"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r03",
+     "subject_uid": "ch19-s04-u03",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s04-u12",
+     "direction_basis": "原文说福克公司的工程团队设计该协调系统并首装于 E1（福克为主导方）。",
+     "predicate_gap_note": "严格说设计主体是「福克公司的工程团队」，团队不是已登记知识元；此处以福克作为可指认的归属端点，属近似。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "福克公司的工程团队设计了一个系统"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r04",
+     "subject_uid": "ch19-s04-u04",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s04-u13",
+     "direction_basis": "原文「雨果·容克斯的一项重大创新是在德绍创立了自己的飞机制造厂」，随后造出 J1。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "雨果·容克斯的一项重大创新是在德绍创立了自己的飞机制造厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r05",
+     "subject_uid": "ch19-s04-u15",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s04-u14",
+     "direction_basis": "原文「最初的飞艇是以它的开发者命名的」，开发者即齐柏林。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "最初的飞艇是以它的开发者命名的"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r06",
+     "subject_uid": "ch19-s04-u16",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s04-u17",
+     "direction_basis": "原文「沃利斯和普拉特……最终设计出R80飞艇」。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "最终设计出“R80”飞艇"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r07",
+     "subject_uid": "ch19-s04-u10",
+     "predicate": "successor_of",
+     "object_uid": "ch19-s04-u09",
+     "direction_basis": "原文「接替纽波特11型号飞机的纽波特17型飞机」，后者先、前者后。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "接替“纽波特11”型号飞机的“纽波特17”型飞机"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s04-r08",
+     "subject_uid": "ch19-s04-u11",
+     "predicate": "part_of",
+     "object_uid": "ch19-s04-u12",
+     "direction_basis": "原文说协调装置第一次被安装在福克E1上，装置是飞机的组成部件。",
+     "predicate_gap_note": "part_of 通常用于「部分—整体」的结构关系，此处是装备安装关系，语义近似但不等价。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "第一次被安装在“福克E1”(FokkerE1）型飞机"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch19-s04-f01",
+     "caption_no": "19.01",
+     "caption_line": 34,
+     "caption_quote": "图19.01：巴波姆附近的“长马克斯”大炮，法国，1918年。版权信息：©INTERFOTO/Alamy",
+     "image": "images/c55b78af90eb73ec8581eae45cc8557d42b72677656e515a155fbe2441073629.jpg",
+     "shows": "长马克斯大炮的战场照片；该图注实际属于上一小节的火炮，因转写顺序错位被排到本节图区，这里按工作单原样登记并标出归属错位。",
+     "linked_uids": []
+    },
+    {
+     "fid": "ch19-s04-f02",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/c2a6179cbe6899e0add5977f705743a6f06164d4f84fb0919e5b8f51f83bf03d.jpg",
+     "shows": "无独立图注行的图版；从正文 L31 内嵌的图注可知应为「索姆河战役中的马克I型坦克，1916年9月」，但精读卡不替它补图注字段。",
+     "linked_uids": [
+      "ch19-s02-u09"
+     ]
+    },
+    {
+     "fid": "ch19-s04-f03",
+     "caption_no": "19.03",
+     "caption_line": 46,
+     "caption_quote": "图 19.03：德·哈维兰的 DH4 双翼飞机。",
+     "image": "images/5f9a0d1dd60fc9ad83115bda0f4c6f34ae61742f05a3fc0b9f9b4e8396d93df4.jpg",
+     "shows": "DH4 双翼飞机，上、下机翼结构清楚，对应「机身上方和下方都有机翼」的双翼机陈述。",
+     "linked_uids": [
+      "ch19-s04-u06"
+     ]
+    },
+    {
+     "fid": "ch19-s04-f04",
+     "caption_no": "19.04",
+     "caption_line": 56,
+     "caption_quote": "图19.04：飞行中的齐柏林飞艇，1908年。",
+     "image": "images/99bfeac72693b92fe3b3b5b5db92e0619ad96aa1b4244aad085289cecd1e6b48.jpg",
+     "shows": "飞行中的齐柏林飞艇，桁架与吊舱可见，对应「有顶的巨大桁架、内燃机动力」的结构描述。",
+     "linked_uids": [
+      "ch19-s04-u14"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "L48 句子被图版截断：「第一架“容克斯J1”（Junkers」在行末断开，续文在 L50「J1）型单翼飞机，在1916年底完成。」中间夹着图片行与版权信息行。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "第一架“容克斯J1”（Junkers"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "L52「第--次世界大战期间」出现双连字符乱码；同段「18381917 年」年份区间丢了连接号。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "第--次世界大战期间"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "上一小节的火炮图（19.01）与本小节的图版被排在同一图区，图注与所属小节错位；精读按工作单原样登记，并把归属错位写成疑点，不擅自搬移。",
+     "evidence": [
+      {
+       "line": 33,
+       "quote": "![](images/c55b78af90eb73ec8581eae45cc8557d42b72677656e515a155fbe2441073629.jpg)"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「射击电动协调装置」是机械系统而非单件器物，15 类里只能落作品；同理「旋翼机（直升机前身）」只有一句话提及，无法判类型，未登记。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "布雷盖最初制造了一个旋翼机，是直升机的前身"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「飞船」「飞艇」在原文同段并用（「也可称为飞船或飞艇」），是同一器物的两个称名；「齐柏林飞艇」又以人名命名，形成人名—器物同名。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "也可称为飞船或飞艇"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch19-s05",
+   "title": "宣传",
+   "heading_line": 60,
+   "span": [
+    60,
+    88
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch19-s05-u01",
+     "name": "宣传（Propaganda）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出拉丁词源与语义演变，是可下定义的词。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "“宣传”（Propaganda）一词是拉丁语"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u02",
+     "name": "宣传圣会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1622 年成立的天主教会办事处，有成立年份与目的。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "这个圣会是1622年成立的一个天主教会办事处"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u03",
+     "name": "战时宣传部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "英国建立的宣传机构，有负责人与目标。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "英国在新闻记者和自由政治家查尔斯 F.G. 马斯特曼"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u04",
+     "name": "查尔斯·F.G. 马斯特曼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1873—1927），宣传部指导者。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "新闻记者和自由政治家查尔斯 F.G. 马斯特曼(Charles F. GMasterman，1873—1927年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u05",
+     "name": "H. G. 威尔斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1866—1946），在宣传部发挥作用。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "作家赫伯特·乔治·威尔斯（H. G. Wells，1866—1946年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u06",
+     "name": "阿瑟·柯南道尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1859—1930），在宣传部发挥作用。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "小说家阿瑟·柯南道尔(Arthur Conan Doyle，1859—1930年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u07",
+     "name": "路易斯·雷马克斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1869—1956），荷兰画家、漫画家，作贬义漫画插图。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "荷兰画家、漫画家路易斯·雷马克斯（LouisRaemakers，1869—1956年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u08",
+     "name": "政府信息部（信息科）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1917 年由信息科升级为国家级部门，有负责人与职责。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "该信息科升级为国家级的政府信息部"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u09",
+     "name": "比弗布鲁克勋爵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1879—1954），加拿大报业大亨，负责信息部。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "加拿大报业大亨比弗布鲁克勋爵(Lord Beaverbrook，18791954 年)负责"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u10",
+     "name": "洛德·诺斯克利夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1865—1922），报业大亨，信息部领导之一。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "洛德·诺斯克利夫（LordNorthcliffe，1865—1922年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u11",
+     "name": "招募委员会（Parliamentary Recruiting Committee）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有正式名称与职能（通过征兵海报招募志愿者）。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "招募委员会（ParliamentaryRecruiting Committee）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u12",
+     "name": "艾尔弗雷德·利特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1882—1933），1916 年征兵海报作者。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "艾尔弗雷德·利特（AlfredLeete，1882—1933年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u13",
+     "name": "基奇纳勋爵",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，战争部长，被画入海报。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "战争部长基奇纳勋爵（Lord Kitchener）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u14",
+     "name": "「你的国家需要你」征兵海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可复制张贴的印刷品，有作者、年份、图像与文案。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "加上一段阅读文字“你的国家需要你”"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u15",
+     "name": "萨维尔·卢姆利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1876—1960），插画师。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "插画师萨维尔·卢姆利(Savile Lumley， 1876—1960 年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u16",
+     "name": "「爸爸，你在战争中做了什么？」海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的海报，有画面描述（父亲、女儿、玩具士兵），正文指向彩图70。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "最知名的海报是“爸爸，你在战争中做了什么？”"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u17",
+     "name": "弗兰克·布兰格温",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1867—1956），绘图员，绘战争暴行图以促购战争债券。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "弗兰克·布兰格温(Frank Brangwyn， 1867—1956年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u18",
+     "name": "公共信息委员会（Committee on Public Information）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "美国政府的宣传机构，有约 20 个部门与负责人。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "公共信息委员会(Committeeon Public Information）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u19",
+     "name": "乔治·克瑞尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1876—1953），记者，委员会负责人。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "机构由记者乔治·克瑞尔(George Creel, 1876—1953年）率领"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u20",
+     "name": "查尔斯·丹吉布森",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，领导绘画宣传部，插画家协会主席。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u21",
+     "name": "插画家协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1901 年成立，有成立年份与主席，向宣传部门输送艺术家。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "该协会成立于1901年"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u22",
+     "name": "詹姆斯·蒙哥马利·弗拉格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，山姆大叔海报作者。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "詹姆斯·蒙哥马利·弗拉格尝试恢复山姆大叔的真实形象"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u23",
+     "name": "「我需要你加入美军」海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的海报，有作者与文案，图 19.05 有图证。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "明确地说出“我需要你加入美军”"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u24",
+     "name": "山姆大叔",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "pending",
+     "type_basis": "是国家拟人形象，不是自然人也不是术语定义；按观念判需多个术语支撑，按人物判不可指认自然人，故 pending。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "詹姆斯·蒙哥马利·弗拉格尝试恢复山姆大叔的真实形象"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u25",
+     "name": "霍华德·钱德勒·克里斯蒂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，创作「克里斯蒂女孩」形象的海报作者。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u26",
+     "name": "「野人或家庭」（Hun or Home）海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的海报，有作者与画面描述。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "绘制的“野人或家庭”（Hun or Home）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u27",
+     "name": "亨利·罗利",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1880—1944），插画家。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "插画家亨利·罗利（Henry Raleigh， 1880—1944 年）绘制的"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u28",
+     "name": "约瑟夫·彭内尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1857—1926），艺术家。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "艺术家约瑟夫·彭内尔（Joseph Pennell， 1857—1926 年）"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u29",
+     "name": "海报之友协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与职能（战前推广「适当的海报派」运动、委托战时海报）。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "由海报之友协会委托的"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u30",
+     "name": "卢西恩·伯恩哈德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，德国宣传海报主要设计师之一。",
+     "evidence": [
+      {
+       "line": 77,
+       "quote": "宣传海报的主要设计师包括卢西恩·伯恩哈德"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u31",
+     "name": "汉斯·鲁迪·尔特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，画 U 艇船长透过潜望镜的海报。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u32",
+     "name": "路德维希·霍尔维恩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人，画伤残士兵海报，图 19.06 有图证。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "霍尔维恩描绘了一个受伤的士兵"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u33",
+     "name": "鲁登道夫残疾人基金（Luddendorf Fund）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有名称与用途（为战争致残人员设基金）。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "提升鲁登道夫残疾人基金（Luddendorf"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u34",
+     "name": "朱尔斯·让·路易·福兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1852—1931），法国艺术家。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "法国的朱尔斯·让·路易·福兰(Jules Jean-Louis Forain，1852—1931年)"
+      }
+     ]
+    },
+    {
+     "uid": "ch19-s05-u35",
+     "name": "米哈利·比罗（Mihaly Biró）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人（1886—1948），匈牙利海报艺术家。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "匈牙利的米哈利·比罗（MihalyBiró，1886—1948年）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch19-s05-r01",
+     "subject_uid": "ch19-s05-u12",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s05-u14",
+     "direction_basis": "原文「艾尔弗雷德·利特 1916 年的海报描绘的是……」，作者为主语。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "艾尔弗雷德·利特（AlfredLeete，1882—1933年)1916年的海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r02",
+     "subject_uid": "ch19-s05-u22",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s05-u23",
+     "direction_basis": "原文以弗拉格为主语描述其海报与文案。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "弗拉格的海报显示了这个厉害的人物将手指指向观者"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r03",
+     "subject_uid": "ch19-s05-u23",
+     "predicate": "derived_from",
+     "object_uid": "ch19-s05-u14",
+     "direction_basis": "原文「他对海报的概念无疑来自于艾尔弗雷德·利特早期的英国海报」，后者为来源。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "他对海报的概念无疑来自于艾尔弗雷德·利特"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r04",
+     "subject_uid": "ch19-s05-u32",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s05-u33",
+     "direction_basis": "原文说霍尔维恩画海报宣传该基金，但基金不是他创作的物件，方向应为「海报为基金宣传」，故不建此边。",
+     "predicate_gap_note": "「海报为某机构募款」是用途/服务关系，67 条正式谓词无对应，不硬塞 creator_of。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "霍尔维恩描绘了一个受伤的士兵"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r05",
+     "subject_uid": "ch19-s05-u07",
+     "predicate": "creator_of",
+     "object_uid": "ch19-s05-u03",
+     "direction_basis": "原文说宣传部第一本小册子「展示了」雷马克斯的漫画，作者是雷马克斯、载体属宣传部；此处人物对机构不成立，故不建。",
+     "predicate_gap_note": "「艺术家为机构供稿」无正式谓词（contributed_by 方向为机构→人），不建边。",
+     "evidence": [
+      {
+       "line": 66,
+       "quote": "战时宣传部发行的第一本小册子中展示了荷兰画家、漫画家路易斯·雷马克斯"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r06",
+     "subject_uid": "ch19-s05-u21",
+     "predicate": "part_of",
+     "object_uid": "ch19-s05-u18",
+     "direction_basis": "原文说吉布森从插画家协会招募艺术家供公共信息委员会使用，两机构是协作而非隶属，故不建。",
+     "predicate_gap_note": "「机构间协作/供稿」无正式谓词；part_of 会误示隶属，故 use 空。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "吉布森从这个协会里招募了许多设计战时海报的艺术家"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r07",
+     "subject_uid": "ch19-s05-u20",
+     "predicate": "member_of",
+     "object_uid": "ch19-s05-u21",
+     "direction_basis": "原文「当时，吉布森正担任插画家协会主席」，是协会成员并任主席。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "吉布森正担任插画家协会主席"
+      }
+     ]
+    },
+    {
+     "rid": "ch19-s05-r08",
+     "subject_uid": "ch19-s05-u19",
+     "predicate": "operates",
+     "object_uid": "ch19-s05-u18",
+     "direction_basis": "原文「机构由记者乔治·克瑞尔率领」，人领导机构。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "机构由记者乔治·克瑞尔(George Creel, 1876—1953年）率领"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch19-s05-f01",
+     "caption_no": "19.05",
+     "caption_line": 75,
+     "caption_quote": "图19.05：詹姆斯·蒙哥马利·弗拉格，“我需要你加入美军”，海报，1917年。版权信息：Library of Congress, LC-DIG-ppmsc-03521",
+     "image": "images/f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+     "shows": "弗拉格的山姆大叔手指指向观者的征兵海报，对应「将手指指向观者，召唤他去参军」的陈述。",
+     "linked_uids": [
+      "ch19-s05-u23",
+      "ch19-s05-u22",
+      "ch19-s05-u24"
+     ]
+    },
+    {
+     "fid": "ch19-s05-f02",
+     "caption_no": "19.06",
+     "caption_line": 87,
+     "caption_quote": "图19.06：路德维希·霍尔维恩，为战争致残人员设立的卢顿多夫基金，海报，1918年。版权信息： Library af Congress LC- USZC4-11638. © DACS 2014",
+     "image": "images/a4ed246795f24facf571a6a3b28e6eb22c5a43d007c6960e5113cd3ffd8c0818.jpg",
+     "shows": "霍尔维恩的伤残士兵募款海报，人物手持拐杖与工具、下方一行哥特字母，对应「对称图＋浓密哥特字母」的构图描述。",
+     "linked_uids": [
+      "ch19-s05-u32",
+      "ch19-s05-u33"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "本节出现了 30 余位艺术家、记者、报业大亨，以及 10 余个宣传机构。机构可判，但「宣传工作者」「海报设计师」这类职业身份仍无处安放；同时「克里斯蒂女孩」「山姆大叔」这类国家拟人形象既非人物也非术语，15 类无「形象/角色」类型。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩"
+      }
+     ]
+    },
+    {
+     "kind": "figure_asset_gap",
+     "note": "正文引用「彩图70」「彩图71」「彩图72」，但彩图插页不在本章 images 目录内，本地无资产；不造图、不补路径。",
+     "evidence": [
+      {
+       "line": 68,
+       "quote": "他的儿子在地毯上玩着玩具士兵和火炮（彩图70）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "宣传题材的核心关系是「为某机构/某目的而作」「针对某国公众」「募款给某基金」，67 条正式谓词只有 creator_of / has_subject，缺「委托—供稿—用途」链，导致本节 4 条关系只能留空。",
+     "evidence": [
+      {
+       "line": 79,
+       "quote": "德国海报宣传了各种针对囚徒和战争伤残人士的债券"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "图 19.06 的图注文件名把 Library 写作「Library af Congress」，与前几图「Library of Congress」不一致，属转写错字；精读卡照抄不改。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "Library af Congress LC- USZC4-11638"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「美国海报比其他任何国家都多，估计高达 2,500 幅」是估计值；「德国为战时海报树立了国家最高标准」是评价。两者都按原文登记为陈述，不作事实断言。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "估计高达2,500幅"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

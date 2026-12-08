@@ -1,0 +1,4597 @@
+{
+ "chapter": "ch20",
+ "label": "第20章苏联",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第20章苏联/full.md",
+ "source_sha256": "4f64120cd5b989da4eeb6669a87237ed7a40356939e34076658f2c7d991db832",
+ "read_mode": "逐小节精读：每小节逐段读完 text:[{line,text}]，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；不读 full.md，不抄基准卡内容，不补原文没有的类型、谓词与图注。",
+ "sections": [
+  {
+   "sid": "ch20-s01",
+   "title": "1905年革命",
+   "heading_line": 3,
+   "span": [
+    3,
+    18
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s01-u01",
+     "name": "1905年革命（反沙皇运动）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有明确年代与参与者（工人、农民、士兵、沙皇）的政治事件。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "由此一场大规模的反沙皇运动暴发了"
+      },
+      {
+       "line": 7,
+       "quote": "到了1905年，一大批作家和画家加入了反对沙皇政权的队伍中"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u02",
+     "name": "尼古拉斯二世（Czar Nicholas II）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄国沙皇，革命运动的直接对象。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "反抗沙皇尼古拉斯二世（Czar Nicholas II）统治"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u03",
+     "name": "血腥周日（Bloody Sunday）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性事件：1905年1月游行遭扫射，有参与者与后果。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射"
+      },
+      {
+       "line": 5,
+       "quote": "这就是著名的“血腥周日”(Bloody Sunday)事件"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u04",
+     "name": "讽刺期刊（近400个）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有名字与出版数量、创办者、政治功能的连续出版物。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "一些编辑和画家创办了近400个讽刺期刊来支持这项运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u05",
+     "name": "《牛虻》（Gadfly）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被点名的期刊，1906年有图像实物（图20.01）。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "《牛虻》（Gadfly，图20.01）"
+      },
+      {
+       "line": 14,
+       "quote": "图20.01：匿名，《牛虻》，1906年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u06",
+     "name": "艺术世界（World of Art）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "原文称「团体」且有成员，但无章程、成员资格与组织边界陈述，机构判定存疑。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "成为“艺术世界”（World of Art）的成员"
+      },
+      {
+       "line": 17,
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u07",
+     "name": "伊利娅·列平（Ilya Repin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：圣彼得堡的成名画家、漫画家之师。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "师从已有成就的画家，如圣彼得堡的伊利娅·列平"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u08",
+     "name": "瓦伦汀·谢罗夫（Valentin Serov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：莫斯科画家，「艺术世界」成员。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "莫斯科的瓦伦汀·谢罗夫(Valentin Serov，1865—1911）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u09",
+     "name": "《傻大哥》（Simplicissimus）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的慕尼黑幽默杂志，有编辑与抨击对象的陈述。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "慕尼黑的幽默杂志《傻大哥》（Simplicissimus）"
+      },
+      {
+       "line": 9,
+       "quote": "杂志抨击了德皇威廉二世（KaiserWilhelm）和德国资产阶级的缺点"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u10",
+     "name": "奥拉夫·古尔布兰森（Olaf Gulbrannson）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《傻大哥》的漫画编辑。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "参与此杂志编辑的漫画家有奥拉夫·古尔布兰森"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u11",
+     "name": "《黄油盘子》(L'Assiette au Beurre)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的法国讽刺报纸，被明说启发了俄国漫画家。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "法国讽刺报纸《黄油盘子》(L'Assiette au Beurre)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u12",
+     "name": "寓言与讽刺（表现手段）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的表现手段：原文称其为漫画家运用的两个主要手段。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "俄国漫画家运用的两个主要表现手段就是寓言和讽刺"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u13",
+     "name": "鲍里斯·库斯妥基耶夫（Boris Kustodiev）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：后来成为海报设计师并赢得设计比赛。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "例如，库斯妥基耶夫成为一位著名的海报设计师"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s01-u14",
+     "name": "为苏联红军设计头巾和大衣的比赛",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性竞赛：有主办目的、参与者与获胜者。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "他还在一场为苏联红军设计头巾和大衣的设计比赛中获胜"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s01-r01",
+     "subject_uid": "ch20-s01-u08",
+     "predicate": null,
+     "object_uid": "ch20-s01-u02",
+     "direction_basis": "原文「成为……的成员」，成员指向团体，无「领导」类正式谓词。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "成为“艺术世界”（World of Art）的成员"
+      }
+     ],
+     "predicate_gap_note": "「人—团体成员身份」虽有 member_of，但此处 membership 的授予方与团体性质未定；且团体本身 decision=pending，暂记为谓词缺口。"
+    },
+    {
+     "rid": "ch20-s01-r02",
+     "subject_uid": "ch20-s01-u09",
+     "predicate": "influenced",
+     "object_uid": "ch20-s01-u04",
+     "direction_basis": "原文以外国期刊为主语「启发了俄罗斯的漫画家们」，影响流向俄国刊物。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "漫画家们受到一些外国期刊的启发，比如慕尼黑的幽默杂志"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s01-r03",
+     "subject_uid": "ch20-s01-u11",
+     "predicate": "influenced",
+     "object_uid": "ch20-s01-u04",
+     "direction_basis": "原文「也启发了俄罗斯的漫画家们」，法国报纸为影响源。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "法国讽刺报纸《黄油盘子》(L'Assiette au Beurre)"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s01-r04",
+     "subject_uid": "ch20-s01-u04",
+     "predicate": "derived_from",
+     "object_uid": "ch20-s01-u12",
+     "direction_basis": "原文「借鉴了自法国革命时期诞生的政治讽刺漫画传统」，传统为来源。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "他们也借鉴了自法国革命时期诞生的政治讽刺漫画传统"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s01-r05",
+     "subject_uid": "ch20-s01-u13",
+     "predicate": "member_of",
+     "object_uid": "ch20-s01-u06",
+     "direction_basis": "原文「在……团体中为讽刺期刊创作漫画的画家有……库斯妥基耶夫」，人为团体成员。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s01-r06",
+     "subject_uid": "ch20-s01-u04",
+     "predicate": null,
+     "object_uid": "ch20-s01-u12",
+     "direction_basis": "原文「运用的两个主要表现手段就是寓言和讽刺」，刊物为采用方；表现手段非工序，不硬塞 uses_procedure。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "俄国漫画家运用的两个主要表现手段就是寓言和讽刺"
+      }
+     ],
+     "predicate_gap_note": "「作品/刊物—表现手段」的采用关系，67 条正式谓词中只有 uses_procedure（限工序），故留空。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s01-f01",
+     "caption_no": "20.01",
+     "caption_line": 14,
+     "caption_quote": "图20.01：匿名，《牛虻》，1906年。",
+     "image": "images/96c93b60073e97f3e520633e4dbe08bb0b61180ceb0df3957a576999137e0d4f.jpg",
+     "shows": "匿名的《牛虻》期刊图像，对应正文「年底开始出现一些名字激进的杂志」的举例。",
+     "linked_uids": [
+      "ch20-s01-u05"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「艺术世界」原文既称团体、又列出成员与活动，可落机构（有成员）也可落文化（弥散的艺术圈），组织边界未陈述，故 decision=pending，不代判。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「编辑和画家」是承担关键陈述的社会角色，15 类里人物要求单个自然人、机构要求章程与成员资格、工序是过程，均无对应类型。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "一些编辑和画家创办了近400个讽刺期刊来支持这项运动"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「刊物运用寓言与讽刺作为表现手段」在受控谓词中无精确条目，uses_procedure 限于工序，故记 predicate=null。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "俄国漫画家运用的两个主要表现手段就是寓言和讽刺"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s02",
+   "title": "十月革命与内战",
+   "heading_line": 19,
+   "span": [
+    19,
+    67
+   ],
+   "read": {
+    "paragraphs_read": 16,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s02-u01",
+     "name": "弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：领导布尔什维克掌权并签署政令。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "列宁(Vladimir Ilyich Lenin)领导的布尔什维克掌握了政权"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u02",
+     "name": "布尔什维克",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "掌握政权、建立政党与国家机构的政治组织，原文有明确权力陈述。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "布尔什维克掌握了政权"
+      },
+      {
+       "line": 21,
+       "quote": "布尔什维克人建立了行使权力的共产党组织"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u03",
+     "name": "人民教育委员会（People's Commissariat of Enlightenment）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1918年初设立的政府部门，有明确职责与下属委员会。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "人民教育委员会（People'sCommissariat"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u04",
+     "name": "战时共产主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可下定义的历史阶段与政策_label，原文称其为内战时的艰难阶段。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "内战时的战时共产主义时期对布尔什维克来说是艰难的阶段"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u05",
+     "name": "锤子与镰刀图案",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "政治象征符号，原文明说其代表工农联盟并被写入宪法。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "第一部苏维埃宪法公布了锤子与镰刀图案"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u06",
+     "name": "红色五角星",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "政治象征符号：1918年批准为红军象征，1924年加入国徽图案。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "红星于1918年4月经批准成为新建红军的象征"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u07",
+     "name": "俄罗斯苏维埃联邦社会主义共和国（RSFSR）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "独立社会主义国家，后成为苏联一员，有宪法与标志陈述。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "俄罗斯苏维埃联邦社会主义共和国"
+      },
+      {
+       "line": 25,
+       "quote": "一直是独立的社会主义国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u08",
+     "name": "苏维埃社会主义共和国联盟（USSR）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "由 RSFSR 加入的更大国家联盟，1924年有自己的第一部宪法。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "苏维埃社会主义共和国联盟"
+      },
+      {
+       "line": 25,
+       "quote": "1924年USSR的第一部宪法"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u09",
+     "name": "纪念碑宣传计划",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性政策行动：1918年4月开展，有拆除与替换对象。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "1918年4月，他开展了“纪念碑宣传计划”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u10",
+     "name": "拉脱维亚·亚历山大·艾普斯特（Alexander Apsit）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：插画师与海报画家，有多幅海报作品描述。",
+     "evidence": [
+      {
+       "line": 36,
+       "quote": "亚历山大·艾普斯特(Latvian Alexander Apsit"
+      },
+      {
+       "line": 36,
+       "quote": "他曾经是一位出色的插画师和海报画家"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u11",
+     "name": "德米特里·莫尔（Dmitry Moor）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：海报画家，兼为宣传列车作画。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "德米特里·莫尔（Dmitry Moor,1883—1946）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u12",
+     "name": "罗斯塔通讯社（ROSTA）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "指导海报宣传活动的通讯社，在莫斯科与彼得格勒设有工作室。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "由罗斯塔通讯社（ROSTA）指导的"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u13",
+     "name": "罗斯塔之窗",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、陈列、可观看的连环漫画式宣传版面，有编号与创作者。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "像是著名的“罗斯塔之窗”"
+      },
+      {
+       "line": 48,
+       "quote": "图 20.04：弗拉基米尔·马雅科夫斯基，第132号“罗斯塔之窗”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u14",
+     "name": "米克黑尔·切列姆内赫（Mikhail Cheremnykh）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：「罗斯塔之窗」创意的提出者。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "“罗斯塔之窗”的创意出自画家米克黑尔·切列姆内赫"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u15",
+     "name": "弗拉基米尔·马雅科夫斯基（Vladimir Mayakovsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为罗斯塔海报写短韵诗并作画。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "诗人弗拉基米尔·马雅科夫斯基"
+      },
+      {
+       "line": 45,
+       "quote": "马雅科夫斯基为海报创作了大部分的短韵诗"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u16",
+     "name": "宣传列车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被改装、可移动、可观看的列车，载有电影放映机与印刷机。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "内战期间更有创意的宣传活动之一就是宣传列车"
+      },
+      {
+       "line": 52,
+       "quote": "车上也装载了电影放映机和印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u17",
+     "name": "《你参加志愿军了吗？》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可复制张贴的海报，正文描述其画面与原型。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "他的海报《你参加志愿军了吗？》"
+      },
+      {
+       "line": 39,
+       "quote": "图20.03：德米特里·莫尔，《你参加志愿军了吗？》，海报，1920年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u18",
+     "name": "宣传瓷器（Agit-porcelain）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的瓷器，刻有锤镰或列宁画像。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "人们把刻有锤子与镰刀图案或有列宁画像的瓷器称为“宣传瓷器”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s02-u19",
+     "name": "鼓动宣传（agitprop）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的合成词：宣传与鼓动两种活动的合称。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "后来这两种活动被人们并称为一个词“鼓动宣传”（agitprop）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s02-r01",
+     "subject_uid": "ch20-s02-u02",
+     "predicate": null,
+     "object_uid": "ch20-s02-u01",
+     "direction_basis": "原文「由……列宁领导的布尔什维克掌握了政权」，人物为领导方；受控表无领导类谓词。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "列宁(Vladimir Ilyich Lenin)领导的布尔什维克掌握了政权"
+      }
+     ],
+     "predicate_gap_note": "「人物—政治主体领导关系」在 67 条正式谓词中无对应条目（associated_person 属 legacy 通用谓词，禁用）。"
+    },
+    {
+     "rid": "ch20-s02-r02",
+     "subject_uid": "ch20-s02-u07",
+     "predicate": "part_of",
+     "object_uid": "ch20-s02-u08",
+     "direction_basis": "原文「RSFSR 在成为更大的……苏联的一员之前」，RSFSR 为部分、苏联为整体。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "RSFSR在成为更大的苏维埃社会主义共和国联盟"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s02-r03",
+     "subject_uid": "ch20-s02-u09",
+     "predicate": "introduced_by",
+     "object_uid": "ch20-s02-u01",
+     "direction_basis": "原文「他开展了『纪念碑宣传计划』」，计划被发起，列宁为发起者。",
+     "evidence": [
+      {
+       "line": 27,
+       "quote": "1918年4月，他开展了“纪念碑宣传计划”"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s02-r04",
+     "subject_uid": "ch20-s02-u13",
+     "predicate": "created_by",
+     "object_uid": "ch20-s02-u14",
+     "direction_basis": "原文「『罗斯塔之窗』的创意出自画家米克黑尔·切列姆内赫」，作品为被创作方。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "“罗斯塔之窗”的创意出自画家米克黑尔·切列姆内赫"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s02-r05",
+     "subject_uid": "ch20-s02-u13",
+     "predicate": "creator_of",
+     "object_uid": "ch20-s02-u15",
+     "direction_basis": "原文「马雅科夫斯基为海报创作了大部分的短韵诗，也为多数海报创作了画作」，画家为施动者。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "也为多数海报创作了画作"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s02-r06",
+     "subject_uid": "ch20-s02-u17",
+     "predicate": "created_by",
+     "object_uid": "ch20-s02-u11",
+     "direction_basis": "原文「德米特里·莫尔……他的海报《你参加志愿军了吗？》」，海报为被创作方。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "他的海报《你参加志愿军了吗？》"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s02-f01",
+     "caption_no": "20.02",
+     "caption_line": 30,
+     "caption_quote": "图20.02：德米特里·莫尔，《全世界无产者联合起来！》，海报，1919年。版权信息：ITAR-TASS PhotoAgency/Alamy.",
+     "image": "images/d7dda3480259334be443f4a5cb3a51339e7061649ee040f264242fc8305b6454.jpg",
+     "shows": "莫尔绘制的《全世界无产者联合起来！》海报，对应正文「海报宣传活动……范围更广泛」的实例。",
+     "linked_uids": [
+      "ch20-s02-u11"
+     ]
+    },
+    {
+     "fid": "ch20-s02-f02",
+     "caption_no": "20.03",
+     "caption_line": 39,
+     "caption_quote": "图20.03：德米特里·莫尔，《你参加志愿军了吗？》，海报，1920年。版权信息：Heritage Image Partnership Ltd/Alamy.",
+     "image": "images/be991152ac643525a91d38871f8b975ebb483c634bdc7b550b09674cc0a82cda.jpg",
+     "shows": "莫尔《你参加志愿军了吗？》海报：士兵指向观众，对应正文对招募海报画面的描述。",
+     "linked_uids": [
+      "ch20-s02-u17",
+      "ch20-s02-u11"
+     ]
+    },
+    {
+     "fid": "ch20-s02-f03",
+     "caption_no": "20.04",
+     "caption_line": 48,
+     "caption_quote": "图 20.04：弗拉基米尔·马雅科夫斯基，第132号“罗斯塔之窗”，1920 年。版权信息：INTERFOTO/Alamy.",
+     "image": "images/437e8bc5f4e2100e1910f23baae2457df0e894dd6335172173f8fe2bee0c4aaf.jpg",
+     "shows": "马雅科夫斯基第132号「罗斯塔之窗」，顶部为山姆大叔与白军士兵，对应正文对该版面的逐版叙述。",
+     "linked_uids": [
+      "ch20-s02-u13",
+      "ch20-s02-u15"
+     ]
+    },
+    {
+     "fid": "ch20-s02-f04",
+     "caption_no": "20.05",
+     "caption_line": 58,
+     "caption_quote": "图 20.05：苏联宣传列车，约 1922 年。",
+     "image": "images/9801314e8bf75034b2e724f98d91bcc343d51b5690c1136b0eefd16f45d71938.jpg",
+     "shows": "苏联宣传列车实物照片，对应正文「车上也装载了电影放映机和印刷机」的流动宣传方式。",
+     "linked_uids": [
+      "ch20-s02-u16"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「工人和农民，还有红军士兵」是海报的中心社会人物，15 类无社会角色／职业类型，人物类要求可指认的单个自然人，只能记在描述里。",
+     "evidence": [
+      {
+       "line": 32,
+       "quote": "中心意象是新的社会人物—工人和农民，还有红军士兵"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「列宁号（V.I.Lenin）」是列车名，与本节人物「列宁」同名异指；按原文分别登记，不合并为同一对象。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "第一列鼓动列车或“宣传列车”是列宁号（V.I.Lenin）"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「红星／锤子与镰刀」既是可描绘的图案又是政治象征，作品（可移动可观看的图形）与观念（符号含义）两读均通，按原文象征陈述归观念。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "红星和锤子、镰刀图案叠加在一起"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "工作单正文把 People'sCommissariat、Russian SovietFederal 等英文词粘连，属转写缺陷；精读卡引文照抄不补空格。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "人民教育委员会（People'sCommissariat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s03",
+   "title": "维特伯斯克艺术学院",
+   "heading_line": 68,
+   "span": [
+    68,
+    84
+   ],
+   "read": {
+    "paragraphs_read": 6,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s03-u01",
+     "name": "未来主义者（Futurist）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文明说这是列宁的统称用法，有明确所指范围。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "列宁把所有先锋派艺术家统称为“未来主义者”（Futurist）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u02",
+     "name": "栅栏区（Pale of Settlement）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：大规模犹太人居住地，艺术学院位于其中。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "位于大规模犹太人居住地——栅栏区（Pale of Settlement)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u03",
+     "name": "维特伯斯克艺术学院（The Vitebsk Art Institute）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "内战期间先锋派的重要中心，有地理位置、代表人物与工作室。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "维特伯斯克艺术学院(The Vitebsk Art Institute）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u04",
+     "name": "卡希米尔·马列维奇（Kazimir Malevich）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：至上主义发起人、艺术学院主要人物。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u05",
+     "name": "至上主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义：用紧凑形式组合抽象彩色图形的艺术语言，有发起年份。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "他曾在1915年发起了至上主义运动"
+      },
+      {
+       "line": 72,
+       "quote": "至上主义是一种用紧凑的形式将抽象的彩色图形组合成图案的艺术语言"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u06",
+     "name": "《黑方块》（Black Square）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被创作、可观看的画作，有年代、构图与象征解释。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "他1913年创作的《黑方块》（Black Square）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u07",
+     "name": "埃尔·利西茨基（El Lissitzky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：建立工作室、设计海报与儿童读物。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "埃尔·利西茨基(ElLissitzky，1890—1941）和马列维奇一样"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u08",
+     "name": "《小山羊》(Had Gadya)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的逾越节故事书，有利西茨基为其作插图的陈述。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "故事《小山羊》(Had Gadya)以及其他犹太儿童故事书作了插图"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u09",
+     "name": "马克·夏加尔（Marc Chagall）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：把利西茨基带到维特伯斯克艺术学院。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u10",
+     "name": "Proun（新艺术项目）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文给出缩略词全称与所指：一种新形式的抽象画。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "它是“Project for a New Art”的首字母缩略词"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u11",
+     "name": "新艺术拥护者",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "原文称「小组」并有宣言目标，但无章程、成员资格与组织边界陈述。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "利西茨基加入了马列维奇组建的小组“新艺术拥护者”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u12",
+     "name": "《红色的楔子打击白色》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可复制张贴的海报，图20.06有图证，正文解释其图形含义。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "利西茨基在1920 年的海报《红色的楔子打击白色》"
+      },
+      {
+       "line": 79,
+       "quote": "图20.06：埃尔·利西茨基，《红色的楔子打击白色》，海报，1920年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u13",
+     "name": "《两个正方形的故事》(About Two Squares)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、出版的儿童读物，有创作与出版年份、设计手法陈述。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "利西茨基也设计了一本儿童读物《两个正方形的故事》"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s03-u14",
+     "name": "戈斯达特出版社（Gosizdat）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "原文点名的出版社，在柏林出版了《两个正方形的故事》。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "苏联戈斯达特出版社(Gosizdat)才在柏林出版此书"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s03-r01",
+     "subject_uid": "ch20-s03-u02",
+     "predicate": "location_of",
+     "object_uid": "ch20-s03-u03",
+     "direction_basis": "原文「位于……栅栏区的维特伯斯克艺术学院」，地点为校址所在。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "位于大规模犹太人居住地——栅栏区（Pale of Settlement)"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s03-r02",
+     "subject_uid": "ch20-s03-u05",
+     "predicate": "introduced_by",
+     "object_uid": "ch20-s03-u04",
+     "direction_basis": "原文「他曾在1915年发起了至上主义运动」，运动由马列维奇发起。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "他曾在1915年发起了至上主义运动"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s03-r03",
+     "subject_uid": "ch20-s03-u06",
+     "predicate": "instantiates",
+     "object_uid": "ch20-s03-u05",
+     "direction_basis": "原文「典型的至上主义画作就是他1913年创作的《黑方块》」，画作是观念的实例。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "典型的至上主义画作就是他1913年创作的《黑方块》"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s03-r04",
+     "subject_uid": "ch20-s03-u07",
+     "predicate": "member_of",
+     "object_uid": "ch20-s03-u11",
+     "direction_basis": "原文「利西茨基加入了马列维奇组建的小组『新艺术拥护者』」，人为成员。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "利西茨基加入了马列维奇组建的小组“新艺术拥护者”"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s03-r05",
+     "subject_uid": "ch20-s03-u07",
+     "predicate": "introduced_by",
+     "object_uid": "ch20-s03-u09",
+     "direction_basis": "原文「画家马克·夏加尔把利西茨基带到了维特伯斯克艺术学院」，夏加尔为引荐方。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s03-r06",
+     "subject_uid": "ch20-s03-u13",
+     "predicate": "published_by",
+     "object_uid": "ch20-s03-u14",
+     "direction_basis": "原文「直到1922年苏联戈斯达特出版社(Gosizdat)才在柏林出版此书」，出版社为出版方。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "苏联戈斯达特出版社(Gosizdat)才在柏林出版此书"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s03-f01",
+     "caption_no": "20.06",
+     "caption_line": 79,
+     "caption_quote": "图20.06：埃尔·利西茨基，《红色的楔子打击白色》，海报，1920年。版权信息：Image Asset Management Ltd/Alamy.",
+     "image": "images/0a0e08401fb545a512cb4d5b1d849f4dd67a963b393d0a1e639ed54dcc0ae731.jpg",
+     "shows": "利西茨基《红色的楔子打击白色》海报：红色楔子刺入白色圆形，对应正文「楔子穿透……白色圆形区域」的解释。",
+     "linked_uids": [
+      "ch20-s03-u12",
+      "ch20-s03-u07",
+      "ch20-s03-u05"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "evidence_boundary",
+     "note": "原文明确说红黑方块的象征解释「据猜测……但是没有任何迹象证实此种猜测」，故不把共产主义／至上主义的读法写成定论。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "据猜测红色正方形可能代表共产主义"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「Proun」既被称作一种新形式的抽象画（作品），又被缩略为「新艺术项目」（术语／观念）；原文两种说法并存，按术语登记并说明两读。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "他创造了一种新形式的抽象画，称之为“Proun”"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「新艺术拥护者」满足机构（小组、成员、宣言目标）也满足文化（艺术圈共享语言）的判定问，边界不清，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "该小组的目标是创建生活与工程的图形而不仅仅是作画"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「未来主义者」在此是列宁对所有先锋派艺术家的统称，并非只指战前俄国未来主义团体；同名范围不同，不合并。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "那些与战前俄国未来主义（Russian Futurist）团体有关的艺术家"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s04",
+   "title": "艺术部、人民教育委员会",
+   "heading_line": 85,
+   "span": [
+    85,
+    111
+   ],
+   "read": {
+    "paragraphs_read": 9,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s04-u01",
+     "name": "人民教育委员会（Narkompros）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "布尔什维克设立的教育部门，有任务、下属部门与下属机构。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u02",
+     "name": "艺术部（IZO）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "人民教育委员会下设部门，有展会、博物馆、应用艺术等职责。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "委员会设立了艺术部"
+      },
+      {
+       "line": 89,
+       "quote": "艺术部的主要目标是制定一项发展战略"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u03",
+     "name": "艺术与生产分部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "艺术部的分部，有负责人、重建车间与会议的实质陈述。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u04",
+     "name": "奥尔加·罗扎诺瓦（Olga Rozanova）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术与生产分部负责人，曾与俄国未来主义关系密切。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "她之前与俄国未来主义关系密切"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u05",
+     "name": "亚历山大·罗德琴科（Alexander Rodchenko）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：构成主义中心人物、艺术部活动的参与者。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "后来成为构成主义运动中心人物的亚历山大·罗德琴科"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u06",
+     "name": "第一届全俄艺术与生产会议",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性会议：1919年召开，由艺术与生产分部组织。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "组织召开了1919年的第一届全俄艺术与生产会议"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u07",
+     "name": "德意志制造同盟（Deutscher Werkbund）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1907年成立的德国组织，原文以之为艺术家从事工业设计问题的先例。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "1907年德意志制造同盟（Deutscher Werkbund）成立初期"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u08",
+     "name": "P. S. 斯特拉霍夫（P. S. Strakhov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1905年提出画家与工程师训练问题的演讲者。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "P. S. 斯特拉霍夫（P. S. Strakhov，生卒不详）在圣彼得堡"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u09",
+     "name": "《技术的美学任务》(The Aesthetic Tasks of Technology)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名与作者的著作，原文概述其「画家学技术、工程师学美学」的主张。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "名为《技术的美学任务》(The Aesthetic Tasks"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u10",
+     "name": "生产艺术",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的创作主张：生产过程中的艺术特色，由艺术部理论家讨论。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "关于生产过程中的“生产艺术”特色"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u11",
+     "name": "奥希普·布里克（Osip Brik）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术理论家，提出在生产中绘画的主张。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "奥希普·布里克（OsipBrik，1888—1937)"
+      },
+      {
+       "line": 99,
+       "quote": "艺术理论家奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u12",
+     "name": "艺术文化学院（INKhUK）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1920年3月由艺术部设立，有研究方法之争与构成主义小组。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "1920年3月由艺术部设立的“艺术文化学院”（INKhUK）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u13",
+     "name": "瓦西里·康定斯基（Wassily Kandinsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其形式心理研究方案被年轻画家否决。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "画家瓦西里·康定斯基(Wassily Kandinsky"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u14",
+     "name": "构成主义第一小组",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1921年3月在艺术文化学院内组建，有成员名单与创作主张。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "1921年3月，艺术文化学院内组建了构成主义第一小组"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u15",
+     "name": "阿列克谢·甘（Alexei Gan）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：构成主义小组成员、宣言作者。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "阿列克谢·甘（AlexeiGan，18891940)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u16",
+     "name": "《构成主义》(Constructivism)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1922年出版的宣言，有作者、封面设计图证与主张陈述。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "阿列克谢·甘的宣言—《构成主义》(Constructivism)"
+      },
+      {
+       "line": 96,
+       "quote": "图20.07：阿列克谢·甘，《构成主义》，封面，1922年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u17",
+     "name": "美术、雕塑与建筑的结合体（Zhivskul'ptarkh）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由雕塑与建筑小组更名而来，选择公共住房与宣传等项目。",
+     "evidence": [
+      {
+       "line": 101,
+       "quote": "小组更名为“美术、雕塑与建筑的结合体”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u18",
+     "name": "弗拉基米尔·塔特林（Vladimir Tatlin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术部画家，设计《第三国际纪念塔》。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "艺术部画家——弗拉基米尔·塔特林"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s04-u19",
+     "name": "《第三国际纪念塔》(Monument to the Third International)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作成模型、可观看的纪念塔，有结构、旋转周期与展出记录。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "创作的《第三国际纪念塔》"
+      },
+      {
+       "line": 108,
+       "quote": "图20.08：弗拉基米尔·塔特林，《第三国际纪念塔》，1920年。"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s04-r01",
+     "subject_uid": "ch20-s04-u01",
+     "predicate": "contains",
+     "object_uid": "ch20-s04-u02",
+     "direction_basis": "原文「为了完成广泛的教育任务，委员会设立了艺术部」，委员会为整体。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "为了完成广泛的教育任务，委员会设立了艺术部"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r02",
+     "subject_uid": "ch20-s04-u02",
+     "predicate": "contains",
+     "object_uid": "ch20-s04-u03",
+     "direction_basis": "原文以「它的分部之一」承接艺术部，分部属于艺术部。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "它的分部之一负责设计了1200多张革命纪念日海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r03",
+     "subject_uid": "ch20-s04-u03",
+     "predicate": "operated_by",
+     "object_uid": "ch20-s04-u04",
+     "direction_basis": "原文「奥尔加·罗扎诺瓦……领导艺术与生产分部」，分部为被领导的一方。",
+     "evidence": [
+      {
+       "line": 87,
+       "quote": "奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r04",
+     "subject_uid": "ch20-s04-u08",
+     "predicate": "author_of",
+     "object_uid": "ch20-s04-u09",
+     "direction_basis": "原文「他出版了一本详尽论述该问题的书，名为《技术的美学任务》」，斯特拉霍夫为作者。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "后来他出版了一本详尽论述该问题的书"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r05",
+     "subject_uid": "ch20-s04-u12",
+     "predicate": "contains",
+     "object_uid": "ch20-s04-u14",
+     "direction_basis": "原文「艺术文化学院内组建了构成主义第一小组」，学院为整体。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "1921年3月，艺术文化学院内组建了构成主义第一小组"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r06",
+     "subject_uid": "ch20-s04-u15",
+     "predicate": "author_of",
+     "object_uid": "ch20-s04-u16",
+     "direction_basis": "原文「他们的理念被编纂进了阿列克谢·甘的宣言—《构成主义》」，甘为宣言作者。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "阿列克谢·甘的宣言—《构成主义》(Constructivism)"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r07",
+     "subject_uid": "ch20-s04-u18",
+     "predicate": "creator_of",
+     "object_uid": "ch20-s04-u19",
+     "direction_basis": "原文「艺术部画家——弗拉基米尔·塔特林创作的《第三国际纪念塔》」，画家为创作者。",
+     "evidence": [
+      {
+       "line": 103,
+       "quote": "艺术部画家——弗拉基米尔·塔特林"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s04-r08",
+     "subject_uid": "ch20-s04-u11",
+     "predicate": null,
+     "object_uid": "ch20-s04-u12",
+     "direction_basis": "原文「布里克提出艺术文化学院的画家应该开始在生产中绘画」，是倡议而非隶属或创作关系。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "艺术理论家奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画"
+      }
+     ],
+     "predicate_gap_note": "「人物向机构提出倡议」在 67 条正式谓词中没有对应项（cited_by／commentary_by 均不合），故留空。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s04-f01",
+     "caption_no": "20.07",
+     "caption_line": 96,
+     "caption_quote": "图20.07：阿列克谢·甘，《构成主义》，封面，1922年。",
+     "image": "images/c35f7969b22ac6392a11eeb8c4bbeab3c15a978e170c9273062780bc0136768c.jpg",
+     "shows": "阿列克谢·甘《构成主义》宣言封面，简朴的图形样式对应正文「反映了构成主义美学」的说明。",
+     "linked_uids": [
+      "ch20-s04-u16",
+      "ch20-s04-u15"
+     ]
+    },
+    {
+     "fid": "ch20-s04-f02",
+     "caption_no": "20.08",
+     "caption_line": 108,
+     "caption_quote": "图20.08：弗拉基米尔·塔特林，《第三国际纪念塔》，1920年。版权信息：Heritage Image Partnership Ltd/Alamy.",
+     "image": "images/a373ae76f897c90764c92aae925cc86a3a13998a412b89c012e869b2ab7febc5.jpg",
+     "shows": "塔特林《第三国际纪念塔》模型：直角脊柱与螺旋外部构件，对应正文的三构件旋转叙述。",
+     "linked_uids": [
+      "ch20-s04-u19",
+      "ch20-s04-u18"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「艺术家制造商」是原文与「生产艺术」并列讨论的角色，15 类无角色类型；人物须为单个自然人，工序是过程，故仅落在描述中。",
+     "evidence": [
+      {
+       "line": 91,
+       "quote": "和“艺术家制造商”角色的深入讨论"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文借克里斯汀娜·洛德指出布里克文件签署人「并非易事」识别，名单只是「很可能」，不能当作确定签署事实。",
+     "evidence": [
+      {
+       "line": 99,
+       "quote": "指出现在识别布里克文件的签署人并非易事"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「宣言封面很可能是由罗德琴科设计的」是编者的推测性归属，原文未确证，故不建 designer_of 关系。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "宣言封面很可能是由罗德琴科设计的"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "《构成主义》同时是可出版的宣言（出版物）与一整套创作主张（观念）；按原文「宣言」形态登记为出版物，观念层面在 type_basis 说明。",
+     "evidence": [
+      {
+       "line": 93,
+       "quote": "阿列克谢·甘的宣言—《构成主义》(Constructivism)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s05",
+   "title": "1921—1928年新经济政策(NEP)",
+   "heading_line": 112,
+   "span": [
+    112,
+    121
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s05-u01",
+     "name": "新经济政策（NEP）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性政策转变：由列宁实行，有起止时期与具体措施。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "列宁实行了新经济政策（NewEconomic Policy，简称 NEP）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s05-u02",
+     "name": "列宁",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：实行新经济政策的决策者。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "列宁实行了新经济政策"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s05-u03",
+     "name": "耐普曼（Nepmen）",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文以群体称呼「小商贩」并说明其供货功能，但无组织边界与成员资格；文化／角色两可。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s05-u04",
+     "name": "电气化俄国（GOELRO）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性经济计划：为实行普遍电气化而诞生，有目标与后续效果。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "第一个经济计划——电气化俄国（GOELRO）诞生了"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s05-u05",
+     "name": "第一个五年计划",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1928年启动的计划，原文以其为电气化计划发挥作用的时点。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "直到1928年第一个五年计划启动时"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s05-u06",
+     "name": "国民经济最高委员会（Vesenkha）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "设立一系列工业管理机构的主体，有明确的行政职能。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”(Glavki）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s05-u07",
+     "name": "格拉奇（Glavki）／托拉斯（Trusts）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "管理整个工业行业的行政机构，1922年已有430个。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "或者说是“托拉斯”（Trusts）的行政机构来管理整个工业行业"
+      },
+      {
+       "line": 118,
+       "quote": "到了1922年，共有430个这样的行政机构成立"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s05-r01",
+     "subject_uid": "ch20-s05-u01",
+     "predicate": "introduced_by",
+     "object_uid": "ch20-s05-u02",
+     "direction_basis": "原文「列宁实行了新经济政策」，政策为被实行方，列宁为施动者。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "列宁实行了新经济政策"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s05-r02",
+     "subject_uid": "ch20-s05-u04",
+     "predicate": "predecessor_of",
+     "object_uid": "ch20-s05-u05",
+     "direction_basis": "原文「直到1928年第一个五年计划启动时，该计划才妥善地协调了……」，GOELRO 在前。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "直到1928年第一个五年计划启动时"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s05-r03",
+     "subject_uid": "ch20-s05-u06",
+     "predicate": "contains",
+     "object_uid": "ch20-s05-u07",
+     "direction_basis": "原文「建立了一系列名为……的行政机构」，委员会为设立方，机构为其下属。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”(Glavki）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空，正文谈到汽车、飞机与工业机构但无可登记图注，按规范留空 figures 并记缺口。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "苏联开始第一次生产汽车并设计生产飞机"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「小商贩」「农民」是承担供给与耕种陈述的社会角色，15 类无职业／角色类型；按群体归入文化仍属近似，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "本小节给出「农业比工业恢复快」「430个行政机构」等经济比较与数量，但类型专有字段表无经济指标字段，只能写入描述。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "农业比工业恢复快得多"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s06",
+   "title": "莫斯科高等艺术暨技术学院",
+   "heading_line": 122,
+   "span": [
+    122,
+    151
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s06-u01",
+     "name": "莫斯科高等艺术暨技术学院（Vkhutemas）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1920年依法令建立的新式学校，有院系、校长、学制与关闭年份。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "允许建立莫斯科高等艺术暨技术学院(Vkhutemas)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u02",
+     "name": "列宁",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：签署建立学院的国家法令。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "1920年11月29日列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u03",
+     "name": "第一和第二自由艺术工作室（SVOMAS)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "学院建立所依据的两间前身工作室，1918年由两所学校合并而成。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "在第一和第二自由艺术工作室（SVOMAS)的基础上建立起来的"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u04",
+     "name": "斯特罗加诺夫应用艺术学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被点名的沙皇时期艺术学校，是自由艺术工作室的来源之一。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "斯特罗加诺夫应用艺术学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u05",
+     "name": "拉比费克（Rabfak）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "学校内的工人教员组织，有帮助工人升入院系的职能。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "学校里有一个工人们的教员组织—“拉比费克”（Rabfak）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u06",
+     "name": "叶菲姆·瑞伍德（Efim Ravdel）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：第一任校长，把重点放在探索与实践上。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "第一任校长叶菲姆·瑞伍德（EfimRavdel，生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u07",
+     "name": "弗拉基米尔·法沃尔斯基（Vladimir Favorsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：第二任校长，传统木刻艺术家。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "第二任校长弗拉基米尔·法沃尔斯基(Vladimir Favorsky"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u08",
+     "name": "帕维尔·诺维茨基（Pavel Novitsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：第三任校长，扭转前任方向并合系。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "第三任校长帕维尔·诺维茨基（Pavel Novitsky,1888—1971）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u09",
+     "name": "金木系（Dermetfak）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由木工系与金工系合并而成，有培养方向与技术课程调整。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u10",
+     "name": "高等艺术工艺学院（Vkhutein）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "学院改名后的名称，原文明说名字变化与课程缩短同时发生。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "学校名字也变成了高等艺术工艺学院（Vkhutein）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u11",
+     "name": "亚历山大·罗德琴科（Alexander Rodchenko）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：主管金工系并教授基础课，设计工业课程。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "罗德琴科主管“金工系”（Metfak）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u12",
+     "name": "扎卡尔·贝科夫（Zakhar Bykov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计了可拆解书架的学生。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u13",
+     "name": "可拆解书架（贝科夫设计）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的家具，可拆解装箱，是构成主义设计代表。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "它可以很容易地拆解然后装进盒子里"
+      },
+      {
+       "line": 134,
+       "quote": "这是构成主义设计的杰出代表"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u14",
+     "name": "工人俱乐部模型",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为1925年巴黎博览会苏联展馆设计的模型，有内部功能分区。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "罗德琴科为苏联展馆设计的工人俱乐部模型"
+      },
+      {
+       "line": 139,
+       "quote": "图20.09：亚历山大·罗德琴科，工人俱乐部模型，1925年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u15",
+     "name": "1925年巴黎艺术装饰和现代工业国际博览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "一次性国际博览会，有年份与地点，工人俱乐部模型在此展出。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "1925年巴黎艺术装饰和现代工业国际博览会上"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u16",
+     "name": "安东·拉温斯基（Anton Lavinsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：从艺术文化学院加入木工系的新教授。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "来自艺术文化学院的安东·拉温斯基(AntonLavinsky）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u17",
+     "name": "阿列克谢·菲利波夫（Alexei Filippov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：陶瓷系最有影响力的教师，反对装饰。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "阿列克谢·菲利波夫（AlexeiFilippov，生卒不详）是最有影响力的教师"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u18",
+     "name": "尼古拉·库普里亚诺夫（Nikolai Kuprianov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：平面艺术系教授，引进更实用的排版方法。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "尼古拉·库普里亚诺夫（NikolaiKuprianov"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s06-u19",
+     "name": "莫斯科图形学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "学院关闭后由其中个别系独立而成的新学院。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "如莫斯科图形学院(Moscow Graphics Institute)"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s06-r01",
+     "subject_uid": "ch20-s06-u01",
+     "predicate": "derived_from",
+     "object_uid": "ch20-s06-u03",
+     "direction_basis": "原文「是在第一和第二自由艺术工作室（SVOMAS)的基础上建立起来的」，前身为基础。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "在第一和第二自由艺术工作室（SVOMAS)的基础上建立起来的"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s06-r02",
+     "subject_uid": "ch20-s06-u01",
+     "predicate": "contains",
+     "object_uid": "ch20-s06-u05",
+     "direction_basis": "原文「学校里有一个工人们的教员组织——拉比费克」，组织在学校之内。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "学校里有一个工人们的教员组织—“拉比费克”（Rabfak）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s06-r03",
+     "subject_uid": "ch20-s06-u01",
+     "predicate": "contains",
+     "object_uid": "ch20-s06-u09",
+     "direction_basis": "原文「在诺维茨基任职期间，木工系和金工系合并成一个金木系」，系在学校之内。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s06-r04",
+     "subject_uid": "ch20-s06-u10",
+     "predicate": "renamed_from",
+     "object_uid": "ch20-s06-u01",
+     "direction_basis": "原文「学校名字也变成了高等艺术工艺学院（Vkhutein）」，新名由旧名改来。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "学校名字也变成了高等艺术工艺学院（Vkhutein）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s06-r05",
+     "subject_uid": "ch20-s06-u13",
+     "predicate": "created_by",
+     "object_uid": "ch20-s06-u12",
+     "direction_basis": "原文「扎卡尔·贝科夫……设计的书架」，书架为被创作方。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s06-r06",
+     "subject_uid": "ch20-s06-u14",
+     "predicate": "created_by",
+     "object_uid": "ch20-s06-u11",
+     "direction_basis": "原文「罗德琴科为苏联展馆设计的工人俱乐部模型」，模型为被创作方。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "罗德琴科为苏联展馆设计的工人俱乐部模型"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s06-r07",
+     "subject_uid": "ch20-s06-u14",
+     "predicate": "located_at",
+     "object_uid": "ch20-s06-u15",
+     "direction_basis": "原文「1925年巴黎……博览会上，从罗德琴科为苏联展馆设计的工人俱乐部模型中」，作品在该场合出现。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "1925年巴黎艺术装饰和现代工业国际博览会上"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s06-f01",
+     "caption_no": "20.09",
+     "caption_line": 139,
+     "caption_quote": "图20.09：亚历山大·罗德琴科，工人俱乐部模型，1925年。",
+     "image": "images/b7d410bda969b676c52744178c45d24e56c56000424cf955953e2b7ed87c7624.jpg",
+     "shows": "罗德琴科工人俱乐部模型：书桌贯穿房间、椅子线性弯曲，对应正文对功能分区与严谨古朴风格的说明。",
+     "linked_uids": [
+      "ch20-s06-u14",
+      "ch20-s06-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "name_boundary",
+     "note": "同段出现「莫斯科图形学院(Moscow Graphics Institute)」与「高等建筑学院(Moscow Graphics Institute)」两个中文名共用同一英文括注，指称不清，不代判。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "和高等建筑学院(Moscow Graphics Institute）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「根据俄国学者塞利姆·卡恩·马戈梅多夫的观点，他们是首批苏联设计师」是学者判断，原文未独立确证。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "根据俄国学者塞利姆·卡恩·马戈梅多夫"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「苏联第一套工业设计课程」既是一套教学内容（观念）又可被看作被设计的成果（作品）；原文只说罗德琴科设计了它，两读并存。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "罗德琴科设计了苏联第一套工业设计课程"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「传达了共产主义的纪律性，即使在现实中并非总是如此」是评价性论断且带自我限定，不能作为设计效果的确定陈述。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "这个设计集中了基本要素，并传达了共产主义的纪律性"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s07",
+   "title": "服装、家具和陶瓷",
+   "heading_line": 152,
+   "span": [
+    152,
+    172
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s07-u01",
+     "name": "《真理报》（Pravda）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "共产党的官方报纸，发表呼吁艺术家去纺织厂工作的文章。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "共产党的官方报纸《真理报》（Pravda）发表了一篇文章"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u02",
+     "name": "瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：响应号召成立设计车间，创作150多种织物设计。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u03",
+     "name": "柳博芙·波波娃（Liubov Popova）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与斯捷潘诺娃共同成立设计车间、设计服装。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u04",
+     "name": "莫斯科国立第一纺织品印花厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "两位设计师成立车间的所在地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u05",
+     "name": "纺织设计车间",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由斯捷潘诺娃与波波娃成立，有工作方向与成立缘由。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u06",
+     "name": "《现代服装—工作服》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年发表的文章，有作者与「从工业产品角度讨论服装」的陈述。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "一篇题为《现代服装—工作服》"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u07",
+     "name": "工作服（生产服装）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "服装类别概念：原文定义其为生产服装并说明大规模生产的立场。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u08",
+     "name": "休闲服（运动服装）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "服装类别概念：与工作服并列，原文说明其功能定位。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u09",
+     "name": "纳德日达·拉玛诺娃（Nedezda Lamanova）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：革命前已有服装店，1918年成立作坊。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "纳德日达·拉玛诺娃(Nedezda Lamanova,1861—1941)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u10",
+     "name": "当代服装作坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "拉玛诺娃1918年成立的工作坊，有明确的设计目标与材料条件。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "她在1918年成立了“当代服装作坊”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u11",
+     "name": "柳德米拉·马雅科夫斯基亚（Ludmilla Mayakovskaya）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：纺织设计师，有学习与工作经历及风格陈述。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "柳德米拉·马雅科夫斯基亚（LudmillaMayakovskaya"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u12",
+     "name": "约翰·布朗特（John Bowlt）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：历史学家，原文引述其关于家具行业比例的统计。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "历史学家约翰·布朗特（John Bowlt）写道"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u13",
+     "name": "莫斯克雷夫（Mosdrev）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "莫斯科木材国营机构，1929年前国家控制的家具行业部分。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "如莫斯克雷夫（Mosdrev）莫斯科木材国营机构"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u14",
+     "name": "康斯坦丁·梅尔尼科夫（Konstantin Melnikov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：苏联建筑师，被列为激进建筑设计的代表。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "苏联建筑师康斯坦丁·梅尔尼科夫(Konstantin Melnikov"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u15",
+     "name": "塞奇·切霍宁（Sergei Chekhonin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在罗蒙诺索夫瓷器厂开创鼓舞人心的陶瓷风格。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "塞奇·切霍宁革命后不久就在列宁格勒"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u16",
+     "name": "罗蒙诺索夫瓷器厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "20世纪20年代初新颖设计的中心，有多位设计师在此工作。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "罗蒙诺索夫瓷器厂开创了一种鼓舞人心的陶瓷风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u17",
+     "name": "尼古拉·苏丁（Nikolai Suetin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：维特伯斯克学生，1932年成为首席艺术家。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "尼古拉·苏丁(Nikolai Suetin，1897—1954）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u18",
+     "name": "伊利亚·查什尼克（Ilya Chashnik）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与苏丁同到工厂工作，1924年离职。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "伊利亚·查什尼克(Ilya Chashnik， 1902—1929)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s07-u19",
+     "name": "伊娃·斯特里克（Eva Stricker）／伊娃·齐塞尔（Eva Zeisel）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到同一个自然人：前包豪斯学生，在罗蒙诺索夫工厂工作后被监禁。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "匈牙利陶瓷艺术家伊娃·斯特里克（Eva Stricker"
+      },
+      {
+       "line": 171,
+       "quote": "随后用伊娃·齐塞尔（Eva Zeisel）这个名字在国际上收获很多赞誉"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s07-r01",
+     "subject_uid": "ch20-s07-u05",
+     "predicate": "created_by",
+     "object_uid": "ch20-s07-u02",
+     "direction_basis": "原文「斯捷潘诺娃和波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间」，车间为被成立方。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s07-r02",
+     "subject_uid": "ch20-s07-u05",
+     "predicate": "located_at",
+     "object_uid": "ch20-s07-u04",
+     "direction_basis": "原文「在莫斯科国立第一纺织品印花厂成立了一个设计车间」，印花厂为车间所在地。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s07-r03",
+     "subject_uid": "ch20-s07-u06",
+     "predicate": "author_of",
+     "object_uid": "ch20-s07-u02",
+     "direction_basis": "原文「在1923年发表的一篇题为《现代服装—工作服》的文章中，斯捷潘诺娃……」，作者为斯捷潘诺娃。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "在1923年发表的一篇题为《现代服装—工作服》"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s07-r04",
+     "subject_uid": "ch20-s07-u10",
+     "predicate": "created_by",
+     "object_uid": "ch20-s07-u09",
+     "direction_basis": "原文「她在1918年成立了『当代服装作坊』」，作坊为被成立方。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "她在1918年成立了“当代服装作坊”"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s07-r05",
+     "subject_uid": "ch20-s07-u16",
+     "predicate": "operated_by",
+     "object_uid": "ch20-s07-u15",
+     "direction_basis": "原文「塞奇·切霍宁革命后不久就在列宁格勒……的罗蒙诺索夫瓷器厂开创了一种……风格」，其为工厂艺术负责人。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "塞奇·切霍宁革命后不久就在列宁格勒"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s07-f01",
+     "caption_no": "20.10",
+     "caption_line": 169,
+     "caption_quote": "图20.10：尼古拉·苏丁，至上主义茶壶，约1925年。版权信息：Heritage Image Partnership Ltd/Alamy. © DACS2014.",
+     "image": "images/25728500b96f22dc9c84065e3af763deefc431646d409826419a5505ec5c9e18.jpg",
+     "shows": "苏丁的至上主义茶壶：几何色块贴合弯曲壶身，对应正文「将至上主义设计应用于茶壶、茶杯和茶碟的现有形态」。",
+     "linked_uids": [
+      "ch20-s07-u17",
+      "ch20-s07-u18"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_boundary",
+     "note": "「工作服／休闲服」既是服装实物类别（作品）又是被定义的服装理念（观念）；原文重在分类与功能主张，按观念登记并在 basis 说明。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「直到1929年，只有四分之一的家具行业控制在国家手中」是历史学家约翰·布朗特的说法，原文以引述形式给出，非自证事实。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "历史学家约翰·布朗特（John Bowlt）写道"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "伊娃·斯特里克与伊娃·齐塞尔是同一人的两个名字，原文明说「随后用……这个名字」，不拆成两条知识元。",
+     "evidence": [
+      {
+       "line": 171,
+       "quote": "随后用伊娃·齐塞尔（Eva Zeisel）这个名字在国际上收获很多赞誉"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "正文提到「彩图03」工作服与「彩图04」莫塞普罗姆香烟女孩，但工作单本节 figures 仅图20.10，彩图无图注可登记。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）（彩图03）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s08",
+   "title": "电影、戏剧和展览",
+   "heading_line": 173,
+   "span": [
+    173,
+    197
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s08-u01",
+     "name": "吉加·维尔托夫（Dziga Vertov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：新闻短片导演与电影理论家，制作月刊新闻电影。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "吉加·维尔托夫（Dziga Vertov,1896—1954）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u02",
+     "name": "《电影真理》(Kino Pravda)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "维尔托夫1922—1925年制作的月刊新闻电影，有刊物形态与第13部续集。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "1922年至1925年间制作了自己的月刊新闻电影《电影真理》"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u03",
+     "name": "亚历山大·罗德琴科（Alexander Rodchenko）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为《电影真理》加字幕并设计《电影之眼》海报。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "罗德琴科开始为电影加入字幕"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u04",
+     "name": "《电影之眼》（Kino Glaz）海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计、可复制张贴的海报，图20.11有图证，正文说明其构图。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "维尔托夫1924年的电影《电影之眼》（Kino Glaz）"
+      },
+      {
+       "line": 178,
+       "quote": "图20.11：亚历山大·罗德琴科，《电影之眼》海报，1924年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u05",
+     "name": "弗谢沃洛德·梅耶赫德（Vsevolod Meyerhold）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：剧院导演，发明「生物力学」表演技巧。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "剧院导演弗谢沃洛德·梅耶赫德(Vsevolod Meyerhold"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u06",
+     "name": "生物力学（biomechanics）",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文点名并定义：一种表演技巧，有手语与三维结构的陈述。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "一种名为“生物力学”（biomechanics）的表演技巧"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u07",
+     "name": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其提高工人效率的做法是生物力学的灵感来源。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "弗雷德里克·温斯洛·泰勒（Frederick WinslowTaylor）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u08",
+     "name": "柳博芙·波波娃（Liubov Popova）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为梅耶赫德的戏剧设计场景道具与服装。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "波波娃从构成主义的角度为这部戏剧设计了场景道具"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u09",
+     "name": "瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为梅耶赫德另一部戏做舞台设计，工作服理论前身。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "瓦尔瓦拉·斯捷潘诺娃为梅耶赫德导演的另一部作品"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u10",
+     "name": "《慷慨的乌龟》舞台布景",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为戏剧设计的功能性场景，图20.12有图证，含平台、旋转门等。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "波波娃从构成主义的角度为这部戏剧设计了场景道具"
+      },
+      {
+       "line": 187,
+       "quote": "图20.12：柳博芙·波波娃，《慷慨的乌龟》，舞台布景图片，1922年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u11",
+     "name": "《泰瑞金之死》舞台设计",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "斯捷潘诺娃为梅耶赫德导演剧目所做的多结构舞台设计。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "做了一套类似的舞台设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u12",
+     "name": "《混乱中的地球》(The Earth in Turmoil)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "波波娃与梅耶赫德第二次合作的舞台作品，有三维拼贴与真实军事物品。",
+     "evidence": [
+      {
+       "line": 190,
+       "quote": "在波波娃与梅耶赫德的第二次合作《混乱中的地球》"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u13",
+     "name": "卡莫尼剧院（Kamerny Theater）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "亚历山大·泰罗夫的剧院，原文陈述其中上演剧目与布景。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u14",
+     "name": "弗拉基米尔·塔特林（Vladimir Tatlin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1923年为 Zangezi 设计抽象木质道具。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "弗拉基米尔·塔特林在1923年为Zangezi设计的布景"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u15",
+     "name": "Zangezi 布景",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "塔特林设计的舞台布景，系列抽象大型木质道具，有设计意图陈述。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "塔特林设计了一系列抽象的大型木质道具"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u16",
+     "name": "全联盟农业展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年的大型展览活动，有艺术家参与展馆外部装饰。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "第一个集成了艺术家和建筑师才华的大型展览是1923年的全联盟农业展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u17",
+     "name": "亚历山德拉·埃克斯特（Alexandra Ekster）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在农业展览会中担当领导角色并参与展馆装饰。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "艺术家亚历山德拉·埃克斯特（AlexandraEkster"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u18",
+     "name": "全联盟印刷展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927年在莫斯科举办的展览，集中全苏印刷出版设计，有目录设计。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "1927年在莫斯科举办的全联盟印刷展览"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s08-u19",
+     "name": "西蒙·特林格特（Simon Telingater）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：前莫斯科高等艺术暨技术学院学生，与利西茨基合作目录。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "西蒙·特林格特（Simon Telingater）合作制作的目录"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s08-r01",
+     "subject_uid": "ch20-s08-u02",
+     "predicate": "created_by",
+     "object_uid": "ch20-s08-u01",
+     "direction_basis": "原文「1922年至1925年间制作了自己的月刊新闻电影《电影真理》」，维尔托夫为制作方。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "1922年至1925年间制作了自己的月刊新闻电影《电影真理》"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s08-r02",
+     "subject_uid": "ch20-s08-u04",
+     "predicate": "created_by",
+     "object_uid": "ch20-s08-u03",
+     "direction_basis": "原文「罗德琴科还为维尔托夫1924年的电影《电影之眼》……设计了一张海报」，海报为被设计方。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "维尔托夫1924年的电影《电影之眼》（Kino Glaz）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s08-r03",
+     "subject_uid": "ch20-s08-u06",
+     "predicate": "introduced_by",
+     "object_uid": "ch20-s08-u05",
+     "direction_basis": "原文「他发明的一种名为『生物力学』的表演技巧」，梅耶赫德为发明者。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "他发明的一种名为“生物力学”（biomechanics）的表演技巧"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s08-r04",
+     "subject_uid": "ch20-s08-u06",
+     "predicate": "derived_from",
+     "object_uid": "ch20-s08-u07",
+     "direction_basis": "原文「这是从弗雷德里克·温斯洛·泰勒……提高工人工作效率的做法中得到的灵感」，泰勒做法为来源。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "这是从弗雷德里克·温斯洛·泰勒"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s08-r05",
+     "subject_uid": "ch20-s08-u10",
+     "predicate": "created_by",
+     "object_uid": "ch20-s08-u08",
+     "direction_basis": "原文「波波娃从构成主义的角度为这部戏剧设计了场景道具」，布景为被设计方。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "波波娃从构成主义的角度为这部戏剧设计了场景道具"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s08-r06",
+     "subject_uid": "ch20-s08-u11",
+     "predicate": "created_by",
+     "object_uid": "ch20-s08-u09",
+     "direction_basis": "原文「瓦尔瓦拉·斯捷潘诺娃为梅耶赫德导演的另一部作品……做了一套类似的舞台设计」，设计者为斯捷潘诺娃。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "瓦尔瓦拉·斯捷潘诺娃为梅耶赫德导演的另一部作品"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s08-f01",
+     "caption_no": "20.11",
+     "caption_line": 178,
+     "caption_quote": "图20.11：亚历山大·罗德琴科，《电影之眼》海报，1924年。版权信息：Heritage Image Partnership Ltd/Alamy. © Rodchenko& Stepanova Archive, DACS, RAO, 2014.",
+     "image": "images/9e3027d1aae229000ad72197a924916ece7199cc676204466777333409b83652.jpg",
+     "shows": "罗德琴科《电影之眼》海报：三角结构顶部的大眼睛贯穿人眼与摄像机，对应正文「强调电影之眼的概念」。",
+     "linked_uids": [
+      "ch20-s08-u04",
+      "ch20-s08-u03",
+      "ch20-s08-u01"
+     ]
+    },
+    {
+     "fid": "ch20-s08-f02",
+     "caption_no": "20.12",
+     "caption_line": 187,
+     "caption_quote": "图20.12：柳博芙·波波娃，《慷慨的乌龟》，舞台布景图片，1922年。",
+     "image": "images/04b3a11af3c39e5b60071c5825388464bc63ed8ed28fa55062a5ef0b7a9e58b8.jpg",
+     "shows": "波波娃《慷慨的乌龟》舞台布景图片，对应正文「一个平台、两个旋转门和几个大的圆形物体」的功能性场景。",
+     "linked_uids": [
+      "ch20-s08-u10",
+      "ch20-s08-u08"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「在1923年在一份题为《我们》（We）的重要讲话中」重复「在」，属转写缺陷；该引文照抄原文不改写。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "在1923年在一份题为《我们》（We）的重要讲话中"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「《电影之眼》」在原文既指维尔托夫1924年的电影又指罗德琴科为其设计的海报，本节知识元按海报登记并在名称中标明。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "维尔托夫1924年的电影《电影之眼》（Kino Glaz）设计了一张海报"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「这也许是第一次将动画用于电影」带「也许」，是作者的不确定判断，不写成确定事实。",
+     "evidence": [
+      {
+       "line": 175,
+       "quote": "这也许是第一次将动画用于电影"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「生物力学」既被定义为命名技巧（术语）又是一套可重复操作过程（工序），原文两种读法并存，按术语登记。",
+     "evidence": [
+      {
+       "line": 180,
+       "quote": "一种名为“生物力学”（biomechanics）的表演技巧"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s09",
+   "title": "交通运输",
+   "heading_line": 198,
+   "span": [
+    198,
+    209
+   ],
+   "read": {
+    "paragraphs_read": 5,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s09-u01",
+     "name": "伊戈尔·西科斯基（Igor Sikorsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工程师，建造试验直升机与多架飞机。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "一名叫伊戈尔·西科斯基（Igor Sikorsky"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u02",
+     "name": "S-5型飞机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可飞行的飞机，有年份与「比外国飞机还要快」的性能陈述。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "并在1911年制造出了比外国飞机还要快的S-5型飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u03",
+     "name": "S-21四引擎飞机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可飞行的飞机，有命名与1913年5月首飞记录。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "这架被命名为S-21的四引擎飞机，在1913年5月进行了第一次试飞"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u04",
+     "name": "S-22伊利亚·穆罗梅茨（Ilya Muromets）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的大型客机，有客舱、厕所、软垫座椅等结构陈述。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "S-22取名伊利亚·穆罗梅茨（Ilya Muromets)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u05",
+     "name": "安德烈·图波列夫（Andrei Tupolev）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：苏联主要飞机设计师，设计局负责人。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "安德烈·图波列夫（AndreiTupolev,18891972）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u06",
+     "name": "尼古拉·茹科夫斯基（Nikolai Zhukovsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：航空先驱，图波列夫曾与其共同研究。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "航空先驱尼古拉·茹科夫斯基(Nikolai Zhukovsky"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u07",
+     "name": "中央航空水动力研究院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1922年图波列夫获任飞机设计局局长的上级研究机构。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "中央航空水动力研究院(Central Aero-Hydrodynamic"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u08",
+     "name": "飞机设计局（Aircraft Design Bureau）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "图波列夫领导的苏联主要飞机设计中心，有团队成员构成。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "飞机设计局（Aircraft Design Bureau）局长"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u09",
+     "name": "ANT-1",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "图波列夫团队第一架飞机，单座木质金属组合单翼机，1923年完工。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "第一架飞机是ANT-1，这是一个单座的木质金属组合结构单翼飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u10",
+     "name": "ANT-2",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "苏联第一架全金属飞机，与团队另7架飞机一起投入生产。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "第二架飞机ANT-2是苏联生产的第一架全金属飞机"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u11",
+     "name": "ANT-9",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "9座客机，兼飞国内与国际航线，被称为苏联第一架自主设计客机。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "ANT-9可以算是苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u12",
+     "name": "阿莫（AMO）工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1916年成立的工厂，1924—1931年间生产卡车F-15。",
+     "evidence": [
+      {
+       "line": 206,
+       "quote": "1916年成立的阿莫（AMO）工厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u13",
+     "name": "F-15卡车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的车辆，在农产品运输中发挥作用。",
+     "evidence": [
+      {
+       "line": 206,
+       "quote": "在1924年至1931年间就已经生产出一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u14",
+     "name": "耶尔马克（Yermak）破冰船",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "第一艘真正的破冰船，有建造者、建造地点与1899年首航记录。",
+     "evidence": [
+      {
+       "line": 208,
+       "quote": "第一艘真正的破冰船“耶尔马克”(Yermak)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s09-u15",
+     "name": "斯蒂芬·马卡罗夫（Stepan Makarov）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：海军上将，在帝国海军建造了耶尔马克号。",
+     "evidence": [
+      {
+       "line": 208,
+       "quote": "海军上将斯蒂芬·马卡罗夫(StepanMakarov"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s09-r01",
+     "subject_uid": "ch20-s09-u02",
+     "predicate": "created_by",
+     "object_uid": "ch20-s09-u01",
+     "direction_basis": "原文「并在1911年制造出了……S-5型飞机」，西科斯基为制造者。",
+     "evidence": [
+      {
+       "line": 200,
+       "quote": "并在1911年制造出了比外国飞机还要快的S-5型飞机"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s09-r02",
+     "subject_uid": "ch20-s09-u08",
+     "predicate": "part_of",
+     "object_uid": "ch20-s09-u07",
+     "direction_basis": "原文以「中央航空水动力研究院……飞机设计局（Aircraft Design Bureau）局长」给出上下级结构。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "Aero-Hydrodynamic Institute）飞机设计局"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s09-r03",
+     "subject_uid": "ch20-s09-u08",
+     "predicate": "operated_by",
+     "object_uid": "ch20-s09-u05",
+     "direction_basis": "原文「图波列夫在1922年被任命为……飞机设计局……局长」，图波列夫主持该局。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "图波列夫在1922年被任命为"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s09-r04",
+     "subject_uid": "ch20-s09-u10",
+     "predicate": "predecessor_of",
+     "object_uid": "ch20-s09-u11",
+     "direction_basis": "原文「在ANT-2之后的飞机中，除了ANT-9之外都是军用飞机」，ANT-2在先。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "在ANT-2之后的飞机中，除了ANT-9之外都是军用飞机"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s09-r05",
+     "subject_uid": "ch20-s09-u14",
+     "predicate": "created_by",
+     "object_uid": "ch20-s09-u15",
+     "direction_basis": "原文「第一艘真正的破冰船『耶尔马克』(Yermak)是由海军上将斯蒂芬·马卡罗夫……建造的」，船为被建造方。",
+     "evidence": [
+      {
+       "line": 208,
+       "quote": "第一艘真正的破冰船“耶尔马克”(Yermak)"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figures 为空，正文详述西科斯基与图波列夫的多种飞机却无可登记图注，按规范留空 figures 并记缺口。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "第二架飞机ANT-2是苏联生产的第一架全金属飞机"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「负责设计飞机的工程师，一组制模工、金属加工工人、机械师和木匠」承担关键陈述，15 类无职业／角色类型。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "团队成员包括负责设计飞机的工程师，一组制模工、金属加工工人"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「如果除去西科斯基在革命前的那些成功设计，ANT-9可以算是苏联第一架国内自主设计的客机」是有条件的推断，不写成无条件的「第一」。",
+     "evidence": [
+      {
+       "line": 204,
+       "quote": "如果除去西科斯基在革命前的那些成功设计"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s10",
+   "title": "广告和包装",
+   "heading_line": 210,
+   "span": [
+    210,
+    247
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s10-u01",
+     "name": "弗拉基米尔·马雅科夫斯基（Vladimir Mayakovsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：写广告宣言、创办广告代理机构并创作口号。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "《鼓动与广告》（Agitation and Advertising）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u02",
+     "name": "亚历山大·罗德琴科（Alexander Rodchenko）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与马雅科夫斯基合办广告机构并设计商标。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "罗德琴科和马雅科夫斯基在此过程中扮演了重要的角色"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u03",
+     "name": "《鼓动与广告》（Agitation and Advertising）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "马雅科夫斯基的宣言，有原文引文与广告主张。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "《鼓动与广告》（Agitation and Advertising）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u04",
+     "name": "广告代理机构（广告的建造者）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年创办的机构，有创办人、客户与业务分工。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u05",
+     "name": "古姆百货公司（GUM）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "位于莫斯科的大型百货商场，是广告代理的客户之一。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "位于莫斯科的大型百货商场古姆（GUM）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u06",
+     "name": "戈斯达特出版社（Gosizdat）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "国营出版社，作为客户提供促销商品并委托海报设计。",
+     "evidence": [
+      {
+       "line": 216,
+       "quote": "戈斯达特出版社（Gosizdat）等也会提供促销商品"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u07",
+     "name": "莫塞普罗姆（Mosselprom）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "大型国营农产品分销机构，是广告代理最大的客户之一。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u08",
+     "name": "多波勒特（Dobrolet）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "促进苏维埃航天制造业投资的机构，委托罗德琴科设计商标。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u09",
+     "name": "康斯坦丁·耶昂（Konstantin Yuon）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：领导莫塞普罗姆中央艺术处的现实主义画家。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "康斯坦丁·耶昂（KonstantinYuon，1875—1958)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u10",
+     "name": "“莫塞普罗姆”商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "罗德琴科设计的抽象图形商标，图20.13有图证。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "这句广告词也被整合进了罗德琴科设计的商标中"
+      },
+      {
+       "line": 225,
+       "quote": "图20.13:亚历山大·罗德琴科，“莫塞普罗姆”商标，1924年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u11",
+     "name": "“只在莫塞普罗姆才有”口号",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "马雅科夫斯基创作的广告词，原文说明其使用范围与效果。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "马雅科夫斯基创作了一句口号，“只在‘莫塞普罗姆”才有”"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u12",
+     "name": "“无产阶级”（Proletarian）糖果包装",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "带政治色彩的品牌包装，印有布尔什维克政党人物肖像。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "比如一个叫“无产阶级”（Proletarian）品牌的包装"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u13",
+     "name": "“红军星”(Red Army Star)糖果设计",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "马雅科夫斯基设计的廉价焦糖糖纸，卡通人物按序讲述红军战胜白军。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "二是马雅科夫斯基为“红军星”(RedArmy Star）廉价焦糖糖果做的设计"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u14",
+     "name": "戈斯基诺影业（Goskino）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1922年政府建立的国营电影机构，1926年更名。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "1922年政府建立了一个国营电影机构戈斯基诺影业（Goskino）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u15",
+     "name": "索基诺（Sovkino）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "戈斯基诺影业1926年改名后的机构，20世纪20年代制作国产电影。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "它在1926年被重新命名为索基诺（Sovkino）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u16",
+     "name": "雷克拉姆电影（Reklam）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "索基诺下属部门，监管并生产苏联本土与进口电影海报。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "负责监管设计并生产苏联本土和引进电影的所有海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u17",
+     "name": "雅科夫·茹科勒斯基（Yakov Ruklevsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：自学成才的海报设计师，领导雷克拉姆电影部门。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "海报设计师雅科夫·茹科勒斯基(YakovRuklevsky,1884—1965)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u18",
+     "name": "斯坦伯格兄弟",
+     "type": "家族",
+     "type_id": "family",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认为同一家族的两位设计师，共同定义海报设计风格并发明幻灯机。",
+     "evidence": [
+      {
+       "line": 239,
+       "quote": "斯坦伯格兄弟定义了大部分设计者都追随的设计风格和方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s10-u19",
+     "name": "《小道消息》(Gossip)海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "斯坦伯格兄弟为电影设计的海报，图20.14有图证与画面说明。",
+     "evidence": [
+      {
+       "line": 241,
+       "quote": "图20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格"
+      },
+      {
+       "line": 246,
+       "quote": "斯坦伯格兄弟将两个演员的特写和全景整合起来"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s10-r01",
+     "subject_uid": "ch20-s10-u01",
+     "predicate": "author_of",
+     "object_uid": "ch20-s10-u03",
+     "direction_basis": "原文「在一份名为《鼓动与广告》的宣言中，他写道」，马雅科夫斯基为宣言作者。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "《鼓动与广告》（Agitation and Advertising）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s10-r02",
+     "subject_uid": "ch20-s10-u04",
+     "predicate": "created_by",
+     "object_uid": "ch20-s10-u01",
+     "direction_basis": "原文「马雅科夫斯基与罗德琴科一起创办了一家广告代理机构」，机构为被创办方。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s10-r03",
+     "subject_uid": "ch20-s10-u07",
+     "predicate": "operated_by",
+     "object_uid": "ch20-s10-u09",
+     "direction_basis": "原文「康斯坦丁·耶昂……是一位领导『莫塞普罗姆』中央艺术处的现实主义画家」，机构为被领导方。",
+     "evidence": [
+      {
+       "line": 220,
+       "quote": "康斯坦丁·耶昂（KonstantinYuon，1875—1958)"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s10-r04",
+     "subject_uid": "ch20-s10-u10",
+     "predicate": "created_by",
+     "object_uid": "ch20-s10-u02",
+     "direction_basis": "原文「这句广告词也被整合进了罗德琴科设计的商标中」，商标为被设计方。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "这句广告词也被整合进了罗德琴科设计的商标中"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s10-r05",
+     "subject_uid": "ch20-s10-u11",
+     "predicate": "created_by",
+     "object_uid": "ch20-s10-u01",
+     "direction_basis": "原文「马雅科夫斯基创作了一句口号」，口号为被创作方。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "马雅科夫斯基创作了一句口号"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s10-r06",
+     "subject_uid": "ch20-s10-u15",
+     "predicate": "renamed_from",
+     "object_uid": "ch20-s10-u14",
+     "direction_basis": "原文「它在1926年被重新命名为索基诺（Sovkino）」，索基诺为新名。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "它在1926年被重新命名为索基诺（Sovkino）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s10-r07",
+     "subject_uid": "ch20-s10-u19",
+     "predicate": "created_by",
+     "object_uid": "ch20-s10-u18",
+     "direction_basis": "原文「弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格……所设计的海报中」，海报为被设计方。",
+     "evidence": [
+      {
+       "line": 246,
+       "quote": "斯坦伯格兄弟将两个演员的特写和全景整合起来"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s10-f01",
+     "caption_no": "20.13",
+     "caption_line": 225,
+     "caption_quote": "图20.13:亚历山大·罗德琴科，“莫塞普罗姆”商标，1924年。版权信息： Heritage Image Partnership Ltd/Alamy. © Rodchenko& Stepanova Archive, DACS, RAO, 2014.",
+     "image": "images/3d0a97903abc5de170700355c416599c0b3bfea884488e299c0249d56dfc2957.jpg",
+     "shows": "罗德琴科设计的「莫塞普罗姆」商标：建筑上下由红箭头与曲线环绕，对应正文对商标图案的逐项描述。",
+     "linked_uids": [
+      "ch20-s10-u10",
+      "ch20-s10-u07"
+     ]
+    },
+    {
+     "fid": "ch20-s10-f02",
+     "caption_no": "20.14",
+     "caption_line": 241,
+     "caption_quote": "图20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格，《小道消息》海报，1928年。",
+     "image": "images/f9f566540dffcf02356b778449a98a5ea72d92da08e8c6b1284a7417958a4a2e.jpg",
+     "shows": "斯坦伯格兄弟《小道消息》海报：两个演员的特写与全景合成有轨电车轮廓，对应正文的设计说明。",
+     "linked_uids": [
+      "ch20-s10-u19",
+      "ch20-s10-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图20.14 的图注在第241行、版权信息在第242行，图片文件却在第244行，图注先于图片，与多数「先图后注」编排相反。",
+     "evidence": [
+      {
+       "line": 241,
+       "quote": "图20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「没有种行业，特别是那些发展不够稳固的行业」缺失量词「一」，属转写缺陷；引文照抄不改。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "没有种行业，特别是那些发展不够稳固的行业"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「尼古拉·普如萨科夫」在此与本节「尼古拉·普鲁萨科夫」写法不同，原文括注同为 Nikolai Prusakov，是否同一人未明，不合并。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "尼古拉·普如萨科夫(Nikolai Prusakov, 19001952）"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「只在『莫塞普罗姆』才有」既是可引述的口语文案（作品的一部分）又是广告主张（观念）；按观念登记，作品层面在 type_basis 说明。",
+     "evidence": [
+      {
+       "line": 222,
+       "quote": "马雅科夫斯基创作了一句口号，“只在‘莫塞普罗姆”才有”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch20-s11",
+   "title": "书籍和杂志",
+   "heading_line": 248,
+   "span": [
+    248,
+    293
+   ],
+   "read": {
+    "paragraphs_read": 15,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch20-s11-u01",
+     "name": "戈斯达特出版社（Gosizdat）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1919年建立的国营出版社，接管私人出版业务并设宣传、技术、教育部门。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "1919年，政府建立了国营出版社——戈斯达特出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u02",
+     "name": "亚历山大·罗德琴科（Alexander Rodchenko）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：把封面定义为海报并设计多种书刊封面。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "特别是罗德琴科将书籍期刊的封面定义成以宣传书中内容为目的的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u03",
+     "name": "《电影》（Kino-fot）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "构成主义电影杂志，有封面设计手法与编辑的陈述。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "在他的一系列出版设计—构成主义电影杂志《电影》（Kino-fot）中"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u04",
+     "name": "《左派艺术》（Lef）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "文化杂志，1923年有艺术总监、主编与前卫立场陈述。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "文化杂志《左派艺术》（Lef）的艺术总监"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u05",
+     "name": "弗拉基米尔·马雅科夫斯基（Vladimir Mayakovsky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《左派艺术》主编，后任《新左派艺术》编辑。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "由弗拉基米尔·马雅科夫斯基任主编"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u06",
+     "name": "《当代建筑》(CA: Contemporary Architecture)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "构成主义建筑杂志，1927年有阿列克谢·甘设计的封面。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "《当代建筑》(CA: Contemporary Architecture)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u07",
+     "name": "阿列克谢·甘（Alexei Gan）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《电影》前任编辑，1927年设计《当代建筑》封面。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "《电影》的前任编辑阿列克谢·甘（Alexei Gan）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u08",
+     "name": "《关于它》（Pro Eto）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年诗作，有摄影封面与八张蒙太奇照片的陈述。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "马雅科夫斯基的诗作《关于它》（Pro Eto"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u09",
+     "name": "莉莉·布里克（Lili Brik）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：诗人的爱人、诗作中女主人公的原型。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "诗人和他的爱人莉莉·布里克（LiliBrik）之间的紧张关系"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u10",
+     "name": "蒙太奇照片",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "原文点名并说明其构成方式（剪下的照片碎片）与后续影响。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "书中还用了八张蒙太奇照片"
+      },
+      {
+       "line": 268,
+       "quote": "蒙太奇照片的使用激发了罗德琴科的摄影兴趣"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u11",
+     "name": "《新左派艺术》（Novyi Lef）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年《左派艺术》停办后马雅科夫斯基任编辑的杂志。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "马雅科夫斯基任《新左派艺术》（NovyiLef）编辑"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u12",
+     "name": "埃尔·利西茨基（El Lissitzky）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：关心整体阅读体验，为《对于声音》做页面设计。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "而埃尔·利西茨基更关心读者整体的阅读体验"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u13",
+     "name": "《对于声音》（Dlia Golosa）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "马雅科夫斯基诗集，有利西茨基逐诗设计的标签与双页布局。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "诗集《对于声音》（DliaGolosa）"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u14",
+     "name": "所罗门·特林格特（Solomon Telingater）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：20世纪20年代出版设计师，设计展览目录索引。",
+     "evidence": [
+      {
+       "line": 286,
+       "quote": "20世纪20年代另一位活跃的出版设计师是所罗门·特林格特"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u15",
+     "name": "《麻雀》(Sparrow)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年由作家与视觉艺术家创立的儿童杂志，促成儿童出版部设立。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "一本名为《麻雀》(Sparrow）的儿童杂志"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u16",
+     "name": "德特吉茨（Detgiz）儿童出版部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年州立出版社设立的儿童出版部，有主任与合作画家。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "州立出版社——德特吉茨（Detgiz）儿童出版部的设立"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u17",
+     "name": "塞缪尔·马尔沙克（Samuil Marshak）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：作家兼翻译家、儿童出版部主任。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "作家兼翻译家塞缪尔·马尔沙克(Samuil Marshak,1887—1964)"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u18",
+     "name": "弗拉基米尔·勒布德夫（Vladimir Lebedev）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为马尔沙克故事设计插图并创立简单风格。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch20-s11-u19",
+     "name": "格蕾娜与奥尔佳两姐妹（Galena & Olga）",
+     "type": "家族",
+     "type_id": "family",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认为同一家族的两位出版者，1923—1929年出版近20本儿童科学书。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "和奥尔佳（Olga，1892—1956)两姐妹出版"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch20-s11-r01",
+     "subject_uid": "ch20-s11-u07",
+     "predicate": "creator_of",
+     "object_uid": "ch20-s11-u06",
+     "direction_basis": "原文「阿列克谢·甘在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》……设计了封面」，人为施动者。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "《电影》的前任编辑阿列克谢·甘（Alexei Gan）"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r02",
+     "subject_uid": "ch20-s11-u02",
+     "predicate": "creator_of",
+     "object_uid": "ch20-s11-u04",
+     "direction_basis": "原文「罗德琴科用扩大的方形字母作为《左派艺术》的封面图案」，设计师为封面设计者。",
+     "evidence": [
+      {
+       "line": 264,
+       "quote": "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r03",
+     "subject_uid": "ch20-s11-u02",
+     "predicate": "creator_of",
+     "object_uid": "ch20-s11-u08",
+     "direction_basis": "原文「罗德琴科为马雅科夫斯基的诗作《关于它》……设计封面」，封面为被设计方。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r04",
+     "subject_uid": "ch20-s11-u08",
+     "predicate": "has_subject",
+     "object_uid": "ch20-s11-u09",
+     "direction_basis": "原文「这部作品讲述了诗人和他的爱人莉莉·布里克之间的紧张关系」，作品有所指对象。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "诗人和他的爱人莉莉·布里克（LiliBrik）之间的紧张关系"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r05",
+     "subject_uid": "ch20-s11-u10",
+     "predicate": "part_of",
+     "object_uid": "ch20-s11-u08",
+     "direction_basis": "原文「书中还用了八张蒙太奇照片」，照片是书的组成部分。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "书中还用了八张蒙太奇照片"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r06",
+     "subject_uid": "ch20-s11-u12",
+     "predicate": "creator_of",
+     "object_uid": "ch20-s11-u13",
+     "direction_basis": "原文「他为马雅科夫斯基的诗集《对于声音》中的每首诗歌都设计了一个单独的标签和图形标记」，设计者为利西茨基。",
+     "evidence": [
+      {
+       "line": 281,
+       "quote": "他为马雅科夫斯基的诗集《对于声音》（DliaGolosa）中的每首诗歌"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r07",
+     "subject_uid": "ch20-s11-u16",
+     "predicate": "operated_by",
+     "object_uid": "ch20-s11-u17",
+     "direction_basis": "原文「这个出版部的主任是作家兼翻译家塞缪尔·马尔沙克」，出版部为被管理方。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "这个出版部的主任是作家兼翻译家塞缪尔·马尔沙克"
+      }
+     ]
+    },
+    {
+     "rid": "ch20-s11-r08",
+     "subject_uid": "ch20-s11-u15",
+     "predicate": null,
+     "object_uid": "ch20-s11-u16",
+     "direction_basis": "原文「这本杂志促成了1925年州立出版社——德特吉茨儿童出版部的设立」，是促成设立而非成员、出版或派生关系。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "这本杂志促成了1925年州立出版社——德特吉茨（Detgiz）儿童出版部的设立"
+      }
+     ],
+     "predicate_gap_note": "「事件/出版物促成机构设立」在 67 条正式谓词中没有因果类条目，introduced_by 指人物引介，故记 predicate=null。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch20-s11-f01",
+     "caption_no": "20.15",
+     "caption_line": 262,
+     "caption_quote": "图20.15：亚历山大·罗德琴科，《左派艺术3》的封面，1923年。梅里尔·C.伯尔曼(Merrill C. Berman)收藏。吉姆·弗兰克(Jim Frank)和乔艾尔·简森(Joelle Jensen)拍摄图片。版权信息：© Rodchenko & Stepanova Archive, DACS, RAO, 2014.",
+     "image": "images/c3226e20b858fec26310aaa344f002fe1c3900923efead814fc980fee487c1c4.jpg",
+     "shows": "罗德琴科《左派艺术3》封面：扩大的方形字母与强对比色，对应正文「封面看起来更像小海报」的说明。",
+     "linked_uids": [
+      "ch20-s11-u04",
+      "ch20-s11-u02"
+     ]
+    },
+    {
+     "fid": "ch20-s11-f02",
+     "caption_no": "20.16",
+     "caption_line": 271,
+     "caption_quote": "图20.16：亚历山大·罗德琴科，《关于它》的封面，1923年。版权信息：Heritage Image Partnership Ltd/Alamy. © Rodchenko& Stepanova Archive, DACS, RAO, 2014.",
+     "image": "images/497b4f487c4c4a7a1325d30f6e393838da8b1844bb816a754fd9c63123599288.jpg",
+     "shows": "罗德琴科《关于它》封面，对应正文「首批使用摄影封面的书籍之一」的陈述。",
+     "linked_uids": [
+      "ch20-s11-u08",
+      "ch20-s11-u02"
+     ]
+    },
+    {
+     "fid": "ch20-s11-f03",
+     "caption_no": "20.17",
+     "caption_line": 276,
+     "caption_quote": "图20.17：亚历山大·罗德琴科，《关于它》的蒙太奇照片，1923年。",
+     "image": "images/fb7210993ca5042db208dfa31d9aaba01d3054b38173854ad3710698fe4fb69b.jpg",
+     "shows": "罗德琴科为《关于它》制作的蒙太奇照片，对应正文「从杂志上剪下的照片碎片」与莉莉·布里克照片的组合。",
+     "linked_uids": [
+      "ch20-s11-u10",
+      "ch20-s11-u08",
+      "ch20-s11-u02"
+     ]
+    },
+    {
+     "fid": "ch20-s11-f04",
+     "caption_no": "20.18",
+     "caption_line": 284,
+     "caption_quote": "图20.18：埃尔·利西茨基，《对于声音》，页面设计，1923年。版权信息： Beinecke Rare Book and Manuscript Library, Yale University.",
+     "image": "images/bced9f6760a2f4916e5347cc0b175b7808e75f544de4c9db5ff76c0fba3f4705.jpg",
+     "shows": "利西茨基《对于声音》页面设计：双页布局与置于诗句前的排版图形，对应正文的特殊印制效果说明。",
+     "linked_uids": [
+      "ch20-s11-u13",
+      "ch20-s11-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "「格蕾娜（Galena1891—1967）和奥尔佳（Olga，1892—1956)两姐妹出版」英文括注缺空格、括号不配对，属转写缺陷，引文照抄。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "和奥尔佳（Olga，1892—1956)两姐妹出版"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "《左派艺术》（Lef）与《新左派艺术》（Novyi Lef）是前后相继但不同的刊物，原文明说前者1925年停办，不合并为一条。",
+     "evidence": [
+      {
+       "line": 268,
+       "quote": "1925年《左派艺术》停办，马雅科夫斯基任《新左派艺术》（NovyiLef）编辑"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「他或许是第一个考虑出版物从一个主题到另一个主题视觉连续性的苏联设计师」带「或许」，是推测性排名，不写成确定第一。",
+     "evidence": [
+      {
+       "line": 258,
+       "quote": "他或许是第一个考虑出版物从一个主题到另一个主题视觉连续性的苏联设计师"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「克鲁特西斯自称在苏联发明了蒙太奇照片」是本人自述，原文用「自称」，不据此判定发明权归属。",
+     "evidence": [
+      {
+       "line": 273,
+       "quote": "克鲁特西斯自称在苏联发明了蒙太奇照片"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

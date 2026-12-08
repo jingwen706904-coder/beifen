@@ -1,0 +1,1428 @@
+{
+  "unit_id": "ex-01-event-L5710-5805",
+  "mode": "selftest",
+  "not_a_formal_card": true,
+  "system_binding": {
+    "active_system_id": null,
+    "note": "未替用户选定基线；四类体系的字段/类型对齐均为并列观察，不构成裁决。"
+  },
+  "source": {
+    "source_id": "pnp-examples-corpus",
+    "path": "知识元分析/PNP-KU/examples.md",
+    "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+    "bytes": 700267,
+    "line_start": 5710,
+    "line_end": 5805,
+    "heading": "圭尔奇诺西西里祭坛画图像询问（1665）（Guercino's Questions about a Sicilian Altarpiece (1665)）",
+    "heading_ref": {
+      "path": "知识元分析/PNP-KU/examples.md",
+      "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+      "line": 5700,
+      "quote": "### 示例1：圭尔奇诺西西里祭坛画图像询问（1665）（Guercino's Questions about a Sicilian Altarpiece (1665)）"
+    },
+    "example_no": 1,
+    "corpus_type": "event",
+    "heading_path": null
+  },
+  "layers": {
+    "metadata": {
+      "observed_fields": [
+        {
+          "name": "title",
+          "value": "\"圭尔奇诺西西里祭坛画图像询问（1665）（Guercino's Questions about a Sicilian Altarpiece (1665)）\"",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5712,
+            "quote": "title: \"圭尔奇诺西西里祭坛画图像询问（1665）（Guercino's Questions about a Sicilian Altarpiece (1665)）\""
+          }
+        },
+        {
+          "name": "name_en",
+          "value": "\"Guercino's Questions about a Sicilian Altarpiece (1665)\"",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5713,
+            "quote": "name_en: \"Guercino's Questions about a Sicilian Altarpiece (1665)\""
+          }
+        },
+        {
+          "name": "type",
+          "value": "event",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5714,
+            "quote": "type: event"
+          }
+        },
+        {
+          "name": "created",
+          "value": "2026-09-09",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5715,
+            "quote": "created: 2026-09-09"
+          }
+        },
+        {
+          "name": "updated",
+          "value": "2026-09-25",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5716,
+            "quote": "updated: 2026-09-25"
+          }
+        },
+        {
+          "name": "evidence_status",
+          "value": "source_backed",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5717,
+            "quote": "evidence_status: source_backed"
+          }
+        }
+      ],
+      "type_observation": {
+        "observed_type_value": "event",
+        "per_system": {
+          "kds-15": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 7,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "info-ku-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "pnp-9": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "archive",
+              "event",
+              "family",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          },
+          "wf-v4.0-8": {
+            "exact_id_match": true,
+            "stated_ids": [
+              "event",
+              "institution",
+              "person",
+              "place",
+              "procedure",
+              "publication",
+              "term",
+              "work"
+            ],
+            "unresolved_id_count": 0,
+            "note": "精确字符串比对；未匹配不推断、不改名。文档未写出英文 id 的类型保持 null。"
+          }
+        },
+        "mapped_systems": [
+          "kds-15",
+          "info-ku-8",
+          "pnp-9",
+          "wf-v4.0-8"
+        ],
+        "unmapped_systems": []
+      },
+      "corpus_type_observation": {
+        "value": "event",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5696,
+          "quote": "## 事件 `event`"
+        },
+        "note": "切分标题中的类型标记，来自真实语料；与 frontmatter type 不一致时只报告，不裁决。"
+      }
+    },
+    "content": {
+      "groups": [
+        {
+          "heading": "内容",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5771,
+            "quote": "## 内容"
+          },
+          "items": []
+        },
+        {
+          "heading": "描述",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5773,
+            "quote": "### 描述"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "**中文：** 1665年，圭尔奇诺收到为西西里修院创作祭坛画的题材、尺寸和人物指示后，继续追问圣母衣色、会规载体及文字、圣女德肋撒的左右位置、悬挂方式与照明。Vincenzo Ruffo刊载的书信和编辑注释另将作品委托者识别为D.a Maria Ruffo；该委托关系登记在作品卡，本事件不据此说她亲自向Guercino提出图像问题。作品可与墨西拿圣额我略堂的记录相连，后来毁于1908年；询问、创作和作品毁失仍是不同事件节点。（S1–S3）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5775,
+                "quote": "**中文：** 1665年，圭尔奇诺收到为西西里修院创作祭坛画的题材、尺寸和人物指示后，继续追问圣母衣色、会规载体及文字、圣女德肋撒的左右位置、悬挂方式与照明。Vincenzo Ruffo刊载的书信和编辑注释另将作品委托者识别为D.a Maria Ruffo；该委托关系登记在作品卡，本事件不据此说她亲自向Guercino提出图像问题。作品可与墨西拿圣额我略堂的记录相连，后来毁于1908年；询问、创作和作品毁失仍是不同事件节点。（S1–S3）"
+              }
+            },
+            {
+              "kind": "text",
+              "text": "**English:** In 1665, after receiving the subject, dimensions and principal figures for a Sicilian monastic altarpiece, Guercino asked about the Virgin's colours, the physical form and wording of the rule, Teresa's placement, the hanging and the lighting. Vincenzo Ruffo’s publication of the correspondence and editorial notes identifies D.a Maria Ruffo as the commissioner; that formal relationship is recorded on the work card and does not make her the person who asked Guercino about the iconographic details. The negotiation can be linked to the recorded altarpiece at San Gregorio in Messina, destroyed in 1908; inquiry, production and destruction remain separate events. (S1–S3)",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5777,
+                "quote": "**English:** In 1665, after receiving the subject, dimensions and principal figures for a Sicilian monastic altarpiece, Guercino asked about the Virgin's colours, the physical form and wording of the rule, Teresa's placement, the hanging and the lighting. Vincenzo Ruffo’s publication of the correspondence and editorial notes identifies D.a Maria Ruffo as the commissioner; that formal relationship is recorded on the work card and does not make her the person who asked Guercino about the iconographic details. The negotiation can be linked to the recorded altarpiece at San Gregorio in Messina, destroyed in 1908; inquiry, production and destruction remain separate events. (S1–S3)"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "事件字段",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5779,
+            "quote": "### 事件字段"
+          },
+          "items": [
+            {
+              "kind": "table_row",
+              "cells": [
+                "项目",
+                "内容",
+                "依据"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5781,
+                "quote": "| 项目 | 内容 | 依据 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "名称性质",
+                "本项目对协商行为的描述性名称，不是档案正式题名",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5783,
+                "quote": "| 名称性质 | 本项目对协商行为的描述性名称，不是档案正式题名 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "时间",
+                "1665；月日及问答轮次未见",
+                "S1、S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5784,
+                "quote": "| 时间 | 1665；月日及问答轮次未见 | S1、S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "提问者",
+                "Giovanni Francesco Barbieri，通称Guercino",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5785,
+                "quote": "| 提问者 | Giovanni Francesco Barbieri，通称Guercino | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "委托方",
+                "D.a Maria Ruffo（修女，Don Antonio Ruffo侄女）；为圣额我略修院订画；其法人规范名未定",
+                "S3；第一章只写西西里修院"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5786,
+                "quote": "| 委托方 | D.a Maria Ruffo（修女，Don Antonio Ruffo侄女）；为圣额我略修院订画；其法人规范名未定 | S3；第一章只写西西里修院 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "目的地",
+                "Messina，Chiesa di S. Gregorio；作为作品末知地点，不等于信件发收地点",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5787,
+                "quote": "| 目的地 | Messina，Chiesa di S. Gregorio；作为作品末知地点，不等于信件发收地点 | S2 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "已给要求",
+                "画幅尺寸；Madonna del Carmine与圣婴、Teresa、Joseph、John the Baptist等全身等大人物和上部天使",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5788,
+                "quote": "| 已给要求 | 画幅尺寸；Madonna del Carmine与圣婴、Teresa、Joseph、John the Baptist等全身等大人物和上部天使 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "追问内容",
+                "圣母红衣蓝披风或黑会衣白披风；会规是书或卷轴及其文字；Teresa左右位置；悬挂与照明",
+                "S1"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5789,
+                "quote": "| 追问内容 | 圣母红衣蓝披风或黑会衣白披风；会规是书或卷轴及其文字；Teresa左右位置；悬挂与照明 | S1 |"
+              }
+            },
+            {
+              "kind": "table_row",
+              "cells": [
+                "事件结果",
+                "Zeri记录存在1665年对应作品并记1908年毁失；尚未取得委托方逐项答复或完成日期",
+                "S2"
+              ],
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5790,
+                "quote": "| 事件结果 | Zeri记录存在1665年对应作品并记1908年毁失；尚未取得委托方逐项答复或完成日期 | S2 |"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "过程与证据边界",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5792,
+            "quote": "### 过程与证据边界"
+          },
+          "items": [
+            {
+              "kind": "text",
+              "text": "第一章给出的要求已经比通常合同详细，但画家仍主动要求进一步说明，故本事件可作为题材与图像志协商的个案。Zeri目录所列完整题名包含Saint Albert of Jerusalem，而第一章转述列Saint John the Baptist；这可能反映对象识别、图像描述或文献口径差异，未见作品实物，不能自行改写一方。Zeri的“1908年毁坏”说明无法以现存原作核对最后构图；目录引用Salerno 1988，本轮只核书目，未读该页。（S1–3）",
+              "source_ref": {
+                "path": "知识元分析/PNP-KU/examples.md",
+                "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+                "line": 5794,
+                "quote": "第一章给出的要求已经比通常合同详细，但画家仍主动要求进一步说明，故本事件可作为题材与图像志协商的个案。Zeri目录所列完整题名包含Saint Albert of Jerusalem，而第一章转述列Saint John the Baptist；这可能反映对象识别、图像描述或文献口径差异，未见作品实物，不能自行改写一方。Zeri的“1908年毁坏”说明无法以现存原作核对最后构图；目录引用Salerno 1988，本轮只核书目，未读该页。（S1–3）"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "关系与证据",
+          "heading_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5796,
+            "quote": "## 关系与证据"
+          },
+          "items": []
+        }
+      ],
+      "bold_fields": [],
+      "backtick_fields": [],
+      "content_labels": [
+        {
+          "label": "项目",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5781,
+            "quote": "| 项目 | 内容 | 依据 |"
+          }
+        },
+        {
+          "label": "名称性质",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5783,
+            "quote": "| 名称性质 | 本项目对协商行为的描述性名称，不是档案正式题名 | S1 |"
+          }
+        },
+        {
+          "label": "时间",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5784,
+            "quote": "| 时间 | 1665；月日及问答轮次未见 | S1、S2 |"
+          }
+        },
+        {
+          "label": "提问者",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5785,
+            "quote": "| 提问者 | Giovanni Francesco Barbieri，通称Guercino | S1 |"
+          }
+        },
+        {
+          "label": "委托方",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5786,
+            "quote": "| 委托方 | D.a Maria Ruffo（修女，Don Antonio Ruffo侄女）；为圣额我略修院订画；其法人规范名未定 | S3；第一章只写西西里修院 |"
+          }
+        },
+        {
+          "label": "目的地",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5787,
+            "quote": "| 目的地 | Messina，Chiesa di S. Gregorio；作为作品末知地点，不等于信件发收地点 | S2 |"
+          }
+        },
+        {
+          "label": "已给要求",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5788,
+            "quote": "| 已给要求 | 画幅尺寸；Madonna del Carmine与圣婴、Teresa、Joseph、John the Baptist等全身等大人物和上部天使 | S1 |"
+          }
+        },
+        {
+          "label": "追问内容",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5789,
+            "quote": "| 追问内容 | 圣母红衣蓝披风或黑会衣白披风；会规是书或卷轴及其文字；Teresa左右位置；悬挂与照明 | S1 |"
+          }
+        },
+        {
+          "label": "事件结果",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5790,
+            "quote": "| 事件结果 | Zeri记录存在1665年对应作品并记1908年毁失；尚未取得委托方逐项答复或完成日期 | S2 |"
+          }
+        }
+      ]
+    },
+    "relation": {
+      "records": [
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 参与者（`has_participant`）",
+          "target_text": "[乔万尼·弗朗切斯科·巴尔比耶里（Giovanni Francesco Barbieri）](../persons/guercino.md)",
+          "target_links": [
+            {
+              "text": "乔万尼·弗朗切斯科·巴尔比耶里（Giovanni Francesco Barbieri）",
+              "path_raw": "../persons/guercino.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "Guercino 主动询问具体图像细节；时间：1665；角色：图像细节询问者；范围：只确认提出询问；证据：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 295–307; print pp. 9",
+          "predicate_candidates": [
+            "has_participant"
+          ],
+          "controlled_vocab_hit": [],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [
+            "has_participant"
+          ],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5801,
+            "quote": "| → 参与者（`has_participant`） | [乔万尼·弗朗切斯科·巴尔比耶里（Giovanni Francesco Barbieri）](../persons/guercino.md) | Guercino 主动询问具体图像细节；时间：1665；角色：图像细节询问者；范围：只确认提出询问；证据：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 295–307; print pp. 9 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 所涉对象（`has_subject`）",
+          "target_text": "[圭尔奇诺《圣德肋撒从加尔默罗圣母领受会衣》（Guercino’s Saint Teresa Receiving the Habit from Our Lady of Mount Carmel）](../works/guercino-sicilian-altarpiece-1665.md)",
+          "target_links": [
+            {
+              "text": "圭尔奇诺《圣德肋撒从加尔默罗圣母领受会衣》（Guercino’s Saint Teresa Receiving the Habit from Our Lady of Mount Carmel）",
+              "path_raw": "../works/guercino-sicilian-altarpiece-1665.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "询问对象为西西里修道院祭坛画方案；非完成证明；时间：1665；角色：所询问的祭坛画方案；范围：图像细节方案；不证明作品完成；证据：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 295–307; print pp. 9",
+          "predicate_candidates": [
+            "has_subject"
+          ],
+          "controlled_vocab_hit": [
+            "has_subject"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5802,
+            "quote": "| → 所涉对象（`has_subject`） | [圭尔奇诺《圣德肋撒从加尔默罗圣母领受会衣》（Guercino’s Saint Teresa Receiving the Habit from Our Lady of Mount Carmel）](../works/guercino-sicilian-altarpiece-1665.md) | 询问对象为西西里修道院祭坛画方案；非完成证明；时间：1665；角色：所询问的祭坛画方案；范围：图像细节方案；不证明作品完成；证据：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 295–307; print pp. 9 |"
+          }
+        },
+        {
+          "direction_marker_observed": "→",
+          "relation_text": "→ 采用程序（`uses_procedure`）",
+          "target_text": "[题材与图像志协商（Consultation over subjects and iconography）](../procedures/iconographic-consultation.md)",
+          "target_links": [
+            {
+              "text": "题材与图像志协商（Consultation over subjects and iconography）",
+              "path_raw": "../procedures/iconographic-consultation.md"
+            }
+          ],
+          "target_local_asset": false,
+          "target_path_note": "原项目相对链接，仅作原文记录；不冒充本知识库可访问资产",
+          "evidence_text": "询问衣色、会规载体、人物方位和照明是具体协商行为；证据：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 295–307; print pp. 9",
+          "predicate_candidates": [
+            "uses_procedure"
+          ],
+          "controlled_vocab_hit": [
+            "uses_procedure"
+          ],
+          "legacy_vocab_hit": [],
+          "uncontrolled_candidates": [],
+          "status": "pending_agent_review",
+          "status_note": "脚本不判方向、不判关系成立、不自动建边（手册 L202 / L714 / relation-types.md 二）",
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5803,
+            "quote": "| → 采用程序（`uses_procedure`） | [题材与图像志协商（Consultation over subjects and iconography）](../procedures/iconographic-consultation.md) | 询问衣色、会规载体、人物方位和照明是具体协商行为；证据：[来源](../../../02-sources/02-Markdown/01_CHP-1.md)；haskell-1980-rev-ed；lines 295–307; print pp. 9 |"
+          }
+        }
+      ],
+      "count": 3,
+      "section_notes": [],
+      "frontmatter_relation_keys": [
+        {
+          "name": "relations",
+          "value": null,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5718,
+            "quote": "relations:"
+          }
+        }
+      ],
+      "frontmatter_relation_observations": []
+    },
+    "evidence": {
+      "source_records": [
+        {
+          "raw_key": "location",
+          "value": "第一章；印刷页 9；OCR L295–307",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5724,
+            "quote": "  location: 第一章；印刷页 9；OCR L295–307"
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "在既定题材和尺寸之外追问衣色、会规载体、人物左右及照明，说明画家会主动要求更具体的指示。",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5725,
+            "quote": "  sentence_summary: 在既定题材和尺寸之外追问衣色、会规载体、人物左右及照明，说明画家会主动要求更具体的指示。"
+          }
+        },
+        {
+          "raw_key": "evidence_ref",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5726,
+            "quote": "  evidence_ref:"
+          }
+        },
+        {
+          "raw_key": "doc_id",
+          "value": "patrons-and-painters",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5727,
+            "quote": "    doc_id: patrons-and-painters"
+          }
+        },
+        {
+          "raw_key": "source_file",
+          "value": "02-sources/02-Markdown/01_CHP-1.md",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5728,
+            "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "lines 295–307; print pp. 9",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5729,
+            "quote": "    source_span: lines 295–307; print pp. 9"
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5730,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"lines 295–307\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5731,
+            "quote": "  - source_span: \"lines 295–307\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "|2-",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5732,
+            "quote": "    text: |2-"
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"对象、题材、作者、年代、末知地点、状态、书目及照片记录全文\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5747,
+            "quote": "  location: \"对象、题材、作者、年代、末知地点、状态、书目及照片记录全文\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"目录将1665年作品定位到Messina的Chiesa di S. Gregorio，记其1908年毁坏，并据Salerno 1988归属Guercino。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5748,
+            "quote": "  sentence_summary: \"目录将1665年作品定位到Messina的Chiesa di S. Gregorio，记其1908年毁坏，并据Salerno 1988归属Guercino。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"仅由Zeri目录核得书目记录；原书未读\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5750,
+            "quote": "  location: \"仅由Zeri目录核得书目记录；原书未读\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"作品归属与目录编号的参考入口，不作为已读正文证据。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5751,
+            "quote": "  sentence_summary: \"作品归属与目录编号的参考入口，不作为已读正文证据。\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"印刷页110–111；1664年书信及编辑注释；Internet Archive OCR lines 7976–8023、8073–8092。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5754,
+            "quote": "  location: \"印刷页110–111；1664年书信及编辑注释；Internet Archive OCR lines 7976–8023、8073–8092。\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"刊载书信及编辑注释将委托者识别为Don Antonio Ruffo的侄女D.a Maria Ruffo、修女；不证明她亲自参与1665年画家的细节询问。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5756,
+            "quote": "  sentence_summary: \"刊载书信及编辑注释将委托者识别为Don Antonio Ruffo的侄女D.a Maria Ruffo、修女；不证明她亲自参与1665年画家的细节询问。\""
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5757,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"印刷页110；编辑注释；Internet Archive OCR lines 8091–8092\"",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5758,
+            "quote": "    - source_span: \"印刷页110；编辑注释；Internet Archive OCR lines 8091–8092\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "\"Dalle lettere del Guercino sorge indubitatamente che il quadro di S. Teresa fu commissionato da D.a Maria Ruffo nipote di don Antonio, la quale era monaca.\"",
+          "parent_hint": "sources",
+          "indent": 6,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5759,
+            "quote": "      text: \"Dalle lettere del Guercino sorge indubitatamente che il quadro di S. Teresa fu commissionato da D.a Maria Ruffo nipote di don Antonio, la quale era monaca.\""
+          }
+        },
+        {
+          "raw_key": "location",
+          "value": "\"印刷页110–111；1664年书信及编辑注释；Internet Archive OCR lines 7976–8023、8073–8092。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5762,
+            "quote": "  location: \"印刷页110–111；1664年书信及编辑注释；Internet Archive OCR lines 7976–8023、8073–8092。\""
+          }
+        },
+        {
+          "raw_key": "sentence_summary",
+          "value": "\"将委托者确认为Don Antonio Ruffo的侄女D.a Maria Ruffo、修女；未证明其亲自参与画家对图像细节的询问。\"",
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5764,
+            "quote": "  sentence_summary: \"将委托者确认为Don Antonio Ruffo的侄女D.a Maria Ruffo、修女；未证明其亲自参与画家对图像细节的询问。\""
+          }
+        },
+        {
+          "raw_key": "original_quotes",
+          "value": null,
+          "parent_hint": "sources",
+          "indent": 2,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5765,
+            "quote": "  original_quotes:"
+          }
+        },
+        {
+          "raw_key": "source_span",
+          "value": "\"印刷页110；编辑注释；Internet Archive OCR lines 8091–8092\"",
+          "parent_hint": "sources",
+          "indent": 4,
+          "is_list_item": true,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5766,
+            "quote": "    - source_span: \"印刷页110；编辑注释；Internet Archive OCR lines 8091–8092\""
+          }
+        },
+        {
+          "raw_key": "text",
+          "value": "\"Dalle lettere del Guercino sorge indubitatamente che il quadro di S. Teresa fu commissionato da D.a Maria Ruffo nipote di don Antonio, la quale era monaca.\"",
+          "parent_hint": "sources",
+          "indent": 6,
+          "is_list_item": false,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5767,
+            "quote": "      text: \"Dalle lettere del Guercino sorge indubitatamente che il quadro di S. Teresa fu commissionato da D.a Maria Ruffo nipote di don Antonio, la quale era monaca.\""
+          }
+        }
+      ],
+      "source_record_count": 23,
+      "continuation_lines": [
+        {
+          "line": 5719,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5719,
+            "quote": "  - {\"relation_type\":\"has_participant\",\"target\":\"persons/guercino.md\",\"note\":\"Guercino 主动询问具体图像细节。\",\"evidence_ref\":{\"doc_id\":\"patrons-and-painters\",\"source_file\":\"02-sources/02-Markdown/01_CHP-1.md\",\"source_span\":\"lines 295–307; print pp. 9\"},\"review_status\":\"evidence_backed_relation\",\"relation_source\":\"explicit\",\"bidirectional_required\":false,\"time\":\"1665\",\"role\":\"图像细节询问者\",\"scope\":\"只确认提出询问\"}"
+          }
+        },
+        {
+          "line": 5720,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5720,
+            "quote": "  - {\"relation_type\":\"has_subject\",\"target\":\"works/guercino-sicilian-altarpiece-1665.md\",\"note\":\"询问对象为西西里修道院祭坛画方案；非完成证明。\",\"evidence_ref\":{\"doc_id\":\"patrons-and-painters\",\"source_file\":\"02-sources/02-Markdown/01_CHP-1.md\",\"source_span\":\"lines 295–307; print pp. 9\"},\"review_status\":\"evidence_backed_relation\",\"relation_source\":\"explicit\",\"bidirectional_required\":false,\"time\":\"1665\",\"role\":\"所询问的祭坛画方案\",\"scope\":\"图像细节方案；不证明作品完成\"}"
+          }
+        },
+        {
+          "line": 5721,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5721,
+            "quote": "  - {\"relation_type\":\"uses_procedure\",\"target\":\"procedures/iconographic-consultation.md\",\"note\":\"询问衣色、会规载体、人物方位和照明是具体协商行为。\",\"evidence_ref\":{\"doc_id\":\"patrons-and-painters\",\"source_file\":\"02-sources/02-Markdown/01_CHP-1.md\",\"source_span\":\"lines 295–307; print pp. 9\"},\"review_status\":\"evidence_backed_relation\",\"relation_source\":\"explicit\",\"bidirectional_required\":false}"
+          }
+        },
+        {
+          "line": 5733,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5733,
+            "quote": "      painter. Thus, in 1665, when Guercino was required to paint an altarpiece fora monas­"
+          }
+        },
+        {
+          "line": 5734,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5734,
+            "quote": "      tery in Sicily, he was given the measurements and told that the figures were to include"
+          }
+        },
+        {
+          "line": 5735,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5735,
+            "quote": "      the ‘Madonna de Carmine with the Child in Her arms, St Teresa receiving the habit"
+          }
+        },
+        {
+          "line": 5736,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5736,
+            "quote": "      from the Virgin and the rules of the Order from the Child, St Joseph and St John the"
+          }
+        },
+        {
+          "line": 5737,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5737,
+            "quote": "      Baptist; these figures must be shown entire and life-size and the top part of the picture"
+          }
+        },
+        {
+          "line": 5738,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5738,
+            "quote": "      must be beautified with frolicking angels.’ Not satisfied with such instructions (which"
+          }
+        },
+        {
+          "line": 5739,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5739,
+            "quote": "      in fact were more specific than usual), he wrote to ask whether the Madonna del"
+          }
+        },
+        {
+          "line": 5740,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5740,
+            "quote": "      Carmine ‘is to be clothed in red with a blue cloak following church custom or whether"
+          }
+        },
+        {
+          "line": 5741,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5741,
+            "quote": "      she should be in a black habit with a white cloak. Should the rules of the Order which"
+          }
+        },
+        {
+          "line": 5742,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5742,
+            "quote": "      the Child is handing to the Saint be in the form of a book or a scroll? In that case what"
+          }
+        },
+        {
+          "line": 5743,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5743,
+            "quote": "      words should be written on it to explain the mystery? Further, should St Teresa go on"
+          }
+        },
+        {
+          "line": 5744,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5744,
+            "quote": "      the left or on the right?’ He also wanted to know how the picture was to be hung and"
+          }
+        },
+        {
+          "line": 5745,
+          "source_ref": {
+            "path": "知识元分析/PNP-KU/examples.md",
+            "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+            "line": 5745,
+            "quote": "      what the lighting would be like.3"
+          }
+        }
+      ],
+      "figure_observations": [],
+      "figure_observation_count": 0,
+      "figure_note": "字面匹配到的图号/图注/图版/image_assets 字样；可能含非图示语境（如书目题名中的「插图」类词已排除「插图者」），仍需 Agent 语义复核。仅观测，不造图、不造路径、不新增类型、不视为图示资产。",
+      "origin_fingerprint_ref": {
+        "path": "知识元分析/PNP-KU/examples.md",
+        "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+        "line": 5708,
+        "quote": "原文件 SHA-256：`524623f594bbb14385cc439d21f723728493aab046915fc19e74e0870b5dbe7f`"
+      },
+      "origin_fingerprint_note": "examples.md L3 明写「指纹不代表事实已核验」；此处只回读原文，不作核验结论。"
+    }
+  },
+  "field_alignment": {
+    "per_system": {
+      "kds-15": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "info-ku-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "pnp-9": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      },
+      "wf-v4.0-8": {
+        "hit": [
+          "created",
+          "evidence_status",
+          "name_en",
+          "title",
+          "type",
+          "updated"
+        ],
+        "hit_count": 6,
+        "not_registered": [],
+        "not_registered_count": 0
+      }
+    },
+    "unregistered_in_all_systems": [],
+    "content_labels_observed_not_mapped": [
+      {
+        "label": "项目",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5781,
+          "quote": "| 项目 | 内容 | 依据 |"
+        }
+      },
+      {
+        "label": "名称性质",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5783,
+          "quote": "| 名称性质 | 本项目对协商行为的描述性名称，不是档案正式题名 | S1 |"
+        }
+      },
+      {
+        "label": "时间",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5784,
+          "quote": "| 时间 | 1665；月日及问答轮次未见 | S1、S2 |"
+        }
+      },
+      {
+        "label": "提问者",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5785,
+          "quote": "| 提问者 | Giovanni Francesco Barbieri，通称Guercino | S1 |"
+        }
+      },
+      {
+        "label": "委托方",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5786,
+          "quote": "| 委托方 | D.a Maria Ruffo（修女，Don Antonio Ruffo侄女）；为圣额我略修院订画；其法人规范名未定 | S3；第一章只写西西里修院 |"
+        }
+      },
+      {
+        "label": "目的地",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5787,
+          "quote": "| 目的地 | Messina，Chiesa di S. Gregorio；作为作品末知地点，不等于信件发收地点 | S2 |"
+        }
+      },
+      {
+        "label": "已给要求",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5788,
+          "quote": "| 已给要求 | 画幅尺寸；Madonna del Carmine与圣婴、Teresa、Joseph、John the Baptist等全身等大人物和上部天使 | S1 |"
+        }
+      },
+      {
+        "label": "追问内容",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5789,
+          "quote": "| 追问内容 | 圣母红衣蓝披风或黑会衣白披风；会规是书或卷轴及其文字；Teresa左右位置；悬挂与照明 | S1 |"
+        }
+      },
+      {
+        "label": "事件结果",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5790,
+          "quote": "| 事件结果 | Zeri记录存在1665年对应作品并记1908年毁失；尚未取得委托方逐项答复或完成日期 | S2 |"
+        }
+      }
+    ],
+    "filename_tokens_excluded": [],
+    "nested_key_observations": {
+      "basis": "源稿 frontmatter 只写出短键（如 citation / doc_id），未写出完整路径。下列路径是第一步 FieldSpec.name 中真实存在、且以该短键结尾的条目，属候选对应；不裁决、不推断路径、不写回卡字段。",
+      "noise_handling": "多行引文文本含 'Word:' 形式，机械解析无法与 YAML 键区分。首字母大写 token 已排除并计入 capitalized_tokens_excluded；candidate_registered_paths 为空的短键标为 no_registered_path_candidates。两类都需 Agent 复核，不进缺口池、不据此认定字段缺口。",
+      "capitalized_tokens_excluded_count": 0,
+      "capitalized_tokens_excluded_sample": [],
+      "full_refs_location": "全部原文行见 layers.evidence.source_records；此处 sample_refs 仅抽样 2 条以控制体积。",
+      "keys": [
+        {
+          "raw_key": "accessed",
+          "occurrences": 2,
+          "candidate_registered_paths": [],
+          "has_registered_path_candidate": false,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5755,
+              "quote": "  accessed: 2026-09-25"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5763,
+              "quote": "  accessed: 2026-09-25"
+            }
+          ]
+        },
+        {
+          "raw_key": "doc_id",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "doc_id",
+            "sources[].evidence_ref.doc_id"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5727,
+              "quote": "    doc_id: patrons-and-painters"
+            }
+          ]
+        },
+        {
+          "raw_key": "evidence_ref",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "relations[].evidence_ref",
+            "sources[].evidence_ref"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5726,
+              "quote": "  evidence_ref:"
+            }
+          ]
+        },
+        {
+          "raw_key": "location",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "location",
+            "sources[].location"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5724,
+              "quote": "  location: 第一章；印刷页 9；OCR L295–307"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5747,
+              "quote": "  location: \"对象、题材、作者、年代、末知地点、状态、书目及照片记录全文\""
+            }
+          ]
+        },
+        {
+          "raw_key": "original_quotes",
+          "occurrences": 3,
+          "candidate_registered_paths": [
+            "sources[].original_quotes"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5730,
+              "quote": "  original_quotes:"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5757,
+              "quote": "  original_quotes:"
+            }
+          ]
+        },
+        {
+          "raw_key": "sentence_summary",
+          "occurrences": 5,
+          "candidate_registered_paths": [
+            "sources[].sentence_summary"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5725,
+              "quote": "  sentence_summary: 在既定题材和尺寸之外追问衣色、会规载体、人物左右及照明，说明画家会主动要求更具体的指示。"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5748,
+              "quote": "  sentence_summary: \"目录将1665年作品定位到Messina的Chiesa di S. Gregorio，记其1908年毁坏，并据Salerno 1988归属Guercino。\""
+            }
+          ]
+        },
+        {
+          "raw_key": "source_file",
+          "occurrences": 1,
+          "candidate_registered_paths": [
+            "source_file",
+            "sources[].evidence_ref.source_file"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5728,
+              "quote": "    source_file: 02-sources/02-Markdown/01_CHP-1.md"
+            }
+          ]
+        },
+        {
+          "raw_key": "source_span",
+          "occurrences": 4,
+          "candidate_registered_paths": [
+            "source_span",
+            "sources[].evidence_ref.source_span",
+            "sources[].original_quotes[].source_span"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5729,
+              "quote": "    source_span: lines 295–307; print pp. 9"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5731,
+              "quote": "  - source_span: \"lines 295–307\""
+            }
+          ]
+        },
+        {
+          "raw_key": "text",
+          "occurrences": 3,
+          "candidate_registered_paths": [
+            "sources[].original_quotes[].text"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5732,
+              "quote": "    text: |2-"
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5759,
+              "quote": "      text: \"Dalle lettere del Guercino sorge indubitatamente che il quadro di S. Teresa fu commissionato da D.a Maria Ruffo nipote di don Antonio, la quale era monaca.\""
+            }
+          ]
+        },
+        {
+          "raw_key": "url",
+          "occurrences": 2,
+          "candidate_registered_paths": [
+            "sources[].url"
+          ],
+          "has_registered_path_candidate": true,
+          "sample_refs": [
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5753,
+              "quote": "  url: \"https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1343998074095_5_-_Vincenzo_Ruffo_p._95.pdf\""
+            },
+            {
+              "path": "知识元分析/PNP-KU/examples.md",
+              "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+              "line": 5761,
+              "quote": "  url: \"https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1343998074095_5_-_Vincenzo_Ruffo_p._95.pdf\""
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stated_field_names": [
+    "created",
+    "evidence_status",
+    "name_en",
+    "title",
+    "type",
+    "updated"
+  ],
+  "ledger_entry": {
+    "unit_id": "ex-01-event-L5710-5805",
+    "mode": "selftest",
+    "observed_source_status": [
+      {
+        "name": "evidence_status",
+        "value": "source_backed",
+        "source_ref": {
+          "path": "知识元分析/PNP-KU/examples.md",
+          "sha256": "f367ca5396529af34fe167efc683c37956acb8f714b5cf651efe5f0c8bed0a8a",
+          "line": 5717,
+          "quote": "evidence_status: source_backed"
+        }
+      }
+    ],
+    "my_agent_decision": "pending",
+    "decision_basis": "脚本不判准入（手册 L202）；active_system_id 未选定；pending 不得当作 admit（L713、L861）。",
+    "not_a_formal_card": true,
+    "mention_table": null
+  },
+  "source_refs_count": 105
+}

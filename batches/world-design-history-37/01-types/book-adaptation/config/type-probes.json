@@ -1,0 +1,117 @@
+{
+  "config_version": "1.0",
+  "purpose": "第一步（重做）类型适配的探测配置。types 的 label/question/admission_test 不在此手写，运行时从手册 4.1 表逐字抽取；本文件只放『在真实章节中如何找候选』的确定性探针。",
+  "no_fabrication_rule": "probe 只是定位手段，命中只产生『候选锚点』，不等于该对象已判为该类型；语义判定留待 Agent。命中行必须逐字回磁盘复现。",
+  "rule_documents": [
+    {
+      "path": "知识库/知识蒸馏系统搭建手册(1).md",
+      "role": "type_and_field_authority",
+      "sections": {
+        "types": "### 4.1 十五类",
+        "metadata_fields": "### 5.2 元数据（14 项，全局统一）",
+        "content_sections": "### 5.3 内容五节",
+        "field_rules": "### 5.4 字段确定的四条方法",
+        "type_fields": "### 5.5 类型专有字段",
+        "value_forms": "### 5.6 值的形式"
+      }
+    }
+  ],
+  "corpus_root": "../../世界设计史",
+  "corpus_glob": {
+    "chapter_text": "世界设计史*_解析结果/*/full.md",
+    "chapter_pdf": "世界设计史*_章节切分/*.pdf",
+    "analysis_report": "分析报告/世界设计史*/*_分析.md"
+  },
+  "probes": [
+    {
+      "type_label": "人物",
+      "probe_id": "P-person",
+      "patterns": ["（[A-Z][A-Za-z\\- ]+）", "\\([A-Z][A-Za-z\\- ]+\\)"],
+      "note": "括注相似英文名的人名候选；仅定位，不判定。"
+    },
+    {
+      "type_label": "文明",
+      "probe_id": "P-civilization",
+      "patterns": ["文明"],
+      "note": "『文明』字面出现；手册判定测试为已进入国家阶段的最大社会文化单位。"
+    },
+    {
+      "type_label": "文化",
+      "probe_id": "P-culture",
+      "patterns": ["文化"],
+      "note": "『文化』字面出现；手册判定测试为弥散共享的实践／形态／传统／运动。"
+    },
+    {
+      "type_label": "地点",
+      "probe_id": "P-place",
+      "patterns": ["在[^，。；]{1,20}(流域|地区|平原|半岛|河畔|附近|北部|南部|西部|东部)"],
+      "note": "可说『在……之内』的地理表达候选。"
+    },
+    {
+      "type_label": "建筑",
+      "probe_id": "P-building",
+      "patterns": ["(神庙|金字塔|陵墓|方尖碑|房屋|拱门|教堂|宫殿|住房|民居|住宅|城址|城邦)"],
+      "note": "被建造、不可移动、可进入的实体候选。"
+    },
+    {
+      "type_label": "作品",
+      "probe_id": "P-work",
+      "patterns": ["(陶器|彩陶|碗|印章|石棺|战船|家具|椅子|折椅|王座|金币|硬币|犁|陶轮|青铜器|鼎|簋|卷轴|器物)"],
+      "note": "被制作、可移动、可观看／触摸的实物候选。"
+    },
+    {
+      "type_label": "出版物",
+      "probe_id": "P-publication",
+      "patterns": ["《[^》]{1,30}》"],
+      "note": "书名号内的刊行物候选；含《死亡之书》《考工记》等。"
+    },
+    {
+      "type_label": "术语",
+      "probe_id": "P-term",
+      "patterns": ["(术语|文字系统|楔形文字|象形文字|字母系统|纸莎草纸|范铸法|线形文字|语标文字)"],
+      "note": "可下定义、指向具体词的候选。"
+    },
+    {
+      "type_label": "观念",
+      "probe_id": "P-concept",
+      "patterns": ["(观念|思想|理念|象征|权力|身份|秩序|信仰|来世)"],
+      "note": "需一个以上术语才能说清的思想整体候选；语义判定留给 Agent。"
+    },
+    {
+      "type_label": "事件",
+      "probe_id": "P-event",
+      "patterns": ["(战争|战役|博览会|革命|征服|起义|危机|发现)"],
+      "note": "一次性、有起止时间与参与者的候选。"
+    },
+    {
+      "type_label": "工序",
+      "probe_id": "P-process",
+      "patterns": ["(工序|制陶|上釉|范铸|冶铁|锻造|雕刻|印染|加工|酿造|纺织)"],
+      "note": "可重复、有角色与步骤的候选。"
+    },
+    {
+      "type_label": "家族",
+      "probe_id": "P-family",
+      "patterns": ["(家族|王室|王朝)"],
+      "note": "血缘／婚姻／收养群体；书里多为王朝语境，语义判定留 Agent。"
+    },
+    {
+      "type_label": "机构",
+      "probe_id": "P-institution",
+      "patterns": ["(工坊|学院|学派|官僚机构|政府|大学|作坊)"],
+      "note": "章程／职务／加入程序组织；语义判定留 Agent。"
+    },
+    {
+      "type_label": "政治主体",
+      "probe_id": "P-polity",
+      "patterns": ["(王国|帝国|城邦|王朝|国家|政府)"],
+      "note": "可立法／征税／司法／外交／行政强制的实体候选。"
+    },
+    {
+      "type_label": "档案",
+      "probe_id": "P-archive",
+      "patterns": ["(泥板文书|文书|铭文|卜辞|档案|契约)"],
+      "note": "文献形态候选；本批多为已刊考古材料，是否算未刊档案待 Agent 判定。"
+    }
+  ]
+}

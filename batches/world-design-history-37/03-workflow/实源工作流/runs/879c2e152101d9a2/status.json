@@ -1,0 +1,20 @@
+{
+  "articles": 20,
+  "chapters": 0,
+  "segments": 339,
+  "lines": 7942,
+  "existing_units": 56,
+  "linked_claims": 111,
+  "candidate_relations": 11,
+  "pending_dispositions": 4,
+  "segments_with_records": 52,
+  "reviewed_segments": 2,
+  "caption_observations": 366,
+  "located_image_references": 0,
+  "unresolved_image_references": 161,
+  "bad_references": 0,
+  "expired_reviews": 0,
+  "page_fallback": 135,
+  "heading_checks": 0,
+  "relation_groups_for_review": 1
+}

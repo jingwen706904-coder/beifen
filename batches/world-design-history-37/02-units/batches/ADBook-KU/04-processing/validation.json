@@ -1,0 +1,12 @@
+{
+ "status": "PASS",
+ "checked": {
+  "units": 29,
+  "cites": 89,
+  "cards": 29,
+  "evidence_rows": 89
+ },
+ "errors": [],
+ "warnings": [],
+ "note": "机械校验：复现行号与引文；不判断陈述是否公允、是否该建卡、类型是否最优。"
+}

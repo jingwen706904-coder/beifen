@@ -1,0 +1,5266 @@
+{
+ "chapter": "ch34",
+ "label": "第34章 亚洲：印度、缅甸及其他地区",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第34章 亚洲：印度、缅甸及其他地区/full.md",
+ "source_sha256": "dccf3342975f746b8a300ae94a3e45f28a6154851ce138dd267b741ea15ab898",
+ "read_mode": "逐小节精读：每小节逐段读完，收「有名字且有陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；不收无陈述的名单，不补原文没有的类型、谓词与图注。",
+ "sections": [
+  {
+   "sid": "ch34-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    10
+   ],
+   "read": {
+    "paragraphs_read": 3,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s01-u01",
+     "name": "甘地（Gandhi）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：提出以自给自足方式过简单生活的建议，并反对机器。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "因甘地（Gandhi）提出以自给自足方式过简单生活的建议"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u02",
+     "name": "抵制英国货运动（Swadeshi Movement）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有明确发生地（孟加拉）与目标的历史运动，原文称其短暂且扩大了对英国货自由的渴望。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "在孟加拉开展的“抵制英国货运动”(Swadeshi Movement)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u03",
+     "name": "自治（Swaraj）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的目标：经济自给自足并政治上对抗英国，原文明确称其为甘地提出的目标。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "甘地提出的“自治”(Swaraj)目标的前期准备"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u04",
+     "name": "E. B. 哈弗尔（E. B. Havell)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与库马拉斯瓦米共同提出手工浪漫主义主张。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "E. B. 哈弗尔（E. B. Havell)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u05",
+     "name": "阿南达·库马拉斯瓦米（Ananda Coomaraswamy）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：手工浪漫主义的提出者之一。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "阿南达·库马拉斯瓦米（Ananda Coomaraswamy）的手工浪漫主义"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u06",
+     "name": "阿尔弗雷德·查特顿(AlfredChatterton）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：提出小型公司主张。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "阿尔弗雷德·查特顿(AlfredChatterton）的小型公司主张"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u07",
+     "name": "香港地区",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：英国统治期间创业历史延续的例外地区。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "香港地区是一个例外，悠久的创业历史"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u08",
+     "name": "月份牌（Calendar posters）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的印刷品，由中国内地创造并分布于香港华人社区。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "中国内地创造的月份牌（Calendar posters）分布于香港的华人社区"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u09",
+     "name": "胡文虎（AwBoon Haw）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：缅甸企业家，发明虎标万金油并在华人中获利。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "发明虎标万金油的缅甸企业家胡文虎（AwBoon Haw）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s01-u10",
+     "name": "虎标万金油",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看／销售的药物产品，由胡文虎发明。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "发明虎标万金油的缅甸企业家"
+      },
+      {
+       "line": 9,
+       "quote": "在华人中获得了利益"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s01-r01",
+     "subject_uid": "ch34-s01-u02",
+     "predicate": "predecessor_of",
+     "object_uid": "ch34-s01-u03",
+     "direction_basis": "原文称抵制英国货运动是甘地自治目标的「前期准备」，前者在时间上在先。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "甘地提出的“自治”(Swaraj)目标的前期准备"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s01-r02",
+     "subject_uid": "ch34-s01-u03",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s01-u01",
+     "direction_basis": "原文「甘地提出的……目标」，观念以甘地为提出者。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "甘地提出的“自治”(Swaraj)目标的前期准备"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s01-r03",
+     "subject_uid": "ch34-s01-u10",
+     "predicate": "created_by",
+     "object_uid": "ch34-s01-u09",
+     "direction_basis": "原文「发明虎标万金油的缅甸企业家胡文虎」，产品为被创造物。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "发明虎标万金油的缅甸企业家胡文虎（AwBoon Haw）"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s01-r04",
+     "subject_uid": "ch34-s01-u08",
+     "predicate": "located_at",
+     "object_uid": "ch34-s01-u07",
+     "direction_basis": "原文「分布于香港的华人社区」，印刷品以香港地区为流通地。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "分布于香港的华人社区"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 5 行句末在「以克服来自」处截断，句子未完；精读卡只按工作单逐字引录，不补写后文。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "留有余地，以克服来自"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「所有这些策略在其独立后依然能够行之有效」是作者对策略后续效力的判断，不是当时已发生的事实，故不写成既成结果。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "所有这些策略在其独立后依然能够行之有效"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s02",
+   "title": "印度",
+   "heading_line": 11,
+   "span": [
+    11,
+    12
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单标 text_status=empty：span[11,12] 只有大节标题「印度」，转写中没有正文，故不建任何知识元与关系，也不登记图。",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s03",
+   "title": "手工业角色",
+   "heading_line": 13,
+   "span": [
+    13,
+    33
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s03-u01",
+     "name": "曼彻斯特廉价棉质布料",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的布匹，原文说其介绍削弱了本土手工业生产。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "来自曼彻斯特的廉价棉质布料"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u02",
+     "name": "图桑卡·罗伊(Tirthankar Roy)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：经济学家，对本土手工业面临的海外挑战作出判断。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "经济学家图桑卡·罗伊(Tirthankar Roy)相信"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u03",
+     "name": "农具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的工具；原文称其为印度市场份额最大的种类。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "令农具成为印度市场中份额最大的一个种类"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u04",
+     "name": "铁犁",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的农具，原文与木料压榨机并列出现。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "随着铁犁和木料压榨机的出现"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u05",
+     "name": "木料压榨机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的加工装置，原文与铁犁并列出现。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "随着铁犁和木料压榨机的出现"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u06",
+     "name": "钟铜合金",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：以 3 或 4 份铜配 1 份锡、专用于铸钟的合金。",
+     "evidence": [
+      {
+       "line": 19,
+       "quote": "这是一种以3份或4份铜搭配1份锡制成的"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u07",
+     "name": "火车站零售车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看：木质框架配玻璃板的有轮小车，图 34.01 有图证。",
+     "evidence": [
+      {
+       "line": 26,
+       "quote": "火车站摊贩售卖糖果、雪茄及香烟使用的一种有轮小车"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u08",
+     "name": "木、金属及玻璃裁切工艺",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有步骤的加工过程：零售车集合了三类材料的裁切。",
+     "evidence": [
+      {
+       "line": 26,
+       "quote": "这件物品集合了木、金属及玻璃裁切工艺"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u09",
+     "name": "乡村手工艺实践",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的过程：从顾客处接收原材料再加工成物品，原文称其几乎未改变。",
+     "evidence": [
+      {
+       "line": 28,
+       "quote": "乡村中的手工艺实践几乎从未改变过"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u10",
+     "name": "城市中小型作坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "pending",
+     "type_basis": "有创业方式与生产功能，但原文未给章程、成员资格或正式组织边界，机构归属存疑。",
+     "evidence": [
+      {
+       "line": 28,
+       "quote": "城市中不断增长的中小型作坊则有了更多的创业方式"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u11",
+     "name": "甘地",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：提出城市手工作坊发展的四阶段看法。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "甘地认为城市手工作坊的发展共经历4个步骤"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s03-u12",
+     "name": "城市手工作坊发展四步骤",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的阶段模型：提供资源、购买成品投放市场、计件付酬、集合工匠。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "甘地认为城市手工作坊的发展共经历4个步骤"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s03-r01",
+     "subject_uid": "ch34-s03-u07",
+     "predicate": "uses_procedure",
+     "object_uid": "ch34-s03-u08",
+     "direction_basis": "原文「这件物品集合了木、金属及玻璃裁切工艺」，器物为工序使用方。",
+     "evidence": [
+      {
+       "line": 26,
+       "quote": "这件物品集合了木、金属及玻璃裁切工艺"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s03-r02",
+     "subject_uid": "ch34-s03-u12",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s03-u11",
+     "direction_basis": "原文以甘地为主语「认为……共经历4个步骤」，观念由甘地提出。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "甘地认为城市手工作坊的发展共经历4个步骤"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s03-r03",
+     "subject_uid": "ch34-s03-u09",
+     "predicate": null,
+     "object_uid": "ch34-s03-u10",
+     "direction_basis": "原文「与之不同的是」把乡村实践与城市作坊作对照，不是包含、先后或衍生；受控谓词无「对照」项，故留缺口。",
+     "evidence": [
+      {
+       "line": 28,
+       "quote": "与之不同的是，城市中不断增长的中小型作坊"
+      }
+     ],
+     "predicate_gap_note": "「乡村实践—城市作坊」是对照关系，67 条正式谓词里无对应条目，不挪用 related_to。"
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch34-s03-f01",
+     "caption_no": "34.01",
+     "caption_line": 23,
+     "caption_quote": "图 34.01：火车站零售车，20 世纪20 年代。",
+     "image": "images/e4355a8443b0d632182cb1148320f6f24de3533855a99829908037a0c96401af.jpg",
+     "shows": "木质框架配玻璃板的有轮零售小车，对应正文「如同一个放置在车轮上的盒子」的器物描述。",
+     "linked_uids": [
+      "ch34-s03-u07"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「铁匠与木匠」「本土手工艺人」在本节承担关键陈述，但 15 类无「社会角色／职业」类型：人物要求单个自然人，机构要求章程与成员资格。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "其主要制造者为铁匠与木匠"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 17 行止于「随着铁犁和木料压榨机的出现，木」，第 30 行止于「最后，企业将工匠们集合在一」，均为句中截断，不补字。",
+     "evidence": [
+      {
+       "line": 30,
+       "quote": "最后，企业将工匠们集合在一"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "工作单把图 34.01 的图注与版权信息拆在 L23、L24 两行，caption_quote 只覆盖首行；精读卡按规范照抄首行，版权信息不并入图注字段。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "图 34.01：火车站零售车，20 世纪20 年代。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s04",
+   "title": "抵制英国货运动",
+   "heading_line": 34,
+   "span": [
+    34,
+    49
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s04-u01",
+     "name": "R. C. 达特（R. C. Dutt）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：早期工业化支持者与经济历史学家，著有《印度的经济史》。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "甚至是 R. C. 达特（R. C. Dutt）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u02",
+     "name": "《印度的经济史》(Economic History ofIndia）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名与完成年代（1902—1904）的著作，原文引述其观点。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "《印度的经济史》(Economic History ofIndia）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u03",
+     "name": "抵制英国货运动（自立运动）",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年代（19 世纪晚期出现、1903 年广泛传播）与地域（孟加拉）的历史运动。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "自19世纪晚期就已出现的“抵制英国货运动”"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u04",
+     "name": "《黎明》（Dawn）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有刊名、创刊年（1897）与停刊年（1913）的期刊，持续推广运动消息。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "《黎明》（Dawn）的期刊上被持续地推广着"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u05",
+     "name": "萨蒂什·钱德拉·穆克吉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：热心的民族主义者，创刊并编辑《黎明》。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "萨蒂什·钱德拉·穆克吉(Satish Chandra Mukherjee"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u06",
+     "name": "黎明会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有名称、活动年份（1902—1907）与授课、研讨会活动的组织。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "“黎明会”还曾在1902年到1907年期间开班授课"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u07",
+     "name": "英国货商场",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有成立年份（1891）的商场，被用作推广国产货的参照。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "英国货商场建立于1891年"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u08",
+     "name": "印度商店",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有成立年份（1892）的商店，与英国货商场并列出现。",
+     "evidence": [
+      {
+       "line": 42,
+       "quote": "一年之后，印度商店也随之成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u09",
+     "name": "加尔各答的中型陶器工坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被指明为孟加拉企业中少数成功类别，并使用进口机械与日本学徒陶艺家。",
+     "evidence": [
+      {
+       "line": 46,
+       "quote": "加尔各答的中型陶器工坊是孟加拉企业中为数不多的获得成功的一个类别"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u10",
+     "name": "抵制英国货的茶杯、茶碟、茶壶及附加产品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被生产并宣传的陶瓷器物，有明确的产品种类陈述。",
+     "evidence": [
+      {
+       "line": 46,
+       "quote": "抵制英国货的茶杯、茶碟、茶壶及附加产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u11",
+     "name": "1908年孟加拉企业家转向服务型行业",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份（1908）与参与者（孟加拉企业家）的一次性转变。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "故而纷纷向服务型行业转型"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u12",
+     "name": "甘地",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：20 世纪 20 年代召集大规模抵抗英国货运动。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "20世纪20年代由圣人甘地召集的规模宏大的抵抗英国货运动"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s04-u13",
+     "name": "20世纪20年代甘地召集的大规模抵抗英国货运动",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年代、召集者与策略（以印度土布取代英国棉布）的抗争事件。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "20世纪20年代由圣人甘地召集的规模宏大的抵抗英国货运动"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s04-r01",
+     "subject_uid": "ch34-s04-u03",
+     "predicate": "popularized_by",
+     "object_uid": "ch34-s04-u04",
+     "direction_basis": "原文「有关于这个运动的消息在……《黎明》的期刊上被持续地推广着」，运动为被推广方。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "《黎明》（Dawn）的期刊上被持续地推广着"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s04-r02",
+     "subject_uid": "ch34-s04-u04",
+     "predicate": null,
+     "object_uid": "ch34-s04-u05",
+     "direction_basis": "原文「创刊并担任编辑」给出创办与编辑两种角色，受控谓词中无 founder_of／editor_of，author_of 只指著作作者，故留缺口。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "于1897年创刊并担任编辑"
+      }
+     ],
+     "predicate_gap_note": "「创办并编辑期刊」缺少正式谓词，不用 author_of 硬套。"
+    },
+    {
+     "rid": "ch34-s04-r03",
+     "subject_uid": "ch34-s04-u03",
+     "predicate": "predecessor_of",
+     "object_uid": "ch34-s04-u13",
+     "direction_basis": "原文「为……奠定了基础」，早期运动在先，为后续甘地运动的前提。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "为20世纪20年代由圣人甘地召集的规模宏大的抵抗英国货运动奠定了基础"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s04-r04",
+     "subject_uid": "ch34-s04-u13",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s04-u12",
+     "direction_basis": "原文「由圣人甘地召集」，事件以甘地为召集者。",
+     "evidence": [
+      {
+       "line": 48,
+       "quote": "20世纪20年代由圣人甘地召集的规模宏大的抵抗英国货运动"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s04-r05",
+     "subject_uid": "ch34-s04-u01",
+     "predicate": "authored_by",
+     "object_uid": "ch34-s04-u02",
+     "direction_basis": "原文「他那完成于1902年至1904年间……著作《印度的经济史》」，书为达特所著。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "《印度的经济史》(Economic History ofIndia）"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "达特关于田地或织机所得「远甚于」地主劳动或工厂雇工的判断是经济学家的论点，原文未给出数据，不作事实化改写。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "印度人在自己的田地或织机上的工作所得"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "「早期的工业化支持者与接触的经济历史学家」中「接触」疑为「杰出」之误；第 42—44 行「商店数量／已大大增加」跨行断开。",
+     "evidence": [
+      {
+       "line": 38,
+       "quote": "早期的工业化支持者与接触的经济历史学家"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「抵制英国货运动」又称「自立运动」，原文明确给出别名而未区分两者指称范围，故合为一条知识元。",
+     "evidence": [
+      {
+       "line": 40,
+       "quote": "或称自立运动才得到了广泛传播"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s05",
+   "title": "东方学专家和手工浪漫主义",
+   "heading_line": 50,
+   "span": [
+    50,
+    67
+   ],
+   "read": {
+    "paragraphs_read": 8,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s05-u01",
+     "name": "约翰·洛克亚德·吉卜林（John Lockyard Kipling）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术管理者，强调印度设计及手工技艺价值。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "约翰·洛克亚德·吉卜林（John Lockyard Kipling）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u02",
+     "name": "乔治·伯德伍德（George Birdwood)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：艺术管理者，与哈弗尔同样强调印度设计价值。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "乔治·伯德伍德（George Birdwood)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u03",
+     "name": "E. B. 哈弗尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：马德拉斯与加尔各答艺术学校管理者，推广飞梭织布机并反对工业。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "E. B. 哈弗尔在1884年至1891年担任"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u04",
+     "name": "马德拉斯的艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有主管与任期的学校，哈弗尔在此支持复兴传统手工业并设特设课程。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "担任马德拉斯的艺术学校主管"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u05",
+     "name": "加尔各答艺术学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有校长与课程改革陈述的学校，1896 年起由哈弗尔主持。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "在1896年成为加尔各答艺术学校的校长时"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u06",
+     "name": "加尔各答艺术画廊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有管理人的画廊，哈弗尔以印度艺术范本取代多数欧洲藏品。",
+     "evidence": [
+      {
+       "line": 52,
+       "quote": "作为加尔各答艺术画廊的管理人"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u07",
+     "name": "飞梭织布机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可使用的机器，1733 年由约翰·凯发明，1902 年起被推广。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "哈弗尔于1902年开始推广飞梭织布机"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u08",
+     "name": "约翰·凯(John Kay, 1704—1779)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：发明飞梭织布机的英国人。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "约翰·凯(John Kay, 1704—1779)发明了这款机器"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u09",
+     "name": "中央纺织学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有明确名称的训练中心，由哈弗尔成立以培训织布机使用。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "哈弗尔也成立了这样一个训练中心，即中央纺织学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u10",
+     "name": "《印度之艺术基础与工业复兴》(The Basis",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名与出版年（1912）的著作，哈弗尔在其中提出反工业观点。",
+     "evidence": [
+      {
+       "line": 56,
+       "quote": "出版了一本名为《印度之艺术基础与工业复兴》(The Basis"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u11",
+     "name": "哈弗尔的反工业观点",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的主张：印度人应脱离工业化与科技，以免丧失精神遗产。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u12",
+     "name": "斯瓦德希老式留声机(swadeshigramophones）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的工厂产品，原文列举为印度文明面临厄运的信号。",
+     "evidence": [
+      {
+       "line": 58,
+       "quote": "“斯瓦德希老式留声机”(swadeshigramophones）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u13",
+     "name": "阿南达·肯特·库马拉斯瓦米(Ananda Kentish",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：锡兰籍英国学者，著《印度工匠》并批判抵制英国货商店。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "阿南达·肯特·库马拉斯瓦米(Ananda Kentish"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u14",
+     "name": "查尔斯·阿什比（Charles Ashbee）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：工艺美术运动成员，成立手工业协会并为《印度工匠》作序。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "他也是查尔斯·阿什比（Charles Ashbee）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u15",
+     "name": "奇平坎普登（ChippingCampden）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：阿什比成立手工业协会的地点，库马拉斯瓦米 1907 年前往此地。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "库马拉斯瓦米前往奇平坎普登（ChippingCampden）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u16",
+     "name": "手工业协会(the Guild of Handicraft)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有名称与所在地的工艺美术运动工作室，阿什比成立。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "成立了一个名为“手工业协会”(the Guild of Handicraft)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u17",
+     "name": "《印度工匠》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名与出版年（1909）的著作，阿什比为之作序。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "库马拉斯瓦米出版于1909年的著作《印度工匠》"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u18",
+     "name": "种姓制度",
+     "type": "观念",
+     "type_id": null,
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可下定义的社会制度：保证工艺传统连续性同时保持特权差距，库马拉斯瓦米对其持宽恕态度。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "作为贵族的他宽恕了种姓制度"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u19",
+     "name": "《艺术与抵制英国货运动》（Art and Swadeshi)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名与出版年（1911）的散文集，库马拉斯瓦米在其中批判抵制英国货商店物品。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "《艺术与抵制英国货运动》（Art and Swadeshi)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s05-u20",
+     "name": "威廉·莫里斯（William Morris）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被用作类比，认为印度产品丧失内在品德与外在之美。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "正如威廉·莫里斯（William Morris）一样"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s05-r01",
+     "subject_uid": "ch34-s05-u07",
+     "predicate": "introduced_by",
+     "object_uid": "ch34-s05-u03",
+     "direction_basis": "原文「哈弗尔于1902年开始推广飞梭织布机」，机器为被引进推广方。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "哈弗尔于1902年开始推广飞梭织布机"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s05-r02",
+     "subject_uid": "ch34-s05-u07",
+     "predicate": "created_by",
+     "object_uid": "ch34-s05-u08",
+     "direction_basis": "原文「约翰·凯……发明了这款机器」，机器为被创造物。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "约翰·凯(John Kay, 1704—1779)发明了这款机器"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s05-r03",
+     "subject_uid": "ch34-s05-u09",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s05-u03",
+     "direction_basis": "原文「哈弗尔也成立了这样一个训练中心，即中央纺织学院」，机构关联其设立者。",
+     "evidence": [
+      {
+       "line": 54,
+       "quote": "哈弗尔也成立了这样一个训练中心，即中央纺织学院"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s05-r04",
+     "subject_uid": "ch34-s05-u17",
+     "predicate": "commentary_by",
+     "object_uid": "ch34-s05-u14",
+     "direction_basis": "原文「阿什比为此书撰写了前言」，书为被作序评论的对象。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "阿什比为此书撰写了前言"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s05-r05",
+     "subject_uid": "ch34-s05-u11",
+     "predicate": "influenced_by",
+     "object_uid": "ch34-s05-u13",
+     "direction_basis": "原文「哈弗尔的反工业观点来自研究南亚艺术的……库马拉斯瓦米」，观点为受影响方。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s05-r06",
+     "subject_uid": "ch34-s05-u13",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s05-u14",
+     "direction_basis": "原文「他也是查尔斯·阿什比……的朋友」，关系由库马拉斯瓦米起句。",
+     "evidence": [
+      {
+       "line": 60,
+       "quote": "他也是查尔斯·阿什比（Charles Ashbee）"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s05-r07",
+     "subject_uid": "ch34-s05-u19",
+     "predicate": "authored_by",
+     "object_uid": "ch34-s05-u13",
+     "direction_basis": "原文以库马拉斯瓦米为主语，1911 年散文集「他批判了……」，书为其所著。",
+     "evidence": [
+      {
+       "line": 64,
+       "quote": "《艺术与抵制英国货运动》（Art and Swadeshi)"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「印度之神维斯瓦卡玛」是神祇而非自然人，人物类要求单个自然人，15 类无「神祇」类型，故不建知识元。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "库马拉斯瓦米宣称手工技艺源自印度之神维斯瓦卡玛（Visvakarma）的神圣技能"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「他坚信工业化带来了道德及身体上的堕落」是哈弗尔的价值判断，不是可验证的因果结论；原文只记录其信念。",
+     "evidence": [
+      {
+       "line": 56,
+       "quote": "他坚信工业化带来了道德及身体上的堕落"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 62 行「这导致了个明显的迁移结果」疑脱「一」字，第 56 行英文书名「andIndustrial Revivalin India」缺空格；均照录不改。",
+     "evidence": [
+      {
+       "line": 62,
+       "quote": "这导致了个明显的迁移结果"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s06",
+   "title": "国外设计师和印度消费者",
+   "heading_line": 68,
+   "span": [
+    68,
+    86
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s06-u01",
+     "name": "生产奢侈品的英国公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有明确活动陈述：自 18 世纪关注印度市场，许多位于加尔各答。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "生产奢侈品的英国公司开始关注印度市场"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u02",
+     "name": "加尔各答",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：世界最大港口与英属印度首都，英国公司聚集地。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "世界最大的港口加尔各答"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u03",
+     "name": "霍兰德与雷明顿武器生产商",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有产品陈述：生产王公打猎用装饰精美步枪。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "出产于霍兰德（Holland)、雷明顿（Remington）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u04",
+     "name": "路易威登、爱马仕与哈罗兹",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有产品陈述：创造定制皮箱、衣柜、野餐篮与礼品盒。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "如路易威登（Louis Vuitton)、爱马仕（Hermès）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u05",
+     "name": "华林&吉洛(Waring & Gillow)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "英国家具公司与室内装潢师，在印度设陈列室及代理人。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "华林&吉洛(Waring & Gillow)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u06",
+     "name": "印度撒拉逊风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：模仿印度本土伊斯兰形式和图案的艺术风格。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "前者是模仿印度本土伊斯兰形式和图案的艺术风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u07",
+     "name": "印度哥特式风格",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义：模仿英国哥特式或维多利亚元素的艺术风格。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "后者则模仿了英国的哥特式或维多利亚元素"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u08",
+     "name": "焦特布尔(Jodhpur)",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：乌美·辛格及其宫殿所在地。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "焦特布尔(Jodhpur)的乌美·辛格(UmaidSingh)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u09",
+     "name": "乌美·辛格(UmaidSingh)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：焦特布尔贵族，偏爱现代装饰风格。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "焦特布尔(Jodhpur)的乌美·辛格(UmaidSingh)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u10",
+     "name": "乌美巴哈旺宫(UmaidBhawan Palace)",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有结构与风格陈述：结合现代装饰风格与古代印度佛塔形式。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "乌美巴哈旺宫(UmaidBhawan Palace)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u11",
+     "name": "斯蒂芬·诺尔布林（StefanNorblin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：因欧洲政治形势来到印度的波兰设计师，负责宫殿室内装饰。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "波兰设计师斯蒂芬·诺尔布林（StefanNorblin）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u12",
+     "name": "马尼克花园(Manik Bagh)",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有居住者、建筑师与风格陈述的现代主义宫殿，图 34.02 有图证。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "最具代表性的当属马尼克花园(Manik Bagh)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u13",
+     "name": "叶什旺特·饶·霍尔卡尔二世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印多尔王公，马尼克花园的居住者。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "印多尔王公叶什旺特·饶·霍尔卡尔二世"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u14",
+     "name": "埃卡特·穆特修斯(Eckart Muthesius，1904—1989)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：马尼克花园建筑师，穆特修斯之子。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "德国人埃卡特·穆特修斯(Eckart Muthesius，1904—1989)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u15",
+     "name": "赫尔曼·穆特修斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德意志制造联盟创立者，埃卡特之父。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "德意志制造联盟创立者赫尔曼·穆特修斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u16",
+     "name": "雅克-埃米尔·鲁尔曼(Jacques-Émile Ruhlmann)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：参与完成马尼克花园定制室内家具及灯具的法德设计师。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "雅克-埃米尔·鲁尔曼(Jacques-Émile Ruhlmann)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u17",
+     "name": "艾琳·格雷(Eileen Gray）的甲板躺椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可观看的家具，原文称其摆放在马尼克花园屋内。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "如艾琳·格雷(Eileen Gray）的甲板躺椅"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u18",
+     "name": "伊凡·达·希瓦尔·布鲁恩斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法国家具及地毯设计师，设计几何纹样地毯。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "伊凡·达·希瓦尔·布鲁恩斯(Ivan Da SilvaBruhns,1881—1980)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u19",
+     "name": "狩猎篷车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动的车辆，尾部拖挂四辆功能不同的货车，可作为临时住所。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "一辆狩猎篷车、飞机的内部装饰以及一艘船屋"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u20",
+     "name": "现代船屋",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的船，运用流线型元素设计圆形房间与外甲板居住空间。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "而那艘现代船屋则运用流线型元素设计了一个圆形的房间"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u21",
+     "name": "孟买梦想家居展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份（1937）与展出内容的展览活动。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "1937年，在“孟买梦想家居展览会”上也展出了这些与英国同步发展的现代家具"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u22",
+     "name": "印度建筑学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "作为展览组织者，希望借此推动现代建筑及室内设计。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "作为组织者，印度建筑学院希望能够通过这次展览推动现代建筑"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s06-u23",
+     "name": "约翰·罗伯特有限公司(John Roberts & Co.)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "常驻印度的英国家具公司，推动艺术装饰风格家具进入新住宅。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "约翰·罗伯特有限公司(John Roberts & Co.)"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s06-r01",
+     "subject_uid": "ch34-s06-u10",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s06-u11",
+     "direction_basis": "原文「波兰设计师斯蒂芬·诺尔布林……负责设计宫殿中具有现代装饰风格的室内装饰」，宫殿关联其室内设计者。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "负责设计宫殿中具有现代装饰风格的室内装饰"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s06-r02",
+     "subject_uid": "ch34-s06-u12",
+     "predicate": "created_by",
+     "object_uid": "ch34-s06-u14",
+     "direction_basis": "原文「这座宫殿的建筑师是……德国人埃卡特·穆特修斯」，宫殿为被建造对象。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "这座宫殿的建筑师是德意志制造联盟创立者"
+      },
+      {
+       "line": 76,
+       "quote": "德国人埃卡特·穆特修斯(Eckart Muthesius，1904—1989)"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s06-r03",
+     "subject_uid": "ch34-s06-u14",
+     "predicate": null,
+     "object_uid": "ch34-s06-u15",
+     "direction_basis": "原文只说埃卡特是赫尔曼·穆特修斯的儿子，父子亲属关系在 67 条谓词中无条目，不用 member_of 硬套。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "德意志制造联盟创立者赫尔曼·穆特修斯的儿子"
+      }
+     ],
+     "predicate_gap_note": "「父子」亲属关系无正式谓词，故留缺口。"
+    },
+    {
+     "rid": "ch34-s06-r04",
+     "subject_uid": "ch34-s06-u17",
+     "predicate": "located_at",
+     "object_uid": "ch34-s06-u12",
+     "direction_basis": "原文「屋内摆放着那些知名设计师的标志性家具，如艾琳·格雷……的甲板躺椅」，躺椅置于宫殿屋内。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "如艾琳·格雷(Eileen Gray）的甲板躺椅"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s06-r05",
+     "subject_uid": "ch34-s06-u01",
+     "predicate": "located_at",
+     "object_uid": "ch34-s06-u02",
+     "direction_basis": "原文「他们中的许多都位于世界最大的港口加尔各答」，公司聚集于该地。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "他们中的许多都位于世界最大的港口加尔各答"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s06-r06",
+     "subject_uid": "ch34-s06-u19",
+     "predicate": "created_by",
+     "object_uid": "ch34-s06-u14",
+     "direction_basis": "原文「穆特修斯还为王公设计了一节火车车厢、一辆狩猎篷车……」，篷车为被设计物。",
+     "evidence": [
+      {
+       "line": 83,
+       "quote": "穆特修斯还为王公设计了一节火车车厢、一辆狩猎篷车"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s06-r07",
+     "subject_uid": "ch34-s06-u21",
+     "predicate": "host_of",
+     "object_uid": "ch34-s06-u22",
+     "direction_basis": "原文「作为组织者，印度建筑学院希望……」，学院为展览的主办方。",
+     "evidence": [
+      {
+       "line": 85,
+       "quote": "作为组织者，印度建筑学院希望能够通过这次展览推动现代建筑"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s06-r08",
+     "subject_uid": "ch34-s06-u16",
+     "predicate": "associated_work",
+     "object_uid": "ch34-s06-u12",
+     "direction_basis": "原文「定制的室内家具及灯具则由领军法德两国的设计师和建筑师穆特修斯、雅克-埃米尔·鲁尔曼……完成」，设计师关联该宫殿项目。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "定制的室内家具及灯具则由领军法德两国的设计师和建筑师"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch34-s06-f01",
+     "caption_no": "34.02",
+     "caption_line": 79,
+     "caption_quote": "图34.02：埃卡特·穆特修斯，马尼克花园，门厅，1931年。版权信息：Wikimedia。",
+     "image": "images/7861a1ff9ca4ca6dc961268811a3fd042570b46c6f87771baa7e06d7a9b47b48.jpg",
+     "shows": "马尼克花园门厅的室内景象，对应正文关于现代装饰风格家具与灯具由法德设计师完成的陈述。",
+     "linked_uids": [
+      "ch34-s06-u12",
+      "ch34-s06-u14",
+      "ch34-s06-u17"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 76 行末尾「勒·柯布西耶（Le」与第 81 行开头「Corbusier）和贝里安（Perriand）的长躺椅」被图片与图注隔断，英文名跨行断裂。",
+     "evidence": [
+      {
+       "line": 81,
+       "quote": "Corbusier）和贝里安（Perriand）的长躺椅"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "埃卡特与赫尔曼的父子关系没有正式谓词可承载，已记为 predicate=null；不把亲属关系降格为 member_of。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "德意志制造联盟创立者赫尔曼·穆特修斯的儿子"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「世界最大的港口加尔各答」是作者的规模判断，原文未给比较依据，故仅记为地点陈述而不展开为事实比较。",
+     "evidence": [
+      {
+       "line": 70,
+       "quote": "世界最大的港口加尔各答"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s07",
+   "title": "甘地与“印度土布”的政治",
+   "heading_line": 87,
+   "span": [
+    87,
+    105
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s07-u01",
+     "name": "莫罕达斯·甘地（Mohandas Gandhi,1869-1948）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1915 年自南非返印，领导非暴力抵抗并推广土布。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "莫罕达斯·甘地（Mohandas Gandhi,1869-1948）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u02",
+     "name": "《给未来者言》（Unto This Last）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名的书籍，甘地阅读后生活发生巨大改变。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "在阅读了《给未来者言》（Unto This Last）这本书后"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u03",
+     "name": "约翰·拉斯金（John Ruskin）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其对现代文明的批判改变了甘地的生活。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "约翰·拉斯金（John Ruskin）对现代文明的批判"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u04",
+     "name": "凤凰住宅（PhoenixSettlement）项目",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：甘地 1904 年在南非设想的自我维护社区。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "他希望建造一个能够自我维护的社区"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u05",
+     "name": "印度自治（IndianSelf Rule）",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的独立理念，甘地在 1908 年著作中以系列文章提出。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "提出了“印度自治”（IndianSelf Rule）的独立理念"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u06",
+     "name": "托尔斯泰农场",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：甘地 1910 年在约翰内斯堡附近创建的社区，住户自建房屋。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "创建了托尔斯泰农场之后，他的理想得以付诸实施"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u07",
+     "name": "列夫·托尔斯泰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：俄罗斯作家，农场以其命名以示精神认同。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "俄罗斯作家列夫·托尔斯泰之名命名这个农场"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u08",
+     "name": "印度国民大会党（theIndianNational Congress）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有明确决议陈述：1921 年接受自治为目标并认可抵制英国货运动。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "甘地说服了印度国民大会党（theIndianNational Congress）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u09",
+     "name": "印度土布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被手工纺织、可穿着观看的布料，逐渐成为抵抗象征。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "土布逐渐成为了抵抗的象征"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u10",
+     "name": "纱车（charkha）木质手摇纺车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动、可操作的木质手摇纺车，图 34.03 有图证。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "名为“纱车”（charkha）的木质手摇纺车（图34.03）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u11",
+     "name": "全印度纺织者协会（All-India SpinnersAssociation）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "有成立年份（1925）与职能的全国性组织，收集分发纺纱并开设土布商店。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "1925年，甘地成立了全印度纺织者协会（All-India SpinnersAssociation）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u12",
+     "name": "腰布（dhoti）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可穿戴的土布服装，原文称可环绕在身上。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "其中包括一种可环绕在身上的腰布（dhoti）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u13",
+     "name": "甘地帽",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被缝制、可穿戴的白色帽子，由几片土布制成。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "一顶以几片土布缝制而成的白色“甘地帽”"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u14",
+     "name": "贾瓦拉哈尔·尼赫鲁(Jawaharlal Nehru)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度独立后首位总理，称土布服装为「自由的制服」。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "贾瓦拉哈尔·尼赫鲁(Jawaharlal Nehru)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u15",
+     "name": "S. 巴拉拉姆（S. Balaram）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计学者，对甘地纺纱的象征意义作出辨析。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "设计学者 S. 巴拉拉姆（S. Balaram）所示"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s07-u16",
+     "name": "《薄伽梵歌》(Bhagavad-Gita)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有书名的经典文本，巴拉拉姆将其与甘地纺纱作比喻关联。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "《薄伽梵歌》(Bhagavad-Gita)"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s07-r01",
+     "subject_uid": "ch34-s07-u01",
+     "predicate": "influenced_by",
+     "object_uid": "ch34-s07-u03",
+     "direction_basis": "原文「约翰·拉斯金……对现代文明的批判令他的生活发生了巨大的改变」，甘地为受影响方。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "约翰·拉斯金（John Ruskin）对现代文明的批判"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s07-r02",
+     "subject_uid": "ch34-s07-u10",
+     "predicate": "introduced_by",
+     "object_uid": "ch34-s07-u01",
+     "direction_basis": "原文「甘地向公众介绍了一种……名为‘纱车’的木质手摇纺车」，纺车由甘地引入。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "名为“纱车”（charkha）的木质手摇纺车（图34.03）"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s07-r03",
+     "subject_uid": "ch34-s07-u11",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s07-u01",
+     "direction_basis": "原文「1925年，甘地成立了全印度纺织者协会」，机构关联其创立者。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "1925年，甘地成立了全印度纺织者协会"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s07-r04",
+     "subject_uid": "ch34-s07-u09",
+     "predicate": "popularized_by",
+     "object_uid": "ch34-s07-u08",
+     "direction_basis": "原文「到了1921年，印度国民大会党的所有成员都穿着土布服装」，土布由该党成员推广。",
+     "evidence": [
+      {
+       "line": 100,
+       "quote": "到了1921年，印度国民大会党的所有成员都穿着土布服装"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s07-r05",
+     "subject_uid": "ch34-s07-u01",
+     "predicate": "associated_institution",
+     "object_uid": "ch34-s07-u08",
+     "direction_basis": "原文「甘地说服了印度国民大会党……接受自治」，人物与该机构发生明确关联。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "甘地说服了印度国民大会党（theIndianNational Congress）"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch34-s07-f01",
+     "caption_no": "34.03",
+     "caption_line": 92,
+     "caption_quote": "图 34.03：玛格丽特·博克-怀特，甘地纺织印度土布，1946年。版权信息：Time & Life Pictures/Getty Images。",
+     "image": "images/b8614222306181a493136e0f7d28fb735e4f710f9f05351990281478038bb598.jpg",
+     "shows": "玛格丽特·博克-怀特拍摄甘地纺织印度土布，对应正文「每天，他在纺车边工作半个小时」的陈述。",
+     "linked_uids": [
+      "ch34-s07-u01",
+      "ch34-s07-u10",
+      "ch34-s07-u09"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「克利须那神（亦称黑天）」为神祇，人物类限单个自然人，15 类无神祇类型；原文只把它用于比喻，故不建知识元。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "克利须那神(Lord Krishna，译者注：亦称“黑天”）"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "巴拉拉姆把甘地纺纱比作克利须那歌唱《薄伽梵歌》，是设计学者的比喻解读而非事件陈述，故只记其辨析。",
+     "evidence": [
+      {
+       "line": 102,
+       "quote": "巴拉拉姆将甘地在政治动乱中的纺纱行为比作"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "英文名「IndianSelf Rule」「PhoenixSettlement」粘连；图注与正文 alike 使用「图34.03」与「图 34.03」两种写法，均照录。",
+     "evidence": [
+      {
+       "line": 89,
+       "quote": "IndianSelf Rule"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「土布纺织并未令印度的经济得以独立，反而成为了一种自立的民族符号」是巴拉拉姆辨析后的结论，原文以「我们可以看到」引出，属解读性判断。",
+     "evidence": [
+      {
+       "line": 104,
+       "quote": "甘地倡导的土布纺织并未令印度的经济得以独立"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s08",
+   "title": "工业化：英国政策",
+   "heading_line": 106,
+   "span": [
+    106,
+    129
+   ],
+   "read": {
+    "paragraphs_read": 11,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s08-u01",
+     "name": "柯曾爵士（LordCurzon）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1899—1905 年任印度总督，自视为工业化推动者。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "柯曾爵士（LordCurzon）担任印度总督"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u02",
+     "name": "工商部(Departmentof Commerce and Industry)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1905 年由柯曾创建，存在时间很短且受益者有限。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "他创建了工商部(Departmentof"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u03",
+     "name": "政府的军工厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有明确用工陈述：聘请英国艺术家使用机械制造武器。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "政府的军工厂聘请英国艺术家使用机械制造武器"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u04",
+     "name": "阿尔弗雷德·查特顿(Alfred Chatterton，1866—1958)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国工程师，印度工业化推动者，主管工业与技术调查部。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "阿尔弗雷德·查特顿(Alfred Chatterton，1866—1958)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u05",
+     "name": "马德拉斯大学的工程学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "查特顿 1888 年来印任教于此，有明确任职陈述。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "任教于马德拉斯大学的工程学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u06",
+     "name": "马德拉斯工业部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1906 年由马德拉斯省政府成立，1910 年被莫利爵士关闭。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "马德拉斯省政府与1906年成立了一个至臻成熟的工业部"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u07",
+     "name": "工业与技术调查部",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有主管与隶属关系的政府部门，查特顿任主管。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "查特顿担任了工业与技术调查部的主管"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u08",
+     "name": "马德拉斯艺术学校铝制家用容器项目",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1898 年受政府委派开展的一次性项目，找到适合工业生产的材料。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "设计与生产铝制家用容器的项目"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u09",
+     "name": "爱德利·诺顿（Eardley Norton）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：在马德拉斯创立印度铝制品公司。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "爱德利·诺顿（Eardley Norton）创立了印度铝制品公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u10",
+     "name": "印度铝制品公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由诺顿创立的私人企业，是印度国民大会党的有力支持者。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "创立了印度铝制品公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u11",
+     "name": "铬鞣法",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有步骤的化学制皮技术，很快在印度得到广泛应用。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "使用了化学制皮技术中的铬鞣法"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u12",
+     "name": "塞伦纺织厂（Salem WeavingFactory）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由查特顿帮助建立，生产披肩、棉织品及丝绸服装。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "查特顿还帮助建立了塞伦纺织厂（Salem WeavingFactory）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u13",
+     "name": "莫利爵士（Lord Morley）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度国务大臣，1910 年关闭马德拉斯工业部。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "莫利爵士（Lord Morley）在1910年关闭了这个部门"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u14",
+     "name": "《印度工业进化》（Industrial Evolution in India)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1912 年在马德拉斯出版的论文集，阐述手工技术为工业化基础。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "《印度工业进化》（Industrial Evolution in India)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u15",
+     "name": "人与机器的明智结合",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的主张：以中小型企业代替大型工厂，查特顿以此概括其工业化路径。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "这样便能展现他所说的“人与机器的明智结合”"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u16",
+     "name": "印度工业委员会（India Industrial Commission）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1916 年由英国政府成立，责权为探寻未来工业发展可能性。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "英国政府于1916年成立了印度工业委员会（India Industrial Commission）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u17",
+     "name": "1918年最终报告",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "委员会 1918 年作出的报告，建议英国政府在工业化中扮演更积极角色。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "委员会于1918年做出了一项最终报告"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u18",
+     "name": "帝国工业服务（Imperial IndustrialService）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有协调对象的机构，报告建议设省内工业部以协调之。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "以协调帝国工业服务（Imperial IndustrialService）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u19",
+     "name": "《印度经济发展状态》(The Economic Development of India)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1929 年出版的著作，维拉·安斯蒂在其中提出印度未完成工业化改革。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "《印度经济发展状态》(The Economic Development of India)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s08-u20",
+     "name": "维拉·安斯蒂（Vera Anstey）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国经济学家，号召采用英国工业政策。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "英国经济学家维拉·安斯蒂（Vera Anstey）争论道"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s08-r01",
+     "subject_uid": "ch34-s08-u02",
+     "predicate": "created_by",
+     "object_uid": "ch34-s08-u01",
+     "direction_basis": "原文「他创建了工商部」，柯曾为创建者，部门为被创建物。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "他创建了工商部(Departmentof"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s08-r02",
+     "subject_uid": "ch34-s08-u07",
+     "predicate": "operated_by",
+     "object_uid": "ch34-s08-u04",
+     "direction_basis": "原文「查特顿担任了工业与技术调查部的主管」，部门由其主管。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "查特顿担任了工业与技术调查部的主管"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s08-r03",
+     "subject_uid": "ch34-s08-u08",
+     "predicate": "introduced_by",
+     "object_uid": "ch34-s08-u04",
+     "direction_basis": "原文「查特顿受命于政府……开展了一个……项目」，项目由查特顿推行。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "设计与生产铝制家用容器的项目"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s08-r04",
+     "subject_uid": "ch34-s08-u10",
+     "predicate": "created_by",
+     "object_uid": "ch34-s08-u09",
+     "direction_basis": "原文「爱德利·诺顿……创立了印度铝制品公司」，公司为被创立物。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "爱德利·诺顿（Eardley Norton）创立了印度铝制品公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s08-r05",
+     "subject_uid": "ch34-s08-u12",
+     "predicate": "created_by",
+     "object_uid": "ch34-s08-u04",
+     "direction_basis": "原文「查特顿还帮助建立了塞伦纺织厂」，工厂为被建立对象。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "查特顿还帮助建立了塞伦纺织厂（Salem WeavingFactory）"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s08-r06",
+     "subject_uid": "ch34-s08-u06",
+     "predicate": null,
+     "object_uid": "ch34-s08-u13",
+     "direction_basis": "原文「莫利爵士……在1910年关闭了这个部门」，施动者明确；受控谓词无 dissolve／close，replaces 与 predecessor_of 均不贴切，故留缺口。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "莫利爵士（Lord Morley）在1910年关闭了这个部门"
+      }
+     ],
+     "predicate_gap_note": "「关闭部门」缺少正式谓词，不硬塞 successor_of。"
+    },
+    {
+     "rid": "ch34-s08-r07",
+     "subject_uid": "ch34-s08-u17",
+     "predicate": "authored_by",
+     "object_uid": "ch34-s08-u16",
+     "direction_basis": "原文「委员会于1918年做出了一项最终报告」，报告出自该委员会。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "委员会于1918年做出了一项最终报告"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s08-r08",
+     "subject_uid": "ch34-s08-u20",
+     "predicate": "author_of",
+     "object_uid": "ch34-s08-u19",
+     "direction_basis": "原文「在一本1929年出版的著作……中，英国经济学家维拉·安斯蒂争论道」，安斯蒂为该书作者。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "英国经济学家维拉·安斯蒂（Vera Anstey）争论道"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 114 行「马德拉斯省政府与1906年成立了一个至臻成熟的工业部」中「与」疑为「于」；照录不改。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "马德拉斯省政府与1906年成立了一个至臻成熟的工业部"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「工商部」「马德拉斯工业部」「工业与技术调查部」名称相近，正文未明确三者上下级关系，故分别建元而不合并。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "他创建了工商部(Departmentof"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「关闭部门」没有对应的正式谓词，已记为 predicate=null；不把行政撤销伪装成 successor_of。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "莫利爵士（Lord Morley）在1910年关闭了这个部门"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "安斯蒂关于「印度并未完成任何可被称为工业化改革的事项」的判断是经济学家的论点，原文同时承认其中确有发展新工业的潜力。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "印度并未完成任何可被称为工业化改革的事项"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s09",
+   "title": "工业化：印度的回应",
+   "heading_line": 130,
+   "span": [
+    130,
+    153
+   ],
+   "read": {
+    "paragraphs_read": 11,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s09-u01",
+     "name": "印度国民大会党",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在 1910 年年会中把本土手工业衰弱归因于英国工业入侵，并成立工业委员会。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "印度国民大会党将本土手工业的衰弱归因于英国工业的入侵"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u02",
+     "name": "科学与工业教育促进协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1904 年出现，以提供资金送印度学生海外接受技术教育为主要任务。",
+     "evidence": [
+      {
+       "line": 134,
+       "quote": "科学与工业教育促进协会的出现对于工业企业而言"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u03",
+     "name": "印度工业协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "活动在 1905 年前后减弱，其促进工业化的使命由印度工业会议接管。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "当印度工业协会的活动开始减弱时"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u04",
+     "name": "印度工业会议",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "接管协会使命的新组织，在年会上提交与国民大会党合并方案。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "印度工业会议接管了协会促进印度工业化的使命"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u05",
+     "name": "R.C.达特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：经济历史学家与激进主义者，任印度工业会议第一任主席。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "R.C.达特是其第一任主席"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u06",
+     "name": "印度钢铁和金属制品有限公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "生产圆铁钉、铁丝网等商品，1908 年后以倒闭公司为基础重建。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "印度钢铁和金属制品有限公司生产圆铁钉、铁丝网"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u07",
+     "name": "派萨基金玻璃工坊(the Paisa Fund Glass Works)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1908 年成立于马哈拉施特拉邦，是首家以玻璃容器生产为主的工厂。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "1908年成立的派萨基金玻璃工坊(the Paisa Fund Glass Works)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u08",
+     "name": "联合省玻璃厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936 年创办，是印度境内最大的玻璃厂，由派萨基金玻璃工坊原雇员创建。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "1936年创办的印度境内最大的联合省玻璃厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u09",
+     "name": "胜家缝纫机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可移动的机器，连反对工业产品的甘地也十分青睐。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "对众多工业产品持反对意见的甘地也十分青睐胜家缝纫机"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u10",
+     "name": "杰工程工坊(Jay Engineering Works）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935 年成立于加尔各答的小型工厂，尝试自产缝纫机。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "“杰工程工坊”(Jay Engineering Works）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u11",
+     "name": "拉拉·斯里·拉姆(Lala ShriRam，1884—1963）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：实业家，1938 年接管杰工程工坊并收购孟加拉陶器工坊。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "实业家拉拉·斯里·拉姆(Lala ShriRam，1884—1963）接管了这家公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u12",
+     "name": "孟加拉陶器工坊",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1907 年由卡辛巴沙尔王公创建，被斯里·拉姆收购后渐呈佳势。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "他曾经收购了孟加拉陶器工坊"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u13",
+     "name": "卡辛巴沙尔王公",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个统治者：1907 年创建孟加拉陶器工坊。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "这家最初由卡辛巴沙尔王公创建于1907年的企业"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u14",
+     "name": "“鸭背”（Duck back）橡胶产品",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的橡胶产品，由孟加拉防水材料有限公司生产。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "“鸭背”（Duck back）的橡胶产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u15",
+     "name": "塔塔钢铁公司（Tata Iron and SteelCompany,TISCO）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "印度最成功的大型企业，生产的原料用于子公司成品制造。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "塔塔钢铁公司（Tata Iron and SteelCompany,TISCO）是其中最为成功的"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u16",
+     "name": "贾姆谢特吉·纳斯尔万吉·塔塔(Jamshetji",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：帕西实业家，1899 年开始规划塔塔钢铁公司。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "贾姆谢特吉·纳斯尔万吉·塔塔(Jamshetji"
+      },
+      {
+       "line": 144,
+       "quote": "在1899年开始规划这家公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u17",
+     "name": "詹谢普尔（Jamshedpur）",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：塔塔工厂、职工住房与其他设施的安置地。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "都被安置于詹谢普尔（Jamshedpur）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u18",
+     "name": "詹谢普尔技术学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1921 年由塔塔公司管理层开办，训练印度学生担任管理与技术工作。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "1921年，塔塔公司的管理层开办了詹谢普尔技术学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u19",
+     "name": "塔塔农业农具公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为农业市场生产手工农具，须与本地铁匠及废金属小公司竞争。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "塔塔旗下的农业农具公司在成立之初主要为广大的农业市场生产手工农具"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u20",
+     "name": "马口铁公司（Tinplate Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1922 年成立，与博马石油公司联合生产油桶、茶叶罐和饼干罐。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "成立于1922年的马口铁公司（Tinplate Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u21",
+     "name": "博马石油公司(Burmah Oil)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "苏格兰公司，与马口铁公司联合生产锡板容器。",
+     "evidence": [
+      {
+       "line": 146,
+       "quote": "联合了苏格兰的博马石油公司(Burmah Oil)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u22",
+     "name": "汽车工厂委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1936 年报告对成立汽车工厂表达怀疑，多数项目由其独自发起。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "汽车工厂委员会在1936年的一则报告中表达出了自己的怀疑"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u23",
+     "name": "赛斯·沃尔昌德·海拉昌德(SethWalchand",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：实业家，成立总理汽车有限公司与印度（斯坦）飞机公司。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "赛斯·沃尔昌德·海拉昌德(SethWalchand"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u24",
+     "name": "甘西亚德斯·柏拉(GhanshyamdasBirla，1894—1983)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：实业家，1942 年其团队建立印度斯坦汽车有限公司。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "甘西亚德斯·柏拉(GhanshyamdasBirla，1894—1983)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u25",
+     "name": "印度斯坦汽车有限公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1942 年由柏拉团队在加尔各答建立，因战争未能如期生产。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "1942年，柏拉的团队在加尔各答建立了印度斯坦汽车有限公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u26",
+     "name": "总理汽车有限公司(Premier Automobiles Ltd)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1944 年由沃尔昌德在孟买成立，因战争与人才短缺未能和平时期投产。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "沃尔昌德在孟买成立了总理汽车有限公司(Premier Automobiles Ltd)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u27",
+     "name": "印度（斯坦）飞机公司（HindustanAircraft）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1940 年由沃尔昌德成立，后国有化并成为亚洲最大的航空公司之一。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "印度（斯坦）飞机公司（HindustanAircraft）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u28",
+     "name": "米尔扎·伊斯梅尔（Mirza Ismail）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：迈索尔国王的高级官员代表，协助成立飞机公司。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "高级官员米尔扎·伊斯梅尔（Mirza Ismail）的协助下"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s09-u29",
+     "name": "1943年沃尔昌德演讲",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有明确年份与演讲者的事件，憧憬印度自主生产汽车、飞机等工业品。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "在1943年的一次演讲中，沃尔昌德憧憬着印度终有一天不再依赖进口"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s09-r01",
+     "subject_uid": "ch34-s09-u04",
+     "predicate": "successor_of",
+     "object_uid": "ch34-s09-u03",
+     "direction_basis": "原文「接管了协会促进印度工业化的使命」，会议承接协会使命，后者在先。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "印度工业会议接管了协会促进印度工业化的使命"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r02",
+     "subject_uid": "ch34-s09-u05",
+     "predicate": "associated_institution",
+     "object_uid": "ch34-s09-u04",
+     "direction_basis": "原文「R.C.达特是其第一任主席」，人物与该机构有明确任职关系。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "R.C.达特是其第一任主席"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r03",
+     "subject_uid": "ch34-s09-u07",
+     "predicate": "predecessor_of",
+     "object_uid": "ch34-s09-u08",
+     "direction_basis": "原文「扩展出多家由原雇员创建的工厂，其中包括1936年创办的……联合省玻璃厂」，前者在先并派生后者。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "扩展出多家由原雇员创建的工厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r04",
+     "subject_uid": "ch34-s09-u10",
+     "predicate": "operated_by",
+     "object_uid": "ch34-s09-u11",
+     "direction_basis": "原文「1938年，实业家拉拉·斯里·拉姆……接管了这家公司」，工厂由斯里·拉姆经营。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "实业家拉拉·斯里·拉姆(Lala ShriRam，1884—1963）接管了这家公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r05",
+     "subject_uid": "ch34-s09-u12",
+     "predicate": "operated_by",
+     "object_uid": "ch34-s09-u11",
+     "direction_basis": "原文「4年前，他曾经收购了孟加拉陶器工坊……在斯里·拉姆接手后便渐呈佳势」，工坊由其经营。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "他曾经收购了孟加拉陶器工坊"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r06",
+     "subject_uid": "ch34-s09-u15",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s09-u16",
+     "direction_basis": "原文「帕西实业家贾姆谢特吉·纳斯尔万吉·塔塔……在1899年开始规划这家公司」，公司关联规划者。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "在1899年开始规划这家公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r07",
+     "subject_uid": "ch34-s09-u25",
+     "predicate": "created_by",
+     "object_uid": "ch34-s09-u24",
+     "direction_basis": "原文「1942年，柏拉的团队在加尔各答建立了印度斯坦汽车有限公司」，公司为被建立物。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "1942年，柏拉的团队在加尔各答建立了印度斯坦汽车有限公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r08",
+     "subject_uid": "ch34-s09-u26",
+     "predicate": "created_by",
+     "object_uid": "ch34-s09-u23",
+     "direction_basis": "原文「两年后，沃尔昌德在孟买成立了总理汽车有限公司」，公司为被成立对象。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "沃尔昌德在孟买成立了总理汽车有限公司(Premier Automobiles Ltd)"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s09-r09",
+     "subject_uid": "ch34-s09-u27",
+     "predicate": "created_by",
+     "object_uid": "ch34-s09-u23",
+     "direction_basis": "原文「沃尔昌德……成立了印度（斯坦）飞机公司」，公司为被成立对象。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "沃尔昌德还在迈索尔国王"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 148 行「1992—1953。译者注：原文的生年为明显笔误」已在原文自注生年有误；第 144 行「18391904」年代缺连接号，均照录不改。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "原文的生年为明显笔误"
+      },
+      {
+       "line": 144,
+       "quote": "18391904"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「印度国民大会党工业委员会」「印度工业协会」「印度工业会议」为三个不同组织，原文给出不同年份与职能，不合并。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "当印度工业协会的活动开始减弱时"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「接管」「收购」在正文指经营权的转移，受控谓词中无 take_over／acquired_by；用 operated_by 是近似而非精确，故同时留缺口说明。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "他曾经收购了孟加拉陶器工坊"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s10",
+   "title": "版式、印刷以及广告",
+   "heading_line": 154,
+   "span": [
+    154,
+    163
+   ],
+   "read": {
+    "paragraphs_read": 4,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s10-u01",
+     "name": "S. S. 布雷吉巴斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：卡拉奇的平版印刷出版商之一。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "卡拉奇的平版印刷出版商包括S. S."
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u02",
+     "name": "拉维·瓦尔马工作室(RaviVarma Studio）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有名称的工作室，19 世纪起普及印刷文化。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "拉维·瓦尔马工作室(RaviVarma Studio）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u03",
+     "name": "加尔各答艺术工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有地点的艺术工作室，19 世纪起普及印刷文化。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "加尔各答艺术工作室、拉维·瓦尔马工作室"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u04",
+     "name": "彩色平版技术",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有角色与步骤的印刷过程，用于印刷神话人物并保持市场。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "采用彩色平版技术印刷的神话人物"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u05",
+     "name": "天城文",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可指认的文字系统名称，原文说印度有广泛的使用者。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "还有广泛的天城文使用者"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u06",
+     "name": "莱诺铸排机公司(The Linotype company)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1935 年向孟加拉人介绍排字机的公司。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "莱诺铸排机公司(The Linotype company)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u07",
+     "name": "排字机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的机器，1935 年引入但直到二战后都未付诸使用。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "介绍了一款排字机"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u08",
+     "name": "B.S.肯萨凡（B.S.Kesavan）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印刷历史学家，统计出 20 世纪初超过 500 种报刊。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "B.S.肯萨凡（B.S.Kesavan）的计算中"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u09",
+     "name": "拉玛南达·查特吉(Ramananda Chatterjee, 1865—1943 )",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：孟加拉人，出版《现代评论》画报。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "拉玛南达·查特吉(Ramananda Chatterjee, 1865—1943 )"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u10",
+     "name": "《现代评论》（Modern Review）画报",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有刊名、首刊年（1907）与语言（英文）的画报，促进民族主义观点并吸引全国读者。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "《现代评论》（Modern Review）画报，首刊于1907年"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u11",
+     "name": "石印插画",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的可观看图像，技术改良后被网版印刷取代。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "其中的石印插画就被网版印刷所取代"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u12",
+     "name": "网版印刷",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复的印刷过程，取代《现代评论》中的石印插画。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "其中的石印插画就被网版印刷所取代"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u13",
+     "name": "《卡利安》（Kalyan）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有刊名的刊物，第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "《卡利安》（Kalyan）是第一个在北印度出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u14",
+     "name": "《印度周报》（IllustratedWeekly of India）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有刊名与改名年份（1923）的英文画报，受教育人群阅读。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "《印度周报》（IllustratedWeekly of India）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s10-u15",
+     "name": "《印度时报周刊版》（Times of India WeeklyEdition）",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有旧刊名与出版年（1880）的刊物，1923 年改名。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "《印度时报周刊版》（Times of India WeeklyEdition）"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s10-r01",
+     "subject_uid": "ch34-s10-u10",
+     "predicate": "published_by",
+     "object_uid": "ch34-s10-u09",
+     "direction_basis": "原文「由孟加拉人拉玛南达·查特吉……出版的《现代评论》」，画报由查特吉出版。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "拉玛南达·查特吉(Ramananda Chatterjee, 1865—1943 )"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s10-r02",
+     "subject_uid": "ch34-s10-u14",
+     "predicate": "renamed_from",
+     "object_uid": "ch34-s10-u15",
+     "direction_basis": "原文「在1880年出版时曾被命名为《印度时报周刊版》……后于1923年改名」，现名承自旧名。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "后于1923年改名"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s10-r03",
+     "subject_uid": "ch34-s10-u12",
+     "predicate": "replaces",
+     "object_uid": "ch34-s10-u11",
+     "direction_basis": "原文「其中的石印插画就被网版印刷所取代」，网版印刷为替代方。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "其中的石印插画就被网版印刷所取代"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 156 行终于「S. S.」，第 158 行起于「Brijbasi）等人」，出版商英文名跨行断裂；照录不改。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "卡拉奇的平版印刷出版商包括S. S."
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "「杰恩认为它帮助解决了日常生活中的一些困境」明确是卡贾力·杰恩的看法，不作独立事实陈述。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "杰恩认为它帮助解决了日常生活中的一些困境"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s11",
+   "title": "广告",
+   "heading_line": 164,
+   "span": [
+    164,
+    211
+   ],
+   "read": {
+    "paragraphs_read": 15,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s11-u01",
+     "name": "拉维·瓦尔马的广告设计宗旨",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可下定义的设计原则：自 19 世纪起被众多公司采用，把产品与神话故事结合。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "自19世纪众多公司采用了拉维·瓦尔马的广告设计宗旨后"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u02",
+     "name": "卡莉香烟月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1908 年石印月历，画面描绘卡莉女神破坏性一面，图 34.04 有图证。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "在1908年著名的石印卡莉香烟月份牌中"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u03",
+     "name": "加尔各答艺术工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "制造产品并在左下角留下小卧狮标记，被英国政府联想到反抗意味。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "每一件由加尔各答艺术工作室制造的产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u04",
+     "name": "东印度卷烟厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被文本视作「抵制英国货运动」中的代表性企业，支持印度穷苦工作者。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "东印度卷烟厂视作“抵制英国货运动”中的代表性企业"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u05",
+     "name": "巴塔公司（Bata）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "捷克公司，致力于与本地制革厂和制鞋市场竞争。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "捷克的巴塔公司（Bata）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u06",
+     "name": "邓禄普（Dunlop）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "专注轮胎制造的外国公司。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "邓禄普（Dunlop）专注于轮胎制造"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u07",
+     "name": "通用电气(General Electric)与菲利普(Philips）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "售卖灯泡的外国公司。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "通用电气(General Electric)与菲利普(Philips)则售卖灯泡"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u08",
+     "name": "柯达（Kodak）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认的公司：面向印度上升期中产阶级销售相机。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "柯达（Kodak）也面对印度正处于上升期的中产阶级"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u09",
+     "name": "伍德沃德婴儿肠痛水（Woodward'sGripe Water）的月份牌",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932 年设计的月份牌，以黑天神偷黄油故事为蓝本。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "伍德沃德婴儿肠痛水（Woodward'sGripe Water）的月份牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u10",
+     "name": "莫哈带·维什瓦纳特·杜兰代(MahadevVishwanath",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：印度画家与水彩艺术家，绘制 1932 年肠痛水月份牌。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "莫哈带·维什瓦纳特·杜兰代(MahadevVishwanath"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u11",
+     "name": "黑天神从女牧牛人那里偷取黄油的故事",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可指认的神话叙事，被用作肠痛水广告的蓝本。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "以黑天神从女牧牛人那里偷取黄油的故事为蓝本"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u12",
+     "name": "日光牌香皂（Sunlight Soap）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可销售的商品，以毗湿奴神与两位配偶为海报主体。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "类似的策略也被日光牌香皂（Sunlight Soap）所采用"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u13",
+     "name": "南印度铁路（SouthIndian Railway）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "杜兰代为其创作大量广告的英国和印度公司之一。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "他为包括南印度铁路（SouthIndian Railway）在内的英国和印度公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u14",
+     "name": "J.J.艺校（J.J.School of Art）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "孟买的艺术学校，以现实主义绘画风格闻名，杜兰代曾就读并任教。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "他曾就读于孟买的J.J.艺校（J.J.School of Art）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u15",
+     "name": "拉维·瓦尔马",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：通过商业美术盈利的画家，1906 年去世后画作仍盛行。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "拉维·瓦尔马也许是印度第一位通过商业美术盈利的画家"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u16",
+     "name": "王公香烟（Maharaja Cigarettes）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "班加罗尔市烟草公司生产的香烟，拉维·瓦尔马为其创作广告月份牌。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "王公香烟（Maharaja Cigarettes）创作广告月份牌"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u17",
+     "name": "柯达1931年手册",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份的手册，描绘英国化印度女性手持柯达相机的画面。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "柯达在1931年的手册中展现出了另一种不同的方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u18",
+     "name": "印度国家铁路",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在 20 世纪 30 年代广告中使用大量异国情调图像，鼓励英国旅行者乘火车游览。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "印度国家铁路也在20世纪30年代的广告宣传中"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u19",
+     "name": "奥斯汀·库珀（Austin Cooper)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为伦敦地下铁等制作海报，也为安伯市创作印度国家铁路海报。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "奥斯汀·库珀（Austin Cooper)和弗雷德·泰勒（Fred Taylor）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u20",
+     "name": "弗雷德·泰勒（Fred Taylor）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为伦敦地下铁及伦敦和东北部铁路公司制作海报的画家。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "奥斯汀·库珀（Austin Cooper)和弗雷德·泰勒（Fred Taylor）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s11-u21",
+     "name": "安伯市王公乘象巡游海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "库珀为拉贾斯坦邦安伯市创作的海报，描绘王公乘坐大象巡游场景。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "库珀为拉贾斯坦邦安伯市创作的海报上描绘了王公乘坐大象巡游的场景"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s11-r01",
+     "subject_uid": "ch34-s11-u02",
+     "predicate": "created_by",
+     "object_uid": "ch34-s11-u03",
+     "direction_basis": "原文「每一件由加尔各答艺术工作室制造的产品」，月份牌为工作室制造的实物。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "每一件由加尔各答艺术工作室制造的产品"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r02",
+     "subject_uid": "ch34-s11-u01",
+     "predicate": "influenced",
+     "object_uid": "ch34-s11-u02",
+     "direction_basis": "原文「自19世纪……采用了……广告设计宗旨后，他们也开始……将自己的产品与神话故事结合在一起」，卡莉香烟月份牌是灵性与政治结合的实例。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "自19世纪众多公司采用了拉维·瓦尔马的广告设计宗旨后"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r03",
+     "subject_uid": "ch34-s11-u09",
+     "predicate": "derived_from",
+     "object_uid": "ch34-s11-u11",
+     "direction_basis": "原文「以黑天神从女牧牛人那里偷取黄油的故事为蓝本」，故事为图像来源。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "以黑天神从女牧牛人那里偷取黄油的故事为蓝本"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r04",
+     "subject_uid": "ch34-s11-u09",
+     "predicate": "illustrated_by",
+     "object_uid": "ch34-s11-u10",
+     "direction_basis": "原文「印度画家……杜兰代……绘制的这幅图像」，月份牌图像由杜兰代绘制。",
+     "evidence": [
+      {
+       "line": 187,
+       "quote": "莫哈带·维什瓦纳特·杜兰代(MahadevVishwanath"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r05",
+     "subject_uid": "ch34-s11-u16",
+     "predicate": "illustrated_by",
+     "object_uid": "ch34-s11-u15",
+     "direction_basis": "原文「为班加罗尔市烟草公司生产的王公香烟创作广告月份牌时便绘制了迈索尔王公形象」，香烟广告图由拉维·瓦尔马绘制。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "王公香烟（Maharaja Cigarettes）创作广告月份牌"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r06",
+     "subject_uid": "ch34-s11-u17",
+     "predicate": "created_by",
+     "object_uid": "ch34-s11-u08",
+     "direction_basis": "原文「柯达在1931年的手册中展现出了另一种不同的方法」，手册出自柯达。",
+     "evidence": [
+      {
+       "line": 202,
+       "quote": "柯达在1931年的手册中展现出了另一种不同的方法"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r07",
+     "subject_uid": "ch34-s11-u21",
+     "predicate": "created_by",
+     "object_uid": "ch34-s11-u19",
+     "direction_basis": "原文「库珀为拉贾斯坦邦安伯市创作的海报上……」，海报由库珀创作。",
+     "evidence": [
+      {
+       "line": 207,
+       "quote": "库珀为拉贾斯坦邦安伯市创作的海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s11-r08",
+     "subject_uid": "ch34-s11-u10",
+     "predicate": "associated_institution",
+     "object_uid": "ch34-s11-u14",
+     "direction_basis": "原文「曾就读于孟买的J.J.艺校……之后在这里执教并担任校长」，画家与该校有明确关联。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "他曾就读于孟买的J.J.艺校（J.J.School of Art）"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch34-s11-f01",
+     "caption_no": "34.04",
+     "caption_line": 182,
+     "caption_quote": "图34.04：加尔各答艺术工作室，卡莉香烟，月历，1908年。",
+     "image": "images/b9fd7ccf29e1c587e6ae7dbfa131a7e80f5024fed32c210ede60be8412364449.jpg",
+     "shows": "石印月历上的卡莉女神挥舞血腥弯刀，对应正文「灵性与政治结合在了一起」的陈述。",
+     "linked_uids": [
+      "ch34-s11-u02",
+      "ch34-s11-u03"
+     ]
+    },
+    {
+     "fid": "ch34-s11-f02",
+     "caption_no": "34.05",
+     "caption_line": 191,
+     "caption_quote": "图34.05：飞翔的王妃，火柴盒封面。",
+     "image": "images/9727e7790a1f1bd83d40a433356ce63d75947cf1ba44e5f709cc866c7ae67cf9.jpg",
+     "shows": "飞翔的王妃火柴盒封面，对应正文「天神与女神的描绘还常常出现在火柴盒上」的陈述。",
+     "linked_uids": []
+    },
+    {
+     "fid": "ch34-s11-f03",
+     "caption_no": "34.06",
+     "caption_line": 205,
+     "caption_quote": "图34.06：拉贾·拉维·瓦尔马，王公香烟，月份牌，1912年，私人收藏。",
+     "image": "images/80058d168a92a4cb08d03756288df6745db406762ead8c4fb23bca172d82bf68.jpg",
+     "shows": "拉贾·拉维·瓦尔马绘制的王公香烟月份牌，对应正文「绘制了迈索尔王公形象」的陈述。",
+     "linked_uids": [
+      "ch34-s11-u16",
+      "ch34-s11-u15"
+     ]
+    },
+    {
+     "fid": "ch34-s11-f04",
+     "caption_no": "34.07",
+     "caption_line": 210,
+     "caption_quote": "图 34.07：柯达，手册，1931 年。SSPL via Getty 供图。",
+     "image": "images/effcea1f179d77c06a3afffe8fda9d6a8eba0cc7f21da8665716c9c994ecc82b.jpg",
+     "shows": "柯达 1931 年手册封面，对应正文「被英国化了的印度女性手持柯达相机」的画面描述。",
+     "linked_uids": [
+      "ch34-s11-u17",
+      "ch34-s11-u08"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "第 174、176、180 行为 OCR 乱码（如「# 4. 15. G oa  2fo」），无法作为知识元证据；仅登记为疑点。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "# 4. 15. G oa  2fo"
+      }
+     ]
+    },
+    {
+     "kind": "field_gap",
+     "note": "图 34.04 与图 34.05 的版权信息被工作单放在 caption_rest（L183、L192），caption_quote 只含图注首行；精读卡按规范照抄首行。",
+     "evidence": [
+      {
+       "line": 182,
+       "quote": "图34.04：加尔各答艺术工作室，卡莉香烟，月历，1908年。"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "卡莉女神、黑天神均为神祇，人物类限单个自然人，15 类无神祇类型；相关图像只作为作品登记，不单列神祇。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "她挥舞着血腥的弯刀"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「拉维·瓦尔马也许是印度第一位通过商业美术盈利的画家」含「也许」，是作者的不确定判断，不写成确定事实。",
+     "evidence": [
+      {
+       "line": 198,
+       "quote": "拉维·瓦尔马也许是印度第一位通过商业美术盈利的画家"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s12",
+   "title": "印度的电影海报",
+   "heading_line": 212,
+   "span": [
+    212,
+    230
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s12-u01",
+     "name": "卢米埃尔兄弟",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "指两兄弟而非单个自然人，原文也未给出可确认的家族名，人物／家族两可。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "法国人卢米埃尔兄弟才在巴黎介绍过它"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u02",
+     "name": "《印度时代周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有刊名与年份（1896）的刊物，刊登第一幅电影广告。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "在《印度时代周刊》上为推广“电影放映机”"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u03",
+     "name": "电影放映机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可展示的装置，1896 年前由卢米埃尔兄弟在巴黎介绍。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "在《印度时代周刊》上为推广“电影放映机”"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u04",
+     "name": "D.G.帕克（D.G.Phalke）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：出品并编导第一部印度电影，创办印度电影公司。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u05",
+     "name": "《哈里什昌德拉国王》(Raja Harishchandra)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有片名与年份（1913）的电影，视觉风格来自拉维·瓦尔马。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "第一部印度电影《哈里什昌德拉国王》(Raja Harishchandra)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u06",
+     "name": "印度电影公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1917 年由帕克创办的电影公司。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "1917年，帕克创办了印度电影公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u07",
+     "name": "德林·甘吉林（Dhiren Ganguley）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：莲花电影公司创办者。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "德林·甘吉林（Dhiren Ganguley）的莲花电影公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u08",
+     "name": "莲花电影公司(Lotus Film Company)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有名称的电影公司，与德林·甘吉林关联。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "莲花电影公司(Lotus Film Company)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u09",
+     "name": "孟买",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：绝大多数电影工作室所在地，印度电影工业中心。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "绝大多数工作室都设在孟买"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u10",
+     "name": "马德拉斯",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：南印度坦米尔语电影制作中心。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "马德拉斯也发展成为了坦米尔语电影的制作中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u11",
+     "name": "巴伯拉·佩因特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：电影导演兼海报设计师，绘制《卡利安的珍宝》海报。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u12",
+     "name": "《卡利安的珍宝》（Kalyan Khajina）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有片名与年份（1924）的电影及其海报，图 34.08 有图证。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u13",
+     "name": "拜德·维斯瓦纳坦（Bide",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：战后数年声名卓著的海报设计师。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "海报设计师拜德·维斯瓦纳坦（Bide"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u14",
+     "name": "孟买J.J.艺校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以现实主义风格闻名的学校，毗邻新电影制片厂，培养工业海报设计师。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "孟买J.J.艺校中的那种现实主义风格"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u15",
+     "name": "D.G.普拉丹(D.G.Pradhan，生卒不详)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1933 年为瓦迪亚有声电影公司设计广告。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "D.G.普拉丹(D.G.Pradhan，生卒不详)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u16",
+     "name": "M.R. 阿奇卡尔（M. R. Acharekar, 1907—1979)",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：J.J.艺校学生、后任副校长，为普拉丹提供指导并绘制海报。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "原J.J.艺校的学生，后任该校副校长的M.R. 阿奇卡尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u17",
+     "name": "莫拉克（Mirajkar）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：阿奇卡尔的学生，20 世纪 30 年代与其合作拼贴画。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "他与自己的一位学生莫拉克（Mirajkar）频繁地合作"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u18",
+     "name": "萨加尔有声电影公司（SagarMovitone Productions）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "出品《麦德尔卡博士或妻子》的影片公司。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "萨加尔有声电影公司（SagarMovitone Productions）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u19",
+     "name": "《麦德尔卡博士或妻子》(Dr. Madhurhika or Modern Wife)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有片名的影片，其手册封面使用艺术装饰风格字体。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "影片《麦德尔卡博士或妻子》(Dr. Madhurhika or Modern Wife)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u20",
+     "name": "J.米斯特里（J. Mistry，生卒不详）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为该片手册封面运用艺术装饰风格字体与喷枪的设计师。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "J.米斯特里（J. Mistry，生卒不详）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s12-u21",
+     "name": "艺术装饰风格的字体",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的形式：用于英文与天城文，配合喷枪表现装饰主义风格。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "运用了艺术装饰风格的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s12-r01",
+     "subject_uid": "ch34-s12-u05",
+     "predicate": "created_by",
+     "object_uid": "ch34-s12-u04",
+     "direction_basis": "原文「D.G.帕克……出品并编导了第一部印度电影」，影片由帕克创作。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r02",
+     "subject_uid": "ch34-s12-u06",
+     "predicate": "created_by",
+     "object_uid": "ch34-s12-u04",
+     "direction_basis": "原文「1917年，帕克创办了印度电影公司」，公司为被创办物。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "1917年，帕克创办了印度电影公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r03",
+     "subject_uid": "ch34-s12-u08",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s12-u07",
+     "direction_basis": "原文「德林·甘吉林……的莲花电影公司」，公司关联创办者。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "德林·甘吉林（Dhiren Ganguley）的莲花电影公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r04",
+     "subject_uid": "ch34-s12-u12",
+     "predicate": "illustrated_by",
+     "object_uid": "ch34-s12-u11",
+     "direction_basis": "原文「巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》……海报」，海报由佩因特绘制。",
+     "evidence": [
+      {
+       "line": 218,
+       "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r05",
+     "subject_uid": "ch34-s12-u19",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s12-u20",
+     "direction_basis": "原文「在……影片……设计的手册封面上，J.米斯特里运用了……字体」，设计师关联该片手册。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "J.米斯特里（J. Mistry，生卒不详）"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r06",
+     "subject_uid": "ch34-s12-u16",
+     "predicate": "associated_institution",
+     "object_uid": "ch34-s12-u14",
+     "direction_basis": "原文「原J.J.艺校的学生，后任该校副校长」，人物与该校有明确关联。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "原J.J.艺校的学生，后任该校副校长的M.R. 阿奇卡尔"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r07",
+     "subject_uid": "ch34-s12-u16",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s12-u17",
+     "direction_basis": "原文「他与自己的一位学生莫拉克……频繁地合作」，方向由阿奇卡尔起句。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "他与自己的一位学生莫拉克（Mirajkar）频繁地合作"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s12-r08",
+     "subject_uid": "ch34-s12-u03",
+     "predicate": "introduced_by",
+     "object_uid": "ch34-s12-u01",
+     "direction_basis": "原文「法国人卢米埃尔兄弟才在巴黎介绍过它」，放映机为被介绍对象。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "法国人卢米埃尔兄弟才在巴黎介绍过它"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch34-s12-f01",
+     "caption_no": "34.08",
+     "caption_line": 221,
+     "caption_quote": "图34.08：巴伯拉·佩因特，《卡利安的珍宝》，海报，1924年。广告档案供图。",
+     "image": "images/ca35e2d6796ace853877d1915c57a6164c7706a062be78a9e3ad75932d3e4e62.jpg",
+     "shows": "《卡利安的珍宝》海报描绘希瓦吉国王发现宝藏却见一名女性的关键场景，对应正文对重要场景的陈述。",
+     "linked_uids": [
+      "ch34-s12-u12",
+      "ch34-s12-u11"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「卢米埃尔兄弟」指两人，人物类要求单个自然人，原文也无家族名可确认家族，故 decision=pending。",
+     "evidence": [
+      {
+       "line": 214,
+       "quote": "法国人卢米埃尔兄弟才在巴黎介绍过它"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「D.G.帕克（D.G.Phalke）」与「D.G.普拉丹（D.G.Pradhan）」缩写同为 D.G.，正文分指不同人物，不合并。",
+     "evidence": [
+      {
+       "line": 225,
+       "quote": "D.G.普拉丹(D.G.Pradhan，生卒不详)"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "第 227 行以页码「746」起始，「746为了增补收入」属排版串行，照录不改。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "746为了增补收入"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s13",
+   "title": "缅甸",
+   "heading_line": 231,
+   "span": [
+    231,
+    239
+   ],
+   "read": {
+    "paragraphs_read": 2,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s13-u01",
+     "name": "胡文虎（AwBoonHaw，1882—1954）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：缅甸企业家，以虎标万金油建立营销与传媒王国。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "缅甸的胡文虎（AwBoonHaw，1882—1954）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u02",
+     "name": "仰光",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：胡文虎售卖传统中药的小店铺所在地。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "他的事业开始于仰光一家售卖传统中药的小店铺"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u03",
+     "name": "虎标万金油（TigerBalm）",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可销售的缓解肌肉疼痛药物，图 34.09 有商标与包装图证。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "一种名为“虎标万金油”（TigerBalm）的缓解肌肉疼痛的药物"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u04",
+     "name": "舍曼·科克伦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出胡文虎选择跃虎形象作为商标。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "正如舍曼·科克伦所示"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u05",
+     "name": "跃虎形象商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可观看的商标图像，成为胡文虎广告的核心。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "选择了一头跃虎的形象作为商标"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u06",
+     "name": "虎标万金油海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的宣传图像，先由胡文虎自己设计，后招聘商业艺术家。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "胡文虎自己设计了虎标万金油的海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u07",
+     "name": "关蕙农",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：香港月份牌设计师，被胡文虎招聘打造广告宣传。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "最为重要的便是香港月份牌设计师关蕙农"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u08",
+     "name": "英美烟草公司（BritishAmerican Tobacco Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "作为国外企业的例子，其销售技巧被虎标万金油超越。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "英美烟草公司（BritishAmerican Tobacco Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s13-u09",
+     "name": "压花纹样的六角金属小罐",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的包装容器，与纸盒一起成为经典形式。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "有着压花纹样的六角金属小罐"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s13-r01",
+     "subject_uid": "ch34-s13-u03",
+     "predicate": "associated_person",
+     "object_uid": "ch34-s13-u01",
+     "direction_basis": "原文「一种名为虎标万金油的……药物是他的营销与传媒王国建立的中心」，产品关联胡文虎。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "一种名为“虎标万金油”（TigerBalm）的缓解肌肉疼痛的药物"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s13-r02",
+     "subject_uid": "ch34-s13-u06",
+     "predicate": "illustrated_by",
+     "object_uid": "ch34-s13-u07",
+     "direction_basis": "原文「随后他便招聘了知名商业艺术家来打造自己的广告宣传，其中最为重要的便是……关蕙农」，海报由关蕙农参与设计。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "最为重要的便是香港月份牌设计师关蕙农"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s13-r03",
+     "subject_uid": "ch34-s13-u09",
+     "predicate": "part_of",
+     "object_uid": "ch34-s13-u03",
+     "direction_basis": "原文「其包装中的有着彩色图像的小罐和纸盒都成为了经典的形式」，小罐为产品包装的组成部分。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "有着压花纹样的六角金属小罐"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch34-s13-f01",
+     "caption_no": "34.09",
+     "caption_line": 238,
+     "caption_quote": "图34.09：胡文虎，虎标万金油商标及包装，1909年，虎豹有限公司。",
+     "image": "images/9d0d0153335e7f2d9ed7a75e49af16de0ea9238543e3918e111d32b4a5bff389.jpg",
+     "shows": "虎标万金油商标及包装上的跃虎形象与六角金属小罐，对应正文「选择了一头跃虎的形象作为商标」的陈述。",
+     "linked_uids": [
+      "ch34-s13-u03",
+      "ch34-s13-u01",
+      "ch34-s13-u09",
+      "ch34-s13-u05"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "predicate_gap",
+     "note": "「这种销售技巧也渐渐超越了如英美烟草公司这类国外企业」表达的是竞争优势，受控谓词无 surpass／outcompete，challenges_claim 也不适用，故只记疑点不建边。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "这种销售技巧也渐渐超越了如英美烟草公司"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "英文名「AwBoonHaw」「TigerBalm」「BritishAmerican」在原文中粘连无空格，照录不改。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "AwBoonHaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch34-s14",
+   "title": "其他地区",
+   "heading_line": 240,
+   "span": [
+    240,
+    255
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch34-s14-u01",
+     "name": "中国香港",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：制造文化范围广泛且发展长久，小型工厂生产出口产品。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "中国香港的制造文化不仅范围广泛"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u02",
+     "name": "第一届香港艺术及手工艺展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份（1906）与策划者的展览，部分本地产品参展。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "1906年的第一届香港艺术及手工艺展上展出"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u03",
+     "name": "弥敦爵士（Sir Matthew Nathan）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：时任香港总督，策划该展览。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "时任香港总督弥敦爵士（Sir Matthew Nathan）策划"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u04",
+     "name": "友恩公司（You On Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "生产实木家具的香港家具制造商。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "生产实木家具的友恩公司（You On Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u05",
+     "name": "九龙藤器公司（Kowloon RattanWare Company）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "以藤器生产为特色的香港制造商。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "九龙藤器公司（Kowloon RattanWare Company）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u06",
+     "name": "1932年渥太华协定",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有年份与政策后果的协定，允许香港产品售往其他英国殖民地及英联邦国家。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "1932年的渥太华协定最初允许香港生产商"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u07",
+     "name": "中国制造商协会（Chinese ManufacturersAssociation）",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934 年成立，作为香港工业生产力持续上升的表现并举办工业产品展览会。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "中国制造商协会（Chinese ManufacturersAssociation）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u08",
+     "name": "工业设计协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "在 1939 年第二届展览中广泛接受现代生产模式、风格和市场营销理念。",
+     "evidence": [
+      {
+       "line": 244,
+       "quote": "工业设计协会已广泛接受了包括现代生产模式"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u09",
+     "name": "岭南硬件制造公司手电筒",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造的电器产品，体现 20 世纪 20 年代末至 30 年代的新理念。",
+     "evidence": [
+      {
+       "line": 246,
+       "quote": "如岭南硬件制造公司生产的手电筒"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u10",
+     "name": "华南钢铁厂(South China Iron Works)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "生产柴油卡车的制造企业。",
+     "evidence": [
+      {
+       "line": 246,
+       "quote": "华南钢铁厂(South China Iron Works)的柴油卡车"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u11",
+     "name": "关蕙农（Kwan Wai Nung，1880—1956）",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计师领军人物，被称为「月份牌王」，创办亚洲石印局。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "关蕙农（Kwan Wai Nung，1880—1956）"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u12",
+     "name": "月份牌王",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可下定义的称号：因在月份牌上绘制大量中国女性形象而获得的称谓。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "他被称为“月份牌王”"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u13",
+     "name": "《真相画报》（True Record)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "有刊名的画报，关蕙农 1912 年在上海与高氏兄弟一起为其工作。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "《真相画报》（True Record)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u14",
+     "name": "《南华早报》(South China Morning Post)",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "英文日报，关蕙农回港后任其英文日报版美术编辑。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "《南华早报》(South China Morning Post)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u15",
+     "name": "亚洲石印局(Asiatic LithoPrinting Press)",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915 年由关蕙农创办的公司，以石印技术领先并在多地设分公司。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "亚洲石印局(Asiatic LithoPrinting Press)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u16",
+     "name": "广生行化妆品公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "关蕙农最早的客户，其双姝商标与海报由关蕙农设计。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "关蕙农最早的客户是广生行化妆品公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u17",
+     "name": "美国史密斯兄弟止咳水(Smith Brothers cough drops)",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制造、可观看的商品标志，被指为广生行双姝形象的设计灵感来源。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "美国史密斯兄弟止咳水(Smith Brothers cough drops)"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u18",
+     "name": "双姝形象商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的商标图像，描绘两位女性，1913 年由关蕙农为广生行设计首幅海报。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "有故事说其商标中的双姝形象是因为公司的创办者梦见了两位天使"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u19",
+     "name": "中药包装",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的包装物，涵盖金属罐、纸盒、玻璃罐或纸袋。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "创造了不少中药包装"
+      }
+     ]
+    },
+    {
+     "uid": "ch34-s14-u20",
+     "name": "保证书",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作并随包装附送的凭证，设计精良且难以仿制以防假冒。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "一些包装还包括了一张设计精良且难以仿制的保证书以防假冒"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch34-s14-r01",
+     "subject_uid": "ch34-s14-u02",
+     "predicate": "introduced_by",
+     "object_uid": "ch34-s14-u03",
+     "direction_basis": "原文「这个展览由时任香港总督弥敦爵士……策划」，展览由弥敦策划推出。",
+     "evidence": [
+      {
+       "line": 242,
+       "quote": "时任香港总督弥敦爵士（Sir Matthew Nathan）策划"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s14-r02",
+     "subject_uid": "ch34-s14-u15",
+     "predicate": "created_by",
+     "object_uid": "ch34-s14-u11",
+     "direction_basis": "原文「1915年离开并创办了自己的公司——亚洲石印局」，公司由关蕙农创办。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "亚洲石印局(Asiatic LithoPrinting Press)"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s14-r03",
+     "subject_uid": "ch34-s14-u11",
+     "predicate": "associated_work",
+     "object_uid": "ch34-s14-u14",
+     "direction_basis": "原文「重新回到了《南华早报》英文日报版美术编辑的职位上」，人物关联该报。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "《南华早报》(South China Morning Post)"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s14-r04",
+     "subject_uid": "ch34-s14-u11",
+     "predicate": "associated_work",
+     "object_uid": "ch34-s14-u13",
+     "direction_basis": "原文「在那里与高氏兄弟一起为《真相画报》工作直至次年停刊」，人物关联该画报。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "《真相画报》（True Record)"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s14-r05",
+     "subject_uid": "ch34-s14-u16",
+     "predicate": null,
+     "object_uid": "ch34-s14-u11",
+     "direction_basis": "原文「关蕙农最早的客户是广生行化妆品公司」，这是设计师—客户关系；受控谓词无 client_of／commissioned_work_from，故留缺口。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "关蕙农最早的客户是广生行化妆品公司"
+      }
+     ],
+     "predicate_gap_note": "「客户／委托设计」关系无精确谓词，commissioned_by 方向不合原文，故留缺口。"
+    },
+    {
+     "rid": "ch34-s14-r06",
+     "subject_uid": "ch34-s14-u18",
+     "predicate": "derived_from",
+     "object_uid": "ch34-s14-u17",
+     "direction_basis": "原文「它的设计灵感当来自美国史密斯兄弟止咳水的标志」，双姝商标以该标志为来源。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "美国史密斯兄弟止咳水(Smith Brothers cough drops)"
+      }
+     ]
+    },
+    {
+     "rid": "ch34-s14-r07",
+     "subject_uid": "ch34-s14-u20",
+     "predicate": "part_of",
+     "object_uid": "ch34-s14-u19",
+     "direction_basis": "原文「一些包装还包括了一张……保证书」，保证书是包装的组成部分。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "一些包装还包括了一张设计精良且难以仿制的保证书以防假冒"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "claim_boundary",
+     "note": "原文区分「有故事说……梦见了两位天使」与「设计灵感当来自美国史密斯兄弟止咳水的标志」，前者是传闻、后者是作者判断，不作确定因果。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "有故事说其商标中的双姝形象是因为公司的创办者梦见了两位天使"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "英文名「Kwong Sang Hongcosmetics company」粘连，照录不改。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "Kwong Sang Hongcosmetics company"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "设计师与客户之间的委托关系缺少合适谓词，已记为 predicate=null，不用 related_to 掩盖。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "关蕙农最早的客户是广生行化妆品公司"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

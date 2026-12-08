@@ -1,0 +1,5677 @@
+{
+  "chapter": "ch23",
+  "label": "第23章英国",
+  "source_path": "../世界设计史/世界设计史II_解析结果/第23章英国/full.md",
+  "source_sha256": "3c8f991dbebd196b8f6f16ef34ef17923d30ac6ae77c9b20d4bd763900858fb4",
+  "read_mode": "逐小节精读：每小节逐段读完，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；空节不补写身体，不跨节建边，不补原文没有的类型、谓词与图注。",
+  "sections": [
+    {
+      "sid": "ch23-s01",
+      "title": "室内设计的状况",
+      "heading_line": 11,
+      "span": [
+        11,
+        54
+      ],
+      "read": {
+        "paragraphs_read": 14,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s01-u01",
+          "name": "《英格兰工业设计探索》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "publication",
+          "decision": "admit",
+          "type_basis": "有书名与出版年份（1937年），是佩夫斯纳调研成果的载体。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "在《英格兰工业设计探索》这本书的最后章节里"
+            },
+            {
+              "line": 13,
+              "quote": "这本1937年出版的研究册子里"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u02",
+          "name": "尼古拉·佩夫斯纳",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：德国艺术史学家，1934年移居英国并发表调查结论。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "尼古拉·佩夫斯纳（1902—1983）"
+            },
+            {
+              "line": 13,
+              "quote": "佩夫斯纳是德国的艺术史学家，1934年他移民英国"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u03",
+          "name": "工业艺术协会（SocietyofIndustrial Artists，SIA）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有成立年份、发起人和明确目标：八位设计师组建，反对制造商漠视设计。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "八位设计师组建成立了工业艺术协会"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u04",
+          "name": "米尔纳·格雷（Milner Gray）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：协会发起人之一，也是多功能设计工作室的合伙创立人。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "协会发起人之一是米尔纳·格雷"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u05",
+          "name": "巴西特-格雷（Bassett-Gray）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有成立年份、合伙人与业务演变的设计工作室，可说「在该工作室之内」。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "伦敦第一个多功能设计工作室“巴西特-格雷”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u06",
+          "name": "米沙·布莱克（Misha Black）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：受聘加盟改革后的工业设计公司的工业设计师。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "一位名叫米沙·布莱克（Misha Black，1910—1977）的工业设计师"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u07",
+          "name": "工业设计公司（Industrial Design Partnership）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1935年由巴西特-格雷改革而来，有宣传资料、项目类型与英美比较陈述。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "1935年，“巴西特-格雷”在“工业设计公司”的名义下进行改革"
+            },
+            {
+              "line": 17,
+              "quote": "作为英国一种新型的设计工作室，工业设计公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u08",
+          "name": "布雷恩 & 梅菲尔公司的茶具",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：茶具上有英国传统人物和场景。",
+          "evidence": [
+            {
+              "line": 17,
+              "quote": "茶具做过设计，这一设计包含着英国传统的人物和场景"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u09",
+          "name": "布莱恩斯顿面包商包装设计",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的包装，有商标与不同包装袋字体颜色的陈述。",
+          "evidence": [
+            {
+              "line": 17,
+              "quote": "比如为布莱恩斯顿面包商所做的设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u10",
+          "name": "工业设计协会（Designand Industries Association）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "以展览和出版物提升设计水平，1915年以来持续推动设计目标。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "像米尔纳·格雷一样，工业设计协会"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u11",
+          "name": "戈登·拉塞尔（1892—1980）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1923年开始设计家具并成立公司。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "最成功的是戈登·拉塞尔（1892—1980）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u12",
+          "name": "戈登拉塞尔有限责任公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1929年成立，有客户定制合同、现代家具转向与收音机盒项目。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "并在1929年成立了戈登拉塞尔有限责任公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u13",
+          "name": "科兹沃尔德（Cotswold）",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」：作为拉塞尔灵感的乡村地区被点名。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "比如他一直崇拜科兹沃尔德（Cotswold）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u14",
+          "name": "恩斯特·吉姆森（Ernst Gimson）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其作品被拉塞尔崇拜。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "设计师恩斯特·吉姆森（Ernst Gimson，1864—1919)的作品"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u15",
+          "name": "现代书架与书柜",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：光洁线条与表面的室内家具，图23.01有图证。",
+          "evidence": [
+            {
+              "line": 21,
+              "quote": "设计现代书柜、书架和其他有着光洁线条和表面的室内家具"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u16",
+          "name": "墨菲收音机盒",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：木质收音机盒，朴素外表与几何形状，图23.02有图证。",
+          "evidence": [
+            {
+              "line": 27,
+              "quote": "戈登拉塞尔公司中最有名的设计是木质收音机盒"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u17",
+          "name": "R. D. 拉塞尔（1903—1981）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：为墨菲收音机公司设计收音机盒。",
+          "evidence": [
+            {
+              "line": 27,
+              "quote": "戈登的哥哥 R. D. 拉塞尔（1903—1981）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u18",
+          "name": "墨菲收音机公司（MurphyRadioLtd）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "委托设计收音机盒的制造商，可说「在该公司之内」。",
+          "evidence": [
+            {
+              "line": 27,
+              "quote": "为墨菲收音机公司（MurphyRadioLtd）所做的设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u19",
+          "name": "弗兰克·皮克（FrankPick）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：工业设计协会成员、伦敦旅客委员会常务总经理。",
+          "evidence": [
+            {
+              "line": 29,
+              "quote": "工业设计协会成员是弗兰克·皮克（FrankPick）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u20",
+          "name": "伦敦旅客委员会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1933年成立，负责联接铁路、电轨和公交集团。",
+          "evidence": [
+            {
+              "line": 29,
+              "quote": "伦敦旅客委员会成立于1933年"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u21",
+          "name": "《动力，伦敦地铁的神经中枢》海报",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：1931年海报，以手臂、拳头和磁盘隐喻动力，图23.03有图证。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "海报《动力，伦敦地铁的神经中枢》"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u22",
+          "name": "麦克莱特·考福尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：美国现代平面设计师，为伦敦地铁设计海报。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "麦克莱特·考福尔设计的海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u23",
+          "name": "曼·雷（Man Ray）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：受皮克雇用的美国摄影师，设计实验性地铁海报。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "美国摄影师曼.雷(Man Ray)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u24",
+          "name": "曼·雷的土星地铁海报",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：有土星照片与三维地铁标志模型，图23.04有图证。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "曼·雷曾经设计过地铁系统最实验性的海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u25",
+          "name": "查尔斯·霍顿（Charles Holden）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：皮克雇用的建筑设计师，参与新车站设计。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "皮克雇用了建筑设计师查尔斯·霍顿"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u26",
+          "name": "萨德伯里镇站",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1931年开放的车站建筑，有明洁砖瓦界面和玻璃片的形式陈述。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "地铁站中的萨德伯里镇（SudburyTown）这一站对公众开放"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u27",
+          "name": "伦敦地铁系统车辆",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动：1924年替换的新型车辆，有座位、扶手与滑动双开门陈述。",
+          "evidence": [
+            {
+              "line": 47,
+              "quote": "将原来过时的车辆全部换成了现代形式设计的车辆"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u28",
+          "name": "亨利·贝克（Henry Beck）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：工程测绘人员，设计全新理念的地铁站示意图。",
+          "evidence": [
+            {
+              "line": 51,
+              "quote": "亨利·贝克（Henry Beck，1903—1974）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s01-u29",
+          "name": "地铁站示意图",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：用水平、垂直和对角线表达路线的图示，1933年推向公众。",
+          "evidence": [
+            {
+              "line": 51,
+              "quote": "亨利·贝克所设计的地铁示意图有两点创新"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s01-r01",
+          "subject_uid": "ch23-s01-u07",
+          "predicate": "derived_from",
+          "object_uid": "ch23-s01-u05",
+          "direction_basis": "原文说巴西特-格雷以工业设计公司名义改革，后者由前者改组而来。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "“巴西特-格雷”在“工业设计公司”的名义下进行改革"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r02",
+          "subject_uid": "ch23-s01-u04",
+          "predicate": "member_of",
+          "object_uid": "ch23-s01-u03",
+          "direction_basis": "原文以「协会发起人之一」写明格雷属于该协会。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "协会发起人之一是米尔纳·格雷"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r03",
+          "subject_uid": "ch23-s01-u05",
+          "predicate": "created_by",
+          "object_uid": "ch23-s01-u04",
+          "direction_basis": "原文称格雷是该工作室的合伙创立人，工作室为被创立方。",
+          "evidence": [
+            {
+              "line": 15,
+              "quote": "“巴西特-格雷”（Bassett-Gray）的合伙创立人"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r04",
+          "subject_uid": "ch23-s01-u12",
+          "predicate": "created_by",
+          "object_uid": "ch23-s01-u11",
+          "direction_basis": "原文以戈登·拉塞尔为主语「成立了」公司。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "并在1929年成立了戈登拉塞尔有限责任公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r05",
+          "subject_uid": "ch23-s01-u11",
+          "predicate": "influenced_by",
+          "object_uid": "ch23-s01-u14",
+          "direction_basis": "原文说拉塞尔崇拜吉姆森的作品，影响方向由崇拜者指向被崇拜者。",
+          "evidence": [
+            {
+              "line": 19,
+              "quote": "设计师恩斯特·吉姆森（Ernst Gimson，1864—1919)的作品"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r06",
+          "subject_uid": "ch23-s01-u16",
+          "predicate": "created_by",
+          "object_uid": "ch23-s01-u17",
+          "direction_basis": "原文「R. D. 拉塞尔……为墨菲收音机公司所做的设计」，设计者为施动方。",
+          "evidence": [
+            {
+              "line": 27,
+              "quote": "R. D. 拉塞尔（1903—1981）为墨菲收音机公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r07",
+          "subject_uid": "ch23-s01-u19",
+          "predicate": "member_of",
+          "object_uid": "ch23-s01-u10",
+          "direction_basis": "原文称皮克为工业设计协会成员。",
+          "evidence": [
+            {
+              "line": 29,
+              "quote": "工业设计协会成员是弗兰克·皮克（FrankPick）"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r08",
+          "subject_uid": "ch23-s01-u21",
+          "predicate": "created_by",
+          "object_uid": "ch23-s01-u22",
+          "direction_basis": "原文以考福尔为主语「设计的海报」。",
+          "evidence": [
+            {
+              "line": 34,
+              "quote": "麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r09",
+          "subject_uid": "ch23-s01-u24",
+          "predicate": "created_by",
+          "object_uid": "ch23-s01-u23",
+          "direction_basis": "原文「曼·雷曾经设计过」该实验性海报。",
+          "evidence": [
+            {
+              "line": 39,
+              "quote": "曼·雷曾经设计过地铁系统最实验性的海报"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s01-r10",
+          "subject_uid": "ch23-s01-u25",
+          "predicate": "commissioned_by",
+          "object_uid": "ch23-s01-u19",
+          "direction_basis": "原文「皮克雇用了建筑设计师查尔斯·霍顿」，设计师为受雇方。",
+          "evidence": [
+            {
+              "line": 45,
+              "quote": "皮克雇用了建筑设计师查尔斯·霍顿"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s01-f01",
+          "caption_no": "23.01",
+          "caption_line": 24,
+          "caption_quote": "图23.01：戈登·拉塞尔：书架，20世纪30年代，私人收藏/图片。",
+          "image": "images/f14d3658733487c299037d6006770d090fbc41c9fc542fe82e8596da96115ade.jpg",
+          "shows": "戈登·拉塞尔设计的书架，对应「现代书柜、书架」转向。",
+          "linked_uids": [
+            "ch23-s01-u15"
+          ]
+        },
+        {
+          "fid": "ch23-s01-f02",
+          "caption_no": "23.02",
+          "caption_line": 32,
+          "caption_quote": "图 23.02：R.D. 拉塞尔：墨菲收音机盒，1930 年。版权信息：mark follon/Alamy.",
+          "image": "images/865e21458873abeceeb342f8a59279960af70e53ac320da27a98a431160d0c4d.jpg",
+          "shows": "R.D. 拉塞尔为墨菲收音机设计的木质收音机盒，对应朴素外表与几何形状。",
+          "linked_uids": [
+            "ch23-s01-u16",
+            "ch23-s01-u17"
+          ]
+        },
+        {
+          "fid": "ch23-s01-f03",
+          "caption_no": "23.03",
+          "caption_line": 37,
+          "caption_quote": "图 23.03：麦克莱特·考福尔：伦敦地铁海报，1930 年。版权信息：Getty Images.",
+          "image": "images/4e60ab99b728dcff0d3281df9778b930bf0f1659d3193cd8d28bc0dce9c9efaf.jpg",
+          "shows": "麦克莱特·考福尔的伦敦地铁海报，对应以拳头与磁盘隐喻「动力」的设计。",
+          "linked_uids": [
+            "ch23-s01-u21",
+            "ch23-s01-u22"
+          ]
+        },
+        {
+          "fid": "ch23-s01-f04",
+          "caption_no": "23.04",
+          "caption_line": 42,
+          "caption_quote": "图 23.04：曼·雷，伦敦地铁海报，1939 年。",
+          "image": "images/84c46178767b6f0a64f3b065b653a78bbcac0de78ee9d1467d79cdaa39484e88.jpg",
+          "shows": "曼·雷的土星地铁海报，对应「最实验性的海报」陈述。",
+          "linked_uids": [
+            "ch23-s01-u23",
+            "ch23-s01-u24"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "type_gap",
+          "note": "原文反复提到销售商、管理者、店员与设计工作干涉，但15类无「职业／社会角色」类型；人物要求单个自然人、机构要求组织边界，均无法承接这些复数角色。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "产品基本上都是来自销售商、管理者、店员的意愿"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "佩夫斯纳的「90%」判断被作者注明「或许应该缓和些」，且属外部调研结论；精读卡保留其结论但不把评价性centage当作确证事实。",
+          "evidence": [
+            {
+              "line": 13,
+              "quote": "佩夫斯纳在其研究成果陈述中对于当时英国设计来说或许应该缓和些"
+            }
+          ]
+        },
+        {
+          "kind": "field_gap",
+          "note": "原文给出收音机盒、双开门车辆与示意图的具体结构参数，15类字段表没有「结构／工作原理」槽位，只能在 type_basis 与 shows 中描述。",
+          "evidence": [
+            {
+              "line": 47,
+              "quote": "设计了新的可以滑动的双开门"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s02",
+      "title": "英国现代主义设计的开端",
+      "heading_line": 55,
+      "span": [
+        55,
+        74
+      ],
+      "read": {
+        "paragraphs_read": 9,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s02-u01",
+          "name": "安布罗斯·希尔（Ambrose Heal）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：为中产阶级引进黑檀乌木家具。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "安布罗斯·希尔(Ambrose Heal，1872—1959)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u02",
+          "name": "黑檀乌木家具系列",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看系列家具，受法国家具设计风格影响。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "引进了一系列黑檀乌木家具"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u03",
+          "name": "希尔家（Heal& Sons）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有工厂名与工艺理念：继承工艺美术运动，专注农村硬木家具。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "安布罗斯·希尔有一个家具工厂名叫“希尔家”（Heal& Sons）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u04",
+          "name": "雅克·埃米尔·尔曼",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：法国家具设计师，其奢侈风格影响希尔家设计。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "法国家具设计师雅克·埃米尔·尔曼"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u05",
+          "name": "J.F.约翰逊",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：希尔家专门负责橱柜设计的人，改造尔曼风格。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "名叫J.F.约翰逊（生卒不详）的专门负责橱柜设计的人"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u06",
+          "name": "华林&吉洛公司（Waring&Gillow）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "伦敦家具制造商，有伦敦展厅、法国分部与现代艺术工作室。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "华林&吉洛公司是伦敦的一家家具制造商"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u07",
+          "name": "塞吉·希玛耶夫（Serge Chermayeff）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1928年加入华林&吉洛并主持现代艺术工作室。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "塞吉·希玛耶夫（Serge Chermayeff，1900—1996)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u08",
+          "name": "保罗·福洛（Paul Follot）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：法国室内装潢师，与希玛耶夫共同组织展览。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "与保罗·福洛（Paul Follot18771941）一起"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u09",
+          "name": "“现代艺术展”",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1928年在伦敦展厅举办的一次性展览，有组织者、展位与展陈内容。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "组织了一场大型的“现代艺术展”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u10",
+          "name": "钢管椅和桌子",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：希玛耶夫与福洛设计、华林&吉洛生产。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "希玛耶夫与保罗·福洛设计了一对钢管椅和桌子"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u11",
+          "name": "索耐特公司（Thonet)",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "在伦敦开展厅的钢制家具制造商，可说「在该公司之内」。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "当索耐特公司在英国伦敦开了一家展厅之后"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u12",
+          "name": "实用家具有限责任公司（P.E.L）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "开发金属家具生产线，有雇员、订单和具体椅型。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "最成功的是实用家具有限责任公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u13",
+          "name": "奥利弗·柏西·伯纳德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：剧场影院设计师，受雇为P.E.L.设计椅子。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "雇用剧场影院设计师奥利弗·柏西·伯纳德"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u14",
+          "name": "SP4B扶手椅",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的座椅，有绿色人造皮软垫与钢管支撑结构。",
+          "evidence": [
+            {
+              "line": 67,
+              "quote": "在SP4B扶手椅中，伯纳德采用绿色人造皮"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u15",
+          "name": "英国广播公司（BBC）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "以广播大厦新总部订单成为P.E.L.早期最重要客户。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "P.E.L.早期最重要的订单来自英国广播公司的新总部大楼"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u16",
+          "name": "乔治·瓦尔·迈尔（George Val Myer）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：广播大厦设计者、BBC装饰顾问。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "由乔治·瓦尔·迈尔(George Val Myer, 1883—1959)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u17",
+          "name": "广播大厦",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1932年完工的BBC总部建筑，有室内设计与家具采购陈述。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "完工于1932年"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u18",
+          "name": "二十世纪团体（Twentieth Century Group）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1930年由三位设计师成立，以促进英国现代建筑与设计为目标。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "他们三个成立“二十世纪团体”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u19",
+          "name": "RP6标准形式的椅子",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的标准化座椅，广播大厦大量采购并买下版权。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "广播大厦购买了大量的来自P.E.L.的RP6标准形式的椅子"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u20",
+          "name": "威尔斯·科茨（Wells Coates）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：工程师背景的设计师，受迈尔介绍加入BBC项目。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "建筑师威尔斯·科茨(Wells Coates, 1895—1958）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s02-u21",
+          "name": "悬浮麦克风",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的可旋转铝合金装置，后来成为BBC标准麦克风。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "他也可以设计悬浮的麦克风一个能够放置在墙上旋转的铝合金装置"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s02-r01",
+          "subject_uid": "ch23-s02-u02",
+          "predicate": "influenced_by",
+          "object_uid": "ch23-s02-u04",
+          "direction_basis": "原文「这些设计受法国家具设计师……奢侈风格的影响」。",
+          "evidence": [
+            {
+              "line": 59,
+              "quote": "这些设计受法国家具设计师雅克·埃米尔·尔曼"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s02-r02",
+          "subject_uid": "ch23-s02-u06",
+          "predicate": "host_of",
+          "object_uid": "ch23-s02-u09",
+          "direction_basis": "展览在华林&吉洛公司的伦敦展厅组织，公司/展厅为承办方。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "在华林&吉洛公司的伦敦展厅里组织了一场大型的“现代艺术展”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s02-r03",
+          "subject_uid": "ch23-s02-u07",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s02-u06",
+          "direction_basis": "原文说希玛耶夫加入该公司并成为其新工作室负责人。",
+          "evidence": [
+            {
+              "line": 61,
+              "quote": "加入这家公司，成为其新成立的现代艺术工作室的负责人"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s02-r04",
+          "subject_uid": "ch23-s02-u10",
+          "predicate": "created_by",
+          "object_uid": "ch23-s02-u07",
+          "direction_basis": "原文以希玛耶夫与福洛共同设计该对家具，取其中希玛耶夫为施动者。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "希玛耶夫与保罗·福洛设计了一对钢管椅和桌子"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s02-r05",
+          "subject_uid": "ch23-s02-u17",
+          "predicate": "contains",
+          "object_uid": "ch23-s02-u19",
+          "direction_basis": "原文「广播大厦购买了大量的……椅子」，大厦为容纳方。",
+          "evidence": [
+            {
+              "line": 71,
+              "quote": "广播大厦购买了大量的来自P.E.L.的RP6标准形式的椅子"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s02-r06",
+          "subject_uid": "ch23-s02-u20",
+          "predicate": "member_of",
+          "object_uid": "ch23-s02-u18",
+          "direction_basis": "原文「他们三个成立……」，成立者即为团体成员。",
+          "evidence": [
+            {
+              "line": 69,
+              "quote": "他们三个成立“二十世纪团体”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s02-r07",
+          "subject_uid": "ch23-s02-u21",
+          "predicate": "created_by",
+          "object_uid": "ch23-s02-u20",
+          "direction_basis": "原文「他也可以设计悬浮的麦克风」，科茨为设计者。",
+          "evidence": [
+            {
+              "line": 73,
+              "quote": "他也可以设计悬浮的麦克风"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "本节 0 图；现代艺术展、钢管椅与广播大厦室内均有实物陈述，但工作单未登记任何图示，无法做图证比对。"
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "「对英国大众来说过于艰涩」「煤气管道之类才用的材料」是1929—1930年杂志的嘲讽，不是作者或设计史结论；仅作当时的 reception 记录。",
+          "evidence": [
+            {
+              "line": 65,
+              "quote": "对英国大众来说过于艰涩"
+            }
+          ]
+        },
+        {
+          "kind": "type_ambiguity",
+          "note": "「民主现代主义的方法与现代主义精英」是观念层面的对照，原文未给出定义性陈述，未建为知识元；若建则落在「观念」与「文化」边界。",
+          "evidence": [
+            {
+              "line": 57,
+              "quote": "民主现代主义的方法与现代主义精英有着巨大的差异"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s03",
+      "title": "戈雷尔报告及其影响",
+      "heading_line": 75,
+      "span": [
+        75,
+        84
+      ],
+      "read": {
+        "paragraphs_read": 4,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s03-u01",
+          "name": "“设计与现代生活”系列收音机谈话节目",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1933年BBC开办的系列谈话节目，有明确主题范围。",
+          "evidence": [
+            {
+              "line": 77,
+              "quote": "开办了“设计与现代生活”的系列收音机谈话节目"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u02",
+          "name": "工业设计协会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "主张提升设计品质而非特定形式，在谈话节目中占传播优势。",
+          "evidence": [
+            {
+              "line": 77,
+              "quote": "工业设计协会主张提升设计品质"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u03",
+          "name": "功能适用性",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有明确主题定义并成为政府推广优秀设计的基础。",
+          "evidence": [
+            {
+              "line": 77,
+              "quote": "工业设计协会的“功能适用性”这一主题"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u04",
+          "name": "弗兰克·皮克",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：工业设计协会主席、艺术与工业委员会主席。",
+          "evidence": [
+            {
+              "line": 77,
+              "quote": "弗兰克·皮克是工业设计协会的主席"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u05",
+          "name": "戈雷尔报告",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "pending",
+          "type_basis": "有正式名称、主持人与政策后果；政府报告既可作出版物也可作档案，故存疑。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "因而后来被称为“戈雷尔报告”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u06",
+          "name": "洛德·戈雷尔（LordGorrell)",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：主持该商业部报告。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "这项报告是洛德·戈雷尔（LordGorrell)主持的"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u07",
+          "name": "英国商业部",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "发布报告并成立艺术与工业委员会的政府部门。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "英国商业部发布了一项报告"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u08",
+          "name": "艺术与工业委员会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1933年成立，有主席、成员构成、无年度资助与报告发布陈述。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "促成商业部1933年成立了艺术与工业委员会"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u09",
+          "name": "德意志工艺联盟（Deutscher Werkbund）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "作为对照被点名：不依赖德国政府。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "跟不依赖于德国政府的德意志工艺联盟"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u10",
+          "name": "多兰大厅（DorlandHall）",
+          "type": "地点",
+          "type_id": "place",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可说「在……之内」：伦敦的展览场地。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "在伦敦的多兰大厅(DorlandHall）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u11",
+          "name": "英国工业艺术展览",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1933年举办的大型展览，有焦点、分区与参展设计师。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "举办了一场大型的英国工业艺术展览"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u12",
+          "name": "法国现代风格的玻璃家具",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：奥利弗·希尔为皮尔金顿兄弟公司设计的玻璃家具。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "设计了一件法国现代风格的玻璃家具"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u13",
+          "name": "奥利弗·希尔（OliverHill）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：参展设计师，设计玻璃家具。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "包括从奥利弗·希尔（OliverHill,1887—1968）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u14",
+          "name": "“最低限度平面”设计原则",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有原则名称与适用对象：科茨为高层次消费者简化的平面形式。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "科茨的“最低限度平面”设计原则"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s03-u15",
+          "name": "“工业中的英国艺术”展览",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1935年在伦敦举行，有赞助机构与批评家评价。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "1935年，“工业中的英国艺术”展览在伦敦举行"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s03-r01",
+          "subject_uid": "ch23-s03-u05",
+          "predicate": "created_by",
+          "object_uid": "ch23-s03-u06",
+          "direction_basis": "原文以戈雷尔为主持人，报告由其主持形成。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "这项报告是洛德·戈雷尔（LordGorrell)主持的"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s03-r02",
+          "subject_uid": "ch23-s03-u08",
+          "predicate": "introduced_by",
+          "object_uid": "ch23-s03-u05",
+          "direction_basis": "原文「这项报告的一个结果，就是促成……成立」，报告在先。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "这项报告的一个结果，就是促成商业部1933年成立了艺术与工业委员会"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s03-r03",
+          "subject_uid": "ch23-s03-u08",
+          "predicate": "operated_by",
+          "object_uid": "ch23-s03-u04",
+          "direction_basis": "原文「由弗兰克·皮克作为主席领导」，委员会为由其运作的机构。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "艺术与工业委员会是由弗兰克·皮克作为主席领导的"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s03-r04",
+          "subject_uid": "ch23-s03-u11",
+          "predicate": "occurred_at",
+          "object_uid": "ch23-s03-u10",
+          "direction_basis": "原文「在伦敦的多兰大厅……举办」，事件指向地点。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "在伦敦的多兰大厅(DorlandHall）举办了一场大型的英国工业艺术展览"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s03-r05",
+          "subject_uid": "ch23-s03-u12",
+          "predicate": "created_by",
+          "object_uid": "ch23-s03-u13",
+          "direction_basis": "原文「奥利弗·希尔为……设计了一件……玻璃家具」。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s03-r06",
+          "subject_uid": "ch23-s03-u01",
+          "predicate": "commentary_by",
+          "object_uid": "ch23-s03-u04",
+          "direction_basis": "皮克在谈话总结中反复提到功能适用性主题。",
+          "evidence": [
+            {
+              "line": 77,
+              "quote": "他在谈话的总结中反复地提到工业设计协会的“功能适用性”这一主题"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "本节 0 图；多兰大厅展与玻璃家具有明确陈述，但工作单未登记图示，无法以图证核对展览陈列。"
+        },
+        {
+          "kind": "type_ambiguity",
+          "note": "「戈雷尔报告」既是政府发布的过程文件（档案）也有正式题名并被公开推行（出版物）；15类中两者都可说，故 pending 不代判。",
+          "evidence": [
+            {
+              "line": 79,
+              "quote": "名称为“优秀设计与日常用品的生产与展览”"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "「批评家认为该展览展出的作品很独特，只是有的作品构思比较差」是评论者意见而非作者的物件陈述，不作为展览的确定属性。",
+          "evidence": [
+            {
+              "line": 81,
+              "quote": "批评家认为该展览展出的作品很独特"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s04",
+      "title": "现代主义运动继续",
+      "heading_line": 85,
+      "span": [
+        85,
+        113
+      ],
+      "read": {
+        "paragraphs_read": 12,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s04-u01",
+          "name": "BBC广播大楼",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有建成事实与现代主义评价，是室内设计项目载体。",
+          "evidence": [
+            {
+              "line": 87,
+              "quote": "BBC广播大楼是英国现代主义阵营中一个主要成功的方面"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u02",
+          "name": "雷蒙德·麦格拉斯（Raymond McGrath)",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：三位成功完成BBC室内设计者之一，后聚焦建筑。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "雷蒙德·麦格拉斯（Raymond McGrath)后来主要聚焦在建筑方面的设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u03",
+          "name": "塞吉·希玛耶夫",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：BBC室内设计三人之一，1940年移居美国。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "1940年希玛耶夫移民到美国去了"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u04",
+          "name": "威尔斯·科茨",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：活跃于室内、家具与工业设计的现代主义者。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "塞吉·希玛耶夫与威尔斯·科茨则成为室内设计、家具和工业设计领域中的活跃分子"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u05",
+          "name": "杰克·普里查德（Jack Pritchard）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：Venesta市场经理、Isokon创建者。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "他在“Venesta”胶合板工厂担任市场经理"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u06",
+          "name": "“Venesta”胶合板工厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有市场经理与展览组织陈述，可说「在工厂之内」。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "在“Venesta”胶合板工厂的时候，他还举办过一个主要由勒·柯布西耶"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u07",
+          "name": "Isokon股份有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1933年成立的建筑公司，改名后以标准化房间原型与家具为目标。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "很快这个公司改名为“Isokon股份有限公司”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u08",
+          "name": "朗街公寓（Lawn Road Flats）",
+          "type": "建筑",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "钢筋混凝土四层标准化公寓，有内嵌家具、厨房与浴室设备陈述。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "这个项目是由钢筋混凝土建成的四层标准化公寓"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u09",
+          "name": "“火星”（MARS）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "立足现代建筑研究协会，成为CIAM英国分部。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "“火星”（MARS）与“第一单元”（Unit One）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u10",
+          "name": "“第一单元”（Unit One）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "画家、雕刻家与建筑师的共同组织，以出版物和展览推广现代主义。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "“第一单元”是一个关于画家、雕刻家和建筑师的共同组织"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u11",
+          "name": "现代建筑国际会议（CIAM）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有会议与英国分部陈述，可说「在会议之内」。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "已经成为现代建筑国际会议 CIAM"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u12",
+          "name": "本·尼克尔森（Ben Nicholson）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：第一单元成员、画家。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "成员中还有画家本·尼克尔森（Ben Nicholson,1894—1982）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u13",
+          "name": "赫伯特·里德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：批评家、第一单元成员。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "批评家赫伯特·里德(1893—1968)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u14",
+          "name": "沃尔特·格罗皮乌斯（Walter Gropius）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：因纳粹势力扩大移居英国并成为Isokon设计实际控制者。",
+          "evidence": [
+            {
+              "line": 95,
+              "quote": "沃尔特·格罗皮乌斯(Walter Gropius)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u15",
+          "name": "马塞尔·布鲁尔（Marcel Breuer）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：由格罗皮乌斯推荐为Isokon首席设计师。",
+          "evidence": [
+            {
+              "line": 97,
+              "quote": "他推荐布鲁尔为首席设计师"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u16",
+          "name": "悬臂式躺椅（Isokon）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的躺椅，有铝制模型、胶合板框架与填充软垫，图23.05有图证。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "他让布鲁尔设计悬臂式躺椅"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u17",
+          "name": "阿尔瓦·阿尔托（AlvarAalto's）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其悬臂式木条实验家具被作为设计目标。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "并希望带有阿尔瓦·阿尔托（AlvarAalto's）的特色"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u18",
+          "name": "普兰有限责任公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1932年成立，以聚集供应商的销售方案为创新。",
+          "evidence": [
+            {
+              "line": 101,
+              "quote": "塞吉·希玛耶夫成立了普兰有限责任公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u19",
+          "name": "迈克简易家具股份有限公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1929年成立，生产限量版现代胶合板家具。",
+          "evidence": [
+            {
+              "line": 106,
+              "quote": "杰拉尔德·萨莫斯(Gerald Summers, 1899—1967)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u20",
+          "name": "杰拉尔德·萨莫斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：成立公司并探索曲木胶合板家具。",
+          "evidence": [
+            {
+              "line": 106,
+              "quote": "萨莫斯探索了曲木的设计潜能"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u21",
+          "name": "芬玛（Finmar）有限责任公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由尚德与邦弗瑞成立以销售阿尔托家具，在英国市场成功。",
+          "evidence": [
+            {
+              "line": 112,
+              "quote": "成立了“芬玛（Finmar）有限责任公司”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s04-u22",
+          "name": "阿尔瓦·阿尔托（Alvar Aalto）设计的家具",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动：椅子、凳子、桌子与弯曲桦木悬臂椅。",
+          "evidence": [
+            {
+              "line": 112,
+              "quote": "阿尔瓦·阿尔托设计了很多现代木制家具"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s04-r01",
+          "subject_uid": "ch23-s04-u05",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s04-u06",
+          "direction_basis": "原文「他在……工厂担任市场经理」。",
+          "evidence": [
+            {
+              "line": 89,
+              "quote": "他在“Venesta”胶合板工厂担任市场经理"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r02",
+          "subject_uid": "ch23-s04-u08",
+          "predicate": "part_of",
+          "object_uid": "ch23-s04-u07",
+          "direction_basis": "原文「纳入公司的第一个大项目朗街公寓」，项目属于公司。",
+          "evidence": [
+            {
+              "line": 91,
+              "quote": "很快被纳入公司的第一个大项目朗街公寓"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r03",
+          "subject_uid": "ch23-s04-u09",
+          "predicate": "part_of",
+          "object_uid": "ch23-s04-u11",
+          "direction_basis": "原文「已经成为现代建筑国际会议 CIAM……的英国分部」。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "已经成为现代建筑国际会议 CIAM"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r04",
+          "subject_uid": "ch23-s04-u04",
+          "predicate": "member_of",
+          "object_uid": "ch23-s04-u09",
+          "direction_basis": "原文「科茨活跃在两个组织之间，即火星与第一单元」。",
+          "evidence": [
+            {
+              "line": 93,
+              "quote": "科茨活跃在两个组织之间"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r05",
+          "subject_uid": "ch23-s04-u16",
+          "predicate": "created_by",
+          "object_uid": "ch23-s04-u15",
+          "direction_basis": "原文「他推荐布鲁尔为首席设计师」及「他让布鲁尔设计悬臂式躺椅」。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "他让布鲁尔设计悬臂式躺椅"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r06",
+          "subject_uid": "ch23-s04-u16",
+          "predicate": "influenced_by",
+          "object_uid": "ch23-s04-u17",
+          "direction_basis": "原文「希望带有阿尔瓦·阿尔托的特色」，设计目标受其影响。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "并希望带有阿尔瓦·阿尔托（AlvarAalto's）的特色"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r07",
+          "subject_uid": "ch23-s04-u18",
+          "predicate": "created_by",
+          "object_uid": "ch23-s04-u03",
+          "direction_basis": "原文「塞吉·希玛耶夫成立了普兰有限责任公司」。",
+          "evidence": [
+            {
+              "line": 101,
+              "quote": "塞吉·希玛耶夫成立了普兰有限责任公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s04-r08",
+          "subject_uid": "ch23-s04-u21",
+          "predicate": null,
+          "object_uid": "ch23-s04-u22",
+          "direction_basis": "原文说芬玛成立「来销售」阿尔托设计的家具；受控谓词表无 sells/distributes/retails，故不硬塞。",
+          "evidence": [
+            {
+              "line": 112,
+              "quote": "来销售芬兰建筑师阿尔瓦·阿尔托所设计的家具"
+            }
+          ],
+          "predicate_gap_note": "「公司—销售对象作品」的分销关系无正式谓词；受控表无 distributes／sells／retails，保留缺口。"
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s04-f01",
+          "caption_no": "23.05",
+          "caption_line": 104,
+          "caption_quote": "图 23.05：马塞尔·布鲁尔，Isokon 有限责任公司的斜躺长椅，1936年。版权信息：V&A Images/Alamy.",
+          "image": "images/ed22d8697d7cd76f2606a7c3c1c1c793dc2f86af168f621490f0a03dae290507.jpg",
+          "shows": "布鲁尔为Isokon设计的斜躺长椅，胶合板框架与软垫对应悬臂式躺椅陈述。",
+          "linked_uids": [
+            "ch23-s04-u16"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "L95 末尾「这时，格罗皮乌斯成为“Isokon”」跨行断在 L97「在设计方面的实际控制者」，证据不可跨行，只能分别取短引。",
+          "evidence": [
+            {
+              "line": 95,
+              "quote": "这时，格罗皮乌斯成为“Isokon”"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "「芬玛销售阿尔托家具」属于商业分销关系，67条正式谓词无对应项，已记为 predicate=null。",
+          "evidence": [
+            {
+              "line": 112,
+              "quote": "来销售芬兰建筑师阿尔瓦·阿尔托所设计的家具"
+            }
+          ]
+        },
+        {
+          "kind": "claim_boundary",
+          "note": "「这把长椅却是他最成功的一件作品」「两次大战之间现代家具设计中最好的一件」是作者评价性判断，不作为可验证属性。",
+          "evidence": [
+            {
+              "line": 99,
+              "quote": "但是这把长椅却是他最成功的一件作品"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s05",
+      "title": "现代主义和工业艺术传统",
+      "heading_line": 114,
+      "span": [
+        114,
+        159
+      ],
+      "read": {
+        "paragraphs_read": 17,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s05-u01",
+          "name": "基思·莫里（Keith Murray）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：建筑师转自由设计师，设计玻璃、金属与陶瓷。",
+          "evidence": [
+            {
+              "line": 116,
+              "quote": "基思·莫里（Keith Murray,1892一1981）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u02",
+          "name": "流畅设计形式",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有支持者与风格倾向：莫里是最有力支持者，仍保留英国传统痕迹。",
+          "evidence": [
+            {
+              "line": 116,
+              "quote": "是“流畅设计形式”的最有力的支持者"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u03",
+          "name": "克里斯多佛·德雷瑟（Christopher Dresser)",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：作为19世纪晚期自由设计师被莫里继承。",
+          "evidence": [
+            {
+              "line": 116,
+              "quote": "自19世纪晚期克里斯多佛·德雷瑟（Christopher Dresser)以来"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u04",
+          "name": "威治伍德陶器",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "英国最老的陶瓷制造商，委托莫里设计咖啡器具、啤酒杯与水壶。",
+          "evidence": [
+            {
+              "line": 121,
+              "quote": "威治伍德陶器是英国最老的陶瓷制造商"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u05",
+          "name": "威治伍德啤酒陶杯",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：陶瓷啤酒杯，图23.06有图证。",
+          "evidence": [
+            {
+              "line": 121,
+              "quote": "陶瓷啤酒杯以及水壶等产品"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u06",
+          "name": "苏西·库珀（Susie Cooper）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1929年成立自己的陶瓷厂并形成平版印刷风格。",
+          "evidence": [
+            {
+              "line": 123,
+              "quote": "1929年，库珀成立了她自己的陶瓷厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u07",
+          "name": "克拉里斯·克利夫（ClariceCliff）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：纽波特生产线设计者，后成为威尔金森公司艺术总监。",
+          "evidence": [
+            {
+              "line": 123,
+              "quote": "克拉里斯·克利夫则开始在一个旧仓库中进行法国装饰风格的设计彩绘"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u08",
+          "name": "纽波特陶器厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "旧仓库所属工厂，克利夫在此开始生产线设计。",
+          "evidence": [
+            {
+              "line": 123,
+              "quote": "这家仓库属于纽波特陶器厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u09",
+          "name": "传奇器具",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1928年命名的生产线，有角度形状、生动色彩与手绘团队陈述。",
+          "evidence": [
+            {
+              "line": 123,
+              "quote": "并称这条生产线为“传奇器具”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u10",
+          "name": "马里恩·多恩（Marion Dorn）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：与考福尔在巴黎引入抽象豪华地毯。",
+          "evidence": [
+            {
+              "line": 125,
+              "quote": "马里恩·多恩（Marion Dorn）和她的平面设计师丈夫"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u11",
+          "name": "威尔顿皇家地毯厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "与爱丁堡纺织厂并列的有名工厂，可生产抽象设计多节地毯。",
+          "evidence": [
+            {
+              "line": 131,
+              "quote": "威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u12",
+          "name": "红犀牛收音机厂（Ecko）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1921年由科尔成立，在形式、材料和产品方法上开辟路径。",
+          "evidence": [
+            {
+              "line": 133,
+              "quote": "埃里克·柯卡姆·科尔（EricKirkham Cole）成立的红犀牛收音机厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u13",
+          "name": "威尔斯·科茨",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：受委托设计红犀牛收音机外壳。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "曾委托希玛耶夫和威尔斯·科茨以及其他的现代设计师来设计收音机外盒"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u14",
+          "name": "红犀牛AD-65 无线收音机",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的收音机：1934年第一版AD65，圆形扬声器与胡桃木或黑色人造树胶外壳。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "1934年，第一版AD65问世"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u15",
+          "name": "人造树胶",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "原文给出定义：一种新的塑造材料，因收音机外盒用途受重视。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "人造树胶是一种新的塑造材料"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u16",
+          "name": "HMV电熨斗",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的流线型电熨斗：铁制主体、瓷制加热线圈、一体把手。",
+          "evidence": [
+            {
+              "line": 142,
+              "quote": "由克里斯汀·巴曼（Christian Barman，1898—1980）所设计的"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u17",
+          "name": "乔治·卡沃丹（George Carwardine）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：汽车工程师，1932年发明安格泡灯。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "1932年，他发明了“安格泡灯”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u18",
+          "name": "安格泡灯",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动的工作灯：弹簧设计使部件自由移动，图23.08有图证。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "主要特征是弹簧设计，这可以让部件能够自由移动"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u19",
+          "name": "贝斯特莱特（Bestlite）桌灯",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的桌灯，1930年设计，是德国Typ K灯具的改良形式。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "他所设计的贝斯特莱特（Bestlite）桌灯是德国 Typ K灯具的一种改良形式"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u20",
+          "name": "Typ K灯具",
+          "type": "作品",
+          "type_id": "work",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "作为改良来源被点名，由包豪斯前教师戴尔早一年设计。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "TypK则是由包豪斯的前教学老师克里斯汀·戴尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u21",
+          "name": "克里斯汀·戴尔（Christian Dell）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：Typ K设计者。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "克里斯汀·戴尔(Christian Dell)早他一年所设计的款式"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u22",
+          "name": "克莉丝汀·弗雷德里克（Christine Frederick）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其家务管理理论指导布莱德的产品有效利用设计。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "克莉丝汀·弗雷德里克(Christine Frederick)之类的管理专家"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u23",
+          "name": "《家务工程：家具的科学管理》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有书名与出版年份（1920年），是弗雷德里克的理论载体。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "1920年，克莉丝汀·弗雷德里克出版了一本名为《家务工程：家具的科学管理》的书"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u24",
+          "name": "阿尔希·布莱德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：设计合理化厨房与1935年煤气炉。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "阿尔希·布莱德设计了让家务工作更加合理化的厨房"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u25",
+          "name": "威廉姆·莱瑟比（William Lethaby）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：深刻影响工业设计协会哲学理念。",
+          "evidence": [
+            {
+              "line": 150,
+              "quote": "威廉姆·莱瑟比(William Lethaby，1857—1931）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u26",
+          "name": "约翰·格劳克（John Gloag）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：多产批评家，寻求英国风格与大众生产的糅合。",
+          "evidence": [
+            {
+              "line": 150,
+              "quote": "批评家约翰·格劳克(John Gloag， 1896—1981)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u27",
+          "name": "赫伯特·里德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：机器美学最热情的支持者，《艺术与工业》作者。",
+          "evidence": [
+            {
+              "line": 154,
+              "quote": "诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u28",
+          "name": "《艺术与工业》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1934年出版的著作，提出抽象艺术家是机器产品灵感之源。",
+          "evidence": [
+            {
+              "line": 154,
+              "quote": "1934年，他在《艺术与工业》这本书中说"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u29",
+          "name": "尼古拉斯·佩夫斯纳",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1937年出版英国工业商品批评之作。",
+          "evidence": [
+            {
+              "line": 156,
+              "quote": "尼古拉斯·佩夫斯纳(Nicholas Pevsner)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s05-u30",
+          "name": "《现代运动的先驱者》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "佩夫斯纳早期专著，建立从水晶宫到格罗皮乌斯的现代设计线索。",
+          "evidence": [
+            {
+              "line": 156,
+              "quote": "早期还出版了专著《现代运动的先驱者》"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s05-r01",
+          "subject_uid": "ch23-s05-u01",
+          "predicate": "influenced_by",
+          "object_uid": "ch23-s05-u03",
+          "direction_basis": "原文「像德雷瑟一样，他将现代风格引进一些不同领域的厂家」。",
+          "evidence": [
+            {
+              "line": 116,
+              "quote": "像德雷瑟一样，他将现代风格引进一些不同领域的厂家"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r02",
+          "subject_uid": "ch23-s05-u05",
+          "predicate": "created_by",
+          "object_uid": "ch23-s05-u01",
+          "direction_basis": "原文「为威治伍德陶器……设计……陶瓷啤酒杯」，莫里为设计者。",
+          "evidence": [
+            {
+              "line": 121,
+              "quote": "为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r03",
+          "subject_uid": "ch23-s05-u09",
+          "predicate": "created_by",
+          "object_uid": "ch23-s05-u07",
+          "direction_basis": "原文「1928年，克利夫开始她在纽波特的生产线设计，并称这条生产线为……」。",
+          "evidence": [
+            {
+              "line": 123,
+              "quote": "1928年，克利夫开始她在纽波特的生产线设计"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r04",
+          "subject_uid": "ch23-s05-u14",
+          "predicate": "created_by",
+          "object_uid": "ch23-s05-u13",
+          "direction_basis": "原文「来自威尔斯·科茨所设计的圆形外壳」。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "来自威尔斯·科茨所设计的圆形外壳"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r05",
+          "subject_uid": "ch23-s05-u14",
+          "predicate": null,
+          "object_uid": "ch23-s05-u15",
+          "direction_basis": "原文说收音机外盒「可以利用人造树胶投入生产」；material 不在15类、uses_material 不在谓词表。",
+          "evidence": [
+            {
+              "line": 140,
+              "quote": "这些外盒都可以利用人造树胶投入生产"
+            }
+          ],
+          "predicate_gap_note": "「器物—材料」关系无正式谓词，受控表只有 uses_procedure，不能把材料当工序。"
+        },
+        {
+          "rid": "ch23-s05-r06",
+          "subject_uid": "ch23-s05-u18",
+          "predicate": "created_by",
+          "object_uid": "ch23-s05-u17",
+          "direction_basis": "原文「1932年，他发明了“安格泡灯”」，卡沃丹为发明者。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "1932年，他发明了“安格泡灯”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r07",
+          "subject_uid": "ch23-s05-u19",
+          "predicate": "derived_from",
+          "object_uid": "ch23-s05-u20",
+          "direction_basis": "原文「贝斯特莱特桌灯是德国 Typ K灯具的一种改良形式」。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "贝斯特莱特（Bestlite）桌灯是德国 Typ K灯具的一种改良形式"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r08",
+          "subject_uid": "ch23-s05-u20",
+          "predicate": "created_by",
+          "object_uid": "ch23-s05-u21",
+          "direction_basis": "原文「TypK则是由……克里斯汀·戴尔……早他一年所设计的款式」。",
+          "evidence": [
+            {
+              "line": 144,
+              "quote": "克里斯汀·戴尔(Christian Dell)早他一年所设计的款式"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r09",
+          "subject_uid": "ch23-s05-u23",
+          "predicate": "authored_by",
+          "object_uid": "ch23-s05-u22",
+          "direction_basis": "原文「弗雷德里克出版了一本名为……的书」。",
+          "evidence": [
+            {
+              "line": 148,
+              "quote": "克莉丝汀·弗雷德里克出版了一本名为《家务工程：家具的科学管理》的书"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r10",
+          "subject_uid": "ch23-s05-u28",
+          "predicate": "authored_by",
+          "object_uid": "ch23-s05-u27",
+          "direction_basis": "原文「1934年，他在《艺术与工业》这本书中说」。",
+          "evidence": [
+            {
+              "line": 154,
+              "quote": "1934年，他在《艺术与工业》这本书中说"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s05-r11",
+          "subject_uid": "ch23-s05-u30",
+          "predicate": "authored_by",
+          "object_uid": "ch23-s05-u29",
+          "direction_basis": "原文「早期还出版了专著《现代运动的先驱者》」。",
+          "evidence": [
+            {
+              "line": 156,
+              "quote": "早期还出版了专著《现代运动的先驱者》"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s05-f01",
+          "caption_no": "23.06",
+          "caption_line": 119,
+          "caption_quote": "图23.06：基思·莫里，威治伍德陶器，啤酒陶杯，1934 年。版权信息：Decorative Arts/Alamy",
+          "image": "images/4eee0c20f6899952927d9fe3b164057f3784565ed63aab328fe072920bc9cc03.jpg",
+          "shows": "威治伍德啤酒陶杯，对应莫里为威治伍德设计的陶瓷啤酒杯陈述。",
+          "linked_uids": [
+            "ch23-s05-u05"
+          ]
+        },
+        {
+          "fid": "ch23-s05-f02",
+          "caption_no": "23.08",
+          "caption_line": 135,
+          "caption_quote": "图 23.08：乔治·卡沃丹，安格泡灯，1933年。",
+          "image": "images/55e678facf51d42baf428095d6034fdc315132dbd059e473d33353cb2bd087d5.jpg",
+          "shows": "乔治·卡沃丹的安格泡灯，对应弹簧设计让部件自由移动的陈述。",
+          "linked_uids": [
+            "ch23-s05-u18"
+          ]
+        },
+        {
+          "fid": "ch23-s05-f03",
+          "caption_no": null,
+          "caption_line": null,
+          "caption_quote": null,
+          "image": "images/275c871232bd8938a2f5da2236bf1665ec8a31639f6366e1eca8d635c7b06eb9.jpg",
+          "shows": "工作单未给图注；图片行位于安格泡灯段落后，仅登记资产，不推断画面内容。",
+          "linked_uids": []
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "type_gap",
+          "note": "「传奇女孩」是被点名的一群女性贸易展会推广者，但人物要求单个自然人、机构要求组织章程；15类无「群体／角色」类型，故不建元。",
+          "evidence": [
+            {
+              "line": 123,
+              "quote": "也就是大家所知道的“传奇女孩”"
+            }
+          ]
+        },
+        {
+          "kind": "field_gap",
+          "note": "第三幅图在工作单里只有 image，没有 caption_no、caption_line 与 caption_quote；无图注可核对画面与正文对应关系。",
+          "evidence": [
+            {
+              "line": 146,
+              "quote": "275c871232bd8938a2f5da2236bf1665"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "图23.07的图注被并入 L133 正文（「Ecko图 23.07：……」），工作单未登记为 figures 条目；只能按正文行取证。",
+          "evidence": [
+            {
+              "line": 133,
+              "quote": "Ecko图 23.07：威尔斯·科茨，红犀牛AD-65 无线收音机"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "格林哈尔希对啤酒杯的「都铎王朝风格的强烈怀旧感觉」是设计史学家的解释，作为评论记录而非杯子的确定属性。",
+          "evidence": [
+            {
+              "line": 121,
+              "quote": "但还是有些都铎王朝风格的强烈怀旧感觉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s06",
+      "title": "交通",
+      "heading_line": 160,
+      "span": [
+        160,
+        161
+      ],
+      "read": {
+        "paragraphs_read": 0,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "empty_section",
+          "note": "工作单标 text_status=empty，span[160,161] 只有标题「交通」，text 数组为空；转写未提供正文，故不建知识元与关系，也不补写原文没有的内容。"
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s07",
+      "title": "汽车",
+      "heading_line": 162,
+      "span": [
+        162,
+        196
+      ],
+      "read": {
+        "paragraphs_read": 14,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s07-u01",
+          "name": "亨利·福特（Henry Ford）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：T型小汽车发明者，1911年在英国建装配厂。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "亨利·福特（Henry Ford）发明的T型小汽车"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u02",
+          "name": "T型小汽车",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动：第一次投入大众生产的小轿车，在英国赢得市场。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "T型小汽车是第一次投入大众生产的小轿车"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u03",
+          "name": "劳斯莱斯",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "发布银魅、后买下宾利等公司产权的英国汽车制造商。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "劳斯莱斯发布了其有名的“银魅”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u04",
+          "name": "银魅（SilverGhost）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1907年发布的奢侈汽车，以工程技术与低噪音驾驶闻名。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "直到1925年停止生产，“银魅”建立了汽车设计的最高标准"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u05",
+          "name": "W.O. 宾利",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：20世纪20年代早期建立宾利工厂。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "由 W.O. 宾利(1888—1971）20世纪20年代早期建立的工厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u06",
+          "name": "宾利",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "银魅的主要竞争对手，工厂从游览车转向封闭驾驶室轿车。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "“银魅”最主要的竞争对手是“宾利”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u07",
+          "name": "阿斯顿·马丁",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "由贵族汽车改良而来的跑车与赛车制造商。",
+          "evidence": [
+            {
+              "line": 168,
+              "quote": "英国阿斯顿·马丁和捷豹先驱性的奢侈汽车"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u08",
+          "name": "燕子边车公司（Swallow SidecarCompany）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1922年由里昂斯与沃姆斯利创立，生产摩托车和双轮马车。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "燕子边车公司(Swallow SidecarCompany)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u09",
+          "name": "威廉·里昂斯（William Lyons）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：燕子边车公司创立者之一。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "由威廉·里昂斯(William Lyons, 1901—1985)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u10",
+          "name": "SS1",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作的跑车：瘦长车身、低挡风玻璃与圆形背面。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "九年后，这家公司发布第一辆跑车，即SS1"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u11",
+          "name": "捷豹汽车公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由燕子边车公司经SS汽车公司改名而来，20世纪30年代中期启用捷豹名。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "就再次改为捷豹汽车公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u12",
+          "name": "威廉·莫里斯（汽车制造商）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1877—1963，先生产自行车后转汽车，与工艺美术运动创始人区分。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "这里的莫里斯与工艺美术运动的创始人莫里斯要区分开来"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u13",
+          "name": "牛津（Oxford）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1913年进入市场的两座汽车，以圆形牛板鼻与安全舒适声誉被陈述。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "莫里斯努力了三年的汽车“牛津”（Oxford）在1913年开始进入市场"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u14",
+          "name": "考利（Cowley）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1915年起设计的莫里斯更大版本车型，有两座与四座。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "莫里斯开始设计更大版本的车型考利（Cowley）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u15",
+          "name": "米诺尔（Minor）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1928年引入的小汽车，因时机与价格不敌奥斯丁7；战后重新引进才成功。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "公司引进了种形式更加新颖的小汽车米诺尔（Minor）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u16",
+          "name": "赫伯特·奥斯丁（HerbertAustin）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1905年建立汽车工厂，设计奥斯丁7。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "赫伯特·奥斯丁在1905年建立了自己的汽车工厂"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u17",
+          "name": "斯坦利·埃奇（StanleyEdge）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：年轻设计师，与奥斯丁共同设计奥斯丁7。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "设计师斯坦利·埃奇（StanleyEdge，1903—1990）设计的"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u18",
+          "name": "奥斯丁7（Austin7）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1922年推出的四座小汽车，迎合低收入家庭，图23.09有图证。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "1922年，该公司引进了“奥斯丁7”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u19",
+          "name": "壳牌汽油公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "在皮克领导下发起旅行招贴活动，并设加油站。",
+          "evidence": [
+            {
+              "line": 183,
+              "quote": "汽油泵最主要的客户是壳牌汽油公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u20",
+          "name": "杰克·贝丁顿（Jack Beddington）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1929年成为壳牌公关经理，建立美学广告概念。",
+          "evidence": [
+            {
+              "line": 189,
+              "quote": "他在1929年成为该公司的公关经理"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u21",
+          "name": "“无论你去哪儿，你觉得壳牌可靠”招贴广告",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：旅游系列招贴，图23.10有图证。",
+          "evidence": [
+            {
+              "line": 195,
+              "quote": "“无论你去哪儿，你觉得壳牌可靠”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s07-u22",
+          "name": "埃德加·安斯沃思（Edgar Ainsworth）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：图注明确为壳牌招贴广告作者。",
+          "evidence": [
+            {
+              "line": 193,
+              "quote": "图23.10：埃德加·安斯沃思"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s07-r01",
+          "subject_uid": "ch23-s07-u02",
+          "predicate": "created_by",
+          "object_uid": "ch23-s07-u01",
+          "direction_basis": "原文「亨利·福特发明的T型小汽车」。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "亨利·福特（Henry Ford）发明的T型小汽车"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s07-r02",
+          "subject_uid": "ch23-s07-u04",
+          "predicate": "created_by",
+          "object_uid": "ch23-s07-u03",
+          "direction_basis": "原文「劳斯莱斯发布了其有名的“银魅”」。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "劳斯莱斯发布了其有名的“银魅”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s07-r03",
+          "subject_uid": "ch23-s07-u06",
+          "predicate": "created_by",
+          "object_uid": "ch23-s07-u05",
+          "direction_basis": "原文「由 W.O. 宾利……建立的工厂所制造的」。",
+          "evidence": [
+            {
+              "line": 166,
+              "quote": "由 W.O. 宾利(1888—1971）20世纪20年代早期建立的工厂"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s07-r04",
+          "subject_uid": "ch23-s07-u10",
+          "predicate": "created_by",
+          "object_uid": "ch23-s07-u08",
+          "direction_basis": "原文「九年后，这家公司发布第一辆跑车，即SS1」。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "九年后，这家公司发布第一辆跑车，即SS1"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s07-r05",
+          "subject_uid": "ch23-s07-u11",
+          "predicate": "renamed_from",
+          "object_uid": "ch23-s07-u08",
+          "direction_basis": "原文「公司将其名字更改为SS汽车有限公司……再次改为捷豹汽车公司」。",
+          "evidence": [
+            {
+              "line": 170,
+              "quote": "公司将其名字更改为SS汽车有限公司"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s07-r06",
+          "subject_uid": "ch23-s07-u18",
+          "predicate": "created_by",
+          "object_uid": "ch23-s07-u16",
+          "direction_basis": "原文「这款汽车是由赫伯特·奥斯丁和……设计的」。",
+          "evidence": [
+            {
+              "line": 176,
+              "quote": "这款汽车是由赫伯特·奥斯丁和一位年轻的设计师"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s07-r07",
+          "subject_uid": "ch23-s07-u15",
+          "predicate": null,
+          "object_uid": "ch23-s07-u18",
+          "direction_basis": "原文「米诺尔……与当时流行的奥斯丁7形成竞争」；受控谓词无 competes_with。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "与当时流行的奥斯丁7（Austin7）形成竞争"
+            }
+          ],
+          "predicate_gap_note": "「产品—竞品」关系无正式谓词，受控表无 competes_with／rival_of。"
+        },
+        {
+          "rid": "ch23-s07-r08",
+          "subject_uid": "ch23-s07-u21",
+          "predicate": "created_by",
+          "object_uid": "ch23-s07-u22",
+          "direction_basis": "图23.10图注明确署名埃德加·安斯沃思。",
+          "evidence": [
+            {
+              "line": 193,
+              "quote": "图23.10：埃德加·安斯沃思"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s07-f01",
+          "caption_no": "23.09",
+          "caption_line": 181,
+          "caption_quote": "图 23.09：赫伯特·奥斯丁和斯坦利·埃奇，“奥斯丁7”，1922年，版权信息：Heritage Image Partnership Ltd/Alamy.",
+          "image": "images/204af2cde0abc345e5b8cfc202ba7bf716ba2694920823a017ebb9233d882714.jpg",
+          "shows": "赫伯特·奥斯丁与斯坦利·埃奇设计的“奥斯丁7”，对应四座游览车与大众市场陈述。",
+          "linked_uids": [
+            "ch23-s07-u18"
+          ]
+        },
+        {
+          "fid": "ch23-s07-f02",
+          "caption_no": "23.10",
+          "caption_line": 193,
+          "caption_quote": "图23.10：埃德加·安斯沃思，“无论你去哪儿，你觉得壳牌可靠”，招贴广告，1934年。",
+          "image": "images/36366f2e36478986bc76f4a3e099a257f937945b7c24f60bf685a74795acae01.jpg",
+          "shows": "埃德加·安斯沃思的“你觉得壳牌可靠”招贴，对应壳牌公司鼓励驾车观光的招贴活动陈述。",
+          "linked_uids": [
+            "ch23-s07-u21",
+            "ch23-s07-u22"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "name_boundary",
+          "note": "L172 的威廉·莫里斯（1877—1963）是汽车制造商，原文特意提醒「与工艺美术运动的创始人莫里斯要区分开来」；两段莫里斯不可合并。",
+          "evidence": [
+            {
+              "line": 172,
+              "quote": "这里的莫里斯与工艺美术运动的创始人莫里斯要区分开来"
+            }
+          ]
+        },
+        {
+          "kind": "claim_boundary",
+          "note": "「亨利·福特发明的T型小汽车是第一次投入大众生产的小轿车」为原文的「或许由于……」语境下的历史判断，未给出比较依据。",
+          "evidence": [
+            {
+              "line": 164,
+              "quote": "或许由于蒸汽机车是在英国发明的"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "米诺尔与奥斯丁7的竞争关系无正式谓词可载，已记 null；不挪用 related_to。",
+          "evidence": [
+            {
+              "line": 174,
+              "quote": "与当时流行的奥斯丁7（Austin7）形成竞争"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s08",
+      "title": "铁路",
+      "heading_line": 197,
+      "span": [
+        197,
+        224
+      ],
+      "read": {
+        "paragraphs_read": 9,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s08-u01",
+          "name": "伦敦、英格兰中部和苏格兰铁路公司（LMS）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1921年铁路法后四大铁路公司之一，发布流线型机车头。",
+          "evidence": [
+            {
+              "line": 199,
+              "quote": "伦敦、英格兰中部和苏格兰铁路公司（LMS）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u02",
+          "name": "伦敦与东北地区铁路公司（LNER）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "四大公司之一，线路遍布英国大部分地区并经营招贴广告。",
+          "evidence": [
+            {
+              "line": 199,
+              "quote": "伦敦与东北地区铁路公司（LNER）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u03",
+          "name": "大西部铁路公司（GWR）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1921年铁路法后四大公司之一，委托现代招贴设计师。",
+          "evidence": [
+            {
+              "line": 199,
+              "quote": "大西部铁路公司（GWR）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u04",
+          "name": "南部铁路公司（SR）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "四大公司之一，委托奥斯丁·库珀设计海报。",
+          "evidence": [
+            {
+              "line": 199,
+              "quote": "南部铁路公司（SR）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u05",
+          "name": "奈吉尔格·雷斯利（Nigel Gresley）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：LNER首席机械工程师，设计A4。",
+          "evidence": [
+            {
+              "line": 199,
+              "quote": "奈吉尔格·雷斯利(Nigel Gresley, 1876—1941）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u06",
+          "name": "“太平洋号”机车系列",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1922年发布的机车系列，含A1、A2、A3，有瘦长圆柱形锅炉陈述。",
+          "evidence": [
+            {
+              "line": 201,
+              "quote": "新的机车系列发布了，即我们熟知的“太平洋号”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u07",
+          "name": "A4机车",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1935年发布的完整流线型火车机车头，图23.11有图证。",
+          "evidence": [
+            {
+              "line": 201,
+              "quote": "雷斯利在A4设计中使用流线型设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u08",
+          "name": "伯灵顿·瑟弗（Burlington Zephyr）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "context",
+          "decision": "pending",
+          "type_basis": "原文以「所设计的」措辞出现，但英文名指火车，类型在作品／人物间两可。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "伯灵顿·瑟弗（Burlington Zephyr）所设计的“飞行的汉堡包”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u09",
+          "name": "威廉·斯坦菲尔德（William Stanfield）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：LMS首席机械工程师，设计加冕礼。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "威廉·斯坦菲尔德（William Stanfield,1876—1965）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u10",
+          "name": "加冕礼（CoronationScot）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "LMS发布的流线型机车头，用于证明公司与LNER同样现代。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "设计了当时的加冕礼（CoronationScot）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u11",
+          "name": "威廉·蒂斯代尔（WilliamTeasdale）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：LNER广告经理，试图整合所有广告。",
+          "evidence": [
+            {
+              "line": 212,
+              "quote": "这个经理名为威廉·蒂斯代尔（WilliamTeasdale，生卒不详）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u12",
+          "name": "赛西尔·丹德里奇（CecilDandridge）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：与蒂斯代尔共同起用商业艺术家展示新LNER。",
+          "evidence": [
+            {
+              "line": 212,
+              "quote": "蒂斯代尔和赛西尔·丹德里奇(CecilDandridge，生卒不详）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u13",
+          "name": "汤姆·珀维斯（Tom Purvis）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：LNER最知名图像的设计者。",
+          "evidence": [
+            {
+              "line": 214,
+              "quote": "最有名的图像是汤姆·珀维斯(Tom Purvis，1888—1959)所设计的"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u14",
+          "name": "A. M.卡桑尔德",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：法国海报画家，也为LMS做现代招贴。",
+          "evidence": [
+            {
+              "line": 214,
+              "quote": "来自法国的 A. M.卡桑尔德"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u15",
+          "name": "“东海愉悦”系列",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "珀维斯设计的三张一套海报系列，描绘海边愉悦场景，图23.12有图证。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "对于这些“东海愉悦”系列，珀维斯设计了三张系列"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u16",
+          "name": "吉尔·桑斯（Gill Sans）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有字形名称、发布年份与发布公司，用于海报文本。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "图上文本“东岸愉悦”被设置为吉尔·桑斯（Gill Sans）文字形式"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u17",
+          "name": "埃里克·吉尔（Eric Gill）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：吉尔·桑斯文字形式以他命名。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "埃里克·吉尔(Eric Gill)的文字形式是蒙纳公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u18",
+          "name": "蒙纳公司（MonotypeCorporation）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1928年发布吉尔·桑斯文字形式的公司。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "蒙纳公司(MonotypeCorporation)1928年所发布的新形式"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s08-u19",
+          "name": "奥斯丁·库珀（Austin Cooper）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：为南方铁路公司设计奇特海报。",
+          "evidence": [
+            {
+              "line": 223,
+              "quote": "奥斯丁·库珀（Austin Cooper, 18901964）也为南方铁路公司"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s08-r01",
+          "subject_uid": "ch23-s08-u05",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s08-u02",
+          "direction_basis": "原文称雷斯利为LNER首席机械工程师。",
+          "evidence": [
+            {
+              "line": 199,
+              "quote": "奈吉尔格·雷斯利(Nigel Gresley, 1876—1941）"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s08-r02",
+          "subject_uid": "ch23-s08-u06",
+          "predicate": "created_by",
+          "object_uid": "ch23-s08-u05",
+          "direction_basis": "原文「雷斯利将其注意力集中在设计……新的机车系列发布了」。",
+          "evidence": [
+            {
+              "line": 201,
+              "quote": "雷斯利将其注意力集中在设计大而宽敞的旅客机车"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s08-r03",
+          "subject_uid": "ch23-s08-u07",
+          "predicate": "created_by",
+          "object_uid": "ch23-s08-u05",
+          "direction_basis": "原文「雷斯利在A4设计中使用流线型设计」。",
+          "evidence": [
+            {
+              "line": 201,
+              "quote": "雷斯利在A4设计中使用流线型设计"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s08-r04",
+          "subject_uid": "ch23-s08-u10",
+          "predicate": "created_by",
+          "object_uid": "ch23-s08-u09",
+          "direction_basis": "原文「首席机械工程师威廉·斯坦菲尔德……设计了当时的加冕礼」。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "设计了当时的加冕礼（CoronationScot）"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s08-r05",
+          "subject_uid": "ch23-s08-u15",
+          "predicate": "created_by",
+          "object_uid": "ch23-s08-u13",
+          "direction_basis": "原文「对于这些‘东海愉悦’系列，珀维斯设计了三张系列」。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "对于这些“东海愉悦”系列，珀维斯设计了三张系列"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s08-r06",
+          "subject_uid": "ch23-s08-u15",
+          "predicate": null,
+          "object_uid": "ch23-s08-u16",
+          "direction_basis": "原文只说海报文字「被设置为吉尔·桑斯文字形式」；uses_font无正式谓词。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "图上文本“东岸愉悦”被设置为吉尔·桑斯（Gill Sans）文字形式"
+            }
+          ],
+          "predicate_gap_note": "「作品—字体」的使用关系无正式谓词，不能把字体当 uses_procedure。"
+        },
+        {
+          "rid": "ch23-s08-r07",
+          "subject_uid": "ch23-s08-u16",
+          "predicate": "created_by",
+          "object_uid": "ch23-s08-u17",
+          "direction_basis": "原文以「埃里克·吉尔的文字形式」指称该字体，图23.16图注亦署名吉尔。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "埃里克·吉尔(Eric Gill)的文字形式是蒙纳公司"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s08-f01",
+          "caption_no": "23.11",
+          "caption_line": 206,
+          "caption_quote": "图 23.11：奈吉尔格·雷斯利，A4 Silver Jubilee机车，伦敦与东北地区铁路公司，1936年。",
+          "image": "images/62c13e95ac62285f33900312f8109808eedfee16cf83f46eee2f5f2bdebeb8b2.jpg",
+          "shows": "奈吉尔格·雷斯利设计的A4 Silver Jubilee机车，对应流线型与1935年发布陈述。",
+          "linked_uids": [
+            "ch23-s08-u07",
+            "ch23-s08-u05"
+          ]
+        },
+        {
+          "fid": "ch23-s08-f02",
+          "caption_no": "23.12",
+          "caption_line": 219,
+          "caption_quote": "图23.12：汤姆·珀维斯，伦敦与东北地区铁路公司的东海岸，海报，1928年。版权信息：akg-images.",
+          "image": "images/6a20144eb1ff9e8af2c4e05c33895574c1d24167c0314f8a896b142e34a9971e.jpg",
+          "shows": "汤姆·珀维斯为LNER设计的东海岸海报，对应「东海愉悦」系列海报陈述。",
+          "linked_uids": [
+            "ch23-s08-u15",
+            "ch23-s08-u13"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "transcription_defect",
+          "note": "L203「扫频设计形式受到了德国火车所采用的空」与 L210「气动力学的启发」被图注与版权行隔断，证据不能跨行，按两行分别保留。",
+          "evidence": [
+            {
+              "line": 203,
+              "quote": "扫频设计形式受到了德国火车所采用的空"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "「伯灵顿·瑟弗（Burlington Zephyr）」在原文中被写成「所设计的」主语，但英文名可指流线型火车；人物／作品两可，故 decision=pending。",
+          "evidence": [
+            {
+              "line": 210,
+              "quote": "伯灵顿·瑟弗（Burlington Zephyr）所设计的"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "海报文字采用某字体的关系不是 uses_procedure，受控谓词表没有 uses_font／set_in_type，已记 null。",
+          "evidence": [
+            {
+              "line": 216,
+              "quote": "被设置为吉尔·桑斯（Gill Sans）文字形式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s09",
+      "title": "英国大型客轮",
+      "heading_line": 225,
+      "span": [
+        225,
+        237
+      ],
+      "read": {
+        "paragraphs_read": 4,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s09-u01",
+          "name": "丘纳德公司（Cunard）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "拥有英国最古老船队之一，1934年与白星联合并建造玛丽女王。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "拥有英国最古老船队之一的丘纳德公司（Cunard）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u02",
+          "name": "白星（White Star）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "丘纳德的竞争对手，1934年与其联合。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "在1934年与其竞争对手白星（White Star）联合起来"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u03",
+          "name": "阿基塔利亚（Aquitania)",
+          "type": "作品",
+          "type_id": "work",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "被点名的战前旧船之一，作为过时时陈述。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "比如罗马的阿基塔利亚（Aquitania)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u04",
+          "name": "玛丽女王（QueenMary）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1936年首航的游轮，以艺术装饰运动风格、30余种木材和公共空间为陈述，图23.13有图证。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "于是就建立了一艘新船“玛丽女王”（QueenMary）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u05",
+          "name": "保罗·格林哈尔希（Paul Greenhalgh）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：提出「英国式的折中主义」说法。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "保罗·格林哈尔希所说的“英国式的折中主义”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u06",
+          "name": "英国式的折中主义",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有命名者与被玛丽女王风格反映的陈述。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "这种风格反映了保罗·格林哈尔希所说的“英国式的折中主义”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u07",
+          "name": "福米卡家具塑料贴面",
+          "type": "术语",
+          "type_id": "term",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有明确名称与「新型装饰材料」定义，用于头等舱浴室。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "福米卡家具塑料贴面，这在当时是一种新型装饰材料"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u08",
+          "name": "俄里翁（Orion）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1935年完成的现代室内风格轮船，设东方航线并有空调。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "有着现代室内设计风格的两艘轮船是“俄里翁(Orion)”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u09",
+          "name": "奥卡德斯（Orcades）",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1937年建成，与俄里翁同属安德森家族所有的现代风格轮船。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "而后者是在1937年建成"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u10",
+          "name": "克林·安德森家族",
+          "type": "家族",
+          "type_id": "family",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到家族：两艘船的拥有者并委托室内设计。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "克林·安德森（Colin Anderson）家族是这两艘船的拥有者"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u11",
+          "name": "布莱恩·罗克（Brian O'Rorke）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：新西兰现代主义建筑师，两船室内设计者。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "新西兰现代主义建筑师布莱恩·罗克(Brian O'Rorke"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u12",
+          "name": "爱丁堡纺织厂",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "为两艘船提供地毯设计。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "爱丁堡纺织厂为他们提供了地毯设计"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u13",
+          "name": "考福尔设计的轮船小件",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：招贴、邀请函、手册与行李标签，具现代主义风格。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "考福尔还设计了轮船的一些相关小件"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s09-u14",
+          "name": "空调设备",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有明确技术名称与「俄里翁是世界上第一艘装有空调设备的轮船」陈述。",
+          "evidence": [
+            {
+              "line": 236,
+              "quote": "俄里翁游轮是世界上第一艘装有空调设备的轮船"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s09-r01",
+          "subject_uid": "ch23-s09-u04",
+          "predicate": "created_by",
+          "object_uid": "ch23-s09-u01",
+          "direction_basis": "原文「丘纳德公司……建立了一艘新船‘玛丽女王’」。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "于是就建立了一艘新船“玛丽女王”（QueenMary）"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s09-r02",
+          "subject_uid": "ch23-s09-u04",
+          "predicate": "exemplified_by",
+          "object_uid": "ch23-s09-u06",
+          "direction_basis": "原文「这种风格反映了……‘英国式的折中主义’」，船为风格实例。",
+          "evidence": [
+            {
+              "line": 227,
+              "quote": "这种风格反映了保罗·格林哈尔希所说的“英国式的折中主义”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s09-r03",
+          "subject_uid": "ch23-s09-u08",
+          "predicate": "associated_person",
+          "object_uid": "ch23-s09-u11",
+          "direction_basis": "原文「这两艘船的室内设计者是……布莱恩·罗克」。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "这两艘船的室内设计者是新西兰现代主义建筑师布莱恩·罗克"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s09-r04",
+          "subject_uid": "ch23-s09-u13",
+          "predicate": "created_by",
+          "object_uid": "ch23-s09-u14",
+          "direction_basis": "原文「考福尔还设计了轮船的一些相关小件」。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "考福尔还设计了轮船的一些相关小件"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s09-r05",
+          "subject_uid": "ch23-s09-u09",
+          "predicate": null,
+          "object_uid": "ch23-s09-u10",
+          "direction_basis": "原文称安德森家族「是这两艘船的拥有者」；受控谓词无 owns/owned_by。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "克林·安德森（Colin Anderson）家族是这两艘船的拥有者"
+            }
+          ],
+          "predicate_gap_note": "「所有者—船只」关系无正式谓词，受控表无 owns／owned_by。"
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s09-f01",
+          "caption_no": "23.13",
+          "caption_line": 230,
+          "caption_quote": "图23.13：“玛丽女王”，休息室和鸡尾酒吧，1936年。版权信息：GettyImages.",
+          "image": "images/bc74ebcecd3bbe9e77d9833b5e0d6786fb3cae565e5123f7d9ca40167a925e84.jpg",
+          "shows": "“玛丽女王”休息室和鸡尾酒吧，对应宽敞公共空间与1936年首航陈述。",
+          "linked_uids": [
+            "ch23-s09-u04"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "name_boundary",
+          "note": "L236 出现「丘尔德的‘玛丽王后’」变体，与 L227「丘纳德公司／玛丽女王」指称同一船名但译字不一；不合并为两个知识元。",
+          "evidence": [
+            {
+              "line": 236,
+              "quote": "与丘尔德的“玛丽王后”不一样的是"
+            }
+          ]
+        },
+        {
+          "kind": "predicate_gap",
+          "note": "「家族拥有轮船」关系无正式谓词，已记 null；不把 associated_person 当 owns 用。",
+          "evidence": [
+            {
+              "line": 234,
+              "quote": "家族是这两艘船的拥有者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s10",
+      "title": "帝国航空",
+      "heading_line": 238,
+      "span": [
+        238,
+        264
+      ],
+      "read": {
+        "paragraphs_read": 9,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s10-u01",
+          "name": "政府委员会",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1923年成立并建议合并航空线，促成帝国航空成立。",
+          "evidence": [
+            {
+              "line": 240,
+              "quote": "政府委员会在同一年成立"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u02",
+          "name": "帝国航空（Imperial Airways）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1924年成立，以帝国航线与奢华机舱为使命。",
+          "evidence": [
+            {
+              "line": 240,
+              "quote": "1924年，帝国航空由此成立了"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u03",
+          "name": "温布利展",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1924年举办，与帝国营销管理局项目共同体现帝国意图。",
+          "evidence": [
+            {
+              "line": 240,
+              "quote": "这一意图也体现在1924年温布利展"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u04",
+          "name": "帝国营销管理局",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "与温布利展并列的项目推动者，可说「在管理局之内」。",
+          "evidence": [
+            {
+              "line": 240,
+              "quote": "与帝国营销管理局的系列项目上"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u05",
+          "name": "肖特兄弟公司（Short Brothers）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "生产S8三引擎双翼飞机并改进飞船系列。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "由肖特兄弟公司（Short Brothers）生产的三个引擎的双翼飞机"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u06",
+          "name": "加尔各答S8",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "伦敦至卡拉奇航线首次引进的飞船机型，三引擎双翼飞机。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "其航线是加尔各答S8"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u07",
+          "name": "S23号帝国飞行体",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1936年四引擎高双翼飞机，有舞会大厅、抽烟室和舒适座位，图23.14有图证。",
+          "evidence": [
+            {
+              "line": 244,
+              "quote": "装备方面有众多周知的S23号帝国飞行体"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u08",
+          "name": "苏西·库珀（Susie Cooper）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：受帝国航空委托设计独特碗碟。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "航空公司委托苏西·库珀（Susie Cooper, 1902—1995)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u09",
+          "name": "帝国航空碗碟",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可移动、可观看：一套独特碗碟，用于座位服务。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "设计了—套独特的碗碟"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u10",
+          "name": "英国航空有限责任公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1935年成立，1939年与帝国航空合并成立BOAC。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "1935年，英国航空有限责任公司成立了"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u11",
+          "name": "英国海外航空公司（BOAC）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1939年由合并成立，由政府管理。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "并一起成立了由政府管理下的英国海外航空公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u12",
+          "name": "“帝国航空”展览",
+          "type": "事件",
+          "type_id": "event",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1935年由莫霍利-纳吉设计的大型展览，持续近两年。",
+          "evidence": [
+            {
+              "line": 253,
+              "quote": "他设计了一场大型展览，名称为“帝国航空”"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u13",
+          "name": "拉兹洛·莫霍利-纳吉",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：包豪斯前教师，1935年抵英并设计展览。",
+          "evidence": [
+            {
+              "line": 253,
+              "quote": "包豪斯前教师拉兹洛·莫霍利-纳吉"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u14",
+          "name": "埃德加·安斯沃思（Edgar Ainsworth）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：画家和商业艺术家，曾在壳牌工作。",
+          "evidence": [
+            {
+              "line": 253,
+              "quote": "埃德加·安斯沃思（Edgar Ainsworth）是一名画家和商业艺术家"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u15",
+          "name": "李-艾略特（Theyre Lee-Elliott）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：设计帝国航空的飞鸟符号并作图23.15海报。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "这是由李- 艾略特（Theyre Lee-Elliott,1903—1988）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u16",
+          "name": "快速飞行的鸟符号",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：作为帝国航空象征用于各种场合，图23.15有图证。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "用一只快速飞行的鸟作为象征"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u17",
+          "name": "《每日前锋报》（Daily Herald）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "被点名的报纸，其有棱角的鸟被李-艾略特可能改造。",
+          "evidence": [
+            {
+              "line": 261,
+              "quote": "《每日前锋报》（Daily Herald）中的有棱角的鸟"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u18",
+          "name": "麦克莱特·考福尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其1917年海报可能被改造为飞鸟符号。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "他可能是将考福尔1917年海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s10-u19",
+          "name": "哈尔·伍尔夫（Hal Woolf）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：以招贴描绘微笑非洲人欢迎游客。",
+          "evidence": [
+            {
+              "line": 263,
+              "quote": "插画家哈尔·伍尔夫(Hal Woolf, 1902—1962)"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s10-r01",
+          "subject_uid": "ch23-s10-u02",
+          "predicate": "created_by",
+          "object_uid": "ch23-s10-u01",
+          "direction_basis": "原文说政府委员会建议合并航空线，1924年帝国航空由此成立。",
+          "evidence": [
+            {
+              "line": 240,
+              "quote": "1924年，帝国航空由此成立了"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s10-r02",
+          "subject_uid": "ch23-s10-u09",
+          "predicate": "created_by",
+          "object_uid": "ch23-s10-u08",
+          "direction_basis": "原文「航空公司委托苏西·库珀……设计了一套独特的碗碟」。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "航空公司委托苏西·库珀（Susie Cooper, 1902—1995)"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s10-r03",
+          "subject_uid": "ch23-s10-u11",
+          "predicate": "successor_of",
+          "object_uid": "ch23-s10-u02",
+          "direction_basis": "原文「1939年它和帝国航空合并，并一起成立了……BOAC」。",
+          "evidence": [
+            {
+              "line": 246,
+              "quote": "1939年它和帝国航空合并"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s10-r04",
+          "subject_uid": "ch23-s10-u12",
+          "predicate": "created_by",
+          "object_uid": "ch23-s10-u13",
+          "direction_basis": "原文「他设计了一场大型展览，名称为‘帝国航空’」。",
+          "evidence": [
+            {
+              "line": 253,
+              "quote": "他设计了一场大型展览，名称为“帝国航空”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s10-r05",
+          "subject_uid": "ch23-s10-u16",
+          "predicate": "created_by",
+          "object_uid": "ch23-s10-u15",
+          "direction_basis": "原文「用一只快速飞行的鸟作为象征，这是由李-艾略特……进行设计的」。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "这是由李- 艾略特（Theyre Lee-Elliott,1903—1988）"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s10-r06",
+          "subject_uid": "ch23-s10-u16",
+          "predicate": "derived_from",
+          "object_uid": "ch23-s10-u17",
+          "direction_basis": "原文「他可能是将考福尔1917年海报……《每日前锋报》中的有棱角的鸟进行了改造」。",
+          "evidence": [
+            {
+              "line": 261,
+              "quote": "《每日前锋报》（Daily Herald）中的有棱角的鸟"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s10-f01",
+          "caption_no": "23.14",
+          "caption_line": 249,
+          "caption_quote": "图 23.14：帝国航空公司，promenade deck，1936 年。版权信息：Time & Life Pictures/Getty Images.",
+          "image": "images/62e6f067406b690c424b2ddc9230470ac9dcdccf517239c45ae1f79c27773c42.jpg",
+          "shows": "帝国航空 promenade deck，对应S23飞船体宽敞舞会大厅和舒适座位陈述。",
+          "linked_uids": [
+            "ch23-s10-u07"
+          ]
+        },
+        {
+          "fid": "ch23-s10-f02",
+          "caption_no": "23.15",
+          "caption_line": 259,
+          "caption_quote": "图 23.15：李-艾略特，帝国航空海报，1935年。版权信息：The Wolfsonian—Florida International University,Miami Beach, Florida,The Mitchell Wolfson, jr. Collection,XX1992.193. Photo: Lynton Gardiner.",
+          "image": "images/bb7fa2ac6454a9c7073d0b944a089e28e96a4d80a84e5532cac54c46a8a67282.jpg",
+          "shows": "李-艾略特的帝国航空海报，对应快速飞行的鸟作为公司象征。",
+          "linked_uids": [
+            "ch23-s10-u16",
+            "ch23-s10-u15"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "evidence_boundary",
+          "note": "飞鸟符号改造自考福尔1917年海报的说法前有「可能」，属推测性来源判断；关系照录但不当作确证。",
+          "evidence": [
+            {
+              "line": 255,
+              "quote": "他可能是将考福尔1917年海报"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L242「其航线是加尔各答S8，其机型是……」把航线名、机型名连写，S8 在原文中身份不清；按原文保留为作品 pending。",
+          "evidence": [
+            {
+              "line": 242,
+              "quote": "其航线是加尔各答S8"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "同一份 Daily Herald 在 s10 译作《每日前锋报》，本卡只按本节 L261 原文登记，不替他节改名。",
+          "evidence": [
+            {
+              "line": 261,
+              "quote": "《每日前锋报》（Daily Herald）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s11",
+      "title": "平面设计",
+      "heading_line": 265,
+      "span": [
+        265,
+        266
+      ],
+      "read": {
+        "paragraphs_read": 0,
+        "complete": true
+      },
+      "units": [],
+      "relations": [],
+      "figures": [],
+      "boundary_notes": [
+        {
+          "kind": "empty_section",
+          "note": "工作单标 text_status=empty，span[265,266] 只有标题「平面设计」，text 数组为空；转写未给出正文，不建知识元与关系，也不补写原文没有的内容。"
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s12",
+      "title": "排版印刷",
+      "heading_line": 267,
+      "span": [
+        267,
+        304
+      ],
+      "read": {
+        "paragraphs_read": 14,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s12-u01",
+          "name": "斯坦利·莫里森（Stanley Morison）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1922年任蒙纳公司版式设计顾问，影响英国排版40年。",
+          "evidence": [
+            {
+              "line": 269,
+              "quote": "斯坦利·莫里森（Stanley Morison,1889—1967)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u02",
+          "name": "蒙纳公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "英国机器活字印刷主要供应商，有顾问、字体与杂志活动。",
+          "evidence": [
+            {
+              "line": 269,
+              "quote": "蒙纳公司成为英国机器活字印刷的主要供应商"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u03",
+          "name": "扬·奇肖尔德（Jan Tschichold）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：推进德国「新印刷术」，作为莫里森的对照。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "与推进德国“新印刷术”的扬·奇肖尔德(Jan Tschichold)不一样的是"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u04",
+          "name": "装饰协会（Fleuron Society）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1922年成立，旨在发行印本并保持手印本品质。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "莫里森成为装饰协会(Fleuron Society）的创立者成员之一"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u05",
+          "name": "奥利弗·西蒙（OliverSimon）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：装饰协会创始成员，与柯温出版社有来往。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "奥利弗·西蒙（OliverSimon，1895—1956)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u06",
+          "name": "弗朗西斯·梅内尔（FrancisMeynell）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：装饰协会创始成员，成立农萨奇出版社。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "梅内尔成立了农萨奇出版社"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u07",
+          "name": "伯纳德·纽迪吉特（Bernard Newdigate）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：装饰协会创始成员，管理莎士比亚头像出版社。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "纽迪吉特为出版商巴兹尔·布莱克维尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u08",
+          "name": "《装饰》(The Fleuron)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1923年创刊的杂志，发表学者文章，1930年停刊。",
+          "evidence": [
+            {
+              "line": 273,
+              "quote": "发行杂志《装饰》(The Fleuron)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u09",
+          "name": "埃里克·吉尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：雕刻师与书法家，受聘设计Gill Sans。",
+          "evidence": [
+            {
+              "line": 275,
+              "quote": "他聘用了雕刻师和书法家埃里克·吉尔"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u10",
+          "name": "爱德华·约翰斯顿（EdwardJohnston）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：曾与吉尔同学，为伦敦地铁设计无衬线字体。",
+          "evidence": [
+            {
+              "line": 275,
+              "quote": "爱德华·约翰斯顿（EdwardJohnston）当时也曾在这个学校和他一起学习"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u11",
+          "name": "Gill Sans",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "有字形名称、1928年图注与「无衬线、无粗细变化」定义。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "图 23.16：埃里克·吉尔，“Gill Sans”字体，1928 年。"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u12",
+          "name": "佩尔佩图阿（Perpetua）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1929—1930年设计的字体，更倾向罗马字母直接联系。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "“佩尔佩图阿”(Perpetua）（19291930）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u13",
+          "name": "戈尔登可克瑞（Golden Cockerel）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1929年设计的字体，专为哥尔登可克瑞出版社设计。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "“戈尔登可克瑞”(Golden Cockerel)（1929)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u14",
+          "name": "哥尔登可克瑞出版社",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "由罗伯特·吉宾斯建立，采用传统工艺印刷。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "由罗伯特·吉宾斯（RobertGibbings,1889—1958）建立"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u15",
+          "name": "《四福音》（Four Gospels）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1931年出版的庄重豪华版本，吉尔雕刻大量样品。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "1931年出版的《四福音》（Four Gospels)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u16",
+          "name": "《印刷术随笔》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1946年小册子，阐述吉尔的印刷设计哲学。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "在1946年的小册子《印刷术随笔》中"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u17",
+          "name": "工业印刷",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "吉尔印刷哲学的一方面：绝对朴素明细，因高效而好看。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "前者是绝对朴素明细的，而且因为其高效而显得很好看"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u18",
+          "name": "人工印刷",
+          "type": "观念",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "吉尔印刷哲学的一方面：达不到机器制作的完美，显得粗糙。",
+          "evidence": [
+            {
+              "line": 289,
+              "quote": "“人工印刷”永远也达不到机器制作的完美"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u19",
+          "name": "《泰晤士报》",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1929年起聘莫里森为顾问，1932年采用新罗马字体。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "当1929年他开始在《泰晤士报》当顾问的时候"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u20",
+          "name": "新罗马字体",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1932年由《泰晤士报》采用的字体，图23.17有图证。",
+          "evidence": [
+            {
+              "line": 295,
+              "quote": "图 23.17：斯坦利·莫里斯，新罗马字体，1932年。"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u21",
+          "name": "Plantin印刷体",
+          "type": "术语",
+          "type_id": "term",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "作为新罗马字体影响的早期来源被点名。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "一种早期“Plantin”印刷体的影响"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u22",
+          "name": "艾伯塔斯（Albertus）",
+          "type": "术语",
+          "type_id": "term",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1932—1940年设计的字体，意在唤起鲁道夫·科赫厚黑体感觉。",
+          "evidence": [
+            {
+              "line": 301,
+              "quote": "“艾伯塔斯（Albertus）”(1932—1940)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u23",
+          "name": "伯特霍尔德·沃尔普（BertholdWolpe）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：德国印刷工人，设计艾伯塔斯字体。",
+          "evidence": [
+            {
+              "line": 301,
+              "quote": "是由伯特霍尔德·沃尔普(BertholdWolpe，1905—1989）设计的"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u24",
+          "name": "《蒙纳纪事》（MonotypeRecorder）",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "由沃德自1927年编辑的杂志，提升蒙纳公司声誉。",
+          "evidence": [
+            {
+              "line": 303,
+              "quote": "通过杂志《蒙纳纪事》（MonotypeRecorder）的影响"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u25",
+          "name": "比阿特莉斯·沃德（BeatriceWarde）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：美国印刷学者、蒙纳外宣经理、文章作者。",
+          "evidence": [
+            {
+              "line": 303,
+              "quote": "比阿特莉斯·沃德（BeatriceWarde，1900—1969）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s12-u26",
+          "name": "《水晶高脚杯》(The Crystal Goblet)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "1932年文章，原题《印刷是无形的》，以透明性比喻好印刷。",
+          "evidence": [
+            {
+              "line": 303,
+              "quote": "1932年，他在《印刷是无形的》这篇文章中把好的印刷比作水晶玻璃的透明性"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s12-r01",
+          "subject_uid": "ch23-s12-u01",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s12-u02",
+          "direction_basis": "原文「被任命为蒙纳公司的版式设计顾问」。",
+          "evidence": [
+            {
+              "line": 269,
+              "quote": "被任命为蒙纳公司的版式设计顾问"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r02",
+          "subject_uid": "ch23-s12-u01",
+          "predicate": "member_of",
+          "object_uid": "ch23-s12-u04",
+          "direction_basis": "原文「成为装饰协会(Fleuron Society）的创立者成员之一」。",
+          "evidence": [
+            {
+              "line": 271,
+              "quote": "莫里森成为装饰协会(Fleuron Society）的创立者成员之一"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r03",
+          "subject_uid": "ch23-s12-u08",
+          "predicate": "published_by",
+          "object_uid": "ch23-s12-u01",
+          "direction_basis": "原文「他和奥利弗·西蒙开始了一项……工作，即发行杂志《装饰》」。",
+          "evidence": [
+            {
+              "line": 273,
+              "quote": "即发行杂志《装饰》(The Fleuron)"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r04",
+          "subject_uid": "ch23-s12-u11",
+          "predicate": "created_by",
+          "object_uid": "ch23-s12-u09",
+          "direction_basis": "原文「他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体」。",
+          "evidence": [
+            {
+              "line": 275,
+              "quote": "他聘用了雕刻师和书法家埃里克·吉尔"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r05",
+          "subject_uid": "ch23-s12-u11",
+          "predicate": "influenced_by",
+          "object_uid": "ch23-s12-u10",
+          "direction_basis": "原文「这似乎成了他设计‘Gill Sans’字体的某种灵感」。",
+          "evidence": [
+            {
+              "line": 275,
+              "quote": "而这似乎成了他设计“Gill Sans”字体的某种灵感"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r06",
+          "subject_uid": "ch23-s12-u13",
+          "predicate": "created_by",
+          "object_uid": "ch23-s12-u09",
+          "direction_basis": "原文「吉尔设计的其他字体如……‘戈尔登可克瑞’」。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "吉尔设计的其他字体如“佩尔佩图阿”"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r07",
+          "subject_uid": "ch23-s12-u13",
+          "predicate": null,
+          "object_uid": "ch23-s12-u14",
+          "direction_basis": "原文「专为哥尔登可克瑞出版社设计」；designed_for 不在受控谓词表。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "戈尔登可克瑞是专为哥尔登可克瑞出版社设计的"
+            }
+          ],
+          "predicate_gap_note": "「字体—委托出版社」关系无正式谓词，受控表无 designed_for／commissioned_for。"
+        },
+        {
+          "rid": "ch23-s12-r08",
+          "subject_uid": "ch23-s12-u20",
+          "predicate": "derived_from",
+          "object_uid": "ch23-s12-u21",
+          "direction_basis": "原文「这一新的字体很大程度上受到一种早期‘Plantin’印刷体的影响」。",
+          "evidence": [
+            {
+              "line": 291,
+              "quote": "这一新的字体很大程度上受到一种早期“Plantin”印刷体的影响"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r09",
+          "subject_uid": "ch23-s12-u22",
+          "predicate": "created_by",
+          "object_uid": "ch23-s12-u23",
+          "direction_basis": "原文「是由伯特霍尔德·沃尔普……设计的」。",
+          "evidence": [
+            {
+              "line": 301,
+              "quote": "是由伯特霍尔德·沃尔普(BertholdWolpe，1905—1989）设计的"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s12-r10",
+          "subject_uid": "ch23-s12-u26",
+          "predicate": "authored_by",
+          "object_uid": "ch23-s12-u25",
+          "direction_basis": "原文「他在《印刷是无形的》这篇文章中……」。",
+          "evidence": [
+            {
+              "line": 303,
+              "quote": "1932年，他在《印刷是无形的》这篇文章中把好的印刷比作水晶玻璃的透明性"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s12-f01",
+          "caption_no": "23.16",
+          "caption_line": 281,
+          "caption_quote": "图 23.16：埃里克·吉尔，“Gill Sans”字体，1928 年。",
+          "image": null,
+          "shows": "Gill Sans 字体样张，对应「无衬线、无粗细变化」及1928年图注陈述。",
+          "linked_uids": [
+            "ch23-s12-u11",
+            "ch23-s12-u09"
+          ]
+        },
+        {
+          "fid": "ch23-s12-f02",
+          "caption_no": "23.17",
+          "caption_line": 295,
+          "caption_quote": "图 23.17：斯坦利·莫里斯，新罗马字体，1932年。",
+          "image": null,
+          "shows": "斯坦利·莫里森的新罗马字体样张，对应1932年《泰晤士报》采用的字体陈述。",
+          "linked_uids": [
+            "ch23-s12-u20",
+            "ch23-s12-u01"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "figure_asset_gap",
+          "note": "两条图示在工作单里有 caption_no 与 caption_line，但 image 字段为 None；无法按图核对资产，只能把图注逐字登记。",
+          "evidence": [
+            {
+              "line": 281,
+              "quote": "图 23.16：埃里克·吉尔，“Gill Sans”字体，1928 年。"
+            }
+          ]
+        },
+        {
+          "kind": "transcription_defect",
+          "note": "L287 的 Perpetua 年代连写为「19291930」，转写丢失连接号；不补「—」。",
+          "evidence": [
+            {
+              "line": 287,
+              "quote": "（19291930）"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "「这似乎成了他设计Gill Sans字体的某种灵感」是原文推测，不能确定约翰斯顿字体就是唯一来源。",
+          "evidence": [
+            {
+              "line": 275,
+              "quote": "而这似乎成了他设计“Gill Sans”字体的某种灵感"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sid": "ch23-s13",
+      "title": "广告与平面设计",
+      "heading_line": 305,
+      "span": [
+        305,
+        346
+      ],
+      "read": {
+        "paragraphs_read": 13,
+        "complete": true
+      },
+      "units": [
+        {
+          "uid": "ch23-s13-u01",
+          "name": "W.S.克洛福德有限责任公司",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "主要广告代理，有柏林办公室、实习生与公众活动陈述。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "主要的广告代理有W.S.克洛福德有限责任公司"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u02",
+          "name": "帝国营销管理局",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "克洛福德活跃其中，1933年停止运营。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "在帝国营销管理局（EmpireMarketing Board）中也很活跃"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u03",
+          "name": "英国大采购（BuyBritish）",
+          "type": "事件",
+          "type_id": "event",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "1931年由克洛福德主持的采购活动。",
+          "evidence": [
+            {
+              "line": 307,
+              "quote": "还主持了1931年的英国大采购（BuyBritish）活动"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u04",
+          "name": "艾希莉·哈文登（AshleyHavinden）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1922年被聘为实习生，后成为艺术主任设计师。",
+          "evidence": [
+            {
+              "line": 309,
+              "quote": "1922年，他聘用了艾希莉·哈文登作为年轻的实习生"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u05",
+          "name": "宾·米尔斯（BingyMills）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：哈文登团队中的打字员。",
+          "evidence": [
+            {
+              "line": 309,
+              "quote": "有打字员宾·米尔斯（BingyMills）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u06",
+          "name": "玛格丽特·桑斯特（Margaret Sangster）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：哈文登的妻子、业务代表，负责妇女部门。",
+          "evidence": [
+            {
+              "line": 315,
+              "quote": "他的妻子桑斯特（Sangster，生卒不详）负责的是妇女部门"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u07",
+          "name": "克莱斯勒汽车（Chrysler Motors）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "委托克劳福德策划整个欧洲市场，其抽象形象由哈文登设计。",
+          "evidence": [
+            {
+              "line": 317,
+              "quote": "而克莱斯勒汽车公司让克劳福德公司策划其整个欧洲市场"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u08",
+          "name": "辛普森·皮卡迪利（SimpsonPiccadilly）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "男装呢绒商计划在伦敦开的商店，有企业形象设计建议。",
+          "evidence": [
+            {
+              "line": 317,
+              "quote": "以“辛普森·皮卡迪利”（SimpsonPiccadilly）为名在伦敦开一家商店"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u09",
+          "name": "《脱帽向新克莱斯勒65致敬》海报",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：1929年德国版本海报，图注嵌在L309正文中。",
+          "evidence": [
+            {
+              "line": 309,
+              "quote": "图23.18：艾希莉·哈文登，《脱帽向新克莱斯勒65致敬》海报"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u10",
+          "name": "麦克莱特·考福尔",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1915年来英，为出版社、零售商与政府主体设计。",
+          "evidence": [
+            {
+              "line": 319,
+              "quote": "1915年，考福尔来到英国"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u11",
+          "name": "《每日信使报》(Daily Herald)",
+          "type": "出版物",
+          "type_id": "publication",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "其飞鸟招贴让考福尔获得大众关注。",
+          "evidence": [
+            {
+              "line": 319,
+              "quote": "伦敦的《每日信使报》(Daily Herald)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u12",
+          "name": "温德姆·刘易斯（Wyndham Lewis）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：其绘画影响考福尔的抽象飞鸟招贴。",
+          "evidence": [
+            {
+              "line": 319,
+              "quote": "温德姆·刘易斯（Wyndham Lewis）绘画的影响"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u13",
+          "name": "《当代艺术》封面",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "考福尔为赫伯特·里德著作所做的封面，图23.19有图证。",
+          "evidence": [
+            {
+              "line": 321,
+              "quote": "赫伯特·里德的《当代艺术》所做的封面设计中"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u14",
+          "name": "蒙太奇照片手法",
+          "type": "工序",
+          "type_id": null,
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "可重复的图像制作方法：考福尔在30年代开始使用。",
+          "evidence": [
+            {
+              "line": 321,
+              "quote": "他离开W.S. 克劳福德之后才开始使用摄影与蒙太奇照片手法"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u15",
+          "name": "伦德·汉弗莱斯（Lund Humphries）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "有画廊并自1935年起展示设计师作品。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "那时他所在的公司有一家画廊"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u16",
+          "name": "扬·奇肖尔德（Jan Tschichold）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：1935年在伦德·汉弗莱斯画廊首次展览。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "1935年扬·奇肖尔德在这家画廊进行了首次展览"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u17",
+          "name": "企鹅图书出版社",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "由艾伦·莱恩任出版商，其封面在40年代晚期重新设计。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "企鹅图书出版社出版商艾伦·莱恩（Allen Lane）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u18",
+          "name": "艾伦·莱恩（Allen Lane）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：企鹅图书出版社出版商。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "出版商艾伦·莱恩（Allen Lane）的设计任务"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u19",
+          "name": "汉斯·施莱格（Hans Schleger）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：德国设计师，展览后不久移民英国。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "德国设计师汉斯·施莱格（HansSchleger）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u20",
+          "name": "简·乐·维特（Jan Le Witt）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：波兰艺术家，因纳粹占领抵英。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "简·乐·维特（Jan Le Witt, 1907—1991)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u21",
+          "name": "乔治·黑姆（George Him）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：波兰艺术家，与维特组成团队。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "乔治·黑姆（George Him，1900—1982)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u22",
+          "name": "邮政总局（GPO）",
+          "type": "机构",
+          "type_id": "institution",
+          "role": "context",
+          "decision": "admit",
+          "type_basis": "帕·基利与埃克斯利等为其设计招贴的机构。",
+          "evidence": [
+            {
+              "line": 331,
+              "quote": "邮政总局（GPO）工作期间开始采用现代设计风格"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u23",
+          "name": "艾布拉姆·盖姆斯（Abram Games）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：用喷枪实验，30年代发展概念式招贴意象。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "艾布拉姆·盖姆斯(Abram Games,1914—1996）"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u24",
+          "name": "帕·基利（Pat Keely）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：为伦敦交通、南方铁路与邮政总局设计招贴。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "他曾经为伦敦交通、南方铁路公司和邮政总局设计过招贴广告"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u25",
+          "name": "H.H.哈里斯",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：为Bovril设计睡衣男子与果汁罐形象。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "H.H. 哈里斯（生卒不详）曾为浓缩保卫尔牛肉汁"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u26",
+          "name": "《“保卫尔”有利于情绪消沉》海报",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：哈里斯为Bovril设计的海报，图23.20有图证。",
+          "evidence": [
+            {
+              "line": 334,
+              "quote": "图23.20：H.H.哈里斯，《“保卫尔”有利于情绪消沉》，海报，1925年。"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u27",
+          "name": "约翰·罗伊（John Gilroy）",
+          "type": "人物",
+          "type_id": "person",
+          "role": "actor",
+          "decision": "admit",
+          "type_basis": "可指认到单个自然人：S. H. 班森聘用的艺术家，设计吉尼斯系列招贴。",
+          "evidence": [
+            {
+              "line": 340,
+              "quote": "最有名的是约翰·罗伊(John Gilroy， 1898—1985)"
+            }
+          ]
+        },
+        {
+          "uid": "ch23-s13-u28",
+          "name": "吉尼斯啤酒系列招贴",
+          "type": "作品",
+          "type_id": "work",
+          "role": "subject",
+          "decision": "admit",
+          "type_basis": "被制作、可观看：幽默主题系列，图23.21有图证。",
+          "evidence": [
+            {
+              "line": 340,
+              "quote": "为吉尼斯啤酒设计的一系列招贴广告"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "rid": "ch23-s13-r01",
+          "subject_uid": "ch23-s13-u04",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s13-u01",
+          "direction_basis": "原文「他聘用了艾希莉·哈文登作为年轻的实习生……一生都留在W.S.克劳福德公司工作」。",
+          "evidence": [
+            {
+              "line": 309,
+              "quote": "他聘用了艾希莉·哈文登作为年轻的实习生"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r02",
+          "subject_uid": "ch23-s13-u09",
+          "predicate": "created_by",
+          "object_uid": "ch23-s13-u04",
+          "direction_basis": "图23.18图注与正文均把该海报归于哈文登。",
+          "evidence": [
+            {
+              "line": 309,
+              "quote": "图23.18：艾希莉·哈文登"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r03",
+          "subject_uid": "ch23-s13-u10",
+          "predicate": "influenced_by",
+          "object_uid": "ch23-s13-u12",
+          "direction_basis": "原文说飞鸟招贴「受到漩涡派绘画与……温德姆·刘易斯绘画的影响」。",
+          "evidence": [
+            {
+              "line": 319,
+              "quote": "温德姆·刘易斯（Wyndham Lewis）绘画的影响"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r04",
+          "subject_uid": "ch23-s13-u13",
+          "predicate": "created_by",
+          "object_uid": "ch23-s13-u10",
+          "direction_basis": "原文「在他为……赫伯特·里德的《当代艺术》所做的封面设计中」。",
+          "evidence": [
+            {
+              "line": 321,
+              "quote": "赫伯特·里德的《当代艺术》所做的封面设计中"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r05",
+          "subject_uid": "ch23-s13-u13",
+          "predicate": "uses_procedure",
+          "object_uid": "ch23-s13-u14",
+          "direction_basis": "原文在说明封面设计后说「才开始使用摄影与蒙太奇照片手法」。",
+          "evidence": [
+            {
+              "line": 321,
+              "quote": "才开始使用摄影与蒙太奇照片手法"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r06",
+          "subject_uid": "ch23-s13-u16",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s13-u15",
+          "direction_basis": "原文「1935年扬·奇肖尔德在这家画廊进行了首次展览」。",
+          "evidence": [
+            {
+              "line": 327,
+              "quote": "1935年扬·奇肖尔德在这家画廊进行了首次展览"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r07",
+          "subject_uid": "ch23-s13-u26",
+          "predicate": "created_by",
+          "object_uid": "ch23-s13-u25",
+          "direction_basis": "原文「H.H.哈里斯……曾为浓缩保卫尔牛肉汁……设计过作品」。",
+          "evidence": [
+            {
+              "line": 338,
+              "quote": "H.H. 哈里斯（生卒不详）曾为浓缩保卫尔牛肉汁"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r08",
+          "subject_uid": "ch23-s13-u28",
+          "predicate": "created_by",
+          "object_uid": "ch23-s13-u27",
+          "direction_basis": "原文「约翰·罗伊……为吉尼斯啤酒设计的一系列招贴广告」。",
+          "evidence": [
+            {
+              "line": 340,
+              "quote": "为吉尼斯啤酒设计的一系列招贴广告"
+            }
+          ]
+        },
+        {
+          "rid": "ch23-s13-r09",
+          "subject_uid": "ch23-s13-u24",
+          "predicate": "associated_institution",
+          "object_uid": "ch23-s13-u22",
+          "direction_basis": "原文「他曾经为伦敦交通、南方铁路公司和邮政总局设计过招贴广告」。",
+          "evidence": [
+            {
+              "line": 336,
+              "quote": "他曾经为伦敦交通、南方铁路公司和邮政总局设计过招贴广告"
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "fid": "ch23-s13-f01",
+          "caption_no": null,
+          "caption_line": null,
+          "caption_quote": null,
+          "image": "images/770403fd114bab75cb89dff58f9c1ffdb4d1b1663e3313c76f00540b612628a4.jpg",
+          "shows": "工作单未给结构化图注；图注文字嵌在L309，对应哈文登为克莱斯勒做的抽象海报。",
+          "linked_uids": [
+            "ch23-s13-u09",
+            "ch23-s13-u04"
+          ]
+        },
+        {
+          "fid": "ch23-s13-f02",
+          "caption_no": "23.19",
+          "caption_line": 324,
+          "caption_quote": "图23.19：考福尔，《当代艺术》，封面，1936年。",
+          "image": "images/3bf12d66ad668c582d34d7a0f6dbc90491c8d3be1df0afccb813f8e6551e183e.jpg",
+          "shows": "考福尔《当代艺术》封面，对应其使用摄影与蒙太奇手法的陈述。",
+          "linked_uids": [
+            "ch23-s13-u13",
+            "ch23-s13-u10",
+            "ch23-s13-u14"
+          ]
+        },
+        {
+          "fid": "ch23-s13-f03",
+          "caption_no": "23.20",
+          "caption_line": 334,
+          "caption_quote": "图23.20：H.H.哈里斯，《“保卫尔”有利于情绪消沉》，海报，1925年。版权信息：Pictorial Press Ltd/Alamy.9781472566515",
+          "image": "images/f4fa310787c44d5dedb0472ca36f6497f826296860591a7b021d0dc342e5260c.jpg",
+          "shows": "H.H.哈里斯的保卫尔海报，对应睡衣男子与果汁罐的形象陈述。",
+          "linked_uids": [
+            "ch23-s13-u25",
+            "ch23-s13-u26"
+          ]
+        },
+        {
+          "fid": "ch23-s13-f04",
+          "caption_no": "23.21",
+          "caption_line": 343,
+          "caption_quote": "图23.21：约翰·罗伊，《喝吉尼斯啤酒有力量》，海报，1934年。版权信息： Pictorial Press Ltd/Alamy.",
+          "image": "images/dc44542b096c73be5415e08de01aa566f02fdf96b29fae896a9083ef717cf3d8.jpg",
+          "shows": "约翰·罗伊的吉尼斯啤酒海报，对应幽默工人主题与「有力量」文案。",
+          "linked_uids": [
+            "ch23-s13-u27",
+            "ch23-s13-u28"
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "kind": "figure_gap",
+          "note": "图23.18在工作单 figures 中没有 caption_no／caption_line／caption_quote，图注被并入 L309 正文；只能原样登记 image 与正文图注。",
+          "evidence": [
+            {
+              "line": 309,
+              "quote": "图23.18：艾希莉·哈文登"
+            }
+          ]
+        },
+        {
+          "kind": "name_boundary",
+          "note": "L319 把 Daily Herald 译作《每日信使报》，同章 s10 译作《每日前锋报》；本卡只按本节原文登记，不跨节合并。",
+          "evidence": [
+            {
+              "line": 319,
+              "quote": "伦敦的《每日信使报》(Daily Herald)"
+            }
+          ]
+        },
+        {
+          "kind": "type_gap",
+          "note": "「商业艺术家」「平面设计师」是职业身份，15类无相应类型；人物要求单个自然人，故只在人物单元的 type_basis 中描述职业。",
+          "evidence": [
+            {
+              "line": 329,
+              "quote": "考福尔与艾希莉是当时现代主义中的最多才多艺的平面设计师"
+            }
+          ]
+        },
+        {
+          "kind": "evidence_boundary",
+          "note": "末段「可能是这些部门负责广告的公共宣传经理们……」是作者的推测，解释为何公共服务广告不明显带有民间幽默。",
+          "evidence": [
+            {
+              "line": 345,
+              "quote": "可能是这些部门负责广告的公共宣传经理们"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

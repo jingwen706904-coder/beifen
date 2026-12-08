@@ -1,0 +1,568 @@
+{
+  "section": "四、“未来”情结",
+  "range": "ADB04:225-302",
+  "units": [
+    {
+      "slug": "marinetti",
+      "type": "人物",
+      "title": "马里内蒂",
+      "name_en": "Filippo Tommaso Marinetti",
+      "desc_zh": "意大利诗人、戏剧家，\"未来主义\"概念的提出者与未来主义的发起人。1876年生于埃及亚历山大港，1899年毕业于意大利帕维亚大学法学系；1908年撰写《未来主义宣言》、翌年2月发表于法国《费加罗报》，宣告未来主义人文理念的最初诞生。1919年加入法西斯党，曾任意大利作家协会主席。",
+      "desc_en": "Italian poet and playwright who first coined the concept of Futurism and founded the movement; author of the 1908 Futurist Manifesto published in Le Figaro the following February.",
+      "desc_cite": [
+        {"line": 231, "contains": "最早提出“未来主义”这个概念的是意大利诗人、戏剧家马里内蒂"},
+        {"line": 236, "contains": "意大利诗人，作家，未来主义的发起人"},
+        {"line": 238, "contains": "1919年他加入法西斯党"}
+      ],
+      "body": [
+        {
+          "field": "姓名与生卒",
+          "text": "马里内蒂（Filippo Tommaso Marinetti, 1876—1944），意大利诗人、作家。",
+          "cites": [
+            {"line": 236, "contains": "马里内蒂（Filippo Tommaso Marinetti, 1876—1944）"}
+          ]
+        },
+        {
+          "field": "出身与教育",
+          "text": "生于埃及的亚历山大港，父亲为律师、母亲为诗人，少时随父母在埃及生活并在当地耶稣会学校受教；17岁随家迁往法国巴黎读书，创办杂志《纸草》（Papyrus）；1899年毕业于意大利帕维亚大学法学系。",
+          "cites": [
+            {"line": 236, "contains": "生于埃及的亚历山大港，父亲为律师，母亲为诗人"},
+            {"line": 236, "contains": "创办了杂志《纸草》（Papyrus）"},
+            {"line": 236, "contains": "1899年毕业于意大利帕维亚大学法学系"}
+          ]
+        },
+        {
+          "field": "发起未来主义",
+          "text": "最早提出\"未来主义\"这一概念；1908年撰写《未来主义宣言》，翌年2月发表于法国《费加罗报》，反对现实主义，否定一切文化遗产和传统，主张创建能与机器时代的生活节奏相合拍的全新艺术形式。",
+          "cites": [
+            {"line": 238, "contains": "反对现实主义，否定一切文化遗产和传统"},
+            {"line": 238, "contains": "主张创建能与机器时代的生活节奏相合拍的全新艺术形式"}
+          ]
+        },
+        {
+          "field": "政治立场",
+          "text": "其主张同刚刚兴起的无政府主义和法西斯主义有所契合，1919年加入法西斯党；曾任意大利作家协会主席。",
+          "cites": [
+            {"line": 238, "contains": "该观念同刚刚兴起的无政府主义和法西斯主义有所契合"},
+            {"line": 238, "contains": "曾任意大利作家协会主席"}
+          ]
+        },
+        {
+          "field": "主要著作",
+          "text": "《未来主义者玛法尔卡》（Mafarka the Futurist）与《诗歌散文选》（Selected Poems and Related Prose）。",
+          "cites": [
+            {"line": 238, "contains": "《未来主义者玛法尔卡》（Mafarka the Futurist）"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "futurist-manifesto",
+      "type": "出版物",
+      "title": "《未来主义宣言》",
+      "name_en": "Futurist Manifesto",
+      "desc_zh": "马里内蒂1908年撰写、翌年（1909年）2月20日发表于法国《费加罗报》的宣言文本，宣告未来主义人文理念的最初诞生。文本反对现实主义，否定一切文化遗产和传统，主张创建与机器时代生活节奏相合拍的全新艺术形式。",
+      "desc_en": "Manifesto written by Marinetti in 1908 and published in the French newspaper Le Figaro on 20 February 1909, marking the birth of Futurism as a humanist idea.",
+      "desc_cite": [
+        {"line": 238, "contains": "1908年撰写《未来主义宣言》（Futurist Manifesto）"},
+        {"line": 240, "contains": "2 月 20 日"},
+        {"line": 240, "contains": "宣告了未来主义人文理念的最初诞生"}
+      ],
+      "body": [
+        {
+          "field": "撰写与发表",
+          "text": "1908年撰写，翌年2月20日发表于法国《费加罗报》。",
+          "cites": [
+            {"line": 238, "contains": "翌年2月发表于法国《费加罗报》"},
+            {"line": 240, "contains": "在法国《费加罗报》上发表了一篇名为《未来主义宣言》"}
+          ]
+        },
+        {
+          "field": "文本主张",
+          "text": "反对现实主义，否定一切文化遗产和传统，主张创建能与机器时代的生活节奏相合拍的全新艺术形式。",
+          "cites": [
+            {"line": 238, "contains": "反对现实主义，否定一切文化遗产和传统"}
+          ]
+        },
+        {
+          "field": "历史意义",
+          "text": "宣告了未来主义人文理念的最初诞生；未来主义自此诞生，并迅速由文学界蔓延渗透至美术、音乐、戏剧、电影、摄影等各个领域。",
+          "cites": [
+            {"line": 238, "contains": "未来主义自此诞生，并迅速由文学界蔓延渗透至美术、音乐、戏剧、电影、摄影等各个领域"}
+          ]
+        },
+        {
+          "field": "跨国性质",
+          "text": "一个意大利人加一份法国报纸，预示该主张注定会成为跨越国界的观念。",
+          "cites": [
+            {"line": 240, "contains": "一个意大利人加一份法国报纸——这似乎预示了马里内蒂的这个主张注定会成为跨越国界的观念"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "speed-beauty",
+      "type": "观念",
+      "title": "速度之美",
+      "name_en": "beauty of speed",
+      "desc_zh": "未来主义的核心审美观念：把运动、速度、力量等抽象元素视为美的准绳，宣称新时代的\"新美感\"即速度之美，风驰电掣的汽车比带翅膀的胜利女神更美。其前提是机器文明、速度意识与竞争意识已成为新时代最主要的特征。",
+      "desc_en": "The Futurist aesthetic idea that movement, speed and force are the yardstick of beauty: the new beauty of the machine age is the beauty of speed, and a racing car outdoes the winged Victory.",
+      "desc_cite": [
+        {"line": 242, "contains": "把运动、速度、力量等抽象元素视为美的准绳"},
+        {"line": 242, "contains": "这种美是速度的美"},
+        {"line": 242, "contains": "如机关枪一样风驰电掣的汽车，比带翅膀的胜利女神更美"}
+      ],
+      "body": [
+        {
+          "field": "时代前提",
+          "text": "机器文明、速度意识与竞争意识已经构成新时代最主要的特征，人文精神的使命应是探索未知、面向未来。",
+          "cites": [
+            {"line": 242, "contains": "机器文明、速度意识与竞争意识已经构成新时代最主要的特征"}
+          ]
+        },
+        {
+          "field": "核心表述",
+          "text": "\"这个世界由于一种新的美感变得更加光辉壮丽了，这种美是速度的美……如机关枪一样风驰电掣的汽车，比带翅膀的胜利女神更美\"。",
+          "cites": [
+            {"line": 242, "contains": "“这个世界由于一种新的美感变得更加光辉壮丽了，这种美是速度的美……如机关枪一样风驰电掣的汽车，比带翅膀的胜利女神更美”"}
+          ]
+        },
+        {
+          "field": "相关赞美对象",
+          "text": "未来主义者歌颂进取性的行动、机器文明以及现代都市中的动感生活，赞美速度之美与力量之美，试图以艺术揭示人之内在的意识冲动。",
+          "cites": [
+            {"line": 242, "contains": "未来主义者们歌颂进取性的行动、机器文明以及现代都市中的动感生活，赞美速度之美与力量之美"}
+          ]
+        },
+        {
+          "field": "价值重估",
+          "text": "战争、暴力、恐怖等传统价值形态下被否弃的东西，被视为摧毁旧传统、创立新的未来所必需的手段和积极性因素；战争被称为\"伟大的交响乐\"、\"世界的唯一洁身之道\"，并主张\"摧毁一切博物馆、图书馆和科学院\"。",
+          "cites": [
+            {"line": 242, "contains": "都成了摧毁旧传统、创立新的未来所必需的手段和积极性因素"},
+            {"line": 242, "contains": "他们认为战争是“伟大的交响乐”，是“世界的唯一洁身之道”"},
+            {"line": 242, "contains": "“摧毁一切博物馆、图书馆和科学院”"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "boccioni",
+      "type": "人物",
+      "title": "波丘尼",
+      "name_en": "Umberto Boccioni",
+      "desc_zh": "意大利画家、雕塑家，未来主义画派的代表之一，未来主义运动的主要理论家。1882年生于意大利南部雷吉奥，1901年赴罗马在贝勒艺术学院师从巴拉；先后构思起草《未来主义绘画宣言》《未来主义绘画技法宣言》《未来主义雕塑技法宣言》。1916年8月骑兵训练中意外坠马，次日身亡，年仅三十四岁。",
+      "desc_en": "Italian painter and sculptor, a leading representative of the Futurist school and the movement's chief theorist, author of the Futurist painting and sculpture manifestos.",
+      "desc_cite": [
+        {"line": 293, "contains": "波丘尼（Umberto Boccioni, 1882—1916）"},
+        {"line": 264, "contains": "未来主义美术的核心人物之一是波丘尼"},
+        {"line": 301, "contains": "年仅三十四岁"}
+      ],
+      "body": [
+        {
+          "field": "身份",
+          "text": "杰出的画家和雕塑家，同时是未来主义运动的杰出理论家。",
+          "cites": [
+            {"line": 264, "contains": "他不仅是杰出的画家和雕塑家，而且还是未来主义运动的杰出理论家"}
+          ]
+        },
+        {
+          "field": "生平",
+          "text": "生于意大利南部的雷吉奥（Reggio），1901年去罗马求学，在贝勒艺术学院师从巴拉；1906年去法国，在巴黎研究印象派和后印象派的绘画风格，翌年回国，开始倾向未来主义，并追随马里内蒂。",
+          "cites": [
+            {"line": 295, "contains": "生于意大利南部的雷吉奥（Reggio），1901年去罗马求学，在贝勒艺术学院师从巴拉"},
+            {"line": 295, "contains": "开始倾向未来主义，并追随马里内蒂，成为未来主义运动的主要理论家"}
+          ]
+        },
+        {
+          "field": "理论著述",
+          "text": "先后构思起草《未来主义绘画宣言》《未来主义绘画技法宣言》和《未来主义雕塑技法宣言》（Technical Manifesto of Futurist Sculpture）；1910年发表《未来主义绘画宣言》《未来主义绘画技法宣言》，1912年发表《未来主义雕塑家宣言》，1914年发表《未来主义绘画和雕塑》。",
+          "cites": [
+            {"line": 264, "contains": "他先后构思起草了《未来主义绘画宣言》、《未来主义绘画技法宣言》和《未来主义雕塑技法宣言》（Technical Manifesto of Futurist Sculpture）"},
+            {"line": 297, "contains": "1914年发表《未来主义绘画和雕塑》"}
+          ]
+        },
+        {
+          "field": "创作方法",
+          "text": "往往是先提出各种理论主张，然后再谋求将这些理论变为视觉形象；自述\"古旧的墙壁和宫殿令我作呕。我希望表现新事物，富于含意的事物，强有力的事物。\"",
+          "cites": [
+            {"line": 299, "contains": "波丘尼往往是先提出各种理论主张，然后再谋求将这些理论变为视觉形象"},
+            {"line": 299, "contains": "“古旧的墙壁和宫殿令我作呕。我希望表现新事物，富于含意的事物，强有力的事物。”"}
+          ]
+        },
+        {
+          "field": "主要作品",
+          "text": "绘画有《美术馆里的骚动》《城市的兴起》《内心状态》等，雕塑以《空间中连续不断的独特形态》最为著名。",
+          "cites": [
+            {"line": 297, "contains": "主要绘画作品有《美术馆里的骚动》、《城市的兴起》、《内心状态》等"}
+          ]
+        },
+        {
+          "field": "去世",
+          "text": "第一次世界大战爆发后应征入伍，参加意大利国民军的炮兵团；1916年8月在日常骑兵训练中意外坠马并被马匹踩踏，于次日不治身亡，年仅三十四岁。",
+          "cites": [
+            {"line": 301, "contains": "他应征入伍参加了意大利国民军的炮兵团"},
+            {"line": 301, "contains": "在日常骑兵训练中意外坠马并被马匹踩踏，于次日不治身亡"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "balla",
+      "type": "人物",
+      "title": "巴拉",
+      "name_en": "Giacomo Balla",
+      "desc_zh": "意大利画家，未来主义的代表之一。1871年生于都灵皮埃蒙特，少时学音乐，后转学绘画，1895年去罗马，以插画、漫画和肖像画为生，后在罗马的贝勒艺术学院任教。受马里内蒂影响，以绘画描述光、运动和速度，创作兼涉雕塑、家具和服饰设计。主要作品为《皮带拴狗的动态》。",
+      "desc_en": "Italian painter, one of the representatives of Futurism, known for depicting light, movement and speed; Boccioni's teacher at the Accademia di Belle Arti in Rome.",
+      "desc_cite": [
+        {"line": 279, "contains": "巴拉（Giacomo Balla, 1871—1958）"},
+        {"line": 283, "contains": "以绘画描述光、运动和速度"},
+        {"line": 283, "contains": "是未来主义的代表之一"}
+      ],
+      "body": [
+        {
+          "field": "出身与学艺",
+          "text": "生于都灵皮埃蒙特一工业化学家家庭，少时学的是音乐，9岁时父亲去世，只能弃学去一版画店当学徒；数年后开始学绘画。",
+          "cites": [
+            {"line": 281, "contains": "生于都灵皮埃蒙特一工业化学家家庭，少时学的是音乐"},
+            {"line": 281, "contains": "只能弃学去一版画店当学徒"}
+          ]
+        },
+        {
+          "field": "经历与任教",
+          "text": "1895年去罗马，以绘制插画、漫画和肖像画等为生；1899年画作先后在欧洲各地展出，获得了一定声誉；后在罗马的贝勒艺术学院任教。",
+          "cites": [
+            {"line": 281, "contains": "1895年去罗马，以绘制插画、漫画和肖像画等为生"},
+            {"line": 281, "contains": "后在罗马的贝勒艺术学院任教"}
+          ]
+        },
+        {
+          "field": "艺术取向",
+          "text": "受马里内蒂的影响，以绘画描述光、运动和速度；创作受到各艺术界重视，除绘画外还涉及雕塑、家具和服饰设计。",
+          "cites": [
+            {"line": 283, "contains": "受马里内蒂的影响，以绘画描述光、运动和速度"},
+            {"line": 283, "contains": "除绘画外，还涉及雕塑、家具和服饰设计"}
+          ]
+        },
+        {
+          "field": "战时与晚年",
+          "text": "第一次世界大战时，其工作室成为年轻艺术家的聚集地；战后未来主义运动趋向没落。曾参加1955年德国第一届\"卡塞尔文献展\"，去世后作品又被1987年第八届\"卡塞尔文献展\"展出。",
+          "cites": [
+            {"line": 283, "contains": "他的工作室成为年轻艺术家的聚集地"},
+            {"line": 283, "contains": "曾参加1955年德国第一届“卡塞尔文献展”"}
+          ]
+        },
+        {
+          "field": "主要作品",
+          "text": "《皮带拴狗的动态》与《抽象的速度+声音》。",
+          "cites": [
+            {"line": 283, "contains": "主要作品为《皮带拴狗的动态》和《抽象的速度+声音》"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rissa-in-galleria",
+      "type": "作品",
+      "title": "《美术馆里的骚动》",
+      "name_en": "Rissa in Galleria",
+      "desc_zh": "波丘尼的未来主义绘画处女作。以俯视角度表现美术馆里混乱无序的骚动场景：奔跑的人群涌向大门，放射状构图强化动荡感；色彩近似新印象主义趣味，光与色被打碎成一簇簇小点，烘托运动与杂乱的气氛。",
+      "desc_en": "Boccioni's first Futurist painting: a bird's-eye view of a chaotic crowd surging toward the gallery exit, built on a radial composition and Divisionist dots of light and colour.",
+      "desc_cite": [
+        {"line": 274, "contains": "波丘尼的未来主义绘画处女作是著名的《美术馆里的骚动》（Rissa in galleria）"},
+        {"line": 274, "contains": "作品以俯视的角度"},
+        {"line": 299, "contains": "光和颜色都被打碎成一簇簇小点"}
+      ],
+      "body": [
+        {
+          "field": "地位",
+          "text": "波丘尼的未来主义绘画处女作，与《皮带拴狗的动态》具有同样程度的经典性。",
+          "cites": [
+            {"line": 274, "contains": "这一作品与前面提到的《皮带拴狗的动态》具有同样程度的经典性"}
+          ]
+        },
+        {
+          "field": "构图",
+          "text": "以俯视角度把美术馆里混乱和无序的场景表现得淋漓尽致：运动和奔跑着的人们涌向大门，整个空间涌动着骚动不安的气息，放射状构图进一步强化这种感觉。",
+          "cites": [
+            {"line": 274, "contains": "运动和奔跑着的人们涌向大门"},
+            {"line": 274, "contains": "而放射状的构图则进一"}
+          ]
+        },
+        {
+          "field": "色彩与笔法",
+          "text": "色彩类似于新印象主义的趣味，光和颜色都被打碎成一簇簇小点。",
+          "cites": [
+            {"line": 299, "contains": "作品所使用的色彩类似于新印象主义的趣味"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "citta-che-sale",
+      "type": "作品",
+      "title": "《城市的兴起》",
+      "name_en": "La citta che sale",
+      "desc_zh": "波丘尼1910年的画作，为其理论观念在绘画上的反映。前景是一匹巨大的红色奔马扬蹄跃进，其前是众多纷纷倒下、形体扭曲的人物，背景是如火如荼的工业化劳动场景；以鲜艳颜色、闪烁刺目的光线、强烈夸张的动态与旋转跳跃的笔触，表达对速度、运动和强力的崇拜。",
+      "desc_en": "Boccioni's 1910 painting translating his theories into images: a huge red rearing horse before collapsing, distorted figures against an industrial labour scene, painted with brilliant colour and vehement, rotating brushwork.",
+      "desc_cite": [
+        {"line": 299, "contains": "创作于1910年的画作《城市的兴起》（La città che sale）"},
+        {"line": 299, "contains": "画面的前景是一匹巨大的红色奔马"},
+        {"line": 299, "contains": "表达了未来主义者对速度、运动和强力的崇拜"}
+      ],
+      "body": [
+        {
+          "field": "主题与构图",
+          "text": "前景是一匹巨大的红色奔马，充满活力扬蹄跃进；它前面是众多纷纷倒下的形体扭曲的人物；整体背景是如火如荼的工业化劳动场景。",
+          "cites": [
+            {"line": 299, "contains": "充满活力扬蹄跃进，在它前面则是众多纷纷倒下的形体扭曲的人物"},
+            {"line": 299, "contains": "画面的整体背景是如火如荼的工业化劳动场景"}
+          ]
+        },
+        {
+          "field": "形式语言",
+          "text": "以鲜艳的颜色、闪烁刺目的光线、强烈夸张的动态以及旋转跳跃的笔触，表达未来主义者对速度、运动和强力的崇拜。",
+          "cites": [
+            {"line": 299, "contains": "作品以鲜艳的颜色、闪烁刺目的光线、强烈夸张的动态以及旋转跳跃的笔触"}
+          ]
+        },
+        {
+          "field": "理论对应",
+          "text": "正是波丘尼理论观念在绘画上的反映；从画面的动感与节奏中可以感受到其\"线条即力量\"与\"色彩即力量\"的主张。",
+          "cites": [
+            {"line": 299, "contains": "正是上述理论观念在绘画上的反映"},
+            {"line": 299, "contains": "波丘尼的“线条即力量”与“色彩即力量”的主张"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "stati-d-animo",
+      "type": "作品",
+      "title": "《内心状态》",
+      "name_en": "Stati d'animo",
+      "desc_zh": "波丘尼1911年创作的三联画。线条和色彩相互交织，形成一系列重叠连续的形态组合；曲线与直线在被挤压的空间里穿插交错，块面与块面碰撞变位，构成分散与聚合、断续与重复的节奏，整体带给人紧张不安的压抑感。",
+      "desc_en": "Boccioni's 1911 triptych in which interwoven lines and colours form overlapping, continuous configurations, producing a tense and oppressive rhythm.",
+      "desc_cite": [
+        {"line": 299, "contains": "1911年波丘尼还创作了一幅三联画作《内心状态》（Stati d'animo）"},
+        {"line": 299, "contains": "整体上带给人紧张不安的压抑感"}
+      ],
+      "body": [
+        {
+          "field": "形式构成",
+          "text": "画面上线条和色彩相互交织在一起，形成了一系列重叠连续的形态组合。",
+          "cites": [
+            {"line": 299, "contains": "画面上线条和色彩相互交织在一起，形成了一系列重叠连续的形态组合"}
+          ]
+        },
+        {
+          "field": "空间与节奏",
+          "text": "曲线和直线在被挤压的空间里穿插交错，块面与块面碰撞变位，形成分散与聚合、断续与重复的节奏。",
+          "cites": [
+            {"line": 299, "contains": "块面与块面碰撞变位，形成分散与聚合、断续与重复的节奏"}
+          ]
+        },
+        {
+          "field": "心理效果",
+          "text": "整体上带给人紧张不安的压抑感。",
+          "cites": [
+            {"line": 299, "contains": "整体上带给人紧张不安的压抑感"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dynamism-of-a-dog",
+      "type": "作品",
+      "title": "《皮带拴狗的动态》",
+      "name_en": "Dynamism of a Dog on a Leash",
+      "desc_zh": "巴拉1912年的未来主义布面油画，表现一个妇人牵着宠物狗在街上行走的动态画面，以连续的形体重复记录运动轨迹。现藏于美国纽约的奥尔布赖特－诺克斯艺术画廊（Albright-Knox Art Gallery）。",
+      "desc_en": "Balla's 1912 Futurist oil on canvas depicting a woman walking a dog down the street, capturing motion through multiplied, blurred forms; now in the Albright-Knox Art Gallery, New York.",
+      "desc_cite": [
+        {"line": 270, "contains": "意大利画家巴拉 1912 年的未来主义作品，布面油画"},
+        {"line": 270, "contains": "现藏于美国纽约的奥尔布赖特－诺克斯艺术画廊（Albright-Knox Art Gallery）"},
+        {"line": 274, "contains": "具有同样程度的经典性"}
+      ],
+      "body": [
+        {
+          "field": "作者与年代",
+          "text": "意大利画家巴拉1912年的未来主义作品，布面油画。",
+          "cites": [
+            {"line": 270, "contains": "意大利画家巴拉 1912 年的未来主义作品，布面油画"}
+          ]
+        },
+        {
+          "field": "画面内容",
+          "text": "表现了一个妇人牵着宠物狗在街上行走的动态画面。",
+          "cites": [
+            {"line": 270, "contains": "表现了一个妇人牵着宠物狗在街上行走的动态画面"}
+          ]
+        },
+        {
+          "field": "收藏",
+          "text": "现藏于美国纽约的奥尔布赖特－诺克斯艺术画廊（Albright-Knox Art Gallery）。",
+          "cites": [
+            {"line": 270, "contains": "现藏于美国纽约的奥尔布赖特－诺克斯艺术画廊（Albright-Knox Art Gallery）"}
+          ]
+        },
+        {
+          "field": "经典性与关联",
+          "text": "该书将它与波丘尼的《美术馆里的骚动》并置，认为二者具有同样程度的经典性。",
+          "cites": [
+            {"line": 274, "contains": "这一作品与前面提到的《皮带拴狗的动态》具有同样程度的经典性"}
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "futurist-painting-manifesto",
+      "type": "出版物",
+      "title": "《未来主义绘画宣言》",
+      "name_en": "Manifesto of Futurist Painting",
+      "desc_zh": "1910年2月由波丘尼发表的宣言，首次明确阐述未来主义理念在美术领域中的适用性，认为绘画不应再局限于表现事物的静态性，而应描绘事物的运动感。两个月后（4月11日）《未来主义绘画技法宣言》经波丘尼之手问世。",
+      "desc_en": "Manifesto published by Boccioni in February 1910, first setting out the applicability of Futurist ideas to the fine arts and demanding that painting depict movement rather than static objects.",
+      "desc_cite": [
+        {"line": 244, "contains": "1910年2月，著名画家波丘尼发表了《未来主义绘画宣言》（Manifesto of Futurist Painting）"},
+        {"line": 244, "contains": "认为绘画不应再局限于表现事物的静态性，而应描绘事物的运动感"}
+      ],
+      "body": [
+        {
+          "field": "发表信息",
+          "text": "1910年2月，由著名画家波丘尼发表。",
+          "cites": [
+            {"line": 244, "contains": "1910年2月，著名画家波丘尼发表了《未来主义绘画宣言》"}
+          ]
+        },
+        {
+          "field": "核心主张",
+          "text": "首次明确阐述未来主义理念在美术领域中的适用性，认为绘画不应再局限于表现事物的静态性，而应描绘事物的运动感。",
+          "cites": [
+            {"line": 244, "contains": "首次明确阐述了未来主义理念在美术领域中的适用性"},
+            {"line": 244, "contains": "认为绘画不应再局限于表现事物的静态性，而应描绘事物的运动感"}
+          ]
+        },
+        {
+          "field": "相关宣言",
+          "text": "两个月之后的4月11日，《未来主义绘画技法宣言》（Technical Manifesto of Futurist Painting）经波丘尼之手又横空出世。",
+          "cites": [
+            {"line": 244, "contains": "两个月之后的4月11日，一篇《未来主义绘画技法宣言》"},
+            {"line": 257, "contains": "经波丘尼之手又横空出世"}
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "subject": "marinetti",
+      "predicate": "撰写并发表",
+      "object": "futurist-manifesto",
+      "evidence": {"line": 238, "contains": "1908年撰写《未来主义宣言》（Futurist Manifesto）"},
+      "note": "1908年撰写、翌年2月20日刊于法国《费加罗报》；该宣言被视为未来主义的起点。"
+    },
+    {
+      "subject": "boccioni",
+      "predicate": "发表",
+      "object": "futurist-painting-manifesto",
+      "evidence": {"line": 244, "contains": "著名画家波丘尼发表了《未来主义绘画宣言》"},
+      "note": "1910年2月发表，首次把未来主义理念引入美术领域，主张描绘运动感。"
+    },
+    {
+      "subject": "boccioni",
+      "predicate": "创作",
+      "object": "rissa-in-galleria",
+      "evidence": {"line": 274, "contains": "波丘尼的未来主义绘画处女作是著名的《美术馆里的骚动》"},
+      "note": "其未来主义绘画处女作，与巴拉的《皮带拴狗的动态》并被视作经典。"
+    },
+    {
+      "subject": "boccioni",
+      "predicate": "创作",
+      "object": "citta-che-sale",
+      "evidence": {"line": 299, "contains": "创作于1910年的画作《城市的兴起》（La città che sale）"},
+      "note": "1910年作品，被明确表述为波丘尼理论观念在绘画上的反映。"
+    },
+    {
+      "subject": "balla",
+      "predicate": "创作",
+      "object": "dynamism-of-a-dog",
+      "evidence": {"line": 270, "contains": "意大利画家巴拉 1912 年的未来主义作品"},
+      "note": "1912年布面油画，藏于纽约奥尔布赖特－诺克斯艺术画廊。"
+    },
+    {
+      "subject": "boccioni",
+      "predicate": "师从",
+      "object": "balla",
+      "evidence": {"line": 295, "contains": "在贝勒艺术学院师从巴拉"},
+      "note": "1901年波丘尼赴罗马求学，在贝勒艺术学院受业于巴拉，二人同为未来主义代表。"
+    }
+  ],
+  "figures": [
+    {
+      "caption_line": 293,
+      "title": "波丘尼",
+      "object": "波丘尼（Umberto Boccioni, 1882—1916）",
+      "shows": "波丘尼人物像；图注给出姓名原文、生卒年（1882—1916），并称其为意大利画家、雕塑家、未来主义画派代表之一。",
+      "card_slug": "boccioni",
+      "note": "图片在第290行，人物图注标题在第293行；正文第295—297行补其师承、宣言与主要作品。"
+    },
+    {
+      "caption_line": 269,
+      "title": "《皮带拴狗的动态》",
+      "object": "Dynamism of a Dog on a Leash",
+      "shows": "妇人牵着宠物狗在街上行走的动态画面，布面油画，以重复、模糊的形体表现运动。",
+      "card_slug": "dynamism-of-a-dog",
+      "note": "图注跨第269—270行，给出作者巴拉、1912年、材质与纽约奥尔布赖特－诺克斯艺术画廊的收藏地。"
+    },
+    {
+      "caption_line": 288,
+      "title": "波丘尼的青铜雕塑（图注未标作品名）",
+      "object": "波丘尼1912年创作的未来主义青铜雕塑",
+      "shows": "一个人体在空中飞越或滑翔的状态，呈现运动或流动的样貌；1913年浇铸，藏英国泰特博物馆（Tate Britain），2002年被意大利选作20分币欧元正面画像。",
+      "card_slug": "boccioni",
+      "note": "图注只作形态描述、未给标题，不可径称《空间中连续不断的独特形态》，详见 boundary_cases。"
+    }
+  ],
+  "boundary_cases": [
+    {
+      "object": "未来主义（Futurism）",
+      "problem": "第227行称其为兴起于20世纪初意大利的\"人文理念\"，第242行又以\"理论内容\"\"基本主张\"来描述，第260行称\"未来主义流派\"，兼具文化运动与观念体系双重身份。",
+      "suggest": "建议按「文化」设总条目（运动实体，波及俄、法、英、德、波兰），其主张另由「观念」类条目（如速度之美）承载；本批次未单列，避免与 speed-beauty 重复。",
+      "evidence": {"line": 227, "contains": "它主要兴起于 20 世纪初的意大利"}
+    },
+    {
+      "object": "《未来主义宣言》（Futurist Manifesto）",
+      "problem": "既指1909年2月20日在《费加罗报》刊出这一发表事件，也指被撰写出来的宣言文本/文献。",
+      "suggest": "已按「出版物」入库（slug: futurist-manifesto），把\"1908年撰写、翌年2月20日发表于《费加罗报》\"作为其时间属性，不另设事件条目。",
+      "evidence": {"line": 238, "contains": "1908年撰写《未来主义宣言》（Futurist Manifesto）"}
+    },
+    {
+      "object": "未来主义画派",
+      "problem": "第257行称1912年2月巴黎首次未来主义画展\"意味着‘未来主义画派’的正式成立\"，其性质介于有组织的团体（机构）与松散的流派（文化）之间。",
+      "suggest": "按「文化」（流派）而非「机构」处理；本批次未单列 unit，可挂在未来主义总条目之下。",
+      "evidence": {"line": 257, "contains": "这次活动意味着“未来主义画派”的正式成立"}
+    },
+    {
+      "object": "1912年2月巴黎首次“未来主义画展”",
+      "problem": "是一次具体的展览活动（事件），同时被用作画派成立的标志；原文未给展览正式名称。",
+      "suggest": "如需入库按「事件」，时间1912年2月、地点巴黎，与\"未来主义画派\"（文化）分列；本批次仅作边界记录。",
+      "evidence": {"line": 257, "contains": "巴黎举办了首次“未来主义画展”"}
+    },
+    {
+      "object": "波丘尼第288行图注所示青铜雕塑",
+      "problem": "图注仅描述\"人体在空中飞越或滑翔\"的形态、1913年浇铸与泰特收藏，未标标题；第297行另称其雕塑以《空间中连续不断的独特形态》最为著名，二者是否同一件原文未明言。",
+      "suggest": "不作同一性断言：图注按\"波丘尼青铜雕塑（未标名）\"记录；若须作品条目，另据权威资料核实后再合并。",
+      "evidence": {"line": 288, "contains": "波丘尼 1912 年创作的未来主义青铜雕塑"}
+    },
+    {
+      "object": "速度之美",
+      "problem": "既是未来主义的核心审美观念，也常被当作口号式术语使用（第242行\"这种美是速度的美\"）。",
+      "suggest": "已定为「观念」（slug: speed-beauty），不按「术语」重复建条。",
+      "evidence": {"line": 242, "contains": "这种美是速度的美"}
+    },
+    {
+      "object": "《陶器工场》与基塞拉羊毛挂毯（第250—254行）",
+      "problem": "图注标题为《陶器工场》（Pottery），紧接的描述却是捷克设计师基塞拉1925年的羊毛挂毯、藏布拉格装饰艺术博物馆，标题与描述不对应，疑为版式/OCR错位；且内容与本节\"未来\"情结无关。",
+      "suggest": "不纳入本节知识元；若需入库，须核实作品名与作者，并归入装饰艺术（挂毯/捷克设计）相关章节。",
+      "evidence": {"line": 254, "contains": "捷克设计师基塞拉（František Kysela，1881—1941）的羊毛挂毯"}
+    }
+  ]
+}

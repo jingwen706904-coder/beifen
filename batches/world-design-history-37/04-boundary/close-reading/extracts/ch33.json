@@ -1,0 +1,8696 @@
+{
+ "chapter": "ch33",
+ "label": "第33章非洲",
+ "source_path": "../世界设计史/世界设计史II_解析结果/第33章非洲/full.md",
+ "source_sha256": "3ad6b57efa11ea89a01c2f7514a57405f4abfc4259efa98dfed907e62b4b3b35",
+ "read_mode": "逐小节精读：每小节逐段读完，收「有名字且有实质陈述」的对象，收原文明确陈述的关系，逐图登记图注与图证；不收无陈述的名单，不补原文没有的类型、谓词与图注。",
+ "sections": [
+  {
+   "sid": "ch33-s01",
+   "title": "简介",
+   "heading_line": 3,
+   "span": [
+    3,
+    32
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s01-u01",
+     "name": "非洲",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：欧洲强国在非洲大部分地区建立统治体系。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "对非洲大部分地区的控制"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u02",
+     "name": "欧洲强国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "复数国家集合而非单一统治实体，原文只说其巩固控制，故政治主体读法存疑。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "群欧洲强国巩固了对非洲大部分地区的控制"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u03",
+     "name": "殖民主义",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由领土占领、经济条件、劳工制度与城市化等多个术语构成的思想与制度整体。",
+     "evidence": [
+      {
+       "line": 11,
+       "quote": "殖民主义带来一系列后果"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u04",
+     "name": "柏林会议",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性、有年代（1884年）与主持者，确定瓜分非洲规则。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "1884年，由德国总理奥托·冯·俾斯麦"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u05",
+     "name": "奥托·冯·俾斯麦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德国总理，主持召开柏林会议。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "德国总理奥托·冯·俾斯麦"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u06",
+     "name": "葡萄牙",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "国家行动者，16世纪在安哥拉率先建立殖民地。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "葡萄牙是率先在非洲建立殖民地的欧洲国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u07",
+     "name": "英国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "行使殖民控制权：获得非洲南部、东部与西部部分地区控制权。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "英国获得了非洲南部部分地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u08",
+     "name": "法国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "行使殖民统治：控制西非与马格里布地区。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "法国控制了撒哈拉附属地区的西非"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u09",
+     "name": "安哥拉",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：葡萄牙16世纪在此建立殖民地。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "16世纪时于安哥拉（Angola）建立"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u10",
+     "name": "莫桑比克",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "被列为葡萄牙主要殖民地，地理实体可定位。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u11",
+     "name": "意大利",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "占领厄立特里亚、利比亚、索马里与埃塞俄比亚，行使殖民统治。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "意大利在1936年以前一直占领着非洲北部和东部的部分地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u12",
+     "name": "利奥波德国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1885年将刚果自由邦纳入私人领地。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "利奥波德国王将非洲中部的刚果自由邦"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u13",
+     "name": "刚果自由邦",
+     "type": "地点",
+     "type_id": "place",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "非洲中部领土，可说「在……之内」，1908年转为比利时殖民地。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "非洲中部的刚果自由邦（Congo Free State)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u14",
+     "name": "比利时刚果",
+     "type": "地点",
+     "type_id": "place",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "可定位的殖民地领土，原文说1908年刚果成为比利时殖民地。",
+     "evidence": [
+      {
+       "line": 25,
+       "quote": "广泛的工业化出现在比利时的刚果殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u15",
+     "name": "南非",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1910年由四个地区合并并加入英联邦，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "南非（SouthAfrica）于1910年加入了英联邦"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u16",
+     "name": "《殖民地发展法案》",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一次性立法事件：1929年在英国通过，原文给出资金用途结果。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "1929年通过了《殖民地发展法案》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u17",
+     "name": "威廉·奥姆斯比-戈尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：殖民大臣，在议会宣称殖民地不具备建厂条件。",
+     "evidence": [
+      {
+       "line": 17,
+       "quote": "Ormsby-Gore）就在议会宣称"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u18",
+     "name": "萨米尔·阿明",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：经济学家，引入「外围资本主义」术语。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "经济学家萨米尔·阿明（SamirAmin）引入了"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u19",
+     "name": "外围资本主义",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文明说为术语，用来描述非洲的殖民经济体系。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "“外围资本主义”（peripheral capitalism）这一术语"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u20",
+     "name": "殖民经济",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由进口原材料、出口欧洲产品与市场依附等陈述构成的经济体系。",
+     "evidence": [
+      {
+       "line": 13,
+       "quote": "本土经济被纳入到了殖民经济的利益框架内"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u21",
+     "name": "铁路",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被建造的运输设施，原文给出铺设里程与运输目的。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "非洲铺设了数千英里的铁轨"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u22",
+     "name": "欧洲强国（铁路经营者）",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "原文只说「欧洲人拥有并经营铁路」，未指名具体国家，集合性经营者身份存疑。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "但欧洲人拥有并经营铁路"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u23",
+     "name": "壳牌",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被点名的外国石油公司，20世纪20年代末在非洲建设加油站。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "汽油由诸如壳牌这样的外国石油公司提供"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u24",
+     "name": "利比里亚",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "保持领土独立的国家，原文与埃塞俄比亚并列。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "利比里亚（Liberia）是除埃塞俄比亚"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u25",
+     "name": "埃塞俄比亚",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "保持领土独立，后又作为意大利占领对象出现。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "之外唯一保持领土独立的国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u26",
+     "name": "达喀尔",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "塞内加尔首府，可说「在……之内」，成为企业商业活动中心。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "塞内加尔首府达喀尔(Dakar)已经成为众多企业和商业活动的中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s01-u27",
+     "name": "约翰内斯堡",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "南非城市，原文称为非洲最大、最国际化的城市之一。",
+     "evidence": [
+      {
+       "line": 31,
+       "quote": "南非的约翰内斯堡（Maghreb）已经成为非洲最大"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s01-r01",
+     "subject_uid": "ch33-s01-u04",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s01-u05",
+     "direction_basis": "原文「由德国总理……主持召开」，会议为被发起方。",
+     "evidence": [
+      {
+       "line": 7,
+       "quote": "由德国总理奥托·冯·俾斯麦"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r02",
+     "subject_uid": "ch33-s01-u07",
+     "predicate": "successor_of",
+     "object_uid": "ch33-s01-u06",
+     "direction_basis": "原文以葡萄牙「率先」、英国法国「19世纪晚期才」参与，时间在后者为 successor。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "而最终控制了大部分非洲大陆的两个国家英国和法国"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r03",
+     "subject_uid": "ch33-s01-u08",
+     "predicate": "successor_of",
+     "object_uid": "ch33-s01-u06",
+     "direction_basis": "同上，法国也在19世纪晚期才参与殖民争夺。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "在19世纪晚期才积极参与到这场对非洲殖民地的争夺中来"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r04",
+     "subject_uid": "ch33-s01-u13",
+     "predicate": "predecessor_of",
+     "object_uid": "ch33-s01-u14",
+     "direction_basis": "原文「1908年，刚果成为比利时的殖民地」，前者在先。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "1908年，刚果成为比利时的殖民地"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r05",
+     "subject_uid": "ch33-s01-u13",
+     "predicate": "operated_by",
+     "object_uid": "ch33-s01-u12",
+     "direction_basis": "原文说利奥波德国王将刚果自由邦纳入其私人领地，国王为控制方。",
+     "evidence": [
+      {
+       "line": 9,
+       "quote": "利奥波德国王将非洲中部的刚果自由邦"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r06",
+     "subject_uid": "ch33-s01-u16",
+     "predicate": "occurred_at",
+     "object_uid": "ch33-s01-u15",
+     "direction_basis": "原文「在英国，1929年通过了」，法案通过事件发生于英国。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "在英国，1929年通过了《殖民地发展法案》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r07",
+     "subject_uid": "ch33-s01-u18",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s01-u17",
+     "direction_basis": "原文以萨米尔·阿明为主语「引入了……这一术语」。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "萨米尔·阿明（SamirAmin）引入了"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r08",
+     "subject_uid": "ch33-s01-u19",
+     "predicate": "has_subject",
+     "object_uid": "ch33-s01-u20",
+     "direction_basis": "原文「这一术语，来描述非洲的殖民经济体系」，术语为描述项。",
+     "evidence": [
+      {
+       "line": 29,
+       "quote": "这一术语，来描述非洲的殖民经济体系"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r09",
+     "subject_uid": "ch33-s01-u21",
+     "predicate": "located_at",
+     "object_uid": "ch33-s01-u01",
+     "direction_basis": "原文「非洲铺设了数千英里的铁轨」，设施位于非洲。",
+     "evidence": [
+      {
+       "line": 21,
+       "quote": "非洲铺设了数千英里的铁轨"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s01-r10",
+     "subject_uid": "ch33-s01-u21",
+     "predicate": "operated_by",
+     "object_uid": "ch33-s01-u22",
+     "direction_basis": "原文「欧洲人拥有并经营铁路」，铁路为被经营方。",
+     "evidence": [
+      {
+       "line": 23,
+       "quote": "但欧洲人拥有并经营铁路"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「殖民地、保护国、委任国」是统治体系的制度类别，15 类里没有「政体类别／制度安排」类型，只能留在殖民主义的描述中。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "包括殖民地、保护国、委任国在内的统治体系"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「欧洲强国」与英国、法国都可说领土所在，但原文强调的是行使统治权；复数集合是否满足政治主体准入不明，故 pending。",
+     "evidence": [
+      {
+       "line": 5,
+       "quote": "群欧洲强国巩固了对非洲大部分地区的控制"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figs 为空；正文述及铁路、加油站、城市等实物，但没有对应图注可登记，不为凑图数编造图像。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "殖民大臣姓名跨行断裂：L15 止于“William”，L17 接“Ormsby-Gore）”，逐字引文不跨行拼接。",
+     "evidence": [
+      {
+       "line": 15,
+       "quote": "殖民大臣威廉·奥姆斯比-戈尔（William"
+      },
+      {
+       "line": 17,
+       "quote": "Ormsby-Gore）就在议会宣称"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s02",
+   "title": "东非与西非：从手工业到制造业",
+   "heading_line": 33,
+   "span": [
+    33,
+    34
+   ],
+   "read": {
+    "paragraphs_read": 0,
+    "complete": true
+   },
+   "units": [],
+   "relations": [],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "empty_section",
+     "note": "工作单标 text_status=empty，span 33—34 只有标题「东非与西非：从手工业到制造业」，text 数组为空；转写没有正文，不能建知识元或关系。"
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s03",
+   "title": "手工业的实践",
+   "heading_line": 35,
+   "span": [
+    35,
+    83
+   ],
+   "read": {
+    "paragraphs_read": 22,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s03-u01",
+     "name": "东非和西非",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "可说「在……之内」：殖民前与殖民期间手工业活跃的地区。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "沦为殖民地之前的东非和西非"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u02",
+     "name": "部落文化",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "弥散共享的图案与仪式形态，无固定组织边界，构成多元经济核心。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "手工业是以众多部落文化为特征的多元经济的核心"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u03",
+     "name": "手工业",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有角色与步骤：工匠为家庭、首领与市场制作实用品和仪式品。",
+     "evidence": [
+      {
+       "line": 37,
+       "quote": "手工生产活动在紧密的亲属网络中进行"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u04",
+     "name": "S.F. 纳德尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：人类学家，著书描述努佩人手工业。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "人类学家 S.F. 纳德尔(S.F. Nadel)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u05",
+     "name": "《黑色拜占庭》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "source",
+     "decision": "admit",
+     "type_basis": "经刊行的书名，原文点明作者与描述对象。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "《黑色拜占庭》一书中"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u06",
+     "name": "努佩人",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有共同生产传统与市镇、行会、学徒制的族群文化。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "尼日利亚的努佩人（Nupe）如何在当地进行手工生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u07",
+     "name": "比达",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "努佩人最主要市镇，可说「在……之内」，多数工匠居住于此。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "努佩人最主要的市镇比达（Bida）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u08",
+     "name": "行会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "由加入程序与首领组织维系，协调多种工艺生产。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "行会协调多种工艺，如锻造、银器制作"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u09",
+     "name": "锻造",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复、有角色与步骤：铁匠锻造铁刃并固定在木柄上。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "行会协调多种工艺，如锻造"
+      },
+      {
+       "line": 43,
+       "quote": "他们锻造的铁刃会被固定在木柄上"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u10",
+     "name": "玻璃制作",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "可重复工艺，行会协调项目之一；比达人融化玻璃瓶再制成品。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "玻璃制作、珠饰、木制品"
+      },
+      {
+       "line": 45,
+       "quote": "在此购买玻璃瓶并将其融化作为原材料"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u11",
+     "name": "缝纫机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动可观看的设备；购置与维护费用计入产品成本。",
+     "evidence": [
+      {
+       "line": 51,
+       "quote": "缝纫设备的购置与维护费用不得不被加入到产品的成本中"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u12",
+     "name": "旅游艺术",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文给出命名者与适用情境：脱离原有产品与消费网络后为游客制作的手工制品。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "称为“旅游艺术”"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u13",
+     "name": "纳尔逊·格拉伯恩",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：人类学家，命名「旅游艺术」。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "人类学家纳尔逊·格拉伯恩（Nelson Graburn）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u14",
+     "name": "印度人",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "以族称出现，有移民时间、家族技艺、城市定居与学徒训练等实质陈述。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "拥有熟练技能的印度人"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u15",
+     "name": "肯尼亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "印度人殖民前移民至此，铁匠活动在此扩展，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "移民至了东非，尤其是肯尼亚(Kenya)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u16",
+     "name": "肯尼思·金",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：引述中间水平技术与肯尼亚铁匠案例。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "正如肯尼思·金（Kenneth King)所述"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u17",
+     "name": "中间水平的技术",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由「介于非洲传统手工业和大型国外企业的机械化之间」定义的技术位置。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "引入了一种中间水平的技术"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u18",
+     "name": "皇家尼日尔公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "被点名的英国贸易公司，获得西非进出口贸易政府特许。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "如皇家尼日尔公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u19",
+     "name": "非洲联合公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1930年垄断西非与欧洲贸易的三大公司之一。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "非洲联合公司（the United Africa Company)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u20",
+     "name": "法国西非公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1930年三大贸易公司之一，拥有分销商或贸易点网络。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "法国西非公司(the Compagnie Française"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u21",
+     "name": "西非贸易公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1930年与另两家公司共同垄断西非与欧洲贸易。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "西非贸易公司（the SociétéCommerciale"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u22",
+     "name": "艾德琳·厄派纳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：记录尼日利亚进口商品与本地依赖过程。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "艾德琳·厄派纳（AdelineApena）记录了这一过程"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u23",
+     "name": "威廉姆·利华",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：肥皂制造商，试图在非洲建立类似伍尔沃思的商店。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "肥皂制造商威廉姆·利华（William Lever）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u24",
+     "name": "英国伍尔沃思商店",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "reference",
+     "decision": "pending",
+     "type_basis": "作为被仿效的零售模式出现，原文未说其在非洲设点，机构准入处于边界。",
+     "evidence": [
+      {
+       "line": 65,
+       "quote": "类似英国伍尔沃思商店（BritishWoolworth stores）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u25",
+     "name": "安东尼·霍普金斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：不赞同手工制品被流行商品淘汰的观点，并给出理由。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "安东尼·霍普金斯（Anthony Hopkins）不赞同"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u26",
+     "name": "手工制品被流行商品淘汰的观点",
+     "type": "观念",
+     "type_id": null,
+     "role": "claim",
+     "decision": "pending",
+     "type_basis": "作为被学者反对的命题出现，只有一句否定性陈述，故标 pending。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "手工制品是被流行商品所淘汰的观点"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u27",
+     "name": "葫芦器皿",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作、可移动可观看，可作碗杯水壶等容器，图33.01有图证。",
+     "evidence": [
+      {
+       "line": 74,
+       "quote": "葫芦器皿的装饰是特殊的专门行业"
+      },
+      {
+       "line": 72,
+       "quote": "图33.01：富拉尼族妇女用于盛放奶制品的精美葫芦器皿"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u28",
+     "name": "富拉尼族",
+     "type": "文化",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "图注明说妇女使用葫芦器皿盛放奶制品，族群实践可指认。",
+     "evidence": [
+      {
+       "line": 72,
+       "quote": "富拉尼族妇女用于盛放奶制品的精美葫芦器皿"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u29",
+     "name": "鼓风炉",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "铁匠建造的装置，尺寸取决于矿石熔炼量。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "铁匠们需要建造各种不同设计的鼓风炉"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u30",
+     "name": "风箱",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由木棍或木框和山羊皮制成、控制加热炉的可移动器具。",
+     "evidence": [
+      {
+       "line": 69,
+       "quote": "这些风箱用木棍或木框和山羊皮制成"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u31",
+     "name": "罗伯特·福布斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1933年文章中考察独木舟和木筏。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "罗伯特·福布斯（Robert Forbes）在1933年的文章中"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u32",
+     "name": "独木舟",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由单根原木挖成或木板拼合，用于水运的可移动船体。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "使用单根原木挖成独木舟"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u33",
+     "name": "木筏",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被制作的浅水运输工具，与独木舟并列被考察。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "土著人的独木舟和木筏进行了考察"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u34",
+     "name": "路易丝·杰斐逊",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：区分黄金海岸制船工种并记录装饰。",
+     "evidence": [
+      {
+       "line": 76,
+       "quote": "路易丝·杰斐逊（Louise Jefferson）对黄金海岸的制船工种做了区分"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u35",
+     "name": "拉尔夫·奥斯丁",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：说明犁不适合多数非洲地形及拖拉机成本。",
+     "evidence": [
+      {
+       "line": 80,
+       "quote": "拉尔夫·奥斯丁(Ralph Austen）对此进行了说明"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u36",
+     "name": "轻犁",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "从欧洲进口的小型工具，为非洲实际情况特别设计。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "这包括轻犁、小脱壳设备、手动油压机"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u37",
+     "name": "小脱壳设备",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被进口并推广的小型加工器具，与轻犁并列。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "轻犁、小脱壳设备、手动油压机"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u38",
+     "name": "手动油压机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为非洲实际情况设计、由殖民地管理者推广的进口设备。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "手动油压机、农药喷雾器"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s03-u39",
+     "name": "农药喷雾器",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与轻犁等并列的适宜小型进口工具。",
+     "evidence": [
+      {
+       "line": 82,
+       "quote": "农药喷雾器，它们是根据非洲实际情况而特别设计的"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s03-r01",
+     "subject_uid": "ch33-s03-u05",
+     "predicate": "authored_by",
+     "object_uid": "ch33-s03-u04",
+     "direction_basis": "原文「在……《黑色拜占庭》一书中，作者描述了」，作者为纳德尔。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "《黑色拜占庭》一书中，作者描述了"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r02",
+     "subject_uid": "ch33-s03-u05",
+     "predicate": "has_subject",
+     "object_uid": "ch33-s03-u06",
+     "direction_basis": "原文说作者描述努佩人如何在当地进行手工生产。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "尼日利亚的努佩人（Nupe）如何在当地进行手工生产"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r03",
+     "subject_uid": "ch33-s03-u08",
+     "predicate": "contains",
+     "object_uid": "ch33-s03-u09",
+     "direction_basis": "原文「行会协调多种工艺，如锻造」，行会为组织方。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "行会协调多种工艺，如锻造"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r04",
+     "subject_uid": "ch33-s03-u08",
+     "predicate": "contains",
+     "object_uid": "ch33-s03-u10",
+     "direction_basis": "原文把玻璃制作列为行会协调的工艺之一。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "玻璃制作、珠饰、木制品"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r05",
+     "subject_uid": "ch33-s03-u12",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s03-u13",
+     "direction_basis": "原文「被……称为『旅游艺术』」，命名者为引入方。",
+     "evidence": [
+      {
+       "line": 49,
+       "quote": "被人类学家纳尔逊·格拉伯恩（Nelson Graburn）称为"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r06",
+     "subject_uid": "ch33-s03-u17",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s03-u14",
+     "direction_basis": "原文以印度人为主语「引入了一种中间水平的技术」。",
+     "evidence": [
+      {
+       "line": 53,
+       "quote": "这些印度家庭引入了一种中间水平的技术"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r07",
+     "subject_uid": "ch33-s03-u25",
+     "predicate": "challenges_claim",
+     "object_uid": "ch33-s03-u26",
+     "direction_basis": "原文「霍普金斯不赞同……观点」，学者为挑战方。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "安东尼·霍普金斯（Anthony Hopkins）不赞同"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r08",
+     "subject_uid": "ch33-s03-u10",
+     "predicate": "predecessor_of",
+     "object_uid": "ch33-s03-u19",
+     "direction_basis": "原文「至1930年……三大公司垄断」，皇家尼日尔公司作为早期特许公司在前。",
+     "evidence": [
+      {
+       "line": 57,
+       "quote": "如皇家尼日尔公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s03-r09",
+     "subject_uid": "ch33-s03-u10",
+     "predicate": "located_at",
+     "object_uid": "ch33-s03-u07",
+     "direction_basis": "原文「比达的专业从事手镯和珠子制作的玻璃艺人」，玻璃制作活动在比达。",
+     "evidence": [
+      {
+       "line": 45,
+       "quote": "比达（Bida）的专业从事手镯和珠子制作的玻璃艺人"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch33-s03-f01",
+     "caption_no": "33.01",
+     "caption_line": 72,
+     "caption_quote": "图33.01：富拉尼族妇女用于盛放奶制品的精美葫芦器皿，尼日利亚。版权信息：Nigeria.Hausaland UIG via Getty Images。",
+     "image": "images/5686a67197513e587f20b6d7ae1828f2e69b8cafe98ee0c9b8c98d62d7a623dc.jpg",
+     "shows": "富拉尼族妇女使用的葫芦器皿，用于盛放奶制品；对应正文「葫芦器皿的装饰是特殊的专门行业」。",
+     "linked_uids": [
+      "ch33-s03-u27",
+      "ch33-s03-u28"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「工匠／学徒／作坊首领／陶艺师」反复承担关键陈述，但 15 类无「社会角色／职业」类型：人物要求单个自然人，机构要求章程成员资格。",
+     "evidence": [
+      {
+       "line": 41,
+       "quote": "家庭成员在作为作坊首领的年长亲属的教导下工作"
+      }
+     ]
+    },
+    {
+     "kind": "collection_boundary",
+     "note": "「进口商品」是跨厨具、收音机、自行车等类别的集合，原文没有给集合本身名字与边界，故不建知识元。",
+     "evidence": [
+      {
+       "line": 61,
+       "quote": "这些产品包括厨具、收音机、自行车、缝纫机"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「缝纫机的加入使传统制品幸存」是工具—工艺—存续关系，67 条谓词无合适条目，未建边。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "如缝纫机的加入"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "欧洲进口商品对手工业的具体破坏程度，原文明说学者存在分歧；不把霍普金斯一方写成定论。",
+     "evidence": [
+      {
+       "line": 67,
+       "quote": "在具体破坏程度的认识上，学者们存在分歧"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本节只有图33.01，正文另提到铁匠车间转型、独木舟、船桨渔矛装饰等实物，但工作单未给这些对象的图，不补图。"
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s04",
+   "title": "手工艺学校",
+   "heading_line": 84,
+   "span": [
+    84,
+    111
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s04-u01",
+     "name": "传统学徒制",
+     "type": "工序",
+     "type_id": null,
+     "role": "subject_matter",
+     "decision": "admit",
+     "type_basis": "乡村经济中可重复的训练过程：年长亲属教导、长期学徒。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "乡村经济模式中手工业者所遵循的传统学徒制"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u02",
+     "name": "皮内特-拉普拉特学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "20世纪早期法国政府设立的技工学校，有明确校名与教学内容。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "皮内特-拉普拉特学校(the Ecole Pinet-Laprade)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u03",
+     "name": "达喀尔",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "天主教教父与法国政府在此传授／设立学校，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "天主教教父在达喀尔(Dakar）对一小群学生传授手工技艺"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u04",
+     "name": "加蓬",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "最初依赖天主教传教士培养木工等，地理实体可定位。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "加蓬（Gabon）最初依赖天主教传教士"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u05",
+     "name": "比利时刚果",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "传教士在此教授儿童木工、建筑术等，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "在比利时刚果(Belgian Congo),传教士教授当地的孩子们"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u06",
+     "name": "崇真会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在黄金海岸设分支机构培训儿童并开放工业企业，有组织名与职能。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "崇真会(The Basel Mission)在黄金海岸"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u07",
+     "name": "黄金海岸",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "崇真会与阿奇莫塔学院所在殖民地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "崇真会(The Basel Mission)在黄金海岸"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u08",
+     "name": "法国政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在殖民教育中执行教化使命、设立学校并决定培养层次。",
+     "evidence": [
+      {
+       "line": 90,
+       "quote": "法国和英国在手工艺教育方面的相关政策"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u09",
+     "name": "英国政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在学校中培训家具、办公室设备、鞋子与装订等技术。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "英国政府的学校在尼日利亚培训学生"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u10",
+     "name": "尼日利亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "英国政府设校培训之地，政府工厂雇用手工艺人。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "英国政府的学校在尼日利亚培训学生"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u11",
+     "name": "铁路",
+     "type": "作品",
+     "type_id": "work",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "农村地区政府工厂所包括的部门，与公共工程、印刷并列。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "包括铁路、公共工程部门和印刷业"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u12",
+     "name": "梅森手工艺培训中心",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "法属苏丹巴马科政府开办，培训当地手工艺人。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "梅森手工艺培训中心"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u13",
+     "name": "法属苏丹",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "培训中心所在殖民地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "法属苏丹的巴马科政府开办了"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u14",
+     "name": "马凯雷雷学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1921年成立于乌干达，最初培训木匠与机械技工。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "1921年在乌干达（Uganda）成立的马凯雷雷学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u15",
+     "name": "乌干达",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "马凯雷雷学院所在殖民地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "1921年在乌干达（Uganda）成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u16",
+     "name": "阿奇莫塔学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1924年由阿格雷与弗雷泽创办，1939年开设艺术学校。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "阿奇莫塔学院（Achimota College）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u17",
+     "name": "弗雷德里克·戈登·格吉斯伯格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：殖民地总督，支持创办阿奇莫塔学院。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "殖民地总督将军弗雷德里克·戈登·格吉斯伯格"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u18",
+     "name": "瓦格依·阿格雷",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与弗雷泽共同创办阿奇莫塔学院。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "由瓦格依·阿格雷（Kwegyir Aggrey)博士"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u19",
+     "name": "Rev. A. G. 弗雷泽",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：阿奇莫塔学院共同创办者。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "Rev. A. G. 弗雷泽(Rev. A. G. Fraser)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u20",
+     "name": "玛格丽特·特罗韦尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：阿奇莫塔学院艺术学校主要教师，著书提出教学原则。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "玛格丽特·特罗韦尔（Margaret Trowell"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u21",
+     "name": "威廉·莱瑟比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "influence",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其思想影响特罗韦尔的艺术理论。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "受艺术家、手工艺建筑师威廉·莱瑟比"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u22",
+     "name": "艺术在日常生活方方面面的连续性",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由「艺术来源于个人内心而不是外部模仿」等主张构成的理论整体。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "强调艺术在日常生活方方面面的连续性"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u23",
+     "name": "《非洲艺术与手工艺：在学校的发展》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1937年出版的重要著作，提出非洲学生艺术教学指导原则。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "出版了一本重要著作《非洲艺术与手工艺：在学校的发展》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u24",
+     "name": "H. V. 迈耶罗维茨",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1937年任艺术与手工艺主管，创建系并筹办研究所。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "H. V. 迈耶罗维茨（H. V. Meyerowitz"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u25",
+     "name": "艺术与手工艺系",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "迈耶罗维茨在阿奇莫塔学院创建，替代西方式艺术教学。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "他创建了新的艺术与手工艺系"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u26",
+     "name": "西非的艺术、工业与社会科学的研究所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "计划筹办的机构，将传统手工业与现代技术结合以孵化小规模企业。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "西非的艺术、工业与社会科学的研究所"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u27",
+     "name": "哈里·戴维斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：英国陶艺家，受聘研究陶瓷品制造可能性。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "英国陶艺家哈里·戴维斯(Harry Davis"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u28",
+     "name": "伯纳德·利奇",
+     "type": "人物",
+     "type_id": "person",
+     "role": "influence",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：戴维斯曾与其共事，其创作受日本风格影响。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "利奇在艺术创作上颇受日本风格的影响"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u29",
+     "name": "迈克尔·卡迪尤",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：戴维斯之后扩大陶器生产。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "英国陶艺家迈克尔·卡迪尤(Michael Cardew"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s04-u30",
+     "name": "戴维斯的陶瓷企业",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "戴维斯在学徒帮助下创办，生产瓷砖、瓦片、釉面陶器与水冷却器。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "戴维斯创办了制造瓷砖、瓦片、釉面陶器"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s04-r01",
+     "subject_uid": "ch33-s04-u02",
+     "predicate": "located_at",
+     "object_uid": "ch33-s04-u03",
+     "direction_basis": "原文「在达喀尔……设立……学校」，学校位于达喀尔。",
+     "evidence": [
+      {
+       "line": 86,
+       "quote": "在达喀尔(Dakar）对一小群学生传授手工技艺"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r02",
+     "subject_uid": "ch33-s04-u12",
+     "predicate": "located_at",
+     "object_uid": "ch33-s04-u13",
+     "direction_basis": "原文「法属苏丹的巴马科政府开办了……培训中心」。",
+     "evidence": [
+      {
+       "line": 92,
+       "quote": "法属苏丹的巴马科政府开办了"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r03",
+     "subject_uid": "ch33-s04-u14",
+     "predicate": "located_at",
+     "object_uid": "ch33-s04-u15",
+     "direction_basis": "原文「在乌干达成立的马凯雷雷学院」。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "在乌干达（Uganda）成立的马凯雷雷学院"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r04",
+     "subject_uid": "ch33-s04-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s04-u18",
+     "direction_basis": "原文说阿格雷与弗雷泽于1924年共同创办学院，creator 方向以人为引入方。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "由瓦格依·阿格雷（Kwegyir Aggrey)博士"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r05",
+     "subject_uid": "ch33-s04-u16",
+     "predicate": "supported_by",
+     "object_uid": "ch33-s04-u17",
+     "direction_basis": "原文「在……格吉斯伯格先生的支持下」创办。",
+     "evidence": [
+      {
+       "line": 94,
+       "quote": "弗雷德里克·戈登·格吉斯伯格"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r06",
+     "subject_uid": "ch33-s04-u20",
+     "predicate": "influenced_by",
+     "object_uid": "ch33-s04-u21",
+     "direction_basis": "原文「受艺术家、手工艺建筑师威廉·莱瑟比思想的影响」。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "受艺术家、手工艺建筑师威廉·莱瑟比"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r07",
+     "subject_uid": "ch33-s04-u22",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s04-u20",
+     "direction_basis": "原文以特罗韦尔为主语提出「她的艺术理论强调……」。",
+     "evidence": [
+      {
+       "line": 96,
+       "quote": "她的艺术理论强调艺术在日常生活方方面面的连续性"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r08",
+     "subject_uid": "ch33-s04-u23",
+     "predicate": "authored_by",
+     "object_uid": "ch33-s04-u20",
+     "direction_basis": "原文「1937年，特罗韦尔出版了一本重要著作」。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "特罗韦尔（Trowell）出版了一本重要著作"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r09",
+     "subject_uid": "ch33-s04-u25",
+     "predicate": "created_by",
+     "object_uid": "ch33-s04-u24",
+     "direction_basis": "原文「他创建了新的艺术与手工艺系」，迈耶罗维茨为创建者。",
+     "evidence": [
+      {
+       "line": 106,
+       "quote": "他创建了新的艺术与手工艺系"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r10",
+     "subject_uid": "ch33-s04-u26",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s04-u24",
+     "direction_basis": "原文「他就开始计划筹办……研究所」，迈耶罗维茨为发起方。",
+     "evidence": [
+      {
+       "line": 108,
+       "quote": "他就开始计划筹办西非的艺术、工业与社会科学的研究所"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r11",
+     "subject_uid": "ch33-s04-u27",
+     "predicate": "associated_person",
+     "object_uid": "ch33-s04-u28",
+     "direction_basis": "原文说戴维斯在英国曾与利奇一起工作过，为共事关系。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "在英国曾与伯纳德·利奇（BernardLeach）一起工作过"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s04-r12",
+     "subject_uid": "ch33-s04-u29",
+     "predicate": "successor_of",
+     "object_uid": "ch33-s04-u27",
+     "direction_basis": "原文「戴维斯之后，英国陶艺家迈克尔·卡迪尤扩大了陶器生产」。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "戴维斯之后，英国陶艺家迈克尔·卡迪尤"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「传教士／教父／技工／机械技工」是身份或职业角色，15 类无对应类型；原文大量陈述落在角色上，只能不建卡。",
+     "evidence": [
+      {
+       "line": 88,
+       "quote": "包括轮匠、木匠、铁匠和受过其他机械技艺训练的工人"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figs 为空；学校、学院、陶瓷企业均有实物背景，但无图注可逐字登记。"
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "哈里·戴维斯生卒年在原文连写为「19101986」，疑为连接号丢失；卡片照抄该行，不补「—」。",
+     "evidence": [
+      {
+       "line": 110,
+       "quote": "哈里·戴维斯(Harry Davis， 19101986)"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "特罗韦尔「当地专业人士应遵循传统学徒制」是激进主张且与英国政策相反，不能写成殖民教育既定事实。",
+     "evidence": [
+      {
+       "line": 98,
+       "quote": "这个激进的主张与英国的政策背道而驰"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s05",
+   "title": "制造业的努力",
+   "heading_line": 112,
+   "span": [
+    112,
+    145
+   ],
+   "read": {
+    "paragraphs_read": 16,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s05-u01",
+     "name": "阿里迪纳·卫斯兰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：东非印度商人，1901年创办多家商店与企业。",
+     "evidence": [
+      {
+       "line": 114,
+       "quote": "阿里迪纳·卫斯兰(Allidina Visram,1863—1916)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u02",
+     "name": "尼日利亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "一战期间英国在此创办工厂，拉各斯设家具厂，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "在尼日利亚，由于第一次世界大战造成的经济困难"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u03",
+     "name": "锯木厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "英国在尼日利亚创办的工厂，把原木变成廉价木材。",
+     "evidence": [
+      {
+       "line": 116,
+       "quote": "其中的一个例子是锯木厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u04",
+     "name": "卡诺布",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "耐用手工棉布，有白色或彩色纺线与热带服等用途陈述。",
+     "evidence": [
+      {
+       "line": 118,
+       "quote": "生产耐用的手工棉卡诺布（Kano cloth）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u05",
+     "name": "W.安苏明·维拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1912年发明小型棕榈油加工机。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "W.安苏明·维拉（W.EssumanGwira"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u06",
+     "name": "小型棕榈油加工机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被发明的机械，有价格低廉、易于生产、操作简单等陈述。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "发明了一种小型棕榈油加工机"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u07",
+     "name": "土著人权益保护协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1897年成立，为黄金海岸当地人利益向英国政府施压。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "成立于1897年的土著人权益保护协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u08",
+     "name": "英国政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "拒绝当地炼油机械投资、支持利弗兄弟公司特许权并选定压油机。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "英国政府拒绝了这一要求"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u09",
+     "name": "利弗兄弟公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "获得加工特许权的公司，原文给出英国政府支持其特许权。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "支持利弗兄弟公司（LeverBrothers）的加工特许权"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u10",
+     "name": "duchscher压力机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "卢森堡公司生产、被政府选定的压油机，成本低容量大。",
+     "evidence": [
+      {
+       "line": 122,
+       "quote": "选定了卢森堡的公司生产的duchscher压力机"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u11",
+     "name": "非洲联合公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1929年后控制尼日利亚超40%进出口贸易，并要求工程部设计压油机。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "非洲联合公司（the United AfricaCompany"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u12",
+     "name": "米勒手动压油机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1939年由工程部依据旧气缸压油机原理生产。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "生产出米勒手动压油机（MillerHand Press)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u13",
+     "name": "先锋油磨",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "更大型的油磨，介于手动加工与机械化作业之间。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "更大型的先锋油磨(Pioneer Oil Mill）被发明出来"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u14",
+     "name": "榨油坊",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "需临近棕榈树林设置、运营需较高技能的固定加工场所。",
+     "evidence": [
+      {
+       "line": 130,
+       "quote": "榨油坊需要临近棕榈树林设置"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u15",
+     "name": "苏珊·马汀",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：对榨油坊就业与参与者减少作出判断。",
+     "evidence": [
+      {
+       "line": 132,
+       "quote": "正如苏珊·马汀（SusanMartin)所言"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u16",
+     "name": "马库斯·加维",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：牙买加人，建立协会美国支部，倡导企业家精神。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "马库斯·加维(Marcus Garvey)的观点所吸引"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u17",
+     "name": "全球黑人进步协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "加维1917年在纽约建立其美国支部，有组织名与地点。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "建立了全球黑人进步协会的美国支部"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u18",
+     "name": "布克·华盛顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "influence",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：加维崇拜的对象，塔斯克基学院创办者。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "马库斯·加维（Marcus Garvey）崇拜布克·华盛顿"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u19",
+     "name": "塔斯克基学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "reference",
+     "decision": "admit",
+     "type_basis": "布克·华盛顿在美国阿拉巴马州创办，教授黑人青年技术。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "布克·华盛顿在美国阿拉巴马州创办了塔斯克基学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u20",
+     "name": "企业家精神",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由创建企业、培养贸易、商人身份与非洲独立等主张构成。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "他强调企业家精神，并认为企业家精神是通向非洲独立的道路"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u21",
+     "name": "黑人之星航线",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "加维创办的航运企业，往返美国与非洲运人运货，后因经营不善失败。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "创办了航运企业黑人之星航线"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u22",
+     "name": "通用印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "加维创办的企业之一，有明确组织名。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "他还创办了通用印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u23",
+     "name": "黑人制造公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "主旨是在美国主要城市建厂，为非裔美国人提供工作。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "黑人制造公司(the Negro Factories Corporation)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u24",
+     "name": "《黑人世界》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "加维获得的成功报纸期刊，原文明言其成功。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "获得成功的报纸期刊《黑人世界》（NegroWorld)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u25",
+     "name": "阿尔弗雷德·萨姆",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：黄金海岸原住民、加维追随者，购船创业失败。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "阿尔弗雷德·萨姆（1881—1930）是一位黄金海岸的原住民"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u26",
+     "name": "英属西非国民议会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1920年在黄金海岸举行第一次会议，发起经济自制呼吁。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "英属西非国民议会第一次会议上"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u27",
+     "name": "英国西非联合协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "会议提议设立的组织，推动银行、航运与合作商店建设。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "会议提出设立英国西非联合协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u28",
+     "name": "温弗里德·特特-恩萨",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：商人，在创建银行与制造公司中发挥重要作用。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "温弗里德·特特 - 恩萨(Winifried Tete-Ansa"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u29",
+     "name": "尼日利亚商业银行",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由 Crispin Adeniyi-Jones 任董事长，属改善殖民地人民机会的企业项目。",
+     "evidence": [
+      {
+       "line": 140,
+       "quote": "尼日利亚商业银行（Crispin Adeniyi-Jones担任董事长）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u30",
+     "name": "J.B.丹卡",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：律师、报纸编辑，1943年出版小册子主张工业化。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "J.B.丹卡（J. B. Danquah， 1895—1965）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u31",
+     "name": "《自助和扩张》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1943年出版的小册子，主张黄金海岸非洲人制造和购买自己的商品。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "《自助和扩张》(Self-Help and Expansion)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u32",
+     "name": "生产者与消费者合作社",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "丹卡呼吁建立的组织形式，用以保持在国外商业活动的利润。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "丹卡呼吁建立生产者和消费者合作社"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s05-u33",
+     "name": "进口替代品",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "因投资资本短缺而发展缓慢的工业化路径，原文明确陈述。",
+     "evidence": [
+      {
+       "line": 144,
+       "quote": "进口替代品发展缓慢"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s05-r01",
+     "subject_uid": "ch33-s05-u06",
+     "predicate": "created_by",
+     "object_uid": "ch33-s05-u05",
+     "direction_basis": "原文以维拉为主语「发明了一种小型棕榈油加工机」。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "发明了一种小型棕榈油加工机"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r02",
+     "subject_uid": "ch33-s05-u09",
+     "predicate": "supported_by",
+     "object_uid": "ch33-s05-u08",
+     "direction_basis": "原文「反而支持利弗兄弟公司的加工特许权」，政府为支持方。",
+     "evidence": [
+      {
+       "line": 120,
+       "quote": "反而支持利弗兄弟公司（LeverBrothers）的加工特许权"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r03",
+     "subject_uid": "ch33-s05-u12",
+     "predicate": "created_by",
+     "object_uid": "ch33-s05-u11",
+     "direction_basis": "原文「该公司要求其工程部设计……该部门生产出米勒手动压油机」。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "该公司要求其工程部设计更经济的手动压油机"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r04",
+     "subject_uid": "ch33-s05-u13",
+     "predicate": "successor_of",
+     "object_uid": "ch33-s05-u12",
+     "direction_basis": "原文「通过……进一步研究，更大型的先锋油磨被发明出来」。",
+     "evidence": [
+      {
+       "line": 128,
+       "quote": "更大型的先锋油磨(Pioneer Oil Mill）被发明出来"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r05",
+     "subject_uid": "ch33-s05-u17",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s05-u16",
+     "direction_basis": "原文「1917年来到纽约，建立了全球黑人进步协会的美国支部」。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "建立了全球黑人进步协会的美国支部"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r06",
+     "subject_uid": "ch33-s05-u16",
+     "predicate": "influenced_by",
+     "object_uid": "ch33-s05-u18",
+     "direction_basis": "原文「马库斯·加维崇拜布克·华盛顿」。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "马库斯·加维（Marcus Garvey）崇拜布克·华盛顿"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r07",
+     "subject_uid": "ch33-s05-u20",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s05-u16",
+     "direction_basis": "原文「他强调企业家精神，并认为……是通向非洲独立的道路」。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "他强调企业家精神"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r08",
+     "subject_uid": "ch33-s05-u21",
+     "predicate": "created_by",
+     "object_uid": "ch33-s05-u16",
+     "direction_basis": "原文「加维创办了航运企业黑人之星航线」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "马库斯·加维（Marcus Garvey)创办了航运企业黑人之星航线"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r09",
+     "subject_uid": "ch33-s05-u24",
+     "predicate": "created_by",
+     "object_uid": "ch33-s05-u16",
+     "direction_basis": "原文「他还创办了通用印刷厂、黑人制造公司，以及……《黑人世界》」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "他还创办了通用印刷厂(the Universal Printing House)"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r10",
+     "subject_uid": "ch33-s05-u25",
+     "predicate": "influenced_by",
+     "object_uid": "ch33-s05-u16",
+     "direction_basis": "原文称萨姆是「马库斯·加维（Marcus Garvey）的追随者」。",
+     "evidence": [
+      {
+       "line": 138,
+       "quote": "是马库斯·加维（Marcus Garvey）的追随者"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r11",
+     "subject_uid": "ch33-s05-u31",
+     "predicate": "authored_by",
+     "object_uid": "ch33-s05-u30",
+     "direction_basis": "原文「1943年出版了名为《自助和扩张》的小册子」，丹卡为作者。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "《自助和扩张》(Self-Help and Expansion)"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s05-r12",
+     "subject_uid": "ch33-s05-u32",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s05-u30",
+     "direction_basis": "原文「丹卡呼吁建立生产者和消费者合作社」。",
+     "evidence": [
+      {
+       "line": 142,
+       "quote": "丹卡呼吁建立生产者和消费者合作社"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "维拉姓名跨行断裂：L124 止于「W.」，L126 接「Essuman Gwira)」，且缺前括号；引文不跨行拼接。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "由于英国政府拒绝资助W."
+      },
+      {
+       "line": 126,
+       "quote": "Essuman Gwira)的发明"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "「英国政府拒绝资助维拉的发明」是拒绝／否定关系，67 条谓词没有对应条目；保留事实在描述中。",
+     "evidence": [
+      {
+       "line": 124,
+       "quote": "由于英国政府拒绝资助W."
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「准企业家／商人／工匠」在原文反复出现，但 15 类没有「社会角色／职业」类型，不能按人物建卡。",
+     "evidence": [
+      {
+       "line": 136,
+       "quote": "一些准企业家们向美国的黑人或者白人寻求财政支持"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文明说维拉产品与 duchscher 压油机的性能销量优劣「现在很难做出判定」，不比较优劣。",
+     "evidence": [
+      {
+       "line": 126,
+       "quote": "现在很难做出判定"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figs 为空；棕榈油加工机、榨油坊、油磨等实物均无图注可登记。"
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s06",
+   "title": "法属北非：工艺品和商业",
+   "heading_line": 146,
+   "span": [
+    146,
+    181
+   ],
+   "read": {
+    "paragraphs_read": 17,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s06-u01",
+     "name": "阿尔及利亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1830年被法国占领，可说「在……之内」，后设工艺工业计划。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "1830年，法国占领阿尔及利亚"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u02",
+     "name": "突尼斯",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1881年成为法国保护国，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "突尼斯于1881年成为法国保护国"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u03",
+     "name": "摩洛哥",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1912年成为法国保护国，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "摩洛哥1912年成为法国保护国"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u04",
+     "name": "法国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "占领与保护统治北非三地，并通过政策把手工业纳入法国利益。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "法国试图使其殖民地与法国的价值观相一致"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u05",
+     "name": "英国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "reference",
+     "decision": "admit",
+     "type_basis": "作为对比项出现：促成殖民地相当自主的政策。",
+     "evidence": [
+      {
+       "line": 148,
+       "quote": "与英国不同，英国促成了其殖民地相当自主的政策"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u06",
+     "name": "手工业政策",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由保护本土传统、争夺行会控制权、整合到法国生产项目等陈述构成。",
+     "evidence": [
+      {
+       "line": 150,
+       "quote": "法国殖民地管理者重视手工业生产"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u07",
+     "name": "罗杰·本杰明",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与伊尔布共同表明早期手工业政策地位。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "罗杰·本杰明（Roger Benjamin）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u08",
+     "name": "哈米德·伊尔布",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：研究阿尔及利亚与摩洛哥手工业政策。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "哈米德·伊尔布（Hamid Irbouh）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u09",
+     "name": "查尔斯-塞勒斯汀·杰拉德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1900年任阿尔及利亚总督，制定工艺工业计划。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "查尔斯-塞勒斯汀·杰拉德（Charles-Celéstin Jonnart）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u10",
+     "name": "工艺工业计划",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "杰拉德制定的计划，表明关注保护阿尔及利亚本土传统。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "他制定了一个工艺工业计划"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u11",
+     "name": "马里乌斯·瓦尚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：装饰艺术改革专家，受委托调查艺术产业。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "马里乌斯·瓦尚(Marius Vachon"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u12",
+     "name": "亚森·亚历山大",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：巴黎艺术评论家，受委托进行第二次本土艺术调查。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "亚森·亚历山大(Arsène Alexandre"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u13",
+     "name": "图案书籍",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "收集地毯与刺绣图案的书籍未明是否刊行，形态与书目身份不足。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "收集地毯和刺绣的图案书籍"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u14",
+     "name": "纺织染料传统配方",
+     "type": "档案",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被收集、分发给工作坊学校的未刊技术文献。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "以及纺织染料的传统配方"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u15",
+     "name": "本土艺术办公室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1908年由杰拉德成立，有陈列室与经营负责人。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "杰拉德（Jonnart）成立了本土艺术办公室"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u16",
+     "name": "普洛斯珀·里卡德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：北非建筑和装饰艺术专家，经营陈列室并指导目录编撰。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "普洛斯珀·里卡德（Prosper Ricard"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u17",
+     "name": "本土艺术办公室陈列室",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "陈列室既可作机构部门也可作展示空间，原文未给可进入性细节。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "经营本土艺术办公室的陈列室"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u18",
+     "name": "职业手工艺学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "杰拉德创建，学生、学徒与工匠一起工作。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "杰拉德（Jonnart）还创建了职业手工艺学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u19",
+     "name": "妇女职业学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "突尼斯法国官员模仿阿尔及利亚做法创建，恢复刺绣技艺。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "创建了许多妇女职业学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u20",
+     "name": "艺术与手工艺学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1914年突尼斯政府成立，目的是实现手工业行业现代化。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "政府成立了艺术与手工艺学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u21",
+     "name": "手工业合作社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1929年突尼斯设立基金从财政上资助当地合作社。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "在财政上资助当地的手工业合作社"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u22",
+     "name": "路易斯-赫伯特·利奥泰",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1912—1925年任摩洛哥总督，模仿杰拉德并举办展览会。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "摩洛哥总督路易斯-赫伯特·利奥泰"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u23",
+     "name": "会员制理论",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "主张地方主体在法国行政结构内保持生活方式但无法国公民特权。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "利奥泰（Lyautey）同样坚持会员制理论"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u24",
+     "name": "卡萨布兰卡法国-摩洛哥展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年由利奥泰举办，有展馆与展品陈述。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "1915年举办了卡萨布兰卡法国-摩洛哥展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u25",
+     "name": "卡萨布兰卡",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "展览会与美术学院所在地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "卡萨布兰卡法国-摩洛哥展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u26",
+     "name": "拉巴特",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "法国政府在此设办事处提升本地手工制品质量。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "在拉巴特(Rabat）和菲斯（Fez)设立了办事处"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u27",
+     "name": "菲斯",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "法国政府设办事处之地，1933年《人民行动》在此创刊。",
+     "evidence": [
+      {
+       "line": 166,
+       "quote": "在拉巴特(Rabat）和菲斯（Fez)设立了办事处"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u28",
+     "name": "摩洛哥地毯大型产品目录",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923—1934年以四卷本形式出版，由里卡德指导编撰。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "并在1923年和1934年之间以一套四卷本的形式出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u29",
+     "name": "本土工艺工业办事处",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1918年利奥泰建立，集中管理摩洛哥工艺品外销活动。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "利奥泰（Lyautey）建立了一个本土工艺工业办事处"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u30",
+     "name": "卡萨布兰卡美术学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "20世纪20年代初法国政府创建，培训摩洛哥高中毕业生。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "法国政府创建了卡萨布兰卡美术学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u31",
+     "name": "职业学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "到1930年法国在摩洛哥建立14所，其中10所强调金属加工与木工。",
+     "evidence": [
+      {
+       "line": 174,
+       "quote": "法国在摩洛哥建立了14所职业学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u32",
+     "name": "巴黎殖民地展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1931年举办，摩洛哥手工业成果在此大获成功。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "1931年巴黎殖民地展览会上大获成功"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s06-u33",
+     "name": "手工业委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "展览成功后讨论加强行业的办法，采取银行贷款与新市场策略。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "手工业委员会讨论寻求加强这些行业的方法"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s06-r01",
+     "subject_uid": "ch33-s06-u10",
+     "predicate": "created_by",
+     "object_uid": "ch33-s06-u09",
+     "direction_basis": "原文「他制定了一个工艺工业计划」，杰拉德为制定者。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "他制定了一个工艺工业计划"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r02",
+     "subject_uid": "ch33-s06-u11",
+     "predicate": "commissioned_by",
+     "object_uid": "ch33-s06-u09",
+     "direction_basis": "原文「杰拉德……委托……瓦尚」调查，受委托方为主语。",
+     "evidence": [
+      {
+       "line": 152,
+       "quote": "委托装饰艺术改革专家马里乌斯·瓦尚"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r03",
+     "subject_uid": "ch33-s06-u12",
+     "predicate": "commissioned_by",
+     "object_uid": "ch33-s06-u09",
+     "direction_basis": "原文「杰拉德委托亚历山大……第二次调查」。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "杰拉德（Jonnart）委托亚历山大"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r04",
+     "subject_uid": "ch33-s06-u15",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s06-u09",
+     "direction_basis": "原文「1908年，杰拉德成立了本土艺术办公室」。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "1908年，杰拉德（Jonnart）成立了本土艺术办公室"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r05",
+     "subject_uid": "ch33-s06-u17",
+     "predicate": "operated_by",
+     "object_uid": "ch33-s06-u16",
+     "direction_basis": "原文「聘请普洛斯珀·里卡德经营本土艺术办公室的陈列室」。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "经营本土艺术办公室的陈列室"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r06",
+     "subject_uid": "ch33-s06-u18",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s06-u09",
+     "direction_basis": "原文「杰拉德还创建了职业手工艺学校」。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "杰拉德（Jonnart）还创建了职业手工艺学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r07",
+     "subject_uid": "ch33-s06-u19",
+     "predicate": "located_at",
+     "object_uid": "ch33-s06-u02",
+     "direction_basis": "原文「突尼斯……创建了许多妇女职业学校」。",
+     "evidence": [
+      {
+       "line": 160,
+       "quote": "突尼斯的法国官员模仿阿尔及利亚的做法"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r08",
+     "subject_uid": "ch33-s06-u22",
+     "predicate": "influenced_by",
+     "object_uid": "ch33-s06-u09",
+     "direction_basis": "原文说利奥泰把杰拉德在阿尔及利亚的尝试作为范本进行模仿。",
+     "evidence": [
+      {
+       "line": 162,
+       "quote": "将杰拉德（Jonnart）在阿尔及利亚保护装饰艺术的尝试"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r09",
+     "subject_uid": "ch33-s06-u23",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s06-u22",
+     "direction_basis": "原文「利奥泰于1915年举办了卡萨布兰卡法国-摩洛哥展览会」。",
+     "evidence": [
+      {
+       "line": 164,
+       "quote": "利奥泰(Lyautey)于1915年举办了卡萨布兰卡法国-摩洛哥展览会"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r10",
+     "subject_uid": "ch33-s06-u28",
+     "predicate": "compiled_by",
+     "object_uid": "ch33-s06-u16",
+     "direction_basis": "原文「普洛斯珀·里卡德指导摩洛哥地毯的大型产品目录的编撰」。",
+     "evidence": [
+      {
+       "line": 168,
+       "quote": "普洛斯珀·里卡德（Prosper Ricard)指导摩洛哥地毯"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r11",
+     "subject_uid": "ch33-s06-u30",
+     "predicate": "located_at",
+     "object_uid": "ch33-s06-u25",
+     "direction_basis": "原文「创建了卡萨布兰卡美术学院」，校名即所在地。",
+     "evidence": [
+      {
+       "line": 172,
+       "quote": "法国政府创建了卡萨布兰卡美术学院"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s06-r12",
+     "subject_uid": "ch33-s06-u32",
+     "predicate": "occurred_at",
+     "object_uid": "ch33-s06-u04",
+     "direction_basis": "原文「1931年巴黎殖民地展览会」，展览地点在法国巴黎。",
+     "evidence": [
+      {
+       "line": 178,
+       "quote": "1931年巴黎殖民地展览会上大获成功"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_gap",
+     "note": "「手工艺人／学徒／学生」是身份角色，15 类不收；原文把他们作为政策对象反复陈述，只能不建卡。",
+     "evidence": [
+      {
+       "line": 158,
+       "quote": "学生、学徒与技艺精湛的工匠们一起工作"
+      }
+     ]
+    },
+    {
+     "kind": "type_boundary",
+     "note": "「本土艺术办公室陈列室」既像机构部门又像可进入的展示空间，原文未给建筑边界，故 pending。",
+     "evidence": [
+      {
+       "line": 156,
+       "quote": "经营本土艺术办公室的陈列室"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「本土艺术办公室」（L156）与「本土工艺工业办事处」（L170）译名接近，原文分别对应不同年份与职能，不合并。",
+     "evidence": [
+      {
+       "line": 170,
+       "quote": "建立了一个本土工艺工业办事处"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "亚历山大认为传统学徒制比学院绘画教学效率低，是评论家的判断；不写成客观结论。",
+     "evidence": [
+      {
+       "line": 154,
+       "quote": "认为传统学徒制比学院绘画教学的效率低"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figs 为空；地毯、刺绣、陈列室与展览会均无图注可登记。"
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s07",
+   "title": "意大利属北非：殖民者和殖民化",
+   "heading_line": 182,
+   "span": [
+    182,
+    224
+   ],
+   "read": {
+    "paragraphs_read": 16,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s07-u01",
+     "name": "意大利",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "入侵并占领北非多地，建立短暂帝国，行使殖民统治。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "意大利入侵厄立特里亚"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u02",
+     "name": "厄立特里亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1890年成为意大利殖民地，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "其于1890年成为意大利殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u03",
+     "name": "索马里",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1905年被意大利入侵，地理实体可定位。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "随后，1905年入侵索马里（Somalia）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u04",
+     "name": "特里波利塔尼亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1911年被意大利占领，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "1911年占领特里波利塔尼亚"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u05",
+     "name": "塞伦尼亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "与特里波利塔尼亚并列被占领，后组成利比亚殖民地。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "和塞伦尼亚(Cyrenaica）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u06",
+     "name": "埃塞俄比亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1935年被入侵，亚的斯亚贝巴被选为殖民帝国首都。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "1935年入侵埃塞俄比亚"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u07",
+     "name": "墨索里尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：联合殖民地成帝国并选择首都。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "墨索里尼将这些殖民地联合成一个短暂的帝国"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u08",
+     "name": "意大利东非",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年组成的短暂帝国，1941年崩塌，有起止与参与者。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "意大利东非（Italian East Africa）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u09",
+     "name": "阿斯马拉",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "20世纪30年代大量装饰艺术与现代主义建筑出现之地。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "的阿斯马拉镇(Asmara)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u10",
+     "name": "装饰艺术建筑",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "原文指一批风格建筑而非单栋可进入建造物，类型落在建筑与风格之间。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "大量的装饰艺术建筑(ArtDeco）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u11",
+     "name": "现代主义建筑",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "与装饰艺术建筑并列出现，无单栋名称与可进入性陈述。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "其他现代主义建筑（modernist）出现"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u12",
+     "name": "的黎波里贸易展览会",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "一年一度（1927—1939），有布局、展馆与宣传功能陈述。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "一年一度（1927—1939）的黎波里（Tripoli）贸易展览会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u13",
+     "name": "朱塞佩·沃尔皮",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1921—1925年任州长期间发起经济发展计划。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "由朱塞佩·沃尔皮(Giuseppe Volpi)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u14",
+     "name": "菲利斯·诺里",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计第1届展会罗马厅。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "由建筑师菲利斯·诺里（Felice Nori"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u15",
+     "name": "罗马厅",
+     "type": "建筑",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被设计的展馆，作为整个展览的象征性入口，图33.02有图证。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "展馆展现了罗马城市（图33.02）"
+      },
+      {
+       "line": 189,
+       "quote": "图 33.02：菲利斯·诺里"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u16",
+     "name": "本土应用艺术政府办公室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "沃尔皮成立，增强珠宝、金属加工与织毯等地方应用艺术。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "本土应用艺术政府办公室"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u17",
+     "name": "艺术与手工艺学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1929年由本土应用艺术政府办公室转变而来，增加应用艺术教学。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "成为艺术与手工艺学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u18",
+     "name": "皮埃特罗·巴多利奥",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：总督，委托土著艺术研究并加大改善当地工业力度。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "皮埃特罗·巴多利奥（Pietro Badoglio）元帅"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u19",
+     "name": "伊塔洛·巴尔博",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1933年接任总督，1935年创立学校。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "这一举措在伊塔洛·巴尔博时期得以延续"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u20",
+     "name": "穆斯林本土艺术和手工艺学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年巴尔博创立，设独立妇女专区并培训装饰艺术。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "巴尔博创立了“穆斯林本土艺术和手工艺学校”"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u21",
+     "name": "苏克穆西尔",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "的黎波里的手工区，学校为其生产瓷砖，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "为的黎波里苏克穆西尔(Suqal-Mushir)的手工区生产瓷砖"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u22",
+     "name": "利比亚旅游和酒店协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "争取大批游客并在殖民地建立酒店网络与商店。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "利比亚旅游和酒店协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u23",
+     "name": "法西斯社团主义模式",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由许可证控制公司与工人、重建工艺生产结构的主张构成。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "根据法西斯社团主义模式"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u24",
+     "name": "卡洛·恩里科·拉瓦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：殖民现代性话语支持者、青年理性主义团体创始成员。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "卡洛·恩里科·拉瓦（Carlo Enrico Rava"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u25",
+     "name": "青年理性主义建筑师团体",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1927年成立的团体，拉瓦为创始成员。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "1927年成立的青年理性主义建筑师团体"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u26",
+     "name": "殖民地建筑宣言",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年发布的宣言，由路易吉与乔凡尼等署名。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "1936年“殖民地建筑宣言”的作者"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u27",
+     "name": "米兰第七届建筑与设计三年展",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1940年举办，拉瓦展出殖民地设计方案并组织设备展。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "在1940年米兰第七届建筑与设计三年展上"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u28",
+     "name": "带蚊帐的露营床",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "为殖民条件设计的新型用物，围绕「游牧」生活展开。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "一张带蚊帐的露营床"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u29",
+     "name": "轻型金属框架吊床",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "展出的设计原型，有轻型金属框架结构。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "带有轻型金属框架的吊床"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u30",
+     "name": "皮革折叠座椅",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "小型、可折叠的旅行设备，围绕游牧生活设计。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "小的皮革折叠座椅"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u31",
+     "name": "可拆卸卧室家具",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由刨花板制成，可拆卸运输，无需使用钉子、螺钉或工具即可组装。",
+     "evidence": [
+      {
+       "line": 221,
+       "quote": "可以拆卸、运输或储存在专门设计的容器中"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s07-u32",
+     "name": "地中海式建筑风格",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "融合地中海文化痕迹并以现代情感塑造的殖民建筑主张。",
+     "evidence": [
+      {
+       "line": 223,
+       "quote": "拉瓦信奉地中海式的建筑风格"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s07-r01",
+     "subject_uid": "ch33-s07-u08",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s07-u07",
+     "direction_basis": "原文「墨索里尼将这些殖民地联合成一个……帝国」。",
+     "evidence": [
+      {
+       "line": 184,
+       "quote": "墨索里尼将这些殖民地联合成一个短暂的帝国"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r02",
+     "subject_uid": "ch33-s07-u12",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s07-u13",
+     "direction_basis": "原文「该计划由朱塞佩·沃尔皮……发起」，展览源于该计划。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "该计划由朱塞佩·沃尔皮"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r03",
+     "subject_uid": "ch33-s07-u15",
+     "predicate": "created_by",
+     "object_uid": "ch33-s07-u14",
+     "direction_basis": "原文「由建筑师菲利斯·诺里……设计」罗马厅。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "由建筑师菲利斯·诺里（Felice Nori"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r04",
+     "subject_uid": "ch33-s07-u15",
+     "predicate": "part_of",
+     "object_uid": "ch33-s07-u12",
+     "direction_basis": "原文「最杰出的展馆展现了罗马城市……是整个展览的象征性入口」。",
+     "evidence": [
+      {
+       "line": 194,
+       "quote": "是整个展览的象征性入口"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r05",
+     "subject_uid": "ch33-s07-u16",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s07-u13",
+     "direction_basis": "原文「沃尔皮……成立了『本土应用艺术政府办公室』」。",
+     "evidence": [
+      {
+       "line": 196,
+       "quote": "朱塞佩·沃尔皮（GiuseppeVolpi）发展地方产业"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r06",
+     "subject_uid": "ch33-s07-u17",
+     "predicate": "renamed_from",
+     "object_uid": "ch33-s07-u16",
+     "direction_basis": "原文「1929年，『本土应用艺术政府办公室』成为艺术与手工艺学校」。",
+     "evidence": [
+      {
+       "line": 209,
+       "quote": "成为艺术与手工艺学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r07",
+     "subject_uid": "ch33-s07-u20",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s07-u19",
+     "direction_basis": "原文「1935年，巴尔博创立了『穆斯林本土艺术和手工艺学校』」。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "巴尔博创立了“穆斯林本土艺术和手工艺学校”"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r08",
+     "subject_uid": "ch33-s07-u24",
+     "predicate": "member_of",
+     "object_uid": "ch33-s07-u25",
+     "direction_basis": "原文称拉瓦是「青年理性主义建筑师团体……的创始成员」。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "青年理性主义建筑师团体"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r09",
+     "subject_uid": "ch33-s07-u24",
+     "predicate": "influenced_by",
+     "object_uid": "ch33-s07-u31",
+     "direction_basis": "原文「他信奉一种地中海建筑美学」，风格为思想来源。",
+     "evidence": [
+      {
+       "line": 217,
+       "quote": "他信奉一种地中海建筑美学"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r10",
+     "subject_uid": "ch33-s07-u27",
+     "predicate": "contains",
+     "object_uid": "ch33-s07-u28",
+     "direction_basis": "原文「在1940年米兰第七届建筑与设计三年展上……组织了一次殖民地设备展，展出了……设计原型」。",
+     "evidence": [
+      {
+       "line": 219,
+       "quote": "组织了一次殖民地设备展"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s07-r11",
+     "subject_uid": "ch33-s07-u23",
+     "predicate": "operationalized_by",
+     "object_uid": "ch33-s07-u01",
+     "direction_basis": "原文「殖民政府可以通过要求每家公司获得许可证和每位工人获得许可证来控制劳动力」。",
+     "evidence": [
+      {
+       "line": 213,
+       "quote": "殖民政府可以通过要求每家公司获得许可证"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch33-s07-f01",
+     "caption_no": "33.02",
+     "caption_line": 189,
+     "caption_quote": "图 33.02：菲利斯·诺里(Felice Nori)，的黎波里贸易展览会，罗马厅，1927年。",
+     "image": "images/c865c427a5b9c3de70c1901359870721d72c0fd42ffbf52ae4df78400a4a58fc.jpg",
+     "shows": "菲利斯·诺里设计的的黎波里贸易展览会罗马厅，对应「最杰出的展馆展现了罗马城市……象征性入口」。",
+     "linked_uids": [
+      "ch33-s07-u14",
+      "ch33-s07-u15"
+     ]
+    },
+    {
+     "fid": "ch33-s07-f02",
+     "caption_no": "33.03",
+     "caption_line": 200,
+     "caption_quote": "图33.03：的黎波里的展览会，海报，1930年。",
+     "image": "images/faddbebc6732c1fd1931bb816fe84bcd410ebb5365cc88e2760df29420ce79a3.jpg",
+     "shows": "1930年的的黎波里展览会海报，对应展览会「具有重要的宣传功能」的陈述。",
+     "linked_uids": [
+      "ch33-s07-u12"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图33.02 的版权信息在 L190 独立成行，工作单 caption_quote 只含 L189 第一行；按工作单逐字照抄，不把版权行并入图注。",
+     "evidence": [
+      {
+       "line": 189,
+       "quote": "图 33.02：菲利斯·诺里"
+      },
+      {
+       "line": 190,
+       "quote": "版权信息：© 2006 Alinari/Top Foto。"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「装饰艺术建筑／现代主义建筑」指一批风格建筑而非单栋可进入建造物，建筑与美学风格两读并存，故 pending。",
+     "evidence": [
+      {
+       "line": 186,
+       "quote": "大量的装饰艺术建筑(ArtDeco）"
+      }
+     ]
+    },
+    {
+     "kind": "predicate_gap",
+     "note": "展览会「具有重要的宣传功能」是事件—功能关系，67 条谓词无对应条目，未建边。",
+     "evidence": [
+      {
+       "line": 192,
+       "quote": "展览会具有重要的宣传功能"
+      }
+     ]
+    },
+    {
+     "kind": "transcription_defect",
+     "note": "学校英文名跨行断裂为「Muslim School of Indigenous / Arts and Crafts」；图注与正文中的名称不拼接。",
+     "evidence": [
+      {
+       "line": 211,
+       "quote": "Muslim School of Indigenous"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s08",
+   "title": "704 ·南非",
+   "heading_line": 225,
+   "span": [
+    225,
+    280
+   ],
+   "read": {
+    "paragraphs_read": 21,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s08-u01",
+     "name": "南非",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1910年独立、拥有熟练欧洲移民并发展制造业，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "南非（SouthAfrica)和南罗得西亚（Southern Rhodesia)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u02",
+     "name": "南罗得西亚",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1923年成为英国自治殖民地，制造业与黑人边缘化均有陈述。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "南罗德西亚在1923年也成为英国的自治殖民地"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u03",
+     "name": "南非原住民国民大会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1912年成立，抵抗种族歧视并为黑人争取权益。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "1912年南非原住民国民大会（SANNC）成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u04",
+     "name": "非洲国民大会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年由南非原住民国民大会更名而来。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "1923年更名为非洲国民大会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u05",
+     "name": "约翰·杜比",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：首届 SANNC 主席、欧兰芝研究所创始人。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "第一届南非原住民国民大会（SANNC）主席约翰·杜比"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u06",
+     "name": "祖鲁基督教工业学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "杜比创办，开设制鞋、制衣、木工等专业。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "也是祖鲁基督教工业学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u07",
+     "name": "欧兰芝研究所",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1901年由祖鲁基督教工业学校更名而来。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "在1901年更名为欧兰芝研究所"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u08",
+     "name": "《谈论我的祖国》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "杜比出版的短篇著作，提倡农业与工业改革。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "出版了短篇著作《谈论我的祖国》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u09",
+     "name": "布克·华盛顿",
+     "type": "人物",
+     "type_id": "person",
+     "role": "influence",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：杜比接触其黑人自给自足理念。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "接触到了布克·华盛顿（BookerT."
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u10",
+     "name": "塔斯克基学院",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "reference",
+     "decision": "admit",
+     "type_basis": "祖鲁基督教工业学校模仿其而建。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "即是模仿华盛顿塔斯克基学院"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u11",
+     "name": "祖鲁",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有蜂箱木屋、编织、木雕、陶艺、珠饰等共享传统。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "特别是在祖鲁，其传统手工业完全可以提供人们的日常生活所需"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u12",
+     "name": "阿姆萨姆帕",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文明说为陶器表面小黏土颗粒排列而成的传统装饰名称。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "被称为阿姆萨姆帕（amasumpa）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u13",
+     "name": "祖鲁珠饰",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "珠子排列成装饰纹样并传达复杂社会信息。",
+     "evidence": [
+      {
+       "line": 233,
+       "quote": "祖鲁珠饰通过珠子排列成的装饰纹样"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u14",
+     "name": "本土培训学校",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "培养所谓现代部落艺术家，其混合型产品引发争议。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "所谓的现代部落艺术家来自本土培训学校"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u15",
+     "name": "彩色条法",
+     "type": "事件",
+     "type_id": "event",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1926年颁布，阻止非洲人进入技能型行业。",
+     "evidence": [
+      {
+       "line": 235,
+       "quote": "1926 年颁布的彩色条法（the Color BarAct）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u16",
+     "name": "开普殖民地",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1835年大迁徙起点，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "从开普殖民地(Cape Colony)到内陆的大迁徙"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u17",
+     "name": "栅车",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "牛拉车，用不同木材制成、车轮包铁圈，图33.04有图证。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "牛拉车用不同种类的木材制成"
+      },
+      {
+       "line": 241,
+       "quote": "图33.04：栅车，大迁徙，南非。"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u18",
+     "name": "大迁徙",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1835年年初从开普殖民地到内陆的一次性迁移事件。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "1835年年初从开普殖民地(Cape Colony)到内陆的大迁徙"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u19",
+     "name": "托马斯·克里斯托弗·法尔克",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：其咖啡壶手柄华丽，图33.05有图证。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "托马斯·克里斯托弗·法尔克"
+      },
+      {
+       "line": 257,
+       "quote": "图 33.05：托马斯·克里斯托弗·法尔克"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u20",
+     "name": "咖啡壶",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "19世纪开普敦金属匠制作的功能性器物，形状和装饰各异。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "咖啡壶的造型十分独特"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u21",
+     "name": "D.伊萨克公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1874年成立，1896年宣布建成节省人力的蒸汽动力设备工厂。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "开普制造商D.伊萨克公司成立于1874年"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u22",
+     "name": "贝儿、韦伯和贝尔",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "进入开普敦市场并带来从欧洲引进的新制造技术。",
+     "evidence": [
+      {
+       "line": 250,
+       "quote": "贝儿、韦伯和贝尔（Bell, Webb, and Bell）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u23",
+     "name": "乔斯林的约翰内斯堡",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "拥有自己的设计人员，生产中产阶级市场纯木家具。",
+     "evidence": [
+      {
+       "line": 252,
+       "quote": "乔斯林的约翰内斯堡(Jocelyne's of Johannesburg)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u24",
+     "name": "杜洛斯公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "海曼·奥斯波瓦特在开普敦成立，批量生产装饰艺术家具。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "于1903年在开普敦成立了杜洛斯(Duros）公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u25",
+     "name": "海曼·奥斯波瓦特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：犹太移民，成立杜洛斯公司。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "犹太移民海曼·奥斯波瓦特"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u26",
+     "name": "德兰士瓦陶瓷工作室",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年成立，制作瓷砖、建筑陶器、纪念性雕塑等。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "德兰士瓦陶瓷工作室的作品"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u27",
+     "name": "马乔里·约翰斯通",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：德兰士瓦陶瓷工作室创办者之一。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "由马乔里·约翰斯通（MarjorieJohnstone"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u28",
+     "name": "格拉迪斯·肖特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与约翰斯通共同成立陶瓷工作室。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "格拉迪斯·肖特(GladysShort，生卒不详）成立"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u29",
+     "name": "约翰内斯堡",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1886年建立、1939年矿山与工厂密集度赶上欧美工业区。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "约翰内斯堡在1886年才得以建立"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u30",
+     "name": "灯塔",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "帝国展览的标志建筑，为引人注目的照明柱。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "展览的标志建筑是灯塔(the Tower ofLight）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u31",
+     "name": "帝国展览",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1936年举办，以装饰艺术展览馆纪念约翰内斯堡首个50年。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "在1936年的帝国展览中"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u32",
+     "name": "詹尼弗·罗宾逊",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出展品新旧对比与历史叙述的白人特权。",
+     "evidence": [
+      {
+       "line": 263,
+       "quote": "詹尼弗·罗宾逊（Jennifer Robinson）指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u33",
+     "name": "英国南非公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在南罗得西亚促进食品加工、水泥制造、面粉加工等企业发展。",
+     "evidence": [
+      {
+       "line": 273,
+       "quote": "英国南非公司在促进食品加工"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u34",
+     "name": "工业发展咨询委员会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1940年成立，推动工业发展与国有企业。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "于1940年成立了工业发展咨询委员会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s08-u35",
+     "name": "南非政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1940年前对工业保持中立，1942年转向国有企业主导。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "政府对工业保持中立"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s08-r01",
+     "subject_uid": "ch33-s08-u04",
+     "predicate": "renamed_from",
+     "object_uid": "ch33-s08-u03",
+     "direction_basis": "原文「1912年成立——1923年更名为非洲国民大会」，更名后者为主语。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "1923年更名为非洲国民大会"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r02",
+     "subject_uid": "ch33-s08-u06",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s08-u05",
+     "direction_basis": "原文「约翰·杜比……也是祖鲁基督教工业学校的创始人」。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "也是祖鲁基督教工业学校"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r03",
+     "subject_uid": "ch33-s08-u07",
+     "predicate": "renamed_from",
+     "object_uid": "ch33-s08-u06",
+     "direction_basis": "原文「祖鲁基督教工业学校……在1901年更名为欧兰芝研究所」。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "在1901年更名为欧兰芝研究所"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r04",
+     "subject_uid": "ch33-s08-u08",
+     "predicate": "authored_by",
+     "object_uid": "ch33-s08-u05",
+     "direction_basis": "原文「杜比出版了短篇著作《谈论我的祖国》」。",
+     "evidence": [
+      {
+       "line": 229,
+       "quote": "出版了短篇著作《谈论我的祖国》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r05",
+     "subject_uid": "ch33-s08-u06",
+     "predicate": "derived_from",
+     "object_uid": "ch33-s08-u10",
+     "direction_basis": "原文「祖鲁基督教工业学校即是模仿华盛顿塔斯克基学院而建的」。",
+     "evidence": [
+      {
+       "line": 231,
+       "quote": "即是模仿华盛顿塔斯克基学院"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r06",
+     "subject_uid": "ch33-s08-u18",
+     "predicate": "scene_of",
+     "object_uid": "ch33-s08-u19",
+     "direction_basis": "原文「栅车……它与1835年年初……大迁徙有关」。",
+     "evidence": [
+      {
+       "line": 237,
+       "quote": "它与1835年年初从开普殖民地"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r07",
+     "subject_uid": "ch33-s08-u20",
+     "predicate": "created_by",
+     "object_uid": "ch33-s08-u19",
+     "direction_basis": "原文「托马斯·克里斯托弗·法尔克的咖啡壶」。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "如托马斯·克里斯托弗·法尔克"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r08",
+     "subject_uid": "ch33-s08-u30",
+     "predicate": "part_of",
+     "object_uid": "ch33-s08-u31",
+     "direction_basis": "原文「展览的标志建筑是灯塔」。",
+     "evidence": [
+      {
+       "line": 261,
+       "quote": "展览的标志建筑是灯塔"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r09",
+     "subject_uid": "ch33-s08-u24",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s08-u25",
+     "direction_basis": "原文「犹太移民海曼·奥斯波瓦特……成立了杜洛斯公司」。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "海曼·奥斯波瓦特"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r10",
+     "subject_uid": "ch33-s08-u26",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s08-u27",
+     "direction_basis": "原文「由马乔里·约翰斯通……和格拉迪斯·肖特……成立」陶瓷工作室。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "由马乔里·约翰斯通（MarjorieJohnstone"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r11",
+     "subject_uid": "ch33-s08-u31",
+     "predicate": "occurred_at",
+     "object_uid": "ch33-s08-u29",
+     "direction_basis": "原文「在1936年的帝国展览中……纪念它的第一个50年」，展览在约翰内斯堡语境中。",
+     "evidence": [
+      {
+       "line": 259,
+       "quote": "在1936年的帝国展览中"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s08-r12",
+     "subject_uid": "ch33-s08-u34",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s08-u35",
+     "direction_basis": "原文「1940年成立了工业发展咨询委员会」，南非政府为行为主体。",
+     "evidence": [
+      {
+       "line": 275,
+       "quote": "于1940年成立了工业发展咨询委员会"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch33-s08-f01",
+     "caption_no": "33.04",
+     "caption_line": 241,
+     "caption_quote": "图33.04：栅车，大迁徙，南非。",
+     "image": "images/a358a3eee23e0117c069bfc669973d233568e4a6dfb31f302f2b81300ef487be.jpg",
+     "shows": "栅车与大迁徙主题，对应「牛拉车……与1835年年初……大迁徙有关」。",
+     "linked_uids": [
+      "ch33-s08-u17",
+      "ch33-s08-u18"
+     ]
+    },
+    {
+     "fid": "ch33-s08-f02",
+     "caption_no": "33.05",
+     "caption_line": 257,
+     "caption_quote": "图 33.05：托马斯·克里斯托弗·法尔克，咖啡壶。版权信息： coffee urn. Stephan Welz & Company (Pty) Limited。",
+     "image": "images/b25f124469c59d95be50438727db52a3108d2b0453ae0a77c31461b5fd22ad25.jpg",
+     "shows": "托马斯·克里斯托弗·法尔克的咖啡壶，对应「咖啡壶的造型十分独特，其形状和装饰各不相同」。",
+     "linked_uids": [
+      "ch33-s08-u20",
+      "ch33-s08-u19"
+     ]
+    },
+    {
+     "fid": "ch33-s08-f03",
+     "caption_no": null,
+     "caption_line": null,
+     "caption_quote": null,
+     "image": "images/4aec0b7a8a1017e5fdd5504a4265071602c88bba91332bbbc9f2698857aca634.jpg",
+     "shows": "工作单未提供该图图注或画面说明，图片位于「在南罗得西亚的经济中，黑人也被边缘化」之后，只登记资产与相邻正文议题。",
+     "linked_uids": []
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "figure_gap",
+     "note": "工作单 s08 第三张图（images/4aec0b7a…jpg）caption_no、caption_line、caption_quote 均为空；不能据图片名推断画面，故 shows 只说明图注缺失与相邻正文。",
+     "evidence": [
+      {
+       "line": 267,
+       "quote": "在南罗得西亚的经济中，黑人也被边缘化。"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「开普敦金属匠／铁匠／陶艺师／木雕师」是职业角色，15 类无对应类型；有名字的法尔克另按人物建卡。",
+     "evidence": [
+      {
+       "line": 248,
+       "quote": "19世纪开普敦金属匠用黄铜、铁和铜制作了很多功能性的产品"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "詹尼弗·罗宾逊关于展览赋予白人特权、把非洲人边缘化的判断是学者解读，不写成展览方的自述。",
+     "evidence": [
+      {
+       "line": 265,
+       "quote": "赋予了白人一些特权"
+      }
+     ]
+    },
+    {
+     "kind": "ocr_heading",
+     "note": "小节标题照工作单为「704 ·南非」，含页码式数字「704」和间隔点，疑为页眉串行；标题字段不改。",
+     "evidence": [
+      {
+       "line": 227,
+       "quote": "1900年到第二次世界大战期间"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "正文先说「1925年的巴黎装饰艺术博览会结束后」，又说奥斯波瓦特「于1903年成立杜洛斯公司」，时间先后异于叙述顺序，照录不改。",
+     "evidence": [
+      {
+       "line": 254,
+       "quote": "1925年的巴黎装饰艺术博览会结束后"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s09",
+   "title": "脚本和音节",
+   "heading_line": 281,
+   "span": [
+    281,
+    311
+   ],
+   "read": {
+    "paragraphs_read": 13,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s09-u01",
+     "name": "古埃塞俄比亚文字",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被用作书写方式的古文字系统，图33.07有圣经图证。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "古埃塞俄比亚文字（the ancientGe'ez script）"
+      },
+      {
+       "line": 286,
+       "quote": "图 33.07：古埃塞俄比亚圣经"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u02",
+     "name": "阿姆哈拉语",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在埃塞俄比亚作为口头语存在数世纪，有明确语言身份。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "阿姆哈拉语（Amharic）作为口头语存在了数个世纪"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u03",
+     "name": "阿拉伯语",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "许多非洲人学会其读写，当地语言有时也用阿拉伯文书写。",
+     "evidence": [
+      {
+       "line": 283,
+       "quote": "许多非洲人学会了阿拉伯语的读写"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u04",
+     "name": "塞拉利昂公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "从事农产品交易，1794年进口印刷机。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "塞拉利昂公司，早在1794年就进口了一台印刷机"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u05",
+     "name": "《安哥拉商业》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1867年安哥拉期刊，原文列为外国企业出版物。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "安哥拉期刊《安哥拉商业》(O Comercio de Loanda， 1867)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u06",
+     "name": "《南非商业广告报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "莫桑比克和南非的出版物，代表国外企业利益。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "《南非商业广告报》(the South African"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u07",
+     "name": "葡萄牙政府",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1836年颁布法令要求殖民地政府拥有当地出版社。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "1836年，葡萄牙政府颁布了一项法令"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u08",
+     "name": "官方公告",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "法令要求颁布的官方文件，具出版物身份。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "为了官方公告（Boletins Oficiais）以及其他文件的颁布"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u09",
+     "name": "佛得角出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1842年成立第一家出版社，后在安哥拉等地成立。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "佛得角（CapeVerde）成立了第一家出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u10",
+     "name": "阿哈马杜·迪亚涅",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：非洲作家，1920年出版法语小说。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "阿哈马杜·迪亚涅(Ahmadou Mapaté Diagne)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u11",
+     "name": "《马利克的三个遗嘱》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1920年出版的小说，迪亚涅用法语创作。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "1920年出版了《马利克的三个遗嘱》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u12",
+     "name": "卫斯理卫理公会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在南部非洲传教场所引进出版物并创造早期报纸。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "卫斯理卫理公会（Wesleyan Methodists)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u13",
+     "name": "公理会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "在科萨语人群中引进出版物。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "公理会(Congregationalists）教友"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u14",
+     "name": "圣公会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "19世纪六七十年代将出版物带到几个传教地。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "圣公会教徒（the Anglicans）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u15",
+     "name": "科萨语",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在开普殖民地人群中使用的语言，出版物使用此语。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "使用科萨语（Xhosa，居住在开普敦的牧民）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u16",
+     "name": "《新闻发布者》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1837—1841年由卫理公会创造，已知最早的非洲南部报纸。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "创造了已知最早的非洲南部报纸—《新闻发布者》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u17",
+     "name": "勒弗戴尔传教出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1861年由长老会在勒弗戴尔创办，主要使用英语和科萨语。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "1861年长老会在此创办勒弗戴尔传教出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u18",
+     "name": "莫里亚印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1874年由巴黎福音传教士协会建立，用多达45种语言出版。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "1874年巴黎福音传教士协会在这里建立莫里亚印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u19",
+     "name": "巴黎福音传教士协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "建立莫里亚印刷厂并出版《沙卡》。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "巴黎福音传教士协会在这里建立莫里亚印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u20",
+     "name": "乔治·阿依奇·阿劳",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出早期母语出版物为世俗文学做准备。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "正如乔治·阿依奇·阿劳（GeorgeAyiki Alao）所说"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u21",
+     "name": "托马斯·姆弗罗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：用塞索托语写小说《沙卡》。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "托马斯·姆弗罗（ThomasMfolo)使用塞索托语写的小说《沙卡》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u22",
+     "name": "《沙卡》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1925年由巴黎福音传道会出版的小说。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "于1925年由巴黎福音传道会出版"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u23",
+     "name": "塞缪尔·克罗塞",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：被释放的奴隶，翻译圣经时用罗马字母书写约鲁巴语。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "塞缪尔·克罗塞（SamuelCrowther，1809—1891）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u24",
+     "name": "约鲁巴语",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "用罗马字母书写后获得书写形式，并有1859年杂志。",
+     "evidence": [
+      {
+       "line": 298,
+       "quote": "使得约鲁巴语获得了书写的形式"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u25",
+     "name": "莫纳利克二世",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1911年建立政府出版社，推动现代化项目。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "莫纳利克二世（Menalik）才建立了一个政府出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u26",
+     "name": "政府出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1911年建立，刊印有助于埃塞俄比亚发展的官方文件及书籍。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "才建立了一个政府出版社"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u27",
+     "name": "海尔·塞拉西",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1916—1930年摄政，1923年创办出版社。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "海尔·塞拉西（Haile Selassie)于1916"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u28",
+     "name": "摄政王出版社",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1923年创办，后更名「光与和平」，用两种语言出版宗教书籍。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "当时被称为摄政王出版社，后更名为“光与和平”"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u29",
+     "name": "萨奇·马弗恩迪克瓦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：描绘过一些音节表。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "萨奇·马弗恩迪克瓦(Saki Mafundikwa)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u30",
+     "name": "坎纳德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1921年创建索马里语音节表。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "坎纳德(YaasiinCismaan Kenadjid"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u31",
+     "name": "索马里语音节表",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "由个人创建的一套符号表，作品与术语边界不清，且未被广泛使用。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "创建了索马里语音节表，不过并未被广泛使用"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u32",
+     "name": "卡马拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1921年为门德语创造195个字符的音节表。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "卡马拉(Kisimi Kamara"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u33",
+     "name": "门德语音节表",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "195个字符的符号集合，既像文本系统又像术语，类型两可。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "为门德语创造了195个字符的音节表"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u34",
+     "name": "巴姆穆王国",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "19世纪末喀麦隆的王国，有国王、大臣、行政记录与印刷系统。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "喀麦隆（Cameroon）巴姆穆王国"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u35",
+     "name": "易卜拉欣·恩乔亚",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：与大臣发明文字、记录历史并创造日历。",
+     "evidence": [
+      {
+       "line": 308,
+       "quote": "易卜拉欣·恩乔亚国王（IbrahimNjoya"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u36",
+     "name": "SHü-mom",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "原文点名的写作系统，用于手稿、日历、行政记录与著作。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "种叫作“SHü-mom”的写作系统"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u37",
+     "name": "瓦赫",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "利比里亚巴萨人的书写形式，最初用于逃避奴隶贸易。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "被称为“瓦赫”（Vah）的较为古老的书写形式"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s09-u38",
+     "name": "托马斯·路易斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1900年重新使用瓦赫并建校教授。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "托马斯·路易斯(Thomas Gbianvoodeh Lewis"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s09-r01",
+     "subject_uid": "ch33-s09-u05",
+     "predicate": "published_by",
+     "object_uid": "ch33-s09-u04",
+     "direction_basis": "原文「这些企业的出版物有……」，塞拉利昂公司为出版方。",
+     "evidence": [
+      {
+       "line": 288,
+       "quote": "这些企业的出版物有安哥拉期刊"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r02",
+     "subject_uid": "ch33-s09-u08",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s09-u07",
+     "direction_basis": "原文「葡萄牙政府颁布了一项法令，为了官方公告……颁布」。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "葡萄牙政府颁布了一项法令"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r03",
+     "subject_uid": "ch33-s09-u09",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s09-u07",
+     "direction_basis": "原文法令要求殖民地政府拥有当地出版社，1842年佛得角成立第一家。",
+     "evidence": [
+      {
+       "line": 290,
+       "quote": "佛得角（CapeVerde）成立了第一家出版社"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r04",
+     "subject_uid": "ch33-s09-u11",
+     "predicate": "authored_by",
+     "object_uid": "ch33-s09-u10",
+     "direction_basis": "原文「迪亚涅……1920年出版了《马利克的三个遗嘱》」。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "迪亚涅的小说也许是第一个由非洲黑人创作"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r05",
+     "subject_uid": "ch33-s09-u17",
+     "predicate": "published_by",
+     "object_uid": "ch33-s09-u12",
+     "direction_basis": "原文「卫理公会在1837年至1841年创造了……《新闻发布者》」。",
+     "evidence": [
+      {
+       "line": 294,
+       "quote": "卫理公会在1837年至1841年创造了"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r06",
+     "subject_uid": "ch33-s09-u18",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s09-u19",
+     "direction_basis": "原文「1874年巴黎福音传教士协会在这里建立莫里亚印刷厂」。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "巴黎福音传教士协会在这里建立莫里亚印刷厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r07",
+     "subject_uid": "ch33-s09-u22",
+     "predicate": "authored_by",
+     "object_uid": "ch33-s09-u21",
+     "direction_basis": "原文「托马斯·姆弗罗使用塞索托语写的小说《沙卡》」。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "托马斯·姆弗罗（ThomasMfolo)使用塞索托语写的小说《沙卡》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r08",
+     "subject_uid": "ch33-s09-u22",
+     "predicate": "published_by",
+     "object_uid": "ch33-s09-u19",
+     "direction_basis": "原文「于1925年由巴黎福音传道会出版」。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "于1925年由巴黎福音传道会出版"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r09",
+     "subject_uid": "ch33-s09-u26",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s09-u25",
+     "direction_basis": "原文「1911年莫纳利克二世才建立了一个政府出版社」。",
+     "evidence": [
+      {
+       "line": 300,
+       "quote": "莫纳利克二世（Menalik）才建立了一个政府出版社"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r10",
+     "subject_uid": "ch33-s09-u28",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s09-u27",
+     "direction_basis": "原文「1923年，他在皇宫里创办了自己的出版社」。",
+     "evidence": [
+      {
+       "line": 302,
+       "quote": "1923年，他在皇宫里创办了自己的出版社"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r11",
+     "subject_uid": "ch33-s09-u36",
+     "predicate": "created_by",
+     "object_uid": "ch33-s09-u35",
+     "direction_basis": "原文「他和他的大臣们不仅发明了文字……采用了……SHü-mom」。",
+     "evidence": [
+      {
+       "line": 310,
+       "quote": "种叫作“SHü-mom”的写作系统"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s09-r12",
+     "subject_uid": "ch33-s09-u31",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s09-u30",
+     "direction_basis": "原文「坎纳德……创建了索马里语音节表」。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "创建了索马里语音节表"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch33-s09-f01",
+     "caption_no": "33.07",
+     "caption_line": 286,
+     "caption_quote": "图 33.07：古埃塞俄比亚圣经，18世纪。版权信息：© Robert Preston/Alamy。",
+     "image": "images/08ebb26045e1d7a15e576a58610b3971d3fdc1b3d7fcb6c3d8da98ace3e551ad.jpg",
+     "shows": "18世纪古埃塞俄比亚圣经，用于说明古埃塞俄比亚文字作为书写方式。",
+     "linked_uids": [
+      "ch33-s09-u01",
+      "ch33-s09-u02"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "约鲁巴语杂志名跨行断裂为「Iwe / Irohim」（L296—L298），引文不跨行拼接。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "使用约鲁巴语（Yoruba）出版的杂志Iwe"
+      },
+      {
+       "line": 298,
+       "quote": "Irohim于1859年发行"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "巴黎福音传教士协会（L296）与巴黎福音传道会（L296 后句）指同一出版行为却译名不同，不拆为两个机构。",
+     "evidence": [
+      {
+       "line": 296,
+       "quote": "于1925年由巴黎福音传道会出版"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "「音节表／音节文字」既是可制作的一套字符作品，又是可下定义的术语；两读均可，故 pending。",
+     "evidence": [
+      {
+       "line": 306,
+       "quote": "创建了索马里语音节表，不过并未被广泛使用"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "原文称迪亚涅小说「也许是」第一个由非洲黑人创作的殖民地语言小说，结论带保留，不写成确定事实。",
+     "evidence": [
+      {
+       "line": 292,
+       "quote": "迪亚涅的小说也许是第一个"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s10",
+   "title": "报纸和杂志",
+   "heading_line": 312,
+   "span": [
+    312,
+    341
+   ],
+   "read": {
+    "paragraphs_read": 14,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s10-u01",
+     "name": "传教士协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "19世纪与20世纪初的重要报纸出版商，用本土语言联系当地人民。",
+     "evidence": [
+      {
+       "line": 314,
+       "quote": "传教士协会是其中重要的出版商"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u02",
+     "name": "《Umshumayeli Wendaba》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1837—1841年由卫理公会印刷，第一份为黑人读者出版的报纸。",
+     "evidence": [
+      {
+       "line": 316,
+       "quote": "它是第一份为黑人读者出版的报纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u03",
+     "name": "约翰·坦恩格·伽巴乌",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：政治家、教育家，1884年创立报纸。",
+     "evidence": [
+      {
+       "line": 316,
+       "quote": "约翰·坦恩格·伽巴乌(John Tengo Jabavu"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u04",
+     "name": "《非洲的观点》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1884年用科萨语出版，第一个由黑人掌管与撰写的报纸。",
+     "evidence": [
+      {
+       "line": 316,
+       "quote": "第一个由黑人掌管与撰写的报纸"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u05",
+     "name": "所罗门·普拉特耶",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：精通七种语言，编译语音读本，任报纸合伙人编辑。",
+     "evidence": [
+      {
+       "line": 318,
+       "quote": "所罗门·普拉特耶（Solomon Tshekisho Plaatje"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u06",
+     "name": "《贝邱瓦纳人公报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "普拉特耶任合伙人与编辑的报纸。",
+     "evidence": [
+      {
+       "line": 318,
+       "quote": "《贝邱瓦纳人公报》(Koranta ea Becoana)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u07",
+     "name": "贝专纳印刷厂",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "普拉特耶为发表文章创建，涉及购买印刷机和雇佣印刷工。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "普拉特耶创建了贝专纳印刷厂"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u08",
+     "name": "南非人国民大会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "普拉特耶任第一任秘书长，1923年更名非洲国民大会。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "被选为南非人国民大会第一任秘书长"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u09",
+     "name": "约翰·朗格里巴拉勒·杜博",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：联合创办祖语报纸，南非人国民大会创始人。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "约翰·朗格里巴拉勒·杜博（JohnLangalibalele Dube)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u10",
+     "name": "《本命太阳》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1903年由杜博联合创办的第一家祖鲁人报纸。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "第一家祖鲁人的报纸《本命太阳》（Illanga Lase Natal)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u11",
+     "name": "勒斯·斯威泽",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出早期黑人报纸的生存困难。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "正如勒斯·斯威泽（Les Switzer）所讲"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u12",
+     "name": "《班图世界》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1932年周报，有妇女版面、选美照片、诗歌与部门设置。",
+     "evidence": [
+      {
+       "line": 326,
+       "quote": "创刊后不久，《班图世界》设立了一个妇女主题的版面"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u13",
+     "name": "伯特伦·佩弗",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：白人，创立《班图世界》。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "由白人伯特伦·佩弗(BertramPaver）创立"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u14",
+     "name": "阿尔戈斯印刷公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "白人出版集团，接管《班图世界》并通过十家周报占据重要位置。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "白人出版集团阿尔戈斯印刷公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u15",
+     "name": "《工人先驱》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "较激进的报纸，不定期以四种语言发行。",
+     "evidence": [
+      {
+       "line": 328,
+       "quote": "《工人先驱》（Workers'Herald)是较为激进的报纸之一"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u16",
+     "name": "工商业工会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1923年正式创刊《工人先驱》，20年代后期成为最重要黑人政治组织。",
+     "evidence": [
+      {
+       "line": 328,
+       "quote": "工商业工会（the Industrial andCommercial"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u17",
+     "name": "《兰德每日邮报》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "20世纪初首版发行，与采矿业相联的南非白人报纸。",
+     "evidence": [
+      {
+       "line": 330,
+       "quote": "《兰德每日邮报》(the Rand Daily Mail)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u18",
+     "name": "《开普敦公报与非洲广告主》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1800年出版，由两个奴隶贩子创办，比白人报纸早近100年。",
+     "evidence": [
+      {
+       "line": 330,
+       "quote": "该报刊由两个奴隶贩子创办，于1800年出版发行"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u19",
+     "name": "Umlindi weNyanga",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1934年创办的科萨语—英语月刊，战后成为图片型杂志。",
+     "evidence": [
+      {
+       "line": 332,
+       "quote": "Umlindi weNyanga创办于1934年"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u20",
+     "name": "约瑟夫·卡斯李-福德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：联合创办《黄金海岸领袖》。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "约瑟夫·卡斯李- 福德(Joseph Casely-Hayford)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u21",
+     "name": "《黄金海岸领袖》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1902年至30年代公开发行的黄金海岸报纸。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "该报纸在1902年到30年代期间公开发行"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u22",
+     "name": "《塞拉利昂周刊》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "克拉迪亚斯·梅制作精良的周刊。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "制作精良的《塞拉利昂周刊》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u23",
+     "name": "《哨兵》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "劳工激进分子华莱士·约翰逊创立的报纸。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "华莱士·约翰逊（Wallace Johnson）创立的《哨兵》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u24",
+     "name": "华莱士·约翰逊",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：彻底的劳工激进分子，创立《哨兵》。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "彻底的劳工激进分子华莱士·约翰逊"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u25",
+     "name": "《拉各斯周录》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1880—1937年间尼日利亚早期报纸，很早持反帝立场。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "该报纸很早就持有反帝主义立场"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u26",
+     "name": "约翰·杰克逊",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《拉各斯周录》创办者。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "约翰·杰克逊(John Payne Jackson)的《拉各斯周录》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u27",
+     "name": "《拉各斯标准》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "乔治·威廉姆斯创办，反帝并受布莱登泛非主义影响。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "乔治·威廉姆斯(George AlfredWilliams）创办的《拉各斯标准》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u28",
+     "name": "乔治·威廉姆斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：年轻时学过印刷艺术，创办报纸。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "他年轻时学过印刷艺术"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u29",
+     "name": "《西非飞行员》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1937年由阿兹珂瓦创办，支持泛非思想。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "创办了另一个尼日利亚报纸《西非飞行员》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u30",
+     "name": "钠姆迪·阿兹珂瓦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：泛非思想坚强支持者，1937年创办报纸。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "钠姆迪·阿兹珂瓦(Dr. Nnamdi Azikewe）创办"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u31",
+     "name": "西非出版公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1916年由尼日尔公司和其他欧洲贸易公司投资成立。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "尼日尔公司和其他欧洲贸易公司一起投资了西非出版公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u32",
+     "name": "《西非》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "西非出版公司出版的期刊。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "该公司出版了一本期刊《西非》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u33",
+     "name": "《La Démocratie du Sénegal》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1913年成立，是法属殖民地少数本土语言受限下出版的报纸。",
+     "evidence": [
+      {
+       "line": 336,
+       "quote": "成立于1913年的《La Démocratie du Sénegal》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u34",
+     "name": "《突尼斯人》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1907年由青年突尼斯党在法国出版的政治性报纸。",
+     "evidence": [
+      {
+       "line": 336,
+       "quote": "出版了一份政治性报纸《突尼斯人》(LeTunisien)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u35",
+     "name": "《人民行动》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1933年在菲斯和摩洛哥创刊。",
+     "evidence": [
+      {
+       "line": 336,
+       "quote": "《人民行动》(L'Action du Peuple)于1933 年在菲斯"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u36",
+     "name": "《社会斗争》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "共产主义活动传播催生的阿尔及利亚语杂志。",
+     "evidence": [
+      {
+       "line": 336,
+       "quote": "阿尔及利亚语杂志《社会斗争》(La Lutte Sociale)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u37",
+     "name": "《埃塞俄比亚信使》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "埃塞俄比亚用法语出版的报纸之一。",
+     "evidence": [
+      {
+       "line": 338,
+       "quote": "使用法语的报纸有《埃塞俄比亚信使》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u38",
+     "name": "《BerhanenaSalam》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "四份阿姆哈拉语报纸之一，半官方并拥护海尔塞拉西。",
+     "evidence": [
+      {
+       "line": 338,
+       "quote": "《BerhanenaSalam》周刊，它是一份半官方报刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u39",
+     "name": "桑托斯·阿尔帕萨尼",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1908年创办周报，1918年创办新刊物。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "桑托斯·阿尔帕萨尼(João dos Santos Albasani"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u40",
+     "name": "《非洲：幽默插图年鉴》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1908年周报，发表批评葡萄牙政府文章、文学作品与政治漫画。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "周报《非洲：幽默插图年鉴》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u41",
+     "name": "非洲工会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被《非洲：幽默插图年鉴》支持的政治社团。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "支持政治社团“非洲工会”"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u42",
+     "name": "《非洲之声》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1918年由阿尔帕萨尼创立，发表莫桑比克年轻作家作品。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "创立了新的刊物《非洲之声》（0Brado Africano)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u43",
+     "name": "《光》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1936年佛得角创刊的现代主义文学杂志，封面有字号粗细层次。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "文学杂志《光》（Claridade）于1936年在佛得角创刊"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s10-u44",
+     "name": "曼纽尔·洛佩斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：《光》三位创始人之一。",
+     "evidence": [
+      {
+       "line": 340,
+       "quote": "三位创始人曼纽尔·洛佩斯（Manuel Lopes)"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s10-r01",
+     "subject_uid": "ch33-s10-u02",
+     "predicate": "published_by",
+     "object_uid": "ch33-s10-u01",
+     "direction_basis": "原文「『Umshumayeli Wendaba』负责卫理公会传教士协会的报纸印刷业务」。",
+     "evidence": [
+      {
+       "line": 316,
+       "quote": "负责卫理公会传教士协会的报纸印刷业务"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r02",
+     "subject_uid": "ch33-s10-u04",
+     "predicate": "created_by",
+     "object_uid": "ch33-s10-u03",
+     "direction_basis": "原文「1884年……伽巴乌创立了用科萨语出版的《非洲的观点》」。",
+     "evidence": [
+      {
+       "line": 316,
+       "quote": "伽巴乌(John Tengo Jabavu, 1869—1921）创立了"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r03",
+     "subject_uid": "ch33-s10-u06",
+     "predicate": "contributed_by",
+     "object_uid": "ch33-s10-u05",
+     "direction_basis": "原文「普拉特耶……是《贝邱瓦纳人公报》的合伙人与编辑」。",
+     "evidence": [
+      {
+       "line": 318,
+       "quote": "他是《贝邱瓦纳人公报》(Koranta ea Becoana)的合伙人与编辑"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r04",
+     "subject_uid": "ch33-s10-u07",
+     "predicate": "created_by",
+     "object_uid": "ch33-s10-u05",
+     "direction_basis": "原文「为了发表文章，普拉特耶创建了贝专纳印刷厂」。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "普拉特耶创建了贝专纳印刷厂"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r05",
+     "subject_uid": "ch33-s10-u05",
+     "predicate": "member_of",
+     "object_uid": "ch33-s10-u08",
+     "direction_basis": "原文「他被选为南非人国民大会第一任秘书长」。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "被选为南非人国民大会第一任秘书长"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r06",
+     "subject_uid": "ch33-s10-u10",
+     "predicate": "created_by",
+     "object_uid": "ch33-s10-u09",
+     "direction_basis": "原文「杜博与人联合创办了第一家祖鲁人的报纸」。",
+     "evidence": [
+      {
+       "line": 322,
+       "quote": "与人联合创办了第一家祖鲁人的报纸"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r07",
+     "subject_uid": "ch33-s10-u12",
+     "predicate": "created_by",
+     "object_uid": "ch33-s10-u13",
+     "direction_basis": "原文「《班图世界》由白人伯特伦·佩弗创立」。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "由白人伯特伦·佩弗(BertramPaver）创立"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r08",
+     "subject_uid": "ch33-s10-u12",
+     "predicate": "published_by",
+     "object_uid": "ch33-s10-u14",
+     "direction_basis": "原文「阿尔戈斯印刷公司接管这家报纸」。",
+     "evidence": [
+      {
+       "line": 324,
+       "quote": "阿尔戈斯印刷公司（the Argus Printing Company）"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r09",
+     "subject_uid": "ch33-s10-u15",
+     "predicate": "published_by",
+     "object_uid": "ch33-s10-u16",
+     "direction_basis": "原文「1923年，工商业工会正式创刊该报纸」。",
+     "evidence": [
+      {
+       "line": 328,
+       "quote": "工商业工会（the Industrial andCommercial"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r10",
+     "subject_uid": "ch33-s10-u21",
+     "predicate": "created_by",
+     "object_uid": "ch33-s10-u20",
+     "direction_basis": "原文「约瑟夫·卡斯李-福德联合创办了《黄金海岸领袖》」。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "联合创办了《黄金海岸领袖》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r11",
+     "subject_uid": "ch33-s10-u25",
+     "predicate": "created_by",
+     "object_uid": "ch33-s10-u26",
+     "direction_basis": "原文「约翰·杰克逊的《拉各斯周录》」。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "约翰·杰克逊(John Payne Jackson)的《拉各斯周录》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s10-r12",
+     "subject_uid": "ch33-s10-u32",
+     "predicate": "published_by",
+     "object_uid": "ch33-s10-u31",
+     "direction_basis": "原文「西非出版公司……出版了一本期刊《西非》」。",
+     "evidence": [
+      {
+       "line": 334,
+       "quote": "该公司出版了一本期刊《西非》"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "transcription_defect",
+     "note": "多处刊名/报名连写：如「ImvoZabantsundu」「UmshumayeliWendaba」，工作单逐字照录，不自行加空格。",
+     "evidence": [
+      {
+       "line": 316,
+       "quote": "《非洲的观点》（ImvoZabantsundu）"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「南非人国民大会」在本节说1923年更名非洲国民大会，与 s08 同一事件；但本节不跨节建边。",
+     "evidence": [
+      {
+       "line": 320,
+       "quote": "该大会于1923年更名为非洲国民大会"
+      }
+     ]
+    },
+    {
+     "kind": "type_gap",
+     "note": "「编辑／记者／印刷工／推销员」作为职业角色无 15 类对应类型，虽在《班图世界》段落承担培训陈述，也不建卡。",
+     "evidence": [
+      {
+       "line": 326,
+       "quote": "成为印刷工、打字员、书记员、推销员和记者"
+      }
+     ]
+    },
+    {
+     "kind": "figure_gap",
+     "note": "本小节工作单 figs 为空；《班图世界》选美照片、《光》封面等虽有版面描述，但无图注可登记。"
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s11",
+   "title": "广告、标志和包装",
+   "heading_line": 342,
+   "span": [
+    342,
+    357
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s11-u01",
+     "name": "南非",
+     "type": "地点",
+     "type_id": "place",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "非洲大陆极少数创造出现代消费者经济的地区，可说「在……之内」。",
+     "evidence": [
+      {
+       "line": 344,
+       "quote": "它是非洲大陆上极少数创造出现代消费者经济的地区"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u02",
+     "name": "Bon Ami cleaner 广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被描绘的广告画面：微笑黑人仆人清洗浴缸。",
+     "evidence": [
+      {
+       "line": 344,
+       "quote": "“Bon Ami cleaner”广告，它描绘了一个微笑的黑人仆人"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u03",
+     "name": "ApexHair公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "向黑人消费者销售化妆品的美国公司，在《班图世界》投放广告。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "ApexHair公司是一家向黑人消费者销售化妆品的美国公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u04",
+     "name": "《班图世界》",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "为 ApexHair 做最初广告并采用后续南非女性形象的报纸。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "《班图世界》为它所做的最初广告"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u05",
+     "name": "辛格缝纫机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "从国外进口的产品，其广告图画很可能出自欧洲或美国插画师。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "特别是辛格缝纫机（Singer）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u06",
+     "name": "德律风根收音机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与辛格缝纫机并列的进口产品。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "德律风根收音机（Telefunken）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u07",
+     "name": "Gecophone唱片播放机",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "从国外进口、广告图画很可能由海外插画师绘制的产品。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "Gecophone唱片播放机等从国外进口的产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u08",
+     "name": "弗里德里克·潘德拉",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：指出许多非洲部落以动物形象作自身标识。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "弗里德里克·潘德拉(Frederick Pedlar)指出"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u09",
+     "name": "阿散蒂金凳子",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "被作为国王标志提及的器物，可移动可观看。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "如阿散蒂金凳子和多孔罐"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u10",
+     "name": "多孔罐",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "基佐国王的徽章，寓意儿童团结、每人堵一孔国家才长存。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "每人堵住一个孔，国家才能长存"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u11",
+     "name": "基佐国王",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：达荷美共和国国王，拥有徽章。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "基佐国王（Gezo）的徽章"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u12",
+     "name": "约翰·沃克登",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：拉各斯商店经营者，借鉴并重新诠释徽章。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "约翰·沃克登(JohnWalkden）的拉各斯商店"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u13",
+     "name": "拉各斯商店",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "借鉴基佐徽章并赋予新寓意，以表达与非洲贸易伙伴关系。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "的拉各斯商店借鉴了基佐国王（Gezo）的徽章"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u14",
+     "name": "狮子头",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为商标图标出现，无尺寸材质，只有所属公司一项陈述。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "狮子头，理查德和威廉姆国王公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u15",
+     "name": "理查德和威廉姆国王公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "采用狮子头作为标志的贸易公司。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "理查德和威廉姆国王公司（thefirm of Richard"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u16",
+     "name": "F. and A. Swanzy",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "最初使用独角兽标志的公司。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "最初由 F. and A. Swanzy"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u17",
+     "name": "G. B. Ollivant",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "继 Swanzy 之后使用独角兽，后改用骑手形象。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "和 G. B. Ollivant 相继使用"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u18",
+     "name": "W. B. MacIver",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "尼日利亚南部采用野猪头标志的公司。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "W. B. MacIver 采用"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u19",
+     "name": "尤尔根殖民地产品",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "采用具有非洲魅力的 anta 形象作为标志。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "尤尔根殖民地产品（Jurgen Colonial Products)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u20",
+     "name": "anta形象",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "被作为非洲魅力符号使用，原文未说明是图形、人物还是神祇。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "采用了具有非洲魅力的anta形象"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u21",
+     "name": "梳子和新月标志",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "拉各斯商店1893年启用的标志之一，用于吸引穆斯林消费者。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "一个是梳子和新月"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u22",
+     "name": "石板—斯兰学校传统阅读板",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "拉各斯商店标志之一，以阿拉伯语写着「耐心征服世界」。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "用阿拉伯语写着“耐心征服世界”"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u23",
+     "name": "茶卡印刷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "出口棉质面料标签，带有印刷公司名称和产品插画。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "如茶卡印刷、班图印刷或彩虹印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u24",
+     "name": "班图印刷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "面料标签设计之一，描绘身着进口布料服装的村妇。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "“班图印刷”的标签"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u25",
+     "name": "彩虹印刷",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "与茶卡、班图并列的面料标签名称。",
+     "evidence": [
+      {
+       "line": 354,
+       "quote": "班图印刷或彩虹印刷"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u26",
+     "name": "umfaan",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "面料标签，描绘站在圆形祖鲁屋前的非洲男人。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "名为“umfaan”的面料标签"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u27",
+     "name": "蓝色幻想",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "面料标签，描绘身着进口布料服装的村妇。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "“蓝色幻想”（FancyBlue）的标签"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u28",
+     "name": "StarToto",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "标签以裸体小男孩作为原始非洲文化的象征。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "“StarToto”的一个标签以一个裸体小男孩"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u29",
+     "name": "查卡标签",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "刻画手执盾牌的祖鲁武士查卡，盾牌原型来自进口英国面料图案。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "手执盾牌祖鲁武士“查卡”（Chaka）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s11-u30",
+     "name": "进口英国面料图案",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为盾牌设计原型被提及，没有名称、尺寸或图像细节。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "该盾牌的设计原型便来自进口英国面料的图案"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s11-r01",
+     "subject_uid": "ch33-s11-u03",
+     "predicate": "published_by",
+     "object_uid": "ch33-s11-u04",
+     "direction_basis": "原文「《班图世界》为它所做的最初广告」，报纸为刊载方。",
+     "evidence": [
+      {
+       "line": 346,
+       "quote": "《班图世界》为它所做的最初广告"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s11-r02",
+     "subject_uid": "ch33-s11-u09",
+     "predicate": "associated_person",
+     "object_uid": "ch33-s11-u11",
+     "direction_basis": "原文「国王也有自己的标志，如阿散蒂金凳子和多孔罐，是……基佐国王的徽章」。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "如阿散蒂金凳子和多孔罐"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s11-r03",
+     "subject_uid": "ch33-s11-u10",
+     "predicate": "associated_person",
+     "object_uid": "ch33-s11-u11",
+     "direction_basis": "同上，多孔罐是基佐国王的徽章。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "是达荷美共和国（Dahomey）基佐国王"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s11-r04",
+     "subject_uid": "ch33-s11-u13",
+     "predicate": "derived_from",
+     "object_uid": "ch33-s11-u10",
+     "direction_basis": "原文「拉各斯商店借鉴了基佐国王的徽章，并重新诠释了这种含义」。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "借鉴了基佐国王（Gezo）的徽章"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s11-r05",
+     "subject_uid": "ch33-s11-u14",
+     "predicate": "associated_institution",
+     "object_uid": "ch33-s11-u15",
+     "direction_basis": "原文「狮子头，理查德和威廉姆国王公司」。",
+     "evidence": [
+      {
+       "line": 352,
+       "quote": "狮子头，理查德和威廉姆国王公司"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s11-r06",
+     "subject_uid": "ch33-s11-u29",
+     "predicate": "derived_from",
+     "object_uid": "ch33-s11-u30",
+     "direction_basis": "原文「盾牌的设计原型便来自进口英国面料的图案」。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "该盾牌的设计原型便来自进口英国面料的图案"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「商标／标志／标签」既像可移动作品又像术语或观念；除有具体品类与画面的标签外，抽象图标标 pending。",
+     "evidence": [
+      {
+       "line": 350,
+       "quote": "这些商标和标志或描述企业特点"
+      }
+     ]
+    },
+    {
+     "kind": "layout_inconsistency",
+     "note": "正文 L356 指向「图 33.08」，但工作单把该图登记在 s12 旅游图形（caption_line 365）；本节 figs 为空，不跨节搬图。",
+     "evidence": [
+      {
+       "line": 356,
+       "quote": "图 33.08"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "产品广告中的许多图画「很可能」是欧洲或美国插画师作品，归属是推测，不写成署名事实。",
+     "evidence": [
+      {
+       "line": 348,
+       "quote": "很可能"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s12",
+   "title": "旅游图形",
+   "heading_line": 358,
+   "span": [
+    358,
+    402
+   ],
+   "read": {
+    "paragraphs_read": 17,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s12-u01",
+     "name": "旅游业",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由自我验证、酒店交通游猎导游、纪念品生产等多重目的构成。",
+     "evidence": [
+      {
+       "line": 360,
+       "quote": "旅游业成为实现掌权者各种目的的手段"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u02",
+     "name": "殖民地办事处",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "法国政府殖民部的机构，负责法属殖民地旅游海报设计任务。",
+     "evidence": [
+      {
+       "line": 362,
+       "quote": "殖民地办事处（法国政府殖民部的一个机构）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u03",
+     "name": "巴黎、里昂和地中海铁路公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "负责法属殖民地旅游海报设计的铁路公司。",
+     "evidence": [
+      {
+       "line": 362,
+       "quote": "巴黎、里昂和地中海铁路公司"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u04",
+     "name": "泛大西洋总公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "轮船公司之一，委托阿莱西、蒂尔等创作海报。",
+     "evidence": [
+      {
+       "line": 362,
+       "quote": "泛大西洋总公司(C. G. T.)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u05",
+     "name": "突尼斯铁路",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "殖民地铁路之一，创作了很多旅游海报。",
+     "evidence": [
+      {
+       "line": 362,
+       "quote": "突尼斯铁路(Cheminsde Fer Tunisiens）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u06",
+     "name": "Latécoère公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "1919年首提供摩洛哥航班，后更名 Générale Aérospatiale。",
+     "evidence": [
+      {
+       "line": 367,
+       "quote": "Latécoère公司（后更名为 Générale Aérospatiale）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u07",
+     "name": "航空旅行",
+     "type": "事件",
+     "type_id": "event",
+     "role": "context",
+     "decision": "admit",
+     "type_basis": "1919年起步并催生航空公司海报。",
+     "evidence": [
+      {
+       "line": 367,
+       "quote": "随着1919年航空旅行的起步"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u08",
+     "name": "东方主义绘画",
+     "type": "文化",
+     "type_id": null,
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "以异国情调、后宫女性、骑士与驼队等共享图像传统为特征。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "从事东方传统主义绘画的画家制作"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u09",
+     "name": "欧仁·德拉克罗瓦",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：19世纪30年代以来创作阿尔及利亚后宫与摩洛哥勇士主题。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "欧仁·德拉克罗瓦(Eugène Delacroix)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u10",
+     "name": "雨果·阿莱西",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为 C. G. T. 创作阿尔及尔湾海报，图33.09有图证。",
+     "evidence": [
+      {
+       "line": 371,
+       "quote": "雨果·阿莱西(Hugo d’Alesi"
+      },
+      {
+       "line": 374,
+       "quote": "图 33.09: 阿莱西"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u11",
+     "name": "吉尔伯特·加兰德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为 Train Bleu 餐厅房间作北非景色画。",
+     "evidence": [
+      {
+       "line": 376,
+       "quote": "吉尔伯特·加兰德（Gilbert Galland"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u12",
+     "name": "莫里斯·罗姆伯格",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：海报描绘摩洛哥苏丹去往菲斯清真寺。",
+     "evidence": [
+      {
+       "line": 376,
+       "quote": "莫里斯·罗姆伯格（Maurice Romberg"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u13",
+     "name": "《摩洛哥的苏丹》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "reference",
+     "decision": "admit",
+     "type_basis": "德拉克罗瓦早期作品，被用来说明罗姆伯格海报的联想来源。",
+     "evidence": [
+      {
+       "line": 378,
+       "quote": "德拉克罗瓦(Delacroix)的早期作品《摩洛哥的苏丹》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u14",
+     "name": "罗姆伯格海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "加入豪华旅游车、游客与相机，推广 C.G.T. 多样化服务。",
+     "evidence": [
+      {
+       "line": 378,
+       "quote": "罗姆伯格在海报中加入了一辆豪华旅游车"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u15",
+     "name": "雅屈埃·马若雷勒",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：20世纪20年代新一代旅游海报艺术家。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "雅屈埃·马若雷勒(JacquesMajorelle"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u16",
+     "name": "古斯塔夫-亨利·杰索特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：1911年搬到突尼斯并转信伊斯兰教的海报艺术家。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "古斯塔夫-亨利·杰索特(Gustave-Henri Jossot"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u17",
+     "name": "Léon Carré",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为特莱姆森设计系列海报，突出风景色彩。",
+     "evidence": [
+      {
+       "line": 382,
+       "quote": "Léon Carré(1878—1942）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u18",
+     "name": "约瑟夫·德拉内塞尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：推动利奥泰统治下摩洛哥本土艺术发展。",
+     "evidence": [
+      {
+       "line": 384,
+       "quote": "约瑟夫·德拉内塞尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u19",
+     "name": "珍妮·蒂尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：阿尔及尔美术学院学生，为泛大西洋公司设计海报。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "珍妮·蒂尔(Jeanne Thil"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u20",
+     "name": "乔治斯·塔博瑞安",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：最多产的海报艺术家之一，笔名 Sandy Hook。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "乔治斯·塔博瑞安（Georges Taboureau"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u21",
+     "name": "丹什",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：装饰艺术家，1932年在摩洛哥协助组织展览。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "丹什(J.H. Derche"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u22",
+     "name": "弗兰西斯·伯纳德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：为 Navigation Paquet 创作《访问摩洛哥》。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "弗兰西斯·伯纳德（18531928)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u23",
+     "name": "《访问摩洛哥》",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "风格化尖塔建筑、小船与大号无衬线字母构成的海报。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "创作的海报《访问摩洛哥》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u24",
+     "name": "罗杰·布罗代尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：定期为 P.L.M. 工作，图33.10有图证。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "罗杰·布罗代尔(Roger Broders"
+      },
+      {
+       "line": 393,
+       "quote": "图 33.10：布罗代尔"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u25",
+     "name": "Bibendum",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为公司形象代表出现于海报，是否人物化商标或图像角色两可。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "该公司形象代表米其人—Bibendum"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u26",
+     "name": "雪铁龙K1",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "有半履带、由阿道夫发明，1923年穿越撒哈拉。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "沙漠车辆的竞争对手是雪铁龙K1"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u27",
+     "name": "阿道夫",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法国军事工程师，1879—1943，发明半履带。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "阿道夫（Adolphe Kégresse，18791943)发明"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u28",
+     "name": "利比亚旅游业与酒店协会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年成立，取代原有制度，控制酒店、路线与宣传。",
+     "evidence": [
+      {
+       "line": 395,
+       "quote": "成立于1935年的利比亚旅游业与酒店协会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u29",
+     "name": "《利比亚》小册子",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1935年出版的描述利比亚行程的小册子，使用照片蒙太奇。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "如1935年出版的描述利比亚行程的小册子"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u30",
+     "name": "《利比亚》画报杂志",
+     "type": "出版物",
+     "type_id": "publication",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1937年 ETAL 开始自出版月刊，文章以社会、政治发展与旅游为主。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "ETAL开始自己出版月刊画报杂志《利比亚》"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u31",
+     "name": "布鲁诺·桑蒂",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：广受认可的平面设计师，受托设计杂志封面。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "布鲁诺·桑蒂（Bruno Santi"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u32",
+     "name": "米歇尔·波查德",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：设计法属西非旅游海报，描绘头顶篮子的非洲妇女。",
+     "evidence": [
+      {
+       "line": 399,
+       "quote": "米歇尔·波查德(MichelBouchaud"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u33",
+     "name": "英国皇家航空公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "采用类似方法创作非洲旅游广告普通海报。",
+     "evidence": [
+      {
+       "line": 399,
+       "quote": "英国皇家航空公司采用类似的方法"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u34",
+     "name": "非洲航空公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "法国航空公司竞争对手，海报强调法国与殖民地关系。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "非洲的法国航空公司是当时法国航空公司的一个强大的竞争对手"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u35",
+     "name": "查尔斯-让·哈洛",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法国艺术家和海报设计师，创作巴马科欢迎飞机海报。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "查尔斯-让·哈洛（Charles-Jean Hallo"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s12-u36",
+     "name": "哈洛海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "在巴马科描绘非洲黑人抬头望向飞机、礼服人物张臂欢迎的海报。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "在马里的巴马科，一群非洲黑人抬头望向正在头顶上空的飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s12-r01",
+     "subject_uid": "ch33-s12-u08",
+     "predicate": "instantiates",
+     "object_uid": "ch33-s12-u09",
+     "direction_basis": "原文称德拉克罗瓦为「杰出的东方主义画家之一」。",
+     "evidence": [
+      {
+       "line": 369,
+       "quote": "作为杰出的东方主义画家之一"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r02",
+     "subject_uid": "ch33-s12-u14",
+     "predicate": "derived_from",
+     "object_uid": "ch33-s12-u13",
+     "direction_basis": "原文「罗姆伯格的海报让人联想到德拉克罗瓦的早期作品」。",
+     "evidence": [
+      {
+       "line": 378,
+       "quote": "罗姆伯格的海报让人联想到德拉克罗瓦"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r03",
+     "subject_uid": "ch33-s12-u20",
+     "predicate": "contributor_to",
+     "object_uid": "ch33-s12-u04",
+     "direction_basis": "原文「塔博瑞安为通往北非以及世界其他地区的主要航运线创作海报」。",
+     "evidence": [
+      {
+       "line": 386,
+       "quote": "蒂尔(Thil)为泛大西洋公司所设计的一幅海报"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r04",
+     "subject_uid": "ch33-s12-u23",
+     "predicate": "created_by",
+     "object_uid": "ch33-s12-u22",
+     "direction_basis": "原文「弗兰西斯·伯纳德……为 Navigation Paquet 公司创作的海报《访问摩洛哥》」。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "为Navigation Paquet 公司创作的海报《访问摩洛哥》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r05",
+     "subject_uid": "ch33-s12-u24",
+     "predicate": "contributor_to",
+     "object_uid": "ch33-s12-u03",
+     "direction_basis": "原文「布罗代尔……曾定期为P.L.M.工作」。",
+     "evidence": [
+      {
+       "line": 388,
+       "quote": "曾定期为P.L.M.工作"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r06",
+     "subject_uid": "ch33-s12-u26",
+     "predicate": "created_by",
+     "object_uid": "ch33-s12-u27",
+     "direction_basis": "原文「半履带……由法国军事工程师阿道夫发明」。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "由法国军事工程师阿道夫"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r07",
+     "subject_uid": "ch33-s12-u30",
+     "predicate": "published_by",
+     "object_uid": "ch33-s12-u28",
+     "direction_basis": "原文「ETAL开始自己出版月刊画报杂志《利比亚》」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "ETAL开始自己出版月刊画报杂志《利比亚》"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r08",
+     "subject_uid": "ch33-s12-u30",
+     "predicate": "contributed_by",
+     "object_uid": "ch33-s12-u31",
+     "direction_basis": "原文「封面亦是如此，系委托布鲁诺·桑蒂等……设计师进行设计」。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "系委托布鲁诺·桑蒂"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s12-r09",
+     "subject_uid": "ch33-s12-u36",
+     "predicate": "created_by",
+     "object_uid": "ch33-s12-u35",
+     "direction_basis": "原文「法国艺术家和海报设计师查尔斯-让·哈洛创作的另一张海报」。",
+     "evidence": [
+      {
+       "line": 401,
+       "quote": "查尔斯-让·哈洛（Charles-Jean Hallo"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch33-s12-f01",
+     "caption_no": "33.08",
+     "caption_line": 365,
+     "caption_quote": "图 33.08：查卡出品的棉花包标签，20世纪20年代。版权信息：© Mary Evans Picture Library/Alamny。",
+     "image": "images/0de8bb83a3e13fdb4bed71ebdf2c9d5e45b58bb85c65f72439f731b950170c0b.jpg",
+     "shows": "查卡出品的棉花包标签，用于说明面料标签中的祖鲁武士与盾牌图案。",
+     "linked_uids": []
+    },
+    {
+     "fid": "ch33-s12-f02",
+     "caption_no": "33.09",
+     "caption_line": 374,
+     "caption_quote": "图 33.09: 阿莱西， Compagnie Generale Transatlantique and P. L. M., poster, 约1900年。",
+     "image": "images/fa8935aeebdb0eaa9c12df0191b9f4d63f487abccfa817bfe2350b54b06d501c.jpg",
+     "shows": "阿莱西为 C.G.T. 与 P.L.M. 创作的约1900年海报，对应阿尔及尔湾沙滩上女性形象的描述。",
+     "linked_uids": [
+      "ch33-s12-u10",
+      "ch33-s12-u04"
+     ]
+    },
+    {
+     "fid": "ch33-s12-f03",
+     "caption_no": "33.10",
+     "caption_line": 393,
+     "caption_quote": "图 33.10：布罗代尔，诺德-非洲汽车拉力赛，海报，1917 年。akgimages。版权信息：© ADAGP, Paris and DACS, London 2014。",
+     "image": "images/dea2505b4d4b8bd4e5f763a067db09a1a433794f76e22a491e99e5d89b79cb15.jpg",
+     "shows": "布罗代尔1917年诺德-非洲汽车拉力赛海报，对应 Bibendum 与沙漠旅行车的讨论。",
+     "linked_uids": [
+      "ch33-s12-u25",
+      "ch33-s12-u26",
+      "ch33-s12-u27"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "layout_inconsistency",
+     "note": "图33.08 的图注在 s12 L365，正文却先于 s11 L356 提到「图 33.08」；按工作单归属登记，不把图搬回 s11。",
+     "evidence": [
+      {
+       "line": 365,
+       "quote": "图 33.08：查卡出品的棉花包标签"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "「P. L. M. 铁路」（L371）与「巴黎、里昂和地中海铁路公司」（L362）同指一家公司，卡片保留两种原文称呼不合并。",
+     "evidence": [
+      {
+       "line": 371,
+       "quote": "P. L. M. 铁路等公司"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "《利比亚》在 L397 既指1935年行程小册子，又指1937年起出版月刊，同名不同出版物，分别建卡。",
+     "evidence": [
+      {
+       "line": 397,
+       "quote": "1936年的小册子《利比亚》(La Libya)"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "「据说，雪铁龙K1在1923年年初穿越撒哈拉沙漠，在当时尚属首例」是传闻性表述，不写成确证。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "据说，雪铁龙K1在1923年年初穿越撒哈拉沙漠"
+      }
+     ]
+    },
+    {
+     "kind": "type_ambiguity",
+     "note": "Bibendum 是公司形象代表，既非普通人物也非普通器物，15 类无「商标角色」类型，故 pending。",
+     "evidence": [
+      {
+       "line": 390,
+       "quote": "该公司形象代表米其人—Bibendum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sid": "ch33-s13",
+   "title": "欧洲广告中的非洲人形象",
+   "heading_line": 403,
+   "span": [
+    403,
+    423
+   ],
+   "read": {
+    "paragraphs_read": 7,
+    "complete": true
+   },
+   "units": [
+    {
+     "uid": "ch33-s13-u01",
+     "name": "欧洲国家",
+     "type": "政治主体",
+     "type_id": null,
+     "role": "actor",
+     "decision": "pending",
+     "type_basis": "「拥有殖民地的所有欧洲国家」是复数集合，未给单一统治实体边界。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "在非洲大陆拥有殖民地的所有欧洲国家"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u02",
+     "name": "丹纳·希尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：描述1886—1913年法国广告中的黑人头像。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "如丹纳·希尔（Dana S. Hale）所述"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u03",
+     "name": "黑人头像",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为广告通用标志与身体特征被突出强调的图像母题，作品与观念边界不清。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "黑人头像是广告的普遍标志"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u04",
+     "name": "工业用油和用品总会",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "使用厚唇微笑黑人头像作为商标超过20年。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "工业用油和用品总会"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u05",
+     "name": "非洲黑人儿童形象",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "反复出现的广告图像母题，含裸体、紧身束带、脚链鼻环等描述。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "另一个常见的是非洲黑人儿童"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u06",
+     "name": "Tetzer墨水",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "德国墨水品牌商标描绘戴脚链鼻环、背大瓶墨水的非洲小孩。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "德国Tetzer墨水的商标"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u07",
+     "name": "Moretto",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "意大利海报艺术家反复描绘的形象，既是人物称呼又是广告图式。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "Moretto 或 little moor"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u08",
+     "name": "基诺·博卡赛尔",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：意大利海报艺术家，描绘 Moretti 帐篷画面。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "基诺·博卡赛尔(Gino Boccasile)"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u09",
+     "name": "Ettore Moretti",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：防水布、雨衣与野营设备生产商。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "为 Ettore Moretti"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u10",
+     "name": "阳光肥皂广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1906年广告描绘两个非洲男孩与晾衣绳，图33.11有图证。",
+     "evidence": [
+      {
+       "line": 416,
+       "quote": "1906年，阳光肥皂广告试图拿这个开个玩笑"
+      },
+      {
+       "line": 411,
+       "quote": "图33.11：阳光肥皂，广告，1906年。"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u11",
+     "name": "吉百利",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "英国可可制造商，广告中描绘不同姿态的非洲年轻人。",
+     "evidence": [
+      {
+       "line": 414,
+       "quote": "如吉百利、埃普斯和弗莱"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u12",
+     "name": "埃普斯",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "英国可可制造商之一，在广告中描绘非洲年轻人。",
+     "evidence": [
+      {
+       "line": 414,
+       "quote": "吉百利、埃普斯和弗莱"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u13",
+     "name": "弗莱",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可可明信片描绘黑人种植园工人称白人为「主人」。",
+     "evidence": [
+      {
+       "line": 414,
+       "quote": "弗莱的可可明信片里"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u14",
+     "name": "约翰牛",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为白人权威拟人化形象出现在广告中，非自然人亦非普通器物。",
+     "evidence": [
+      {
+       "line": 414,
+       "quote": "扮演约翰牛（JohnBull）的白人"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u15",
+     "name": "佩鲁吉娜可可海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "意大利艺术家塞内加设计，描绘裸露胸部的非洲妇女。",
+     "evidence": [
+      {
+       "line": 416,
+       "quote": "意大利艺术家塞内加设计的佩鲁吉娜可可海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u16",
+     "name": "Riquet Sudana 巧克力海报",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "德国 Riquet Sudana 巧克力海报，描绘戴头巾大耳环的年轻非洲女性。",
+     "evidence": [
+      {
+       "line": 416,
+       "quote": "德国 Riquet Sudana 巧克力海报"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u17",
+     "name": "路易斯·波特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：瑞士海报艺术家，设计洗涤剂变白广告。",
+     "evidence": [
+      {
+       "line": 418,
+       "quote": "路易斯·波特(Édouard-Louis Baud"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u18",
+     "name": "洗涤剂广告",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "描绘黑人双手放入洗涤剂变白、农民满意的场景。",
+     "evidence": [
+      {
+       "line": 418,
+       "quote": "描绘了一名黑人将双手放入这款洗涤剂中时变白了"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u19",
+     "name": "皮耶尔·拉德特",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：法国记者，1912年推广饮料并命名巴纳尼阿。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "皮耶尔·拉德特(PierreLardet）的法国记者"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u20",
+     "name": "巴纳尼阿",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "由可可粉、香蕉粉、糖等制成的巧克力饮品，有命名与商标史。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "他将产品命名为巴纳尼阿（Banania）"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u21",
+     "name": "查尔斯·蒂雄",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：海报艺术家，描绘安替列群岛女性商标。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "海报艺术家查尔斯·蒂雄(Charles Tichon"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u22",
+     "name": "安替列群岛女性商标",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "微笑的年轻安替列群岛女性形象，作为巴纳尼阿商标。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "描绘的一个微笑的年轻安替列群岛"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u23",
+     "name": "塞内加尔狙击兵形象",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "1915年起采用的商标，构图逐年删减身体部分，最终只剩头手。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "他采用一个塞内加尔狙击兵的形象作为饮料的商标"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u24",
+     "name": "亚历山大·安德雷伊斯",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：原创坐着的黑人狙击兵喝饮料海报。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "由亚历山大·安德雷伊斯(Alexandre De Andreis)原创"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u25",
+     "name": "y'a bon",
+     "type": "术语",
+     "type_id": "term",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "拉德特采用的广告标语，原文释义为非洲方言「很好」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "拉德特(Pierre Lardet)采用“y'a bon”作为标语"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u26",
+     "name": "埃尔韦·莫尔万",
+     "type": "人物",
+     "type_id": "person",
+     "role": "actor",
+     "decision": "admit",
+     "type_basis": "可指认到单个自然人：20世纪50年代将狙击兵形象改成卡通。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "设计师埃尔韦·莫尔万（HerveMorvan"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u27",
+     "name": "北非阿拉伯人形象",
+     "type": "观念",
+     "type_id": null,
+     "role": "subject",
+     "decision": "pending",
+     "type_basis": "作为产品广告中的形象类别出现，含虔诚穆斯林、沙漠勇士等图式。",
+     "evidence": [
+      {
+       "line": 422,
+       "quote": "北非男人的形象通常会表现为商标上虔诚的穆斯林"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u28",
+     "name": "法谛哈",
+     "type": "作品",
+     "type_id": "work",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "皮诺德香水公司出售的美容粉，商标为紧裹面纱的妇女。",
+     "evidence": [
+      {
+       "line": 422,
+       "quote": "法谛哈(Fatiha)等一些产品"
+      }
+     ]
+    },
+    {
+     "uid": "ch33-s13-u29",
+     "name": "皮诺德香水公司",
+     "type": "机构",
+     "type_id": "institution",
+     "role": "subject",
+     "decision": "admit",
+     "type_basis": "出售美容粉法谛哈，商标使用面纱妇女形象。",
+     "evidence": [
+      {
+       "line": 422,
+       "quote": "皮诺德香水公司出售的一款美容粉"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rid": "ch33-s13-r01",
+     "subject_uid": "ch33-s13-u03",
+     "predicate": "associated_institution",
+     "object_uid": "ch33-s13-u04",
+     "direction_basis": "原文「厚嘴唇的微笑黑人头像……是工业用油和用品总会的商标」。",
+     "evidence": [
+      {
+       "line": 405,
+       "quote": "黑人头像是工业用油和用品总会"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r02",
+     "subject_uid": "ch33-s13-u06",
+     "predicate": "associated_person",
+     "object_uid": "ch33-s13-u08",
+     "direction_basis": "原文「Moretto……是意大利海报艺术家基诺·博卡赛尔……描绘的形象」。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "基诺·博卡赛尔(Gino Boccasile)"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r03",
+     "subject_uid": "ch33-s13-u08",
+     "predicate": "associated_person",
+     "object_uid": "ch33-s13-u09",
+     "direction_basis": "原文「为 Ettore Moretti 经常描绘的形象」。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "为 Ettore Moretti"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r04",
+     "subject_uid": "ch33-s13-u18",
+     "predicate": "created_by",
+     "object_uid": "ch33-s13-u17",
+     "direction_basis": "原文「在……海报艺术家路易斯·波特设计的瑞士海报中」。",
+     "evidence": [
+      {
+       "line": 418,
+       "quote": "路易斯·波特(Édouard-Louis Baud"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r05",
+     "subject_uid": "ch33-s13-u20",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s13-u19",
+     "direction_basis": "原文「他将产品命名为巴纳尼阿」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "他将产品命名为巴纳尼阿（Banania）"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r06",
+     "subject_uid": "ch33-s13-u22",
+     "predicate": "created_by",
+     "object_uid": "ch33-s13-u21",
+     "direction_basis": "原文「通过海报艺术家查尔斯·蒂雄描绘的……女性形象作为自己的商标」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "海报艺术家查尔斯·蒂雄(Charles Tichon"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r07",
+     "subject_uid": "ch33-s13-u23",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s13-u19",
+     "direction_basis": "原文「1915年他采用一个塞内加尔狙击兵的形象作为饮料的商标」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "他采用一个塞内加尔狙击兵的形象作为饮料的商标"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r08",
+     "subject_uid": "ch33-s13-u23",
+     "predicate": "created_by",
+     "object_uid": "ch33-s13-u24",
+     "direction_basis": "原文「由亚历山大·安德雷伊斯原创的海报中，描绘了一位坐着的黑人狙击兵」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "由亚历山大·安德雷伊斯(Alexandre De Andreis)原创"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r09",
+     "subject_uid": "ch33-s13-u25",
+     "predicate": "introduced_by",
+     "object_uid": "ch33-s13-u19",
+     "direction_basis": "原文「拉德特采用『y'a bon』作为标语印在海报上」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "采用“y'a bon”作为标语"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r10",
+     "subject_uid": "ch33-s13-u23",
+     "predicate": "contributed_by",
+     "object_uid": "ch33-s13-u26",
+     "direction_basis": "原文「由于设计师埃尔韦·莫尔万的修改，这一形象变成了卡通形式」。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "由于设计师埃尔韦·莫尔万"
+      }
+     ]
+    },
+    {
+     "rid": "ch33-s13-r11",
+     "subject_uid": "ch33-s13-u28",
+     "predicate": "published_by",
+     "object_uid": "ch33-s13-u29",
+     "direction_basis": "原文「法谛哈等一些产品——皮诺德香水公司出售的一款美容粉」。",
+     "evidence": [
+      {
+       "line": 422,
+       "quote": "皮诺德香水公司出售的一款美容粉"
+      }
+     ]
+    }
+   ],
+   "figures": [
+    {
+     "fid": "ch33-s13-f01",
+     "caption_no": "33.11",
+     "caption_line": 411,
+     "caption_quote": "图33.11：阳光肥皂，广告，1906年。",
+     "image": "images/03a63286b9369cec7fdea04bf6d2032167217fc496670cd1531c2ccb3f0afcdc.jpg",
+     "shows": "1906年阳光肥皂广告，两个非洲男孩指着晾衣绳上的少量衣物，对应「我们用阳光肥皂洗衣服」。",
+     "linked_uids": [
+      "ch33-s13-u10"
+     ]
+    }
+   ],
+   "boundary_notes": [
+    {
+     "kind": "type_ambiguity",
+     "note": "「黑人头像／儿童形象／北非阿拉伯人形象」是广告图像母题，既非可指认自然人也非单件器物；按观念 pending 保留。",
+     "evidence": [
+      {
+       "line": 407,
+       "quote": "另一个常见的是非洲黑人儿童"
+      }
+     ]
+    },
+    {
+     "kind": "name_boundary",
+     "note": "丹纳·希尔（L405）与丹纳·霍尔（L422）同被用作广告形象研究的引述者，译名不同，不合并。",
+     "evidence": [
+      {
+       "line": 422,
+       "quote": "正如丹纳·霍尔(Dana S. Hale)所指出的"
+      }
+     ]
+    },
+    {
+     "kind": "evidence_boundary",
+     "note": "巴纳尼阿配方来源由「据传说」引出，不写成可验证事实。",
+     "evidence": [
+      {
+       "line": 420,
+       "quote": "据传说，1909年"
+      }
+     ]
+    },
+    {
+     "kind": "claim_boundary",
+     "note": "北非阿拉伯人形象较积极的「一种解释是可能是因为」商品在北非与法国销售，是解释性推测。",
+     "evidence": [
+      {
+       "line": 422,
+       "quote": "这些商品最有可能在北非以及法国销售"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

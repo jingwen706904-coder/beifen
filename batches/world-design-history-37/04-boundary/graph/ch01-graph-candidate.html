@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>ch01 5第1章史前时代 · 候选知识图谱</title>
+<style>
+ body{margin:0;background:#f8f7f4;color:#1c1917;font-family:"Noto Sans SC","PingFang SC",system-ui,sans-serif}
+ header{padding:18px 24px 10px;border-bottom:1px solid #e7e5e4}
+ h1{margin:0 0 6px;font-size:18px;font-weight:650}
+ .sub{font-size:12.5px;color:#57534e;line-height:1.7}
+ .wrap{display:flex;gap:16px;padding:16px 24px 40px;align-items:flex-start}
+ #cv{background:#fff;border:1px solid #e7e5e4;border-radius:10px;flex:1;min-height:620px}
+ aside{width:300px;flex:none;background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:14px;font-size:12.5px;line-height:1.7}
+ .legend span{display:inline-flex;align-items:center;gap:5px;margin:0 8px 6px 0}
+ .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+ .hint{color:#78716c}
+ code{background:#f5f5f4;padding:1px 4px;border-radius:4px}
+ #tip{position:fixed;pointer-events:none;background:#1c1917;color:#fafaf9;font-size:12px;
+   padding:6px 9px;border-radius:6px;max-width:340px;line-height:1.6;opacity:0;transition:opacity .12s}
+</style></head>
+<body>
+<header>
+ <h1>ch01 5第1章史前时代 · 候选知识图谱</h1>
+ <div class="sub">节点 67（15 类）｜带谓词边 25｜待组织 28｜来源：../世界设计史/世界设计史I_解析结果/5第1章史前时代/full.md（sha256 b24c5bc3743c…）</div>
+</header>
+<div class="wrap">
+ <svg id="cv" viewBox="0 0 1000 640"></svg>
+ <aside>
+  <div><b>节点 67</b>　<b>边 25</b>　<b>待组织 28</b></div>
+  <div class="hint">点节点高亮其边；悬停看原文证据。</div>
+  <div class="legend" id="lg"></div>
+  <div class="hint">本图是<b>候选图</b>：节点＝精读卡登记的知识元，边＝精读卡登记的带谓词关系。
+  没有 Topic 归属与层级推断，按副本规定标「待组织」，不是手册意义的 graph.html。</div>
+ </aside>
+</div>
+<div id="tip"></div>
+<script>
+const DATA = {"nodes": [{"id": "ch01-s01-u01", "name": "能人（Homo habilis）", "type": "术语", "decision": "pending", "section": "ch01-s01", "quote": "L5「被称为“能人”（Homo habilis）」"}, {"id": "ch01-s01-u02", "name": "工具制造", "type": "工序", "decision": "admit", "section": "ch01-s01", "quote": "L5「制造人类生活所必需的工具、设备、仪器和图像」"}, {"id": "ch01-s01-u03", "name": "设计（design）", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L7「使用术语“设计”（design）来归纳这项活动」"}, {"id": "ch01-s01-u04", "name": "工业革命", "type": "事件", "decision": "admit", "section": "ch01-s01", "quote": "L7「尤其是工业革命期间称作的设计」"}, {"id": "ch01-s01-u05", "name": "史前（prehistoric）", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L11「术语“史前”（prehistoric）曾经是与原始的概念相关」"}, {"id": "ch01-s01-u06", "name": "史前史（prehistory）", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L11「对“史前史”（prehistory）和“历史”（history）的不同理解」"}, {"id": "ch01-s01-u07", "name": "三时代系统（石器—青铜—铁）", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L13「这个系统以石头、青铜、铁三种原材料的使用进行划分」"}, {"id": "ch01-s01-u08", "name": "文明", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L13「历史上这个词曾被用来描述那些被看作是城市居民的定居群体」"}, {"id": "ch01-s01-u09", "name": "刘易斯·芒福德", "type": "人物", "decision": "admit", "section": "ch01-s01", "quote": "L13「刘易斯·芒福德在《人类进化过程》(The Transformations of Man)—书中」"}, {"id": "ch01-s01-u10", "name": "《人类进化过程》（The Transformations of Man）", "type": "出版物", "decision": "admit", "section": "ch01-s01", "quote": "L13「《人类进化过程》(The Transformations of Man)」"}, {"id": "ch01-s01-u11", "name": "文化（芒福德所定义的）", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L13「将文化定义为与组织化生活方式的分离」"}, {"id": "ch01-s01-u12", "name": "视觉再现", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L15「视觉再现也以一种自我意识的形式出现」"}, {"id": "ch01-s01-u13", "name": "石器时代", "type": "术语", "decision": "admit", "section": "ch01-s01", "quote": "L13「石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的」"}, {"id": "ch01-s02-u01", "name": "口语（语言）", "type": "术语", "decision": "admit", "section": "ch01-s02", "quote": "L19「口语的起源并不明确」"}, {"id": "ch01-s02-u02", "name": "语言源于肢体动作说", "type": "观念", "decision": "admit", "section": "ch01-s02", "quote": "L19「一些学者认为语言起源于肢体动作」"}, {"id": "ch01-s02-u03", "name": "音标符号", "type": "术语", "decision": "admit", "section": "ch01-s02", "quote": "L19「将最早的音标符号置入相同的思考模式」"}, {"id": "ch01-s02-u04", "name": "符号系统", "type": "术语", "decision": "admit", "section": "ch01-s02", "quote": "L19「不仅将其视作后来出现的符号系统的先驱」"}, {"id": "ch01-s02-u05", "name": "传达意义的图片", "type": "作品", "decision": "admit", "section": "ch01-s02", "quote": "L21「用来传达意义的图片为书写系统铺平了道路」"}, {"id": "ch01-s02-u06", "name": "书写系统", "type": "术语", "decision": "admit", "section": "ch01-s02", "quote": "L21「后者将意义分解为独立的元素」"}, {"id": "ch01-s02-u07", "name": "书写系统的独立起源", "type": "事件", "decision": "admit", "section": "ch01-s02", "quote": "L23「书写系统的第一批例证在石器时代之后独立地出现在世界各地」"}, {"id": "ch01-s03-u01", "name": "克里斯托弗·斯特林格（Christopher Stringer）", "type": "人物", "decision": "admit", "section": "ch01-s03", "quote": "L27「克里斯托弗·斯特林格(Christopher Stringer)的“走出非洲”」"}, {"id": "ch01-s03-u02", "name": "「走出非洲」理论", "type": "观念", "decision": "admit", "section": "ch01-s03", "quote": "L27「“走出非洲”(Out ofAfrica）理论得到了最广泛的支持」"}, {"id": "ch01-s03-u03", "name": "米尔福德·沃尔波夫（Milford Wolpoff）", "type": "人物", "decision": "admit", "section": "ch01-s03", "quote": "L27「米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论宣称」"}, {"id": "ch01-s03-u04", "name": "人类多地区独立进化说", "type": "观念", "decision": "admit", "section": "ch01-s03", "quote": "L27「人类在世界各地相互独立地由早期物种进化而来」"}, {"id": "ch01-s03-u05", "name": "DNA 样本比较研究", "type": "事件", "decision": "admit", "section": "ch01-s03", "quote": "L27「研究人员用澳大利亚和美拉尼西亚土著人的DNA样本比较」"}, {"id": "ch01-s03-u06", "name": "文化发展理论", "type": "术语", "decision": "admit", "section": "ch01-s03", "quote": "L29「在用文化发展理论来系统解释如工具制造、语言、艺术和写作的出现时」"}, {"id": "ch01-s03-u07", "name": "交易系统", "type": "术语", "decision": "admit", "section": "ch01-s03", "quote": "L29「这些进展最终都与使得各方获益的交易系统的发展伴生」"}, {"id": "ch01-s04-u01", "name": "工具", "type": "术语", "decision": "admit", "section": "ch01-s04", "quote": "L33「它们是对人类身体的延伸或弥补」"}, {"id": "ch01-s04-u02", "name": "奥杜韦文化（Oldowan）", "type": "文化", "decision": "admit", "section": "ch01-s04", "quote": "L35「被考古学家称为奥杜韦文化(Oldowan)」"}, {"id": "ch01-s04-u03", "name": "路易斯·利基（Louis Leakey）", "type": "人物", "decision": "admit", "section": "ch01-s04", "quote": "L35「考古学家路易斯·利基（LouisLeakey）于20世纪30年代发现第一批这种类型的工具」"}, {"id": "ch01-s04-u04", "name": "奥杜韦峡谷", "type": "地点", "decision": "admit", "section": "ch01-s04", "quote": "L35「坦桑尼亚的奥杜韦峡谷」"}, {"id": "ch01-s04-u05", "name": "阿舍利文化（Acheulean）", "type": "文化", "decision": "admit", "section": "ch01-s04", "quote": "L39「奥杜韦工具之后的新式工具属于阿舍利工具」"}, {"id": "ch01-s04-u06", "name": "手斧", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L39「以心形、锥形、卵形等形状划分的几种类型的手斧」"}, {"id": "ch01-s04-u07", "name": "两面器", "type": "术语", "decision": "admit", "section": "ch01-s04", "quote": "L41「人们用两面器这个名称来描绘其特征」"}, {"id": "ch01-s04-u08", "name": "马雷克·科恩（Marek Kohn）", "type": "人物", "decision": "admit", "section": "ch01-s04", "quote": "L43「马雷克·科恩(Marek Kohn)和史蒂芬·米森(StevenMithen)则认为许多手斧可能具有象征性的目的」"}, {"id": "ch01-s04-u09", "name": "史蒂芬·米森（Steven Mithen）", "type": "人物", "decision": "admit", "section": "ch01-s04", "quote": "L43「科恩和米森也声称一些斧头在实际使用时不是太大就是太小」"}, {"id": "ch01-s04-u10", "name": "手斧象征性用途说", "type": "观念", "decision": "admit", "section": "ch01-s04", "quote": "L43「许多手斧可能具有象征性的目的」"}, {"id": "ch01-s04-u11", "name": "莫斯特文化（Mousterian，Mode 3）", "type": "文化", "decision": "admit", "section": "ch01-s04", "quote": "L55「“Mode3”，亦即莫斯特（Mousterian）类型」"}, {"id": "ch01-s04-u12", "name": "勒瓦卢瓦技术（Levallois technique）", "type": "工序", "decision": "admit", "section": "ch01-s04", "quote": "L55「被称为勒瓦卢瓦技术（Levallois technique）的复杂工序」"}, {"id": "ch01-s04-u13", "name": "穴居人", "type": "术语", "decision": "pending", "section": "ch01-s04", "quote": "L55「穴居人是现代人或智人的一个亚种群」"}, {"id": "ch01-s04-u14", "name": "智人", "type": "术语", "decision": "pending", "section": "ch01-s04", "quote": "L55「现代人的祖先智人起源于约200,000年前」"}, {"id": "ch01-s04-u15", "name": "奥瑞纳文化（Aurignacian，Mode 4）", "type": "文化", "decision": "admit", "section": "ch01-s04", "quote": "L57「欧洲和西南亚的奥瑞纳（Aurignacian）文化有关」"}, {"id": "ch01-s04-u16", "name": "身体装饰（项链、手镯、象牙珠）", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L57「项链和其他装饰物的创造为工具制造引入了新的元素—身体装饰」"}, {"id": "ch01-s04-u17", "name": "细石器（Mode 5）", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L59「智人还发明了“Mode 5”工具，即一种细石器」"}, {"id": "ch01-s04-u18", "name": "复合式工具", "type": "术语", "decision": "admit", "section": "ch01-s04", "quote": "L59「矛和箭头被认为是复合式工具」"}, {"id": "ch01-s04-u19", "name": "候姆皋弓（Holmgaard bow）", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L59「现存最古老完好的弓是来自丹麦的候姆皋弓(Holmgaardbow）」"}, {"id": "ch01-s04-u20", "name": "独木舟", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L59「第一艘船由空心树干制成的独木舟也出现于这一时期」"}, {"id": "ch01-s04-u21", "name": "克里斯蒂安·尤尔根森·托姆森（Jurgensen Thomsen）", "type": "人物", "decision": "admit", "section": "ch01-s04", "quote": "L61「丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen，1788—1865年）」"}, {"id": "ch01-s04-u22", "name": "丹尼尔·威尔逊（Daniel Wilson）", "type": "人物", "decision": "admit", "section": "ch01-s04", "quote": "L61「考古学家丹尼尔·威尔逊(Daniel Wilson,1816—1892年)」"}, {"id": "ch01-s04-u23", "name": "威尔逊 1851 年专著", "type": "出版物", "decision": "admit", "section": "ch01-s04", "quote": "L61「并于1851年发表了一本专著」"}, {"id": "ch01-s04-u24", "name": "旧石器时代", "type": "术语", "decision": "admit", "section": "ch01-s04", "quote": "L63「旧石器时代从200万年前一直延伸到公元前10000年」"}, {"id": "ch01-s04-u25", "name": "新石器时代", "type": "术语", "decision": "admit", "section": "ch01-s04", "quote": "L63「新石器时代为公元前7000年到公元前2300年」"}, {"id": "ch01-s04-u26", "name": "从游牧到定居的转变", "type": "事件", "decision": "admit", "section": "ch01-s04", "quote": "L69「它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期」"}, {"id": "ch01-s04-u27", "name": "兰代尔斧（绿岩斧）", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L71「绿岩为兰代尔斧子制造提供原材料」"}, {"id": "ch01-s04-u28", "name": "扁斧", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L71「扁斧是带有横向石片的斧子」"}, {"id": "ch01-s04-u29", "name": "镰刀", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L73「镰刀作为一种用来割草或谷物的弯刀片工具」"}, {"id": "ch01-s04-u30", "name": "绳文陶罐（陶器）", "type": "作品", "decision": "admit", "section": "ch01-s04", "quote": "L78「陶罐作为一种满足人类需求的新型器物」"}, {"id": "ch01-s04-u31", "name": "绳文文化（Jomon）", "type": "文化", "decision": "admit", "section": "ch01-s04", "quote": "L78「还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关」"}, {"id": "ch01-s05-u01", "name": "岩石艺术（岩画与石刻）", "type": "术语", "decision": "admit", "section": "ch01-s05", "quote": "L82「关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议」"}, {"id": "ch01-s05-u02", "name": "礼堂洞穴石刻（Auditorium Cave）", "type": "作品", "decision": "admit", "section": "ch01-s05", "quote": "L82「最古老的岩石文化是中央邦礼堂洞穴(Auditorium Cave state of Madhya Pradesh)的石刻」"}, {"id": "ch01-s05-u03", "name": "欧莱里石刻（Olary）", "type": "作品", "decision": "admit", "section": "ch01-s05", "quote": "L82「在澳大利亚南部欧莱里（Olary）地区发现的石刻」"}, {"id": "ch01-s05-u04", "name": "阿纳姆地岩石艺术（AmhemLand）", "type": "作品", "decision": "admit", "section": "ch01-s05", "quote": "L82「澳大利亚北部阿纳姆地（AmhemLand）的岩石艺术尤其丰富」"}, {"id": "ch01-s05-u05", "name": "拉斯科岩画（Lascaux）", "type": "作品", "decision": "admit", "section": "ch01-s05", "quote": "L84「拉斯科(Lascaux)、哥姆洞穴（Font-de-Gaume)」"}, {"id": "ch01-s05-u06", "name": "阿尔塔米拉岩画（Altamira）", "type": "作品", "decision": "admit", "section": "ch01-s05", "quote": "L84「西班牙北部的阿尔塔米拉(Altamira)及卡斯蒂约(El Castillo）」"}, {"id": "ch01-s05-u07", "name": "洞穴绘画的魔力说", "type": "观念", "decision": "admit", "section": "ch01-s05", "quote": "L86「能对狩猎结果产生有利影响的魔力」"}, {"id": "ch01-s05-u08", "name": "洞穴绘画的宗教意义说", "type": "观念", "decision": "admit", "section": "ch01-s05", "quote": "L86「基于洞穴被用作朝拜场所而预设的宗教意义」"}, {"id": "ch01-s05-u09", "name": "狩猎观察描述说", "type": "观念", "decision": "admit", "section": "ch01-s05", "quote": "L86「最近研究者还是更倾向于将这些绘画诠释为对狩猎者实际观察的描述」"}], "edges": [{"s": "ch01-s01-u02", "t": "ch01-s01-u03", "p": "part_of", "tip": "part_of<br>L9「将工具制造和其后引发了工业革命的活动视为设计的载体形式」"}, {"s": "ch01-s01-u09", "t": "ch01-s01-u10", "p": "author_of", "tip": "author_of<br>L13「刘易斯·芒福德在《人类进化过程》(The Transformations of Man)—书中」"}, {"s": "ch01-s01-u13", "t": "ch01-s01-u08", "p": "（谓词缺口）", "tip": "谓词缺口<br>L13「石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的」"}, {"s": "ch01-s01-u08", "t": "ch01-s01-u11", "p": "disambiguates", "tip": "disambiguates<br>L13「将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离」"}, {"s": "ch01-s02-u06", "t": "ch01-s02-u05", "p": "derived_from", "tip": "derived_from<br>L21「用来传达意义的图片为书写系统铺平了道路」"}, {"s": "ch01-s02-u03", "t": "ch01-s02-u04", "p": "predecessor_of", "tip": "predecessor_of<br>L19「不仅将其视作后来出现的符号系统的先驱」"}, {"s": "ch01-s03-u01", "t": "ch01-s03-u02", "p": "author_of", "tip": "author_of<br>L27「克里斯托弗·斯特林格(Christopher Stringer)的“走出非洲”」"}, {"s": "ch01-s03-u03", "t": "ch01-s03-u04", "p": "author_of", "tip": "author_of<br>L27「米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论宣称」"}, {"s": "ch01-s03-u04", "t": "ch01-s03-u02", "p": "challenges_claim", "tip": "challenges_claim<br>L27「与之对抗的理论宣称，人类在世界各地相互独立地由早期物种进化而来」"}, {"s": "ch01-s04-u02", "t": "ch01-s04-u04", "p": "（谓词缺口）", "tip": "谓词缺口<br>L35「该文化得名于坦桑尼亚的奥杜韦峡谷」"}, {"s": "ch01-s04-u05", "t": "ch01-s04-u02", "p": "successor_of", "tip": "successor_of<br>L39「奥杜韦工具之后的新式工具属于阿舍利工具」"}, {"s": "ch01-s04-u06", "t": "ch01-s04-u05", "p": "part_of", "tip": "part_of<br>L39「以心形、锥形、卵形等形状划分的几种类型的手斧」"}, {"s": "ch01-s04-u08", "t": "ch01-s04-u10", "p": "supports_claim", "tip": "supports_claim<br>L43「马雷克·科恩(Marek Kohn)和史蒂芬·米森(StevenMithen)则认为许多手斧可能具有象征性的目的」"}, {"s": "ch01-s04-u09", "t": "ch01-s04-u10", "p": "supports_claim", "tip": "supports_claim<br>L43「科恩和米森也声称一些斧头在实际使用时不是太大就是太小」"}, {"s": "ch01-s04-u11", "t": "ch01-s04-u12", "p": "uses_procedure", "tip": "uses_procedure<br>L55「被称为勒瓦卢瓦技术（Levallois technique）的复杂工序」"}, {"s": "ch01-s04-u11", "t": "ch01-s04-u05", "p": "derived_from", "tip": "derived_from<br>L55「由阿舍利石器演变而来」"}, {"s": "ch01-s04-u16", "t": "ch01-s04-u14", "p": "created_by", "tip": "created_by<br>L57「智人还制造了项链、手镯和象牙珠」"}, {"s": "ch01-s04-u17", "t": "ch01-s04-u14", "p": "created_by", "tip": "created_by<br>L59「智人还发明了“Mode 5”工具，即一种细石器」"}, {"s": "ch01-s04-u22", "t": "ch01-s04-u23", "p": "author_of", "tip": "author_of<br>L61「并于1851年发表了一本专著」"}, {"s": "ch01-s04-u28", "t": "ch01-s04-u18", "p": "instantiates", "tip": "instantiates<br>L71「新时期时代典型的扁斧是复合型工具」"}, {"s": "ch01-s04-u29", "t": "ch01-s04-u18", "p": "instantiates", "tip": "instantiates<br>L73「第一批镰刀是复合型工具」"}, {"s": "ch01-s04-u31", "t": "ch01-s04-u30", "p": "exemplified_by", "tip": "exemplified_by<br>L78「这些样本被普遍认为是世界上最古老的陶器之一」"}, {"s": "ch01-s05-u02", "t": "ch01-s05-u05", "p": "predecessor_of", "tip": "predecessor_of<br>L84「这些地方的图画要比之前提到的其他地方的图画年代近得多」"}, {"s": "ch01-s05-u09", "t": "ch01-s05-u07", "p": "challenges_claim", "tip": "challenges_claim<br>L86「近几年否定了早期的几个设想比如能对狩猎结果产生有利影响的魔力」"}, {"s": "ch01-s05-u09", "t": "ch01-s05-u08", "p": "challenges_claim", "tip": "challenges_claim<br>L86「或是基于洞穴被用作朝拜场所而预设的宗教意义」"}], "colors": {"人物": "#c2410c", "家族": "#a16207", "机构": "#0f766e", "政治主体": "#b91c1c", "文明": "#7c3aed", "文化": "#6d28d9", "地点": "#0369a1", "建筑": "#0e7490", "作品": "#15803d", "出版物": "#4d7c0f", "档案": "#78716c", "术语": "#1d4ed8", "观念": "#9333ea", "事件": "#be123c", "工序": "#a16207"}};
+const svg=document.getElementById('cv'), tip=document.getElementById('tip');
+const lg=document.getElementById('lg');
+const types=[...new Set(DATA.nodes.map(n=>n.type))];
+const color={};
+DATA.colors && Object.entries(DATA.colors).forEach(([k,v])=>color[k]=v);
+lg.innerHTML=types.map(t=>`<span><i class="dot" style="background:${color[t]||'#78716c'}"></i>${t} ${DATA.nodes.filter(n=>n.type===t).length}</span>`).join('');
+const W=1000,H=640,cx=W/2,cy=H/2;
+// 圆环布局：按类型分扇区，避免层级推断（不按语义聚类）
+const byType={};
+DATA.nodes.forEach(n=>(byType[n.type]=byType[n.type]||[]).push(n));
+let ang=0, pos={};
+const total=DATA.nodes.length||1;
+types.forEach((t,i)=>{
+  const arr=byType[t];
+  arr.forEach((n,j)=>{
+    const a=ang + (j+0.5)/arr.length*(2*Math.PI/types.length);
+    const r=150+((i%3)*55)+ (j%4)*22;
+    pos[n.id]={x:cx+Math.cos(a)*r*1.45,y:cy+Math.sin(a)*r};
+  });
+  ang += 2*Math.PI/types.length;
+});
+const gE=document.createElementNS('http://www.w3.org/2000/svg','g');
+const gN=document.createElementNS('http://www.w3.org/2000/svg','g');
+svg.appendChild(gE);svg.appendChild(gN);
+DATA.edges.forEach(e=>{
+  const a=pos[e.s], b=pos[e.t]; if(!a||!b) return;
+  const l=document.createElementNS('http://www.w3.org/2000/svg','line');
+  l.setAttribute('x1',a.x);l.setAttribute('y1',a.y);l.setAttribute('x2',b.x);l.setAttribute('y2',b.y);
+  l.setAttribute('stroke','#d6d3d1');l.setAttribute('stroke-width','1');
+  l.dataset.s=e.s;l.dataset.t=e.t;
+  l.addEventListener('mousemove',ev=>show(ev,e.tip));l.addEventListener('mouseleave',hide);
+  gE.appendChild(l);
+});
+DATA.nodes.forEach(n=>{
+  const p=pos[n.id]; if(!p) return;
+  const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  c.setAttribute('cx',p.x);c.setAttribute('cy',p.y);c.setAttribute('r',7);
+  c.setAttribute('fill',color[n.type]||'#78716c');c.setAttribute('stroke','#fff');c.setAttribute('stroke-width','1.6');
+  c.style.cursor='pointer';
+  c.addEventListener('mousemove',ev=>show(ev,`<b>${n.name}</b><br>${n.type}｜${n.decision}<br>${n.quote||''}`));
+  c.addEventListener('mouseleave',hide);
+  c.addEventListener('click',()=>{
+    [...gE.children].forEach(l=>{
+      const hit=l.dataset.s===n.id||l.dataset.t===n.id;
+      l.setAttribute('stroke',hit?'#1c1917':'#e7e5e4');l.setAttribute('stroke-width',hit?'1.8':'1');
+    });
+  });
+  gN.appendChild(c);
+});
+function show(ev,html){tip.innerHTML=html;tip.style.opacity=1;
+  tip.style.left=Math.min(ev.clientX+12,innerWidth-360)+'px';tip.style.top=(ev.clientY+14)+'px';}
+function hide(){tip.style.opacity=0;}
+</script></body></html>

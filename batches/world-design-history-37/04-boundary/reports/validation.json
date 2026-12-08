@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-07 20:35:34",
+  "status": "PASS",
+  "source_refs": {
+    "total": 444,
+    "reproduced": 444,
+    "with_key_value": 310,
+    "per_file": {
+      "type-boundary-review.json": 91,
+      "threshold-audit.json": 35,
+      "BOUNDARY-POOLS.json": 91,
+      "DISCOVERY-STATE.json": 30,
+      "CHAPTER-COVERAGE.json": 194,
+      "closure.json": 3,
+      "run-status.json": 0
+    }
+  },
+  "anchors_checked": 42,
+  "threshold_rows_checked": 8,
+  "pool_entries_checked": 34,
+  "adjacent_pairs_checked": 5,
+  "chapter_rows_checked": 85,
+  "files_scanned": 43,
+  "recomputed_real_counts": {
+    "catalog_rows": 63,
+    "catalog_admit": 56,
+    "catalog_pending": 4,
+    "catalog_reject": 3,
+    "relation_candidates": 11,
+    "figure_rows": 527,
+    "figure_kinds": {
+      "image": 161,
+      "caption": 366
+    },
+    "segments": 339,
+    "documents": 20,
+    "units": 56,
+    "registered_types": 15,
+    "used_types": 11,
+    "step3_proposals": 10,
+    "step3_applied": 0,
+    "step3_apply_allowed": 0,
+    "chapter_pdf_count": 45,
+    "book_root": null,
+    "adbook_toc_lines": 97,
+    "adbook_toc_entries": 85,
+    "adbook_stage": "step-1-type-adaptation",
+    "adbook_no_units": true,
+    "unused_types": [
+      "家族",
+      "政治主体",
+      "文明",
+      "档案"
+    ],
+    "null_id_used": [
+      "工序",
+      "建筑",
+      "文化",
+      "观念"
+    ],
+    "p4_questions": [
+      "一次性、有起止时间与参与者",
+      "可下定义，指向一个具体词",
+      "可指认到单个自然人，且来源有实质陈述",
+      "可说「在……之内」",
+      "可重复、有角色与步骤",
+      "弥散共享的实践／形态／传统／运动，无固定组织边界",
+      "成员资格由章程／职务／加入程序决定，不行使公共权力",
+      "经刊行、具书目身份",
+      "被制作、可移动、可观看／触摸",
+      "被建造、不可移动、可进入",
+      "需一个以上术语才能说清的思想整体"
+    ],
+    "p4_match": 56,
+    "p4_admit": 56,
+    "p4_type_match": 11,
+    "predicate_groups": 8,
+    "predicate_rows": {
+      "任建筑师兼总监": {
+        "count": 1,
+        "distinct_source_groups": 1
+      },
+      "任总设计师": {
+        "count": 1,
+        "distinct_source_groups": 1
+      },
+      "共同创办": {
+        "count": 2,
+        "distinct_source_groups": 1
+      },
+      "设计": {
+        "count": 3,
+        "distinct_source_groups": 3
+      },
+      "创作": {
+        "count": 1,
+        "distinct_source_groups": 1
+      },
+      "创作（图注署名）": {
+        "count": 1,
+        "distinct_source_groups": 1
+      },
+      "用作该期封面": {
+        "count": 1,
+        "distinct_source_groups": 1
+      },
+      "用作该刊封面": {
+        "count": 1,
+        "distinct_source_groups": 1
+      }
+    },
+    "reassessment": [
+      "设计"
+    ]
+  },
+  "errors": [],
+  "warnings": [],
+  "not_checked": [
+    "类型边界的语义判定（P4 单一区分问题由 Agent 裁决）",
+    "11 条候选关系的端点、方向与是否成立",
+    "161 条图像引用是否真能对应到原 PDF 的图版",
+    "56 张卡的类型归属与准入是否正确",
+    "Topic/Theme/Dimension/Domain 的研究问题与共现稳定性",
+    "用户身份与授权真实性"
+  ],
+  "note": "机械 PASS 只说明产出可溯源、计数可重算、状态诚实；不等于语义正确或知识成立。"
+}

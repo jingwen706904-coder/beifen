@@ -1,0 +1,250 @@
+{
+  "generated_at": "2026-12-07 19:43:27",
+  "note": "缺口只入池、不删除、不自动晋升；引擎不裁决。本池来自 selftest 语料回读，不计入正式运行的门槛统计。",
+  "pools": [
+    {
+      "gap_kind": "unregistered_fields",
+      "threshold": "手册 8.5 L536：字段缺口进候选池，攒够 ≥5 个对象再转正",
+      "status": "in_pool",
+      "count": 0,
+      "items": []
+    },
+    {
+      "gap_kind": "unmapped_types",
+      "threshold": "手册 8.5 L535：先入 Other 池，攒够同类再涌现；不得为单个案例新增",
+      "status": "in_pool",
+      "count": 6,
+      "items": [
+        {
+          "type_at_system": "archive @ info-ku-8",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-archive-L3333-4672",
+            "ex-02-archive-L4686-4855"
+          ]
+        },
+        {
+          "type_at_system": "archive @ kds-15",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-archive-L3333-4672",
+            "ex-02-archive-L4686-4855"
+          ]
+        },
+        {
+          "type_at_system": "archive @ wf-v4.0-8",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-archive-L3333-4672",
+            "ex-02-archive-L4686-4855"
+          ]
+        },
+        {
+          "type_at_system": "family @ info-ku-8",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-family-L1003-1123",
+            "ex-02-family-L1137-1248"
+          ]
+        },
+        {
+          "type_at_system": "family @ wf-v4.0-8",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-family-L1003-1123",
+            "ex-02-family-L1137-1248"
+          ]
+        },
+        {
+          "type_at_system": "procedure @ kds-15",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-procedure-L5244-5541",
+            "ex-02-procedure-L5555-5693"
+          ]
+        }
+      ]
+    },
+    {
+      "gap_kind": "predicate_gaps",
+      "threshold": "手册 8.5 L537：攒够 ≥5 条或跨 3 来源再评估",
+      "status": "in_pool",
+      "count": 18,
+      "items": [
+        {
+          "predicate": "acquired_by",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-02-work-L3038-3316"
+          ]
+        },
+        {
+          "predicate": "advised_by",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-person-L35-558",
+            "ex-01-person-L35-558"
+          ]
+        },
+        {
+          "predicate": "disputed_with",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-institution-L1265-1476"
+          ]
+        },
+        {
+          "predicate": "educated_at",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-person-L35-558"
+          ]
+        },
+        {
+          "predicate": "employed_by",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-02-person-L572-986"
+          ]
+        },
+        {
+          "predicate": "friend_of",
+          "unit_count": 6,
+          "unit_ids": [
+            "ex-01-person-L35-558",
+            "ex-01-person-L35-558",
+            "ex-01-person-L35-558",
+            "ex-02-person-L572-986",
+            "ex-02-person-L572-986",
+            "ex-02-person-L572-986"
+          ]
+        },
+        {
+          "predicate": "has_participant",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-event-L5710-5805"
+          ]
+        },
+        {
+          "predicate": "held_by",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-02-work-L3038-3316"
+          ]
+        },
+        {
+          "predicate": "holder_of",
+          "unit_count": 7,
+          "unit_ids": [
+            "ex-02-institution-L1490-1638",
+            "ex-02-institution-L1490-1638",
+            "ex-02-institution-L1490-1638",
+            "ex-02-institution-L1490-1638",
+            "ex-02-institution-L1490-1638",
+            "ex-02-institution-L1490-1638",
+            "ex-02-institution-L1490-1638"
+          ]
+        },
+        {
+          "predicate": "installed_at",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-work-L2743-3024",
+            "ex-02-work-L3038-3316"
+          ]
+        },
+        {
+          "predicate": "owned_by",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-archive-L3333-4672"
+          ]
+        },
+        {
+          "predicate": "participated_in",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-institution-L1265-1476"
+          ]
+        },
+        {
+          "predicate": "patronized_by",
+          "unit_count": 4,
+          "unit_ids": [
+            "ex-02-person-L572-986",
+            "ex-02-person-L572-986",
+            "ex-02-person-L572-986",
+            "ex-01-work-L2743-3024"
+          ]
+        },
+        {
+          "predicate": "privilege_granted_by",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-institution-L1265-1476",
+            "ex-01-institution-L1265-1476"
+          ]
+        },
+        {
+          "predicate": "site_of_manifestation",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-place-L1655-2354",
+            "ex-02-place-L2368-2726"
+          ]
+        },
+        {
+          "predicate": "spouse_of",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-person-L35-558"
+          ]
+        },
+        {
+          "predicate": "supplied_by",
+          "unit_count": 1,
+          "unit_ids": [
+            "ex-01-work-L2743-3024"
+          ]
+        },
+        {
+          "predicate": "trained_by",
+          "unit_count": 2,
+          "unit_ids": [
+            "ex-01-person-L35-558",
+            "ex-02-person-L572-986"
+          ]
+        }
+      ]
+    },
+    {
+      "gap_kind": "unclassifiable_objects",
+      "threshold": "手册 8.5 L535：先入 Other 池，攒够同类再涌现；不得为单个案例新增",
+      "status": "in_pool",
+      "count": 0,
+      "items": []
+    },
+    {
+      "gap_kind": "missing_evidence",
+      "threshold": "有值必有出处；缺失即 FAIL，不进池",
+      "status": "in_pool",
+      "count": 0,
+      "items": [],
+      "note": "由 validate_units.py 逐条校验；此处不预填。"
+    },
+    {
+      "gap_kind": "figure_field_observations",
+      "threshold": "四套体系均未把示例图列为独立类型；若反复出现结构性需求再入池审查",
+      "status": "in_pool",
+      "count": 140,
+      "items": [
+        {
+          "note": "来源中观测到的图号/图注/image_assets 字样总条数；逐条原文见各卡 layers.evidence.figure_observations"
+        }
+      ],
+      "controlled_predicate_count": 67,
+      "legacy_predicate_count": 6
+    }
+  ]
+}

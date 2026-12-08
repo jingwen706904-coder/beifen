@@ -1,0 +1,219 @@
+{
+  "section": "三、阿兹特克与欧洲复古",
+  "range": "ADB04:155-224",
+  "units": [
+    {
+      "slug": "lydia-bush-brown",
+      "type": "人物",
+      "title": "莉迪亚·布希－布朗",
+      "name_en": "Lydia Bush-Brown Head",
+      "desc_zh": "美国艺术家、设计师（1887—1984）。1926 年创作一件丝质壁饰，现藏于史密森学院民族设计博物馆；该壁饰是原文讨论美洲印第安艺术风格影响时所配的图例。",
+      "desc_en": "An American artist and designer (1887–1984) who made a silk wall hanging in 1926, now in the Smithsonian Institution's National Museum of Design; the piece illustrates the original text's discussion of American Indian influence.",
+      "desc_cite": [
+        {"line": 159, "contains": "美国艺术家、设计师"},
+        {"line": 159, "contains": "创作的壁饰，丝质"},
+        {"line": 159, "contains": "现藏于史密森学院民族设计博物馆"}
+      ],
+      "body": [
+        {"field": "身份", "text": "美国艺术家、设计师。", "cites": [{"line": 159, "contains": "美国艺术家、设计师"}]},
+        {"field": "作品与收藏", "text": "1926 年创作的壁饰为丝质，现藏于史密森学院民族设计博物馆。", "cites": [{"line": 159, "contains": "创作的壁饰，丝质"}, {"line": 159, "contains": "现藏于史密森学院民族设计博物馆"}]},
+        {"field": "在本文中的位置", "text": "该壁饰是原文在「美洲印第安艺术风格的影响」一语之后配用的图例，属南美及美洲传统艺术影响欧洲的例证。", "cites": [{"line": 157, "contains": "美洲印第安艺术风格的影响"}]}
+      ]
+    },
+    {
+      "slug": "chichen-itza-temple-ruins",
+      "type": "建筑",
+      "title": "奇钦伊察古代神庙遗址（图注作「金字塔」）",
+      "name_en": "Temple Ruins at Chichen Itza",
+      "desc_zh": "位于墨西哥尤卡坦奇钦伊察的古代神庙遗址，约建于公元 800 年。原文将其归入中美及拉美地区的古典原始艺术遗存，认为这类遗存对 20 世纪初期的装饰艺术风潮有很大影响，是这股风潮的重要构成部分之一。",
+      "desc_en": "Ancient temple ruins at Chichen Itza in Yucatan, Mexico, built around 800 CE; the text counts such classical indigenous remains of Central and Latin America as an important component of the early 20th-century Art Deco current and a major influence on it.",
+      "desc_cite": [
+        {"line": 166, "contains": "墨西哥尤卡坦奇钦伊察"},
+        {"line": 166, "contains": "古代神庙遗址"},
+        {"line": 166, "contains": "装饰艺术风潮也有很大影响"}
+      ],
+      "body": [
+        {"field": "地点", "text": "位于墨西哥尤卡坦的奇钦伊察。", "cites": [{"line": 166, "contains": "墨西哥尤卡坦奇钦伊察"}]},
+        {"field": "年代", "text": "约建于公元 800 年。", "cites": [{"line": 166, "contains": "约建于公元 800 年"}]},
+        {"field": "性质", "text": "为古代神庙遗址，属中美及拉美地区的古典原始艺术遗存。", "cites": [{"line": 166, "contains": "古代神庙遗址"}, {"line": 166, "contains": "中美及拉美地区的古典原始艺术遗存"}]},
+        {"field": "在本文中的作用", "text": "被视为装饰艺术风潮的重要构成部分之一，对 20 世纪初期的装饰艺术风潮有很大影响。", "cites": [{"line": 166, "contains": "是其重要构成部分之一"}]}
+      ]
+    },
+    {
+      "slug": "aztec-palace",
+      "type": "建筑",
+      "title": "阿兹特克宫",
+      "name_en": "Aztec Palace",
+      "desc_zh": "1889 年法国巴黎世界博览会期间墨西哥馆的主体建筑。原文将其与阿兹特克地区的遗留建筑并举，视为激发欧美艺术家想象力的触发点之一；原文未交代其材料、规模与存续情况。",
+      "desc_en": "The main building of the Mexican pavilion at the 1889 world's fair in Paris. The text sets it alongside surviving Aztec-era buildings as a trigger for the European and American artistic imagination, and says nothing about its materials, size or later fate.",
+      "desc_cite": [
+        {"line": 175, "contains": "阿兹特克宫"},
+        {"line": 176, "contains": "1889年法国巴黎世博会期间墨西哥馆的主体建筑"}
+      ],
+      "body": [
+        {"field": "定位与年代", "text": "1889 年法国巴黎世界博览会期间，作为墨西哥馆的主体建筑出现。", "cites": [{"line": 176, "contains": "1889年法国巴黎世博会期间墨西哥馆的主体建筑"}]},
+        {"field": "在本文中的作用", "text": "原文将墨西哥与失落已久的阿兹特克地区遗留建筑并提，认为它们都为欧美艺术家提供了激发想象力的触发点。", "cites": [{"line": 190, "contains": "都为欧美艺术家提供了激发想象力的触发点"}]},
+        {"field": "存疑点", "text": "原文只有两行说明，未提及建筑材料、尺寸与是否留存，也未说明其为永久建筑还是博览会期间的临时展馆。", "cites": [{"line": 176, "contains": "墨西哥馆的主体建筑"}]}
+      ]
+    },
+    {
+      "slug": "maya-temple-replica",
+      "type": "建筑",
+      "title": "玛雅神庙（复制品）",
+      "name_en": "Maya Temple (Replica)",
+      "desc_zh": "1893 年美国芝加哥博览会上出现的一座玛雅时代神庙复制品，由美国建筑师汤普森（Edward Herbert Thompson，1857—1935）设计。主体由石料铸造而成，整体多显粗糙，局部细节及立面装饰却十分考究、细致。",
+      "desc_en": "A replica of a Maya-period temple shown at the 1893 Chicago exposition, designed by the American architect Edward Herbert Thompson (1857–1935). Its main body was cast in stone and reads as rough overall, yet its details and façade ornament are carefully and finely handled.",
+      "desc_cite": [
+        {"line": 183, "contains": "玛雅神庙"},
+        {"line": 187, "contains": "1893年美国芝加哥博览会上出现的一座玛雅时代神庙复制品"},
+        {"line": 187, "contains": "主体由石料铸造而成"}
+      ],
+      "body": [
+        {"field": "场合", "text": "出现于 1893 年美国芝加哥博览会。", "cites": [{"line": 187, "contains": "1893年美国芝加哥博览会上出现"}]},
+        {"field": "设计者", "text": "由美国建筑师汤普森（Edward Herbert Thompson，1857—1935）设计。", "cites": [{"line": 187, "contains": "由美国建筑师汤普森"}]},
+        {"field": "材料与工艺", "text": "主体由石料铸造而成，并且多显粗糙。", "cites": [{"line": 187, "contains": "主体由石料铸造而成"}]},
+        {"field": "装饰特征", "text": "局部细节及立面装饰却十分考究、细致，与主体的粗糙感形成对照。", "cites": [{"line": 187, "contains": "局部细节及立面装饰却十分考究、细致"}]}
+      ]
+    },
+    {
+      "slug": "colonial-art-exhibition-1920s",
+      "type": "事件",
+      "title": "20 世纪 20 年代法国殖民地艺术品展览",
+      "name_en": "French Colonial Art Exhibition, 1920s",
+      "desc_zh": "20 世纪 20 年代法国专门举办的一场殖民地艺术品展览。原文未给出确切年份与正式名称，只说明其各种装饰图案和遥远地区的动植物为欧陆设计师的装饰设计提供了广阔的灵感源泉。",
+      "desc_en": "A colonial art exhibition held specially in France in the 1920s; the text gives neither an exact year nor an official title, only that its decorative motifs and the animals and plants of distant regions gave continental designers a broad source of inspiration.",
+      "desc_cite": [
+        {"line": 190, "contains": "法国甚至还专门举办了一场殖民地艺术品展览"},
+        {"line": 190, "contains": "各种各样的装饰图案和遥远地区的动植物"}
+      ],
+      "body": [
+        {"field": "举办信息", "text": "20 世纪 20 年代，法国专门举办了一场殖民地艺术品展览。", "cites": [{"line": 190, "contains": "法国甚至还专门举办了一场殖民地艺术品展览"}]},
+        {"field": "内容与作用", "text": "展览中的各种装饰图案以及遥远地区的动植物，为欧陆设计师的装饰设计提供了广阔的灵感源泉。", "cites": [{"line": 190, "contains": "各种各样的装饰图案和遥远地区的动植物"}]},
+        {"field": "背景", "text": "原文将这类活动置于殖民地化趋势之下：殖民地的经济和市场对因战争而处于困境的欧洲国家起着重要作用，殖民地传统文化也为欧美装饰艺术运动提供了更多空间。", "cites": [{"line": 190, "contains": "殖民地的经济和市场对因战争而处于困境的欧洲国家起着重要作用"}, {"line": 190, "contains": "也为欧美装饰艺术运动提供了更多的空间"}]}
+      ]
+    },
+    {
+      "slug": "international-colonial-exposition-1930s",
+      "type": "事件",
+      "title": "国际殖民地艺术品博览会（30 年代巴黎）",
+      "name_en": "International Colonial Art Exposition, Paris, 1930s",
+      "desc_zh": "20 世纪 30 年代在巴黎再次举办的国际殖民地艺术品博览会。原文称这次规模更大，参观者约达三百万人次。",
+      "desc_en": "An international colonial art exposition held again in Paris in the 1930s; according to the text it was larger than the earlier exhibition, with about three million visitors.",
+      "desc_cite": [
+        {"line": 190, "contains": "至30年代，巴黎再次举办了国际殖民地艺术品博览会"},
+        {"line": 190, "contains": "参观者约达三百万人次"}
+      ],
+      "body": [
+        {"field": "举办信息", "text": "30 年代在巴黎举办，原文以「再次举办」表明其接续 20 年代的殖民地艺术品展览。", "cites": [{"line": 190, "contains": "巴黎再次举办了国际殖民地艺术品博览会"}]},
+        {"field": "规模", "text": "这次的规模更大，参观者约达三百万人次。", "cites": [{"line": 190, "contains": "这次的规模更大，参观者约达三百万人次"}]}
+      ]
+    },
+    {
+      "slug": "maya-theater",
+      "type": "建筑",
+      "title": "玛雅剧院",
+      "name_en": "Maya Theater",
+      "desc_zh": "1927 年由「摩根、沃尔斯和克莱门斯」（Morgan, Walls & Clements）公司建于美国洛杉矶，外墙以玛雅头像为装饰主题。墙面的粗糙感令人联想到古罗马时代的建筑趣味，同时玛雅建筑艺术又有许多繁复细致的局部装饰。",
+      "desc_en": "Built in Los Angeles in 1927 by the firm Morgan, Walls & Clements, with Maya heads as the decorative theme of its outer wall; the rough surface recalls ancient Roman architectural taste, while Maya building art also carries much elaborate detail.",
+      "desc_cite": [
+        {"line": 196, "contains": "公司建于美国洛杉矶的玛雅剧院之外墙"},
+        {"line": 196, "contains": "以玛雅头像为装饰主题"},
+        {"line": 196, "contains": "墙面的粗糙感令人联想到古罗马时代的建筑趣味"}
+      ],
+      "body": [
+        {"field": "建造信息", "text": "1927 年由「摩根、沃尔斯和克莱门斯」（Morgan, Walls & Clements）公司建于美国洛杉矶。", "cites": [{"line": 196, "contains": "公司建于美国洛杉矶的玛雅剧院之外墙"}]},
+        {"field": "外墙装饰", "text": "以玛雅头像为装饰主题。", "cites": [{"line": 196, "contains": "以玛雅头像为装饰主题"}]},
+        {"field": "风格联想", "text": "墙面的粗糙感令人联想到古罗马时代的建筑趣味；不同之处在于玛雅建筑艺术还有许多繁复细致的局部装饰，从中可以透见玛雅人的某种信仰意识。", "cites": [{"line": 196, "contains": "墙面的粗糙感令人联想到古罗马时代的建筑趣味"}, {"line": 196, "contains": "玛雅建筑艺术还有许多繁复细致的局部装饰"}, {"line": 196, "contains": "信仰意识"}]}
+      ]
+    },
+    {
+      "slug": "revivalism",
+      "type": "观念",
+      "title": "复古主义",
+      "name_en": "Revivalism",
+      "desc_zh": "原文指出，受南美等地原始艺术特色的影响，欧洲的装饰艺术运动显现出一定的复古主义特点：复古主义虽早在工艺美术运动时期甚至更早即已出现，但到装饰艺术运动时，对古典元素的追求依然是不少艺术家的普遍兴趣，在雕塑领域尤其如此。",
+      "desc_en": "The text observes that, influenced by the indigenous arts of South America and elsewhere, the European Art Deco movement showed a revivalist streak: revivalism had appeared as early as the Arts and Crafts movement or before, yet the pursuit of classical elements remained a common interest of many artists in the Art Deco years, especially in sculpture.",
+      "desc_cite": [
+        {"line": 192, "contains": "欧洲的装饰艺术运动显现出一定的复古主义特点"},
+        {"line": 192, "contains": "对古典元素的追求依然是不少艺术家们的普遍兴趣"},
+        {"line": 192, "contains": "在雕塑领域尤其如此"}
+      ],
+      "body": [
+        {"field": "内涵", "text": "受南美等地原始艺术特色影响，欧洲装饰艺术运动显现出一定的复古主义特点；原文强调复古主义早于装饰艺术运动即已出现，但对古典元素的追求到此时仍是不少艺术家的普遍兴趣。", "cites": [{"line": 192, "contains": "欧洲的装饰艺术运动显现出一定的复古主义特点"}, {"line": 192, "contains": "对古典元素的追求依然是不少艺术家们的普遍兴趣"}]},
+        {"field": "雕塑领域的表现", "text": "雕塑家试图在充斥着单调乏味、缺乏文化内涵的现代建筑群中，点缀以古典样式的浪漫元素。", "cites": [{"line": 192, "contains": "点缀以古典样式的浪漫元素"}, {"line": 192, "contains": "在雕塑领域尤其如此"}]},
+        {"field": "两种思路", "text": "一种是注重在雕塑中表现人物或者动物的具体形态、张扬自然生物的活力，以奥地利雕塑家路德维希·卡斯珀等人为代表；另一种注重使用抽象的线条或者构造，表达可以从不同角度作出不同解读的作品，以英国雕塑家亨利·摩尔为代表。", "cites": [{"line": 201, "contains": "一种是注重在雕塑中表现人物或者动物的具体形态"}, {"line": 201, "contains": "注重使用抽象的线条或者构造"}]},
+        {"field": "共同点", "text": "不论哪一种思路，都很重视对称性造型和线条的处理。", "cites": [{"line": 201, "contains": "都很重视对称性"}, {"line": 221, "contains": "造型和线条的处理"}]},
+        {"field": "成因", "text": "复古主义的流行在一定程度上受到当时考古发现的刺激；很多艺术家出于纯粹审美或猎奇，重新发掘中世纪乃至古希腊罗马时期的艺术题材。", "cites": [{"line": 201, "contains": "开始在实践中对中世纪乃至古希腊罗马时期的艺术题材作重新发掘"}, {"line": 192, "contains": "复古主义的流行"}]}
+      ]
+    },
+    {
+      "slug": "ludwig-kasper",
+      "type": "人物",
+      "title": "路德维希·卡斯珀",
+      "name_en": "Ludwig Kasper",
+      "desc_zh": "奥地利雕塑家（1893—1945）。生于古尔腾（Gurten）一农民家庭，少时在提罗尔接受雕塑艺术训练，后赴慕尼黑随德国雕塑家海恩（Hermann Hahn，1868—1945）习艺，并在希腊和意大利罗马游学。30 年代先后在巴黎和柏林工作，约 1943 年任教于德国布劳施维格（Braunschweig）艺术学校，后因战火而回国。原文将其列为「注重表现人物或动物具体形态、张扬自然生物活力」这一复古思路的代表。",
+      "desc_en": "Austrian sculptor (1893–1945), born at Gurten into a peasant family; trained in sculpture in the Tyrol in his youth, then studied in Munich under the German sculptor Hermann Hahn (1868–1945) and travelled in Greece and Rome. He worked in Paris and Berlin in the 1930s and taught from about 1943 at the Braunschweig art school, later returning home because of the war. The text names him as a representative of the revivalist approach that renders the concrete forms of figures and animals.",
+      "desc_cite": [
+        {"line": 206, "contains": "卡斯珀"},
+        {"line": 208, "contains": "奥地利雕塑家，生于古尔腾"},
+        {"line": 201, "contains": "路德维希·卡斯珀等人为代表"}
+      ],
+      "body": [
+        {"field": "国籍与生卒", "text": "奥地利雕塑家，1893—1945 年。", "cites": [{"line": 206, "contains": "1893—1945"}, {"line": 208, "contains": "奥地利雕塑家"}]},
+        {"field": "出身与早期训练", "text": "生于古尔腾（Gurten）一农民家庭，少时在提罗尔接受雕塑艺术训练。", "cites": [{"line": 208, "contains": "奥地利雕塑家，生于古尔腾"}, {"line": 208, "contains": "少时在提罗尔接受雕塑艺术训练"}]},
+        {"field": "师承与游学", "text": "后去慕尼黑随德国雕塑家海恩（Hermann Hahn，1868—1945）习艺，并在希腊和意大利罗马游学。", "cites": [{"line": 208, "contains": "后去慕尼黑随德国雕塑家海恩"}]},
+        {"field": "工作与任教", "text": "30 年代先后在巴黎和柏林工作，期间创作了大量雕塑作品；约 1943 年任教于德国布劳施维格（Braunschweig）艺术学校，后因战火而回国。", "cites": [{"line": 208, "contains": "30年代先后在巴黎和柏林工作"}, {"line": 208, "contains": "约1943年任教于德国布劳施维格"}, {"line": 210, "contains": "后因战火而回国"}]},
+        {"field": "展览记录", "text": "原文记 1955 年德国第一届「卡塞尔文献展」（Documenta）上曾举办其作品展。", "cites": [{"line": 210, "contains": "1955年德国第一届"}, {"line": 210, "contains": "上曾举办其作品展"}]},
+        {"field": "在本文中的定位", "text": "被列为「注重在雕塑中表现人物或者动物的具体形态、张扬自然生物的活力」这一复古思路的代表人物。", "cites": [{"line": 201, "contains": "一种是注重在雕塑中表现人物或者动物的具体形态"}]}
+      ]
+    },
+    {
+      "slug": "henry-moore",
+      "type": "人物",
+      "title": "亨利·摩尔",
+      "name_en": "Henry Moore",
+      "desc_zh": "英国雕塑家（1898—1986）。生于西约克郡一采矿工程师家庭，一战时入伍，1919 年入利兹美术学校并在此接触非洲雕塑，1921 年入伦敦皇家美术学院，在大英博物馆与维多利亚和阿尔伯特博物馆受到原始艺术影响颇深；1924 年赴意大利师法古典大师，创作后转向现代主义并尝试超现实主义。原文将其列为「以抽象线条或构造表达多义作品」这一复古思路的代表。",
+      "desc_en": "British sculptor (1898–1986), born in the West Riding of Yorkshire to a mining engineer; he served in the First World War, entered Leeds School of Art in 1919 where he encountered African sculpture, and in 1921 entered the Royal College of Art in London, being deeply influenced by the primitive art he saw at the British Museum and the Victoria and Albert Museum. In 1924 he went to Italy to study the classical masters, later turning to modernism and to surrealist experiments. The text names him as the representative of the revivalist approach that works with abstract line and construction.",
+      "desc_cite": [
+        {"line": 215, "contains": "摩尔"},
+        {"line": 217, "contains": "英国雕塑家，生于西约克郡一采矿工程师家庭"},
+        {"line": 201, "contains": "英国雕塑家亨利·摩尔为代表"}
+      ],
+      "body": [
+        {"field": "国籍与生卒", "text": "英国雕塑家，1898—1986 年。", "cites": [{"line": 215, "contains": "1898—1986"}, {"line": 217, "contains": "英国雕塑家"}]},
+        {"field": "出身与教育", "text": "生于西约克郡一采矿工程师家庭，少时在家乡受教；第一次世界大战时入伍，战后于 1919 年入利兹美术学校学习，在此接触到非洲雕塑作品；1921 年去伦敦，入皇家美术学院学习。", "cites": [{"line": 217, "contains": "英国雕塑家，生于西约克郡一采矿工程师家庭"}, {"line": 217, "contains": "战后于1919年入利兹美术学校学习"}, {"line": 217, "contains": "在此接触到非洲雕塑作品"}]},
+        {"field": "原始艺术影响", "text": "在大英博物馆、维多利亚和阿尔伯特博物馆受到原始艺术的影响颇深。", "cites": [{"line": 217, "contains": "受到原始艺术的影响颇深"}]},
+        {"field": "风格转向", "text": "早期作品含浪漫的维多利亚风格，但不久开始偏向古典主义；1924 年去意大利，师法米开朗基罗等古典大师的创作；此后创作逐渐转向现代主义，并尝试超现实主义作品。", "cites": [{"line": 219, "contains": "师法米开朗基罗等古典大师的创作"}, {"line": 219, "contains": "其创作逐渐转向现代主义，并尝试超现实主义作品"}]},
+        {"field": "任职与荣誉", "text": "曾在伦敦的皇家艺术学院执教，1932 年任切尔西艺术学校雕塑系主任；1946 年在美国纽约的现代艺术博物馆举办作品展，1948 年获威尼斯双年展国际雕塑奖。", "cites": [{"line": 219, "contains": "1932年任切尔西艺术学校雕塑系主任"}, {"line": 219, "contains": "1948年获威尼斯双年展国际雕塑奖"}]},
+        {"field": "作品特征", "text": "作品多为公共雕塑，遍布世界各地；代表性雕塑形态有「斜倚的人像」「母与子」「卧着的人像」等，以圆融和常有不规则的孔洞为特征，后期作品更与所处周边环境融为一体。", "cites": [{"line": 219, "contains": "其作品多为公共雕塑，遍布世界各地"}, {"line": 219, "contains": "并且其作品以圆融和常有不规则的孔洞为特征"}]},
+        {"field": "主要作品", "text": "原文列举《国王与王后》（青铜，位于苏格兰旷野）、《斜倚像一》（大理石，藏于伦敦泰特美术馆）、《斜倚像二》（大理石，位于法国巴黎联合国教科文组织总部大楼入口处）、《山的拱形》（青铜，藏于澳大利亚国家美术馆）、《家庭群像》（青铜，位于英国巴克莱学校校园）等。", "cites": [{"line": 219, "contains": "主要作品有《国王与王后》"}]},
+        {"field": "在本文中的定位", "text": "被列为注重使用抽象线条或者构造、表达可作不同解读之作品的复古思路代表。", "cites": [{"line": 201, "contains": "注重使用抽象的线条或者构造"}]}
+      ]
+    }
+  ],
+  "relations": [
+    {"subject": "ludwig-kasper", "predicate": "代表人物（表现具体形态的思路）", "object": "revivalism", "evidence": {"line": 201, "contains": "路德维希·卡斯珀等人为代表"}, "note": "原文将复古雕塑实践分为两种思路，此为其一"},
+    {"subject": "henry-moore", "predicate": "代表人物（抽象构造的思路）", "object": "revivalism", "evidence": {"line": 201, "contains": "英国雕塑家亨利·摩尔为代表"}, "note": "另一种思路：以抽象线条或构造表达可从不同角度解读的作品"},
+    {"subject": "colonial-art-exhibition-1920s", "predicate": "为…的先例", "object": "international-colonial-exposition-1930s", "evidence": {"line": 190, "contains": "至30年代，巴黎再次举办了国际殖民地艺术品博览会"}, "note": "原文以「再次举办」连接两场活动，并称后者规模更大、参观者约三百万人次"},
+    {"subject": "chichen-itza-temple-ruins", "predicate": "影响", "object": "20 世纪初期的装饰艺术风潮", "evidence": {"line": 166, "contains": "装饰艺术风潮也有很大影响"}, "note": "对象为该风潮整体，未单独立卡；同处并称其为该风潮的重要构成部分之一"},
+    {"subject": "maya-theater", "predicate": "体现", "object": "revivalism", "evidence": {"line": 196, "contains": "墙面的粗糙感令人联想到古罗马时代的建筑趣味"}, "note": "玛雅头像装饰与古罗马式粗糙质感并置，属复古趣味的建筑表现"},
+    {"subject": "lydia-bush-brown", "predicate": "创作", "object": "1926 年丝质壁饰", "evidence": {"line": 159, "contains": "创作的壁饰，丝质"}, "note": "作品现藏于史密森学院民族设计博物馆；作品未单独立卡"}
+  ],
+  "figures": [
+    {"caption_line": 164, "title": "金字塔", "object": "奇钦伊察古代神庙遗址", "shows": "墨西哥尤卡坦奇钦伊察的古代神庙遗址，约建于公元 800 年（依 166 行说明）", "card_slug": "chichen-itza-temple-ruins", "note": "图注标题见 164 行，说明文字见 166 行，配图见 168 行及 171 行附近；图题沿用「金字塔」"},
+    {"caption_line": 194, "title": "壁饰（局部）", "object": "玛雅剧院外墙装饰局部", "shows": "洛杉矶玛雅剧院之外墙，以玛雅头像为装饰主题的局部（依 196 行说明）", "card_slug": "maya-theater", "note": "图注标题见 194 行，说明见 196 行，配图见 198 行；题名虽作「壁饰」，实为建筑外墙装饰"},
+    {"caption_line": 206, "title": "卡斯珀", "object": "路德维希·卡斯珀（人物肖像）", "shows": "奥地利雕塑家路德维希·卡斯珀的肖像，图后附生平文字（208—210 行）", "card_slug": "ludwig-kasper", "note": "图注标题见 206 行，全称作「卡斯珀（Ludwig Kasper, 1893—1945）」"},
+    {"caption_line": 215, "title": "摩尔", "object": "亨利·摩尔（人物肖像）", "shows": "英国雕塑家亨利·摩尔的肖像，图后附生平文字（217—219 行）", "card_slug": "henry-moore", "note": "图注标题见 215 行，全称作「摩尔（Henry Moore, 1898—1986）」"}
+  ],
+  "boundary_cases": [
+    {"object": "阿兹特克宫（Aztec Palace）", "problem": "它是 1889 年巴黎世博会墨西哥馆的主体建筑，作为博览会建筑可能属临时展馆而非永久建筑，原文又未说明其材料与存续情况，故「建筑」归类存在争议。", "suggest": "按「建筑」立卡，并在描述中限定为 1889 年巴黎世博会墨西哥馆主体建筑；不推断其存续状态、尺寸与材料。", "evidence": {"line": 176, "contains": "1889年法国巴黎世博会期间墨西哥馆的主体建筑"}},
+    {"object": "玛雅神庙（复制品）", "problem": "对象是 1893 年芝加哥博览会上的玛雅时代神庙复制品，既非原建神庙，也非独立创作的设计作品；按「建筑」还是「作品」归类存在争议，原文亦未指明所复制的具体原型。", "suggest": "按「建筑」立卡并明确标注「复制品」与博览会语境；不指认原型建筑。", "evidence": {"line": 187, "contains": "1893年美国芝加哥博览会上出现的一座玛雅时代神庙复制品"}},
+    {"object": "壁饰（局部）", "problem": "图注题名为「壁饰（局部）」，实际指玛雅剧院的外墙装饰，难以判定应作为独立「作品」还是建筑装饰构件。", "suggest": "不单列为作品单元，归入「玛雅剧院」建筑的外墙装饰说明；图注标题保留为图名。", "evidence": {"line": 196, "contains": "玛雅剧院之外墙"}},
+    {"object": "汤普森（Edward Herbert Thompson，1857—1935）", "problem": "人物仅在玛雅神庙复制品一行出现，原文称其为「美国建筑师」，信息量不足以支撑独立人物条目。", "suggest": "暂不单列人物单元，身份与生卒信息保留在「玛雅神庙（复制品）」的设计者字段中。", "evidence": {"line": 187, "contains": "由美国建筑师汤普森"}},
+    {"object": "摩根、沃尔斯和克莱门斯（Morgan, Walls & Clements）", "problem": "为设计建造玛雅剧院的机构，原文只出现一次且无沿革信息，难以判定是建筑事务所还是综合性公司，故不单列机构单元。", "suggest": "不单列机构卡，作为「玛雅剧院」的建造者信息保留。", "evidence": {"line": 196, "contains": "公司建于美国洛杉矶的玛雅剧院之外墙"}},
+    {"object": "复古雕塑", "problem": "原文只说雕塑家在现代建筑群中点缀古典样式的浪漫元素，未指名任何具体雕塑作品，无法判定为独立「作品」还是建筑装饰。", "suggest": "不设「复古雕塑」作品单元，相关内容归入「复古主义」观念条目；不虚构作品名。", "evidence": {"line": 192, "contains": "点缀以古典样式的浪漫元素"}},
+    {"object": "亨利·摩尔的代表作品（《国王与王后》《斜倚像一》等）", "problem": "原文列举多件作品的材质与收藏／放置地点，但均为一句话带过，未展开形制与图像信息。", "suggest": "不逐件单列作品单元，作品清单保留在「亨利·摩尔」条目正文；引用时严格照录原文给出的材质与地点。", "evidence": {"line": 219, "contains": "主要作品有《国王与王后》"}},
+    {"object": "20 年代殖民地艺术品展览与 30 年代国际殖民地艺术品博览会", "problem": "原文以「再次举办」相连，两者是同一系列的不同届次还是两个独立事件，原文未明；20 年代一场亦无确切年份与正式名称。", "suggest": "按两个「事件」分列，用关系注明先后与规模差异，不合并为单一对象。", "evidence": {"line": 190, "contains": "巴黎再次举办了国际殖民地艺术品博览会"}},
+    {"object": "金字塔（图注题名）", "problem": "图注题名作「金字塔」，正文却称「古代神庙遗址」，二者指同一处遗存，题名与对象类型不一致。", "suggest": "按「建筑」收录为奇钦伊察古代神庙遗址，图注题名保留为图名，不另立「金字塔」条目。", "evidence": {"line": 166, "contains": "古代神庙遗址"}}
+  ]
+}

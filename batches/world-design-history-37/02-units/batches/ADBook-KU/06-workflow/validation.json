@@ -1,0 +1,13 @@
+{
+ "status": "PASS",
+ "checked": {
+  "anchors": 10,
+  "observed_refs": 16,
+  "ledger_rows": 10,
+  "proposals": 8,
+  "mechanical": 4
+ },
+ "errors": [],
+ "warnings": [],
+ "note": "机械校验：只复现行号/引文/计数与状态词；不判断提案是否合理、调整是否该实施。"
+}

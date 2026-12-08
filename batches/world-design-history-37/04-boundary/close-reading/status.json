@@ -1,0 +1,335 @@
+{
+ "ch01": {
+  "status": "PASS",
+  "sections": 5,
+  "units": 67,
+  "relations": 25,
+  "figures": 5,
+  "boundary_notes": 25,
+  "errors": 0
+ },
+ "ch02": {
+  "status": "PASS",
+  "sections": 8,
+  "units": 104,
+  "relations": 33,
+  "figures": 11,
+  "boundary_notes": 29,
+  "errors": 0
+ },
+ "ch03": {
+  "status": "PASS",
+  "sections": 7,
+  "units": 86,
+  "relations": 26,
+  "figures": 7,
+  "boundary_notes": 33,
+  "errors": 0
+ },
+ "ch04": {
+  "status": "PASS",
+  "sections": 10,
+  "units": 146,
+  "relations": 53,
+  "figures": 8,
+  "boundary_notes": 37,
+  "errors": 0
+ },
+ "ch05": {
+  "status": "PASS",
+  "sections": 10,
+  "units": 138,
+  "relations": 49,
+  "figures": 11,
+  "boundary_notes": 47,
+  "errors": 0
+ },
+ "ch06": {
+  "status": "PASS",
+  "sections": 18,
+  "units": 345,
+  "relations": 135,
+  "figures": 38,
+  "boundary_notes": 100,
+  "errors": 0
+ },
+ "ch07": {
+  "status": "PASS",
+  "sections": 17,
+  "units": 220,
+  "relations": 67,
+  "figures": 20,
+  "boundary_notes": 84,
+  "errors": 0
+ },
+ "ch08": {
+  "status": "PASS",
+  "sections": 54,
+  "units": 281,
+  "relations": 123,
+  "figures": 24,
+  "boundary_notes": 106,
+  "errors": 0
+ },
+ "ch09": {
+  "status": "PASS",
+  "sections": 14,
+  "units": 170,
+  "relations": 69,
+  "figures": 12,
+  "boundary_notes": 62,
+  "errors": 0
+ },
+ "ch10": {
+  "status": "PASS",
+  "sections": 10,
+  "units": 199,
+  "relations": 81,
+  "figures": 16,
+  "boundary_notes": 44,
+  "errors": 0
+ },
+ "ch11": {
+  "status": "PASS",
+  "sections": 14,
+  "units": 256,
+  "relations": 106,
+  "figures": 18,
+  "boundary_notes": 46,
+  "errors": 0
+ },
+ "ch12": {
+  "status": "PASS",
+  "sections": 24,
+  "units": 531,
+  "relations": 212,
+  "figures": 37,
+  "boundary_notes": 85,
+  "errors": 0
+ },
+ "ch13": {
+  "status": "PASS",
+  "sections": 25,
+  "units": 455,
+  "relations": 168,
+  "figures": 41,
+  "boundary_notes": 115,
+  "errors": 0
+ },
+ "ch14": {
+  "status": "PASS",
+  "sections": 14,
+  "units": 286,
+  "relations": 81,
+  "figures": 18,
+  "boundary_notes": 39,
+  "errors": 0
+ },
+ "ch15": {
+  "status": "PASS",
+  "sections": 17,
+  "units": 347,
+  "relations": 122,
+  "figures": 18,
+  "boundary_notes": 78,
+  "errors": 0
+ },
+ "ch16": {
+  "status": "PASS",
+  "sections": 13,
+  "units": 202,
+  "relations": 83,
+  "figures": 14,
+  "boundary_notes": 54,
+  "errors": 0
+ },
+ "ch17": {
+  "status": "PASS",
+  "sections": 28,
+  "units": 525,
+  "relations": 198,
+  "figures": 31,
+  "boundary_notes": 79,
+  "errors": 0
+ },
+ "ch18": {
+  "status": "PASS",
+  "sections": 17,
+  "units": 253,
+  "relations": 79,
+  "figures": 23,
+  "boundary_notes": 40,
+  "errors": 0
+ },
+ "ch19": {
+  "status": "PASS",
+  "sections": 5,
+  "units": 83,
+  "relations": 29,
+  "figures": 6,
+  "boundary_notes": 18,
+  "errors": 0
+ },
+ "ch20": {
+  "status": "PASS",
+  "sections": 11,
+  "units": 183,
+  "relations": 67,
+  "figures": 18,
+  "boundary_notes": 41,
+  "errors": 0
+ },
+ "ch21": {
+  "status": "PASS",
+  "sections": 18,
+  "units": 328,
+  "relations": 122,
+  "figures": 29,
+  "boundary_notes": 63,
+  "errors": 0
+ },
+ "ch22": {
+  "status": "PASS",
+  "sections": 15,
+  "units": 294,
+  "relations": 110,
+  "figures": 19,
+  "boundary_notes": 39,
+  "errors": 0
+ },
+ "ch23": {
+  "status": "PASS",
+  "sections": 13,
+  "units": 245,
+  "relations": 87,
+  "figures": 21,
+  "boundary_notes": 36,
+  "errors": 0
+ },
+ "ch24": {
+  "status": "PASS",
+  "sections": 30,
+  "units": 556,
+  "relations": 172,
+  "figures": 35,
+  "boundary_notes": 88,
+  "errors": 0
+ },
+ "ch25": {
+  "status": "PASS",
+  "sections": 37,
+  "units": 555,
+  "relations": 206,
+  "figures": 27,
+  "boundary_notes": 93,
+  "errors": 0
+ },
+ "ch26": {
+  "status": "PASS",
+  "sections": 11,
+  "units": 233,
+  "relations": 88,
+  "figures": 20,
+  "boundary_notes": 34,
+  "errors": 0
+ },
+ "ch27": {
+  "status": "PASS",
+  "sections": 25,
+  "units": 553,
+  "relations": 198,
+  "figures": 43,
+  "boundary_notes": 72,
+  "errors": 0
+ },
+ "ch28": {
+  "status": "PASS",
+  "sections": 31,
+  "units": 614,
+  "relations": 234,
+  "figures": 31,
+  "boundary_notes": 98,
+  "errors": 0
+ },
+ "ch29": {
+  "status": "PASS",
+  "sections": 31,
+  "units": 605,
+  "relations": 194,
+  "figures": 18,
+  "boundary_notes": 88,
+  "errors": 0
+ },
+ "ch30": {
+  "status": "PASS",
+  "sections": 39,
+  "units": 469,
+  "relations": 174,
+  "figures": 7,
+  "boundary_notes": 102,
+  "errors": 0
+ },
+ "ch31": {
+  "status": "PASS",
+  "sections": 29,
+  "units": 548,
+  "relations": 204,
+  "figures": 14,
+  "boundary_notes": 57,
+  "errors": 0
+ },
+ "ch32": {
+  "status": "PASS",
+  "sections": 41,
+  "units": 700,
+  "relations": 277,
+  "figures": 49,
+  "boundary_notes": 118,
+  "errors": 0
+ },
+ "ch33": {
+  "status": "PASS",
+  "sections": 13,
+  "units": 406,
+  "relations": 128,
+  "figures": 11,
+  "boundary_notes": 53,
+  "errors": 0
+ },
+ "ch34": {
+  "status": "PASS",
+  "sections": 14,
+  "units": 229,
+  "relations": 78,
+  "figures": 9,
+  "boundary_notes": 40,
+  "errors": 0
+ },
+ "ch35": {
+  "status": "PASS",
+  "sections": 16,
+  "units": 318,
+  "relations": 125,
+  "figures": 12,
+  "boundary_notes": 48,
+  "errors": 0
+ },
+ "ch36": {
+  "status": "PASS",
+  "sections": 14,
+  "units": 377,
+  "relations": 123,
+  "figures": 14,
+  "boundary_notes": 69,
+  "errors": 0
+ },
+ "ch37": {
+  "status": "PASS",
+  "sections": 31,
+  "units": 630,
+  "relations": 215,
+  "figures": 33,
+  "boundary_notes": 137,
+  "errors": 0
+ }
+}

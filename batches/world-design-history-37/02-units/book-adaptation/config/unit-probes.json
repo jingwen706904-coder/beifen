@@ -1,0 +1,64 @@
+{
+  "config_version": "1.0",
+  "purpose": "第二步（基于真实《世界设计史》）知识元适配配置。发现什么、如何切分、如何不越界的确定性配置；类型 label/判定测试、元数据字段、内容五节、准入四问、关系门禁、谓词表均不在本文件手写，运行时从真实规范文件逐字解析。",
+  "no_fabrication_rule": "探针命中只产生『候选』：带着真实 path + sha256 + line + 逐字 quote 的原文锚点。脚本不建卡、不判类型、不判角色、不判准入、不判关系方向、不选基线。手册提示词1明确写：只做发现，不建卡、不判类型、不判角色。",
+  "rule_documents": [
+    {
+      "path": "知识库/知识蒸馏系统搭建手册(1).md",
+      "role": "discovery_boundary_authority",
+      "anchors": {
+        "discovery_only": "只做发现，不建卡、不判类型、不判角色。",
+        "discovery_fields": "每个对象记录：名称、行号、来源对它的陈述（原文摘录，不改写）。",
+        "admission_question": "**断言问**：来源是否作出了超出「名字」的陈述？",
+        "admission_result_pending": "| `pending` | 有断言/端点，但身份/范围未定 | 不建卡，待决 |",
+        "admission_misuse": "**常见误用**：出现频率高、是名人、以后可能用到——都不是断言。",
+        "three_layers": "一张卡 = **元数据**（YAML）+ **内容**（五节）+ **关系**（卡末）。",
+        "one_field_one_layer": "**一条信息只在一个层**。亲缘、师承、创作者、委托人、成员、收藏——一律进关系层，不进内容。",
+        "field_follow_knowledge": "1. **先读来源，看它断言了什么**——字段跟着知识走，不跟着模板走。",
+        "no_placeholder": "3. **有内容才写**——无支撑的字段整段不出现，不写「待补」「None」。",
+        "unknown_values": "| 未知 | 三选一：`未核 / 未载 / 不适用` | 不写「不详」 |",
+        "relation_gate": "正式边必须经 `_relation_reviews.jsonl` 显式判读放行：",
+        "relation_evidence_pending": "- 证据不足保持 `pending`，不因带引注自动转正。",
+        "relation_no_generic": "**禁止泛关联**：`related_to`、`associated_with` 一律禁止。",
+        "evidence_quote": "| `original_quote` | **原书来源必填逐字**；外部网页**按需摘引** |",
+        "step2_definition": "1. 登记来源        02-sources/registry.yml"
+      }
+    },
+    {
+      "path": "知识库/COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml",
+      "role": "controlled_predicate_vocabulary",
+      "section": "types"
+    }
+  ],
+  "corpus": {
+    "book_root": "世界设计史",
+    "path_base": "C:/Users/TJW/Desktop",
+    "chapter_text_glob": "世界设计史*_解析结果/*/full.md",
+    "note": "路径来自 sources/chapter-inventory.json 已登记的 45 个真实章节；不扫描知识库内部冒充。"
+  },
+  "discovery": {
+    "unit_rule": "每个 ## 标题（除空标题）到下一个 ## 标题之间是一个最细阅读段；标题行与正文行都保留真实行号。",
+    "named_object": {
+      "pattern": "([\\u4e00-\\u9fff][\\u4e00-\\u9fff0-9A-Za-z·\\-]{0,24})\\s*[（(]([A-Z][A-Za-z0-9\\-' .]{1,48})[）)]|《([^》]{1,40})》|([\\u4e00-\\u9fff][\\u4e00-\\u9fff0-9A-Za-z·\\-]{0,24})\\s*\\(([A-Z][A-Za-z0-9\\-' .]{1,48})\\)",
+      "meaning": "中文名+括注英文名、书名号内出版物名。只定位『有名字』的字面锚点；有名字不等于有断言，更不等于 admit。"
+    },
+    "statement_rule": "含名字锚点的原文行及其相邻续行（同一自然段）作为『来源对它的陈述』候选；逐字摘录，不改写、不合并、不概括。",
+    "relation_cues": [
+      "发明", "设计", "制造", "制作", "创造", "有助于", "贡献", "导致", "建立在", "由…组成", "包括", "用于", "取代", "发展为", "源于", "传播", "影响", "继承", "代表", "象征", "控制", "征服", "开采", "交易", "供奉", "证明", "标记为", "采用", "引入了", "结合了"
+    ],
+    "relation_cue_note": "关系线索词只是定位手段（同第一步 type-probes 的 patterns），命中只产生『关系候选原文行』。脚本不判 subject/object/predicate、不判方向、不建边；谓词必须从受控表逐字取且需 Agent 判读。",
+    "figure_rule": "复用第一步已登记的 649 条图注：图注行 + 紧邻上一行图片引用 + 本地图片是否存在。第二步只把它们归属到所在最细阅读段，仍不建图卡。",
+    "max_quote_chars": 500
+  },
+  "hard_rules": [
+    "手册提示词1：只做发现，不建卡、不判类型、不判角色。",
+    "每个对象记录：名称、行号、来源对它的陈述（原文摘录，不改写）。",
+    "pending 不等于 admit；出现频率高/名人/以后可能用到都不是断言。",
+    "一条信息只在一个层；脚本只把原文行归属到『陈述候选』，不判它属于内容还是关系。",
+    "证据 original_quote 原书来源必填逐字。",
+    "关系正式边须显式判读放行；证据不足保持 pending，不因带引注自动转正。",
+    "禁止 related_to / associated_with 作为候选谓词；受控谓词表从真实 yml 读取。",
+    "未知值只用 未核/未载/不适用，不写 待补/None/不详。",
+    "active_system_id 为 null 时不得建正式卡；本引擎任何模式都不写 02-units/units/。"
+  ]
+}

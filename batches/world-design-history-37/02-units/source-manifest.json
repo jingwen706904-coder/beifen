@@ -1,0 +1,50 @@
+{
+  "manifest_version": "1.0",
+  "note": "只登记磁盘上真实存在的文件；路径相对 my-agent/ 目录（.. 即知识库根目录）。sha256、字节数、行数由 adapt_units.py 运行时读取计算，不手工填写；文件缺失即终止，不猜内容。",
+  "sources": [
+    {
+      "source_id": "pnp-examples-corpus",
+      "path": "知识元分析/PNP-KU/examples.md",
+      "role": "corpus",
+      "segmenter": "example_cards",
+      "note": "第一步 source-registry.json 已把它登记为 pnp-9 的 corpus：18 篇真实完整卡片源稿（frontmatter + 正文）。本步用它做语料回读与引擎回归，不用它生成规则，产出不计入正式卡库。"
+    },
+    {
+      "source_id": "design-history-chapters",
+      "path": null,
+      "role": "chapter",
+      "segmenter": "chapter_section_subsection",
+      "status": "NOT_DELIVERED",
+      "note": "用户说明第三步才交付设计史章节。当前 sources/chapter-inventory.json 记录 file_count: 0、两个目录 exists: false。此条不指向任何磁盘文件，仅声明待接入位置；ingest 模式遇到它必须空转并如实报告 0 张卡。"
+    }
+  ],
+  "controlled_vocabularies": [
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml",
+      "role": "controlled_predicates",
+      "note": "真实受控关系谓词与 inverse 映射。只读不改；引擎只做字符串比对，不新增谓词、不判方向。"
+    }
+  ],
+  "rule_sources": [
+    {
+      "path": "知识蒸馏系统搭建手册(1).md",
+      "role": "admission_and_gap_rules",
+      "note": "准入四问与判定状态 L272-287、判定顺序 L233-253、字段/谓词/类型新增门槛 L535-537、Agent 与脚本分工 L202。引擎只机械记录，语义裁决留给 Agent。"
+    },
+    {
+      "path": "知识元分析/PNP-KU/knowledge-unit-writing-guide.md",
+      "role": "card_format",
+      "note": "九类卡的共用元数据、内容分组与关系记录字段；用于识别正文结构，不用于生成规则。"
+    },
+    {
+      "path": "COPYS(1)/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+      "role": "state_honesty",
+      "note": "L122 新建 KU 不得直接写为 confirmed / externally_verified；L29 不得用空占位制造完整。"
+    }
+  ],
+  "chapter_status_source": {
+    "path": "my-agent/sources/chapter-inventory.json",
+    "role": "chapter_status",
+    "note": "读取其中 file_count 与目录 exists 状态，用于判定 ingest 模式是否有输入；不打开任何 PDF、不提取内容。"
+  }
+}

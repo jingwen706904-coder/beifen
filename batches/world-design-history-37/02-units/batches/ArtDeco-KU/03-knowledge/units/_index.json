@@ -1,0 +1,517 @@
+[
+  {
+    "ku_id": "units/persons/liu-jipiao",
+    "title": "刘既漂",
+    "type": "人物",
+    "sources": [
+      "AD01",
+      "AD04"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/events/west-lake-1929",
+    "title": "1929年杭州西湖博览会",
+    "type": "事件",
+    "sources": [
+      "AD01",
+      "AD04"
+    ],
+    "claim_count": 4
+  },
+  {
+    "ku_id": "units/buildings/china-pavilion-1925",
+    "title": "1925年巴黎博览会中国馆",
+    "type": "建筑",
+    "sources": [
+      "AD01",
+      "AD04"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/terms/art-deco-term",
+    "title": "装饰艺术（词名）",
+    "type": "术语",
+    "sources": [
+      "AD01",
+      "AD18",
+      "AD12"
+    ],
+    "claim_count": 4
+  },
+  {
+    "ku_id": "units/terms/prosthetic-nostalgia",
+    "title": "义肢式怀旧",
+    "type": "术语",
+    "sources": [
+      "AD02"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/events/napier-earthquake",
+    "title": "1931年纳皮尔地震",
+    "type": "事件",
+    "sources": [
+      "AD02"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/places/napier",
+    "title": "纳皮尔",
+    "type": "地点",
+    "sources": [
+      "AD02"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/state-theatre-napier",
+    "title": "纳皮尔州立剧院",
+    "type": "建筑",
+    "sources": [
+      "AD02"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/terms/sehen",
+    "title": "庭院过渡空间（作者用语）",
+    "type": "术语",
+    "sources": [
+      "AD03"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/places/karachi",
+    "title": "卡拉奇",
+    "type": "地点",
+    "sources": [
+      "AD03"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/persons/dong-dayou",
+    "title": "董大酉",
+    "type": "人物",
+    "sources": [
+      "AD04"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/persons/lin-fengmian",
+    "title": "林风眠",
+    "type": "人物",
+    "sources": [
+      "AD04"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/institutions/hangzhou-academy",
+    "title": "杭州国立艺术院",
+    "type": "机构",
+    "sources": [
+      "AD04"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/persons/schoemaker",
+    "title": "斯胡马克",
+    "type": "人物",
+    "sources": [
+      "AD05"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/persons/aalbers",
+    "title": "阿尔伯斯",
+    "type": "人物",
+    "sources": [
+      "AD05"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/de-majestic",
+    "title": "万隆迈杰斯蒂克电影院",
+    "type": "建筑",
+    "sources": [
+      "AD05",
+      "AD10"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/denis",
+    "title": "万隆 DENIS 大楼",
+    "type": "建筑",
+    "sources": [
+      "AD05"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/bulacan-capitol",
+    "title": "布拉干省议会大厦",
+    "type": "建筑",
+    "sources": [
+      "AD06"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/persons/arellano",
+    "title": "胡安·马科斯·阿雷利亚诺",
+    "type": "人物",
+    "sources": [
+      "AD06"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/terms/reconnaissance-survey",
+    "title": "踏勘调查",
+    "type": "术语",
+    "sources": [
+      "AD06"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/persons/zhang-guangyu",
+    "title": "张光宇",
+    "type": "人物",
+    "sources": [
+      "AD07"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/works/ideology-1932",
+    "title": "《Ideology》（1932年漫画）",
+    "type": "作品",
+    "sources": [
+      "AD07"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/maison-teraskita",
+    "title": "万隆 Maison Teraskita 酒店",
+    "type": "建筑",
+    "sources": [
+      "AD08"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/terms/adaptive-reuse",
+    "title": "适应性再利用",
+    "type": "术语",
+    "sources": [
+      "AD08"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/buildings/gni",
+    "title": "格雷西克印度尼西亚国家大楼",
+    "type": "建筑",
+    "sources": [
+      "AD09"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/works/cycling",
+    "title": "《骑车》（Masmundari 绘画）",
+    "type": "作品",
+    "sources": [
+      "AD09"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/cultures/damar-kurung",
+    "title": "格雷西克 Damar Kurung 图像传统",
+    "type": "文化",
+    "sources": [
+      "AD09"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/buildings/villa-isola",
+    "title": "伊索拉别墅",
+    "type": "建筑",
+    "sources": [
+      "AD10"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/publications/nova-khata",
+    "title": "《新家》杂志",
+    "type": "出版物",
+    "sources": [
+      "AD11",
+      "AD16"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/works/nova-khata-1929",
+    "title": "《新家》1929年第1期封面",
+    "type": "作品",
+    "sources": [
+      "AD16"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/terms/anthropomorphism",
+    "title": "拟人化",
+    "type": "术语",
+    "sources": [
+      "AD16"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/persons/poiret",
+    "title": "保罗·波烈",
+    "type": "人物",
+    "sources": [
+      "AD12",
+      "AD14"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/terms/trotteur",
+    "title": "露踝裙（文中用语）",
+    "type": "术语",
+    "sources": [
+      "AD12"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/works/near-opera",
+    "title": "《歌剧院附近》",
+    "type": "作品",
+    "sources": [
+      "AD13"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/persons/apsitis",
+    "title": "亚历山德尔斯·阿普西蒂斯",
+    "type": "人物",
+    "sources": [
+      "AD13"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/terms/proto-totalitarianism",
+    "title": "原极权主义",
+    "type": "术语",
+    "sources": [
+      "AD13"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/events/japan-british-1910",
+    "title": "1910年日英博览会",
+    "type": "事件",
+    "sources": [
+      "AD14"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/institutions/smkn-15",
+    "title": "万隆第15职业学校",
+    "type": "机构",
+    "sources": [
+      "AD15"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/works/ruhlmann-cabinet",
+    "title": "鲁尔曼柜（图5.1.1）",
+    "type": "作品",
+    "sources": [
+      "AD17"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/works/frank-chair",
+    "title": "J. M. Frank 座椅（图5.2.1.17）",
+    "type": "作品",
+    "sources": [
+      "AD17"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/lukacelovic",
+    "title": "卢卡·切洛维奇基金会大楼",
+    "type": "建筑",
+    "sources": [
+      "AD18"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/buildings/cinema-belgrade",
+    "title": "贝尔格莱德电影院",
+    "type": "建筑",
+    "sources": [
+      "AD18"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/terms/sautoir",
+    "title": "多股长项链",
+    "type": "术语",
+    "sources": [
+      "AD19"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/works/jabot-cartier",
+    "title": "卡地亚金字塔纹领饰针（图3）",
+    "type": "作品",
+    "sources": [
+      "AD19"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/works/scarab-1924",
+    "title": "卡地亚圣甲虫胸针（1924年）",
+    "type": "作品",
+    "sources": [
+      "AD20"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/works/scarab-1925",
+    "title": "卡地亚圣甲虫胸针（1925年）",
+    "type": "作品",
+    "sources": [
+      "AD20"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/works/pylon",
+    "title": "卡地亚《塔门》胸针",
+    "type": "作品",
+    "sources": [
+      "AD20"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/cultures/art-deco-movement",
+    "title": "装饰艺术运动",
+    "type": "文化",
+    "sources": [
+      "AD19",
+      "AD01",
+      "AD12"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/events/paris-1925",
+    "title": "1925年巴黎装饰艺术与现代工业博览会",
+    "type": "事件",
+    "sources": [
+      "AD04",
+      "AD14"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/persons/ruhlmann",
+    "title": "埃米尔-雅克·鲁尔曼",
+    "type": "人物",
+    "sources": [
+      "AD17"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/terms/kimono-sleeve",
+    "title": "和服袖",
+    "type": "术语",
+    "sources": [
+      "AD14"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/terms/double-clip",
+    "title": "双夹式胸针",
+    "type": "术语",
+    "sources": [
+      "AD19"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/works/smkn-15-signage",
+    "title": "万隆第15职业学校标识数字设计（图2）",
+    "type": "作品",
+    "sources": [
+      "AD15"
+    ],
+    "claim_count": 1
+  },
+  {
+    "ku_id": "units/works/novakhata-1934",
+    "title": "《新家》1934年封面（图1）",
+    "type": "作品",
+    "sources": [
+      "AD11"
+    ],
+    "claim_count": 2
+  },
+  {
+    "ku_id": "units/concepts/architecture-as-fine-art",
+    "title": "美术建筑",
+    "type": "观念",
+    "sources": [
+      "AD04"
+    ],
+    "claim_count": 3
+  },
+  {
+    "ku_id": "units/procedures/heritage-field-screening",
+    "title": "遗产调查的现场初筛",
+    "type": "工序",
+    "sources": [
+      "AD06"
+    ],
+    "claim_count": 3
+  }
+]
