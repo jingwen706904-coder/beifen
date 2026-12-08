@@ -1,6 +1,6 @@
 # 知识蒸馏仓库
 
-本库收录 **20 篇 Art Deco 研究文献**、**《装饰艺术运动》（高兵强等，2012）** 与 **《世界设计史》（I、II 两卷，37 章）** 的蒸馏成果。前两批合计 **161 张知识卡、161 份证据表**；《世界设计史》批为 **37 章 / 729 小节 / 12,537 个知识元 / 4,541 条关系 / 768 张图示**。
+本库收录 **20 篇 Art Deco 研究文献**与 **《装饰艺术运动》（高兵强等，2012）** 的蒸馏成果，合计 **161 张知识卡、161 份证据表**。
 
 [两批知识卡的分类入口](03-knowledge/README.md) · [来源总目录](02-sources/README.md) · [批次与同一对象对照](batches/README.md)
 
@@ -8,8 +8,7 @@
 |---|---|---|
 | 20 篇 Art Deco 研究文献 | 56 张卡 / 56 份证据表 / 111 条陈述 / 19 张示例图 | [逐篇精读](04-processing/reports/art-deco/README.md) |
 | 《装饰艺术运动》（2012） | 105 张卡 / 105 份证据表 / 48 条关系 / 31 条图注 / 52 条边界案例 | [批次目录](batches/book-2012/README.md) |
-| 设计史文献 | 16 篇 / 205 个逐篇逐段阅读单元 / 83 个跨体系候选 | [第三步工作流](04-processing/workflow/design-history-16/README.md) |
-| 《世界设计史》（I、II 两卷） | 37 章 / 729 小节 / 12,537 知识元 / 4,541 关系 / 768 图 | [批次目录](batches/world-design-history-37/BATCH-README.md) |
+| 设计史文献 | 16 篇 / 205 个精读单元 / 127 个实体候选 / 100 条主张 / 105 条关系候选 | [第四步逐篇精读](04-processing/close-reading/design-history-16/README.md) |
 
 Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用行号和核对记录。
 
@@ -79,7 +78,7 @@ Art Deco 的两个批次共用 KDS-15 类型规则，分别保存来源、引用
 
 ## 设计史文献
 
-来源目录登记 16 份 MinerU Markdown。第二步整理了 83 个跨体系候选与 18 组边界案例。第三步把 14 个标题前置段（384 行）补入逐篇逐段队列，现有 205 个阅读单元覆盖全部 4,971 行。正式卡为 0，生效基线仍未选定。查看[第二步报告](04-processing/reports/design-history-16/step-2-discovery/README.md)、[候选与边界审查](03-knowledge/candidates/design-history-16/boundary-review.md)或[第三步工作流](04-processing/workflow/design-history-16/README.md)。
+来源目录登记16份MinerU Markdown；输入中没有原始PDF和图片资产。第二步整理了83个跨体系候选与18组边界案例，第三步把14段标题前置内容（384行）补入队列，205个阅读单元覆盖全部4,971行。第四步完成16篇逐篇精读，记录127个实体候选、100条知识主张、105条关系主张、48个图像引用、37条图注和84行图号指引；来源指纹、行号和内部链接核对通过。正式卡和正式关系边均为0，生效基线仍未选定。查看[第二步报告](04-processing/reports/design-history-16/step-2-discovery/README.md)、[候选与边界审查](03-knowledge/candidates/design-history-16/boundary-review.md)、[第三步工作流](04-processing/workflow/design-history-16/README.md)或[第四步精读总目录](04-processing/close-reading/design-history-16/README.md)。
 
 ## 复核
 

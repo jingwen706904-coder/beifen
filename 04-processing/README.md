@@ -7,3 +7,5 @@
 [设计史文献第二步候选发现报告](reports/design-history-16/step-2-discovery/README.md)
 
 [设计史文献第三步工作流调整](workflow/design-history-16/README.md)
+
+[设计史文献第四步逐篇精读与边界审查](close-reading/design-history-16/README.md)

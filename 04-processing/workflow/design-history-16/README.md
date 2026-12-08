@@ -1,4 +1,4 @@
-# 设计史文献第三步工作流调整
+# 设计史文献工作流调整
 
 本批工作流建立在 16 份文献的实际转写与第二步候选扫描记录上，作为独立批次配置保存，没有改动全局工作流基线。
 
@@ -8,12 +8,13 @@
 
 前置段只作为待阅读区间登记，未预判其中内容属于题名、作者信息、摘要还是正文。另在 DH-MD-08 发现 10 个仓储元数据样式的标题，交由人工确认其用途。
 
-## 当前工作流状态
+## 后续人工精读状态
 
-- [逐篇逐段阅读队列](chapters/READING-QUEUE.md)包含每单元的知识元、关系、图示状态，初值均为未开始。
+- [逐篇逐段精读队列](chapters/READING-QUEUE.md)已将205个阅读单元标记为已读、书目区、结构标题或非正文元数据，并分别记录知识元、关系和图示状态。
 - [工作流信号](observations/SIGNALS.md)保存从 16 篇输入和第二步真实扫描中观察到的差异。
 - [调整提案](proposals/CHANGE-PROPOSALS.md)有 4 项，全部未实施。关系线索继续按现有规则做人工判读。
-- 全局类型基线仍未选定，正式卡数量仍为 0。
+- [逐篇精读与边界审查](../../close-reading/design-history-16/README.md)包含16份报告、实体/主张/关系候选目录和新增边界清单。
+- 全局类型基线仍未选定，正式卡和正式关系边数量仍为0。
 - [核对结果](reports/validation.json)复现 487 条来源与规则引用，所有原文区间连续覆盖。
 
-在仓库根目录运行 python 05-scripts/adapt_design_history_workflow.py 可重建本批工作流记录。运行 python 05-scripts/validate_design_history_workflow.py 可复核覆盖范围、引用和状态。
+运行 python 05-scripts/adapt_design_history_workflow.py 可重建本批工作流记录。运行 python 05-scripts/validate_design_history_workflow.py 可复核覆盖范围、引用和状态。

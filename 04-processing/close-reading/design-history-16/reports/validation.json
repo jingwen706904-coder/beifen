@@ -1,0 +1,268 @@
+{
+  "batch_id": "design-history-16-md",
+  "source_count": 16,
+  "source_hash_and_line_counts_valid": true,
+  "source_hash_valid_by_id": {
+    "DH-MD-01": true,
+    "DH-MD-02": true,
+    "DH-MD-03": true,
+    "DH-MD-04": true,
+    "DH-MD-05": true,
+    "DH-MD-06": true,
+    "DH-MD-07": true,
+    "DH-MD-08": true,
+    "DH-MD-09": true,
+    "DH-MD-10": true,
+    "DH-MD-11": true,
+    "DH-MD-12": true,
+    "DH-MD-13": true,
+    "DH-MD-14": true,
+    "DH-MD-15": true,
+    "DH-MD-16": true
+  },
+  "article_reports_missing": [],
+  "invalid_source_line_citations": [],
+  "section_units": 205,
+  "source_lines_covered_by_original_ledger": 4971,
+  "knowledge_unit_candidates": 127,
+  "knowledge_claim_candidates": 100,
+  "relation_claim_candidates": 105,
+  "figure_image_references_markdown": 40,
+  "figure_image_references_html": 8,
+  "figure_caption_lines": 37,
+  "input_image_assets_present": 0,
+  "figure_callout_lines": 84,
+  "formal_cards_created": 0,
+  "formal_edges_created": 0,
+  "global_type_baseline_selected": false,
+  "input_directory_pdf_count": 0,
+  "figure_stats_by_article": [
+    {
+      "source_id": "DH-MD-01",
+      "markdown_image_references": 13,
+      "html_image_references": 8,
+      "caption_lines": 10,
+      "figure_callout_lines": 15,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-02",
+      "markdown_image_references": 1,
+      "html_image_references": 0,
+      "caption_lines": 1,
+      "figure_callout_lines": 2,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-03",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 10,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-04",
+      "markdown_image_references": 1,
+      "html_image_references": 0,
+      "caption_lines": 1,
+      "figure_callout_lines": 2,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-05",
+      "markdown_image_references": 3,
+      "html_image_references": 0,
+      "caption_lines": 3,
+      "figure_callout_lines": 4,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-06",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 0,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-07",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 0,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-08",
+      "markdown_image_references": 2,
+      "html_image_references": 0,
+      "caption_lines": 4,
+      "figure_callout_lines": 15,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-09",
+      "markdown_image_references": 6,
+      "html_image_references": 0,
+      "caption_lines": 6,
+      "figure_callout_lines": 12,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-10",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 0,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-11",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 0,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-12",
+      "markdown_image_references": 3,
+      "html_image_references": 0,
+      "caption_lines": 3,
+      "figure_callout_lines": 5,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-13",
+      "markdown_image_references": 4,
+      "html_image_references": 0,
+      "caption_lines": 3,
+      "figure_callout_lines": 7,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-14",
+      "markdown_image_references": 7,
+      "html_image_references": 0,
+      "caption_lines": 6,
+      "figure_callout_lines": 12,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-15",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 0,
+      "image_assets_found_in_input": 0
+    },
+    {
+      "source_id": "DH-MD-16",
+      "markdown_image_references": 0,
+      "html_image_references": 0,
+      "caption_lines": 0,
+      "figure_callout_lines": 0,
+      "image_assets_found_in_input": 0
+    }
+  ],
+  "candidate_counts_by_article": [
+    {
+      "source_id": "DH-MD-01",
+      "knowledge_unit_candidates": 14,
+      "knowledge_claim_candidates": 5,
+      "relation_claim_candidates": 9
+    },
+    {
+      "source_id": "DH-MD-02",
+      "knowledge_unit_candidates": 7,
+      "knowledge_claim_candidates": 5,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-03",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-04",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-05",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 6
+    },
+    {
+      "source_id": "DH-MD-06",
+      "knowledge_unit_candidates": 7,
+      "knowledge_claim_candidates": 5,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-07",
+      "knowledge_unit_candidates": 6,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 6
+    },
+    {
+      "source_id": "DH-MD-08",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 7,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-09",
+      "knowledge_unit_candidates": 7,
+      "knowledge_claim_candidates": 7,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-10",
+      "knowledge_unit_candidates": 7,
+      "knowledge_claim_candidates": 7,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-11",
+      "knowledge_unit_candidates": 7,
+      "knowledge_claim_candidates": 7,
+      "relation_claim_candidates": 5
+    },
+    {
+      "source_id": "DH-MD-12",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 6
+    },
+    {
+      "source_id": "DH-MD-13",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 7,
+      "relation_claim_candidates": 7
+    },
+    {
+      "source_id": "DH-MD-14",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 6
+    },
+    {
+      "source_id": "DH-MD-15",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 6,
+      "relation_claim_candidates": 5
+    },
+    {
+      "source_id": "DH-MD-16",
+      "knowledge_unit_candidates": 8,
+      "knowledge_claim_candidates": 8,
+      "relation_claim_candidates": 6
+    }
+  ],
+  "validation": "passed"
+}
